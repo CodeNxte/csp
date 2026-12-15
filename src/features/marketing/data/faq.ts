@@ -1,80 +1,38 @@
-/**
- * Knowledge Base & Product FAQ entries for `/faq` (Getting Started, AI & Scoring,
- * ATS & Interviews, Privacy & Data). Billing, invoice, and refund questions live
- * exclusively on `/pricing` (`pricingData.ts`) so there is zero cross-page duplication.
- */
-
-export type FaqCategory =
-  | "Getting Started"
-  | "AI & Scoring"
-  | "ATS & Interviews"
-  | "Privacy & Data";
-
-export interface FaqItem {
+export interface ProductFaqItem {
   q: string;
   a: string;
-  category?: FaqCategory;
+  category: string;
 }
 
-export const PRODUCT_FAQS: FaqItem[] = [
+export const PRODUCT_FAQS: ProductFaqItem[] = [
   {
-    category: "Getting Started",
-    q: "What modules are included in the CareerSphere AI workspace?",
-    a: "CareerSphere AI unites six integrated tools inside one profile: the Career Score Engine, Skill Engine & Roadmaps, ATS Resume Scanner, AI Video & Resume Interviews, Vocabulary & Speed Drill pronunciation practice, and Sphere AI Career Mentor (plus AI Content Studio for resume bullets and cover letters).",
+    category: "CareerScore™",
+    q: "How is CareerScore™ calculated?",
+    a: "CareerScore™ is a 0–100 weighted readiness metric composed of 50% Skill Score (from verified Skill Engine topic quizzes and 50-mark exams) plus 50% Core Pillars split evenly across Resume ATS Score (16.7%), Communication Score (16.7%), and Aptitude Score (16.7%).",
   },
   {
-    category: "Getting Started",
-    q: "Do I need prior industry experience to begin using CareerSphere AI?",
-    a: "No. Final-year students, freshers, career switchers, and working engineers can start immediately on Stage 1 roadmaps, Basic Quantitative and Logical aptitude tests, and foundational interview practice without prior work history.",
+    category: "Skill Engine",
+    q: "How do Skill Engine roadmaps and 50-mark exams work?",
+    a: "Pick a target role or custom skill to generate a 4-stage sequential roadmap. Clearing each topic's 30-mark quiz unlocks the next stage and opens the final 50-mark mastery exam, earning verified credentials and CareerScore™ boosts.",
   },
   {
-    category: "Getting Started",
-    q: "Can I use individual tools without finishing every onboarding step?",
-    a: "Yes. Once your OTP-verified account is active, every module—ATS Resume Scanner, Skill Engine, Aptitude Prep, Interview Studio, Voice Practice, and Sphere AI Mentor—opens immediately in any order.",
+    category: "Resume & ATS",
+    q: "What makes the Dual-Mode ATS Resume Scanner different?",
+    a: "You can run a General Parse Mode to check formatting, readability, and impact verbs, or switch to Role-Based JD Mode to score your PDF/DOCX resume against a target job description with exact matched and missing keyword diagnostics.",
   },
   {
-    category: "AI & Scoring",
-    q: "How does CareerScore™ calculate my 0–100 readiness index?",
-    a: "CareerScore™ uses a transparent weighted formula on PostgreSQL records: 50% comes from your Skill Engine assessments and 50-mark Final Exams, while the remaining 50% evenly averages your highest Resume ATS, Communication Voice, and Aptitude scores.",
+    category: "Interview Studio",
+    q: "How does AI Interview Studio evaluate my answers?",
+    a: "Each 15-minute behavioral, technical, resume deep-dive, or video interview is graded across defined rubrics—Technical Depth, STAR Structure, Clarity, and Role Alignment—producing a collapsible Q&A report.",
   },
   {
-    category: "AI & Scoring",
-    q: "How do Skill Engine roadmaps differ from Aptitude Prep tests?",
-    a: "Skill Engine builds target-role technology roadmaps across 10 career tracks with 30-mark topic quizzes, 50-mark Final Exams, and ranked skill gap analysis. Aptitude Prep focuses on timed Quantitative, Logical Reasoning, and Verbal Ability rounds across Basic, Intermediate, and Advanced tiers.",
+    category: "Voice Practice",
+    q: "What does Voice Practice train?",
+    a: "Voice Practice combines timed Speaking Mock scenarios, Live Speaking grammar feedback, a 10-level Career Vocabulary roadmap, and a 10-level Speed Drill track to improve pacing (WPM), pronunciation, and filler-word control.",
   },
   {
-    category: "AI & Scoring",
-    q: "How does Sphere AI Career Mentor personalize weekly prep guidance?",
-    a: "Sphere reads your target role catalog track, saved skill gaps, ATS diagnostics, and interview transcripts so every recommendation prioritizes measurable weaknesses rather than generic study checklists—and supports direct human escalation to CodeNxte support inside chat.",
-  },
-  {
-    category: "ATS & Interviews",
-    q: "Which resume file formats and sizes are supported by the ATS Scanner?",
-    a: "The ATS Resume Scanner and Resume Interview importer accept PDF, DOCX, and TXT uploads up to 10 MB. You can inspect the exact raw extracted text before running a General structural audit or a Role-Based Job Description match check.",
-  },
-  {
-    category: "ATS & Interviews",
-    q: "How do the 15-minute AI Video & Resume Interview loops work?",
-    a: "You select either a Role-Based Mock Interview or a Resume-Grounded Video Room anchored to your uploaded CV. Questions follow structured timing with live browser transcription, adaptive follow-ups, and per-answer technical and clarity rubrics saved in Reports.",
-  },
-  {
-    category: "ATS & Interviews",
-    q: "What happens inside the 2–5 minute Vocabulary & Speed Drill sessions?",
-    a: "Vocabulary roadmaps pair leveled technical and business terms with Gemini TTS audio playback and microphone phonetic scoring, while timed Speed Drills measure speaking WPM cadence, rhythm, and articulation clarity under real interview pacing.",
-  },
-  {
-    category: "Privacy & Data",
-    q: "How does CodeNxte Web & Software Solutions protect candidate data?",
-    a: "Passwords are stored hashed with bcrypt, browser sessions use httpOnly JWT cookies with refresh token rotation, and account registrations require email OTP verification. Uploaded resumes, transcripts, and test attempts stay strictly scoped to your account and are never sold.",
-  },
-  {
-    category: "Privacy & Data",
-    q: "Can I export my profile data or delete my account permanently?",
-    a: "Yes. You can export your structured profile JSON anytime inside workspace Settings or initiate verified permanent account deletion by contacting support@careersphere.ai from your registered address.",
-  },
-  {
-    category: "Privacy & Data",
-    q: "Are scores on CareerSphere AI ever based on synthetic or pre-filled mock numbers?",
-    a: "Never inside your workspace. Every score shown after sign-in—ATS compatibility, Skill Engine progress, timed test accuracy, and CareerScore™—is computed directly from your own real saved assessments.",
+    category: "Privacy & Accounts",
+    q: "Are my uploaded resumes and interview transcripts private?",
+    a: "Yes. Resumes, interview reports, and personal CareerScore™ analytics are private to your account by default and are only shared externally if you explicitly export a Share Card.",
   },
 ];

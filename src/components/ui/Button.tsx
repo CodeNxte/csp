@@ -1,132 +1,54 @@
 "use client";
 
-import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from "react";
-import { Loader2 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
+import * as React from "react";
 import { cn } from "@/lib/cn";
 
-export type ButtonVariant =
-  | "primary"
-  | "gradient"
-  | "secondary"
-  | "tertiary"
-  | "ai"
-  | "success"
-  | "destructive"
-  | "danger"
-  | "ghost"
-  | "subtle"
-  | "outline"
-  | "icon"
-  | "fab";
-
-export type ButtonSize = "xs" | "sm" | "md" | "lg" | "xl";
-
-const VARIANTS: Record<ButtonVariant, string> = {
-  primary:
-    "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white shadow-md shadow-indigo-500/25 hover:brightness-105 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-indigo-500/30",
-  gradient:
-    "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white shadow-md shadow-indigo-500/25 hover:brightness-105 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-indigo-500/30",
-  secondary:
-    "bg-white/90 backdrop-blur-sm border border-indigo-100 text-indigo-700 shadow-[0_2px_10px_rgba(99,102,241,0.06)] hover:border-indigo-200 hover:bg-indigo-50/60 hover:-translate-y-0.5",
-  outline:
-    "bg-white/90 backdrop-blur-sm border border-indigo-100 text-indigo-700 shadow-[0_2px_10px_rgba(99,102,241,0.06)] hover:border-indigo-200 hover:bg-indigo-50/60 hover:-translate-y-0.5",
-  tertiary:
-    "bg-transparent text-[#1E293B] hover:bg-indigo-50/70 hover:text-indigo-700",
-  ghost:
-    "bg-transparent text-[#64748B] hover:bg-indigo-50/70 hover:text-[#1E1B4B]",
-  subtle:
-    "bg-indigo-50 text-indigo-600 border border-indigo-100/80 hover:bg-indigo-100",
-  ai:
-    "bg-indigo-50 text-indigo-600 border border-indigo-100/80 hover:bg-indigo-100 shadow-[0_2px_10px_rgba(99,102,241,0.08)]",
-  success:
-    "bg-[#16A34A] text-white shadow-md shadow-emerald-500/20 hover:bg-[#15803D]",
-  destructive:
-    "bg-[#DC2626] text-white shadow-md shadow-rose-500/20 hover:bg-[#B91C1C]",
-  danger:
-    "bg-[#DC2626] text-white shadow-md shadow-rose-500/20 hover:bg-[#B91C1C]",
-  icon:
-    "bg-white/90 backdrop-blur-sm border border-indigo-100/80 text-[#64748B] hover:border-indigo-200 hover:bg-indigo-50/60 hover:text-indigo-600 shadow-[0_2px_8px_rgba(99,102,241,0.05)]",
-  fab:
-    "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white rounded-full shadow-lg shadow-indigo-500/30 hover:brightness-105 hover:scale-[1.03]",
-};
-
-const SIZES: Record<ButtonSize, string> = {
-  xs: "h-7 px-3 text-xs gap-1.5",
-  sm: "h-9 px-4 text-xs sm:text-sm gap-1.5",
-  md: "h-10 px-5 text-sm gap-2",
-  lg: "h-11 px-6 text-sm sm:text-base gap-2",
-  xl: "h-12 px-7 text-base gap-2.5",
-};
-
-const ICON_SIZES: Record<ButtonSize, string> = {
-  xs: "h-7 w-7 p-0",
-  sm: "h-9 w-9 p-0",
-  md: "h-10 w-10 p-0",
-  lg: "h-11 w-11 p-0",
-  xl: "h-12 w-12 p-0",
-};
-
-export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: ButtonVariant;
-  size?: ButtonSize;
-  isLoading?: boolean;
-  pill?: boolean;
-  fullWidth?: boolean;
-  gradient?: boolean;
-  subtle?: boolean;
-  icon?: LucideIcon;
-  children?: ReactNode;
+export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: "gradient" | "primary" | "secondary" | "lavender" | "ghost" | "danger";
+  size?: "sm" | "md" | "lg";
+  iconLeft?: React.ReactNode;
+  iconRight?: React.ReactNode;
 }
 
-export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button(
-  {
-    children,
-    variant = "primary",
-    size = "md",
-    isLoading = false,
-    disabled = false,
-    className,
-    pill,
-    fullWidth = false,
-    icon: Icon,
-    gradient = false,
-    subtle = false,
-    type = "button",
-    ...props
+export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
+  ({ className, variant = "gradient", size = "md", type = "button", iconLeft, iconRight, children, ...props }, ref) => {
+    const variantStyles: Record<NonNullable<ButtonProps["variant"]>, string> = {
+      gradient:
+        "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3] text-white shadow-[0_8px_20px_rgba(99,102,241,0.28)] hover:brightness-105 hover:-translate-y-0.5 active:translate-y-0",
+      primary:
+        "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-[0_8px_20px_rgba(99,102,241,0.24)] hover:brightness-105 hover:-translate-y-0.5",
+      secondary:
+        "bg-white/95 text-[#11183F] border border-[#E4E9F7] shadow-[0_4px_14px_rgba(99,102,241,0.07)] hover:bg-white hover:border-[#C7D4FF] hover:-translate-y-0.5",
+      lavender:
+        "bg-[#F3EEFF] text-[#5B21B6] border border-[#E5DAFF] hover:bg-[#EAE0FF] hover:-translate-y-0.5",
+      ghost: "bg-transparent text-[#4B5578] hover:bg-[#EEF2FF]/70 hover:text-[#11183F]",
+      danger: "bg-[#FEECEF] text-[#E11D48] border border-[#FECDD3] hover:bg-[#FDE2E7]",
+    };
+
+    const sizeStyles: Record<NonNullable<ButtonProps["size"]>, string> = {
+      sm: "h-9 px-4 text-xs font-semibold",
+      md: "h-10 px-5 text-sm font-semibold",
+      lg: "h-11 px-6 text-sm font-bold",
+    };
+
+    return (
+      <button
+        ref={ref}
+        type={type}
+        className={cn(
+          "inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 rounded-full transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366F1]/50 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none",
+          variantStyles[variant],
+          sizeStyles[size],
+          className,
+        )}
+        {...props}
+      >
+        {iconLeft}
+        {children}
+        {iconRight}
+      </button>
+    );
   },
-  ref,
-) {
-  const effectiveVariant: ButtonVariant = gradient
-    ? "gradient"
-    : subtle
-      ? "subtle"
-      : variant;
+);
 
-  const isIconOnly = effectiveVariant === "icon" || (effectiveVariant === "fab" && !children);
-  const usePill = pill ?? !isIconOnly;
-
-  return (
-    <button
-      ref={ref}
-      type={type}
-      className={cn(
-        "inline-flex items-center justify-center font-semibold rounded-[12px] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#F5F7FF] disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none active:scale-[0.98] whitespace-nowrap",
-        VARIANTS[effectiveVariant] ?? VARIANTS.primary,
-        isIconOnly ? ICON_SIZES[size] : (SIZES[size] ?? SIZES.md),
-        (usePill || effectiveVariant === "fab") && "rounded-full",
-        fullWidth && "w-full",
-        className,
-      )}
-      disabled={disabled || isLoading}
-      aria-busy={isLoading || undefined}
-      {...props}
-    >
-      {isLoading && <Loader2 className="h-4 w-4 shrink-0 animate-spin" aria-hidden />}
-      {!isLoading && Icon ? <Icon className="h-4 w-4 shrink-0" aria-hidden /> : null}
-      {children}
-    </button>
-  );
-});
-
-export default Button;
+Button.displayName = "Button";

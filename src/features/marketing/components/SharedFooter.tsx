@@ -1,102 +1,65 @@
-"use client";
-
+import React from "react";
 import Link from "next/link";
-import { ArrowUpRight, Globe, Mail, Sparkles } from "lucide-react";
-import { BrandLogo } from "@/components/ui/BrandLogo";
-import { BENTO_CHROME_SHELL, FOOTER_LINKS } from "@/features/marketing/data/site";
-import { cn } from "@/lib/cn";
+import { PRODUCT_FACTS } from "@/features/marketing/data/site";
 
 export default function SharedFooter() {
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
   return (
-    <footer className="relative w-full border-t border-[#E2E8F0] bg-white">
-      <div className={cn(BENTO_CHROME_SHELL, "py-12 lg:py-14")}>
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-          <div className="lg:col-span-4 min-w-0">
-            <BrandLogo size="lg" href="/" ariaLabel="CareerSphereAI Home" />
-            <p className="mt-3.5 max-w-md text-sm leading-relaxed text-[#64748B]">
-              AI-powered career preparation and skill validation platform uniting CareerScore™
-              tracking, Skill Engine roadmaps, timed Aptitude tests, ATS resume analysis, AI Video
-              &amp; Resume Interviews, and voice fluency drills.
+    <footer className="relative border-t border-white/90 bg-white/75 backdrop-blur-xl">
+      <div className="mx-auto w-full max-w-[1280px] px-4 py-12 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-12">
+          <div className="md:col-span-4">
+            <Link href="/" className="flex items-center gap-2.5">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/Logo.png" alt="CareerSphereAI" className="h-9 w-9 object-contain" />
+              <span className="text-lg font-extrabold text-[#11183F]">
+                CareerSphere<span className="bg-gradient-to-r from-[#3B82F6] to-[#C026D3] bg-clip-text text-transparent">AI</span>
+              </span>
+            </Link>
+            <p className="mt-3 max-w-sm text-xs leading-relaxed text-[#4B5578]">
+              Your AI-powered career readiness workspace for CareerScore™ tracking, Skill Engine roadmaps, ATS diagnostics, and realistic interview simulations.
             </p>
-
-            <div className="mt-4 inline-flex max-w-full items-center gap-2 rounded-full border border-[#DDD0FF] bg-[#F5F0FF] px-3 py-1.5 text-[11px] font-bold text-[#6D28D9]">
-              <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#8B5CF6]" aria-hidden />
-              <a
-                href="https://www.codenxte.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="truncate hover:underline"
-              >
-                CodeNxte Web &amp; Software Solutions
-              </a>
-            </div>
-
-            <div className="mt-4 flex flex-wrap items-center gap-3 text-xs text-[#64748B]">
-              <a
-                href="https://www.codenxte.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-[10px] border border-[#E2E8F0] bg-[#FAFBFF] px-3 py-1.5 font-semibold text-[#11183F] transition-colors hover:border-[#C7D9FF] hover:text-[#2563EB]"
-              >
-                <Globe className="h-3.5 w-3.5 text-[#2563EB]" aria-hidden /> codenxte.com
-              </a>
-              <a
-                href="mailto:support@careersphere.ai"
-                className="inline-flex items-center gap-1.5 rounded-[10px] border border-[#E2E8F0] bg-[#FAFBFF] px-3 py-1.5 font-semibold text-[#11183F] transition-colors hover:border-[#C7D9FF] hover:text-[#2563EB]"
-              >
-                <Mail className="h-3.5 w-3.5 text-[#2563EB]" aria-hidden /> support@careersphere.ai
-              </a>
-            </div>
+            <p className="mt-3 text-[11px] font-semibold text-[#6B7599]">
+              Operated by {PRODUCT_FACTS.operatorName} · {PRODUCT_FACTS.operatorRegion}, India
+            </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 lg:col-span-8">
-            {Object.entries(FOOTER_LINKS).map(([title, links]) => (
-              <nav key={title} aria-label={`${title} links`} className="min-w-0">
-                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#11183F]">
-                  {title}
-                </p>
-                <ul className="mt-3 space-y-2">
-                  {links.map((link) => (
-                    <li key={link.label}>
-                      <Link
-                        href={link.href}
-                        className="inline-flex min-h-[28px] items-center text-sm font-medium text-[#64748B] transition-colors hover:text-[#2563EB]"
-                      >
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
-            ))}
+          <div className="md:col-span-2">
+            <p className="text-xs font-extrabold uppercase tracking-wider text-[#11183F]">Platform</p>
+            <ul className="mt-3 space-y-2 text-xs text-[#4B5578]">
+              <li><Link href="/features" className="hover:text-[#4F46E5]">All Features</Link></li>
+              <li><Link href="/features/career-score" className="hover:text-[#4F46E5]">CareerScore™</Link></li>
+              <li><Link href="/features/skill-gap-analysis" className="hover:text-[#4F46E5]">Skill Engine</Link></li>
+              <li><Link href="/features/mock-interview" className="hover:text-[#4F46E5]">Interview Studio</Link></li>
+              <li><Link href="/pricing" className="hover:text-[#4F46E5]">Pricing</Link></li>
+            </ul>
+          </div>
+
+          <div className="md:col-span-3">
+            <p className="text-xs font-extrabold uppercase tracking-wider text-[#11183F]">Resources</p>
+            <ul className="mt-3 space-y-2 text-xs text-[#4B5578]">
+              <li><Link href="/how-it-works" className="hover:text-[#4F46E5]">How It Works</Link></li>
+              <li><Link href="/career-paths" className="hover:text-[#4F46E5]">Career Paths</Link></li>
+              <li><Link href="/faq" className="hover:text-[#4F46E5]">FAQ</Link></li>
+              <li><Link href="/help-center" className="hover:text-[#4F46E5]">Help Center</Link></li>
+              <li><Link href="/about" className="hover:text-[#4F46E5]">About & Contact</Link></li>
+            </ul>
+          </div>
+
+          <div className="md:col-span-3">
+            <p className="text-xs font-extrabold uppercase tracking-wider text-[#11183F]">Legal & Support</p>
+            <ul className="mt-3 space-y-2 text-xs text-[#4B5578]">
+              <li><Link href="/privacy-policy" className="hover:text-[#4F46E5]">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-[#4F46E5]">Terms & Conditions</Link></li>
+              <li><Link href="/refund-policy" className="hover:text-[#4F46E5]">Refund Policy</Link></li>
+              <li><Link href="/cookie-policy" className="hover:text-[#4F46E5]">Cookie Policy</Link></li>
+              <li><Link href="/disclaimer" className="hover:text-[#4F46E5]">Disclaimer</Link></li>
+            </ul>
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-[#E2E8F0] pt-6 sm:flex-row">
-          <p className="text-center text-xs font-medium text-[#64748B] sm:text-left">
-            © {new Date().getFullYear()} CareerSphereAI (careersphereai.codenxte.com) · Operated by{" "}
-            <a
-              href="https://www.codenxte.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-[#11183F] hover:text-[#2563EB] hover:underline"
-            >
-              CodeNxte Web &amp; Software Solutions
-            </a>
-          </p>
-
-          <button
-            type="button"
-            onClick={scrollToTop}
-            className="flex h-9 w-9 items-center justify-center rounded-[10px] border border-[#E2E8F0] bg-[#FAFBFF] text-[#11183F] shadow-card transition-colors hover:border-[#C7D9FF] hover:text-[#2563EB]"
-            aria-label="Scroll to top"
-          >
-            <ArrowUpRight className="h-4 w-4" />
-          </button>
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-[#E6ECFF] pt-6 text-xs text-[#6B7599]">
+          <p>© {new Date().getFullYear()} {PRODUCT_FACTS.productName}. All rights reserved.</p>
+          <p>Support: {PRODUCT_FACTS.supportEmail}</p>
         </div>
       </div>
     </footer>

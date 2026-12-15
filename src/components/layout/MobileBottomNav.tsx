@@ -2,88 +2,44 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, Map, ClipboardCheck, Sparkles, User } from "lucide-react";
+import { Award, Bot, Gauge, Home, Target } from "lucide-react";
 import { cn } from "@/lib/cn";
 
 const MOBILE_TABS = [
-  {
-    id: "home",
-    label: "Home",
-    href: "/dashboard",
-    icon: Home,
-    match: ["/dashboard", "/career-score"],
-  },
-  {
-    id: "roadmaps",
-    label: "Skills",
-    href: "/skills?tab=roadmap",
-    icon: Map,
-    match: ["/skills", "/roadmaps", "/explorers"],
-  },
-  {
-    id: "tests",
-    label: "Practice",
-    href: "/aptitude",
-    icon: ClipboardCheck,
-    match: ["/aptitude", "/tests", "/daily-challenge", "/ats-check", "/ats-scanner", "/resume"],
-  },
-  {
-    id: "ai",
-    label: "AI",
-    href: "/mentor",
-    icon: Sparkles,
-    match: ["/mentor", "/studio", "/interviews", "/voice", "/voice-practice", "/content"],
-  },
-  {
-    id: "profile",
-    label: "Profile",
-    href: "/settings?tab=profile",
-    icon: User,
-    match: ["/settings", "/profile", "/achievements", "/notifications"],
-  },
-] as const;
+  { label: "Overview", href: "/dashboard", icon: Home },
+  { label: "Score", href: "/career-score", icon: Gauge },
+  { label: "Skills", href: "/skills", icon: Target },
+  { label: "Mentor", href: "/mentor", icon: Bot },
+  { label: "Rewards", href: "/achievements", icon: Award },
+];
 
 export function MobileBottomNav() {
-  const pathname = usePathname();
+  const pathname = usePathname() || "/dashboard";
 
   return (
     <nav
-      aria-label="Mobile quick navigation"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-indigo-100/80 bg-white/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(99,102,241,0.08)] lg:hidden pb-[env(safe-area-inset-bottom)]"
+      aria-label="Mobile Navigation"
+      className="fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-white/90 bg-white/92 px-2 py-2 backdrop-blur-xl shadow-[0_-6px_24px_rgba(99,102,241,0.08)] lg:hidden"
     >
-      <div className="grid grid-cols-5 h-16 px-1">
-        {MOBILE_TABS.map((tab) => {
-          const Icon = tab.icon;
-          const active = tab.match.some(
-            (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`),
-          );
-          return (
-            <Link
-              key={tab.id}
-              href={tab.href}
-              aria-current={active ? "page" : undefined}
-              className={cn(
-                "flex flex-col items-center justify-center gap-1 rounded-xl text-[10px] font-bold transition-colors",
-                active
-                  ? "text-indigo-700"
-                  : "text-[#64748B] hover:text-[#1E1B4B]",
-              )}
-            >
-              <span
-                className={cn(
-                  "flex h-7 w-11 items-center justify-center rounded-full transition-colors",
-                  active && "bg-gradient-to-r from-indigo-100/90 to-purple-100/80 text-indigo-700",
-                )}
-              >
-                <Icon className="h-4 w-4" aria-hidden />
-              </span>
-              <span className="truncate leading-none">{tab.label}</span>
-            </Link>
-          );
-        })}
-      </div>
+      {MOBILE_TABS.map((tab) => {
+        const active = pathname === tab.href || pathname.startsWith(`${tab.href}/`);
+        const Icon = tab.icon;
+        return (
+          <Link
+            key={tab.href}
+            href={tab.href}
+            className={cn(
+              "flex min-w-[60px] flex-col items-center gap-0.5 rounded-xl px-2.5 py-1.5 text-[10px] font-bold transition",
+              active
+                ? "bg-gradient-to-r from-[#EDF3FF] to-[#F4ECFF] text-[#4F46E5]"
+                : "text-[#5B6488] hover:text-[#11183F]",
+            )}
+          >
+            <Icon className={cn("h-4 w-4", active ? "text-[#4F46E5]" : "text-[#6B7599]")} />
+            <span>{tab.label}</span>
+          </Link>
+        );
+      })}
     </nav>
   );
 }
-
-export default MobileBottomNav;

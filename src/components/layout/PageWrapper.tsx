@@ -1,123 +1,100 @@
 "use client";
+
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { ArrowLeft, ChevronRight, Home } from "lucide-react";
+import { ChevronRight, Home } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { QuickNavStrip, type QuickNavButtonItem } from "@/components/ui/QuickNavStrip";
 
-export interface PageBreadcrumb {
+export interface BreadcrumbItem {
   label: string;
   href?: string;
-  onClick?: () => void;
 }
 
-export interface PageWrapperProps {
-  children?: ReactNode;
-  className?: string;
-  title?: ReactNode;
+interface PageWrapperProps {
+  title: ReactNode;
   subtitle?: ReactNode;
-  breadcrumbs?: PageBreadcrumb[];
-  showBreadcrumbHome?: boolean;
-  backToOverview?: { label?: string; onClick: () => void } | null;
-  quickNav?: QuickNavButtonItem[];
+  icon?: ReactNode;
+  breadcrumbs?: BreadcrumbItem[];
   actions?: ReactNode;
-  tabs?: ReactNode;
-  compactHeader?: boolean;
+  headerArtwork?: ReactNode;
+  children: ReactNode;
+  className?: string;
 }
 
 export function PageWrapper({
-  children,
-  className,
   title,
   subtitle,
+  icon,
   breadcrumbs,
-  showBreadcrumbHome = true,
-  backToOverview,
-  quickNav,
   actions,
-  tabs,
-  compactHeader = false,
+  headerArtwork,
+  children,
+  className,
 }: PageWrapperProps) {
   return (
-    <div className={cn("w-full page-enter overflow-x-hidden", className)}>
-      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-5 lg:px-6 py-4 space-y-4">
-        {quickNav && quickNav.length > 0 && <QuickNavStrip items={quickNav} />}
-
-        {(breadcrumbs?.length || backToOverview || (!compactHeader && (title || actions))) && (
-          <div className="space-y-1.5">
-            {(breadcrumbs?.length || backToOverview) && (
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                {breadcrumbs && breadcrumbs.length > 0 ? (
-                  <nav aria-label="Page breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-[#64748B]">
-                    {showBreadcrumbHome && (
-                      <>
-                        <Link
-                          href="/dashboard"
-                          aria-label="Dashboard Home"
-                          className="inline-flex items-center text-[#64748B] hover:text-[#2563EB] transition-colors"
-                        >
-                          <Home className="h-3.5 w-3.5" aria-hidden />
-                        </Link>
-                        <ChevronRight className="h-3.5 w-3.5 text-[#94A3B8]" aria-hidden />
-                      </>
-                    )}
-                    {breadcrumbs.map((crumb, idx) => (
-                      <span key={`${crumb.label}-${idx}`} className="inline-flex items-center gap-1.5">
-                        {idx > 0 && <ChevronRight className="h-3.5 w-3.5 text-[#94A3B8]" aria-hidden />}
-                        {crumb.onClick ? (
-                          <button
-                            type="button"
-                            onClick={crumb.onClick}
-                            className="font-semibold hover:text-[#2563EB] transition-colors cursor-pointer"
-                          >
-                            {crumb.label}
-                          </button>
-                        ) : crumb.href ? (
-                          <Link href={crumb.href} className="font-semibold hover:text-[#2563EB] transition-colors">
-                            {crumb.label}
-                          </Link>
-                        ) : (
-                          <span className="font-semibold text-[#11183F]">{crumb.label}</span>
-                        )}
-                      </span>
-                    ))}
-                  </nav>
-                ) : (
-                  <div />
-                )}
-
-                {backToOverview && (
-                  <button
-                    type="button"
-                    onClick={backToOverview.onClick}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-indigo-100 bg-white/90 backdrop-blur-sm px-3.5 py-1.5 text-xs font-semibold text-indigo-700 shadow-2xs hover:bg-indigo-50/70 transition-colors cursor-pointer"
-                  >
-                    <ArrowLeft className="h-3.5 w-3.5" aria-hidden />
-                    {backToOverview.label || "Back to Overview"}
-                  </button>
-                )}
-              </div>
-            )}
-
-            {!compactHeader && (title || actions) && (
-              <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
-                <div className="min-w-0">
-                  {title && <h1 className="text-lg sm:text-xl font-bold tracking-tight text-[#11183F] break-words">{title}</h1>}
-                  {subtitle && <p className="text-xs sm:text-[13px] text-[#64748B] break-words mt-0.5">{subtitle}</p>}
-                </div>
-                {actions && <div className="flex flex-wrap items-center gap-2 shrink-0">{actions}</div>}
-              </div>
-            )}
-          </div>
+    <div
+      className={cn(
+        "mx-auto w-full max-w-[1400px] px-4 pt-3 pb-6 sm:px-6 lg:px-7 space-y-5",
+        className,
+      )}
+    >
+      {/* Breadcrumb + Header Area matching exact CareerScore, Refer, Leaderboard, Achievements headers */}
+      <div className="relative">
+        {breadcrumbs && breadcrumbs.length > 0 && (
+          <nav aria-label="Breadcrumb" className="mb-2 flex flex-wrap items-center gap-1.5 text-[12.5px] font-medium text-[#5B6488]">
+            <Link
+              href="/dashboard"
+              aria-label="Home"
+              className="inline-flex items-center text-[#4F46E5] hover:text-[#2563EB] transition"
+            >
+              <Home className="h-3.5 w-3.5" />
+            </Link>
+            {breadcrumbs.map((crumb, idx) => {
+              const isLast = idx === breadcrumbs.length - 1;
+              return (
+                <span key={`${crumb.label}-${idx}`} className="inline-flex items-center gap-1.5">
+                  <ChevronRight className="h-3 w-3 text-[#8B95B5]" aria-hidden />
+                  {crumb.href && !isLast ? (
+                    <Link href={crumb.href} className="hover:text-[#11183F] transition">
+                      {crumb.label}
+                    </Link>
+                  ) : (
+                    <span className={cn(isLast ? "font-bold text-[#11183F]" : "text-[#5B6488]")}>
+                      {crumb.label}
+                    </span>
+                  )}
+                </span>
+              );
+            })}
+          </nav>
         )}
 
-        {tabs && (
-          <div className="rounded-[14px] border border-[#E2E8F0] bg-[#FFFFFF] p-1.5 shadow-card overflow-x-auto no-scrollbar">
-            {tabs}
+        <div className="relative flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="min-w-0 z-10">
+            <div className="flex items-center gap-3">
+              {icon && <div className="shrink-0">{icon}</div>}
+              <h1 className="text-[26px] sm:text-[30px] font-extrabold tracking-tight text-[#11183F] leading-tight">
+                {title}
+              </h1>
+            </div>
+            {subtitle && (
+              <p className="mt-1 text-[13.5px] font-medium text-[#4B5578] max-w-2xl leading-relaxed">
+                {subtitle}
+              </p>
+            )}
           </div>
-        )}
-        {children}
+
+          <div className="flex flex-wrap items-center gap-2.5 z-10">{actions}</div>
+
+          {headerArtwork && (
+            <div className="pointer-events-none hidden xl:block absolute right-0 -top-6 z-0">
+              {headerArtwork}
+            </div>
+          )}
+        </div>
       </div>
+
+      {children}
     </div>
   );
 }

@@ -1,150 +1,80 @@
-export interface Faq {
-  q: string;
-  a: string;
+export interface PlanSpec {
+  id: string;
+  name: string;
+  badge?: string;
+  monthlyInr: number;
+  annualInr: number;
+  usdHint: string;
+  summary: string;
+  highlighted?: boolean;
+  features: string[];
 }
 
-/** Billing-exclusive FAQs rendered strictly on `/pricing` (zero overlap with `/faq`). */
-export const billingFaqs: Faq[] = [
+export const PRICING_PLANS: PlanSpec[] = [
   {
-    q: "What is included on the Free tier before upgrading?",
-    a: "The Free plan (₹0 / $0 USD) never expires and requires no card—giving you 3 ATS resume scans, 5 Sphere AI mentor chats per month, 3 AI interviews per month, 1 live voice session, and core Skill Engine & Aptitude access.",
-  },
-  {
-    q: "How do Razorpay INR & international USD card payments work?",
-    a: "Paid plans (Starter ₹199/mo · ~$2.50 USD, Pro ₹499/mo · ~$6 USD, Pro Annual ₹3,999/yr · ~$48 USD) are billed securely in INR via Razorpay supporting UPI, net banking, and Indian or international credit/debit cards (converted by your issuing bank). Card details never touch CareerSphere AI servers.",
-  },
-  {
-    q: "When do upgraded plan quotas activate after checkout?",
-    a: "Quotas unlock immediately upon Razorpay payment verification—granting Starter or unlimited Pro access across ATS Scanner, AI Video Interviews, Vocabulary & Speed Drills, and AI Content Studio.",
-  },
-  {
-    q: "Can I cancel my paid plan or request an invoice or refund?",
-    a: "Yes. Cancel anytime with one click from Settings → Billing to return immediately to Free while retaining all resumes and CareerScore™ history. Invoices are downloadable in Billing, and duplicate or verified error charges are eligible under our Refund & Cancellation Policy.",
-  },
-];
-
-/** Alias kept for backwards compatibility. */
-export const faqs: Faq[] = billingFaqs;
-
-/** Plan ids that appear as columns in the comparison table. */
-export type ComparedPlanId = "free" | "starter" | "pro" | "pro_annual";
-
-export type CompareCell = string | boolean;
-
-export interface PlanCompareGroup {
-  label: string;
-  rows: Array<{
-    label: string;
-    cells: Record<ComparedPlanId, CompareCell>;
-  }>;
-}
-
-export const planCompareGroups: PlanCompareGroup[] = [
-  {
-    label: "Core AI Assessments & Diagnostics",
-    rows: [
-      {
-        label: "ATS Resume Scans",
-        cells: { free: "3/mo", starter: "10/mo", pro: "Unlimited", pro_annual: "Unlimited" },
-      },
-      {
-        label: "Role-Based JD ATS Scan",
-        cells: { free: true, starter: true, pro: true, pro_annual: true },
-      },
-      {
-        label: "Skill Engine Roadmaps & 50-Mark Exams",
-        cells: { free: true, starter: true, pro: true, pro_annual: true },
-      },
-      {
-        label: "Aptitude Tests (Quant, Logical, Verbal)",
-        cells: { free: true, starter: true, pro: true, pro_annual: true },
-      },
+    id: "free",
+    name: "Free",
+    monthlyInr: 0,
+    annualInr: 0,
+    usdHint: "$0 forever",
+    summary: "Baseline CareerScore™ diagnostic, Skill Engine roadmaps, and starter drills.",
+    features: [
+      "CareerScore™ 4-Pillar Hub",
+      "3 Dual-Mode ATS Resume Scans / mo",
+      "Core Skill Engine Roadmaps & 30-Mark Quizzes",
+      "Daily Challenge 30-Day Streak Cycle",
+      "Global Cohort Leaderboard & Achievements",
     ],
   },
   {
-    label: "Interactive Studio, Speaking & Coaching",
-    rows: [
-      {
-        label: "AI Mentor Chats (Sphere)",
-        cells: { free: "5/mo", starter: "20/day", pro: "Unlimited", pro_annual: "Unlimited" },
-      },
-      {
-        label: "AI Video & Resume Interviews",
-        cells: { free: "3/mo", starter: "10/mo", pro: "Unlimited", pro_annual: "Unlimited" },
-      },
-      {
-        label: "Voice, Vocab & Speed Drills",
-        cells: { free: "1 session", starter: "10/mo", pro: "Unlimited", pro_annual: "Unlimited" },
-      },
-      {
-        label: "AI Content Studio",
-        cells: { free: false, starter: false, pro: true, pro_annual: true },
-      },
+    id: "starter",
+    name: "Starter",
+    monthlyInr: 199,
+    annualInr: 1990,
+    usdHint: "~$2.50 / mo",
+    summary: "Expanded Aptitude, SQL, and Resume Workbench capacity for active placement prep.",
+    features: [
+      "Everything in Free",
+      "15 Role-Based ATS Scans / mo",
+      "Full Aptitude & SQL Placement Question Bank",
+      "Live A4 Resume Builder & AI Content Studio",
+      "5 Voice Practice Speaking Scenarios / mo",
     ],
   },
   {
-    label: "Telemetry, Analytics & Support",
-    rows: [
-      {
-        label: "CareerScore™ Analytics",
-        cells: { free: "Basic", starter: "Full", pro: "Full", pro_annual: "Full" },
-      },
-      {
-        label: "Priority Support",
-        cells: { free: false, starter: false, pro: true, pro_annual: true },
-      },
+    id: "pro",
+    name: "Pro",
+    badge: "Most Popular",
+    monthlyInr: 499,
+    annualInr: 3999,
+    usdHint: "~$6 / mo · Annual ₹3,999",
+    summary: "Unlimited AI Interview Studio, Voice Practice Lab, custom Skill Tracks, and Sphere AI Mentor.",
+    highlighted: true,
+    features: [
+      "Unlimited 15-Minute AI Mock & Video Interviews",
+      "Unlimited Role-Based ATS Scans & Instant Fixes",
+      "All 10-Level Vocabulary & Speed Drill Tracks",
+      "24/7 Profile-Grounded Sphere AI Career Mentor",
+      "50-Mark Mastery Benchmarks & Priority Support",
     ],
   },
 ];
 
-export const planCompare: Record<string, Record<ComparedPlanId, CompareCell>> = Object.fromEntries(
-  planCompareGroups.flatMap((group) => group.rows.map((row) => [row.label, row.cells]))
-);
-
-export interface RoiRow {
-  dimension: string;
-  traditional: string;
-  careersphere: string;
-}
-
-export const roiRows: RoiRow[] = [
+export const billingFaqs = [
   {
-    dimension: "Feedback Turnaround",
-    traditional: "Days waiting on external reviewers for static resume markups.",
-    careersphere: "Instant General & Role-Based ATS parser audits and score breakdowns.",
+    q: "How does Razorpay billing and plan activation work?",
+    a: "All paid CareerSphereAI plans use signature-verified Razorpay checkout in INR (cards, UPI, netbanking). Your workspace upgrades automatically immediately after payment confirmation.",
   },
   {
-    dimension: "Interview & Speaking Practice",
-    traditional: "Scheduled one-off sessions with limited replay transcripts.",
-    careersphere: "On-demand 15m timed video mocks plus 2–5m Speed Drill pacing feedback.",
+    q: "Can I cancel my Starter or Pro subscription anytime?",
+    a: "Yes. You can cancel in one click from Settings → Subscription & Billing with zero lock-in; your Pro access continues until the end of the current billing period.",
   },
   {
-    dimension: "Skill Roadmaps & Benchmarks",
-    traditional: "Generic topic checklists disconnected from test results.",
-    careersphere: "30-mark drills and 50-mark Final Exams feeding live CareerScore™ math.",
+    q: "Can I unlock Pro access without paying?",
+    a: "Yes! Through the Refer & Earn program, inviting peers unlocks automatic 7-Day Pro Trial (1 friend), 1-Month Pro (3 friends), 6-Month Pro (10 friends), and Lifetime Pro Access (25 friends).",
   },
   {
-    dimension: "Plan Commitment",
-    traditional: "Upfront retainers or multi-month bootcamp lock-ins.",
-    careersphere: "Free Forever tier included; cancel paid plans with one click anytime.",
+    q: "Do I need a credit card to start on the Free tier?",
+    a: "No credit card is required. Create your account and immediately access CareerScore™, Skill Engine roadmaps, Daily Challenges, and the Global Leaderboard.",
   },
 ];
-
-export const BILLING_SECURITY = [
-  {
-    title: "Signature-Verified Razorpay Checkout",
-    desc: "Every transaction verifies cryptographic HMAC payment signatures server-side via Razorpay without storing raw card numbers.",
-  },
-  {
-    title: "Instant Quota Activation",
-    desc: "Starter, Pro, and Pro Annual limits unlock immediately in your workspace upon payment verification.",
-  },
-  {
-    title: "Downloadable Billing Receipts",
-    desc: "Access itemized payment history and PDF receipts directly inside Settings → Billing whenever needed.",
-  },
-  {
-    title: "Transparent INR & USD Clarity",
-    desc: "Clear INR pricing (₹0, ₹199/mo, ₹499/mo, ₹3,999/yr) with international card bank conversion and instant Settings cancellation.",
-  },
-] as const;

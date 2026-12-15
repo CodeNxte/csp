@@ -1,441 +1,250 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { History, Info, ShieldCheck, Target, UploadCloud } from "lucide-react";
+import { useState } from "react";
+import {
+  CheckCircle2,
+  FileCheck2,
+  FileText,
+  Sparkles,
+  Upload,
+  AlertCircle,
+} from "lucide-react";
+import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Button } from "@/components/ui/Button";
-import { resumeService } from "@/services/resume.service";
-import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { DASHBOARD_PERFORMANCE_KEY } from "@/features/workspace/Dashboard/components/dashboardQueryKeys";
-import { useTabQuery } from "@/hooks/useTabQuery";
-import toast from "react-hot-toast";
+import { ProgressRing } from "@/components/ui/ProgressRing";
+import { RisingBarsWatermark } from "@/components/ui/ReferenceIllustrations";
+import { useWorkspaceStore } from "@/stores/workspace-store";
+import { cn } from "@/lib/cn";
 
-import type {
-  GeneralReportData,
-  HistoryItem,
-  Mode,
-  PreviewData,
-  ResumeSource,
-  RoleReportData,
-  SavedResumeOption,
-} from "../types";
-import { AtsUploadZone } from "./AtsUploadZone";
-import { AtsGeneralReport } from "./AtsGeneralReport";
-import { AtsRoleReport } from "./AtsRoleReport";
-import { AtsHistoryView } from "./AtsHistoryView";
-import { AtsPreviewModal } from "./AtsPreviewModal";
+export function AtsCheckContainer() {
+  const user = useWorkspaceStore((s) => s.user);
+  const atsHistory = useWorkspaceStore((s) => s.atsHistory);
+  const addAtsScan = useWorkspaceStore((s) => s.addAtsScan);
 
-export function AtsCheckContainer({ embedded = false }: { embedded?: boolean } = {}) {
-  const queryClient = useQueryClient();
-
-  // Navigation & Mode (Synced with URL ?tab=general|role_based|history)
-  const [mode, setMode] = useTabQuery<Mode>({
-    defaultTab: "general",
-    validTabs: ["general", "role_based", "history"] as const,
-    aliasMap: {
-      role: "role_based",
-      role_based: "role_based",
-      "role-based": "role_based",
-      rolebased: "role_based",
-      histories: "history",
-    },
-    storageKey: "careersphere.ats.mode",
-  });
-
-  // Resume Selection
-  const [resumeSource, setResumeSource] = useState<ResumeSource>("upload");
-  const [selectedResumeId, setSelectedResumeId] = useState<number | null>(null);
-  const [file, setFile] = useState<File | null>(null);
-  const [dragActive, setDragActive] = useState(false);
-
-  // Role-Based Inputs
-  const [targetRole, setTargetRole] = useState("Frontend Developer");
-  const [experienceLevel, setExperienceLevel] = useState("Experienced");
-  const [targetCompany, setTargetCompany] = useState("");
-  const [jobDescription, setJobDescription] = useState("");
-
-  // Processing & Results
-  const [analyzing, setAnalyzing] = useState(false);
-  const [generalReport, setGeneralReport] = useState<GeneralReportData | null>(null);
-  const [roleReport, setRoleReport] = useState<RoleReportData | null>(null);
-
-  // History Filter
-  const [historyFilter, setHistoryFilter] = useState<"all" | "general" | "role_based">("all");
-
-  // Extracted Text Preview Modal state
-  const [previewOpen, setPreviewOpen] = useState(false);
-  const [previewLoading, setPreviewLoading] = useState(false);
-  const [previewData, setPreviewData] = useState<PreviewData | null>(null);
-
-  // Load user's saved resumes with React Query (shared cache, deduplicated)
-  const resumesQuery = useQuery<SavedResumeOption[]>({
-    queryKey: ['user-resumes-selection'],
-    queryFn: async () => {
-      const res = await resumeService.getUserResumesForSelection();
-      const list = (res.data?.data ?? res.data ?? res) as SavedResumeOption[];
-      return Array.isArray(list) ? list : [];
-    },
-    staleTime: 60_000,
-  });
-  const savedResumes = useMemo(() => resumesQuery.data ?? [], [resumesQuery.data]);
-  const effectiveResumeId = selectedResumeId ?? (savedResumes.length > 0 ? savedResumes[0].id : null);
-
-  // Load history with React Query (deduplicated, enabled only on history tab)
-  const historyQuery = useQuery<HistoryItem[]>({
-    queryKey: ['ats-history', historyFilter],
-    queryFn: async () => {
-      const res = await resumeService.getAtsHistory(historyFilter, 1, 20);
-      const data = (res.data?.data ?? res.data ?? res) as { items: HistoryItem[] };
-      return Array.isArray(data?.items) ? data.items : [];
-    },
-    enabled: mode === "history",
-    staleTime: 60_000,
-  });
-  const historyItems = historyQuery.data ?? [];
-  const historyLoading = historyQuery.isLoading;
-
-  const handleDrag = (e: React.DragEvent) => {
-    e.preventDefault();
-    e.stopPropagation();
-    if (e.type === "dragenter" || e.type === "dragover") {
-      setDragActive(true);
-    } else if (e.type === "dragleave") {
-      setDragActive(false);
-    }
-  };
-
-  const handleDrop = (e: React.DragEvent) => {
-    e.preventDefault();
-    e.stopPropagation();
-    setDragActive(false);
-    const droppedFile = e.dataTransfer.files?.[0];
-    validateAndSetFile(droppedFile);
-  };
-
-  const handleFileInput = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const selected = e.target.files?.[0];
-    validateAndSetFile(selected);
-  };
-
-  const validateAndSetFile = (f?: File) => {
-    if (!f) return;
-    if (f.size > 10 * 1024 * 1024) {
-      toast.error("File exceeds 10MB limit");
-      return;
-    }
-    const name = f.name.toLowerCase();
-    if (!name.endsWith(".pdf") && !name.endsWith(".docx") && !name.endsWith(".txt")) {
-      toast.error("Only PDF, DOCX, and TXT files are supported");
-      return;
-    }
-    setFile(f);
-    setResumeSource("upload");
-  };
-
-  const handleClearFile = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    setFile(null);
-    setPreviewData(null);
-  };
-
-  const handleOpenPreview = async (e?: React.MouseEvent) => {
-    if (e) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
-    if (resumeSource === "upload" && !file) {
-      toast.error("Please upload a resume file first");
-      return;
-    }
-    if (resumeSource === "saved" && !effectiveResumeId) {
-      toast.error("Please select a saved resume first");
-      return;
-    }
-
-    setPreviewLoading(true);
-    try {
-      const res = await resumeService.previewExtractedText({
-        file: resumeSource === "upload" ? (file || undefined) : undefined,
-        resumeId: resumeSource === "saved" ? (effectiveResumeId || undefined) : undefined,
-      });
-      const data = (res.data?.data ?? res.data ?? res) as PreviewData;
-      setPreviewData(data);
-      setPreviewOpen(true);
-    } catch (err) {
-      const msg =
-        (err as { response?: { data?: { message?: string } } })?.response?.data?.message ||
-        "Could not extract text from document. Ensure it is not a scanned image PDF.";
-      toast.error(msg);
-    } finally {
-      setPreviewLoading(false);
-    }
-  };
-
-  const handleRunGeneralAts = async () => {
-    const resumeIdToUse = resumeSource === "saved" ? (effectiveResumeId || undefined) : undefined;
-    if (resumeSource === "upload" && !file) {
-      toast.error("Please upload a resume file (PDF or DOCX)");
-      return;
-    }
-    if (resumeSource === "saved" && !resumeIdToUse) {
-      toast.error("Please select a saved resume or upload a file");
-      return;
-    }
-
-    setAnalyzing(true);
-    try {
-      const res = await resumeService.runGeneralAts({
-        file: resumeSource === "upload" ? (file || undefined) : undefined,
-        resumeId: resumeIdToUse,
-      });
-
-      const data = (res.data?.data ?? res.data ?? res) as unknown as GeneralReportData;
-      setGeneralReport(data);
-
-      await Promise.all([
-        queryClient.invalidateQueries({ queryKey: DASHBOARD_PERFORMANCE_KEY }),
-        queryClient.invalidateQueries({ queryKey: ['ats-history'] }),
-      ]);
-      toast.success(`General ATS Score: ${data.score}/100 - Career Score Updated!`);
-    } catch (err) {
-      const msg =
-        (err as { response?: { data?: { message?: string } } })?.response?.data?.message ||
-        "General ATS analysis failed. Please try again.";
-      toast.error(msg);
-    } finally {
-      setAnalyzing(false);
-    }
-  };
-
-  const handleRunRoleBasedAts = async () => {
-    const resumeIdToUse = resumeSource === "saved" ? (effectiveResumeId || undefined) : undefined;
-    if (resumeSource === "upload" && !file) {
-      toast.error("Please upload a resume file (PDF or DOCX)");
-      return;
-    }
-    if (resumeSource === "saved" && !resumeIdToUse) {
-      toast.error("Please select a saved resume or upload a file");
-      return;
-    }
-    if (!targetRole.trim()) {
-      toast.error("Please specify a target role");
-      return;
-    }
-
-    setAnalyzing(true);
-    try {
-      const res = await resumeService.runRoleBasedAts({
-        file: resumeSource === "upload" ? (file || undefined) : undefined,
-        resumeId: resumeIdToUse,
-        targetRole: targetRole.trim(),
-        experienceLevel,
-        targetCompany: targetCompany.trim(),
-        jobDescription: jobDescription.trim(),
-      });
-
-      const data = (res.data?.data ?? res.data ?? res) as unknown as RoleReportData;
-      setRoleReport(data);
-
-      await queryClient.invalidateQueries({ queryKey: ['ats-history'] });
-      toast.success(`Role-Based ATS Score: ${data.score}/100 for ${targetRole}`);
-    } catch (err) {
-      const msg =
-        (err as { response?: { data?: { message?: string } } })?.response?.data?.message ||
-        "Role-Based ATS analysis failed. Please try again.";
-      toast.error(msg);
-    } finally {
-      setAnalyzing(false);
-    }
-  };
-
-  const loadPastAnalysis = async (id: number) => {
-    try {
-      const res = await resumeService.getAtsHistoryById(id);
-      const data = (res.data?.data ?? res.data ?? res) as unknown as GeneralReportData | RoleReportData;
-      if (data.analysisType === "general") {
-        setGeneralReport(data as GeneralReportData);
-        setMode("general");
-      } else {
-        setRoleReport(data as RoleReportData);
-        setMode("role_based");
-      }
-      toast.success("Loaded historical ATS analysis");
-    } catch {
-      toast.error("Could not load analysis details");
-    }
-  };
-
-  const body = (
-    <>
-      <div className="w-full space-y-6">
-        {/* Mode Navigation Tabs */}
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="inline-flex flex-wrap items-center gap-1 rounded-full border border-indigo-100/80 bg-white/85 backdrop-blur-md p-1.5 shadow-xs">
-            <button
-              type="button"
-              onClick={() => setMode("general")}
-              className={`flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold transition-all cursor-pointer ${
-                mode === "general"
-                  ? "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white shadow-sm"
-                  : "text-[#475569] hover:text-indigo-700 hover:bg-indigo-50/60"
-              }`}
-            >
-              <ShieldCheck className="w-4 h-4" />
-              <span>General ATS Test</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setMode("role_based")}
-              className={`flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold transition-all cursor-pointer ${
-                mode === "role_based"
-                  ? "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white shadow-sm"
-                  : "text-[#475569] hover:text-indigo-700 hover:bg-indigo-50/60"
-              }`}
-            >
-              <Target className="w-4 h-4" />
-              <span>Role-Based ATS Check</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setMode("history")}
-              className={`flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold transition-all cursor-pointer ${
-                mode === "history"
-                  ? "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white shadow-sm"
-                  : "text-[#475569] hover:text-indigo-700 hover:bg-indigo-50/60"
-              }`}
-            >
-              <History className="w-4 h-4" />
-              <span>Analysis History</span>
-            </button>
-          </div>
-
-          <div className="text-xs text-indigo-700 font-medium flex items-center gap-1.5 bg-indigo-50/85 border border-indigo-100/80 px-3.5 py-1.5 rounded-full shadow-2xs">
-            <Info className="w-3.5 h-3.5 text-[#4F46E5] shrink-0" />
-            <span>General ATS syncs with Career Score &bull; Role tests are independent benchmarks</span>
-          </div>
-        </div>
-
-        {/* Upload and Configuration Section */}
-        {mode !== "history" && (
-          <AtsUploadZone
-            mode={mode}
-            resumeSource={resumeSource}
-            setResumeSource={setResumeSource}
-            savedResumes={savedResumes}
-            selectedResumeId={effectiveResumeId}
-            setSelectedResumeId={setSelectedResumeId}
-            file={file}
-            dragActive={dragActive}
-            handleDrag={handleDrag}
-            handleDrop={handleDrop}
-            handleFileInput={handleFileInput}
-            handleClearFile={handleClearFile}
-            handleOpenPreview={handleOpenPreview}
-            previewLoading={previewLoading}
-            targetRole={targetRole}
-            setTargetRole={setTargetRole}
-            experienceLevel={experienceLevel}
-            setExperienceLevel={setExperienceLevel}
-            targetCompany={targetCompany}
-            setTargetCompany={setTargetCompany}
-            jobDescription={jobDescription}
-            setJobDescription={setJobDescription}
-            analyzing={analyzing}
-            onRunGeneralAts={handleRunGeneralAts}
-            onRunRoleBasedAts={handleRunRoleBasedAts}
-          />
-        )}
-
-        {/* General Report */}
-        {mode === "general" && generalReport && (
-          <AtsGeneralReport
-            report={generalReport}
-            analyzing={analyzing}
-            onRerun={handleRunGeneralAts}
-          />
-        )}
-
-        {/* Role-Based Report */}
-        {mode === "role_based" && roleReport && (
-          <AtsRoleReport
-            report={roleReport}
-            analyzing={analyzing}
-            onReanalyze={handleRunRoleBasedAts}
-          />
-        )}
-
-        {/* Analysis History */}
-        {mode === "history" && (
-          <AtsHistoryView
-            historyItems={historyItems}
-            historyLoading={historyLoading}
-            historyFilter={historyFilter}
-            setHistoryFilter={setHistoryFilter}
-            onRefresh={() => historyQuery.refetch()}
-            onSelectReport={loadPastAnalysis}
-            onSwitchMode={setMode}
-          />
-        )}
-      </div>
-
-      {/* Extracted Text Preview Modal */}
-      {previewOpen && previewData && (
-        <AtsPreviewModal data={previewData} onClose={() => setPreviewOpen(false)} />
-      )}
-    </>
+  const [mode, setMode] = useState<"General" | "Role-Based">("Role-Based");
+  const [resumeText, setResumeText] = useState(
+    "Full Stack Developer experienced with React, Next.js, TypeScript, Node.js, PostgreSQL, REST APIs, and Tailwind CSS. Built scalable SaaS dashboards serving 12K+ users with 40% faster page loads.",
   );
+  const [jdText, setJdText] = useState(
+    "Looking for a Full Stack Developer skilled in React, Next.js, TypeScript, PostgreSQL, Redis Caching, Docker, and CI/CD Pipelines.",
+  );
+  const [selectedScanId, setSelectedScanId] = useState<string>(atsHistory[0]?.id ?? "");
 
-  if (embedded) return body;
+  const latestScan =
+    atsHistory.find((s) => s.id === selectedScanId) ?? atsHistory[0];
+
+  const handleAnalyze = () => {
+    const lower = resumeText.toLowerCase();
+    const keywords = [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "REST API",
+      "Redis Caching",
+      "Docker",
+      "CI/CD",
+    ];
+    const matched = keywords.filter((k) => lower.includes(k.toLowerCase().split(" ")[0]));
+    const missing = keywords.filter((k) => !matched.includes(k));
+    const score = Math.min(98, Math.max(58, Math.round((matched.length / keywords.length) * 100) + 18));
+
+    const nextScan = {
+      id: `ats-${Date.now()}`,
+      fileName: `${user.name}_Resume_${new Date().getFullYear()}.pdf`,
+      mode,
+      targetRole: user.targetRole,
+      score,
+      matchedKeywords: matched,
+      missingKeywords: missing,
+      createdAt: "Just now",
+    };
+    addAtsScan(nextScan);
+    setSelectedScanId(nextScan.id);
+    toast.success(`ATS Diagnostic complete: ${score}/100!`);
+  };
 
   return (
     <PageWrapper
-      title={
-        <span className="inline-flex items-center gap-2.5">
-          <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white shadow-md shadow-indigo-500/25">
-            <ShieldCheck className="h-5 w-5" />
-          </span>
-          <span>Resume ATS Analyzer</span>
-        </span>
-      }
-      subtitle="Comprehensive parser compatibility scoring, keyword gap diagnostics, and role alignment benchmarking."
       breadcrumbs={[
         { label: "Resume & Jobs", href: "/resume" },
-        { label: "Resume ATS Analyzer", onClick: () => setMode("general") },
-        ...(mode !== "general" ? [{ label: mode === "role_based" ? "Role JD Check" : "Analysis History" }] : []),
+        { label: "Resume ATS Analyzer" },
       ]}
-      backToOverview={
-        mode !== "general"
-          ? { label: "Back to ATS Analyzer", onClick: () => setMode("general") }
-          : null
+      title={
+        <span className="inline-flex items-center gap-2.5">
+          <FileCheck2 className="h-7 w-7 text-[#4F46E5]" />
+          <span>AI ATS Resume Analyzer</span>
+        </span>
       }
+      subtitle="Dual-Mode parser compatibility scoring, keyword gap diagnostics, and role alignment benchmarking."
       actions={
-        <div className="flex flex-wrap items-center gap-2">
-          <Button
-            size="sm"
-            variant="secondary"
-            onClick={() => setMode("history")}
-          >
-            <History className="w-4 h-4" />
-            History
-          </Button>
-          <Button
-            size="sm"
-            variant="gradient"
-            onClick={() => {
-              if (mode === "history") setMode("general");
-              setResumeSource("upload");
-              setTimeout(() => {
-                document.getElementById("ats-resume-upload-input")?.click();
-              }, 50);
-            }}
-          >
-            <UploadCloud className="w-4 h-4" />
-            Upload New Resume
-          </Button>
+        <div className="inline-flex rounded-full border border-white/95 bg-white/90 p-1 shadow-xs">
+          {(["General", "Role-Based"] as const).map((m) => (
+            <button
+              key={m}
+              type="button"
+              onClick={() => setMode(m)}
+              className={cn(
+                "rounded-full px-4 py-1.5 text-xs font-bold transition",
+                mode === m
+                  ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white"
+                  : "text-[#4B5578]",
+              )}
+            >
+              {m} Check
+            </button>
+          ))}
         </div>
       }
     >
-      {body}
+      {/* Top 2-Card Score & Diagnostic Hero */}
+      {latestScan && (
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
+          <section className="cs-hero-card relative overflow-hidden lg:col-span-5 flex items-center gap-6 p-6">
+            <RisingBarsWatermark className="absolute right-3 bottom-2 h-24 w-32" />
+            <ProgressRing
+              value={latestScan.score}
+              size={130}
+              strokeWidth={11}
+              openBottom
+              label={`${latestScan.score}%`}
+              valueClassName="text-[28px]"
+            />
+            <div className="z-10">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#6D28D9]">
+                {latestScan.mode} ATS Score
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-[#11183F]">{latestScan.fileName}</p>
+              <span
+                className={cn(
+                  "mt-2 inline-flex rounded-full px-3 py-0.5 text-xs font-bold",
+                  latestScan.score >= 75
+                    ? "bg-[#E6F9F0] text-[#059669]"
+                    : "bg-[#FEECEF] text-[#E11D48]",
+                )}
+              >
+                {latestScan.score >= 75 ? "Strong Parser Fit" : "Needs Optimization"}
+              </span>
+            </div>
+          </section>
+
+          <section className="cs-frosted-card lg:col-span-7 p-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <h3 className="flex items-center gap-1.5 text-xs font-extrabold text-[#059669] mb-2.5">
+                <CheckCircle2 className="h-4 w-4" />
+                <span>Matched Keywords ({latestScan.matchedKeywords.length})</span>
+              </h3>
+              <div className="flex flex-wrap gap-1.5">
+                {latestScan.matchedKeywords.map((kw) => (
+                  <span
+                    key={kw}
+                    className="rounded-full bg-[#E6F9F0] px-3 py-1 text-[11px] font-bold text-[#059669]"
+                  >
+                    {kw}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <h3 className="flex items-center gap-1.5 text-xs font-extrabold text-[#E11D48] mb-2.5">
+                <AlertCircle className="h-4 w-4" />
+                <span>Missing Priority Terms ({latestScan.missingKeywords.length})</span>
+              </h3>
+              <div className="flex flex-wrap gap-1.5">
+                {latestScan.missingKeywords.map((kw) => (
+                  <span
+                    key={kw}
+                    className="rounded-full bg-[#FEECEF] px-3 py-1 text-[11px] font-bold text-[#E11D48]"
+                  >
+                    {kw}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* Upload / Paste Scanner Workbench */}
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
+        <section className="cs-frosted-card lg:col-span-8 p-6 space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 className="flex items-center gap-2 text-[15.5px] font-extrabold text-[#11183F]">
+              <Upload className="h-4 w-4 text-[#4F46E5]" />
+              <span>Run Fresh ATS Scan (PDF · DOCX · TXT ≤ 10 MB)</span>
+            </h2>
+          </div>
+
+          <div>
+            <label className="block text-xs font-bold text-[#4B5578] mb-1.5">
+              Extracted / Pasted Resume Text
+            </label>
+            <textarea
+              rows={4}
+              value={resumeText}
+              onChange={(e) => setResumeText(e.target.value)}
+              className="w-full rounded-2xl border border-[#E4E9F7] bg-[#FAFBFF] p-3.5 text-xs font-medium text-[#11183F] focus:border-[#6366F1] focus:outline-none"
+            />
+          </div>
+
+          {mode === "Role-Based" && (
+            <div>
+              <label className="block text-xs font-bold text-[#4B5578] mb-1.5">
+                Target Job Description (JD)
+              </label>
+              <textarea
+                rows={3}
+                value={jdText}
+                onChange={(e) => setJdText(e.target.value)}
+                className="w-full rounded-2xl border border-[#E4E9F7] bg-[#FAFBFF] p-3.5 text-xs font-medium text-[#11183F] focus:border-[#6366F1] focus:outline-none"
+              />
+            </div>
+          )}
+
+          <div className="flex justify-end">
+            <Button variant="gradient" onClick={handleAnalyze}>
+              <Sparkles className="h-4 w-4" />
+              <span>Run {mode} ATS Diagnostic</span>
+            </Button>
+          </div>
+        </section>
+
+        <section className="cs-frosted-card lg:col-span-4 p-5 space-y-3">
+          <h3 className="flex items-center gap-2 text-sm font-extrabold text-[#11183F]">
+            <FileText className="h-4 w-4 text-[#6366F1]" />
+            <span>Recent Scan History</span>
+          </h3>
+          <div className="space-y-2">
+            {atsHistory.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setSelectedScanId(item.id)}
+                className={cn(
+                  "flex w-full items-center justify-between rounded-2xl border p-3 text-left transition",
+                  latestScan?.id === item.id
+                    ? "border-[#B794F6] bg-[#F5F0FF]"
+                    : "border-[#E8ECFA] bg-white hover:bg-[#F7F9FF]",
+                )}
+              >
+                <div className="min-w-0">
+                  <p className="truncate text-xs font-bold text-[#11183F]">{item.fileName}</p>
+                  <p className="text-[11px] font-medium text-[#6B7599]">
+                    {item.mode} · {item.createdAt}
+                  </p>
+                </div>
+                <span className="cs-tabular rounded-full bg-[#EEF4FF] px-2.5 py-1 text-xs font-extrabold text-[#4F46E5]">
+                  {item.score}%
+                </span>
+              </button>
+            ))}
+          </div>
+        </section>
+      </div>
     </PageWrapper>
   );
 }

@@ -1,73 +1,59 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import {
-  Home,
-  FileText,
-  Brain,
-  Mic,
-  Sparkles,
-  PenTool,
-  Video,
-  Trophy,
-  Settings,
-  LogOut,
-  X,
-  Target,
-  Users,
-  CalendarDays,
+  Award,
   BarChart3,
-  Compass,
-  Shield,
-  ShieldCheck,
+  Bot,
+  Briefcase,
   ChevronDown,
   ChevronRight,
-  FolderKanban,
-  Briefcase,
-  TrendingUp,
+  Compass,
+  FileCheck2,
+  FileText,
+  Gauge,
+  Gift,
+  GraduationCap,
+  History,
+  Home,
+  LayoutGrid,
+  Mic,
+  Settings,
+  Sparkles,
+  Target,
+  Trophy,
+  Video,
+  X,
 } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { useAuthStore } from "@/stores/auth-store";
-import { useUIStore } from "@/stores/ui-store";
-import { Tooltip } from "@/components/ui/Tooltip";
+import { useWorkspaceStore } from "@/stores/workspace-store";
 
-export interface NavEntry {
-  id: string;
+interface NavItem {
   label: string;
-  path: string;
-  icon: LucideIcon;
-  badge?: string;
-  isAi?: boolean;
+  href: string;
+  icon: React.ComponentType<{ className?: string }>;
+  matchPaths?: string[];
 }
 
-export interface NavGroup {
+interface NavGroup {
   id: string;
   label: string;
-  icon: LucideIcon;
-  items: NavEntry[];
+  icon: React.ComponentType<{ className?: string }>;
+  items: NavItem[];
 }
 
-export const OVERVIEW_ENTRY: NavEntry = {
-  id: "overview",
-  label: "Overview",
-  path: "/dashboard",
-  icon: Home,
-};
-
-export const NAV_GROUPS: NavGroup[] = [
+const NAV_GROUPS: NavGroup[] = [
   {
     id: "career",
     label: "Career Development",
-    icon: TrendingUp,
+    icon: BarChart3,
     items: [
-      { id: "career-score", label: "Career Score", path: "/career-score", icon: Shield },
-      { id: "skills", label: "Skill Engine", path: "/skills", icon: Brain },
-      { id: "aptitude", label: "Aptitude Practice", path: "/aptitude", icon: Target },
-      { id: "explorers", label: "Role Explorer", path: "/explorers", icon: Compass },
+      { label: "Career Score", href: "/career-score", icon: Gauge },
+      { label: "Skill Engine", href: "/skills", icon: Target, matchPaths: ["/skills", "/roadmaps"] },
+      { label: "Aptitude Practice", href: "/aptitude", icon: GraduationCap, matchPaths: ["/aptitude", "/tests"] },
     ],
   },
   {
@@ -75,27 +61,29 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "Resume & Jobs",
     icon: Briefcase,
     items: [
-      { id: "ats-check", label: "Resume ATS Analyzer", path: "/ats-check", icon: ShieldCheck },
-      { id: "resume", label: "Resume Workbench", path: "/resume", icon: FileText },
-      { id: "content", label: "AI Content Studio", path: "/content", icon: PenTool, isAi: true },
+      { label: "Resume ATS Analyzer", href: "/ats-check", icon: FileCheck2, matchPaths: ["/ats-check", "/ats-scanner"] },
+      { label: "Resume Builder", href: "/resume", icon: FileText },
+      { label: "Job Matching", href: "/explorers", icon: Compass },
+      { label: "AI Content Studio", href: "/content", icon: Sparkles },
     ],
   },
   {
     id: "interview",
     label: "Interview Preparation",
-    icon: FolderKanban,
+    icon: Video,
     items: [
-      { id: "studio", label: "Interview Studio", path: "/studio", icon: Video },
-      { id: "voice", label: "Voice Practice", path: "/voice", icon: Mic },
+      { label: "Interview Studio", href: "/studio", icon: Video },
+      { label: "Mock Interviews", href: "/interviews", icon: LayoutGrid },
+      { label: "Voice Practice", href: "/voice", icon: Mic, matchPaths: ["/voice", "/voice-practice"] },
     ],
   },
   {
-    id: "ai-learning",
+    id: "ai",
     label: "AI Learning",
-    icon: Sparkles,
+    icon: Bot,
     items: [
-      { id: "mentor", label: "AI Mentor", path: "/mentor", icon: Sparkles, badge: "AI", isAi: true },
-      { id: "daily-challenge", label: "Daily Challenge", path: "/daily-challenge", icon: CalendarDays },
+      { label: "AI Mentor", href: "/mentor", icon: Bot },
+      { label: "Career Insights", href: "/daily-challenge", icon: Sparkles },
     ],
   },
   {
@@ -103,348 +91,217 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "Progress",
     icon: Trophy,
     items: [
-      { id: "achievements", label: "XP & Achievements", path: "/achievements", icon: Trophy },
-      { id: "leaderboard", label: "Leaderboard", path: "/leaderboard", icon: BarChart3 },
-      { id: "refer", label: "Refer & Earn", path: "/refer", icon: Users },
+      { label: "XP & Achievements", href: "/achievements", icon: Award },
+      { label: "Leaderboard", href: "/leaderboard", icon: Trophy },
+      { label: "Refer & Earn", href: "/refer", icon: Gift },
+      { label: "Learning History", href: "/notifications", icon: History },
     ],
   },
 ];
 
-function isPathMatch(pathname: string, itemPath: string): boolean {
-  if (itemPath === "/dashboard") return pathname === "/dashboard";
-  return pathname === itemPath || pathname.startsWith(`${itemPath}/`);
-}
+export function Sidebar({ collapsed = false }: { collapsed?: boolean }) {
+  const pathname = usePathname() || "/dashboard";
+  const mobileOpen = useWorkspaceStore((s) => s.sidebarOpenMobile);
+  const setMobileOpen = useWorkspaceStore((s) => s.setSidebarOpenMobile);
 
-function SubNavItem({ item, collapsed }: { item: NavEntry; collapsed: boolean }) {
-  const pathname = usePathname();
-  const isActive = isPathMatch(pathname, item.path);
-  const setMobileSidebarOpen = useUIStore((s) => s.setMobileSidebarOpen);
-  const Icon = item.icon;
+  const [openGroups, setOpenGroups] = useState<Record<string, boolean>>({
+    career: true,
+    resume: true,
+    interview: true,
+    ai: true,
+    progress: true,
+  });
 
-  const content = (
-    <Link
-      href={item.path}
-      onClick={() => setMobileSidebarOpen(false)}
-      prefetch
-      aria-current={isActive ? "page" : undefined}
+  const toggleGroup = (id: string) => {
+    setOpenGroups((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
+  const isItemActive = (item: NavItem) => {
+    if (pathname === item.href) return true;
+    if (item.matchPaths?.some((p) => pathname.startsWith(p))) return true;
+    return false;
+  };
+
+  const overviewActive = pathname === "/dashboard";
+  const settingsActive = pathname.startsWith("/settings") || pathname.startsWith("/billing");
+
+  const sidebarContent = (
+    <aside
+      aria-label="Workspace Navigation"
       className={cn(
-        "group relative flex items-center gap-2.5 rounded-xl px-3 py-2 text-[13px] transition-all duration-150 cursor-pointer",
-        isActive
-          ? "bg-gradient-to-r from-indigo-100/90 to-purple-100/80 text-indigo-700 font-semibold shadow-2xs"
-          : "text-[#475569] font-medium hover:bg-indigo-50/60 hover:text-indigo-700",
-        collapsed && "justify-center px-0 py-2.5"
+        "flex h-full flex-col bg-white/95 backdrop-blur-xl border-r border-[#E6EAF8] shadow-[4px_0_28px_rgba(99,102,241,0.06)] transition-all duration-200",
+        collapsed ? "w-[76px]" : "w-[232px]",
       )}
     >
-      <Icon
-        className={cn(
-          "h-4 w-4 shrink-0 transition-transform duration-150 group-hover:scale-105",
-          isActive ? "text-indigo-600" : item.isAi ? "text-[#6D28D9]" : "text-indigo-500/80 group-hover:text-indigo-600"
-        )}
-        aria-hidden
-      />
-      {!collapsed && <span className="truncate flex-1">{item.label}</span>}
-      {!collapsed && item.badge && (
-        <span
+      {/* Brand Lockup matching exact reference screenshots */}
+      <div className="relative flex flex-col items-center px-3 pt-3.5 pb-2.5">
+        <button
+          type="button"
+          onClick={() => setMobileOpen(false)}
+          aria-label="Close navigation menu"
+          className="absolute right-3 top-3 inline-flex h-8 w-8 items-center justify-center rounded-full text-[#5B6488] hover:bg-[#EEF2FF] lg:hidden"
+        >
+          <X className="h-4 w-4" />
+        </button>
+
+        <Link
+          href="/dashboard"
+          onClick={() => setMobileOpen(false)}
+          className="flex flex-col items-center gap-1 group focus-visible:outline-none"
+        >
+          <div className={cn("relative transition-transform group-hover:scale-105", collapsed ? "h-9 w-9" : "h-[52px] w-[52px]")}>
+            <Image
+              src="/Logo.png"
+              alt="CareerSphereAI"
+              fill
+              sizes="52px"
+              className="object-contain"
+              priority
+            />
+          </div>
+          {!collapsed && (
+            <span className="text-[15.5px] font-extrabold tracking-tight leading-none">
+              <span className="text-[#11183F]">CareerSphere</span>
+              <span className="bg-gradient-to-r from-[#6366F1] to-[#D946EF] bg-clip-text text-transparent">
+                AI
+              </span>
+            </span>
+          )}
+        </Link>
+      </div>
+
+      {/* Primary Overview Pill */}
+      <div className="px-3 pb-1.5">
+        <Link
+          href="/dashboard"
+          onClick={() => setMobileOpen(false)}
           className={cn(
-            "rounded-full px-2 py-0.5 text-[9px] font-bold uppercase",
-            isActive
-              ? "bg-white/80 text-indigo-700 border border-indigo-200/80"
-              : "bg-indigo-50 text-indigo-600 border border-indigo-100"
+            "relative flex items-center justify-between rounded-xl px-3 py-2 text-[13px] font-bold transition-all",
+            overviewActive
+              ? "bg-gradient-to-r from-[#EDF3FF] via-[#F3EBFF] to-[#FCEEFF] text-[#4F46E5] shadow-[0_4px_14px_rgba(99,102,241,0.10)]"
+              : "bg-gradient-to-r from-[#F4F7FF] to-[#F9F3FF] text-[#4F46E5] hover:from-[#EDF3FF] hover:to-[#F3E8FF]",
           )}
         >
-          {item.badge}
-        </span>
-      )}
-    </Link>
+          {overviewActive && (
+            <span
+              aria-hidden="true"
+              className="absolute -left-3 top-1.5 bottom-1.5 w-[5px] rounded-r-full bg-gradient-to-b from-[#3B82F6] to-[#A855F7]"
+            />
+          )}
+          <span className="flex items-center gap-2.5 truncate">
+            <Home className="h-[16px] w-[16px] shrink-0 text-[#3B82F6]" />
+            {!collapsed && <span>Overview</span>}
+          </span>
+          {!collapsed && <ChevronRight className="h-3.5 w-3.5 shrink-0 text-[#6366F1]" />}
+        </Link>
+      </div>
+
+      {/* Scrollable Navigation Groups */}
+      <nav className="flex-1 overflow-y-auto px-3 py-0.5 space-y-1.5 cs-scrollbar-hide">
+        {NAV_GROUPS.map((group) => {
+          const GroupIcon = group.icon;
+          const isOpen = openGroups[group.id] ?? true;
+
+          return (
+            <div key={group.id} className="space-y-0.5">
+              {!collapsed ? (
+                <button
+                  type="button"
+                  onClick={() => toggleGroup(group.id)}
+                  aria-expanded={isOpen}
+                  className="flex w-full items-center justify-between rounded-xl px-2.5 py-1.5 text-[12px] font-bold text-[#11183F] transition hover:bg-[#F5F7FF]"
+                >
+                  <span className="flex items-center gap-2 truncate">
+                    <GroupIcon className="h-3.5 w-3.5 shrink-0 text-[#3B82F6]" />
+                    <span className="truncate">{group.label}</span>
+                  </span>
+                  <ChevronDown
+                    className={cn(
+                      "h-3.5 w-3.5 shrink-0 text-[#6B7599] transition-transform duration-150",
+                      !isOpen && "-rotate-90",
+                    )}
+                  />
+                </button>
+              ) : (
+                <div className="my-1 border-t border-[#EDF0FA]" />
+              )}
+
+              {(isOpen || collapsed) && (
+                <ul className={cn("space-y-0.5", !collapsed && "pl-2")}>
+                  {group.items.map((item) => {
+                    const ItemIcon = item.icon;
+                    const active = isItemActive(item);
+                    return (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          onClick={() => setMobileOpen(false)}
+                          title={collapsed ? item.label : undefined}
+                          className={cn(
+                            "flex items-center gap-2 rounded-xl px-2.5 py-[5px] text-[12px] transition-all whitespace-nowrap",
+                            active
+                              ? "bg-gradient-to-r from-[#EDF3FF] via-[#F3EBFF] to-[#FCEEFF] font-bold text-[#4F46E5] border border-[#E4D9FF]/80 shadow-[0_2px_10px_rgba(99,102,241,0.08)]"
+                              : "font-medium text-[#374166] hover:bg-[#F5F7FF] hover:text-[#11183F]",
+                          )}
+                        >
+                          <ItemIcon
+                            className={cn(
+                              "h-3.5 w-3.5 shrink-0",
+                              active ? "text-[#4F46E5]" : "text-[#4F6AF5]/80",
+                            )}
+                          />
+                          {!collapsed && <span className="truncate">{item.label}</span>}
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </div>
+          );
+        })}
+      </nav>
+
+      {/* Bottom Settings Link */}
+      <div className="border-t border-[#EDF0FA] px-3 py-2">
+        <Link
+          href="/settings"
+          onClick={() => setMobileOpen(false)}
+          className={cn(
+            "flex items-center justify-between rounded-xl px-3 py-2 text-[12.5px] font-bold transition-all",
+            settingsActive
+              ? "bg-gradient-to-r from-[#EDF3FF] via-[#F3EBFF] to-[#FCEEFF] text-[#4F46E5]"
+              : "text-[#11183F] hover:bg-[#F5F7FF]",
+          )}
+        >
+          <span className="flex items-center gap-2.5 truncate">
+            <Settings className="h-4 w-4 shrink-0 text-[#3B82F6]" />
+            {!collapsed && <span>Settings</span>}
+          </span>
+          {!collapsed && <ChevronRight className="h-3.5 w-3.5 text-[#6B7599]" />}
+        </Link>
+      </div>
+    </aside>
   );
-
-  if (collapsed) return <Tooltip content={item.label} side="right">{content}</Tooltip>;
-  return content;
-}
-
-export function Sidebar() {
-  const pathname = usePathname();
-  const router = useRouter();
-  const sidebarCollapsed = useUIStore((s) => s.sidebarCollapsed);
-  const mobileSidebarOpen = useUIStore((s) => s.mobileSidebarOpen);
-  const setMobileSidebarOpen = useUIStore((s) => s.setMobileSidebarOpen);
-  const user = useAuthStore((s) => s.user);
-  const logout = useAuthStore((s) => s.logout);
-
-  const isOverviewActive = pathname === "/dashboard";
-  const isSettingsActive = isPathMatch(pathname, "/settings");
-
-  const activeGroupId = useMemo(
-    () => NAV_GROUPS.find((g) => g.items.some((item) => isPathMatch(pathname, item.path)))?.id ?? "career",
-    [pathname]
-  );
-
-  // One-by-one collapsible section state; derived cleanly without setState-in-effect
-  const [groupOverride, setGroupOverride] = useState<{ groupId: string; forActive: string } | null>(null);
-  const openGroupId =
-    groupOverride && groupOverride.forActive === activeGroupId ? groupOverride.groupId : activeGroupId;
-
-  useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth >= 1024 && mobileSidebarOpen) {
-        setMobileSidebarOpen(false);
-      }
-    };
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, [mobileSidebarOpen, setMobileSidebarOpen]);
-
-  const collapsed = sidebarCollapsed && !mobileSidebarOpen;
 
   return (
     <>
-      {mobileSidebarOpen && (
-        <div
-          className="fixed inset-0 z-40 bg-[#11183F]/35 backdrop-blur-xs transition-opacity lg:hidden"
-          onClick={() => setMobileSidebarOpen(false)}
-          aria-hidden
-        />
-      )}
+      {/* Desktop Persistent Sidebar */}
+      <div className="hidden lg:block lg:shrink-0 lg:sticky lg:top-0 lg:h-dvh z-30">
+        {sidebarContent}
+      </div>
 
-      <aside
-        className={cn(
-          "fixed left-0 top-0 z-50 flex h-dvh max-h-dvh flex-col overflow-hidden border-r border-indigo-100/80 bg-white/90 backdrop-blur-md transition-all duration-200 shadow-[0_8px_30px_rgba(99,102,241,0.08)] lg:shadow-none",
-          collapsed ? "lg:w-[72px]" : "lg:w-[236px]",
-          mobileSidebarOpen ? "w-[268px] max-w-[85vw] translate-x-0" : "-translate-x-full lg:translate-x-0"
-        )}
-      >
-        {/* Top Centered Brand Header matching reference */}
+      {/* Mobile Slide-Over Drawer */}
+      {mobileOpen && (
         <div
-          className={cn(
-            "relative flex shrink-0 flex-col items-center justify-center border-b border-indigo-100/70 px-3",
-            collapsed ? "h-14" : "py-3.5"
-          )}
+          className="fixed inset-0 z-50 flex lg:hidden bg-[#11183F]/30 backdrop-blur-xs"
+          onClick={() => setMobileOpen(false)}
         >
-          <Link
-            href="/dashboard"
-            onClick={() => setMobileSidebarOpen(false)}
-            className="flex flex-col items-center gap-1.5 group focus-visible:outline-none"
-          >
-            <Image
-              src="/Logo.png"
-              alt="CareerSphereAI Logo"
-              width={collapsed ? 34 : 46}
-              height={collapsed ? 34 : 46}
-              priority
-              className={cn(
-                "object-contain transition-transform duration-200 group-hover:scale-105",
-                collapsed ? "h-8 w-8 rounded-[8px]" : "h-11 w-11 rounded-[12px]"
-              )}
-            />
-            {!collapsed && (
-              <span className="text-[15px] font-extrabold tracking-tight text-[#11183F] leading-none">
-                Career<span className="text-[#2563EB]">Sphere</span>
-                <span className="bg-[linear-gradient(105deg,#8B5CF6_0%,#D946EF_100%)] bg-clip-text text-transparent">
-                  AI
-                </span>
-              </span>
-            )}
-          </Link>
-
-          <button
-            type="button"
-            onClick={() => setMobileSidebarOpen(false)}
-            className="absolute right-2.5 top-2.5 rounded-[10px] p-1.5 text-[#64748B] hover:bg-[#EFF6FF] hover:text-[#11183F] lg:hidden cursor-pointer"
-            aria-label="Close sidebar"
-          >
-            <X className="h-4 w-4" aria-hidden />
-          </button>
-        </div>
-
-        {/* Navigation: Top Overview Highlight Pill + One-by-one Collapsible Groups */}
-        <nav className="scrollbar-thin flex-1 min-h-0 overflow-y-auto px-2.5 py-3 space-y-2 overscroll-contain">
-          {/* Primary Overview Item */}
-          <div>
-            {collapsed ? (
-              <Tooltip content="Overview" side="right">
-                <Link
-                  href="/dashboard"
-                  onClick={() => setMobileSidebarOpen(false)}
-                  aria-current={isOverviewActive ? "page" : undefined}
-                  className={cn(
-                    "flex h-10 w-full items-center justify-center rounded-xl transition-all cursor-pointer",
-                    isOverviewActive
-                      ? "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7] text-white shadow-md shadow-indigo-500/25"
-                      : "text-indigo-500 hover:bg-indigo-50/70 hover:text-indigo-700"
-                  )}
-                >
-                  <Home className="h-[18px] w-[18px]" aria-hidden />
-                </Link>
-              </Tooltip>
-            ) : (
-              <Link
-                href="/dashboard"
-                onClick={() => setMobileSidebarOpen(false)}
-                aria-current={isOverviewActive ? "page" : undefined}
-                className={cn(
-                  "flex items-center justify-between rounded-xl px-3.5 py-2.5 text-[13px] transition-all duration-150 cursor-pointer",
-                  isOverviewActive
-                    ? "bg-gradient-to-r from-indigo-100/90 to-purple-100/80 text-indigo-700 font-semibold shadow-2xs"
-                    : "text-[#1E1B4B] font-semibold bg-white/80 border border-indigo-100/80 hover:border-indigo-200 hover:bg-indigo-50/60"
-                )}
-              >
-                <span className="flex items-center gap-2.5">
-                  <Home className={cn("h-4 w-4 shrink-0", isOverviewActive ? "text-indigo-600" : "text-indigo-500")} aria-hidden />
-                  <span>Overview</span>
-                </span>
-                <ChevronRight
-                  className={cn("h-3.5 w-3.5", isOverviewActive ? "text-indigo-600" : "text-[#94A3B8]")}
-                  aria-hidden
-                />
-              </Link>
-            )}
-          </div>
-
-          <div className="h-px bg-indigo-100/60" />
-
-          {/* One-by-one collapsible groups */}
-          <div className="space-y-1">
-            {NAV_GROUPS.map((group) => {
-              const GroupIcon = group.icon;
-              const isOpen = collapsed || openGroupId === group.id;
-              const hasActiveChild = group.items.some((item) => isPathMatch(pathname, item.path));
-
-              return (
-                <div key={group.id} className="space-y-0.5">
-                  {!collapsed ? (
-                    <button
-                      type="button"
-                      onClick={() =>
-                        setGroupOverride({
-                          groupId: openGroupId === group.id ? "" : group.id,
-                          forActive: activeGroupId,
-                        })
-                      }
-                      aria-expanded={isOpen}
-                      className={cn(
-                        "flex w-full items-center justify-between rounded-xl px-2.5 py-2 text-[12px] font-bold transition-colors cursor-pointer",
-                        hasActiveChild || isOpen
-                          ? "text-[#1E1B4B] bg-indigo-50/40"
-                          : "text-[#1E293B] hover:bg-indigo-50/40 hover:text-[#1E1B4B]"
-                      )}
-                    >
-                      <span className="flex items-center gap-2 min-w-0">
-                        <GroupIcon
-                          className={cn(
-                            "h-4 w-4 shrink-0",
-                            hasActiveChild ? "text-indigo-600" : "text-indigo-500/80"
-                          )}
-                          aria-hidden
-                        />
-                        <span className="truncate">{group.label}</span>
-                      </span>
-                      <ChevronDown
-                        className={cn(
-                          "h-3.5 w-3.5 shrink-0 text-[#94A3B8] transition-transform duration-150",
-                          isOpen && "rotate-180 text-indigo-600"
-                        )}
-                        aria-hidden
-                      />
-                    </button>
-                  ) : (
-                    <div className="mx-auto my-1.5 h-px w-8 bg-indigo-100/60" />
-                  )}
-
-                  <div
-                    className={cn(
-                      "grid transition-all duration-200 ease-out",
-                      isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
-                    )}
-                  >
-                    <div className={cn("overflow-hidden space-y-0.5", !collapsed && "pl-2")}>
-                      {group.items.map((item) => (
-                        <SubNavItem key={item.path} item={item} collapsed={collapsed} />
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </nav>
-
-        {/* Bottom Pinned Section: Settings + User / Logout */}
-        <div className="shrink-0 border-t border-indigo-100/70 bg-white/75 backdrop-blur-sm px-2.5 py-2.5 space-y-1.5 pb-[max(0.625rem,env(safe-area-inset-bottom))]">
-          {collapsed ? (
-            <Tooltip content="Settings" side="right">
-              <Link
-                href="/settings"
-                onClick={() => setMobileSidebarOpen(false)}
-                className={cn(
-                  "flex h-9 w-full items-center justify-center rounded-xl transition-colors",
-                  isSettingsActive
-                    ? "bg-gradient-to-r from-indigo-100/90 to-purple-100/80 text-indigo-700"
-                    : "text-indigo-500/80 hover:bg-indigo-50/70 hover:text-indigo-700"
-                )}
-              >
-                <Settings className="h-4 w-4" aria-hidden />
-              </Link>
-            </Tooltip>
-          ) : (
-            <Link
-              href="/settings"
-              onClick={() => setMobileSidebarOpen(false)}
-              className={cn(
-                "flex items-center justify-between rounded-xl px-3 py-2 text-[13px] font-semibold transition-all cursor-pointer",
-                isSettingsActive
-                  ? "bg-gradient-to-r from-indigo-100/90 to-purple-100/80 text-indigo-700 shadow-2xs"
-                  : "text-[#1E293B] hover:bg-indigo-50/60 hover:text-indigo-700"
-              )}
-            >
-              <span className="flex items-center gap-2.5">
-                <Settings className={cn("h-4 w-4 shrink-0", isSettingsActive ? "text-indigo-600" : "text-indigo-500/80")} aria-hidden />
-                <span>Settings</span>
-              </span>
-              <ChevronRight className={cn("h-3.5 w-3.5", isSettingsActive ? "text-indigo-600" : "text-[#94A3B8]")} aria-hidden />
-            </Link>
-          )}
-
-          <div className={cn("flex items-center gap-2", collapsed && "justify-center")}>
-            {!collapsed && user && (
-              <Link
-                href="/settings?tab=profile"
-                onClick={() => setMobileSidebarOpen(false)}
-                className="flex min-w-0 flex-1 items-center gap-2 rounded-xl bg-white/90 border border-indigo-100/80 px-2.5 py-1.5 hover:border-indigo-200 transition-colors"
-              >
-                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#11183F] text-[11px] font-bold text-white">
-                  {(user.name || user.email || "U").charAt(0).toUpperCase()}
-                </div>
-                <div className="min-w-0 flex-1">
-                  <p className="truncate text-[11px] font-bold text-[#11183F] leading-tight">
-                    {user.name || "Student"}
-                  </p>
-                  <p className="truncate text-[10px] font-medium text-[#64748B]">
-                    {(user.target_role as string | undefined) || "Profile"}
-                  </p>
-                </div>
-              </Link>
-            )}
-            <button
-              type="button"
-              onClick={() => {
-                logout();
-                setMobileSidebarOpen(false);
-                router.replace("/login");
-              }}
-              title="Logout"
-              aria-label="Logout"
-              className={cn(
-                "flex h-9 shrink-0 items-center justify-center rounded-[10px] border border-[#E2E8F0] bg-white px-2.5 text-[#64748B] hover:border-red-200 hover:bg-red-50 hover:text-[#DC2626] transition-colors cursor-pointer",
-                collapsed && "w-full"
-              )}
-            >
-              <LogOut className="h-4 w-4" aria-hidden />
-            </button>
+          <div className="h-full" onClick={(e) => e.stopPropagation()}>
+            {sidebarContent}
           </div>
         </div>
-      </aside>
+      )}
     </>
   );
 }
-
-export default Sidebar;

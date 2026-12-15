@@ -1,643 +1,336 @@
 "use client";
 
-import { useState, useEffect, useMemo } from "react";
+import { useState } from "react";
 import {
-  Trophy,
-  Crown,
-  Star,
-  Share2,
-  BarChart3,
-  Rocket,
-  Check,
   ArrowRight,
-  ArrowUpDown,
+  BarChart3,
+  CheckCircle2,
+  Crown,
+  Rocket,
+  Share2,
+  Star,
+  Trophy,
 } from "lucide-react";
 import { PageWrapper } from "@/components/layout/PageWrapper";
-import { Avatar } from "@/components/ui/Avatar";
 import { Button } from "@/components/ui/Button";
-import { Dropdown, type DropdownOption } from "@/components/ui/Dropdown";
-import { EmptyState } from "@/components/ui/EmptyState";
-import { GlobalLoader } from "@/components/shared/GlobalLoader";
+import { Dropdown } from "@/components/ui/Dropdown";
+import { RisingBarsWatermark, TrophyPodiumArtwork } from "@/components/ui/ReferenceIllustrations";
+import { ShareCardModal } from "@/components/shared/ShareCardModal";
+import { sortLeaderboard, type LeaderboardSortKey } from "@/lib/career-metrics";
+import { useWorkspaceStore } from "@/stores/workspace-store";
 import { cn } from "@/lib/cn";
-import { useAuthStore } from "@/stores/auth-store";
-import {
-  gamifyService,
-  type LeaderboardEntry,
-  type LeaderboardPayload,
-} from "@/services/gamify.service";
-import dynamic from "next/dynamic";
-
-const ShareCardModal = dynamic(
-  () =>
-    import("@/features/workspace/CareerScorePage/components/ShareCardModal").then(
-      (m) => m.ShareCardModal,
-    ),
-  { ssr: false, loading: () => null },
-);
-
-type SortOption = "xp" | "careerScore" | "consistency";
-
-const SORT_OPTIONS: ReadonlyArray<DropdownOption<SortOption>> = [
-  { value: "xp", label: "Sorted by: XP (Desc)" },
-  { value: "careerScore", label: "Sorted by: CareerScore (Desc)" },
-  { value: "consistency", label: "Sorted by: Consistency (Desc)" },
-];
-
-function LeaderboardPodiumIllustration() {
-  return (
-    <svg
-      viewBox="0 0 180 96"
-      className="pointer-events-none select-none h-20 w-36 sm:h-24 sm:w-44 shrink-0"
-      fill="none"
-      aria-hidden
-    >
-      <defs>
-        <linearGradient id="lbTrophyGold" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#FDE68A" />
-          <stop offset="55%" stopColor="#F59E0B" />
-          <stop offset="100%" stopColor="#D97706" />
-        </linearGradient>
-        <linearGradient id="lbPodiumFront" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stopColor="#8B5CF6" />
-          <stop offset="100%" stopColor="#4F46E5" />
-        </linearGradient>
-        <linearGradient id="lbPodiumSide" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stopColor="#A78BFA" />
-          <stop offset="100%" stopColor="#6D28D9" />
-        </linearGradient>
-      </defs>
-
-      {/* Soft sparkles & laurel accents */}
-      <circle cx="24" cy="30" r="3" fill="#C084FC" opacity="0.6" />
-      <circle cx="154" cy="24" r="3" fill="#F59E0B" opacity="0.65" />
-      <path d="M36 16 L38 21 L43 23 L38 25 L36 30 L34 25 L29 23 L34 21 Z" fill="#FBBF24" opacity="0.85" />
-      <path
-        d="M52 72 C38 62 34 44 44 28 C41 42 46 56 56 64 Z"
-        fill="#A78BFA"
-        opacity="0.55"
-      />
-      <path
-        d="M128 72 C142 62 146 44 136 28 C139 42 134 56 124 64 Z"
-        fill="#A78BFA"
-        opacity="0.55"
-      />
-
-      {/* 3-Step Podium */}
-      <rect x="44" y="64" width="28" height="28" rx="4" fill="url(#lbPodiumSide)" opacity="0.85" />
-      <rect x="108" y="68" width="28" height="24" rx="4" fill="url(#lbPodiumSide)" opacity="0.75" />
-      <rect x="72" y="52" width="36" height="40" rx="5" fill="url(#lbPodiumFront)" />
-      <text x="58" y="82" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="800" opacity="0.9">
-        2
-      </text>
-      <text x="90" y="76" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="800">
-        1
-      </text>
-      <text x="122" y="84" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="800" opacity="0.9">
-        3
-      </text>
-
-      {/* Trophy Cup */}
-      <path d="M74 14 H106 L102 32 C100 38 95 41 90 41 C85 41 80 38 78 32 Z" fill="url(#lbTrophyGold)" />
-      <path d="M74 18 C66 18 65 28 73 30" stroke="#F59E0B" strokeWidth="3" strokeLinecap="round" />
-      <path d="M106 18 C114 18 115 28 107 30" stroke="#F59E0B" strokeWidth="3" strokeLinecap="round" />
-      <rect x="86" y="40" width="8" height="7" fill="#D97706" />
-      <rect x="78" y="46" width="24" height="6" rx="2" fill="#B45309" />
-    </svg>
-  );
-}
-
-function LaurelRankBadge({ rank }: { rank: number }) {
-  const color =
-    rank === 1 ? "#D97706" : rank === 2 ? "#64748B" : "#B45309";
-  const bg =
-    rank === 1 ? "#FFFBEB" : rank === 2 ? "#F8FAFC" : "#FEF3C7";
-
-  return (
-    <div className="relative flex h-10 w-10 shrink-0 items-center justify-center">
-      <svg viewBox="0 0 40 40" className="h-10 w-10" fill="none" aria-hidden>
-        <circle cx="20" cy="20" r="14" fill={bg} />
-        <path
-          d="M11 28 C7 22 7 14 13 9 C11 15 11 21 15 26"
-          stroke={color}
-          strokeWidth="2.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M29 28 C33 22 33 14 27 9 C29 15 29 21 25 26"
-          stroke={color}
-          strokeWidth="2.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M9 17 L6 15 M9 22 L6 21 M31 17 L34 15 M31 22 L34 21"
-          stroke={color}
-          strokeWidth="1.8"
-          strokeLinecap="round"
-        />
-      </svg>
-      <span
-        className="absolute text-sm font-extrabold tabular-nums"
-        style={{ color }}
-      >
-        {rank}
-      </span>
-    </div>
-  );
-}
-
-function TopPerformerHorizontalCard({
-  entry,
-  rank,
-  currentUserId,
-}: {
-  entry: LeaderboardEntry;
-  rank: number;
-  currentUserId?: number;
-}) {
-  const isYou = entry.userId === currentUserId;
-  const levelLabel = entry.level || "Beginner";
-
-  return (
-    <div
-      className={cn(
-        "flex items-center justify-between gap-3 rounded-[16px] border p-3.5 sm:p-4 transition-all duration-200 min-w-0",
-        isYou
-          ? "border-[1.5px] border-[#8B5CF6] bg-[linear-gradient(135deg,#FFFFFF_0%,#F5F0FF_100%)] shadow-[0_6px_18px_rgba(109,40,217,0.12)]"
-          : "border-[#E2E8F0] bg-[#FAFBFF]/75 hover:border-[#C7D9FF] hover:bg-white hover:shadow-card",
-      )}
-    >
-      {/* Left: Laurel Rank + Avatar + Name / Role / Level Pill */}
-      <div className="flex items-center gap-2.5 min-w-0 flex-1">
-        <LaurelRankBadge rank={rank} />
-
-        <div className="shrink-0">
-          <Avatar name={entry.name} src={entry.avatar} size="md" />
-        </div>
-
-        <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-1.5 min-w-0">
-            <p className="truncate text-sm font-extrabold text-[#11183F]">{entry.name}</p>
-            {isYou && (
-              <span className="shrink-0 rounded-full bg-[#2563EB] px-2 py-0.5 text-[10px] font-bold text-white shadow-2xs">
-                You
-              </span>
-            )}
-          </div>
-          <p className="truncate text-[11px] font-medium text-[#64748B]">
-            {entry.targetRole || "Software Engineer"}
-          </p>
-          <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-[linear-gradient(105deg,#6D28D9_0%,#8B5CF6_65%,#C084FC_100%)] px-2.5 py-0.5 text-[10px] font-bold text-white shadow-2xs">
-            <Star className="h-2.5 w-2.5 fill-current" aria-hidden />
-            {levelLabel}
-          </span>
-        </div>
-      </div>
-
-      {/* Right: Total XP & Consistency / CareerScore Chip */}
-      <div className="shrink-0 text-right space-y-1">
-        <p className="text-sm sm:text-base font-extrabold text-[#11183F] tabular-nums">
-          {(entry.xp || 0).toLocaleString()} XP
-        </p>
-        <div className="inline-flex items-center justify-end rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-0.5 text-[10px] font-bold text-[#475569] tabular-nums">
-          {entry.consistency ?? 0}% · {entry.careerScore ?? 0}/100 CS
-        </div>
-      </div>
-    </div>
-  );
-}
 
 export default function Leaderboard() {
-  const { user } = useAuthStore();
-  const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
-  const [me, setMe] = useState<LeaderboardPayload["me"]>(null);
-  const [total, setTotal] = useState(0);
-  const [loading, setLoading] = useState(true);
-  const [loadError, setLoadError] = useState(false);
-  const [retryKey, setRetryKey] = useState(0);
-  const [shareModalOpen, setShareModalOpen] = useState(false);
-  const [sortBy, setSortBy] = useState<SortOption>("xp");
+  const user = useWorkspaceStore((s) => s.user);
+  const entries = useWorkspaceStore((s) => s.leaderboard);
+  const [sortBy, setSortBy] = useState<LeaderboardSortKey>("xp_desc");
+  const [shareOpen, setShareOpen] = useState(false);
 
-  useEffect(() => {
-    let cancelled = false;
-    async function fetchData() {
-      try {
-        setLoading(true);
-        setLoadError(false);
-        const data = (await gamifyService.getLeaderboard()) || {};
-        if (cancelled) return;
-        setEntries(Array.isArray(data.leaderboard) ? data.leaderboard : []);
-        setMe(data.me || null);
-        setTotal(data.total || 0);
-      } catch (err) {
-        if (!cancelled) {
-          console.error("Error loading leaderboard:", err);
-          setLoadError(true);
-        }
-      } finally {
-        if (!cancelled) setLoading(false);
-      }
-    }
-    fetchData();
-    return () => {
-      cancelled = true;
-    };
-  }, [retryKey]);
+  const ranked = sortLeaderboard(entries, sortBy);
+  const topThree = ranked.slice(0, 3);
+  const restRows = ranked.slice(3);
 
-  const top3 = entries.slice(0, 3);
-  const remaining = useMemo(() => {
-    const base = entries.length > 3 ? entries.slice(3) : [];
-    if (sortBy === "xp") return base;
-    return [...base].sort((a, b) => {
-      if (sortBy === "careerScore") {
-        return (b.careerScore ?? 0) - (a.careerScore ?? 0);
-      }
-      return (b.consistency ?? 0) - (a.consistency ?? 0);
-    });
-  }, [entries, sortBy]);
-
-  const stats = useMemo(() => {
-    if (!entries.length) return { avgXp: 0, maxXp: 0 };
-    const xps = entries.map((e) => e.xp || 0);
-    return {
-      avgXp: Math.round(xps.reduce((a, b) => a + b, 0) / xps.length),
-      maxXp: Math.max(...xps),
-    };
-  }, [entries]);
-
-  const consistencyPct = me ? (me.highestConsistencyRate ?? me.consistency ?? 0) : null;
-  const totalDisplayed = total > 0 ? total : entries.length;
+  const currentUserRow = ranked.find((r) => r.isCurrentUser) ?? ranked[1];
+  const avgXp = Math.round(ranked.reduce((sum, r) => sum + r.xp, 0) / Math.max(1, ranked.length));
+  const peakXp = Math.max(...ranked.map((r) => r.xp));
 
   return (
-    <>
-      <PageWrapper
-        title={
-          <span className="inline-flex items-center gap-2.5">
-            <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#FDE68A] bg-[#FFFBEB] text-[#F59E0B]">
-              <Trophy className="h-[18px] w-[18px]" aria-hidden />
+    <PageWrapper
+      breadcrumbs={[
+        { label: "Progress", href: "/achievements" },
+        { label: "Leaderboard" },
+      ]}
+      title={
+        <span className="inline-flex items-center gap-2.5">
+          <Trophy className="h-7 w-7 text-[#F59E0B]" />
+          <span>Leaderboard</span>
+        </span>
+      }
+      subtitle="Rankings by XP - evaluate your standing against global candidates."
+      actions={
+        <Button
+          variant="secondary"
+          onClick={() => setShareOpen(true)}
+          className="xl:mr-52"
+        >
+          <Share2 className="h-4 w-4 text-[#4F46E5]" />
+          <span>Share Card</span>
+        </Button>
+      }
+      headerArtwork={<TrophyPodiumArtwork className="h-32 w-56" />}
+    >
+      {/* Row 1: Global Cohort Rankings 5-Card Strip */}
+      <section className="cs-frosted-card p-5">
+        <h2 className="flex items-center gap-2 text-[15.5px] font-extrabold text-[#11183F] mb-3.5">
+          <Star className="h-4 w-4 fill-[#7C3AED] text-[#7C3AED]" />
+          <span>Global Cohort Rankings</span>
+        </h2>
+
+        <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-5">
+          {/* Your Rank */}
+          <div className="flex items-center gap-3.5 rounded-2xl border border-[#EEF1FA] bg-white/95 p-4 shadow-xs">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#6366F1] to-[#8B5CF6] text-white shadow-sm">
+              <Trophy className="h-5 w-5" />
             </span>
-            <span>Leaderboard</span>
-          </span>
-        }
-        subtitle="Rankings by XP - evaluate your standing against global candidates."
-        breadcrumbs={[{ label: "Progress", href: "/achievements" }, { label: "Leaderboard" }]}
-        showBreadcrumbHome
-        actions={
-          <div className="flex items-center gap-4">
-            <Button
-              type="button"
-              pill
-              variant="secondary"
-              size="sm"
-              onClick={() => setShareModalOpen(true)}
-            >
-              <Share2 className="h-3.5 w-3.5 text-[#2563EB]" aria-hidden />
-              Share Card
-            </Button>
-            <div className="hidden lg:block -my-5 -mr-1">
-              <LeaderboardPodiumIllustration />
+            <div>
+              <p className="text-[11.5px] font-bold text-[#4B5578]">Your Rank</p>
+              <p className="cs-tabular text-[24px] font-extrabold text-[#11183F] leading-tight">
+                #{currentUserRow?.rank ?? 2}
+              </p>
+              <p className="text-[11px] font-semibold text-[#6B7599]">
+                of {ranked.length} participants
+              </p>
             </div>
           </div>
-        }
-      >
-        <div className="space-y-4">
-          {/* ── 1. Global Cohort Rankings Container ── */}
-          <section className="rounded-[20px] border border-[#E2E8F0] bg-[#FFFFFF]/90 p-4 sm:p-5 shadow-[0_4px_20px_rgba(30,64,175,0.05)]">
-            <div className="flex items-center gap-2 mb-3.5">
-              <span className="flex h-6 w-6 items-center justify-center rounded-lg border border-[#DDD0FF] bg-[#F3EFFF] text-[#6D28D9]">
-                <Star className="h-3.5 w-3.5 fill-current" aria-hidden />
-              </span>
-              <h2 className="text-sm sm:text-base font-extrabold text-[#11183F]">
-                Global Cohort Rankings
-              </h2>
+
+          {/* Average XP */}
+          <div className="flex items-center gap-3.5 rounded-2xl border border-[#EEF1FA] bg-white/95 p-4 shadow-xs">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#38BDF8] to-[#2563EB] text-white shadow-sm">
+              <BarChart3 className="h-5 w-5" />
+            </span>
+            <div>
+              <p className="text-[11.5px] font-bold text-[#4B5578]">Average XP</p>
+              <p className="cs-tabular text-[24px] font-extrabold text-[#11183F] leading-tight">
+                {avgXp.toLocaleString()}
+              </p>
+              <p className="text-[11px] font-semibold text-[#6B7599]">cohort benchmark</p>
             </div>
+          </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 items-stretch">
-              {/* Card 1: Your Rank */}
-              <div className="rounded-[16px] border border-[#E2E8F0] bg-white p-4 shadow-2xs flex items-center gap-3.5 min-w-0 hover:border-[#C7D9FF] transition-colors">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(135deg,#8B5CF6,#6D28D9)] text-white shadow-sm">
-                  <Trophy className="h-5 w-5" aria-hidden />
-                </span>
-                <div className="min-w-0">
-                  <p className="text-xs font-bold text-[#11183F]">Your Rank</p>
-                  <p className="text-2xl font-extrabold leading-tight text-[#11183F] tabular-nums">
-                    {me ? `#${me.rank}` : "-"}
-                  </p>
-                  <p className="truncate text-[11px] font-medium text-[#64748B]">
-                    of {totalDisplayed} participants
-                  </p>
-                </div>
-              </div>
-
-              {/* Card 2: Average XP */}
-              <div className="rounded-[16px] border border-[#E2E8F0] bg-white p-4 shadow-2xs flex items-center gap-3.5 min-w-0 hover:border-[#C7D9FF] transition-colors">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#2563EB] text-white shadow-sm">
-                  <BarChart3 className="h-5 w-5" aria-hidden />
-                </span>
-                <div className="min-w-0">
-                  <p className="text-xs font-bold text-[#11183F]">Average XP</p>
-                  <p className="text-2xl font-extrabold leading-tight text-[#11183F] tabular-nums">
-                    {stats.avgXp.toLocaleString()}
-                  </p>
-                  <p className="truncate text-[11px] font-medium text-[#64748B]">cohort benchmark</p>
-                </div>
-              </div>
-
-              {/* Card 3: Peak XP */}
-              <div className="rounded-[16px] border border-[#E2E8F0] bg-white p-4 shadow-2xs flex items-center gap-3.5 min-w-0 hover:border-[#C7D9FF] transition-colors">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(135deg,#7C3AED,#C084FC)] text-white shadow-sm">
-                  <Rocket className="h-5 w-5" aria-hidden />
-                </span>
-                <div className="min-w-0">
-                  <p className="text-xs font-bold text-[#11183F]">Peak XP</p>
-                  <p className="text-2xl font-extrabold leading-tight text-[#11183F] tabular-nums">
-                    {stats.maxXp.toLocaleString()}
-                  </p>
-                  <p className="truncate text-[11px] font-medium text-[#64748B]">leader score</p>
-                </div>
-              </div>
-
-              {/* Card 4: Consistency */}
-              <div className="rounded-[16px] border border-[#E2E8F0] bg-white p-4 shadow-2xs flex items-center gap-3.5 min-w-0 hover:border-[#C7D9FF] transition-colors">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#16A34A] text-white shadow-sm">
-                  <Check className="h-5 w-5 stroke-[2.75]" aria-hidden />
-                </span>
-                <div className="min-w-0">
-                  <p className="text-xs font-bold text-[#11183F]">Consistency</p>
-                  <p className="text-2xl font-extrabold leading-tight text-[#11183F] tabular-nums">
-                    {consistencyPct !== null ? `${consistencyPct}%` : "-"}
-                  </p>
-                  <p className="truncate text-[11px] font-medium text-[#64748B]">
-                    peak daily activity rate
-                  </p>
-                </div>
-              </div>
-
-              {/* Card 5: Current Level Gradient Card */}
-              <div className="relative overflow-hidden rounded-[16px] bg-[linear-gradient(115deg,#2563EB_0%,#6D28D9_55%,#D946EF_100%)] p-4 text-white shadow-[0_8px_22px_rgba(109,40,217,0.26)] flex flex-col justify-between min-w-0">
-                <svg
-                  aria-hidden
-                  viewBox="0 0 110 70"
-                  className="pointer-events-none absolute right-2 bottom-0 h-16 w-24 text-white/20"
-                  fill="none"
-                >
-                  <rect x="26" y="42" width="12" height="28" rx="3" fill="currentColor" />
-                  <rect x="44" y="30" width="12" height="40" rx="3" fill="currentColor" />
-                  <rect x="62" y="18" width="12" height="52" rx="3" fill="currentColor" />
-                  <path
-                    d="M22 32 Q48 18 76 6"
-                    stroke="currentColor"
-                    strokeWidth="3.5"
-                    strokeLinecap="round"
-                  />
-                </svg>
-
-                <div className="relative z-10 flex items-center gap-1.5">
-                  <Crown className="h-4 w-4 text-[#FBBF24] shrink-0" aria-hidden />
-                  <span className="text-xs font-bold text-white/95 truncate">Current Level</span>
-                </div>
-                <div className="relative z-10 mt-1.5">
-                  <p className="truncate text-xl sm:text-2xl font-extrabold tracking-tight">
-                    {me?.level || "Beginner"}
-                  </p>
-                  <p className="mt-0.5 text-[11px] font-semibold text-white/85 tabular-nums">
-                    {(me?.xp ?? user?.xp ?? 0).toLocaleString()} total XP
-                  </p>
-                </div>
-              </div>
+          {/* Peak XP */}
+          <div className="flex items-center gap-3.5 rounded-2xl border border-[#EEF1FA] bg-white/95 p-4 shadow-xs">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#7C3AED] to-[#A855F7] text-white shadow-sm">
+              <Rocket className="h-5 w-5" />
+            </span>
+            <div>
+              <p className="text-[11.5px] font-bold text-[#4B5578]">Peak XP</p>
+              <p className="cs-tabular text-[24px] font-extrabold text-[#11183F] leading-tight">
+                {peakXp.toLocaleString()}
+              </p>
+              <p className="text-[11px] font-semibold text-[#6B7599]">leader score</p>
             </div>
-          </section>
+          </div>
 
-          {/* ── 2. Top Performers Section ── */}
-          {top3.length > 0 && (
-            <section className="rounded-[20px] border border-[#E2E8F0] bg-white p-4 sm:p-5 shadow-[0_4px_20px_rgba(30,64,175,0.05)] space-y-4">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <div className="flex items-start gap-2.5 min-w-0">
-                  <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#DDD0FF] bg-[#F3EFFF] text-[#6D28D9]">
-                    <Star className="h-4 w-4 fill-current" aria-hidden />
+          {/* Consistency */}
+          <div className="flex items-center gap-3.5 rounded-2xl border border-[#EEF1FA] bg-white/95 p-4 shadow-xs">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#34D399] to-[#10B981] text-white shadow-sm">
+              <CheckCircle2 className="h-5 w-5" />
+            </span>
+            <div>
+              <p className="text-[11.5px] font-bold text-[#4B5578]">Consistency</p>
+              <p className="cs-tabular text-[24px] font-extrabold text-[#11183F] leading-tight">
+                {user.consistency}%
+              </p>
+              <p className="text-[11px] font-semibold text-[#6B7599]">peak daily activity rate</p>
+            </div>
+          </div>
+
+          {/* Current Level Gradient Spotlight */}
+          <div className="cs-spotlight-card relative overflow-hidden flex flex-col justify-between p-4 text-white">
+            <RisingBarsWatermark light className="absolute right-1 bottom-0 h-20 w-24" />
+            <p className="relative z-10 flex items-center gap-1.5 text-xs font-bold text-white/90">
+              <Crown className="h-4 w-4 fill-[#FDE047] text-[#FDE047]" />
+              <span>Current Level</span>
+            </p>
+            <div className="relative z-10 mt-1">
+              <p className="text-[22px] font-extrabold leading-tight">{user.level}</p>
+              <p className="cs-tabular text-xs font-semibold text-white/85">
+                {user.xp.toLocaleString()} total XP
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Row 2: Top Performers 3 Horizontal Cards */}
+      <section className="cs-frosted-card p-5">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between mb-4">
+          <div>
+            <h2 className="flex items-center gap-2 text-[15.5px] font-extrabold text-[#11183F]">
+              <Star className="h-4 w-4 fill-[#7C3AED] text-[#7C3AED]" />
+              <span>Top Performers</span>
+            </h2>
+            <p className="text-xs font-medium text-[#5B6488]">
+              Highest ranking candidates based on verified cumulative XP
+            </p>
+          </div>
+          <a
+            href="#global-rankings"
+            className="cs-btn-white inline-flex h-9 items-center gap-1.5 px-4 text-xs font-bold self-start sm:self-auto"
+          >
+            <span>View Full Rankings</span>
+            <ArrowRight className="h-3.5 w-3.5" />
+          </a>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3.5 lg:grid-cols-3">
+          {topThree.map((person, index) => {
+            const medalColors = [
+              "text-[#D97706] bg-[#FEF3C7] border-[#FDE68A]",
+              "text-[#4F46E5] bg-[#EEF2FF] border-[#C7D2FE]",
+              "text-[#C2410C] bg-[#FFEDD5] border-[#FED7AA]",
+            ];
+            return (
+              <div
+                key={person.id}
+                className={cn(
+                  "flex items-center justify-between gap-2.5 rounded-2xl border px-3.5 py-3.5 transition",
+                  person.isCurrentUser
+                    ? "border-[#B794F6] bg-gradient-to-r from-[#F6F4FF] via-[#F9F5FF] to-[#FFFFFF] shadow-[0_6px_22px_rgba(139,92,246,0.12)]"
+                    : "border-[#E8ECFA] bg-white/95 hover:border-[#D4CCFF]",
+                )}
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <span
+                    className={cn(
+                      "cs-tabular flex h-8 w-8 shrink-0 items-center justify-center rounded-full border text-xs font-extrabold",
+                      medalColors[index],
+                    )}
+                  >
+                    {person.rank}
                   </span>
+
+                  <span
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[11px] font-extrabold text-white shadow-sm"
+                    style={{ background: person.avatarBg }}
+                  >
+                    {person.initials}
+                  </span>
+
                   <div className="min-w-0">
-                    <h2 className="text-base font-extrabold text-[#11183F]">Top Performers</h2>
-                    <p className="text-xs text-[#64748B]">
-                      Highest ranking candidates based on verified cumulative XP
+                    <div className="flex flex-wrap items-center gap-1">
+                      <p className="text-[13px] font-extrabold leading-tight text-[#11183F]">
+                        {person.name}
+                      </p>
+                      {person.isCurrentUser && (
+                        <span className="rounded-full bg-[#3B82F6] px-1.5 py-0.5 text-[9.5px] font-bold text-white">
+                          You
+                        </span>
+                      )}
+                    </div>
+                    <p className="mt-0.5 text-[11px] font-medium leading-tight text-[#5B6488]">
+                      {person.role}
                     </p>
+                    <span className="mt-1.5 inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-[#6366F1] to-[#A855F7] px-2.5 py-0.5 text-[10px] font-bold text-white">
+                      <Star className="h-2.5 w-2.5 fill-current" />
+                      <span>{person.level}</span>
+                    </span>
                   </div>
                 </div>
 
-                <Button
-                  type="button"
-                  pill
-                  variant="secondary"
-                  size="xs"
-                  onClick={() => {
-                    document
-                      .getElementById("global-rankings")
-                      ?.scrollIntoView({ behavior: "smooth" });
-                  }}
-                >
-                  View Full Rankings <ArrowRight className="h-3.5 w-3.5" aria-hidden />
-                </Button>
-              </div>
-
-              <div
-                className={cn(
-                  "grid gap-3.5 items-stretch",
-                  top3.length === 3
-                    ? "grid-cols-1 lg:grid-cols-3"
-                    : top3.length === 2
-                      ? "grid-cols-1 md:grid-cols-2"
-                      : "grid-cols-1 max-w-md",
-                )}
-              >
-                {top3.map((entry, idx) => (
-                  <TopPerformerHorizontalCard
-                    key={entry.userId}
-                    entry={entry}
-                    rank={entry.rank || idx + 1}
-                    currentUserId={user?.id}
-                  />
-                ))}
-              </div>
-            </section>
-          )}
-
-          {/* ── 3. Global Rankings Table (Rank 4+) ── */}
-          <section
-            id="global-rankings"
-            className="rounded-[20px] border border-[#E2E8F0] bg-white p-4 sm:p-5 shadow-[0_4px_20px_rgba(30,64,175,0.05)] overflow-hidden"
-          >
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3.5 border-b border-[#E2E8F0]">
-              <div className="flex items-start gap-2.5 min-w-0">
-                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#C7D9FF] bg-[#EFF6FF] text-[#2563EB]">
-                  <BarChart3 className="h-4 w-4" aria-hidden />
-                </span>
-                <div className="min-w-0">
-                  <h2 className="text-base font-extrabold text-[#11183F]">Global Rankings</h2>
-                  <p className="text-xs text-[#64748B]">
-                    {totalDisplayed > 0
-                      ? `${totalDisplayed} participants ranked by XP`
-                      : "Ranked participants"}
+                <div className="text-right shrink-0">
+                  <p className="cs-tabular text-[14px] font-extrabold text-[#11183F] whitespace-nowrap">
+                    {person.xp.toLocaleString()} XP
+                  </p>
+                  <p className="cs-tabular mt-1 inline-block rounded-lg bg-[#F1F5FF] px-2 py-0.5 text-[10px] font-bold text-[#374166] whitespace-nowrap">
+                    {person.consistency}% · {person.careerScore}/100 CS
                   </p>
                 </div>
               </div>
-
-              <Dropdown<SortOption>
-                value={sortBy}
-                onChange={setSortBy}
-                options={SORT_OPTIONS}
-                size="sm"
-                align="right"
-                prefixIcon={ArrowUpDown}
-                ariaLabel="Sort Global Rankings"
-                className="self-start sm:self-auto"
-              />
-            </div>
-
-            {loading ? (
-              <div className="py-12">
-                <GlobalLoader variant="section" label="Loading global rankings…" />
-              </div>
-            ) : loadError ? (
-              <div className="p-8">
-                <EmptyState
-                  icon={Trophy}
-                  title="Could not load rankings"
-                  description="Check your network connection and retry."
-                  action={
-                    <Button
-                      type="button"
-                      pill
-                      variant="gradient"
-                      size="sm"
-                      onClick={() => setRetryKey((k) => k + 1)}
-                    >
-                      Retry
-                    </Button>
-                  }
-                />
-              </div>
-            ) : entries.length === 0 ? (
-              <div className="p-8">
-                <EmptyState
-                  icon={Trophy}
-                  title="No rankings available"
-                  description="Take assessments and complete interview rehearsals to climb the ranks!"
-                />
-              </div>
-            ) : remaining.length === 0 ? (
-              <div className="p-8 text-center text-sm text-[#64748B]">
-                Top performers are featured above. Complete more exercises to expand the leaderboard!
-              </div>
-            ) : (
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[640px] border-collapse text-left">
-                  <thead>
-                    <tr className="border-b border-[#E2E8F0] text-[11px] font-bold text-[#64748B]">
-                      <th className="py-3 px-3 w-14">#</th>
-                      <th className="py-3 px-3">User</th>
-                      <th className="py-3 px-3">Role</th>
-                      <th className="py-3 px-3 w-48 sm:w-56">Progress</th>
-                      <th className="py-3 px-3 text-right w-24">XP</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-[#F1F5F9] text-xs sm:text-[13px]">
-                    {remaining.map((entry, index) => {
-                      const isYou = entry.userId === user?.id;
-                      const rankNum = entry.rank || index + 4;
-                      const progressPct = Math.min(100, Math.max(0, entry.consistency ?? 0));
-
-                      return (
-                        <tr
-                          key={entry.userId}
-                          className={cn(
-                            "transition-colors",
-                            isYou
-                              ? "bg-[#EFF6FF]/85 hover:bg-[#EFF6FF]"
-                              : "hover:bg-[#FAFBFF]",
-                          )}
-                        >
-                          <td
-                            className={cn(
-                              "py-2.5 px-3 font-bold tabular-nums",
-                              isYou ? "text-[#2563EB]" : "text-[#64748B]",
-                            )}
-                          >
-                            #{rankNum}
-                          </td>
-
-                          <td className="py-2.5 px-3">
-                            <div className="flex items-center gap-2.5 min-w-0">
-                              <Avatar name={entry.name} src={entry.avatar} size="xs" />
-                              <span
-                                className={cn(
-                                  "truncate font-bold max-w-[180px]",
-                                  isYou ? "text-[#2563EB]" : "text-[#11183F]",
-                                )}
-                              >
-                                {entry.name}
-                              </span>
-                              {isYou && (
-                                <span className="shrink-0 rounded-full bg-[#2563EB] px-2 py-0.5 text-[10px] font-bold text-white">
-                                  You
-                                </span>
-                              )}
-                            </div>
-                          </td>
-
-                          <td className="py-2.5 px-3 text-[#475569] font-medium">
-                            <span className="truncate block max-w-[260px]">
-                              {entry.targetRole || "Software Engineer"} · {entry.level || "Beginner"}
-                            </span>
-                          </td>
-
-                          <td className="py-2.5 px-3">
-                            <div className="flex items-center gap-3">
-                              <div className="h-2 flex-1 overflow-hidden rounded-full bg-[#EEF2FF]">
-                                <div
-                                  className="h-full rounded-full bg-[linear-gradient(90deg,#2563EB_0%,#6D28D9_75%,#8B5CF6_100%)] transition-all duration-500"
-                                  style={{ width: `${progressPct}%` }}
-                                />
-                              </div>
-                              <span className="w-9 shrink-0 text-right font-bold tabular-nums text-[#475569]">
-                                {progressPct}%
-                              </span>
-                            </div>
-                          </td>
-
-                          <td
-                            className={cn(
-                              "py-2.5 px-3 text-right font-extrabold tabular-nums whitespace-nowrap",
-                              isYou ? "text-[#2563EB]" : "text-[#1D4ED8]",
-                            )}
-                          >
-                            {(entry.xp || 0).toLocaleString()} XP
-                          </td>
-                        </tr>
-                      );
-                    })}
-                  </tbody>
-                </table>
-              </div>
-            )}
-          </section>
+            );
+          })}
         </div>
-      </PageWrapper>
+      </section>
+
+      {/* Row 3: Global Rankings Table */}
+      <section id="global-rankings" className="cs-frosted-card p-5">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between pb-4 border-b border-[#EEF1FA]">
+          <div>
+            <h2 className="flex items-center gap-2 text-[15.5px] font-extrabold text-[#11183F]">
+              <BarChart3 className="h-4 w-4 text-[#4F46E5]" />
+              <span>Global Rankings</span>
+            </h2>
+            <p className="text-xs font-medium text-[#5B6488]">
+              {ranked.length} participants ranked by{" "}
+              {sortBy === "xp_desc"
+                ? "XP"
+                : sortBy === "career_score_desc"
+                  ? "CareerScore™"
+                  : "Consistency"}
+            </p>
+          </div>
+
+          <Dropdown
+            prefix="Sorted by:"
+            value={sortBy}
+            onChange={(val) => setSortBy(val as LeaderboardSortKey)}
+            ariaLabel="Sort leaderboard"
+            options={[
+              { value: "xp_desc", label: "XP (Desc)" },
+              { value: "career_score_desc", label: "CareerScore™ (Desc)" },
+              { value: "consistency_desc", label: "Consistency (Desc)" },
+            ]}
+          />
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[640px] text-left text-xs">
+            <thead>
+              <tr className="border-b border-[#EEF1FA] text-[11px] font-bold text-[#6B7599]">
+                <th className="py-3 pl-2 pr-3 w-16">#</th>
+                <th className="py-3 px-3">User</th>
+                <th className="py-3 px-3">Role</th>
+                <th className="py-3 px-3 w-64">Progress</th>
+                <th className="py-3 pl-3 pr-2 text-right w-28">XP</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#F1F4FC]">
+              {restRows.map((row) => (
+                <tr
+                  key={row.id}
+                  className={cn(
+                    "transition hover:bg-[#F7F9FF]",
+                    row.isCurrentUser && "bg-[#F4F0FF]/70",
+                  )}
+                >
+                  <td className="cs-tabular py-3 pl-2 pr-3 font-extrabold text-[#11183F]">
+                    #{row.rank}
+                  </td>
+                  <td className="py-3 px-3">
+                    <div className="flex items-center gap-2.5">
+                      <span
+                        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[10px] font-extrabold text-white"
+                        style={{ background: row.avatarBg }}
+                      >
+                        {row.initials}
+                      </span>
+                      <span className="font-bold text-[#11183F]">{row.name}</span>
+                    </div>
+                  </td>
+                  <td className="py-3 px-3 font-medium text-[#4B5578]">{row.role}</td>
+                  <td className="py-3 px-3">
+                    <div className="flex items-center gap-3">
+                      <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-[#EEF1FA]">
+                        <div
+                          className="cs-progress-bar h-full rounded-full"
+                          style={{ width: `${row.consistency}%` }}
+                        />
+                      </div>
+                      <span className="cs-tabular w-10 text-right font-bold text-[#11183F]">
+                        {row.consistency}%
+                      </span>
+                    </div>
+                  </td>
+                  <td className="cs-tabular py-3 pl-3 pr-2 text-right font-extrabold text-[#4F46E5]">
+                    {row.xp.toLocaleString()} XP
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <ShareCardModal
-        isOpen={shareModalOpen}
-        onClose={() => setShareModalOpen(false)}
-        score={me?.careerScore ?? 0}
-        careerScore={me?.careerScore ?? 0}
-        careerScorePercentage={me?.careerScorePercentage ?? me?.careerScore ?? 0}
-        consistencyPercentage={me?.consistency ?? 0}
-        leaderboardRank={me?.rank ?? null}
-        rankLoading={loading}
-        rankLabel="Global Rank"
-        userName={user?.name || "CareerSphereAI Candidate"}
-        userAvatar={typeof user?.profile_image === "string" ? user.profile_image : null}
-        targetRole={
-          typeof user?.target_role === "string" ? user.target_role : "Software Engineer"
-        }
+        open={shareOpen}
+        onClose={() => setShareOpen(false)}
+        name={user.fullName}
+        role={user.targetRole}
+        score={currentUserRow?.careerScore ?? 27}
+        xp={user.xp}
+        rank={currentUserRow?.rank ?? 2}
+        level={user.level}
       />
-    </>
+    </PageWrapper>
   );
 }

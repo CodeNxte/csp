@@ -1,459 +1,275 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { useRouter } from "next/navigation";
 import {
   Bell,
-  Menu,
-  X,
-  LogOut,
-  Pencil,
-  Search,
-  Flame,
-  CheckCheck,
-  CreditCard,
-  Trophy,
+  ChevronDown,
+  Gauge,
   Gift,
-  Bot,
+  LogOut,
+  Menu,
+  Search,
+  Settings,
+  Shield,
   Sparkles,
-  CheckCircle2,
-  Info,
-  BookOpen,
-  Radio,
-  Zap,
-  ChevronRight,
+  User,
 } from "lucide-react";
-import { useUIStore } from "@/stores/ui-store";
-import { useAuthStore } from "@/stores/auth-store";
-import { useGamifyStore } from "@/stores/gamify-store";
-import { BrandLogo } from "@/components/ui/BrandLogo";
-import { CommandPalette } from "@/components/ui/CommandPalette";
+import { useWorkspaceStore } from "@/stores/workspace-store";
 import { cn } from "@/lib/cn";
-import notificationService from "@/services/notification.service";
 
-function formatRelativeTime(dateStr?: string | Date): string {
-  if (!dateStr) return "Just now";
-  const date = new Date(dateStr);
-  const now = new Date();
-  const diffSec = Math.floor((now.getTime() - date.getTime()) / 1000);
-  if (diffSec < 60) return "Just now";
-  const diffMin = Math.floor(diffSec / 60);
-  if (diffMin < 60) return `${diffMin}m ago`;
-  const diffHours = Math.floor(diffMin / 60);
-  if (diffHours < 24) return `${diffHours}h ago`;
-  const diffDays = Math.floor(diffHours / 24);
-  if (diffDays < 7) return `${diffDays}d ago`;
-  return date.toLocaleDateString(undefined, { month: "short", day: "numeric" });
-}
-
-function getNotificationIcon(type?: string, title?: string) {
-  const t = (type || "").toLowerCase();
-  const titleLow = (title || "").toLowerCase();
-
-  if (titleLow.includes("welcome") || t === "welcome") {
-    return <Sparkles className="h-4 w-4 text-[#6D28D9]" aria-hidden />;
-  }
-  if (titleLow.includes("referral") || titleLow.includes("bonus") || t === "referral") {
-    return <Gift className="h-4 w-4 text-[#D946EF]" aria-hidden />;
-  }
-  if (titleLow.includes("aptitude") || t === "aptitude") {
-    return <Trophy className="h-4 w-4 text-[#2563EB]" aria-hidden />;
-  }
-  if (titleLow.includes("vocabulary") || t === "vocabulary") {
-    return <BookOpen className="h-4 w-4 text-[#2563EB]" aria-hidden />;
-  }
-  if (titleLow.includes("speed drill") || t === "speed_drill") {
-    return <Zap className="h-4 w-4 text-[#F59E0B]" aria-hidden />;
-  }
-  if (titleLow.includes("broadcast") || t === "broadcast" || t === "system") {
-    return <Radio className="h-4 w-4 text-[#2563EB]" aria-hidden />;
-  }
-  if (t === "achievement") {
-    return <Trophy className="h-4 w-4 text-[#6D28D9]" aria-hidden />;
-  }
-  if (t === "success") {
-    return <CheckCircle2 className="h-4 w-4 text-[#16A34A]" aria-hidden />;
-  }
-  if (t === "ai") {
-    return <Bot className="h-4 w-4 text-[#6D28D9]" aria-hidden />;
-  }
-  if (t === "warning") {
-    return <Info className="h-4 w-4 text-[#F59E0B]" aria-hidden />;
-  }
-  return <Bell className="h-4 w-4 text-[#64748B]" aria-hidden />;
-}
-
-const PAGE_META: Array<[string, string, string]> = [
-  ["/dashboard/career-score", "Career Development", "Career Score"],
-  ["/career-score", "Career Development", "Career Score"],
-  ["/dashboard", "Workspace", "Student Dashboard"],
-  ["/ats-scanner", "Resume & Jobs", "ATS Resume Analyzer"],
-  ["/ats-check", "Resume & Jobs", "ATS Resume Analyzer"],
-  ["/resume", "Resume & Jobs", "Resume Workbench"],
-  ["/content", "AI Learning", "AI Content Studio"],
-  ["/interviews", "Interview Prep", "Interview Studio"],
-  ["/studio", "Interview Prep", "Interview Studio"],
-  ["/mentor", "AI Learning", "AI Mentor"],
-  ["/roadmaps", "Career Development", "Skill Engine & Roadmaps"],
-  ["/skills", "Career Development", "Skill Engine & Roadmaps"],
-  ["/tests", "Career Development", "Aptitude & SQL Practice"],
-  ["/aptitude", "Career Development", "Aptitude & SQL Practice"],
-  ["/voice-practice", "Interview Prep", "Voice Practice"],
-  ["/voice", "Interview Prep", "Voice Practice"],
-  ["/explorers", "Career Development", "Role Explorer"],
-  ["/daily-challenge", "Progress", "Daily Challenge"],
-  ["/leaderboard", "Progress", "Leaderboard"],
-  ["/billing", "Account", "Billing & Plans"],
-  ["/settings", "Account", "Settings"],
-  ["/achievements", "Progress", "XP & Achievements"],
-  ["/notifications", "Account", "Notifications"],
-  ["/refer", "Progress", "Refer & Earn"],
-  ["/admin", "Admin", "Admin Dashboard"],
+const QUICK_SEARCH_ITEMS = [
+  { label: "Overview Dashboard", group: "Workspace", href: "/dashboard" },
+  { label: "CareerScore™ Diagnostic", group: "Career Development", href: "/career-score" },
+  { label: "Skill Engine & Roadmaps", group: "Career Development", href: "/skills" },
+  { label: "Aptitude Practice", group: "Career Development", href: "/aptitude" },
+  { label: "Resume ATS Analyzer", group: "Resume & Jobs", href: "/ats-check" },
+  { label: "Resume Builder Workbench", group: "Resume & Jobs", href: "/resume" },
+  { label: "Role & Job Matching", group: "Resume & Jobs", href: "/explorers" },
+  { label: "AI Content Studio", group: "Resume & Jobs", href: "/content" },
+  { label: "AI Interview Studio", group: "Interview Prep", href: "/studio" },
+  { label: "Mock Interviews", group: "Interview Prep", href: "/interviews" },
+  { label: "Voice Practice & Speed Drills", group: "Interview Prep", href: "/voice" },
+  { label: "AI Mentor (Sphere)", group: "AI Learning", href: "/mentor" },
+  { label: "Daily Challenge", group: "AI Learning", href: "/daily-challenge" },
+  { label: "XP & Achievements", group: "Progress", href: "/achievements" },
+  { label: "Leaderboard", group: "Progress", href: "/leaderboard" },
+  { label: "Refer & Earn (+200 XP)", group: "Progress", href: "/refer" },
+  { label: "Settings & Billing", group: "Account", href: "/settings" },
 ];
 
-function resolvePageMeta(pathname: string): { section: string; title: string } {
-  if (!pathname || pathname === "/") return { section: "Workspace", title: "Dashboard" };
-  const matched = PAGE_META.find(([path]) => pathname === path || pathname.startsWith(path + "/"));
-  if (matched) return { section: matched[1], title: matched[2] };
-
-  const segment = pathname.split("/").filter(Boolean).pop() || "";
-  if (!segment) return { section: "Workspace", title: "Dashboard" };
-  return {
-    section: "Workspace",
-    title: segment
-      .split("-")
-      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-      .join(" "),
-  };
-}
-
-const PROFILE_LINKS = [
-  { label: "Edit Profile", path: "/settings?tab=profile", icon: Pencil },
-  { label: "Achievements", path: "/achievements", icon: Trophy },
-  { label: "Refer & Earn", path: "/refer", icon: Gift },
-  { label: "Billing", path: "/settings?tab=billing", icon: CreditCard },
-];
-
-export function Topbar() {
-  const pathname = usePathname();
+export function Topbar({ onToggleCollapse }: { onToggleCollapse: () => void }) {
   const router = useRouter();
-  const unreadCount = useUIStore((s) => s.unreadCount);
-  const notifications = useUIStore((s) => s.notifications);
-  const setNotifications = useUIStore((s) => s.setNotifications);
-  const markRead = useUIStore((s) => s.markRead);
-  const markAllRead = useUIStore((s) => s.markAllRead);
-  const toggleMobileSidebar = useUIStore((s) => s.toggleMobileSidebar);
-  const toggleSidebarCollapse = useUIStore((s) => s.toggleSidebarCollapse);
-  const sidebarCollapsed = useUIStore((s) => s.sidebarCollapsed);
-  const mobileSidebarOpen = useUIStore((s) => s.mobileSidebarOpen);
-  const aiMentorOpen = useUIStore((s) => s.aiMentorOpen);
-  const toggleAiMentor = useUIStore((s) => s.toggleAiMentor);
-  const user = useAuthStore((s) => s.user);
-  const logout = useAuthStore((s) => s.logout);
-  const xp = useGamifyStore((s) => s.xp);
-  const streak = useGamifyStore((s) => s.streak);
+  const user = useWorkspaceStore((s) => s.user);
+  const notifications = useWorkspaceStore((s) => s.notifications);
+  const markNotificationRead = useWorkspaceStore((s) => s.markNotificationRead);
+  const setSidebarOpenMobile = useWorkspaceStore((s) => s.setSidebarOpenMobile);
 
-  const [profileOpen, setProfileOpen] = useState(false);
+  const [query, setQuery] = useState("");
+  const [searchFocused, setSearchFocused] = useState(false);
   const [notifOpen, setNotifOpen] = useState(false);
-  const [paletteOpen, setPaletteOpen] = useState(false);
-  const profileRef = useRef<HTMLDivElement>(null);
+  const [profileOpen, setProfileOpen] = useState(false);
+
+  const searchRef = useRef<HTMLDivElement>(null);
   const notifRef = useRef<HTMLDivElement>(null);
+  const profileRef = useRef<HTMLDivElement>(null);
+
+  const unreadCount = notifications.filter((n) => n.unread).length;
 
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-        e.preventDefault();
-        setPaletteOpen((o) => !o);
-      }
+    const closeOnOutside = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (searchRef.current && !searchRef.current.contains(target)) setSearchFocused(false);
+      if (notifRef.current && !notifRef.current.contains(target)) setNotifOpen(false);
+      if (profileRef.current && !profileRef.current.contains(target)) setProfileOpen(false);
     };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
+    document.addEventListener("mousedown", closeOnOutside);
+    return () => document.removeEventListener("mousedown", closeOnOutside);
   }, []);
 
-  useEffect(() => {
-    void useGamifyStore.getState().refreshProgress();
-  }, []);
+  const filteredSearch = query.trim()
+    ? QUICK_SEARCH_ITEMS.filter(
+        (item) =>
+          item.label.toLowerCase().includes(query.toLowerCase()) ||
+          item.group.toLowerCase().includes(query.toLowerCase()),
+      ).slice(0, 6)
+    : QUICK_SEARCH_ITEMS.slice(0, 5);
 
-  useEffect(() => {
-    const handler = (e: MouseEvent) => {
-      if (profileRef.current && !profileRef.current.contains(e.target as Node)) setProfileOpen(false);
-      if (notifRef.current && !notifRef.current.contains(e.target as Node)) setNotifOpen(false);
-    };
-    document.addEventListener("mousedown", handler);
-    return () => document.removeEventListener("mousedown", handler);
-  }, []);
-
-  const handleMarkAllRead = async () => {
-    try {
-      await notificationService.markAllRead();
-    } catch {
-      /* optimistic */
-    }
-    markAllRead();
-  };
-
-  const handleMarkSingleRead = async (id: number | string) => {
-    markRead(id);
-    try {
-      await notificationService.markRead(Number(id));
-    } catch {
-      /* optimistic */
-    }
-  };
-
-  const handleToggleNotif = async () => {
-    const willOpen = !notifOpen;
-    setNotifOpen(willOpen);
-    if (willOpen) {
-      try {
-        const list = await notificationService.getAll();
-        if (Array.isArray(list)) setNotifications(list);
-      } catch {
-        /* best-effort */
-      }
-    }
-  };
-
-  const { title } = resolvePageMeta(pathname);
-  const firstName = user?.name?.trim().split(/\s+/)[0] || "Student";
+  const userInitial = (user.name || "S").charAt(0).toUpperCase();
 
   return (
-    <header className="sticky top-0 z-40 h-14 shrink-0 border-b border-indigo-100/80 bg-white/80 backdrop-blur-md">
-      <div className="mx-auto flex h-full w-full max-w-[1440px] items-center justify-between gap-3 px-4 sm:px-5 lg:px-6">
-        {/* Left: Sidebar Toggle + Compact Rounded Search Bar matching reference */}
-        <div className="flex items-center gap-2.5 min-w-0 flex-1">
-          <button
-            type="button"
-            onClick={toggleMobileSidebar}
-            className="rounded-xl p-1.5 text-[#1E1B4B] hover:text-indigo-700 hover:bg-indigo-50/70 active:scale-95 transition-all lg:hidden cursor-pointer shrink-0"
-            aria-label="Toggle mobile menu"
-            aria-expanded={mobileSidebarOpen}
-          >
-            {mobileSidebarOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
+    <header className="sticky top-0 z-20 flex h-16 w-full items-center justify-between gap-3 px-4 sm:px-6 lg:px-7 backdrop-blur-md bg-white/35 border-b border-white/60">
+      {/* Left: Hamburger + Frosted Pill Search */}
+      <div className="flex flex-1 items-center gap-3 min-w-0">
+        <button
+          type="button"
+          onClick={() => {
+            if (window.innerWidth < 1024) {
+              setSidebarOpenMobile(true);
+            } else {
+              onToggleCollapse();
+            }
+          }}
+          aria-label="Toggle navigation sidebar"
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[#11183F] transition hover:bg-white/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366F1]/40"
+        >
+          <Menu className="h-5 w-5" />
+        </button>
 
-          <button
-            type="button"
-            onClick={toggleSidebarCollapse}
-            className="hidden lg:inline-flex rounded-xl p-1.5 text-[#1E1B4B] hover:text-indigo-700 hover:bg-indigo-50/70 active:scale-95 transition-all cursor-pointer shrink-0"
-            aria-label={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-            title={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-          >
-            <Menu className="h-5 w-5" aria-hidden />
-          </button>
-
-          <div className="lg:hidden shrink-0">
-            <BrandLogo size="sm" href="/dashboard" showText={false} />
+        <div ref={searchRef} className="relative w-full max-w-[360px]">
+          <div className="flex h-10 items-center gap-2.5 rounded-full border border-white/95 bg-white/88 px-4 shadow-[0_4px_18px_rgba(99,102,241,0.07)] backdrop-blur-md transition focus-within:border-[#C7D4FF] focus-within:bg-white">
+            <Search className="h-4 w-4 shrink-0 text-[#5B6488]" aria-hidden />
+            <input
+              type="search"
+              value={query}
+              onFocus={() => setSearchFocused(true)}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && filteredSearch[0]) {
+                  router.push(filteredSearch[0].href);
+                  setSearchFocused(false);
+                  setQuery("");
+                }
+              }}
+              placeholder="Search courses, skills, or topics..."
+              aria-label="Search courses, skills, or topics"
+              className="w-full bg-transparent text-[13px] font-medium text-[#11183F] placeholder:text-[#7C86A8] focus:outline-none"
+            />
           </div>
 
-          <button
-            type="button"
-            onClick={() => setPaletteOpen(true)}
-            aria-label="Search skills, features, or topics"
-            className="hidden sm:flex items-center justify-between gap-3 rounded-full border border-indigo-100/90 bg-white/90 backdrop-blur-sm py-1.5 pl-4 pr-3 text-xs text-[#64748B] shadow-2xs transition hover:border-indigo-200 hover:text-indigo-700 w-64 md:w-80 lg:w-96 cursor-pointer"
-          >
-            <span className="inline-flex items-center gap-2 truncate">
-              <Search className="h-3.5 w-3.5 shrink-0 text-indigo-500" aria-hidden />
-              <span className="truncate">Search courses, skills, or topics...</span>
-            </span>
-            <kbd className="hidden md:inline-block rounded-full border border-indigo-100 bg-indigo-50/60 px-2 py-0.5 text-[10px] font-semibold text-indigo-500">
-              ⌘K
-            </kbd>
-          </button>
-
-          <span className="sm:hidden truncate text-xs font-bold text-[#11183F]">{title}</span>
-        </div>
-
-        {/* Right: Quick Search Icon (xs), Gamification badge, Bell, AI Mentor, User Pill */}
-        <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-          <button
-            type="button"
-            onClick={() => setPaletteOpen(true)}
-            className="sm:hidden rounded-[10px] p-1.5 text-[#64748B] hover:bg-[#EFF6FF] hover:text-[#2563EB] cursor-pointer"
-            aria-label="Open search"
-          >
-            <Search className="h-4 w-4" aria-hidden />
-          </button>
-
-          <Link
-            href="/achievements"
-            className="hidden xl:inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-[#FAFBFF] px-2.5 py-1 text-[11px] font-bold text-[#11183F] hover:border-[#C7D9FF] transition-colors"
-            title="XP & Streak"
-          >
-            <Trophy className="h-3.5 w-3.5 text-[#2563EB]" aria-hidden />
-            <span className="text-[#6D28D9] tabular-nums">{xp} XP</span>
-            <span className="h-3 w-px bg-[#E2E8F0]" />
-            <Flame className="h-3.5 w-3.5 text-[#F59E0B]" aria-hidden />
-            <span className="tabular-nums">{streak}d</span>
-          </Link>
-
-          {/* Notifications */}
-          <div className="relative" ref={notifRef}>
-            <button
-              type="button"
-              onClick={() => void handleToggleNotif()}
-              className="relative flex h-9 w-9 items-center justify-center rounded-full border border-indigo-100/90 bg-white/90 text-[#1E1B4B] hover:border-indigo-200 hover:bg-indigo-50/60 hover:text-indigo-700 transition-all cursor-pointer"
-              aria-label="Notifications"
-              aria-expanded={notifOpen}
-            >
-              <Bell className="h-4 w-4" aria-hidden />
-              {unreadCount > 0 && (
-                <span className="absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#DC2626] px-1 text-[9px] font-bold text-white ring-2 ring-white">
-                  {unreadCount > 9 ? "9+" : unreadCount}
-                </span>
-              )}
-            </button>
-
-            {notifOpen && (
-              <div className="slide-up absolute right-0 top-full z-50 mt-2 w-80 max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-5rem)] flex flex-col overflow-hidden rounded-2xl border border-indigo-100 bg-white/95 backdrop-blur-md shadow-[0_12px_32px_rgba(99,102,241,0.14)] sm:w-96">
-                <div className="flex items-center justify-between border-b border-[#E2E8F0] bg-[#FAFBFF] px-4 py-3">
-                  <div className="flex items-center gap-2">
-                    <p className="text-sm font-bold text-[#11183F]">Notifications</p>
-                    {unreadCount > 0 && (
-                      <span className="rounded-full bg-[#EFF6FF] border border-[#C7D9FF] px-2 py-0.5 text-[10px] font-bold text-[#2563EB]">
-                        {unreadCount} new
-                      </span>
-                    )}
-                  </div>
-                  {unreadCount > 0 && (
-                    <button
-                      type="button"
-                      onClick={() => void handleMarkAllRead()}
-                      className="flex items-center gap-1 text-[11px] font-semibold text-[#2563EB] hover:underline cursor-pointer"
-                    >
-                      <CheckCheck className="h-3 w-3" aria-hidden /> Mark all read
-                    </button>
-                  )}
-                </div>
-
-                <div className="max-h-80 overflow-y-auto divide-y divide-[#EEF2FF]">
-                  {notifications.length === 0 ? (
-                    <div className="flex flex-col items-center justify-center px-4 py-8 text-center">
-                      <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-[12px] bg-[#EFF6FF] border border-[#C7D9FF] text-[#2563EB]">
-                        <Bell className="h-5 w-5" />
-                      </div>
-                      <p className="text-sm font-bold text-[#11183F]">You&apos;re all caught up</p>
-                      <p className="mt-1 text-xs text-[#64748B]">No new notifications right now.</p>
-                    </div>
-                  ) : (
-                    notifications.slice(0, 6).map((item) => (
-                      <div
-                        key={item.id}
-                        onClick={() => !item.read && void handleMarkSingleRead(item.id)}
-                        className={cn(
-                          "flex items-start gap-3 p-3.5 transition-colors cursor-pointer text-left hover:bg-[#FAFBFF]",
-                          !item.read ? "bg-[#EFF6FF]/45" : "opacity-80",
-                        )}
-                      >
-                        <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-[8px] border border-[#E2E8F0] bg-[#FAFBFF]">
-                          {getNotificationIcon(item.type as string, item.title as string)}
-                        </div>
-                        <div className="min-w-0 flex-1">
-                          <div className="flex items-center justify-between gap-1">
-                            <p className={cn("text-xs truncate", !item.read ? "font-bold text-[#11183F]" : "font-medium text-[#1E293B]")}>
-                              {item.title || "Notification"}
-                            </p>
-                            <span className="shrink-0 text-[10px] text-[#94A3B8] font-medium">
-                              {formatRelativeTime(item.createdAt as string)}
-                            </span>
-                          </div>
-                          <p className="mt-0.5 line-clamp-2 text-[11px] leading-relaxed text-[#64748B]">
-                            {item.message}
-                          </p>
-                        </div>
-                        {!item.read && <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#2563EB]" />}
-                      </div>
-                    ))
-                  )}
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    setNotifOpen(false);
-                    router.push("/notifications");
-                  }}
-                  className="w-full border-t border-[#E2E8F0] bg-[#FAFBFF] py-2.5 text-center text-xs font-semibold text-[#2563EB] transition hover:bg-[#EFF6FF] cursor-pointer"
-                >
-                  View all notifications
-                </button>
-              </div>
-            )}
-          </div>
-
-          {/* AI Mentor Shortcut */}
-          <button
-            id="ai-mentor-toggle"
-            type="button"
-            onClick={toggleAiMentor}
-            className={cn(
-              "relative inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer border",
-              aiMentorOpen
-                ? "bg-[linear-gradient(105deg,#8B5CF6_0%,#D946EF_100%)] text-white border-transparent shadow-sm"
-                : "bg-[#F5F0FF] text-[#6D28D9] border-[#DDD0FF] hover:border-[#8B5CF6]",
-            )}
-            aria-label="Open AI Mentor"
-            aria-pressed={aiMentorOpen}
-            title="AI Mentor"
-          >
-            <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden />
-            <span className="hidden md:inline">AI Mentor</span>
-          </button>
-
-          {/* User Profile Dropdown matching reference dark circle + Name chevron */}
-          <div className="relative" ref={profileRef}>
-            <button
-              type="button"
-              onClick={() => setProfileOpen((o) => !o)}
-              className="flex items-center gap-2 rounded-full border border-indigo-100/90 bg-white/90 backdrop-blur-sm py-1 pl-1 pr-2.5 text-xs font-bold text-[#1E1B4B] transition hover:border-indigo-200 hover:bg-indigo-50/50 cursor-pointer"
-              aria-label="Profile menu"
-              aria-expanded={profileOpen}
-            >
-              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#1E1B4B] text-[11px] font-bold text-white">
-                {firstName.charAt(0).toUpperCase()}
-              </span>
-              <span className="hidden sm:inline max-w-[96px] truncate">{firstName}</span>
-              <ChevronRight className={cn("h-3.5 w-3.5 text-[#64748B] transition-transform", profileOpen ? "rotate-90" : "rotate-90")} aria-hidden />
-            </button>
-            {profileOpen && (
-              <div className="slide-up absolute right-0 top-full z-50 mt-2 w-64 max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-5rem)] flex flex-col overflow-hidden rounded-2xl border border-indigo-100 bg-white/95 backdrop-blur-md shadow-[0_12px_32px_rgba(99,102,241,0.14)]">
-                <div className="border-b border-[#E2E8F0] bg-[#FAFBFF] px-4 py-3">
-                  <p className="truncate text-sm font-bold text-[#11183F]">{user?.name || "Student"}</p>
-                  <p className="truncate text-xs text-[#64748B]">{user?.email || "Student account"}</p>
-                </div>
-                <div className="p-1.5 space-y-0.5">
-                  {PROFILE_LINKS.map((item) => (
-                    <button
-                      key={item.label}
-                      type="button"
-                      onClick={() => {
-                        setProfileOpen(false);
-                        router.push(item.path);
-                      }}
-                      className="flex w-full items-center gap-2.5 rounded-[10px] px-3 py-2 text-xs font-semibold text-[#1E293B] transition hover:bg-[#EFF6FF] hover:text-[#2563EB] cursor-pointer"
-                    >
-                      <item.icon className="h-4 w-4 text-[#2563EB]" aria-hidden />
-                      {item.label}
-                    </button>
-                  ))}
-                  <div className="my-1 h-px bg-[#EEF2FF]" />
-                  <button
-                    type="button"
-                    onClick={() => logout()}
-                    className="flex w-full items-center gap-2.5 rounded-[10px] px-3 py-2 text-xs font-semibold text-[#DC2626] transition hover:bg-[#DC2626]/10 cursor-pointer"
+          {searchFocused && (
+            <div className="absolute left-0 right-0 z-40 mt-2 overflow-hidden rounded-2xl border border-[#E4E9F7] bg-white/98 p-1.5 shadow-[0_18px_42px_rgba(17,24,63,0.12)] backdrop-blur-xl">
+              {filteredSearch.length > 0 ? (
+                filteredSearch.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => {
+                      setSearchFocused(false);
+                      setQuery("");
+                    }}
+                    className="flex items-center justify-between rounded-xl px-3 py-2 text-xs font-semibold text-[#11183F] transition hover:bg-gradient-to-r hover:from-[#EFF4FF] hover:to-[#F6EEFF] hover:text-[#4F46E5]"
                   >
-                    <LogOut className="h-4 w-4" aria-hidden /> Logout
-                  </button>
-                </div>
-              </div>
-            )}
-          </div>
+                    <span>{item.label}</span>
+                    <span className="text-[11px] font-medium text-[#7C86A8]">{item.group}</span>
+                  </Link>
+                ))
+              ) : (
+                <p className="px-3 py-2.5 text-xs font-medium text-[#6B7599]">
+                  No matching modules for &ldquo;{query}&rdquo;
+                </p>
+              )}
+            </div>
+          )}
         </div>
       </div>
-      <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
+
+      {/* Right: Notification Bell + Dark Navy Avatar Dropdown */}
+      <div className="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
+        {/* Notifications Bell */}
+        <div ref={notifRef} className="relative">
+          <button
+            type="button"
+            onClick={() => {
+              setNotifOpen((o) => !o);
+              setProfileOpen(false);
+            }}
+            aria-label={`Notifications (${unreadCount} unread)`}
+            className="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/90 bg-white/80 text-[#11183F] shadow-[0_4px_14px_rgba(99,102,241,0.06)] transition hover:bg-white"
+          >
+            <Bell className="h-[18px] w-[18px]" />
+            {unreadCount > 0 && (
+              <span className="cs-tabular absolute -right-0.5 -top-0.5 flex h-5 min-w-[20px] items-center justify-center rounded-full bg-[#EF4444] px-1 text-[10px] font-extrabold text-white ring-2 ring-white">
+                {unreadCount}
+              </span>
+            )}
+          </button>
+
+          {notifOpen && (
+            <div className="absolute right-0 z-40 mt-2 w-[310px] overflow-hidden rounded-2xl border border-[#E4E9F7] bg-white/98 p-3 shadow-[0_18px_46px_rgba(17,24,63,0.14)] backdrop-blur-xl">
+              <div className="mb-2 flex items-center justify-between px-1">
+                <p className="text-xs font-extrabold text-[#11183F]">Notifications</p>
+                <Link
+                  href="/notifications"
+                  onClick={() => setNotifOpen(false)}
+                  className="text-[11px] font-bold text-[#4F46E5] hover:underline"
+                >
+                  View All
+                </Link>
+              </div>
+              <div className="space-y-1.5">
+                {notifications.slice(0, 3).map((n) => (
+                  <Link
+                    key={n.id}
+                    href={n.href}
+                    onClick={() => {
+                      markNotificationRead(n.id);
+                      setNotifOpen(false);
+                    }}
+                    className={cn(
+                      "block rounded-xl p-2.5 transition",
+                      n.unread ? "bg-[#F3F0FF]/80 hover:bg-[#ECE6FF]" : "hover:bg-[#F5F7FF]",
+                    )}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="text-xs font-bold text-[#11183F] truncate">{n.title}</p>
+                      <span className="text-[10px] font-semibold text-[#7C86A8] shrink-0">
+                        {n.timeAgo}
+                      </span>
+                    </div>
+                    <p className="mt-0.5 line-clamp-2 text-[11px] text-[#5B6488]">{n.body}</p>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/* User Profile Pill */}
+        <div ref={profileRef} className="relative">
+          <button
+            type="button"
+            onClick={() => {
+              setProfileOpen((o) => !o);
+              setNotifOpen(false);
+            }}
+            aria-label="Open user menu"
+            aria-expanded={profileOpen}
+            className="inline-flex items-center gap-2 rounded-full py-1 pl-1 pr-2.5 transition hover:bg-white/75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366F1]/40"
+          >
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#11183F] text-sm font-extrabold text-white shadow-sm">
+              {userInitial}
+            </span>
+            <span className="hidden sm:inline text-[13.5px] font-bold text-[#11183F]">
+              {user.name}
+            </span>
+            <ChevronDown className="hidden sm:inline h-3.5 w-3.5 text-[#5B6488]" />
+          </button>
+
+          {profileOpen && (
+            <div className="absolute right-0 z-40 mt-2 w-56 overflow-hidden rounded-2xl border border-[#E4E9F7] bg-white/98 p-1.5 shadow-[0_18px_46px_rgba(17,24,63,0.14)] backdrop-blur-xl">
+              <div className="border-b border-[#EDF0FA] px-3 py-2.5">
+                <p className="text-xs font-extrabold text-[#11183F]">{user.fullName}</p>
+                <p className="text-[11px] font-medium text-[#6B7599] truncate">{user.targetRole}</p>
+                <p className="mt-1 text-[11px] font-bold text-[#4F46E5] cs-tabular">
+                  {user.xp.toLocaleString()} XP · {user.plan} Plan
+                </p>
+              </div>
+              <div className="py-1 space-y-0.5">
+                {[
+                  { label: "Profile & Skills", href: "/settings?tab=profile", icon: User },
+                  { label: "CareerScore™ Hub", href: "/career-score", icon: Gauge },
+                  { label: "Refer & Earn (+200 XP)", href: "/refer", icon: Gift },
+                  { label: "Settings & Billing", href: "/settings?tab=billing", icon: Settings },
+                  { label: "Public Site Home", href: "/", icon: Sparkles },
+                  { label: "Admin Console", href: "/admin", icon: Shield },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setProfileOpen(false)}
+                    className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-semibold text-[#11183F] transition hover:bg-[#F4F6FF] hover:text-[#4F46E5]"
+                  >
+                    <item.icon className="h-3.5 w-3.5 text-[#4F46E5]" />
+                    <span>{item.label}</span>
+                  </Link>
+                ))}
+              </div>
+              <div className="border-t border-[#EDF0FA] pt-1">
+                <Link
+                  href="/login"
+                  onClick={() => setProfileOpen(false)}
+                  className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-bold text-[#E11D48] transition hover:bg-[#FEECEF]"
+                >
+                  <LogOut className="h-3.5 w-3.5" />
+                  <span>Sign Out</span>
+                </Link>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
     </header>
   );
 }
-
-export default Topbar;

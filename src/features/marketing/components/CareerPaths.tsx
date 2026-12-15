@@ -1,96 +1,80 @@
-"use client";
-
+import React from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
-import {
-  Layers, Monitor, Server, BarChart3, Code2, Coffee, Palette, ShieldCheck, Cloud, BrainCircuit,
-  ArrowRight, type LucideIcon,
-} from "lucide-react";
-import { SectionHeading, easeOut } from "@/features/marketing/components/SectionHeading";
-import { CAREER_PATHS } from "@/features/marketing/data/career-paths";
-import { BENTO_SHELL } from "@/features/marketing/data/site";
+import { ArrowRight, Code2, Cpu, Database, Layout, Server, ShieldCheck } from "lucide-react";
+import { BENTO_CARD_CLASS } from "@/features/marketing/data/site";
 
-const ICONS: Record<string, LucideIcon> = {
-  layers: Layers,
-  monitor: Monitor,
-  server: Server,
-  chart: BarChart3,
-  code: Code2,
-  coffee: Coffee,
-  palette: Palette,
-  shield: ShieldCheck,
-  cloud: Cloud,
-  brain: BrainCircuit,
-};
+const TRACKS = [
+  {
+    icon: Code2,
+    title: "Full Stack Developer",
+    skills: ["React & Next.js", "TypeScript", "Node.js", "PostgreSQL", "System Design"],
+    summary: "End-to-end web engineering roadmap with ATS role benchmarks and full-stack mock loops.",
+  },
+  {
+    icon: Layout,
+    title: "Frontend Engineer",
+    skills: ["React 19", "Tailwind CSS", "Performance", "Accessibility", "Testing"],
+    summary: "Master UI architecture, state management, browser rendering, and frontend live coding.",
+  },
+  {
+    icon: Server,
+    title: "Backend & API Architect",
+    skills: ["Node.js / Go", "SQL Optimization", "Redis", "Auth & Security", "Microservices"],
+    summary: "Deep dive into scalable services, indexing strategies, and system design interviews.",
+  },
+  {
+    icon: Cpu,
+    title: "AI / ML Engineer",
+    skills: ["Python", "LLMs & RAG", "Evaluation Rubrics", "Vector DBs", "MLOps"],
+    summary: "Structured evaluation-first AI engineering path with applied model deployment drills.",
+  },
+  {
+    icon: Database,
+    title: "Data & SQL Analyst",
+    skills: ["Advanced SQL", "Analytics", "Statistics", "Dashboards", "Python"],
+    summary: "Quantitative aptitude, complex SQL query sets, and business case communication.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Cloud & DevOps Engineer",
+    skills: ["Docker", "Kubernetes", "CI/CD", "Observability", "Linux"],
+    summary: "Production reliability, infrastructure automation, and incident-response STAR prep.",
+  },
+];
 
-/**
- * Full-width edge-to-edge Career Paths matrix reused by / and /career-paths.
- */
-export function CareerPaths({ compact = false }: { compact?: boolean }) {
-  const visible = compact ? CAREER_PATHS.slice(0, 10) : CAREER_PATHS;
+export default function CareerPaths() {
   return (
-    <section id="career-paths" className="flex min-h-[80vh] w-full flex-col justify-center py-16 lg:py-24">
-      <div className={BENTO_SHELL}>
-        {compact && (
-          <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-            <SectionHeading
-              badge="Role Catalog Matrix"
-              title="Pick a career track."
-              highlight="Unlock role-matched roadmaps."
-              subtitle="Every track maps directly to Skill Engine roadmaps, gap diagnostics, and interview question banks."
-            />
+    <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+      {TRACKS.map((track) => {
+        const Icon = track.icon;
+        return (
+          <div key={track.title} className={`${BENTO_CARD_CLASS} flex flex-col justify-between p-6`}>
+            <div>
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-sm">
+                <Icon className="h-5 w-5" />
+              </div>
+              <h3 className="mt-4 text-lg font-extrabold text-[#11183F]">{track.title}</h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-[#4B5578]">{track.summary}</p>
+              <div className="mt-4 flex flex-wrap gap-1.5">
+                {track.skills.map((s) => (
+                  <span
+                    key={s}
+                    className="rounded-full bg-[#EEF2FF] px-2.5 py-1 text-[11px] font-bold text-[#4F46E5]"
+                  >
+                    {s}
+                  </span>
+                ))}
+              </div>
+            </div>
             <Link
-              href="/career-paths"
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-[10px] border border-[#C7D9FF] bg-white px-4 py-2 text-xs font-bold text-[#2563EB] shadow-card transition-colors hover:border-[#2563EB] hover:bg-[#EFF6FF]"
+              href="/skills"
+              className="mt-5 inline-flex items-center gap-1.5 text-xs font-extrabold text-[#4F46E5] hover:underline"
             >
-              All Career Paths <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+              Launch Roadmap <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
-        )}
-
-        <div className="grid auto-rows-fr grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-          {visible.map((path, i) => {
-            const Icon = ICONS[path.icon] ?? Code2;
-            return (
-              <motion.div
-                key={path.name}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: (i % 5) * 0.04, duration: 0.35, ease: easeOut }}
-                className="group flex h-full min-w-0 flex-col justify-between rounded-[16px] border border-[#E2E8F0] bg-white p-4 shadow-card transition-all hover:-translate-y-0.5 hover:border-[#C7D9FF] hover:shadow-card-hover"
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] border border-[#C7D9FF] bg-[#EFF6FF] text-[#2563EB]">
-                    <Icon className="h-4 w-4" aria-hidden />
-                  </div>
-                  <span className="rounded-full border border-[#DDD0FF] bg-[#F5F0FF] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#6D28D9]">
-                    {path.group}
-                  </span>
-                </div>
-                <h3 className="mt-3 text-sm font-bold text-[#11183F]">{path.name}</h3>
-                {!compact && (
-                  <p className="mt-1 text-xs leading-relaxed text-[#64748B] font-medium">
-                    {path.summary}
-                  </p>
-                )}
-                <ul className="mt-2.5 flex flex-wrap gap-1" aria-label={`${path.name} key skills`}>
-                  {path.skills.slice(0, compact ? 3 : 5).map((skill) => (
-                    <li
-                      key={skill}
-                      className="rounded-[6px] border border-[#E2E8F0] bg-[#FAFBFF] px-2 py-0.5 text-[10px] font-semibold text-[#64748B]"
-                    >
-                      {skill}
-                    </li>
-                  ))}
-                </ul>
-              </motion.div>
-            );
-          })}
-        </div>
-      </div>
-    </section>
+        );
+      })}
+    </div>
   );
 }
-
-export default CareerPaths;

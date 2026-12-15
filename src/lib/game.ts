@@ -1,83 +1,128 @@
-/** Shared game constants - TypeScript port of server/src/config/constants.js (PLANS, XP_LEVELS, BADGES). */
+export type PlanId = "free" | "starter" | "pro" | "pro_annual";
 
-export const PLANS = {
+export interface PlanDefinition {
+  id: PlanId;
+  name: string;
+  interval: string;
+  price: number;
+  priceInr: number;
+  durationDays: number;
+  atsScansPerMonth: number;
+  mockInterviewsPerMonth: number;
+  limits: {
+    atsScans: number;
+    mockInterviews: number;
+    mentorMessages: number;
+    voiceSessions: number;
+    resumes: number;
+    [key: string]: number;
+  };
+}
+
+export const PLANS: Record<string, PlanDefinition> = {
   free: {
     id: "free",
     name: "Free",
+    interval: "forever",
     price: 0,
-    interval: "month",
-    features: ["3 resumes", "5 AI chats/month", "3 interviews/month", "Basic analytics"],
-    limits: { resumes: 3, chats: 5, interviews: 3, downloads: 5 },
+    priceInr: 0,
+    durationDays: 0,
+    atsScansPerMonth: 3,
+    mockInterviewsPerMonth: 2,
+    limits: { atsScans: 3, mockInterviews: 2, mentorMessages: 25, voiceSessions: 3, resumes: 2 },
   },
   starter: {
     id: "starter",
     name: "Starter",
-    price: 199,
     interval: "month",
-    features: ["10 resumes", "20 AI chats/day", "10 interviews/month", "Advanced ATS scan", "All templates", "Skill diagnostics"],
-    limits: { resumes: 10, chats: -1, interviews: 10, downloads: 20 },
+    price: 199,
+    priceInr: 199,
+    durationDays: 30,
+    atsScansPerMonth: 15,
+    mockInterviewsPerMonth: 10,
+    limits: { atsScans: 15, mockInterviews: 10, mentorMessages: 100, voiceSessions: 15, resumes: 10 },
   },
   pro: {
     id: "pro",
     name: "Pro",
-    price: 499,
     interval: "month",
-    features: ["Unlimited resumes", "Unlimited AI chats", "Unlimited interviews", "Advanced analytics", "PDF & DOCX export", "Priority support"],
-    limits: { resumes: -1, chats: -1, interviews: -1, downloads: -1 },
+    price: 499,
+    priceInr: 499,
+    durationDays: 30,
+    atsScansPerMonth: 999,
+    mockInterviewsPerMonth: 999,
+    limits: { atsScans: 999, mockInterviews: 999, mentorMessages: 999, voiceSessions: 999, resumes: 50 },
   },
   pro_annual: {
     id: "pro_annual",
     name: "Pro Annual",
-    price: 3999,
     interval: "year",
-    features: ["Everything in Pro", "Billed yearly - save 33%", "Unlimited resumes", "Unlimited AI chats", "Unlimited interviews", "Priority support"],
-    limits: { resumes: -1, chats: -1, interviews: -1, downloads: -1 },
+    price: 3999,
+    priceInr: 3999,
+    durationDays: 365,
+    atsScansPerMonth: 999,
+    mockInterviewsPerMonth: 999,
+    limits: { atsScans: 999, mockInterviews: 999, mentorMessages: 999, voiceSessions: 999, resumes: 100 },
   },
-} as const;
+};
 
-export type PlanId = keyof typeof PLANS;
-
-export const XP_LEVELS = [
-  { level: "Beginner", minXp: 0, color: "#94A3B8" },
-  { level: "Hustler", minXp: 500, color: "#2563EB" },
-  { level: "CareerPro", minXp: 2000, color: "#2563EB" },
-  { level: "Elite", minXp: 5000, color: "#2563EB" },
-];
-
-export function levelFor(xp: number): { level: string; minXp: number; nextMinXp: number | null; progress: number } {
-  let current = XP_LEVELS[0];
-  let next: { minXp: number } | null = null;
-  for (let i = 0; i < XP_LEVELS.length; i++) {
-    if (xp >= XP_LEVELS[i].minXp) {
-      current = XP_LEVELS[i];
-      next = XP_LEVELS[i + 1] ?? null;
-    }
-  }
-  const progress = next ? Math.min(1, (xp - current.minXp) / (next.minXp - current.minXp)) : 1;
-  return { level: current.level, minXp: current.minXp, nextMinXp: next?.minXp ?? null, progress };
+export interface BadgeCatalogSeed {
+  id: string;
+  name: string;
+  description: string;
+  category: string;
+  icon: string;
+  xp: number;
+  xpReward: number;
+  tier: string;
 }
 
-/**
- * Canonical badge catalog - the single definition of every badge the app can
- * award. `prisma/seed.ts` mirrors this into the `Achievement` table (the
- * admin-managed catalog), and `/api/content/achievements` + `/api/gamify/badges`
- * fall back to this list when the table is empty. Ids must stay stable: they
- * are the foreign keys `badge_unlocks` rows point at.
- */
-export const BADGES = [
-  { id: "first_quiz", name: "First Quiz", description: "Complete your first assessment", icon: "🎯", xpReward: 25, category: "milestone" },
-  { id: "first_aptitude", name: "Aptitude Starter", description: "Complete your first aptitude test", icon: "🧮", xpReward: 25, category: "milestone" },
-  { id: "first_skill_test", name: "Skill Tester", description: "Complete your first skill test", icon: "🛠️", xpReward: 25, category: "milestone" },
-  { id: "first_interview", name: "First Interview", description: "Complete your first interview", icon: "🎤", xpReward: 25, category: "milestone" },
-  { id: "first_resume", name: "First Draft", description: "Created your first resume", icon: "📄", xpReward: 50, category: "milestone" },
-  { id: "perfect_score", name: "Perfect Score", description: "Score 100% on any test", icon: "💯", xpReward: 100, category: "excellence" },
-  { id: "streak_3", name: "Getting Started", description: "3-day learning streak", icon: "🔥", xpReward: 25, category: "streak" },
-  { id: "streak_7", name: "Week Warrior", description: "7-day learning streak", icon: "🔥", xpReward: 200, category: "streak" },
-  { id: "streak_30", name: "Monthly Champion", description: "30-day learning streak", icon: "💪", xpReward: 500, category: "streak" },
-  { id: "aptitude_10", name: "Question Crusher", description: "Answer 10 aptitude questions", icon: "📚", xpReward: 50, category: "aptitude" },
-  { id: "aptitude_100", name: "Aptitude Veteran", description: "Answer 100 aptitude questions", icon: "🎓", xpReward: 150, category: "aptitude" },
-  { id: "aptitude_ace", name: "Aptitude Ace", description: "Scored 90%+ on an aptitude test", icon: "🧠", xpReward: 100, category: "aptitude" },
-  { id: "resume_score_90", name: "ATS Ready", description: "Reach a 90+ ATS score", icon: "⚡", xpReward: 100, category: "resume" },
-  { id: "fast_learner", name: "Fast Learner", description: "Complete 3 activities in a single day", icon: "🚀", xpReward: 50, category: "consistency" },
-  { id: "skill_mastery", name: "Skill Master", description: "Score 80%+ on the 50-question final assessment and complete the mastery loop", icon: "🎓", xpReward: 300, category: "excellence" },
+export const BADGES: BadgeCatalogSeed[] = [
+  {
+    id: "quick-learner",
+    name: "Quick Learner",
+    description: "Completed your first timed baseline assessment with verified accuracy.",
+    category: "Achievements",
+    icon: "star",
+    xp: 50,
+    xpReward: 50,
+    tier: "Bronze",
+  },
+  {
+    id: "top-performer",
+    name: "Top Performer",
+    description: "Reached Top 3 in the Global Cohort XP Rankings.",
+    category: "Credentials",
+    icon: "crown",
+    xp: 50,
+    xpReward: 50,
+    tier: "Silver",
+  },
+  {
+    id: "skill-master",
+    name: "Skill Master",
+    description: "Scored 88% on your Dual-Mode Resume ATS Diagnostic scan.",
+    category: "Badges",
+    icon: "trophy",
+    xp: 25,
+    xpReward: 25,
+    tier: "Bronze",
+  },
+  {
+    id: "full-stack-pioneer",
+    name: "Full-Stack Pioneer",
+    description: "Mapped your baseline skills and target role roadmap in Skill Engine.",
+    category: "Credentials",
+    icon: "code",
+    xp: 25,
+    xpReward: 25,
+    tier: "Bronze",
+  },
 ];
+
+export function levelFor(xp: number): { level: string; name: string; title: string; nextXp: number } {
+  if (xp >= 3000) return { level: "Champion", name: "Champion", title: "Champion", nextXp: 5000 };
+  if (xp >= 800) return { level: "Hustler", name: "Hustler", title: "Hustler", nextXp: 3000 };
+  if (xp >= 300) return { level: "Builder", name: "Builder", title: "Builder", nextXp: 800 };
+  return { level: "Beginner", name: "Beginner", title: "Beginner", nextXp: 300 };
+}
