@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "AKS",
+    "question": "What does AKS stand for in Azure?",
+    "options": [
+      "Azure Kubernetes Service",
+      "Azure Kernel System",
+      "Azure Key Store",
+      "Azure Kubernetes Solution"
+    ],
+    "correctAnswer": "Azure Kubernetes Service",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which command-line tool is primarily used to interact with Kubernetes clusters?",
+    "options": [
+      "az",
+      "kubectl",
+      "docker",
+      "terraform"
+    ],
+    "correctAnswer": "kubectl",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "In an AKS cluster, who manages the Kubernetes control plane?",
+    "options": [
+      "The user",
+      "Microsoft",
+      "Community",
+      "Docker Inc."
+    ],
+    "correctAnswer": "Microsoft",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the fundamental unit of deployment in Kubernetes and AKS?",
+    "options": [
+      "Container",
+      "Pod",
+      "Node",
+      "Cluster"
+    ],
+    "correctAnswer": "Pod",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which Azure CLI command is used to create a new AKS cluster?",
+    "options": [
+      "az aks create",
+      "az k8s create",
+      "az cluster create",
+      "az aks new"
+    ],
+    "correctAnswer": "az aks create",
+    "topic": "Deployment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What Azure service is typically used to store container images for an AKS cluster?",
+    "options": [
+      "Azure Blob Storage",
+      "Azure Container Registry (ACR)",
+      "Azure Managed Disks",
+      "Azure File Storage"
+    ],
+    "correctAnswer": "Azure Container Registry (ACR)",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which component represents an individual virtual machine worker node in an AKS cluster?",
+    "options": [
+      "Control plane",
+      "Node pool",
+      "Pod",
+      "Namespace"
+    ],
+    "correctAnswer": "Node pool",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What type of IP addressing does Kubenet use by default for pod networking in AKS?",
+    "options": [
+      "Azure Virtual Network IP",
+      "NAT IP address space",
+      "Public IP",
+      "Loopback IP"
+    ],
+    "correctAnswer": "NAT IP address space",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which Azure CLI command downloads credentials to connect to your AKS cluster via kubectl?",
+    "options": [
+      "az aks get-credentials",
+      "az aks fetch-config",
+      "az aks connect",
+      "az k8s credentials"
+    ],
+    "correctAnswer": "az aks get-credentials",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the name of the managed Azure monitoring service integrated with AKS for logs and metrics?",
+    "options": [
+      "Azure Monitor for containers",
+      "Log Analytics Workspace",
+      "Application Insights",
+      "Azure Sentinel"
+    ],
+    "correctAnswer": "Azure Monitor for containers",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which Kubernetes object is used to expose an application running on a set of Pods as a network service?",
+    "options": [
+      "Ingress",
+      "Service",
+      "Deployment",
+      "Volume"
+    ],
+    "correctAnswer": "Service",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Can you run Windows Server containers in addition to Linux containers in AKS?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in development",
+      "Only via third-party add-ons"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Node Pools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What tool does Azure Portal provide as an in-browser shell to manage AKS with Azure CLI and kubectl?",
+    "options": [
+      "Azure PowerShell",
+      "Azure Cloud Shell",
+      "Azure Terminal",
+      "Bash on Azure"
+    ],
+    "correctAnswer": "Azure Cloud Shell",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What Kubernetes object ensures that a specified number of pod replicas are running at any given time?",
+    "options": [
+      "DaemonSet",
+      "Deployment",
+      "StatefulSet",
+      "Job"
+    ],
+    "correctAnswer": "Deployment",
+    "topic": "Workloads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which Azure region feature allows you to distribute AKS node pools across multiple datacenters for high availability?",
+    "options": [
+      "Availability Zones",
+      "Region Pairs",
+      "Update Domains",
+      "Fault Domains"
+    ],
+    "correctAnswer": "Availability Zones",
+    "topic": "High Availability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which CNI plugin allows AKS pods to get direct IP addresses from the Azure Virtual Network (VNet)?",
+    "options": [
+      "Kubenet",
+      "Azure CNI",
+      "Calico",
+      "Flannel"
+    ],
+    "correctAnswer": "Azure CNI",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What feature enables automatic scaling of the number of nodes in an AKS node pool based on resource demand?",
+    "options": [
+      "Horizontal Pod Autoscaler",
+      "Cluster Autoscaler",
+      "Virtual Nodes",
+      "KEDA"
+    ],
+    "correctAnswer": "Cluster Autoscaler",
+    "topic": "Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "How does Azure AD (Entra ID) integration improve AKS security?",
+    "options": [
+      "Encrypts cluster storage",
+      "Provides RBAC using Azure AD identities",
+      "Automates container builds",
+      "Replaces kubectl"
+    ],
+    "correctAnswer": "Provides RBAC using Azure AD identities",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the purpose of an AKS Private Cluster?",
+    "options": [
+      "It hides the worker nodes from Azure",
+      "Network traffic between the API server and node pools is kept on a private network",
+      "It encrypts all container images",
+      "It runs completely offline without internet"
+    ],
+    "correctAnswer": "Network traffic between the API server and node pools is kept on a private network",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which Kubernetes feature is used in conjunction with Azure Disk or Azure Files to provide persistent storage?",
+    "options": [
+      "PersistentVolumeClaim (PVC)",
+      "ConfigMap",
+      "Secret",
+      "Ingress Controller"
+    ],
+    "correctAnswer": "PersistentVolumeClaim (PVC)",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is Azure Policy for AKS used for?",
+    "options": [
+      "Monitoring cluster performance",
+      "Enforcing at-scale governance and guardrails on clusters",
+      "Managing network firewalls",
+      "Provisioning virtual machines"
+    ],
+    "correctAnswer": "Enforcing at-scale governance and guardrails on clusters",
+    "topic": "Governance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the main advantage of using Azure Container Registry (ACR) Tasks with AKS?",
+    "options": [
+      "Faster pod startup times",
+      "Automated container image building and patching in the cloud",
+      "Direct integration with Azure SQL",
+      "Automatic cluster scaling"
+    ],
+    "correctAnswer": "Automated container image building and patching in the cloud",
+    "topic": "CI/CD",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which add-on allows AKS to scale pods based on external event sources like Azure Service Bus or Kafka?",
+    "options": [
+      "Cluster Autoscaler",
+      "KEDA (Kubernetes Event-driven Autoscaling)",
+      "Horizontal Pod Autoscaler",
+      "Virtual Kubelet"
+    ],
+    "correctAnswer": "KEDA (Kubernetes Event-driven Autoscaling)",
+    "topic": "Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the function of the `kube-proxy` component in an AKS node?",
+    "options": [
+      "Manages storage volumes",
+      "Maintains network rules on nodes for pod communication",
+      "Handles API requests",
+      "Monitors node health"
+    ],
+    "correctAnswer": "Maintains network rules on nodes for pod communication",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "How can you securely inject secrets like database connection strings into AKS pods without storing them in plain text manifests?",
+    "options": [
+      "Using Azure Key Vault Provider for Secrets Store CSI Driver",
+      "Using ConfigMaps",
+      "Using Docker volumes",
+      "Using Environment variables in Dockerfile"
+    ],
+    "correctAnswer": "Using Azure Key Vault Provider for Secrets Store CSI Driver",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What type of workload should be used in Kubernetes for stateful applications requiring stable network identifiers and persistent storage?",
+    "options": [
+      "Deployment",
+      "DaemonSet",
+      "StatefulSet",
+      "Job"
+    ],
+    "correctAnswer": "StatefulSet",
+    "topic": "Workloads",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the purpose of Azure App Gateway Ingress Controller (AGIC) in AKS?",
+    "options": [
+      "It manages node scaling",
+      "It allows customers to leverage Azure Application Gateway L7 load balancer for traffic routing",
+      "It provides internal pod networking",
+      "It handles cluster authentication"
+    ],
+    "correctAnswer": "It allows customers to leverage Azure Application Gateway L7 load balancer for traffic routing",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Which feature allows an AKS pod to securely access Azure services (like Azure Storage or Key Vault) using an Azure AD identity without managing credentials?",
+    "options": [
+      "Managed Identities for Azure Resources / Pod Managed Identities",
+      "Service Principals",
+      "Storage Account Keys",
+      "Basic Authentication"
+    ],
+    "correctAnswer": "Managed Identities for Azure Resources / Pod Managed Identities",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What does a Kubernetes NetworkPolicy do in an AKS cluster?",
+    "options": [
+      "Controls traffic flow at the IP address or port level between pods",
+      "Manages cloud firewall rules",
+      "Sets up virtual networks",
+      "Configures DNS resolution"
+    ],
+    "correctAnswer": "Controls traffic flow at the IP address or port level between pods",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What command would you use to upgrade the Kubernetes version of an existing AKS cluster?",
+    "options": [
+      "az aks upgrade",
+      "az aks update-version",
+      "kubectl upgrade cluster",
+      "az k8s upgrade"
+    ],
+    "correctAnswer": "az aks upgrade",
+    "topic": "Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "How does Azure Container Storage (integrated with AKS) leverage Azure Disks?",
+    "options": [
+      "By pooling block storage for high-performance stateful workloads directly inside containers",
+      "By replacing standard Kubernetes PVCs",
+      "By converting blob storage into block storage",
+      "By backing up cluster control plane data"
+    ],
+    "correctAnswer": "By pooling block storage for high-performance stateful workloads directly inside containers",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "When designing an AKS cluster using Azure CNI, what is a primary capacity planning concern?",
+    "options": [
+      "Running out of CPU cores on the master nodes",
+      "IP address exhaustion in the Azure VNet subnet due to allocating IPs per pod",
+      "Disk IOPS limits on the container registry",
+      "Running out of public IP addresses for egress traffic"
+    ],
+    "correctAnswer": "IP address exhaustion in the Azure VNet subnet due to allocating IPs per pod",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the architectural mechanism behind Azure Virtual Nodes in AKS?",
+    "options": [
+      "Running additional physical nodes in Azure data centers",
+      "Integrating Virtual Kubelet to instantly provision serverless container instances (ACI)",
+      "Using Azure Container Apps as worker nodes",
+      "Emulating Linux kernels on Windows nodes"
+    ],
+    "correctAnswer": "Integrating Virtual Kubelet to instantly provision serverless container instances (ACI)",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "How does Cilium with eBPF data plane improve networking performance in AKS compared to traditional iptables?",
+    "options": [
+      "By bypassing the Linux kernel network stack entirely for faster routing and enhanced security",
+      "By replacing the container runtime with Docker",
+      "By encrypting all cluster storage at rest",
+      "By offloading API server requests to Azure DNS"
+    ],
+    "correctAnswer": "By bypassing the Linux kernel network stack entirely for faster routing and enhanced security",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the recommended approach for upgrading node operating system images in AKS without disrupting running workloads?",
+    "options": [
+      "az aks nodepool upgrade with image version, or using Azure Auto-Upgrade channel for node image",
+      "Deleting the cluster and recreating it",
+      "Running `kubectl rolling-update` on nodes",
+      "Manually SSHing into each node to run apt-get upgrade"
+    ],
+    "correctAnswer": "az aks nodepool upgrade with image version, or using Azure Auto-Upgrade channel for node image",
+    "topic": "Maintenance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What security benefit does Confidential Computing nodes (AMD SEV-SNP or Intel SGX) provide in AKS?",
+    "options": [
+      "Hardware-based memory encryption protecting data in use from malicious hypervisors or administrators",
+      "Automatic DDoS protection for ingress traffic",
+      "Zero-day vulnerability patching of container images",
+      "Isolation of master nodes from worker nodes"
+    ],
+    "correctAnswer": "Hardware-based memory encryption protecting data in use from malicious hypervisors or administrators",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the role of the `kube-apiserver` in the AKS control plane managed architecture?",
+    "options": [
+      "It exposes the Kubernetes API and acts as the frontend for the control plane",
+      "It schedules pods to specific nodes",
+      "It executes container runtimes",
+      "It routes external traffic to cluster services"
+    ],
+    "correctAnswer": "It exposes the Kubernetes API and acts as the frontend for the control plane",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "How can you implement strict egress traffic restrictions from an AKS cluster to specific external fully qualified domain names (FQDNs)?",
+    "options": [
+      "Using Azure Firewall or an egress-filtering proxy combined with AKS Outbound Type UserDefinedRouting",
+      "Using standard Kubernetes Services",
+      "Using Azure Load Balancer rules",
+      "Using Azure Monitor alerts"
+    ],
+    "correctAnswer": "Using Azure Firewall or an egress-filtering proxy combined with AKS Outbound Type UserDefinedRouting",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What occurs during an AKS control plane automatic maintenance window?",
+    "options": [
+      "Microsoft patches and updates the Kubernetes master components without disrupting node pool workloads",
+      "All worker nodes are rebooted simultaneously",
+      "Container images in ACR are rebuilt",
+      "Cluster networking is completely reconfigured"
+    ],
+    "correctAnswer": "Microsoft patches and updates the Kubernetes master components without disrupting node pool workloads",
+    "topic": "Maintenance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the primary purpose of BYO (Bring Your Own) CNI in AKS?",
+    "options": [
+      "To allow integration with third-party Kubernetes CNI plugins like Calico or Cilium instead of default Azure CNI",
+      "To use custom virtual machines for control plane nodes",
+      "To bypass Azure Active Directory authentication",
+      "To store container logs in external SIEM tools"
+    ],
+    "correctAnswer": "To allow integration with third-party Kubernetes CNI plugins like Calico or Cilium instead of default Azure CNI",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "How do you troubleshoot a Node NotReady condition in AKS caused by disk pressure or memory pressure?",
+    "options": [
+      "Inspect kubelet logs on the affected node via SSH/serial console or check Azure Monitor metrics for resource exhaustion",
+      "Restart the Azure subscription",
+      "Scale up the AKS control plane tier",
+      "Recreate the Ingress Controller"
+    ],
+    "correctAnswer": "Inspect kubelet logs on the affected node via SSH/serial console or check Azure Monitor metrics for resource exhaustion",
+    "topic": "Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the function of Azure Key Vault Secrets Provider CSI driver DaemonSet pods running on each AKS node?",
+    "options": [
+      "To sync secrets from Azure Key Vault into Kubernetes volume mounts or ephemeral memory",
+      "To encrypt the etcd database on the control plane",
+      "To manage SSL certificates for the API server",
+      "To authenticate kubectl users against Azure AD"
+    ],
+    "correctAnswer": "To sync secrets from Azure Key Vault into Kubernetes volume mounts or ephemeral memory",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "Why would an administrator configure multiple node pools with taint and toleration strategies in AKS?",
+    "options": [
+      "To dedicate specific worker node pools to specific workloads and prevent other pods from scheduling on them",
+      "To encrypt network traffic between pods",
+      "To increase the Kubernetes API server throughput",
+      "To automate backup schedules for persistent volumes"
+    ],
+    "correctAnswer": "To dedicate specific worker node pools to specific workloads and prevent other pods from scheduling on them",
+    "topic": "Node Pools",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "What is the implication of using Azure CNI Overlay mode in AKS?",
+    "options": [
+      "Pods receive IP addresses from a private overlay network CIDR, while nodes receive IPs from the Azure VNet, reducing VNet IP consumption",
+      "Pods share the exact same IP as the host node",
+      "Nodes receive public IP addresses directly",
+      "Kubenet is used for node communication instead"
+    ],
+    "correctAnswer": "Pods receive IP addresses from a private overlay network CIDR, while nodes receive IPs from the Azure VNet, reducing VNet IP consumption",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AKS",
+    "question": "How does the Containerd runtime integrated into AKS handle container lifecycle operations compared to legacy Docker?",
+    "options": [
+      "It manages containers directly via OCI-compliant runtimes (runc), offering lower latency and reduced resource overhead",
+      "It requires the Docker daemon to be running on the host OS",
+      "It only supports Windows Server containers",
+      "It bypasses the Linux kernel entirely"
+    ],
+    "correctAnswer": "It manages containers directly via OCI-compliant runtimes (runc), offering lower latency and reduced resource overhead",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

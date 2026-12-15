@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Caching",
+    "question": "What is the primary purpose of a cache in computer systems?",
+    "options": [
+      "To permanently store all system data",
+      "To store frequently accessed data for faster retrieval",
+      "To encrypt sensitive information",
+      "To compress files to save disk space"
+    ],
+    "correctAnswer": "To store frequently accessed data for faster retrieval",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which of the following is a common in-memory data store often used for caching?",
+    "options": [
+      "MySQL",
+      "Redis",
+      "Apache Hadoop",
+      "Elasticsearch"
+    ],
+    "correctAnswer": "Redis",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What does 'TTL' stand for in the context of caching?",
+    "options": [
+      "Time to Live",
+      "Transfer Transport Layer",
+      "Total Transaction Limit",
+      "Type-Token Logic"
+    ],
+    "correctAnswer": "Time to Live",
+    "topic": "Expiration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "In a cache-aside architecture, who is typically responsible for updating the cache?",
+    "options": [
+      "The database engine",
+      "The operating system",
+      "The application code",
+      "The hardware CPU"
+    ],
+    "correctAnswer": "The application code",
+    "topic": "Patterns",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What happens during a 'cache hit'?",
+    "options": [
+      "The requested data is not found in the cache",
+      "The requested data is successfully found in the cache",
+      "The cache server crashes due to high traffic",
+      "The cache data is successfully written to the database"
+    ],
+    "correctAnswer": "The requested data is successfully found in the cache",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What happens during a 'cache miss'?",
+    "options": [
+      "The requested data is found in the cache immediately",
+      "The requested data is not found in the cache, requiring a fetch from the primary source",
+      "The cache has expired entirely",
+      "The database fails to respond"
+    ],
+    "correctAnswer": "The requested data is not found in the cache, requiring a fetch from the primary source",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which layer of the CPU is typically the fastest and closest to the processing units?",
+    "options": [
+      "L3 Cache",
+      "Main RAM",
+      "L1 Cache",
+      "Hard Disk Drive"
+    ],
+    "correctAnswer": "L1 Cache",
+    "topic": "Hardware Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which HTTP header is commonly used by web browsers and proxies to cache static resources?",
+    "options": [
+      "Cache-Control",
+      "User-Agent",
+      "Set-Cookie",
+      "Content-Encoding"
+    ],
+    "correctAnswer": "Cache-Control",
+    "topic": "Web Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which of the following is an example of a Content Delivery Network (CDN) used for caching web content globally?",
+    "options": [
+      "Cloudflare",
+      "Docker",
+      "Kubernetes",
+      "Jenkins"
+    ],
+    "correctAnswer": "Cloudflare",
+    "topic": "CDNs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Why is caching effective for improving application performance?",
+    "options": [
+      "It increases network latency",
+      "It replaces the need for a database completely",
+      "It retrieves data from faster storage tiers instead of slower ones",
+      "It reduces the amount of code executed"
+    ],
+    "correctAnswer": "It retrieves data from faster storage tiers instead of slower ones",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is browser caching primarily used to store?",
+    "options": [
+      "User passwords in plaintext",
+      "Static assets like images, CSS, and JavaScript files",
+      "Active database connections",
+      "Server-side environment variables"
+    ],
+    "correctAnswer": "Static assets like images, CSS, and JavaScript files",
+    "topic": "Web Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is Memcached?",
+    "options": [
+      "A relational database management system",
+      "A distributed memory object caching system",
+      "An operating system kernel module",
+      "A web application firewall"
+    ],
+    "correctAnswer": "A distributed memory object caching system",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which term describes the ratio of cache hits to total cache requests?",
+    "options": [
+      "Hit ratio or hit rate",
+      "Latency index",
+      "Throughput factor",
+      "Concurrency metric"
+    ],
+    "correctAnswer": "Hit ratio or hit rate",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "In database systems, what is a query cache used for?",
+    "options": [
+      "Storing the results of database queries to avoid re-execution",
+      "Encrypting SQL statements",
+      "Logging slow queries to a file",
+      "Backing up table structures"
+    ],
+    "correctAnswer": "Storing the results of database queries to avoid re-execution",
+    "topic": "Database Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which of the following describes cache invalidation?",
+    "options": [
+      "Removing or updating cached data when the underlying source changes",
+      "Adding new items to an empty cache",
+      "Increasing the cache memory size",
+      "Deleting all logs on a server"
+    ],
+    "correctAnswer": "Removing or updating cached data when the underlying source changes",
+    "topic": "Invalidation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which eviction policy removes the item that has not been used for the longest period of time?",
+    "options": [
+      "FIFO",
+      "LRU",
+      "LFU",
+      "Random Replacement"
+    ],
+    "correctAnswer": "LRU",
+    "topic": "Eviction Policies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is the primary drawback of a Write-Through caching pattern?",
+    "options": [
+      "Data inconsistency between cache and database",
+      "Higher write latency because writes must go to both cache and storage",
+      "Inability to read data from the cache",
+      "Complete data loss on system reboot"
+    ],
+    "correctAnswer": "Higher write latency because writes must go to both cache and storage",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is 'Cache Stampede' (or thundering herd problem)?",
+    "options": [
+      "Multiple concurrent requests hitting the database simultaneously when a popular cache entry expires",
+      "A DDoS attack targeting the cache server",
+      "When cache memory runs out of space due to large objects",
+      "A synchronization issue in multi-threaded CPU caches"
+    ],
+    "correctAnswer": "Multiple concurrent requests hitting the database simultaneously when a popular cache entry expires",
+    "topic": "Concurrency Issues",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "How does the LFU (Least Frequently Used) eviction policy determine which item to remove?",
+    "options": [
+      "The item that was added first",
+      "The item with the lowest access count over its lifetime",
+      "The item that will not be needed for the longest time in the future",
+      "The item closest to expiring via TTL"
+    ],
+    "correctAnswer": "The item with the lowest access count over its lifetime",
+    "topic": "Eviction Policies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "In a Write-Behind (Write-Back) caching strategy, when is the primary database updated?",
+    "options": [
+      "Synchronously with every write request",
+      "Asynchronously in batches or after a delay",
+      "Only when the cache is completely full",
+      "Manually by an administrator"
+    ],
+    "correctAnswer": "Asynchronously in batches or after a delay",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is a 'Cache Penetration' attack or issue?",
+    "options": [
+      "Queries for data that does not exist anywhere, bypassing the cache and hitting the database repeatedly",
+      "Flooding the cache with expired keys",
+      "Gaining unauthorized root access to the cache server",
+      "Reading cache memory using side-channel attacks"
+    ],
+    "correctAnswer": "Queries for data that does not exist anywhere, bypassing the cache and hitting the database repeatedly",
+    "topic": "Security and Issues",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which mechanism is commonly used to mitigate Cache Penetration for non-existent keys?",
+    "options": [
+      "Bloom filters",
+      "LRU eviction",
+      "Write-Through caching",
+      "HTTP ETags"
+    ],
+    "correctAnswer": "Bloom filters",
+    "topic": "Security and Issues",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What does an HTTP 'ETag' header help with in web caching?",
+    "options": [
+      "Encrypting the response body",
+      "Validating whether cached resources have changed without re-downloading them",
+      "Setting the maximum expiration time",
+      "Compressing the payload using Gzip"
+    ],
+    "correctAnswer": "Validating whether cached resources have changed without re-downloading them",
+    "topic": "Web Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is 'Cache Avalanche'?",
+    "options": [
+      "A massive surge in network traffic",
+      "When many cached items expire at the same time, causing overwhelming database load",
+      "A hardware failure in a Redis cluster",
+      "The rapid filling of L1 CPU cache"
+    ],
+    "correctAnswer": "When many cached items expire at the same time, causing overwhelming database load",
+    "topic": "Concurrency Issues",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which mitigation strategy helps prevent Cache Avalanche?",
+    "options": [
+      "Adding random jitter or variance to cache TTL expiration times",
+      "Disabling cache expiration completely",
+      "Using a smaller cache size",
+      "Switching from Write-Through to Write-Around"
+    ],
+    "correctAnswer": "Adding random jitter or variance to cache TTL expiration times",
+    "topic": "Concurrency Issues",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is the main characteristic of a Write-Around caching pattern?",
+    "options": [
+      "Data is written directly to the database, bypassing the cache; the cache is populated only on subsequent reads",
+      "Data is written to the cache and database simultaneously",
+      "Data is written to the cache first and delayed to the database",
+      "Data is never written to the database"
+    ],
+    "correctAnswer": "Data is written directly to the database, bypassing the cache; the cache is populated only on subsequent reads",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is cache coherence in multi-processor or distributed systems?",
+    "options": [
+      "Ensuring that all caches in the system have consistent and up-to-date copies of shared data",
+      "Compressing cache data to save memory",
+      "Encrypting data stored in cache partitions",
+      "Balancing CPU load across cores"
+    ],
+    "correctAnswer": "Ensuring that all caches in the system have consistent and up-to-date copies of shared data",
+    "topic": "Distributed Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "How does a distributed cache like Redis Cluster handle data partitioning?",
+    "options": [
+      "Using consistent hashing or hash slots",
+      "Replicating every key to all nodes simultaneously",
+      "Using a centralized relational database",
+      "Storing all data on the local disk of node zero"
+    ],
+    "correctAnswer": "Using consistent hashing or hash slots",
+    "topic": "Distributed Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is the primary risk of using an asynchronous Write-Behind caching strategy?",
+    "options": [
+      "High CPU utilization on the client",
+      "Potential data loss if the cache node crashes before flushing writes to the database",
+      "Immediate database overload during normal reads",
+      "Inability to use TTL values"
+    ],
+    "correctAnswer": "Potential data loss if the cache node crashes before flushing writes to the database",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which HTTP cache directive instructs a browser or proxy that a response must be revalidated with the origin server before every use?",
+    "options": [
+      "no-cache",
+      "no-store",
+      "immutable",
+      "public"
+    ],
+    "correctAnswer": "no-cache",
+    "topic": "Web Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is Belady's Anomaly in the context of cache replacement algorithms?",
+    "options": [
+      "Increasing the cache size can sometimes result in an increase in the number of cache misses for FIFO",
+      "LRU always performs worse than Random Replacement",
+      "Cache hits decrease as network speed increases",
+      "TTL expiration causes infinite loops in CPU instructions"
+    ],
+    "correctAnswer": "Increasing the cache size can sometimes result in an increase in the number of cache misses for FIFO",
+    "topic": "Eviction Policies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which CPU cache miss category occurs because the cache size is finite and blocks must be evicted to make room for new data?",
+    "options": [
+      "Compulsory miss",
+      "Capacity miss",
+      "Conflict miss",
+      "Coherency miss"
+    ],
+    "correctAnswer": "Capacity miss",
+    "topic": "Hardware Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "In CPU caches, what characterizes a 'Conflict Miss'?",
+    "options": [
+      "The miss occurs because it is the first time the data is accessed",
+      "Multiple memory locations map to the same cache set/line, causing premature eviction in direct-mapped or set-associative caches",
+      "The cache is completely empty",
+      "Another CPU core invalidates the cache line"
+    ],
+    "correctAnswer": "Multiple memory locations map to the same cache set/line, causing premature eviction in direct-mapped or set-associative caches",
+    "topic": "Hardware Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "How does the ARC (Adaptive Replacement Cache) algorithm dynamically tune its internal behavior?",
+    "options": [
+      "By balancing between LRU (recency) and LFU (frequency) based on observed hit patterns",
+      "By using a fixed TTL for all entries",
+      "By randomly purging 50% of the cache every hour",
+      "By prioritizing larger objects over smaller objects"
+    ],
+    "correctAnswer": "By balancing between LRU (recency) and LFU (frequency) based on observed hit patterns",
+    "topic": "Eviction Policies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is the primary vulnerability of the classic Cache-Aside pattern regarding data consistency during concurrent writes?",
+    "options": [
+      "Race condition where a stale database read overwrites the cache after an update",
+      "Deadlock on database connection pools",
+      "Memory fragmentation in the caching layer",
+      "Network partition between client and cache"
+    ],
+    "correctAnswer": "Race condition where a stale database read overwrites the cache after an update",
+    "topic": "Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is 'Cache Poisoning' (or cache pollution) in web infrastructure?",
+    "options": [
+      "An attacker injecting malicious content or forged responses into a shared cache (like a CDN or proxy) so other users receive it",
+      "Filling the cache with expired keys",
+      "Purging the entire cache during peak traffic hours",
+      "Using invalid TTL formats in HTTP headers"
+    ],
+    "correctAnswer": "An attacker injecting malicious content or forged responses into a shared cache (like a CDN or proxy) so other users receive it",
+    "topic": "Security and Issues",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "In hardware caching, what is a 'Compulsory Miss' (also known as a cold miss)?",
+    "options": [
+      "A miss caused by insufficient cache capacity",
+      "The first reference to a memory block, which must be brought into the cache from main memory",
+      "A miss caused by two items mapping to the same cache set",
+      "A miss caused by cache coherency invalidations"
+    ],
+    "correctAnswer": "The first reference to a memory block, which must be brought into the cache from main memory",
+    "topic": "Hardware Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What does the 'Two-Queue (2Q)' cache replacement algorithm use to improve upon standard LRU?",
+    "options": [
+      "Two separate FIFO queues and one LRU list to distinguish between one-time accesses and frequently accessed items",
+      "Two separate threads for writing to disk",
+      "A primary cache and a secondary tape backup",
+      "Two different TTL values for read and write operations"
+    ],
+    "correctAnswer": "Two separate FIFO queues and one LRU list to distinguish between one-time accesses and frequently accessed items",
+    "topic": "Eviction Policies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "Which cache synchronization protocol is commonly used in symmetric multiprocessing (SMP) systems to maintain cache coherency using bus snooping?",
+    "options": [
+      "MESI (Modified, Exclusive, Shared, Invalid) protocol",
+      "TCP/IP sliding window protocol",
+      "Two-Phase Commit protocol",
+      "Paxos consensus algorithm"
+    ],
+    "correctAnswer": "MESI (Modified, Exclusive, Shared, Invalid) protocol",
+    "topic": "Hardware Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "In the context of CDN caching, what is 'Origin Shielding'?",
+    "options": [
+      "Encrypting traffic between the client and CDN",
+      "A caching layer placed between the CDN edge nodes and the origin server to reduce load on the origin",
+      "Blocking unauthorized IP addresses at the firewall level",
+      "Using a backup origin server for failover"
+    ],
+    "correctAnswer": "A caching layer placed between the CDN edge nodes and the origin server to reduce load on the origin",
+    "topic": "CDNs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is the purpose of the 'stale-while-revalidate' HTTP Cache-Control extension directive?",
+    "options": [
+      "It forces the server to crash if the cache is stale",
+      "It allows a cache to serve stale content immediately while asynchronously fetching and updating the resource in the background",
+      "It completely disables caching for authenticated users",
+      "It encrypts stale cache blocks"
+    ],
+    "correctAnswer": "It allows a cache to serve stale content immediately while asynchronously fetching and updating the resource in the background",
+    "topic": "Web Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is the primary challenge of maintaining consistency in distributed multi-region caching architectures?",
+    "options": [
+      "High cost of RAM",
+      "Network latency preventing instant atomic invalidations across geographic boundaries (CAP theorem trade-offs)",
+      "Inability to use TTLs across regions",
+      "Lack of cryptographic standards for cache keys"
+    ],
+    "correctAnswer": "Network latency preventing instant atomic invalidations across geographic boundaries (CAP theorem trade-offs)",
+    "topic": "Distributed Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "In CPU architecture, what is the difference between write-allocate and no-write-allocate policies on a cache write miss?",
+    "options": [
+      "Write-allocate brings the block into the cache on a miss, whereas no-write-allocate updates the lower-level memory directly without bringing the block into the cache",
+      "Write-allocate deletes the cache, no-write-allocate deletes the RAM",
+      "There is no functional difference",
+      "Write-allocate is used only for read operations"
+    ],
+    "correctAnswer": "Write-allocate brings the block into the cache on a miss, whereas no-write-allocate updates the lower-level memory directly without bringing the block into the cache",
+    "topic": "Hardware Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is the LFUCache implementation challenge regarding aging, and how is it typically solved?",
+    "options": [
+      "Frequency counts can grow indefinitely and trap old items; solved by periodic decay or aging of frequency counters",
+      "LFU requires unlimited disk storage; solved by compression",
+      "LFU cannot handle string keys; solved by hashing",
+      "LFU causes CPU deadlocks; solved by mutex locks"
+    ],
+    "correctAnswer": "Frequency counts can grow indefinitely and trap old items; solved by periodic decay or aging of frequency counters",
+    "topic": "Eviction Policies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Caching",
+    "question": "What is cache line bouncing in multi-core processor environments?",
+    "options": [
+      "When a cache line is repeatedly modified by different cores, forcing constant invalidation and transfer across the interconnect bus",
+      "When a cache overflows into main memory",
+      "When memory addresses wrap around at the hardware limit",
+      "When a cache hit ratio reaches 100%"
+    ],
+    "correctAnswer": "When a cache line is repeatedly modified by different cores, forcing constant invalidation and transfer across the interconnect bus",
+    "topic": "Hardware Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

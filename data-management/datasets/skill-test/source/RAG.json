@@ -1,0 +1,1906 @@
+[
+  {
+    "skillName": "RAG",
+    "question": "What does RAG stand for in the context of Large Language Models?",
+    "options": [
+      "Retrieval-Augmented Generation",
+      "Randomized Attention Graph",
+      "Relevance-Assessed Grammar",
+      "Retrieval-Associated Graphing"
+    ],
+    "correctAnswer": "Retrieval-Augmented Generation",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which component of a RAG system is primarily responsible for finding relevant documents?",
+    "options": [
+      "The retriever",
+      "The generator",
+      "The tokenizer",
+      "The prompt formatter"
+    ],
+    "correctAnswer": "The retriever",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary purpose of adding a retriever to an LLM?",
+    "options": [
+      "To provide external, up-to-date knowledge",
+      "To increase the model parameter count",
+      "To make training faster",
+      "To reduce the output vocabulary size"
+    ],
+    "correctAnswer": "To provide external, up-to-date knowledge",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of the following is commonly used to store vector embeddings in a RAG system?",
+    "options": [
+      "Vector database",
+      "Relational database",
+      "Spreadsheet",
+      "Cache memory"
+    ],
+    "correctAnswer": "Vector database",
+    "topic": "Vector Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a 'chunk' in the context of document processing for RAG?",
+    "options": [
+      "A small segment of a larger document",
+      "An error code during generation",
+      "A type of neural network layer",
+      "A corrupted embedding vector"
+    ],
+    "correctAnswer": "A small segment of a larger document",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which distance metric is frequently used to measure similarity between vector embeddings?",
+    "options": [
+      "Cosine similarity",
+      "Manhattan distance",
+      "Euclidean distance squared only",
+      "Hamming distance"
+    ],
+    "correctAnswer": "Cosine similarity",
+    "topic": "Embeddings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "In a basic RAG pipeline, what happens after the retriever fetches relevant text chunks?",
+    "options": [
+      "They are combined with the user query into a prompt for the generator",
+      "They are permanently deleted",
+      "They are used to train the base model from scratch",
+      "They are converted back into raw images"
+    ],
+    "correctAnswer": "They are combined with the user query into a prompt for the generator",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of these is a primary benefit of RAG over fine-tuning?",
+    "options": [
+      "Easier updating of knowledge without retraining the model",
+      "Guaranteed 100% factual accuracy",
+      "Elimination of hallucinations entirely",
+      "Lower inference latency in all scenarios"
+    ],
+    "correctAnswer": "Easier updating of knowledge without retraining the model",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is an embedding model used for in RAG?",
+    "options": [
+      "Converting text into numerical vectors",
+      "Generating the final text response",
+      "Checking grammar rules",
+      "Translating languages"
+    ],
+    "correctAnswer": "Converting text into numerical vectors",
+    "topic": "Embeddings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does 'Top-K' refer to in a vector search context?",
+    "options": [
+      "The number of most similar chunks to retrieve",
+      "The maximum temperature of the LLM",
+      "The top layer of the neural network",
+      "The total number of tokens in a prompt"
+    ],
+    "correctAnswer": "The number of most similar chunks to retrieve",
+    "topic": "Retrieval",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of the following file formats is commonly ingested into a RAG pipeline?",
+    "options": [
+      "PDF",
+      "JPEG",
+      "MP4",
+      "ZIP"
+    ],
+    "correctAnswer": "PDF",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is 'hallucination' in LLMs that RAG aims to mitigate?",
+    "options": [
+      "Generating plausible-sounding but factually incorrect information",
+      "Crashing during inference",
+      "Running out of GPU memory",
+      "Translating text incorrectly"
+    ],
+    "correctAnswer": "Generating plausible-sounding but factually incorrect information",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which tool is an open-source framework frequently used for building RAG applications?",
+    "options": [
+      "LangChain",
+      "Photoshop",
+      "Docker",
+      "Kubernetes"
+    ],
+    "correctAnswer": "LangChain",
+    "topic": "Frameworks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the role of the generator in RAG?",
+    "options": [
+      "To produce a coherent response based on the retrieved context and query",
+      "To search the database for keywords",
+      "To split documents into chunks",
+      "To calculate embedding similarities"
+    ],
+    "correctAnswer": "To produce a coherent response based on the retrieved context and query",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Why is document chunking necessary in RAG?",
+    "options": [
+      "To fit within embedding model token limits and improve retrieval precision",
+      "To make files look cleaner",
+      "To encrypt user data",
+      "To reduce storage space on hard drives"
+    ],
+    "correctAnswer": "To fit within embedding model token limits and improve retrieval precision",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a vector database optimized for?",
+    "options": [
+      "Similarity search on high-dimensional vectors",
+      "Executing complex SQL joins",
+      "Rendering 3D graphics",
+      "Streaming video content"
+    ],
+    "correctAnswer": "Similarity search on high-dimensional vectors",
+    "topic": "Vector Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which framework, similar to LangChain, is widely used for building LLM and RAG apps?",
+    "options": [
+      "LlamaIndex",
+      "React",
+      "Angular",
+      "Spring Boot"
+    ],
+    "correctAnswer": "LlamaIndex",
+    "topic": "Frameworks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary input to a RAG retriever?",
+    "options": [
+      "The user query",
+      "The final generated answer",
+      "The system error log",
+      "The vector database index configuration"
+    ],
+    "correctAnswer": "The user query",
+    "topic": "Retrieval",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "In RAG, what does context window refer to?",
+    "options": [
+      "The maximum number of tokens an LLM can process at once",
+      "The GUI window of the application",
+      "The physical display size of the monitor",
+      "The temporal range of retrieved documents"
+    ],
+    "correctAnswer": "The maximum number of tokens an LLM can process at once",
+    "topic": "Generation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of these is a popular standalone vector database?",
+    "options": [
+      "Pinecone",
+      "SQLite",
+      "MongoDB",
+      "Redis"
+    ],
+    "correctAnswer": "Pinecone",
+    "topic": "Vector Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does metadata filtering involve in RAG?",
+    "options": [
+      "Filtering retrieved chunks based on attributes like date, author, or source",
+      "Removing stopwords from the prompt",
+      "Compressing embedding vectors",
+      "Translating metadata into other languages"
+    ],
+    "correctAnswer": "Filtering retrieved chunks based on attributes like date, author, or source",
+    "topic": "Retrieval",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of the following describes sparse retrieval methods like BM25?",
+    "options": [
+      "Keyword-based matching using term frequencies",
+      "Neural network embedding matching",
+      "Deep learning attention mechanisms",
+      "Cosine similarity calculation on dense vectors"
+    ],
+    "correctAnswer": "Keyword-based matching using term frequencies",
+    "topic": "Retrieval",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the main output of a RAG pipeline?",
+    "options": [
+      "A natural language answer grounded in retrieved context",
+      "A raw list of vector coordinates",
+      "A compiled binary file",
+      "An SQL query statement"
+    ],
+    "correctAnswer": "A natural language answer grounded in retrieved context",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which vector database is an open-source extension for PostgreSQL?",
+    "options": [
+      "pgvector",
+      "PostGIS",
+      "TimescaleDB",
+      "Citus"
+    ],
+    "correctAnswer": "pgvector",
+    "topic": "Vector Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is prompt stuffing in RAG?",
+    "options": [
+      "Placing retrieved context directly into the prompt template sent to the LLM",
+      "Hiding malicious instructions in user queries",
+      "Exceeding the token limit intentionally",
+      "Encrypting the prompt"
+    ],
+    "correctAnswer": "Placing retrieved context directly into the prompt template sent to the LLM",
+    "topic": "Generation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Why might text cleaning be performed before chunking documents?",
+    "options": [
+      "To remove irrelevant artifacts like headers, footers, and noise",
+      "To make the file size larger",
+      "To encrypt the document text",
+      "To change the document language"
+    ],
+    "correctAnswer": "To remove irrelevant artifacts like headers, footers, and noise",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of the following is an open-source vector database?",
+    "options": [
+      "Chroma",
+      "Pinecone",
+      "Cohere Embed",
+      "OpenAI API"
+    ],
+    "correctAnswer": "Chroma",
+    "topic": "Vector Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is text-to-vector embedding conversion often called?",
+    "options": [
+      "Vectorization",
+      "Tokenization",
+      "Quantization",
+      "Binarization"
+    ],
+    "correctAnswer": "Vectorization",
+    "topic": "Embeddings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary role of an embedding model?",
+    "options": [
+      "Mapping semantic meaning to high-dimensional space",
+      "Checking spelling and grammar",
+      "Translating programming languages",
+      "Optimizing CPU usage"
+    ],
+    "correctAnswer": "Mapping semantic meaning to high-dimensional space",
+    "topic": "Embeddings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does a RAG system do when the user asks a question outside its knowledge base?",
+    "options": [
+      "It may state it doesn't know or attempt to answer based on general LLM knowledge",
+      "It crashes immediately",
+      "It formats the hard drive",
+      "It automatically generates new source documents"
+    ],
+    "correctAnswer": "It may state it doesn't know or attempt to answer based on general LLM knowledge",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of the following is a common open-source embedding model provider?",
+    "options": [
+      "Hugging Face",
+      "Microsoft Excel",
+      "Adobe Acrobat",
+      "Oracle"
+    ],
+    "correctAnswer": "Hugging Face",
+    "topic": "Embeddings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does chunk overlap mean?",
+    "options": [
+      "Sharing a small number of tokens between consecutive chunks to preserve context",
+      "Duplicating entire databases",
+      "Overwriting vector indices",
+      "Running two retrievers simultaneously"
+    ],
+    "correctAnswer": "Sharing a small number of tokens between consecutive chunks to preserve context",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of these is an advantage of local vector databases for RAG?",
+    "options": [
+      "Data privacy and offline accessibility",
+      "Infinite cloud scalability without cost",
+      "Zero maintenance required ever",
+      "Automatic generation of source data"
+    ],
+    "correctAnswer": "Data privacy and offline accessibility",
+    "topic": "Vector Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the term for searching based on exact keyword matches rather than semantic meaning?",
+    "options": [
+      "Lexical search",
+      "Semantic search",
+      "Vector search",
+      "Neural search"
+    ],
+    "correctAnswer": "Lexical search",
+    "topic": "Retrieval",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a major limitation of relying solely on the LLM's pre-trained memory?",
+    "options": [
+      "Knowledge cutoff and potential for hallucinations",
+      "Inability to output text in English",
+      "Excessive speed during inference",
+      "Lack of any programming capabilities"
+    ],
+    "correctAnswer": "Knowledge cutoff and potential for hallucinations",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which parameter typically controls the randomness of the LLM's generated output in RAG?",
+    "options": [
+      "Temperature",
+      "Top-K",
+      "Chunk size",
+      "Embedding dimension"
+    ],
+    "correctAnswer": "Temperature",
+    "topic": "Generation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary function of a document loader in a RAG ingestion pipeline?",
+    "options": [
+      "To read raw files from various formats into text objects",
+      "To generate vector embeddings",
+      "To query the vector store",
+      "To evaluate answer accuracy"
+    ],
+    "correctAnswer": "To read raw files from various formats into text objects",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of the following companies provides widely used embedding and LLM APIs often used in RAG?",
+    "options": [
+      "OpenAI",
+      "Cisco",
+      "Intel",
+      "AMD"
+    ],
+    "correctAnswer": "OpenAI",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does semantic search aim to understand?",
+    "options": [
+      "The intent and contextual meaning behind words",
+      "The exact spelling of keywords",
+      "The file size of documents",
+      "The author's email address"
+    ],
+    "correctAnswer": "The intent and contextual meaning behind words",
+    "topic": "Retrieval",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Why might a developer use a smaller chunk size?",
+    "options": [
+      "To capture more granular, specific information",
+      "To fit entire books into a single embedding",
+      "To slow down retrieval speed",
+      "To eliminate the need for an LLM"
+    ],
+    "correctAnswer": "To capture more granular, specific information",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the standard output format of an embedding model?",
+    "options": [
+      "A list of floating-point numbers",
+      "A structured JSON object with boolean flags",
+      "An HTML webpage",
+      "A compiled executable"
+    ],
+    "correctAnswer": "A list of floating-point numbers",
+    "topic": "Embeddings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the purpose of citing sources in a RAG response?",
+    "options": [
+      "To enable users to verify information against the original documents",
+      "To increase the token count",
+      "To bypass API rate limits",
+      "To train a new embedding model"
+    ],
+    "correctAnswer": "To enable users to verify information against the original documents",
+    "topic": "Generation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which of the following is considered an unstructured data source for RAG?",
+    "options": [
+      "Plain text documents and PDFs",
+      "A strictly normalized SQL table",
+      "A CSV file with fixed schema",
+      "An enumerated list in a database"
+    ],
+    "correctAnswer": "Plain text documents and PDFs",
+    "topic": "Data Ingestion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does a re-ranker do in an advanced RAG pipeline?",
+    "options": [
+      "Scores and re-orders retrieved chunks for optimal relevance before generation",
+      "Translates the chunks into another language",
+      "Removes all punctuation",
+      "Deletes redundant documents from the database"
+    ],
+    "correctAnswer": "Scores and re-orders retrieved chunks for optimal relevance before generation",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the 'Lost in the Middle' phenomenon in LLMs and RAG?",
+    "options": [
+      "LLMs tend to pay less attention to information located in the middle of long contexts",
+      "Vectors get lost during database indexing",
+      "Queries are lost if they are too short",
+      "Chunks overlap incorrectly in the middle of documents"
+    ],
+    "correctAnswer": "LLMs tend to pay less attention to information located in the middle of long contexts",
+    "topic": "Generation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Which indexing algorithm is commonly used for approximate nearest neighbor (ANN) search in vector databases?",
+    "options": [
+      "HNSW (Hierarchical Navigable Small World)",
+      "B-Tree",
+      "Binary Search",
+      "Bubble Sort"
+    ],
+    "correctAnswer": "HNSW (Hierarchical Navigable Small World)",
+    "topic": "Vector Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Hybrid Search in the context of RAG retrieval?",
+    "options": [
+      "Combining lexical (keyword) search and dense vector (semantic) search",
+      "Combining cloud and local vector databases",
+      "Using two different LLMs simultaneously",
+      "Merging multiple user queries into one"
+    ],
+    "correctAnswer": "Combining lexical (keyword) search and dense vector (semantic) search",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Query Transformation / Expansion in RAG?",
+    "options": [
+      "Rewriting or expanding the user query into multiple variants to improve retrieval coverage",
+      "Translating user queries into SQL",
+      "Compressing queries to save tokens",
+      "Deleting irrelevant queries"
+    ],
+    "correctAnswer": "Rewriting or expanding the user query into multiple variants to improve retrieval coverage",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Parent-Child Chunking (or Small-to-Big retrieval)?",
+    "options": [
+      "Embedding small chunks for precise search, but passing larger parent chunks to the LLM",
+      "Embedding large chunks and passing small chunks to the LLM",
+      "Splitting documents by parent-child directory structures",
+      "Using hierarchical database tables"
+    ],
+    "correctAnswer": "Embedding small chunks for precise search, but passing larger parent chunks to the LLM",
+    "topic": "Data Ingestion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does RAGAS (Retrieval-Augmented Generation Assessment) measure?",
+    "options": [
+      "Faithfulness, answer relevance, and context precision/recall",
+      "GPU memory consumption during inference",
+      "Vector database write speed",
+      "Token generation latency"
+    ],
+    "correctAnswer": "Faithfulness, answer relevance, and context precision/recall",
+    "topic": "Evaluation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Hypothetical Document Embeddings (HyDE)?",
+    "options": [
+      "Generating a hypothetical answer using an LLM, then embedding it to search for similar real documents",
+      "Creating fake documents to test vector database capacity",
+      "Hiding embeddings using cryptography",
+      "Synthesizing random vectors for training"
+    ],
+    "correctAnswer": "Generating a hypothetical answer using an LLM, then embedding it to search for similar real documents",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Why is vector quantization (e.g., scalar quantization or product quantization) used in vector databases?",
+    "options": [
+      "To reduce memory footprint and speed up similarity search at scale",
+      "To encrypt vector coordinates",
+      "To increase embedding dimensions for better accuracy",
+      "To convert floating-point text into images"
+    ],
+    "correctAnswer": "To reduce memory footprint and speed up similarity search at scale",
+    "topic": "Vector Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Semantic Chunking?",
+    "options": [
+      "Splitting text based on embedding distance changes between sentences rather than fixed token counts",
+      "Splitting text by punctuation marks only",
+      "Dividing documents by chapter titles",
+      "Grouping words by alphabetical order"
+    ],
+    "correctAnswer": "Splitting text based on embedding distance changes between sentences rather than fixed token counts",
+    "topic": "Data Ingestion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Contextual Compression in RAG?",
+    "options": [
+      "Compressing or filtering retrieved chunks to remove irrelevant sentences before feeding them to the LLM",
+      "Compressing the entire vector database into a zip file",
+      "Reducing the embedding dimension size of the query",
+      "Summarizing the user query"
+    ],
+    "correctAnswer": "Compressing or filtering retrieved chunks to remove irrelevant sentences before feeding them to the LLM",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "In evaluation frameworks, what does 'Faithfulness' measure in a RAG output?",
+    "options": [
+      "Whether the generated answer is strictly derived from the retrieved context without ungrounded additions",
+      "Whether the answer matches human writing style",
+      "Whether the retriever returned all documents",
+      "Whether the vector database response time is fast"
+    ],
+    "correctAnswer": "Whether the generated answer is strictly derived from the retrieved context without ungrounded additions",
+    "topic": "Evaluation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is self-RAG?",
+    "options": [
+      "A framework where the LLM critiques and reflects on its retrieval quality and generation confidence",
+      "A RAG system that updates its own database automatically without scripts",
+      "A pipeline that queries itself recursively until it crashes",
+      "An unsupervised embedding training method"
+    ],
+    "correctAnswer": "A framework where the LLM critiques and reflects on its retrieval quality and generation confidence",
+    "topic": "Advanced Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Reciprocal Rank Fusion (RRF)?",
+    "options": [
+      "An algorithm for combining and re-ranking results from multiple retrieval systems (e.g., keyword and vector)",
+      "A mathematical formula for calculating cosine similarity",
+      "A technique to merge vector database shards",
+      "A method for fusing two LLM weights"
+    ],
+    "correctAnswer": "An algorithm for combining and re-ranking results from multiple retrieval systems (e.g., keyword and vector)",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary challenge when performing RAG over tables and structured financial reports?",
+    "options": [
+      "Loss of row-column relationships when naive text chunking is applied",
+      "Vector databases cannot store numbers",
+      "Embedding models do not support numbers",
+      "LLMs cannot read tables at all"
+    ],
+    "correctAnswer": "Loss of row-column relationships when naive text chunking is applied",
+    "topic": "Data Ingestion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Sentence-Window Retrieval?",
+    "options": [
+      "Retrieving a specific sentence and automatically expanding context to include surrounding sentences",
+      "Sliding a window across an embedding vector",
+      "Filtering sentences by token length",
+      "Extracting window logs from servers"
+    ],
+    "correctAnswer": "Retrieving a specific sentence and automatically expanding context to include surrounding sentences",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does 'Context Relevance' measure in RAG evaluation?",
+    "options": [
+      "How relevant the retrieved chunks are to the user query",
+      "How relevant the generated answer is to the database schema",
+      "How relevant the user is to the system admin",
+      "How relevant the embedding dimension is to the model size"
+    ],
+    "correctAnswer": "How relevant the retrieved chunks are to the user query",
+    "topic": "Evaluation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does ColBERT differ from traditional bi-encoder embedding retrieval?",
+    "options": [
+      "It uses late-interaction token-level embeddings instead of a single pooled document vector",
+      "It relies entirely on keyword matching",
+      "It runs exclusively on CPU",
+      "It compresses all documents into a single vector"
+    ],
+    "correctAnswer": "It uses late-interaction token-level embeddings instead of a single pooled document vector",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the purpose of adding dense passage retrieval (DPR) alongside BM25 in hybrid search?",
+    "options": [
+      "To capture semantic synonyms and conceptual matches that keyword search misses",
+      "To make vector storage cheaper",
+      "To eliminate the need for an LLM",
+      "To speed up file reading"
+    ],
+    "correctAnswer": "To capture semantic synonyms and conceptual matches that keyword search misses",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a major risk of setting the retrieval Top-K too high?",
+    "options": [
+      "Diluting prompt context with irrelevant information and exceeding token limits",
+      "Making the vector database crash",
+      "Improving answer accuracy infinitely",
+      "Reducing inference cost"
+    ],
+    "correctAnswer": "Diluting prompt context with irrelevant information and exceeding token limits",
+    "topic": "Generation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is an embedding bottleneck in RAG?",
+    "options": [
+      "The loss of fine-grained nuance when compressing an entire paragraph or document into a single vector",
+      "The physical speed of the hard drive",
+      "The number of users querying simultaneously",
+      "The cost of vector database licenses"
+    ],
+    "correctAnswer": "The loss of fine-grained nuance when compressing an entire paragraph or document into a single vector",
+    "topic": "Embeddings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Multi-Query Retrieval?",
+    "options": [
+      "Using an LLM to generate multiple diverse search queries from a single user question to retrieve broader context",
+      "Running multiple RAG pipelines on different servers",
+      "Asking the user multiple questions before searching",
+      "Querying multiple vector databases with the exact same string"
+    ],
+    "correctAnswer": "Using an LLM to generate multiple diverse search queries from a single user question to retrieve broader context",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the function of a cross-encoder in re-ranking?",
+    "options": [
+      "Evaluating query and document pairs jointly through deep attention layers for high accuracy",
+      "Embedding documents independently from queries",
+      "Translating queries across languages",
+      "Clustering similar vector embeddings"
+    ],
+    "correctAnswer": "Evaluating query and document pairs jointly through deep attention layers for high accuracy",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "Why might a system implement document-level access control lists (ACLs) in a RAG architecture?",
+    "options": [
+      "To ensure users only retrieve and see documents they are authorized to access",
+      "To speed up vector search queries",
+      "To compress embedding indices",
+      "To reduce LLM token usage"
+    ],
+    "correctAnswer": "To ensure users only retrieve and see documents they are authorized to access",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Auto-Merging Retrieval (Hierarchical Chunking)?",
+    "options": [
+      "Retrieving smaller leaf chunks and automatically replacing them with parent chunks if enough siblings are retrieved",
+      "Merging duplicate documents during vector ingestion",
+      "Combining multiple vector databases into one index",
+      "Merging user queries automatically"
+    ],
+    "correctAnswer": "Retrieving smaller leaf chunks and automatically replacing them with parent chunks if enough siblings are retrieved",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a common symptom of embedding model mismatch in RAG?",
+    "options": [
+      "Poor retrieval quality because queries and documents were embedded with different models",
+      "Rapid token generation",
+      "Vector database connection timeout",
+      "Correct answers with zero hallucination"
+    ],
+    "correctAnswer": "Poor retrieval quality because queries and documents were embedded with different models",
+    "topic": "Embeddings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the role of a critique agent in advanced iterative RAG loops?",
+    "options": [
+      "To evaluate if the retrieved context is sufficient and whether the generated answer addresses the prompt",
+      "To correct spelling errors in the original documents",
+      "To optimize vector database indexes",
+      "To monitor CPU temperatures"
+    ],
+    "correctAnswer": "To evaluate if the retrieved context is sufficient and whether the generated answer addresses the prompt",
+    "topic": "Advanced Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What does IVFFlat (Inverted File with Flat quantization) do in vector databases?",
+    "options": [
+      "Clusters vectors into Voronoi cells to accelerate search by only scanning relevant centroids",
+      "Encrypts vector data for secure storage",
+      "Converts text files into audio",
+      "Automatically deletes old embeddings"
+    ],
+    "correctAnswer": "Clusters vectors into Voronoi cells to accelerate search by only scanning relevant centroids",
+    "topic": "Vector Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is prompt injection vulnerability in the context of RAG?",
+    "options": [
+      "Malicious instructions embedded within retrieved documents that hijack the LLM's behavior",
+      "Injecting extra RAM into the server",
+      "Passing too many tokens in the prompt",
+      "Loading corrupted PDF files"
+    ],
+    "correctAnswer": "Malicious instructions embedded within retrieved documents that hijack the LLM's behavior",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary trade-off when increasing embedding dimensionality?",
+    "options": [
+      "Higher semantic expressiveness and accuracy at the cost of higher storage and compute overhead",
+      "Faster retrieval speed with zero storage cost",
+      "Lower memory usage with higher accuracy",
+      "Complete elimination of hallucinations"
+    ],
+    "correctAnswer": "Higher semantic expressiveness and accuracy at the cost of higher storage and compute overhead",
+    "topic": "Embeddings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does Corrective RAG (CRAG) handle low-confidence retrieval results?",
+    "options": [
+      "It evaluates retrieved documents and can trigger web searches or alternative fallback retrieval if documents are irrelevant",
+      "It stops the pipeline and returns an error",
+      "It forces the LLM to guess blindly",
+      "It deletes the vector database"
+    ],
+    "correctAnswer": "It evaluates retrieved documents and can trigger web searches or alternative fallback retrieval if documents are irrelevant",
+    "topic": "Advanced Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a multi-modal RAG system capable of processing?",
+    "options": [
+      "Multiple data modalities such as text, images, audio, and video",
+      "Multiple vector database vendors simultaneously",
+      "Multiple programming languages in code chunks",
+      "Multiple user prompts in a single thread"
+    ],
+    "correctAnswer": "Multiple data modalities such as text, images, audio, and video",
+    "topic": "Advanced Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the purpose of embedding caching in a RAG pipeline?",
+    "options": [
+      "To avoid re-computing embeddings for identical text segments or queries, saving time and API costs",
+      "To permanently store raw user passwords",
+      "To speed up LLM token generation",
+      "To increase vector database index size"
+    ],
+    "correctAnswer": "To avoid re-computing embeddings for identical text segments or queries, saving time and API costs",
+    "topic": "Embeddings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Sub-Question Query Decomposition in RAG?",
+    "options": [
+      "Breaking a complex user question down into simpler sub-questions, retrieving context for each, and synthesizing the final answer",
+      "Splitting documents into smaller paragraphs",
+      "Dividing embedding vectors into sub-vectors",
+      "Translating sub-clauses into code"
+    ],
+    "correctAnswer": "Breaking a complex user question down into simpler sub-questions, retrieving context for each, and synthesizing the final answer",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the main drawback of using BM25 alone in technical documentation search?",
+    "options": [
+      "It fails to capture semantic synonyms or conceptual phrasing if exact keywords are absent",
+      "It is too slow for real-time applications",
+      "It requires expensive GPU clusters",
+      "It only works on image files"
+    ],
+    "correctAnswer": "It fails to capture semantic synonyms or conceptual phrasing if exact keywords are absent",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is Adaptive RAG?",
+    "options": [
+      "A router-based architecture that dynamically selects different retrieval or generation strategies based on query complexity",
+      "A system that automatically resizes chunk sizes based on document length",
+      "An LLM that fine-tunes itself overnight",
+      "A vector database that scales its RAM automatically"
+    ],
+    "correctAnswer": "A router-based architecture that dynamically selects different retrieval or generation strategies based on query complexity",
+    "topic": "Advanced Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "In evaluation, what does 'Answer Relevance' measure?",
+    "options": [
+      "How directly and pertinently the generated response addresses the user's query",
+      "Whether the answer matches the database schema",
+      "Whether the retrieved chunks contain keywords",
+      "How fast the LLM responds"
+    ],
+    "correctAnswer": "How directly and pertinently the generated response addresses the user's query",
+    "topic": "Evaluation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the function of metadata extraction during document ingestion?",
+    "options": [
+      "To parse attributes like creation dates, titles, and categories to enable structured filtering during retrieval",
+      "To encrypt the document text for security",
+      "To translate foreign languages into English",
+      "To compress embedding files"
+    ],
+    "correctAnswer": "To parse attributes like creation dates, titles, and categories to enable structured filtering during retrieval",
+    "topic": "Data Ingestion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the 'curse of dimensionality' in vector search?",
+    "options": [
+      "As dimensions increase, the distance between nearest and furthest neighbors converges, degrading similarity search distinctness",
+      "High dimensional vectors take too long to download",
+      "Vector databases cannot exceed 1000 dimensions",
+      "Embeddings lose all semantic meaning above 64 dimensions"
+    ],
+    "correctAnswer": "As dimensions increase, the distance between nearest and furthest neighbors converges, degrading similarity search distinctness",
+    "topic": "Vector Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is an advantage of using sparse-dense hybrid retrieval over dense-only retrieval?",
+    "options": [
+      "Better handling of specific identifier lookups (like part numbers or names) alongside conceptual queries",
+      "Lower storage requirements",
+      "Simpler architecture with fewer components",
+      "Faster embedding generation times"
+    ],
+    "correctAnswer": "Better handling of specific identifier lookups (like part numbers or names) alongside conceptual queries",
+    "topic": "Retrieval",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a major limitation of naive chunking by fixed character length?",
+    "options": [
+      "It can split semantic units (like sentences or code blocks) right in the middle, breaking context",
+      "It requires a quantum computer",
+      "It only works on plain text files",
+      "It prevents vector generation completely"
+    ],
+    "correctAnswer": "It can split semantic units (like sentences or code blocks) right in the middle, breaking context",
+    "topic": "Data Ingestion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is GraphRAG?",
+    "options": [
+      "Combining knowledge graphs with vector retrieval to capture entity relationships and multi-hop reasoning",
+      "Using graphs to visualize server CPU usage in RAG",
+      "A database that only stores graph nodes",
+      "Converting vector embeddings into bar charts"
+    ],
+    "correctAnswer": "Combining knowledge graphs with vector retrieval to capture entity relationships and multi-hop reasoning",
+    "topic": "Advanced Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the purpose of a routing layer in an advanced RAG system?",
+    "options": [
+      "To classify user queries and direct them to the most appropriate data source, vector index, or fallback mechanism",
+      "To route network packets across data centers",
+      "To balance load among GPU instances",
+      "To switch between different embedding models randomly"
+    ],
+    "correctAnswer": "To classify user queries and direct them to the most appropriate data source, vector index, or fallback mechanism",
+    "topic": "Advanced Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is a key difference between bi-encoders and cross-encoders in retrieval architectures?",
+    "options": [
+      "Bi-encoders embed queries and documents independently for fast ANN search; cross-encoders process query-document pairs together for high-precision scoring",
+      "Bi-encoders are always more accurate than cross-encoders",
+      "Cross-encoders are used for vector database indexing",
+      "Bi-encoders require joint GPU training for every search"
+    ],
+    "correctAnswer": "Bi-encoders embed queries and documents independently for fast ANN search; cross-encoders process query-document pairs together for high-precision scoring",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does FLARE (Forward-Looking Active Retrieval augmented Generation) operate during text generation?",
+    "options": [
+      "It anticipates upcoming generation content by running active retrievals whenever the model's token prediction confidence drops below a threshold",
+      "It retrieves all documents before generation begins and never updates them",
+      "It forces the LLM to look backward at previous prompts",
+      "It generates queries only after the full response is completed"
+    ],
+    "correctAnswer": "It anticipates upcoming generation content by running active retrievals whenever the model's token prediction confidence drops below a threshold",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the mathematical formulation and operational mechanism of Maximum Marginal Relevance (MMR) in RAG retrieval?",
+    "options": [
+      "It balances relevance to the query against novelty/diversity among already selected documents to reduce redundancy",
+      "It maximizes the dot product of all vectors without penalty",
+      "It calculates the minimum cosine distance between queries and database centroids",
+      "It filters out documents with low term frequencies using BM25 weights"
+    ],
+    "correctAnswer": "It balances relevance to the query against novelty/diversity among already selected documents to reduce redundancy",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the underlying mechanism of late-interaction models like ColBERT in retrieval?",
+    "options": [
+      "Encoding queries and passages into bag-of-embeddings and computing MaxSim over token-level vector interactions",
+      "Pooling all token embeddings into a single mean vector before search",
+      "Using a cross-encoder for all billion documents in the corpus",
+      "Applying BM25 scoring on top of transformer attention maps"
+    ],
+    "correctAnswer": "Encoding queries and passages into bag-of-embeddings and computing MaxSim over token-level vector interactions",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "In hierarchical GraphRAG implementations, what is the role of community detection algorithms (like Leiden)?",
+    "options": [
+      "To cluster related entities and summarize thematic insights across hierarchical graph partitions for global querying",
+      "To optimize vector quantization parameters in Pinecone",
+      "To remove duplicate chunks from the text splitter",
+      "To balance database load across sharded clusters"
+    ],
+    "correctAnswer": "To cluster related entities and summarize thematic insights across hierarchical graph partitions for global querying",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What distinguishes Hypothetical Document Embeddings (HyDE) failure modes in out-of-domain queries?",
+    "options": [
+      "If the LLM hallucinates incorrect domain specifics in the hypothetical document, the embedding drifts away from actual corpus documents",
+      "HyDE always guarantees 100% precision regardless of domain",
+      "It increases database storage costs exponentially",
+      "It causes vector quantization errors in HNSW graphs"
+    ],
+    "correctAnswer": "If the LLM hallucinates incorrect domain specifics in the hypothetical document, the embedding drifts away from actual corpus documents",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do contrastive fine-tuning objectives (e.g., InfoNCE loss) improve domain-specific embedding models for RAG?",
+    "options": [
+      "They pull positive query-document pairs together in vector space while pushing apart hard negative pairs",
+      "They increase the vector dimension size automatically",
+      "They compress embedding files using product quantization",
+      "They eliminate the need for vector databases"
+    ],
+    "correctAnswer": "They pull positive query-document pairs together in vector space while pushing apart hard negative pairs",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the architectural significance of Self-RAG's special reflection tokens (e.g., [Retrieve], [Relevant], [Supported])?",
+    "options": [
+      "They allow the critic LLM to dynamically control when to retrieve, evaluate retrieved relevance, and assess generation support during decoding",
+      "They are used by vector databases to index shards",
+      "They encrypt prompt data in transit",
+      "They compress context windows to save memory"
+    ],
+    "correctAnswer": "They allow the critic LLM to dynamically control when to retrieve, evaluate retrieved relevance, and assess generation support during decoding",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary challenge of maintaining consistency in dynamic RAG systems with frequent document updates?",
+    "options": [
+      "Orchestrating atomic updates across vector database indices, metadata stores, and hierarchical graph summaries without stale reads",
+      "Deleting old log files on the web server",
+      "Increasing LLM temperature settings",
+      "Re-training the base transformer weights daily"
+    ],
+    "correctAnswer": "Orchestrating atomic updates across vector database indices, metadata stores, and hierarchical graph summaries without stale reads",
+    "topic": "Data Ingestion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does Tree-of-Thought (ToT) or Graph-of-Thought reasoning integrate with advanced RAG pipelines?",
+    "options": [
+      "By exploring multiple reasoning paths concurrently, executing targeted retrievers at branching nodes to validate intermediate hypotheses",
+      "By creating a static decision tree of user queries",
+      "By compiling RAG Python code into machine binaries",
+      "By indexing decision trees in SQL databases"
+    ],
+    "correctAnswer": "By exploring multiple reasoning paths concurrently, executing targeted retrievers at branching nodes to validate intermediate hypotheses",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the mathematical impact of Product Quantization (PQ) on high-dimensional vector similarity search?",
+    "options": [
+      "It decomposes high-dimensional vectors into Cartesian products of lower-dimensional sub-spaces, enabling compressed codebook distance approximations",
+      "It multiplies vector dimensions to increase precision",
+      "It calculates exact Euclidean distances without loss",
+      "It converts sparse matrices into dense tensors"
+    ],
+    "correctAnswer": "It decomposes high-dimensional vectors into Cartesian products of lower-dimensional sub-spaces, enabling compressed codebook distance approximations",
+    "topic": "Vector Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the core vulnerability exploited by indirect prompt injection in enterprise RAG applications?",
+    "options": [
+      "Untrusted ingested documents contain hidden adversarial instructions that override system prompts when retrieved into context",
+      "Users guessing administrator passwords via chat",
+      "Buffer overflows in the vector database C++ core",
+      "Man-in-the-middle attacks on HTTPS connections"
+    ],
+    "correctAnswer": "Untrusted ingested documents contain hidden adversarial instructions that override system prompts when retrieved into context",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does Corrective RAG (CRAG) evaluate retrieval utility before generation?",
+    "options": [
+      "Using a lightweight evaluator model to grade retrieved document relevance, categorizing them into Correct, Ambiguous, or Incorrect tiers",
+      "Checking if the file extension is PDF or TXT",
+      "Calculating the exact cosine similarity against a hardcoded threshold of 0.99",
+      "Measuring CPU utilization during vector search"
+    ],
+    "correctAnswer": "Using a lightweight evaluator model to grade retrieved document relevance, categorizing them into Correct, Ambiguous, or Incorrect tiers",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the trade-off of using Hierarchical Navigable Small World (HNSW) graphs over IVF-PQ in vector search?",
+    "options": [
+      "HNSW provides superior recall and low query latency at the cost of higher RAM consumption and slower index build times",
+      "HNSW uses zero memory and builds instantly",
+      "IVF-PQ always achieves 100% recall with no training",
+      "HNSW only works on CPU while IVF-PQ requires specialized TPUs"
+    ],
+    "correctAnswer": "HNSW provides superior recall and low query latency at the cost of higher RAM consumption and slower index build times",
+    "topic": "Vector Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the purpose of sentence embedding normalization (e.g., L2 normalization) prior to cosine similarity searches?",
+    "options": [
+      "It allows cosine similarity to be computed as a simple dot product, optimizing vector search performance in database indices",
+      "It removes stopwords from the sentence",
+      "It converts negative floating-point numbers to positive integers",
+      "It reduces the dimensionality of the vector by half"
+    ],
+    "correctAnswer": "It allows cosine similarity to be computed as a simple dot product, optimizing vector search performance in database indices",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do multi-vector retrievers (like those storing multiple summaries or hypothetical questions per document chunk) enhance RAG recall?",
+    "options": [
+      "They allow different facets or summaries of a document to match diverse query formulations while retaining the large chunk for generation",
+      "They duplicate the database across multiple physical servers",
+      "They increase embedding generation speed",
+      "They eliminate the need for cross-encoders"
+    ],
+    "correctAnswer": "They allow different facets or summaries of a document to match diverse query formulations while retaining the large chunk for generation",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary failure mode of Reciprocal Rank Fusion (RRF) when combining sparse and dense retrievers with drastically different score distributions?",
+    "options": [
+      "RRF ignores raw score magnitudes and relies strictly on rank positions, which can occasionally penalize top-scoring outlier documents from one retriever",
+      "RRF causes mathematical overflow errors",
+      "RRF requires continuous training on GPU clusters",
+      "RRF converts dense vectors into sparse matrices"
+    ],
+    "correctAnswer": "RRF ignores raw score magnitudes and relies strictly on rank positions, which can occasionally penalize top-scoring outlier documents from one retriever",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the operational mechanics of Agentic RAG compared to static pipeline RAG?",
+    "options": [
+      "Agentic RAG uses LLM agents to dynamically plan, execute iterative searches, evaluate findings, and decide if further information is needed",
+      "Agentic RAG runs entirely without an LLM",
+      "Agentic RAG hardcodes all retrieval queries in advance",
+      "Agentic RAG replaces vector databases with relational tables"
+    ],
+    "correctAnswer": "Agentic RAG uses LLM agents to dynamically plan, execute iterative searches, evaluate findings, and decide if further information is needed",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does prompt compression (e.g., LLMLingua) optimize RAG generation contexts?",
+    "options": [
+      "It removes redundant tokens and low-information words from retrieved context based on perplexity scores, preserving semantic integrity",
+      "It encrypts the prompt using AES-256",
+      "It translates the context into binary code",
+      "It reduces embedding vector dimensions from 1536 to 2"
+    ],
+    "correctAnswer": "It removes redundant tokens and low-information words from retrieved context based on perplexity scores, preserving semantic integrity",
+    "topic": "Generation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the impact of chunk boundary fragmentation on dense retrieval efficacy?",
+    "options": [
+      "Splitting semantic entities across chunks weakens their proximity in vector space, often resulting in lower similarity scores during ANN search",
+      "It increases embedding generation speed",
+      "It has zero impact on retrieval performance",
+      "It guarantees 100% precision in hybrid search"
+    ],
+    "correctAnswer": "Splitting semantic entities across chunks weakens their proximity in vector space, often resulting in lower similarity scores during ANN search",
+    "topic": "Data Ingestion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "In RAGAS evaluation, how is Context Precision calculated?",
+    "options": [
+      "By measuring the proportion of relevant chunks among the total retrieved chunks relative to the ground truth",
+      "By measuring the execution speed of the vector database",
+      "By counting the total number of tokens in the prompt",
+      "By evaluating the grammar of the generated answer"
+    ],
+    "correctAnswer": "By measuring the proportion of relevant chunks among the total retrieved chunks relative to the ground truth",
+    "topic": "Evaluation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary architectural bottleneck of scaling real-time vector search in distributed sharded vector databases?",
+    "options": [
+      "The coordination overhead of gathering and merging top-K candidate lists across multiple network-partitioned shards",
+      "The physical weight of server hard drives",
+      "The speed of the local python interpreter",
+      "The tokenization rate of input text"
+    ],
+    "correctAnswer": "The coordination overhead of gathering and merging top-K candidate lists across multiple network-partitioned shards",
+    "topic": "Vector Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do domain-adapted embedding models handle out-of-vocabulary technical terminology?",
+    "options": [
+      "Subword tokenization (like BPE) breaks rare terms into sub-units, which are aggregated into vector representations, though rare terms may still suffer semantic drift",
+      "They crash and throw an exception",
+      "They automatically add new words to the English dictionary",
+      "They convert all terms to lowercase letters"
+    ],
+    "correctAnswer": "Subword tokenization (like BPE) breaks rare terms into sub-units, which are aggregated into vector representations, though rare terms may still suffer semantic drift",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the purpose of employing a ColBERT multi-stage retriever over a standard bi-encoder pipeline?",
+    "options": [
+      "To bypass the embedding bottleneck by retaining fine-grained token-level representations for late interaction scoring without sacrificing too much speed",
+      "To eliminate the need for vector databases entirely",
+      "To reduce embedding dimensions to 8 bits",
+      "To encrypt user queries before transmission"
+    ],
+    "correctAnswer": "To bypass the embedding bottleneck by retaining fine-grained token-level representations for late interaction scoring without sacrificing too much speed",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the theoretical limitation of using cosine similarity on sparse vectors (like TF-IDF or BM25 weight vectors)?",
+    "options": [
+      "In high-dimensional sparse spaces, orthogonal vectors have a cosine similarity of zero regardless of overlapping length magnitude nuances",
+      "It requires floating-point quantization",
+      "It only works on dense neural embeddings",
+      "It causes infinite loops in Python"
+    ],
+    "correctAnswer": "In high-dimensional sparse spaces, orthogonal vectors have a cosine similarity of zero regardless of overlapping length magnitude nuances",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does self-consistency sampling improve RAG generation robustness?",
+    "options": [
+      "By generating multiple reasoning paths and answers at higher temperature, then aggregating them via majority voting or consensus",
+      "By running the vector database multiple times in parallel",
+      "By reducing the context window size",
+      "By enforcing zero temperature on the LLM"
+    ],
+    "correctAnswer": "By generating multiple reasoning paths and answers at higher temperature, then aggregating them via majority voting or consensus",
+    "topic": "Generation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the role of Graph Neural Networks (GNNs) in advanced GraphRAG knowledge retrieval?",
+    "options": [
+      "To propagate neighbor context across entity nodes in a knowledge graph, enriching node embeddings with relational topology",
+      "To compress vector indices in Pinecone",
+      "To generate natural language responses",
+      "To tokenize PDF documents"
+    ],
+    "correctAnswer": "To propagate neighbor context across entity nodes in a knowledge graph, enriching node embeddings with relational topology",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary risk of embedding drift when updating corpus data in production RAG systems?",
+    "options": [
+      "If the embedding model is updated or if data distribution shifts, old vectors stored in the database become incomparable with new query embeddings",
+      "The vector database deletes all files",
+      "The LLM token limit increases automatically",
+      "Query latency drops to zero"
+    ],
+    "correctAnswer": "If the embedding model is updated or if data distribution shifts, old vectors stored in the database become incomparable with new query embeddings",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do advanced RAG systems mitigate the 'Lost in the Middle' problem when presenting large context windows to LLMs?",
+    "options": [
+      "By placing the most critical retrieved chunks at the very beginning and very end of the prompt context",
+      "By deleting 50% of the retrieved chunks randomly",
+      "By reducing the chunk size to 10 tokens",
+      "By increasing the LLM temperature to 1.5"
+    ],
+    "correctAnswer": "By placing the most critical retrieved chunks at the very beginning and very end of the prompt context",
+    "topic": "Generation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the function of sparse autoencoders (SAEs) when applied to transformer embeddings in RAG?",
+    "options": [
+      "To disentangle dense embedding dimensions into interpretable, monosemantic sparse features for enhanced semantic analysis",
+      "To compress vector databases into zip files",
+      "To accelerate BM25 keyword matching",
+      "To translate queries into SQL statements"
+    ],
+    "correctAnswer": "To disentangle dense embedding dimensions into interpretable, monosemantic sparse features for enhanced semantic analysis",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the algorithmic difference between flat exhaustive search and approximate nearest neighbor (ANN) search in vector databases?",
+    "options": [
+      "Flat search computes exact distances against every vector in the corpus (O(N)), whereas ANN uses graph or quantization heuristics to trade off accuracy for sub-linear search speed",
+      "Flat search is always faster than ANN search for 10 billion vectors",
+      "ANN search calculates exact Euclidean distances while flat search estimates them",
+      "There is no difference in computational complexity"
+    ],
+    "correctAnswer": "Flat search computes exact distances against every vector in the corpus (O(N)), whereas ANN uses graph or quantization heuristics to trade off accuracy for sub-linear search speed",
+    "topic": "Vector Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does hierarchical summarization in large-scale document RAG assist global corpus queries?",
+    "options": [
+      "It generates recursive summaries of document clusters, allowing the retriever to route queries to high-level thematic summaries before drilling into specific chunks",
+      "It compresses all PDFs into a single image",
+      "It deletes low-scoring chunks permanently",
+      "It translates all documents into Spanish"
+    ],
+    "correctAnswer": "It generates recursive summaries of document clusters, allowing the retriever to route queries to high-level thematic summaries before drilling into specific chunks",
+    "topic": "Data Ingestion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the operational challenge of multi-tenant security enforcement in shared vector database indices?",
+    "options": [
+      "Ensuring metadata access filters are applied natively during ANN graph traversal without leaking unauthorized tenant vectors",
+      "Encrypting database backups with passwords",
+      "Managing Python package versions",
+      "Preventing LLM hallucination during generation"
+    ],
+    "correctAnswer": "Ensuring metadata access filters are applied natively during ANN graph traversal without leaking unauthorized tenant vectors",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the mathematical rationale behind using dot product instead of cosine similarity on normalized vectors?",
+    "options": [
+      "When vectors are L2-normalized to unit length, the dot product equals the cosine similarity while requiring fewer computational CPU cycles",
+      "Dot product works only on sparse vectors",
+      "Dot product ignores vector magnitudes entirely even when unnormalized",
+      "Cosine similarity cannot be computed on floating-point numbers"
+    ],
+    "correctAnswer": "When vectors are L2-normalized to unit length, the dot product equals the cosine similarity while requiring fewer computational CPU cycles",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does Self-RAG handle scenarios where retrieved context contains contradictory information?",
+    "options": [
+      "The generator model evaluates context utility, detects contradictions, and uses its reflection tokens to synthesize a balanced or critically caveated response",
+      "The pipeline crashes immediately with a stack trace",
+      "The vector database deletes the contradictory chunks",
+      "The LLM sets temperature to zero and stops"
+    ],
+    "correctAnswer": "The generator model evaluates context utility, detects contradictions, and uses its reflection tokens to synthesize a balanced or critically caveated response",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the impact of chunk overlap size on vector index memory consumption and retrieval redundancy?",
+    "options": [
+      "Larger overlaps increase the total number of chunks and vectors stored, expanding index memory while potentially returning redundant context",
+      "Larger overlaps reduce total storage to zero",
+      "Overlap size has no effect on vector counts",
+      "Overlap size only affects GPU temperature"
+    ],
+    "correctAnswer": "Larger overlaps increase the total number of chunks and vectors stored, expanding index memory while potentially returning redundant context",
+    "topic": "Data Ingestion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary purpose of query routing in complex enterprise RAG architectures with heterogeneous data silos?",
+    "options": [
+      "To classify incoming user queries and direct them to specialized vector indexes, relational tables, or APIs optimized for that domain",
+      "To route network traffic through a VPN",
+      "To balance CPU load across server nodes",
+      "To select random embedding models"
+    ],
+    "correctAnswer": "To classify incoming user queries and direct them to specialized vector indexes, relational tables, or APIs optimized for that domain",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do bi-encoder embedding models score semantic similarity during vector retrieval?",
+    "options": [
+      "By independently projecting query and passage text into vectors and calculating geometric distance metrics like cosine similarity",
+      "By passing query and passage text together through deep transformer cross-attention layers",
+      "By matching exact keyword frequencies using BM25 algorithms",
+      "By computing SQL table joins in a relational database"
+    ],
+    "correctAnswer": "By independently projecting query and passage text into vectors and calculating geometric distance metrics like cosine similarity",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the theoretical limitation of relying solely on LLM-as-a-Judge for automated RAG evaluation (e.g., in RAGAS)?",
+    "options": [
+      "Potential evaluation bias, prompt sensitivity, and high API costs associated with running frontier judge models",
+      "Judge models always return 100% accuracy regardless of input",
+      "Judge models cannot process text strings",
+      "Judge models require quantum computing hardware"
+    ],
+    "correctAnswer": "Potential evaluation bias, prompt sensitivity, and high API costs associated with running frontier judge models",
+    "topic": "Evaluation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the function of a re-ranking cross-encoder in mitigating the limitations of dense vector retrievers?",
+    "options": [
+      "Cross-encoders evaluate deep semantic interactions between query and candidate passages that bi-encoder cosine similarity might overlook",
+      "Cross-encoders compress embedding vectors into 1-bit codes",
+      "Cross-encoders translate documents into SQL queries",
+      "Cross-encoders delete duplicate database entries"
+    ],
+    "correctAnswer": "Cross-encoders evaluate deep semantic interactions between query and candidate passages that bi-encoder cosine similarity might overlook",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do adaptive retrieval strategies optimize inference latency and token costs in production RAG?",
+    "options": [
+      "By bypassing retrieval entirely for simple queries answerable by parametric memory, and engaging complex multi-hop retrieval only when necessary",
+      "By running all retrievals 10 times in parallel",
+      "By caching all possible user questions",
+      "By reducing the LLM parameter count to zero"
+    ],
+    "correctAnswer": "By bypassing retrieval entirely for simple queries answerable by parametric memory, and engaging complex multi-hop retrieval only when necessary",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the significance of graph-based chunking in domains with highly interconnected documentation?",
+    "options": [
+      "It preserves relational edges between document sections, allowing graph traversal to fetch connected contextual nodes alongside vector matches",
+      "It converts all documents into flat text strings",
+      "It reduces vector database storage space by 99%",
+      "It eliminates the need for embedding models"
+    ],
+    "correctAnswer": "It preserves relational edges between document sections, allowing graph traversal to fetch connected contextual nodes alongside vector matches",
+    "topic": "Data Ingestion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the impact of quantization noise when using Product Quantization (PQ) in large vector databases?",
+    "options": [
+      "Approximating vector components with codebook centroids introduces minor distance estimation errors, slightly lowering retrieval recall",
+      "It completely destroys all semantic meaning in the embedding space",
+      "It increases query precision to 100%",
+      "It speeds up network transmission speed across data centers"
+    ],
+    "correctAnswer": "Approximating vector components with codebook centroids introduces minor distance estimation errors, slightly lowering retrieval recall",
+    "topic": "Vector Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How does multi-query expansion address vocabulary mismatch between user queries and document corpora?",
+    "options": [
+      "By prompting an LLM to generate synonymous reformulations of the user query, capturing diverse semantic angles for parallel vector searches",
+      "By translating the query into 50 different natural languages",
+      "By deleting short keywords from the input string",
+      "By increasing the vector database dimension size"
+    ],
+    "correctAnswer": "By prompting an LLM to generate synonymous reformulations of the user query, capturing diverse semantic angles for parallel vector searches",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary architectural challenge when implementing real-time streaming RAG responses with dynamic retrieval?",
+    "options": [
+      "Triggering dynamic retrieval mid-generation requires pausing token output, fetching context, and seamlessly injecting it into the active generation stream",
+      "Vector databases do not support streaming connections",
+      "LLMs cannot output tokens one by one",
+      "Python cannot handle asynchronous operations"
+    ],
+    "correctAnswer": "Triggering dynamic retrieval mid-generation requires pausing token output, fetching context, and seamlessly injecting it into the active generation stream",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the mathematical objective of information gain optimization in active RAG retrieval steps?",
+    "options": [
+      "To select retrieval actions that maximize the expected reduction in entropy regarding the correct answer",
+      "To maximize vector storage consumption",
+      "To minimize the token count of the prompt context",
+      "To equalize cosine similarity scores across all chunks"
+    ],
+    "correctAnswer": "To select retrieval actions that maximize the expected reduction in entropy regarding the correct answer",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do sparse retrieval algorithms like BM25 handle term frequency saturation?",
+    "options": [
+      "By applying a dampening parameter (k1) that prevents excessively frequent terms from dominating the relevance score indefinitely",
+      "By deleting words that appear more than once",
+      "By converting term frequencies into dense vectors",
+      "By multiplying scores by the document length"
+    ],
+    "correctAnswer": "By applying a dampening parameter (k1) that prevents excessively frequent terms from dominating the relevance score indefinitely",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the primary benefit of using parent-child chunking in complex code repository RAG systems?",
+    "options": [
+      "Function-level or line-level child chunks ensure high search precision, while surrounding module-level parent chunks provide the necessary broader scope for the LLM",
+      "It compiles the code into executable binaries automatically",
+      "It reduces the number of files in the repository",
+      "It eliminates syntax errors in code generation"
+    ],
+    "correctAnswer": "Function-level or line-level child chunks ensure high search precision, while surrounding module-level parent chunks provide the necessary broader scope for the LLM",
+    "topic": "Data Ingestion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "What is the fundamental limitation of static prompt templates in advanced multi-turn conversational RAG?",
+    "options": [
+      "They fail to account for conversational history context drift, requiring contextual query rewriting before vector retrieval",
+      "They consume too much electricity on the server",
+      "They cause SQL injection vulnerabilities",
+      "They prevent the LLM from generating English text"
+    ],
+    "correctAnswer": "They fail to account for conversational history context drift, requiring contextual query rewriting before vector retrieval",
+    "topic": "Retrieval",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RAG",
+    "question": "How do knowledge graphs complement vector search in hybrid enterprise RAG architectures?",
+    "options": [
+      "Knowledge graphs excel at deterministic multi-hop relational queries, whereas vector search excels at probabilistic semantic similarity, combining for comprehensive coverage",
+      "Knowledge graphs replace vector databases entirely and use cosine similarity on nodes",
+      "Knowledge graphs compress embedding vectors into 8-bit integers",
+      "Knowledge graphs eliminate the need for LLMs"
+    ],
+    "correctAnswer": "Knowledge graphs excel at deterministic multi-hop relational queries, whereas vector search excels at probabilistic semantic similarity, combining for comprehensive coverage",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

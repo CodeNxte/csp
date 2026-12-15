@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Network Programming",
+    "question": "What is the primary function of the socket system call in network programming?",
+    "options": [
+      "To create an endpoint for communication",
+      "To bind a socket to a port",
+      "To listen for incoming connections",
+      "To close a network connection"
+    ],
+    "correctAnswer": "To create an endpoint for communication",
+    "topic": "Sockets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which transport layer protocol is connection-oriented and guarantees reliable data delivery?",
+    "options": [
+      "UDP",
+      "TCP",
+      "IP",
+      "ICMP"
+    ],
+    "correctAnswer": "TCP",
+    "topic": "Protocols",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which transport layer protocol is connectionless and does not guarantee packet delivery?",
+    "options": [
+      "TCP",
+      "UDP",
+      "SCTP",
+      "HTTP"
+    ],
+    "correctAnswer": "UDP",
+    "topic": "Protocols",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does the function `bind()` typically do in socket programming?",
+    "options": [
+      "Connects to a remote server",
+      "Assigns a local protocol address to a socket",
+      "Reads data from the socket",
+      "Closes the socket descriptor"
+    ],
+    "correctAnswer": "Assigns a local protocol address to a socket",
+    "topic": "Sockets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "In the client-server model, which socket function is called by a server to wait for incoming client connections?",
+    "options": [
+      "connect()",
+      "accept()",
+      "listen()",
+      "bind()"
+    ],
+    "correctAnswer": "listen()",
+    "topic": "Server Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the standard port number used for HTTP traffic?",
+    "options": [
+      "21",
+      "25",
+      "80",
+      "443"
+    ],
+    "correctAnswer": "80",
+    "topic": "Ports and Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the standard port number used for secure HTTPS traffic?",
+    "options": [
+      "80",
+      "443",
+      "8080",
+      "22"
+    ],
+    "correctAnswer": "443",
+    "topic": "Ports and Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which function is used by a TCP client to establish a connection with a server?",
+    "options": [
+      "bind()",
+      "listen()",
+      "connect()",
+      "accept()"
+    ],
+    "correctAnswer": "connect()",
+    "topic": "Sockets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does IP stand for in the context of networking?",
+    "options": [
+      "Information Protocol",
+      "Internet Protocol",
+      "Internal Program",
+      "Interconnection Port"
+    ],
+    "correctAnswer": "Internet Protocol",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which function is used to extract the first connection request on the queue of pending connections for a listening socket?",
+    "options": [
+      "listen()",
+      "accept()",
+      "connect()",
+      "bind()"
+    ],
+    "correctAnswer": "accept()",
+    "topic": "Sockets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What function is typically used in C to send data over a connected TCP socket?",
+    "options": [
+      "recv()",
+      "send()",
+      "read()",
+      "write()"
+    ],
+    "correctAnswer": "send()",
+    "topic": "Data Transmission",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which loopback IPv4 address refers to the local host?",
+    "options": [
+      "192.168.1.1",
+      "10.0.0.1",
+      "127.0.0.1",
+      "255.255.255.255"
+    ],
+    "correctAnswer": "127.0.0.1",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the loopback IPv6 address?",
+    "options": [
+      "::1",
+      "0.0.0.0",
+      "ff02::1",
+      "fe80::1"
+    ],
+    "correctAnswer": "::1",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which library function converts a hostname to an IP address structure (modern replacement for gethostbyname)?",
+    "options": [
+      "inet_pton()",
+      "getaddrinfo()",
+      "htonl()",
+      "socket()"
+    ],
+    "correctAnswer": "getaddrinfo()",
+    "topic": "DNS and Resolution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the primary purpose of DNS in networking?",
+    "options": [
+      "Encrypting network packets",
+      "Translating domain names to IP addresses",
+      "Routing packets across subnets",
+      "Managing TCP congestion"
+    ],
+    "correctAnswer": "Translating domain names to IP addresses",
+    "topic": "DNS and Resolution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which byte order is known as 'Network Byte Order'?",
+    "options": [
+      "Little-endian",
+      "Big-endian",
+      "Middle-endian",
+      "Variable-endian"
+    ],
+    "correctAnswer": "Big-endian",
+    "topic": "Byte Ordering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does the function `htons()` stand for?",
+    "options": [
+      "Host to Network Short",
+      "Host to Network String",
+      "High to Normal Socket",
+      "Host Type Network Service"
+    ],
+    "correctAnswer": "Host to Network Short",
+    "topic": "Byte Ordering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which function is used to close a socket descriptor in POSIX-compliant systems?",
+    "options": [
+      "shutdown()",
+      "close()",
+      "free()",
+      "terminate()"
+    ],
+    "correctAnswer": "close()",
+    "topic": "Sockets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What protocol does ping use to test network reachability?",
+    "options": [
+      "TCP",
+      "UDP",
+      "ICMP",
+      "ARP"
+    ],
+    "correctAnswer": "ICMP",
+    "topic": "Protocols",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which layer of the OSI model does TCP operate at?",
+    "options": [
+      "Data Link Layer",
+      "Network Layer",
+      "Transport Layer",
+      "Application Layer"
+    ],
+    "correctAnswer": "Transport Layer",
+    "topic": "OSI Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which layer of the OSI model does IP operate at?",
+    "options": [
+      "Physical Layer",
+      "Network Layer",
+      "Transport Layer",
+      "Application Layer"
+    ],
+    "correctAnswer": "Network Layer",
+    "topic": "OSI Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the maximum value of a standard TCP port number?",
+    "options": [
+      "1023",
+      "32767",
+      "65535",
+      "1048576"
+    ],
+    "correctAnswer": "65535",
+    "topic": "Ports and Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which range of ports is designated as 'Well-Known Ports'?",
+    "options": [
+      "0 to 1023",
+      "1024 to 49151",
+      "49152 to 65535",
+      "1000 to 5000"
+    ],
+    "correctAnswer": "0 to 1023",
+    "topic": "Ports and Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What function is used to convert an IPv4 address string (e.g., '192.168.1.1') into binary network format?",
+    "options": [
+      "inet_pton()",
+      "htons()",
+      "getaddrinfo()",
+      "ntohl()"
+    ],
+    "correctAnswer": "inet_pton()",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which socket type is used for reliable, connection-oriented byte streams?",
+    "options": [
+      "SOCK_DGRAM",
+      "SOCK_STREAM",
+      "SOCK_RAW",
+      "SOCK_SEQPACKET"
+    ],
+    "correctAnswer": "SOCK_STREAM",
+    "topic": "Sockets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which socket type is used for connectionless datagram communication?",
+    "options": [
+      "SOCK_STREAM",
+      "SOCK_DGRAM",
+      "SOCK_RAW",
+      "SOCK_PACKET"
+    ],
+    "correctAnswer": "SOCK_DGRAM",
+    "topic": "Sockets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of the `ntohl()` function?",
+    "options": [
+      "Network to Host Long",
+      "Network to Host Short",
+      "Host to Network Long",
+      "Network Type Host Loop"
+    ],
+    "correctAnswer": "Network to Host Long",
+    "topic": "Byte Ordering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which tool or command-line utility is commonly used to inspect network connections and open ports on Unix systems?",
+    "options": [
+      "netstat",
+      "grep",
+      "chmod",
+      "top"
+    ],
+    "correctAnswer": "netstat",
+    "topic": "Debugging Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does URL stand for?",
+    "options": [
+      "Uniform Resource Locator",
+      "Universal Routing Link",
+      "Unified Request Language",
+      "Unencrypted Remote Link"
+    ],
+    "correctAnswer": "Uniform Resource Locator",
+    "topic": "Web Technologies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which protocol is used to securely log into remote Unix systems over a network?",
+    "options": [
+      "Telnet",
+      "FTP",
+      "SSH",
+      "HTTP"
+    ],
+    "correctAnswer": "SSH",
+    "topic": "Protocols",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the primary purpose of the TCP three-way handshake?",
+    "options": [
+      "To encrypt the payload",
+      "To establish synchronization and acknowledge sequence numbers",
+      "To compress network data",
+      "To allocate IP addresses dynamically"
+    ],
+    "correctAnswer": "To establish synchronization and acknowledge sequence numbers",
+    "topic": "TCP Mechanics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What are the three steps of the TCP connection establishment handshake in order?",
+    "options": [
+      "ACK, SYN, SYN-ACK",
+      "SYN, SYN-ACK, ACK",
+      "SYN, ACK, SYN-ACK",
+      "SYN-ACK, SYN, ACK"
+    ],
+    "correctAnswer": "SYN, SYN-ACK, ACK",
+    "topic": "TCP Mechanics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What happens when a TCP socket calls `shutdown(sockfd, SHUT_WR)`?",
+    "options": [
+      "Further reads are disallowed, EOF is sent",
+      "Further writes are disallowed, FIN packet is sent",
+      "The socket descriptor is completely closed and freed",
+      "The socket enters TIME_WAIT immediately"
+    ],
+    "correctAnswer": "Further writes are disallowed, FIN packet is sent",
+    "topic": "Sockets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of setting the `SO_REUSEADDR` socket option?",
+    "options": [
+      "To allow multiple sockets to receive broadcast packets",
+      "To allow binding to a port that is in the TIME_WAIT state",
+      "To increase the TCP send buffer size",
+      "To enable keep-alive probes"
+    ],
+    "correctAnswer": "To allow binding to a port that is in the TIME_WAIT state",
+    "topic": "Socket Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which multiplexing system call monitors multiple file descriptors, has a limit of FD_SETSIZE (typically 1024), and modifies the fd_set arrays in place?",
+    "options": [
+      "poll()",
+      "epoll()",
+      "select()",
+      "kqueue()"
+    ],
+    "correctAnswer": "select()",
+    "topic": "I/O Multiplexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is a major performance advantage of `epoll` over `select` and `poll` in Linux?",
+    "options": [
+      "It operates in O(1) or O(number of ready events) rather than scanning all file descriptors",
+      "It does not require socket descriptors",
+      "It only works with UDP sockets",
+      "It automatically handles TCP retransmissions"
+    ],
+    "correctAnswer": "It operates in O(1) or O(number of ready events) rather than scanning all file descriptors",
+    "topic": "I/O Multiplexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does a `SIGPIPE` signal indicate in socket programming?",
+    "options": [
+      "A connection has timed out",
+      "An attempt was made to write to a connection that was closed by the peer",
+      "A new client connection arrived",
+      "The socket buffer is full"
+    ],
+    "correctAnswer": "An attempt was made to write to a connection that was closed by the peer",
+    "topic": "Signals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the `TIME_WAIT` state in TCP designed to handle?",
+    "options": [
+      "To ensure reliable delivery of the final ACK and let duplicate packets expire",
+      "To keep the server waiting for slow clients",
+      "To negotiate encryption keys",
+      "To perform DNS lookups"
+    ],
+    "correctAnswer": "To ensure reliable delivery of the final ACK and let duplicate packets expire",
+    "topic": "TCP Mechanics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the Nagle's algorithm used for in TCP?",
+    "options": [
+      "To compress packet headers",
+      "To reduce the number of small packets sent by buffering data",
+      "To prioritize real-time audio streams",
+      "To encrypt packet payloads"
+    ],
+    "correctAnswer": "To reduce the number of small packets sent by buffering data",
+    "topic": "TCP Mechanics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which socket option disables Nagle's algorithm?",
+    "options": [
+      "SO_KEEPALIVE",
+      "TCP_NODELAY",
+      "SO_REUSEADDR",
+      "TCP_MAXSEG"
+    ],
+    "correctAnswer": "TCP_NODELAY",
+    "topic": "Socket Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of non-blocking I/O in network programming?",
+    "options": [
+      "To prevent system calls like read/write from blocking execution when data is unavailable",
+      "To bypass the operating system kernel entirely",
+      "To encrypt data before transmission",
+      "To eliminate the need for TCP handshakes"
+    ],
+    "correctAnswer": "To prevent system calls like read/write from blocking execution when data is unavailable",
+    "topic": "Non-blocking I/O",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does the error code `EWOULDBLOCK` or `EAGAIN` mean on a non-blocking socket operation?",
+    "options": [
+      "The connection was reset by peer",
+      "The operation would block because no data/resources are currently available",
+      "The socket descriptor is invalid",
+      "Permission denied"
+    ],
+    "correctAnswer": "The operation would block because no data/resources are currently available",
+    "topic": "Non-blocking I/O",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is 'head-of-line blocking' in the context of network protocols like HTTP/1.1 over TCP?",
+    "options": [
+      "Packets being dropped by firewalls",
+      "Subsequent requests being delayed while waiting for the response of the first request on a single connection",
+      "The server refusing connections when its backlog queue is full",
+      "DNS resolution taking too long"
+    ],
+    "correctAnswer": "Subsequent requests being delayed while waiting for the response of the first request on a single connection",
+    "topic": "Protocols",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does the `backlog` parameter in the `listen(int sockfd, int backlog)` function specify?",
+    "options": [
+      "The maximum number of bytes in the receive buffer",
+      "The maximum length to which the queue of pending connections for sockfd may grow",
+      "The timeout value for keep-alive packets",
+      "The maximum number of active client threads"
+    ],
+    "correctAnswer": "The maximum length to which the queue of pending connections for sockfd may grow",
+    "topic": "Sockets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the difference between `recv()` and `read()` when used on a socket?",
+    "options": [
+      "`recv()` takes an optional flags argument, whereas standard `read()` does not",
+      "`read()` only works on UDP sockets",
+      "`recv()` is asynchronous while `read()` is synchronous",
+      "There is no difference at all"
+    ],
+    "correctAnswer": "`recv()` takes an optional flags argument, whereas standard `read()` does not",
+    "topic": "Sockets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is a Unix domain socket used for?",
+    "options": [
+      "Inter-process communication on the same host",
+      "Encrypted communication across the internet",
+      "Broadcasting packets to a local subnet",
+      "Replacing IP routing tables"
+    ],
+    "correctAnswer": "Inter-process communication on the same host",
+    "topic": "IPC",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does `SO_KEEPALIVE` socket option do?",
+    "options": [
+      "Prevents the socket from closing during idle periods by periodically sending probe packets",
+      "Keeps the server process running even if errors occur",
+      "Forces TCP to keep connection state indefinitely",
+      "Increases the TCP window size"
+    ],
+    "correctAnswer": "Prevents the socket from closing during idle periods by periodically sending probe packets",
+    "topic": "Socket Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "In UDP programming, what function is typically used instead of `read()` to retrieve the sender's address along with the packet data?",
+    "options": [
+      "recvfrom()",
+      "accept()",
+      "recvmsg() without flags",
+      "readv()"
+    ],
+    "correctAnswer": "recvfrom()",
+    "topic": "UDP Programming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is packet fragmentation in IP networks?",
+    "options": [
+      "Breaking an IP datagram into smaller pieces because it exceeds the path MTU",
+      "Dividing a TCP stream into individual segments",
+      "Encrypting segments for security",
+      "Splitting DNS queries across multiple servers"
+    ],
+    "correctAnswer": "Breaking an IP datagram into smaller pieces because it exceeds the path MTU",
+    "topic": "IP Layer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does MTU stand for in networking?",
+    "options": [
+      "Maximum Transmission Unit",
+      "Main Transfer Utility",
+      "Multi-Threaded Unit",
+      "Minimum Transport Uniform"
+    ],
+    "correctAnswer": "Maximum Transmission Unit",
+    "topic": "IP Layer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the primary purpose of the `poll()` system call compared to `select()`?",
+    "options": [
+      "It removes the arbitrary FD_SETSIZE limit by using an array of pollfd structures",
+      "It is completely asynchronous and uses callback functions",
+      "It only supports UDP sockets",
+      "It works exclusively on Windows platforms"
+    ],
+    "correctAnswer": "It removes the arbitrary FD_SETSIZE limit by using an array of pollfd structures",
+    "topic": "I/O Multiplexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Why is handling partial writes (`write()` returning fewer bytes than requested) critical in TCP socket programming?",
+    "options": [
+      "Because TCP is a byte-stream protocol and output buffers may have limited space",
+      "Because TCP drops packets randomly",
+      "Because the operating system terminates the process on partial writes",
+      "Because TCP requires packet boundaries"
+    ],
+    "correctAnswer": "Because TCP is a byte-stream protocol and output buffers may have limited space",
+    "topic": "Data Transmission",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the role of a stub resolver in DNS?",
+    "options": [
+      "To forward DNS queries to a local caching name server or recursive DNS server",
+      "To act as the root nameserver",
+      "To manage IP routing tables",
+      "To encrypt DNS payloads using TLS"
+    ],
+    "correctAnswer": "To forward DNS queries to a local caching name server or recursive DNS server",
+    "topic": "DNS and Resolution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is socket multiplexing using threads (Thread-per-client model) vulnerable to under high concurrency?",
+    "options": [
+      "Exhausting system thread limits and excessive context switching overhead",
+      "Memory leaks in TCP window management",
+      "Automatic closure of all socket descriptors",
+      "Inability to use TCP"
+    ],
+    "correctAnswer": "Exhausting system thread limits and excessive context switching overhead",
+    "topic": "Server Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does the `MSG_DONTWAIT` flag do when passed to `recv()` or `send()`?",
+    "options": [
+      "Enables non-blocking behavior for that specific system call invocation",
+      "Disables TCP acknowledgments",
+      "Forces the socket into raw mode",
+      "Bypasses the kernel buffer"
+    ],
+    "correctAnswer": "Enables non-blocking behavior for that specific system call invocation",
+    "topic": "Non-blocking I/O",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of the `getsockopt()` system call?",
+    "options": [
+      "To retrieve the current value of a socket option",
+      "To set a new socket option",
+      "To query the local IP address",
+      "To retrieve error codes from the kernel"
+    ],
+    "correctAnswer": "To retrieve the current value of a socket option",
+    "topic": "Socket Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is broadcast traffic in UDP?",
+    "options": [
+      "Sending a packet to all devices on the local network segment",
+      "Sending a packet to a single specific host",
+      "Routing a packet across multiple autonomous systems",
+      "Encrypting packets for multiple receivers"
+    ],
+    "correctAnswer": "Sending a packet to all devices on the local network segment",
+    "topic": "UDP Programming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What socket option must be enabled before a UDP socket can send broadcast packets?",
+    "options": [
+      "SO_BROADCAST",
+      "SO_REUSEADDR",
+      "TCP_NODELAY",
+      "SO_KEEPALIVE"
+    ],
+    "correctAnswer": "SO_BROADCAST",
+    "topic": "Socket Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is multicasting in IP networking?",
+    "options": [
+      "Transmission of datagrams to a specific group of destination hosts simultaneously",
+      "Sending data to every host on the internet",
+      "Point-to-point encrypted communication",
+      "Round-robin load balancing across servers"
+    ],
+    "correctAnswer": "Transmission of datagrams to a specific group of destination hosts simultaneously",
+    "topic": "IP Layer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Which header file is essential for socket programming functions like `socket()`, `bind()`, and `listen()` in POSIX systems?",
+    "options": [
+      "<sys/socket.h>",
+      "<netinet/in.h>",
+      "<arpa/inet.h>",
+      "<unistd.h>"
+    ],
+    "correctAnswer": "<sys/socket.h>",
+    "topic": "Sockets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "In epoll, what is the difference between Level-Triggered (LT) and Edge-Triggered (ET) modes?",
+    "options": [
+      "LT notifies as long as data is present, while ET notifies only when the state changes (transition from no data to data)",
+      "LT is asynchronous while ET is synchronous",
+      "ET is only supported on UDP sockets",
+      "LT has better performance than ET in all scenarios"
+    ],
+    "correctAnswer": "LT notifies as long as data is present, while ET notifies only when the state changes (transition from no data to data)",
+    "topic": "I/O Multiplexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is TCP SYN flooding, and how does it impact network servers?",
+    "options": [
+      "A denial-of-service attack that exhausts server connection backlog by sending numerous SYN packets without completing the handshake",
+      "An attack that floods the network with massive UDP payloads",
+      "A method to bypass TCP congestion control",
+      "An overflow of the application read buffer"
+    ],
+    "correctAnswer": "A denial-of-service attack that exhausts server connection backlog by sending numerous SYN packets without completing the handshake",
+    "topic": "Security and Attacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What kernel feature mitigates SYN flood attacks by encoding connection state into the initial sequence number without allocating backlog queue entries?",
+    "options": [
+      "SYN cookies",
+      "TCP Window Scaling",
+      "SO_REUSEPORT",
+      "epoll_create1"
+    ],
+    "correctAnswer": "SYN cookies",
+    "topic": "Security and Attacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of the `SO_REUSEPORT` socket option introduced in modern Unix/Linux kernels?",
+    "options": [
+      "It allows multiple sockets to bind to the exact same IP and port combination, enabling kernel-level load balancing of incoming connections",
+      "It allows reusing TCP sequence numbers",
+      "It speeds up DNS resolution",
+      "It enables raw packet capture"
+    ],
+    "correctAnswer": "It allows multiple sockets to bind to the exact same IP and port combination, enabling kernel-level load balancing of incoming connections",
+    "topic": "Socket Options",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "How does TCP window scaling solve network performance issues on high-bandwidth, high-latency links (Long Fat Networks)?",
+    "options": [
+      "It shifts the 16-bit window field left by a scale factor, allowing window sizes greater than 64KB",
+      "It increases the packet MTU size dynamically",
+      "It disables congestion control entirely",
+      "It reduces the round-trip time through compression"
+    ],
+    "correctAnswer": "It shifts the 16-bit window field left by a scale factor, allowing window sizes greater than 64KB",
+    "topic": "TCP Mechanics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is zero-copy networking (e.g., using `sendfile()` or `splice()`), and why is it efficient?",
+    "options": [
+      "It transfers data between file descriptors in the kernel space without copying data to user-space memory, reducing CPU and memory overhead",
+      "It eliminates the need for TCP handshakes",
+      "It compresses packets down to zero bytes",
+      "It allows sending packets without IP headers"
+    ],
+    "correctAnswer": "It transfers data between file descriptors in the kernel space without copying data to user-space memory, reducing CPU and memory overhead",
+    "topic": "Advanced I/O",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the primary risk of message boundary loss when reading from a TCP socket, and how is it typically solved?",
+    "options": [
+      "TCP is a byte-stream protocol with no inherent message boundaries; applications must use framing protocols (e.g., length prefixes, delimiters)",
+      "TCP drops messages randomly; applications must use UDP instead",
+      "Operating systems truncate messages exceeding 512 bytes",
+      "Sockets automatically append garbage characters"
+    ],
+    "correctAnswer": "TCP is a byte-stream protocol with no inherent message boundaries; applications must use framing protocols (e.g., length prefixes, delimiters)",
+    "topic": "Data Transmission",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is TCP Keep-Alive failing to detect in many application scenarios, leading developers to implement application-level heartbeats?",
+    "options": [
+      "It only detects dead connections after a long idle period and system-wide timeout configuration, and does not verify if the application layer is responsive",
+      "It consumes too much CPU",
+      "It causes immediate packet fragmentation",
+      "It is incompatible with IPv6"
+    ],
+    "correctAnswer": "It only detects dead connections after a long idle period and system-wide timeout configuration, and does not verify if the application layer is responsive",
+    "topic": "Socket Options",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the function of the `SO_LINGER` socket option?",
+    "options": [
+      "It controls how the `close()` system call behaves regarding unsent buffered data and sending a RST instead of a graceful FIN upon closure",
+      "It keeps the socket open indefinitely even after program termination",
+      "It forces TCP to linger in the SYN-RCVD state",
+      "It extends the timeout for DNS queries"
+    ],
+    "correctAnswer": "It controls how the `close()` system call behaves regarding unsent buffered data and sending a RST instead of a graceful FIN upon closure",
+    "topic": "Socket Options",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is 'connection pin-holing' or NAT traversal, and why is STUN/TURN used in UDP network programming?",
+    "options": [
+      "To discover public IP/port mappings and relay traffic when peers are behind NAT firewalls that block incoming unsolicited UDP datagrams",
+      "To encrypt UDP packets with AES-256",
+      "To bypass DNS root servers",
+      "To accelerate TCP handshake times"
+    ],
+    "correctAnswer": "To discover public IP/port mappings and relay traffic when peers are behind NAT firewalls that block incoming unsolicited UDP datagrams",
+    "topic": "NAT and Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is asynchronous I/O (AIO) or IOCP (I/O Completion Ports) compared to non-blocking I/O with epoll?",
+    "options": [
+      "AIO initiates an I/O operation and notifies the application or executes a callback only when the operation is fully completed by the kernel, whereas epoll notifies when I/O is ready",
+      "AIO is synchronous while epoll is asynchronous",
+      "AIO only works for file writes, not network sockets",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "AIO initiates an I/O operation and notifies the application or executes a callback only when the operation is fully completed by the kernel, whereas epoll notifies when I/O is ready",
+    "topic": "Advanced I/O",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does the TCP `RST` (Reset) flag indicate when received by a socket?",
+    "options": [
+      "The connection is aborted immediately, discarding queued data and invalidating the socket descriptor",
+      "A graceful termination request has started",
+      "The TCP window has reached maximum capacity",
+      "A keep-alive probe has succeeded"
+    ],
+    "correctAnswer": "The connection is aborted immediately, discarding queued data and invalidating the socket descriptor",
+    "topic": "TCP Mechanics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is 'DNS cache poisoning' (or DNS spoofing)?",
+    "options": [
+      "An attack where forged DNS responses are injected into a resolver's cache, redirecting domain queries to malicious IP addresses",
+      "A method to speed up DNS lookups by pre-loading records",
+      "Exhausting DNS server memory with invalid requests",
+      "Encrypting DNS traffic with expired certificates"
+    ],
+    "correctAnswer": "An attack where forged DNS responses are injected into a resolver's cache, redirecting domain queries to malicious IP addresses",
+    "topic": "Security and Attacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "How does UDP socket connection (`connect()` on a UDP socket) alter its behavior?",
+    "options": [
+      "It locks the socket to send/receive data only from the specified peer and allows asynchronous ICMP error reporting for that destination",
+      "It turns the UDP socket into a reliable, connection-oriented stream",
+      "It allocates a dedicated TCP handshake thread",
+      "It automatically enables TCP congestion control"
+    ],
+    "correctAnswer": "It locks the socket to send/receive data only from the specified peer and allows asynchronous ICMP error reporting for that destination",
+    "topic": "UDP Programming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of IPv6 extension headers?",
+    "options": [
+      "To provide optional network-layer information such as routing, fragmentation, and security (IPsec) without cluttering the base header",
+      "To replace TCP transport layer headers entirely",
+      "To store application-level authentication tokens",
+      "To manage MAC address translation"
+    ],
+    "correctAnswer": "To provide optional network-layer information such as routing, fragmentation, and security (IPsec) without cluttering the base header",
+    "topic": "IP Layer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is TCP Slow Start and how does it prevent network congestion?",
+    "options": [
+      "It starts transmitting data with a small congestion window and exponentially increases it upon receiving acknowledgments until packet loss or threshold is reached",
+      "It pauses all data transmission for 60 seconds when a connection opens",
+      "It limits transmission speed to 9600 baud",
+      "It drops every other packet to test bandwidth"
+    ],
+    "correctAnswer": "It starts transmitting data with a small congestion window and exponentially increases it upon receiving acknowledgments until packet loss or threshold is reached",
+    "topic": "TCP Mechanics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the function of `setsockopt` with level `IPPROTO_TCP` and option `TCP_CORK` (on Linux)?",
+    "options": [
+      "It blocks packets from being sent until the cork is lifted or buffer is full, optimizing the transmission of multiple small chunks into full packets",
+      "It immediately flushes all send buffers and closes the socket",
+      "It compresses TCP payloads using gzip",
+      "It forces TCP to drop duplicate ACKs"
+    ],
+    "correctAnswer": "It blocks packets from being sent until the cork is lifted or buffer is full, optimizing the transmission of multiple small chunks into full packets",
+    "topic": "Socket Options",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the Thundering Herd problem in multi-threaded or multi-process network servers (e.g., accepting connections on a shared listening socket)?",
+    "options": [
+      "All waiting threads/processes are awakened simultaneously when a single new connection arrives, though only one successfully accepts it and the rest go back to sleep",
+      "Clients flooding the server with too many concurrent requests",
+      "Network routers dropping packets due to congestion",
+      "DNS servers failing to resolve hostnames concurrently"
+    ],
+    "correctAnswer": "All waiting threads/processes are awakened simultaneously when a single new connection arrives, though only one successfully accepts it and the rest go back to sleep",
+    "topic": "Server Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is socket hijacking or socket redirection via file descriptor passing?",
+    "options": [
+      "Passing an active socket file descriptor between independent Unix processes using UNIX domain sockets and ancillary data (`SCM_RIGHTS`)",
+      "Stealing cryptographic keys from TLS handshakes",
+      "Intercepting raw packets at the Ethernet layer",
+      "Overwriting TCP sequence numbers in the kernel"
+    ],
+    "correctAnswer": "Passing an active socket file descriptor between independent Unix processes using UNIX domain sockets and ancillary data (`SCM_RIGHTS`)",
+    "topic": "IPC",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is Path MTU Discovery (PMTUD) and what protocol message does it rely on?",
+    "options": [
+      "A technique to determine the maximum MTU along the exact network path to a destination, relying on ICMP 'Fragmentation Needed' messages",
+      "Using TCP SYN packets to probe network bandwidth",
+      "Querying routers via SNMP for link capacities",
+      "Measuring round-trip times with ICMP echo requests"
+    ],
+    "correctAnswer": "A technique to determine the maximum MTU along the exact network path to a destination, relying on ICMP 'Fragmentation Needed' messages",
+    "topic": "IP Layer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of `SO_RCVBUF` and `SO_SNDBUF` socket options?",
+    "options": [
+      "To query or modify the size of the kernel socket receive and send buffers",
+      "To set the maximum packet length for UDP datagrams",
+      "To allocate user-space memory pools for threading",
+      "To control TCP congestion windows directly"
+    ],
+    "correctAnswer": "To query or modify the size of the kernel socket receive and send buffers",
+    "topic": "Socket Options",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is QUIC and how does it differ fundamentally from TCP at the transport layer?",
+    "options": [
+      "A transport protocol built on top of UDP that provides multiplexed connections, eliminates head-of-line blocking across streams, and integrates TLS encryption natively",
+      "A replacement for IP routing tables at layer 3",
+      "An upgraded version of HTTP/1.1 running over raw Ethernet frames",
+      "A proprietary protocol designed exclusively for local area networks"
+    ],
+    "correctAnswer": "A transport protocol built on top of UDP that provides multiplexed connections, eliminates head-of-line blocking across streams, and integrates TLS encryption natively",
+    "topic": "Protocols",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the role of `getaddrinfo()`'s `ai_flags` field `AI_PASSIVE`?",
+    "options": [
+      "It specifies that the returned socket address structure is intended for use in a server binding to accept connections (typically using wildcard address `INADDR_ANY`)",
+      "It makes the DNS lookup asynchronous",
+      "It forces IPv4 only resolution",
+      "It configures the socket as non-blocking"
+    ],
+    "correctAnswer": "It specifies that the returned socket address structure is intended for use in a server binding to accept connections (typically using wildcard address `INADDR_ANY`)",
+    "topic": "DNS and Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is a network 'brownout' compared to a 'blackout', and how do resilient network applications handle them?",
+    "options": [
+      "A brownout is severe network degradation (high latency, packet loss) while a blackout is total disconnection; resilient apps use adaptive timeouts, circuit breakers, and exponential backoff",
+      "A brownout is packet encryption failure while a blackout is a DNS failure",
+      "Brownouts only affect UDP while blackouts affect TCP",
+      "There is no technical distinction in network programming"
+    ],
+    "correctAnswer": "A brownout is severe network degradation (high latency, packet loss) while a blackout is total disconnection; resilient apps use adaptive timeouts, circuit breakers, and exponential backoff",
+    "topic": "Resilience and Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What does the `MSG_PEEK` flag do when passed to `recv()`?",
+    "options": [
+      "It reads data from the socket receive queue without removing it from the queue, allowing subsequent read calls to see the same data",
+      "It reads only the packet header and discards the payload",
+      "It forces the socket to block until the buffer is 100% full",
+      "It checks the network card link status"
+    ],
+    "correctAnswer": "It reads data from the socket receive queue without removing it from the queue, allowing subsequent read calls to see the same data",
+    "topic": "Data Transmission",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is IP spoofing and why is it harder to execute over TCP than over UDP?",
+    "options": [
+      "Forging the source IP address in packet headers; TCP requires completing a 3-way handshake and guessing sequence numbers unless session state/ACKs can be intercepted",
+      "Replacing MAC addresses on local switches",
+      "Stealing domain registration records",
+      "Manipulating local socket descriptors"
+    ],
+    "correctAnswer": "Forging the source IP address in packet headers; TCP requires completing a 3-way handshake and guessing sequence numbers unless session state/ACKs can be intercepted",
+    "topic": "Security and Attacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is the purpose of the `select()` / `poll()` / `epoll()` event loop construct known as Reactor pattern?",
+    "options": [
+      "An event-handling architectural pattern where demultiplexed service requests are dispatched to dedicated event handlers asynchronously",
+      "A thread-per-client model for high concurrency",
+      "A mechanism to encrypt network streams",
+      "A protocol for dynamic IP allocation"
+    ],
+    "correctAnswer": "An event-handling architectural pattern where demultiplexed service requests are dispatched to dedicated event handlers asynchronously",
+    "topic": "Server Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is socket descriptor exhaustion, and what kernel parameters typically govern it in Linux?",
+    "options": [
+      "A condition where a process or system runs out of available file descriptors; governed by `fs.file-max` and `ulimit -n`",
+      "Running out of physical RAM due to large packet buffers",
+      "Exhausting available IPv4 addresses on a subnet",
+      "Reaching the maximum limit of TCP ports (65535)"
+    ],
+    "correctAnswer": "A condition where a process or system runs out of available file descriptors; governed by `fs.file-max` and `ulimit -n`",
+    "topic": "System Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "Why is `inet_ntoa` considered obsolete and unsafe in multi-threaded network programming?",
+    "options": [
+      "It returns a pointer to a statically allocated buffer that is overwritten across calls, making it non-thread-safe",
+      "It only supports IPv6 addresses",
+      "It causes kernel panics",
+      "It leaks file descriptors"
+    ],
+    "correctAnswer": "It returns a pointer to a statically allocated buffer that is overwritten across calls, making it non-thread-safe",
+    "topic": "IP Addressing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Network Programming",
+    "question": "What is socket-level asynchronous notification via `SIGIO` signal, and why is it rarely used in high-performance servers?",
+    "options": [
+      "A mechanism where the kernel sends `SIGIO` when I/O is possible; it is complex to manage, prone to race conditions, and signal handling overhead outweighs benefits compared to epoll",
+      "A synchronous blocking mechanism for reading files",
+      "A protocol for replacing TCP acknowledgments",
+      "An encryption algorithm for Unix sockets"
+    ],
+    "correctAnswer": "A mechanism where the kernel sends `SIGIO` when I/O is possible; it is complex to manage, prone to race conditions, and signal handling overhead outweighs benefits compared to epoll",
+    "topic": "Advanced I/O",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

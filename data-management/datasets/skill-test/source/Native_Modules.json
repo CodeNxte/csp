@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Native Modules",
+    "question": "What is the primary purpose of Native Modules in cross-platform frameworks like React Native?",
+    "options": [
+      "To style user interfaces using CSS",
+      "To access platform-specific native APIs not available in JavaScript",
+      "To manage JavaScript memory allocation",
+      "To compile JavaScript into machine code for the browser"
+    ],
+    "correctAnswer": "To access platform-specific native APIs not available in JavaScript",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Which programming language is commonly used to write Android native modules in React Native?",
+    "options": [
+      "Swift",
+      "Java or Kotlin",
+      "Objective-C",
+      "C#"
+    ],
+    "correctAnswer": "Java or Kotlin",
+    "topic": "Android Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Which programming language is commonly used to write iOS native modules in React Native?",
+    "options": [
+      "Kotlin",
+      "Objective-C or Swift",
+      "Python",
+      "Ruby"
+    ],
+    "correctAnswer": "Objective-C or Swift",
+    "topic": "iOS Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What macro or annotation is typically used in Android to expose a Java class as a native module in older React Native versions?",
+    "options": [
+      "@ReactModule",
+      "@ReactMethod",
+      "@ReactContext",
+      "@NativeClass"
+    ],
+    "correctAnswer": "@ReactMethod",
+    "topic": "Android Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In React Native, how do native modules typically communicate results back to JavaScript asynchronously?",
+    "options": [
+      "Using Promises or Callbacks",
+      "Using global variables",
+      "Using HTTP POST requests",
+      "Using DOM events"
+    ],
+    "correctAnswer": "Using Promises or Callbacks",
+    "topic": "Communication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What does the method 'getName()' typically return in an Android React Native native module class?",
+    "options": [
+      "The package name",
+      "The string name used to reference the module in JavaScript",
+      "The developer's name",
+      "The version number"
+    ],
+    "correctAnswer": "The string name used to reference the module in JavaScript",
+    "topic": "Android Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Which React Native core module allows sending events from native code to JavaScript without being called directly?",
+    "options": [
+      "RCTDeviceEventEmitter",
+      "DeviceEventManagerModule.RCTDeviceEventEmitter",
+      "NativeEventEmitter",
+      "EventDispatcher"
+    ],
+    "correctAnswer": "DeviceEventManagerModule.RCTDeviceEventEmitter",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the standard mechanism to import a defined native module into JavaScript in React Native?",
+    "options": [
+      "import { NativeModules } from 'react-native'",
+      "import NativeModules from 'native-modules'",
+      "const NativeModules = require('dom')",
+      "import { NativeModules } from 'react'"
+    ],
+    "correctAnswer": "import { NativeModules } from 'react-native'",
+    "topic": "JavaScript Bridge",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In iOS Objective-C native modules, which macro exposes the class to React Native?",
+    "options": [
+      "RCT_EXPORT_MODULE()",
+      "EXPORT_REACT_MODULE",
+      "REACT_MODULE_EXPORT",
+      "REGISTER_NATIVE_MODULE"
+    ],
+    "correctAnswer": "RCT_EXPORT_MODULE()",
+    "topic": "iOS Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In iOS Objective-C native modules, which macro exposes a specific method to JavaScript?",
+    "options": [
+      "RCT_EXPORT_METHOD",
+      "EXPORT_METHOD",
+      "REACT_METHOD",
+      "EXPOSE_TO_JS"
+    ],
+    "correctAnswer": "RCT_EXPORT_METHOD",
+    "topic": "iOS Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "When building a custom native module, what is the bridge responsible for?",
+    "options": [
+      "Styling components",
+      "Serializing and passing messages between JavaScript and native threads",
+      "Compiling JavaScript code to native bytecode upfront",
+      "Managing network security"
+    ],
+    "correctAnswer": "Serializing and passing messages between JavaScript and native threads",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Which of the following data types is NOT directly supported as an argument in standard React Native native module methods?",
+    "options": [
+      "String",
+      "Double",
+      "Function",
+      "Boolean"
+    ],
+    "correctAnswer": "Function",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the primary role of a Native Package class (e.g., implementing ReactPackage) in Android React Native apps?",
+    "options": [
+      "To register native modules and view managers with the React Native runtime",
+      "To handle network requests",
+      "To bundle JavaScript files",
+      "To compile Kotlin code"
+    ],
+    "correctAnswer": "To register native modules and view managers with the React Native runtime",
+    "topic": "Android Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Can a native module return a value synchronously to JavaScript?",
+    "options": [
+      "No, never under any circumstances",
+      "Yes, but it is discouraged for performance reasons as it blocks the JS thread",
+      "Yes, synchronously is the default and preferred way",
+      "Only on Android, never on iOS"
+    ],
+    "correctAnswer": "Yes, but it is discouraged for performance reasons as it blocks the JS thread",
+    "topic": "Communication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Where do you typically link or configure autolinking for React Native native modules on iOS?",
+    "options": [
+      "CocoaPods (Podfile)",
+      "Gradle scripts",
+      "package.json dependencies only",
+      "AndroidManifest.xml"
+    ],
+    "correctAnswer": "CocoaPods (Podfile)",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "How does React Native's new architecture (TurboModules) differ from the old bridge architecture?",
+    "options": [
+      "TurboModules use JSI (JavaScript Interface) for synchronous, direct method execution without JSON serialization overhead",
+      "TurboModules eliminate all native code entirely",
+      "TurboModules run JavaScript on the GPU",
+      "TurboModules rely faster on XML parsing"
+    ],
+    "correctAnswer": "TurboModules use JSI (JavaScript Interface) for synchronous, direct method execution without JSON serialization overhead",
+    "topic": "New Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In Android, which class should a native module extend to easily access Android lifecycle events and application context?",
+    "options": [
+      "ReactContextBaseJavaModule",
+      "ActivityLifecycleCallback",
+      "JavaScriptModule",
+      "BaseJavaModule"
+    ],
+    "correctAnswer": "ReactContextBaseJavaModule",
+    "topic": "Android Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "When using callbacks in iOS native modules, how many times should a callback typically be invoked per bridge call?",
+    "options": [
+      "At least twice",
+      "Exactly once",
+      "As many times as needed",
+      "Zero times"
+    ],
+    "correctAnswer": "Exactly once",
+    "topic": "iOS Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the purpose of the `RCTResponseSenderBlock` type in iOS React Native development?",
+    "options": [
+      "To send a success or error response back to JavaScript via a callback",
+      "To dispatch a UI layout refresh",
+      "To send HTTP requests to a server",
+      "To log messages to the Xcode console"
+    ],
+    "correctAnswer": "To send a success or error response back to JavaScript via a callback",
+    "topic": "iOS Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "How do you pass a Promise from JavaScript to a native module method in Android?",
+    "options": [
+      "By adding a `Promise` parameter as the last argument in the Java method signature",
+      "By returning a Promise object directly in JavaScript without native support",
+      "By using async/await keywords in Java",
+      "By wrapping the module in a try-catch block"
+    ],
+    "correctAnswer": "By adding a `Promise` parameter as the last argument in the Java method signature",
+    "topic": "Android Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the primary role of the JSI (JavaScript Interface) in modern React Native native modules?",
+    "options": [
+      "To allow C++ objects to be held directly by JavaScript references, enabling direct method calls",
+      "To convert HTML to native UI elements",
+      "To manage CSS flexbox layouts",
+      "To execute Java bytecode inside iOS apps"
+    ],
+    "correctAnswer": "To allow C++ objects to be held directly by JavaScript references, enabling direct method calls",
+    "topic": "New Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "When sending events from an iOS native module to JavaScript using `NativeEventEmitter`, what must the native module inherit from or implement?",
+    "options": [
+      "RCTEventEmitter",
+      "NSObject and implement supportedEvents",
+      "UIViewController",
+      "RCTBridgeModule"
+    ],
+    "correctAnswer": "NSObject and implement supportedEvents",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What happens if a native module method throws an unhandled exception on Android?",
+    "options": [
+      "It is automatically converted to a JavaScript rejected promise if using a Promise, otherwise it can crash the app or be logged",
+      "It is ignored silently",
+      "It restarts the Metro bundler",
+      "It converts the exception into a console.log warning"
+    ],
+    "correctAnswer": "It is automatically converted to a JavaScript rejected promise if using a Promise, otherwise it can crash the app or be logged",
+    "topic": "Android Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Which interface is used in Android to pass complex maps and arrays from Java to JavaScript?",
+    "options": [
+      "ReadableMap and ReadableArray",
+      "JSONObject and JSONArray",
+      "HashMap and ArrayList",
+      "Bundle and Parcelable"
+    ],
+    "correctAnswer": "ReadableMap and ReadableArray",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In iOS Swift native modules, how do you specify that a method should be exported to React Native?",
+    "options": [
+      "Using the `@objc` attribute and `RCT_EXTERN_METHOD` macro in a companion Objective-C file",
+      "Using the `public` keyword only",
+      "Using `@ReactMethod` annotation",
+      "Using `export function` syntax"
+    ],
+    "correctAnswer": "Using the `@objc` attribute and `RCT_EXTERN_METHOD` macro in a companion Objective-C file",
+    "topic": "iOS Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the function of `RCTConvert` helpers in iOS native modules?",
+    "options": [
+      "To convert untyped JSON values coming from JavaScript into specific native types (e.g., UIColor, BOOL)",
+      "To convert Objective-C code to Swift",
+      "To transpile JS to native code",
+      "To convert images to Base64"
+    ],
+    "correctAnswer": "To convert untyped JSON values coming from JavaScript into specific native types (e.g., UIColor, BOOL)",
+    "topic": "iOS Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "How are native modules threaded by default in the old React Native architecture?",
+    "options": [
+      "They execute on a separate dedicated native background thread, separate from the JS thread and UI thread",
+      "They execute entirely on the main UI thread",
+      "They execute on the same thread as JavaScript",
+      "They execute on a WebWorker thread"
+    ],
+    "correctAnswer": "They execute on a separate dedicated native background thread, separate from the JS thread and UI thread",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is `Codegen` in the context of React Native's New Architecture?",
+    "options": [
+      "A tool that uses specifications (TypeScript/Flow) to generate native interface boilerplate code for TurboModules and Fabric",
+      "A compiler that transforms JavaScript into native machine binaries",
+      "An automated test generator for native modules",
+      "A bundler plugin for Metro"
+    ],
+    "correctAnswer": "A tool that uses specifications (TypeScript/Flow) to generate native interface boilerplate code for TurboModules and Fabric",
+    "topic": "New Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Which Android class is used to write back complex map structures from Java to JavaScript?",
+    "options": [
+      "WritableNativeMap",
+      "ReactMapWriter",
+      "WritableMapBuilder",
+      "JavaMapBridge"
+    ],
+    "correctAnswer": "WritableNativeMap",
+    "topic": "Android Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "Why might a developer choose to write a custom native module instead of using a community package?",
+    "options": [
+      "To integrate proprietary SDKs, optimize heavy computation, or access unique device hardware features with precise control",
+      "To avoid writing JavaScript completely",
+      "To make the application bundle size larger",
+      "To bypass React Native's build system"
+    ],
+    "correctAnswer": "To integrate proprietary SDKs, optimize heavy computation, or access unique device hardware features with precise control",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In React Native's TurboModules, how is lazy loading achieved compared to legacy native modules?",
+    "options": [
+      "Legacy modules are initialized eagerly at startup, whereas TurboModules are instantiated lazily when first required by JavaScript via JSI",
+      "TurboModules are loaded at compile time into the binary",
+      "Legacy modules are never loaded until requested",
+      "TurboModules do not support lazy loading"
+    ],
+    "correctAnswer": "Legacy modules are initialized eagerly at startup, whereas TurboModules are instantiated lazily when first required by JavaScript via JSI",
+    "topic": "New Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "When implementing a TurboModule in Android using C++ and JSI, what role does Facebook's `react-native` C++ layer play?",
+    "options": [
+      "It provides the `facebook::react::Spec` base classes generated by Codegen to bind C++ method implementations directly to JavaScript",
+      "It compiles Java code into C++ headers",
+      "It renders Android XML layouts directly on iOS",
+      "It replaces the Java Virtual Machine entirely"
+    ],
+    "correctAnswer": "It provides the `facebook::react::Spec` base classes generated by Codegen to bind C++ method implementations directly to JavaScript",
+    "topic": "New Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "How do you handle thread confinement when an Android native module needs to update UI elements resulting from an asynchronous background task?",
+    "options": [
+      "By executing UI updates inside `reactContext.runOnUiQueueThread()` or obtaining a `Handler` attached to `Looper.getMainLooper()`",
+      "By updating the UI directly from the worker thread",
+      "By invoking `RCTDeviceEventEmitter` on the UI thread",
+      "By restarting the ReactContext"
+    ],
+    "correctAnswer": "By executing UI updates inside `reactContext.runOnUiQueueThread()` or obtaining a `Handler` attached to `Looper.getMainLooper()`",
+    "topic": "Android Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In iOS Objective-C native modules, how can you explicitly specify that a method should run on the main thread rather than the default bridge background queue?",
+    "options": [
+      "By implementing the `- (dispatch_queue_t)methodQueue` method and returning `dispatch_get_main_queue()`",
+      "By prefixing the method name with `main_`",
+      "By calling `dispatch_sync` inside the method body",
+      "By declaring the module with `RCT_MAIN_THREAD_MODULE` macro"
+    ],
+    "correctAnswer": "By implementing the `- (dispatch_queue_t)methodQueue` method and returning `dispatch_get_main_queue()`",
+    "topic": "iOS Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the memory management implication of holding JSI `jsi::Value` or `jsi::Object` references in C++ TurboModules?",
+    "options": [
+      "They hold references to JavaScript engine garbage-collected values, requiring careful handling of object lifetimes to prevent memory leaks or use-after-free crashes",
+      "Memory is automatically managed by ARC without any C++ concerns",
+      "JSI objects never get garbage collected",
+      "They must be manually freed using `free()` in C++"
+    ],
+    "correctAnswer": "They hold references to JavaScript engine garbage-collected values, requiring careful handling of object lifetimes to prevent memory leaks or use-after-free crashes",
+    "topic": "New Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "How do constants get exposed from an Android native module to JavaScript, and when are they evaluated?",
+    "options": [
+      "By overriding `getConstants()`, which are evaluated and passed to JavaScript once when the module is initialized on the bridge",
+      "By defining static public fields that update in real-time",
+      "By calling `sendConstants()` dynamically from JS",
+      "By writing constants to SharedPreferences"
+    ],
+    "correctAnswer": "By overriding `getConstants()`, which are evaluated and passed to JavaScript once when the module is initialized on the bridge",
+    "topic": "Android Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In the legacy React Native bridge, how are arguments serialized when crossing the boundary from JavaScript to native code?",
+    "options": [
+      "They are serialized into JSON strings in JavaScript, passed across the bridge, and deserialized into native containers (like ReadableMap or NSDictionary)",
+      "They are passed as raw memory pointers via JSI",
+      "They are transmitted over local TCP loopback sockets",
+      "They are compiled into bytecode binaries"
+    ],
+    "correctAnswer": "They are serialized into JSON strings in JavaScript, passed across the bridge, and deserialized into native containers (like ReadableMap or NSDictionary)",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "When implementing custom native views (View Managers) alongside native modules on iOS, what method must be overridden to return the actual native view instance?",
+    "options": [
+      "- (UIView *)view",
+      "- (RCTView *)createViewInstance",
+      "- (void)loadView",
+      "- (UIView *)allocView"
+    ],
+    "correctAnswer": "- (UIView *)view",
+    "topic": "iOS Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the purpose of `RCT_EXPORT_BLOCKING_SYNCHRONOUS_METHOD` in iOS legacy native modules, and what are its risks?",
+    "options": [
+      "It allows synchronous execution from JS to native, but risks dropping frames and causing UI jank if operations take too long",
+      "It blocks the JS thread permanently until app close",
+      "It synchronizes network requests across threads safely",
+      "It forces native code to run asynchronously"
+    ],
+    "correctAnswer": "It allows synchronous execution from JS to native, but risks dropping frames and causing UI jank if operations take too long",
+    "topic": "iOS Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "How does React Native's autolinking mechanism detect and configure native modules for Android during the Gradle build?",
+    "options": [
+      "By scanning project dependencies in `package.json` for React Native module configurations and auto-generating inclusion code via `@react-native/gradle-plugin`",
+      "By reading the `AndroidManifest.xml` of every node module",
+      "By executing a hardcoded list of modules in `settings.gradle`",
+      "By parsing all JavaScript files for `import` statements"
+    ],
+    "correctAnswer": "By scanning project dependencies in `package.json` for React Native module configurations and auto-generating inclusion code via `@react-native/gradle-plugin`",
+    "topic": "Android Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "When building a TurboModule with C++ (JSI), how do you pass complex objects like maps or arrays between JavaScript and C++ without JSON serialization overhead?",
+    "options": [
+      "By interacting directly with `jsi::Object`, `jsi::Array`, and `jsi::Function` APIs provided by the JavaScript runtime",
+      "By converting them to XML strings",
+      "By using Android Intents",
+      "By serializing them into Protocol Buffers"
+    ],
+    "correctAnswer": "By interacting directly with `jsi::Object`, `jsi::Array`, and `jsi::Function` APIs provided by the JavaScript runtime",
+    "topic": "New Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What potential issue arises if an iOS native module retains a strong reference to the `RCTBridge` instance indefinitely without proper invalidation?",
+    "options": [
+      "It can cause memory leaks and prevent proper teardown or reloading of the React Native bridge during development reloads",
+      "It causes the iOS operating system to terminate the app immediately for security violations",
+      "It corrupts the JavaScript heap memory",
+      "It disables all network connections"
+    ],
+    "correctAnswer": "It can cause memory leaks and prevent proper teardown or reloading of the React Native bridge during development reloads",
+    "topic": "iOS Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "How can an Android native module handle activity lifecycle events (like `onResume` or `onPause`) to pause or resume background tasks?",
+    "options": [
+      "By implementing `LifecycleEventListener` and registering it with `ReactApplicationContext.addLifecycleEventListener()`",
+      "By overriding `Activity.onResume()` directly in the module class",
+      "By listening to global broadcast receivers",
+      "By polling the current activity state every 100ms"
+    ],
+    "correctAnswer": "By implementing `LifecycleEventListener` and registering it with `ReactApplicationContext.addLifecycleEventListener()`",
+    "topic": "Android Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "In React Native's Native Modules, what is the underlying serialization limitation when passing data across the legacy asynchronous bridge?",
+    "options": [
+      "All data must be serializable to JSON-compatible types, meaning objects with circular references, functions, or complex class instances cannot be passed directly",
+      "Data must be strictly converted into raw binary streams using C struct definitions",
+      "Only integer primitives and strings are allowed",
+      "Data is limited to 1 megabyte per transfer"
+    ],
+    "correctAnswer": "All data must be serializable to JSON-compatible types, meaning objects with circular references, functions, or complex class instances cannot be passed directly",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Native Modules",
+    "question": "What is the precise role of the `CxxModule` wrapper in React Native's architecture?",
+    "options": [
+      "It allows writing native modules entirely in C++ that can be exposed to the legacy bridge without writing Java or Objective-C glue code",
+      "It compiles Swift code to Java bytecode",
+      "It wraps React Native components inside HTML DOM elements",
+      "It optimizes JavaScript execution speed via JIT compilation"
+    ],
+    "correctAnswer": "It allows writing native modules entirely in C++ that can be exposed to the legacy bridge without writing Java or Objective-C glue code",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

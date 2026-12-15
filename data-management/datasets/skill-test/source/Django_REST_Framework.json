@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the primary base class used to create serializers in Django REST Framework?",
+    "options": [
+      "ModelSerializer",
+      "Serializer",
+      "BaseSerializer",
+      "HyperlinkedModelSerializer"
+    ],
+    "correctAnswer": "Serializer",
+    "topic": "Serializers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which view class provides default 'get', 'post', 'put', 'patch', and 'delete' actions for a model?",
+    "options": [
+      "APIView",
+      "GenericAPIView",
+      "ModelViewSet",
+      "TemplateView"
+    ],
+    "correctAnswer": "ModelViewSet",
+    "topic": "ViewSets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which setting in Django settings file is used to configure global authentication classes in DRF?",
+    "options": [
+      "REST_FRAMEWORK",
+      "DRF_SETTINGS",
+      "DJANGO_REST",
+      "API_SETTINGS"
+    ],
+    "correctAnswer": "REST_FRAMEWORK",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which of the following renderers is the default renderer for JSON output in DRF?",
+    "options": [
+      "XMLRenderer",
+      "BrowsableAPIRenderer",
+      "JSONRenderer",
+      "HTMLFormRenderer"
+    ],
+    "correctAnswer": "JSONRenderer",
+    "topic": "Renderers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What method is called on a serializer instance to validate and save deserialized data?",
+    "options": [
+      "validate()",
+      "commit()",
+      "save()",
+      "insert()"
+    ],
+    "correctAnswer": "save()",
+    "topic": "Serializers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which permission class allows access only to authenticated users and denies it to unauthenticated ones?",
+    "options": [
+      "AllowAny",
+      "IsAuthenticated",
+      "IsAdminUser",
+      "DjangoModelPermissions"
+    ],
+    "correctAnswer": "IsAuthenticated",
+    "topic": "Permissions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which generic class-based view provides a read-only endpoint for a single model instance?",
+    "options": [
+      "ListAPIView",
+      "RetrieveAPIView",
+      "CreateAPIView",
+      "DestroyAPIView"
+    ],
+    "correctAnswer": "RetrieveAPIView",
+    "topic": "Generic Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What attribute is used on a ModelSerializer Meta class to specify all model fields should be included?",
+    "options": [
+      "include = '__all__'",
+      "fields = '__all__'",
+      "model_fields = 'all'",
+      "all_fields = True"
+    ],
+    "correctAnswer": "fields = '__all__'",
+    "topic": "ModelSerializers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which DRF component is responsible for turning incoming byte streams into Python data types?",
+    "options": [
+      "Renderer",
+      "Parser",
+      "Serializer",
+      "Router"
+    ],
+    "correctAnswer": "Parser",
+    "topic": "Parsers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which router generates URLs using hyperlinked representations by default?",
+    "options": [
+      "SimpleRouter",
+      "DefaultRouter",
+      "HyperlinkedRouter",
+      "BaseRouter"
+    ],
+    "correctAnswer": "DefaultRouter",
+    "topic": "Routers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which exception is typically raised inside a DRF API view when requested data is not found?",
+    "options": [
+      "Http404",
+      "ValidationError",
+      "PermissionDenied",
+      "NotFound"
+    ],
+    "correctAnswer": "NotFound",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the base class for all DRF class-based views?",
+    "options": [
+      "View",
+      "APIView",
+      "GenericView",
+      "RestView"
+    ],
+    "correctAnswer": "APIView",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which authentication class uses standard Django session authentication?",
+    "options": [
+      "TokenAuthentication",
+      "SessionAuthentication",
+      "BasicAuthentication",
+      "RemoteUserAuthentication"
+    ],
+    "correctAnswer": "SessionAuthentication",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which pagination class limits results using page numbers in query parameters?",
+    "options": [
+      "CursorPagination",
+      "LimitOffsetPagination",
+      "PageNumberPagination",
+      "TokenPagination"
+    ],
+    "correctAnswer": "PageNumberPagination",
+    "topic": "Pagination",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which permission class allows unrestricted access to both authenticated and unauthenticated users?",
+    "options": [
+      "IsAuthenticated",
+      "AllowAny",
+      "IsAdminUser",
+      "DjangoModelPermissionsOrAnonReadOnly"
+    ],
+    "correctAnswer": "AllowAny",
+    "topic": "Permissions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How do you implement field-level validation in a DRF serializer?",
+    "options": [
+      "By writing a method named validate_<fieldname>",
+      "By using the clean_<fieldname> method",
+      "By adding a validate decorator",
+      "By overriding the clean method"
+    ],
+    "correctAnswer": "By writing a method named validate_<fieldname>",
+    "topic": "Serializers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which mixin class provides a destroy() method for deleting a model instance in generic views?",
+    "options": [
+      "CreateModelMixin",
+      "UpdateModelMixin",
+      "DestroyModelMixin",
+      "ListModelMixin"
+    ],
+    "correctAnswer": "DestroyModelMixin",
+    "topic": "Generic Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the purpose of the 'read_only_fields' option in a ModelSerializer's Meta class?",
+    "options": [
+      "To exclude fields from the database",
+      "To ensure fields are only accepted on input and never returned",
+      "To ensure fields are included in API output but ignored during creation/update",
+      "To make fields optional"
+    ],
+    "correctAnswer": "To ensure fields are included in API output but ignored during creation/update",
+    "topic": "ModelSerializers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How can you add custom actions to a ViewSet that do not map to standard CRUD operations?",
+    "options": [
+      "Using the @action decorator",
+      "By overriding the dispatch method",
+      "Using the @detail_route decorator exclusively",
+      "By writing custom URL patterns manually"
+    ],
+    "correctAnswer": "Using the @action decorator",
+    "topic": "ViewSets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which setting allows you to configure filtering backends globally in DRF?",
+    "options": [
+      "DEFAULT_FILTER_BACKENDS",
+      "FILTER_BACKENDS",
+      "REST_FILTER_BACKENDS",
+      "SEARCH_BACKENDS"
+    ],
+    "correctAnswer": "DEFAULT_FILTER_BACKENDS",
+    "topic": "Filtering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the primary difference between DefaultRouter and SimpleRouter?",
+    "options": [
+      "SimpleRouter supports hyperlinks while DefaultRouter does not",
+      "DefaultRouter generates an API root view and extra format suffix patterns",
+      "SimpleRouter requires manual URL registration",
+      "DefaultRouter only supports read-only viewsets"
+    ],
+    "correctAnswer": "DefaultRouter generates an API root view and extra format suffix patterns",
+    "topic": "Routers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How do you pass extra context (like the current request) to a serializer instance?",
+    "options": [
+      "Serializer(data=data, context={'request': request})",
+      "Serializer(data=data, request=request)",
+      "Serializer(data, request)",
+      "Serializer(data=data, extra={'request': request})"
+    ],
+    "correctAnswer": "Serializer(data=data, context={'request': request})",
+    "topic": "Serializers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which throttling class limits request rates based on the authenticated user's ID or IP address?",
+    "options": [
+      "AnonRateThrottle",
+      "UserRateThrottle",
+      "ScopedRateThrottle",
+      "SimpleRateThrottle"
+    ],
+    "correctAnswer": "UserRateThrottle",
+    "topic": "Throttling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What does the `lookup_field` attribute on a GenericAPIView determine?",
+    "options": [
+      "The database field used to query a single model instance",
+      "The field used for sorting querysets",
+      "The foreign key relationship field",
+      "The field used for text search"
+    ],
+    "correctAnswer": "The database field used to query a single model instance",
+    "topic": "Generic Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How do you handle object-level permissions in DRF?",
+    "options": [
+      "By overriding has_object_permission in a BasePermission class",
+      "By using Django's built-in decorators",
+      "By calling self.check_object_permissions inside the serializer",
+      "Object-level permissions are not supported natively"
+    ],
+    "correctAnswer": "By overriding has_object_permission in a BasePermission class",
+    "topic": "Permissions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the purpose of the `Source` argument on a SerializerMethodField or regular serializer field?",
+    "options": [
+      "To specify the attribute or method name on the source object to pull data from",
+      "To define the database source table",
+      "To specify the validation source file",
+      "To link to an external API source"
+    ],
+    "correctAnswer": "To specify the attribute or method name on the source object to pull data from",
+    "topic": "Serializers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which method on APIView is executed before any request handling and can be used to set up custom parsing or authentication behavior?",
+    "options": [
+      "initial()",
+      "setup()",
+      "dispatch()",
+      "preprocess()"
+    ],
+    "correctAnswer": "initial()",
+    "topic": "Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How can you return a custom error status code (e.g., 400 Bad Request) with specific error details from a serializer validation method?",
+    "options": [
+      "raise serializers.ValidationError({'detail': 'Invalid data'})",
+      "return Response(status=400)",
+      "raise Http400",
+      "return HttpResponseBadRequest()"
+    ],
+    "correctAnswer": "raise serializers.ValidationError({'detail': 'Invalid data'})",
+    "topic": "Serializers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which class should you inherit from to create a custom pagination style based on cursor navigation?",
+    "options": [
+      "BasePagination",
+      "CursorPagination",
+      "PageNumberPagination",
+      "LimitOffsetPagination"
+    ],
+    "correctAnswer": "CursorPagination",
+    "topic": "Pagination",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the purpose of `to_representation` method in a custom DRF serializer field?",
+    "options": [
+      "To convert the field value into its serialized primitive representation for output",
+      "To validate incoming JSON data",
+      "To map incoming model fields to database columns",
+      "To render HTML forms"
+    ],
+    "correctAnswer": "To convert the field value into its serialized primitive representation for output",
+    "topic": "Serializers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How does DRF's Schema generation handle OpenAPI/Swagger documentation out of the box?",
+    "options": [
+      "Using `drf-spectacular` or built-in `get_schema_view` with coreapi/openapi schemas",
+      "Swagger is automatically loaded into settings.INSTALLED_APPS",
+      "By writing custom JSON files",
+      "OpenAPI generation is not supported"
+    ],
+    "correctAnswer": "Using `drf-spectacular` or built-in `get_schema_view` with coreapi/openapi schemas",
+    "topic": "Schemas",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "When implementing a custom authentication scheme, which method must return a two-tuple of `(user, auth)` or `None`?",
+    "options": [
+      "authenticate(request)",
+      "authenticate_header(request)",
+      "get_user(request)",
+      "verify(request)"
+    ],
+    "correctAnswer": "authenticate(request)",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What happens if you perform database queries inside a SerializerMethodField without optimizing the queryset in the view?",
+    "options": [
+      "It causes an N+1 query problem",
+      "DRF automatically optimizes it with prefetch_related",
+      "It raises a DatabaseError",
+      "Nothing, DRF caches all serializer fields automatically"
+    ],
+    "correctAnswer": "It causes an N+1 query problem",
+    "topic": "Serializers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How can you implement multi-tenancy or tenant-specific filtering in a ViewSet across all incoming requests?",
+    "options": [
+      "By overriding `get_queryset` and filtering based on `self.request` attributes",
+      "By setting tenant = True in the Meta class",
+      "Using global Django middleware only",
+      "Multi-tenancy requires external packages and cannot be done in ViewSets"
+    ],
+    "correctAnswer": "By overriding `get_queryset` and filtering based on `self.request` attributes",
+    "topic": "ViewSets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the internal execution order of DRF components during an incoming API request processing lifecycle?",
+    "options": [
+      "Request -> Authentication -> Permission -> Throttling -> View",
+      "View -> Authentication -> Permission -> Throttling -> Request",
+      "Authentication -> Request -> Throttling -> Permission -> View",
+      "Throttling -> Authentication -> Permission -> Request -> View"
+    ],
+    "correctAnswer": "Request -> Authentication -> Permission -> Throttling -> View",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How do you handle bulk creation and updates in a single DRF serializer request?",
+    "options": [
+      "By creating a custom ListSerializer subclass and overriding `update` and `create`",
+      "By setting `many=True, bulk=True` in the serializer Meta options",
+      "Bulk operations are native to standard ModelSerializer without modification",
+      "By iterating over data in the view's perform_create method"
+    ],
+    "correctAnswer": "By creating a custom ListSerializer subclass and overriding `update` and `create`",
+    "topic": "Serializers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "Which exception handler mechanism allows customizing the standard DRF exception responses globally?",
+    "options": [
+      "EXCEPTION_HANDLER setting pointing to a custom function",
+      "Overriding the global error middleware",
+      "Defining a custom Renderer class",
+      "Writing a custom Django exception handler"
+    ],
+    "correctAnswer": "EXCEPTION_HANDLER setting pointing to a custom function",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How can you ensure thread safety when implementing a custom caching throttle in DRF?",
+    "options": [
+      "Using Django's low-level cache API with atomic operations or cache locks",
+      "Using global Python variables",
+      "Thread safety is handled automatically by the APIView base class",
+      "By locking the entire database table"
+    ],
+    "correctAnswer": "Using Django's low-level cache API with atomic operations or cache locks",
+    "topic": "Throttling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the exact mechanism by which `ReadOnlyModelViewSet` restricts HTTP methods?",
+    "options": [
+      "It inherits only from `RetrieveModelMixin`, `ListModelMixin`, and `GenericViewSet`",
+      "It raises a PermissionDenied exception for write methods",
+      "It overrides `dispatch` to block POST and PUT",
+      "It uses custom routing restrictions"
+    ],
+    "correctAnswer": "It inherits only from `RetrieveModelMixin`, `ListModelMixin`, and `GenericViewSet`",
+    "topic": "ViewSets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "When writing a custom Field in DRF, what are the two core methods you typically need to implement for round-trip serialization?",
+    "options": [
+      "to_representation and to_internal_value",
+      "serialize and deserialize",
+      "to_json and from_json",
+      "format and parse"
+    ],
+    "correctAnswer": "to_representation and to_internal_value",
+    "topic": "Serializers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How does `django-filter` integrate with DRF generic views to support complex filtering?",
+    "options": [
+      "By specifying `filterset_class` or `filterset_fields` and DjangoFilterBackend",
+      "By automatically parsing all URL query parameters into Django Q objects",
+      "By replacing the serializer validation layer",
+      "Through the default ModelViewSet meta configuration"
+    ],
+    "correctAnswer": "By specifying `filterset_class` or `filterset_fields` and DjangoFilterBackend",
+    "topic": "Filtering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the consequence of modifying `request.data` directly inside an APIView method?",
+    "options": [
+      "It raises an AttributeError because request.data is immutable",
+      "It successfully updates the raw incoming payload",
+      "It mutates the underlying Django WSGIRequest object",
+      "It resets the parser classes"
+    ],
+    "correctAnswer": "It raises an AttributeError because request.data is immutable",
+    "topic": "Requests",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How can you implement conditional retrieval or ETags / caching in DRF API responses?",
+    "options": [
+      "Using conditional request headers handling like `get_conditional_response` or third-party cache packages",
+      "By setting cache headers in the Renderer class",
+      "By overriding the serializer save method",
+      "Caching is not supported in DRF views"
+    ],
+    "correctAnswer": "Using conditional request headers handling like `get_conditional_response` or third-party cache packages",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "What is the signature requirement for the `has_permission(self, request, view)` method in custom permissions?",
+    "options": [
+      "Returns a boolean indicating whether access should be granted",
+      "Returns a Response object if access is denied",
+      "Raises an immediate PermissionDenied exception",
+      "Returns the modified request object"
+    ],
+    "correctAnswer": "Returns a boolean indicating whether access should be granted",
+    "topic": "Permissions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django REST Framework",
+    "question": "How do you achieve deep nested serializer writes (creating related child objects automatically) when saving a parent ModelSerializer?",
+    "options": [
+      "By explicitly overriding the `create` and `update` methods on the parent serializer",
+      "By setting `nested=True` in the Meta class",
+      "By using `HyperlinkedRelatedField`",
+      "Nested writes are handled completely automatically by ModelSerializer"
+    ],
+    "correctAnswer": "By explicitly overriding the `create` and `update` methods on the parent serializer",
+    "topic": "ModelSerializers",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

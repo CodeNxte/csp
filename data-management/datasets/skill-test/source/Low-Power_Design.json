@@ -1,0 +1,618 @@
+[
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which of the following is the primary contributor to dynamic power dissipation in CMOS circuits?",
+    "options": [
+      "Leakage power",
+      "Short-circuit power",
+      "Switching power",
+      "Static power"
+    ],
+    "correctAnswer": "Switching power",
+    "topic": "Dynamic Power",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the formula for calculating dynamic switching power in a CMOS circuit?",
+    "options": [
+      "P = C * V^2 * f",
+      "P = 0.5 * C * V^2 * f",
+      "P = C * V * f",
+      "P = I * V"
+    ],
+    "correctAnswer": "P = 0.5 * C * V^2 * f",
+    "topic": "Dynamic Power",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which technique involves shutting off the power supply to inactive blocks of a chip?",
+    "options": [
+      "Clock gating",
+      "Power gating",
+      "Voltage scaling",
+      "Multi-Vt"
+    ],
+    "correctAnswer": "Power gating",
+    "topic": "Power Gating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the main purpose of clock gating?",
+    "options": [
+      "To reduce dynamic power by halting the clock to idle registers",
+      "To reduce static leakage power",
+      "To increase operating frequency",
+      "To eliminate short-circuit current"
+    ],
+    "correctAnswer": "To reduce dynamic power by halting the clock to idle registers",
+    "topic": "Clock Gating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Reducing which parameter has the quadratic effect on dynamic power consumption?",
+    "options": [
+      "Frequency",
+      "Capacitance",
+      "Supply voltage",
+      "Activity factor"
+    ],
+    "correctAnswer": "Supply voltage",
+    "topic": "Dynamic Power",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What type of leakage current is primarily caused by carriers tunneling through a very thin gate oxide?",
+    "options": [
+      "Reverse-bias pn junction leakage",
+      "Gate-oxide leakage",
+      "Subthreshold leakage",
+      "Drain-induced barrier lowering"
+    ],
+    "correctAnswer": "Gate-oxide leakage",
+    "topic": "Leakage Power",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which standard format is widely used for specifying power intent in modern VLSI design flows?",
+    "options": [
+      "SDF",
+      "UPF",
+      "LEF",
+      "DEF"
+    ],
+    "correctAnswer": "UPF",
+    "topic": "Design Flows",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What does the acronym DVS stand for in low-power design?",
+    "options": [
+      "Dynamic Voltage Scaling",
+      "Digital Voltage Synthesis",
+      "Direct Voltage Source",
+      "Dynamic Variable Switching"
+    ],
+    "correctAnswer": "Dynamic Voltage Scaling",
+    "topic": "Voltage Scaling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which transistor threshold voltage (Vt) type typically has the lowest leakage current?",
+    "options": [
+      "Low Vt (LVT)",
+      "Standard Vt (SVT)",
+      "High Vt (HVT)",
+      "Zero Vt (ZVT)"
+    ],
+    "correctAnswer": "High Vt (HVT)",
+    "topic": "Leakage Power",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What component is typically inserted between a always-on domain and a switched-off power domain to prevent floating inputs?",
+    "options": [
+      "Level shifter",
+      "Isolation cell",
+      "Retention register",
+      "Clock gate"
+    ],
+    "correctAnswer": "Isolation cell",
+    "topic": "Power Gating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What does an activity factor (alpha) represent in the dynamic power equation?",
+    "options": [
+      "The fraction of clock cycles in which a node makes a 0-to-1 transition",
+      "The total number of gates switching per second",
+      "The ratio of leakage to dynamic power",
+      "The clock duty cycle"
+    ],
+    "correctAnswer": "The fraction of clock cycles in which a node makes a 0-to-1 transition",
+    "topic": "Dynamic Power",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which low-power technique reduces voltage and frequency together when full performance is not required?",
+    "options": [
+      "DVFS",
+      "Clock gating",
+      "Substrate biasing",
+      "Multi-Vt assignment"
+    ],
+    "correctAnswer": "DVFS",
+    "topic": "Voltage Scaling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the primary cause of subthreshold leakage current in modern transistors?",
+    "options": [
+      "Diffusion current when Vgs is below Vt",
+      "Tunneling through the gate dielectric",
+      "Reverse-bias diode current at the source/drain junctions",
+      "High resistance in the interconnect lines"
+    ],
+    "correctAnswer": "Diffusion current when Vgs is below Vt",
+    "topic": "Leakage Power",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which logic style is generally known for consuming less static power by turning off power supply to idle blocks?",
+    "options": [
+      "Power-gated CMOS",
+      "Pseudo-NMOS",
+      "Pass-transistor logic",
+      "Ratioed logic"
+    ],
+    "correctAnswer": "Power-gated CMOS",
+    "topic": "Power Gating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What format is an alternative to UPF for specifying power intent, often associated with Synopsys tools?",
+    "options": [
+      "CPF",
+      "VHDL",
+      "Verilog",
+      "SDC"
+    ],
+    "correctAnswer": "CPF",
+    "topic": "Design Flows",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "When crossing signals between two different voltage domains, what circuit element must be inserted?",
+    "options": [
+      "Level shifter",
+      "Buffer tree",
+      "Inverter chain",
+      "Multiplexer"
+    ],
+    "correctAnswer": "Level shifter",
+    "topic": "Voltage Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the main drawback of using High-Vt (HVT) cells extensively in a design?",
+    "options": [
+      "Increased gate leakage",
+      "Slower circuit propagation delay",
+      "Higher dynamic power",
+      "Larger active area"
+    ],
+    "correctAnswer": "Slower circuit propagation delay",
+    "topic": "Leakage Power",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the function of a retention register in power-gated designs?",
+    "options": [
+      "To store state information using a secondary low-leakage power supply when the main power is cut off",
+      "To isolate voltage domains",
+      "To shift logic voltage levels",
+      "To generate internal clock signals"
+    ],
+    "correctAnswer": "To store state information using a secondary low-leakage power supply when the main power is cut off",
+    "topic": "Power Gating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What phenomenon describes the lowering of transistor threshold voltage due to high drain-source voltage in short-channel devices?",
+    "options": [
+      "Drain-Induced Barrier Lowering (DIBL)",
+      "Velocity saturation",
+      "Body effect",
+      "Channel length modulation"
+    ],
+    "correctAnswer": "Drain-Induced Barrier Lowering (DIBL)",
+    "topic": "Leakage Power",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "How does adaptive body biasing (ABB) help reduce leakage power in a chip?",
+    "options": [
+      "By applying a reverse body bias to increase Vt during standby modes",
+      "By raising the supply voltage dynamically",
+      "By shortening the effective channel length",
+      "By increasing the clock frequency"
+    ],
+    "correctAnswer": "By applying a reverse body bias to increase Vt during standby modes",
+    "topic": "Body Biasing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which of the following describes 'glitch power' in CMOS logic?",
+    "options": [
+      "Power consumed by unnecessary transitions caused by path delay imbalances",
+      "Power consumed during clock tree transitions",
+      "Power lost due to short-circuit currents in drivers",
+      "Power consumed by leakage through the substrate"
+    ],
+    "correctAnswer": "Power consumed by unnecessary transitions caused by path delay imbalances",
+    "topic": "Dynamic Power",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is multi-VDD design?",
+    "options": [
+      "Using different supply voltages for different logic blocks based on performance requirements",
+      "Using multiple clock frequencies across the chip",
+      "Stacking transistors to reduce leakage",
+      "Using multiple types of flip-flops"
+    ],
+    "correctAnswer": "Using different supply voltages for different logic blocks based on performance requirements",
+    "topic": "Voltage Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Why can power gating cause an 'inrush current' problem when a power domain is switched back on?",
+    "options": [
+      "Charging of large decoupling capacitors in the turned-on domain creates a massive current spike",
+      "The clock tree toggles too fast",
+      "Leakage current spikes instantaneously",
+      "Level shifters malfunction"
+    ],
+    "correctAnswer": "Charging of large decoupling capacitors in the turned-on domain creates a massive current spike",
+    "topic": "Power Gating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the primary role of a power switch (header or footer transistor) in power gating?",
+    "options": [
+      "To physically disconnect the circuit block from VDD or VSS",
+      "To shift voltage levels between domains",
+      "To isolate floating outputs",
+      "To gate the clock signal"
+    ],
+    "correctAnswer": "To physically disconnect the circuit block from VDD or VSS",
+    "topic": "Power Gating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is clock-tree synthesis (CTS) optimization specifically targeted at low power often trying to minimize?",
+    "options": [
+      "Total capacitance and excessive buffer insertion in the clock network",
+      "The number of power switches",
+      "The static leakage of logic gates",
+      "The number of level shifters"
+    ],
+    "correctAnswer": "Total capacitance and excessive buffer insertion in the clock network",
+    "topic": "Clock Gating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which optimization technique replaces standard cells with multi-Vt alternatives to meet leakage constraints without violating timing?",
+    "options": [
+      "Vt swapping / Multi-Vt assignment",
+      "Clock gating insertion",
+      "Voltage island partitioning",
+      "Body biasing"
+    ],
+    "correctAnswer": "Vt swapping / Multi-Vt assignment",
+    "topic": "Leakage Power",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "When designing a level shifter, what is a 'low-to-high' level shifter designed to handle?",
+    "options": [
+      "Translating a signal from a low voltage domain to a high voltage domain",
+      "Translating a signal from high voltage to low voltage",
+      "Converting a gated clock to an un-gated clock",
+      "Converting analog signals to digital values"
+    ],
+    "correctAnswer": "Translating a signal from a low voltage domain to a high voltage domain",
+    "topic": "Voltage Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is operand isolation?",
+    "options": [
+      "Holding the inputs of an idle datapath block constant to prevent unnecessary switching activity",
+      "Isolating power domains during sleep mode",
+      "Cutting off the clock to registers",
+      "Using separate VDD lines for arithmetic units"
+    ],
+    "correctAnswer": "Holding the inputs of an idle datapath block constant to prevent unnecessary switching activity",
+    "topic": "Dynamic Power",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the primary consequence of aggressive supply voltage scaling on circuit delay?",
+    "options": [
+      "Circuit delay increases significantly",
+      "Circuit delay decreases",
+      "Circuit delay remains completely unaffected",
+      "Leakage power decreases quadratically"
+    ],
+    "correctAnswer": "Circuit delay increases significantly",
+    "topic": "Voltage Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "In UPF, what command is typically used to define a new power domain?",
+    "options": [
+      "create_power_domain",
+      "define_voltage_domain",
+      "set_power_intent",
+      "add_power_switch"
+    ],
+    "correctAnswer": "create_power_domain",
+    "topic": "Design Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the primary mechanism behind short-circuit power dissipation in CMOS gates?",
+    "options": [
+      "Simultaneous conduction of NMOS and PMOS transistors during output transitions",
+      "Charging and discharging of the load capacitance",
+      "Reverse-bias diode current through the substrate",
+      "Tunneling of electrons through the gate oxide"
+    ],
+    "correctAnswer": "Simultaneous conduction of NMOS and PMOS transistors during output transitions",
+    "topic": "Dynamic Power",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "How does technology scaling below 20nm affect the ratio of leakage power to dynamic power?",
+    "options": [
+      "Leakage power becomes a dominant portion of the total power consumption",
+      "Dynamic power becomes completely negligible",
+      "Leakage power decreases exponentially",
+      "The ratio remains strictly constant"
+    ],
+    "correctAnswer": "Leakage power becomes a dominant portion of the total power consumption",
+    "topic": "Leakage Power",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the impact of FinFET technology on leakage and short-channel effects compared to planar CMOS?",
+    "options": [
+      "Better gate control reduces subthreshold leakage and DIBL significantly",
+      "Gate-oxide leakage increases exponentially",
+      "Body effect is completely eliminated",
+      "Short-circuit power increases due to higher mobility"
+    ],
+    "correctAnswer": "Better gate control reduces subthreshold leakage and DIBL significantly",
+    "topic": "Leakage Power",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "In a power-gated design, what is 'ground bounce' and how is it mitigated?",
+    "options": [
+      "Voltage fluctuation on the virtual ground network caused by inrush current; mitigated by distributed power switches and daisy-chaining turn-on",
+      "A shift in voltage levels across domains; mitigated by level shifters",
+      "Clock skew caused by power gating; mitigated by balancing clock trees",
+      "Gate-oxide breakdown; mitigated by thicker oxides"
+    ],
+    "correctAnswer": "Voltage fluctuation on the virtual ground network caused by inrush current; mitigated by distributed power switches and daisy-chaining turn-on",
+    "topic": "Power Gating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the mathematical relationship governing subthreshold leakage current dependence on temperature?",
+    "options": [
+      "It increases exponentially with temperature",
+      "It decreases linearly with temperature",
+      "It is entirely independent of temperature",
+      "It varies inversely with the square of temperature"
+    ],
+    "correctAnswer": "It increases exponentially with temperature",
+    "topic": "Leakage Power",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "Which power optimization technique utilizes multiple supply voltages and multiple threshold voltages simultaneously while optimizing across multiple process corners?",
+    "options": [
+      "Multi-Corner Multi-Mode (MCMM) optimization with Multi-VDD and Multi-Vt",
+      "Single-corner clock gating",
+      "Operand isolation synthesis",
+      "Forward body biasing only"
+    ],
+    "correctAnswer": "Multi-Corner Multi-Mode (MCMM) optimization with Multi-VDD and Multi-Vt",
+    "topic": "Design Flows",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the trade-off when implementing fine-grain power gating versus coarse-grain power gating?",
+    "options": [
+      "Fine-grain offers better power savings for shorter idle periods but incurs high area and routing overhead for switches",
+      "Fine-grain has zero area overhead but cannot be used in sequential logic",
+      "Coarse-grain switches have significantly faster turn-on times than fine-grain switches",
+      "Coarse-grain gating eliminates the need for retention registers entirely"
+    ],
+    "correctAnswer": "Fine-grain offers better power savings for shorter idle periods but incurs high area and routing overhead for switches",
+    "topic": "Power Gating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "How does Forward Body Biasing (FBB) improve performance at the cost of power?",
+    "options": [
+      "It lowers the threshold voltage (Vt), increasing drive current and speed while exponentially increasing subthreshold leakage",
+      "It raises the threshold voltage (Vt), eliminating leakage at the cost of dynamic power",
+      "It increases the oxide capacitance, reducing dynamic power",
+      "It thickens the depletion region, reducing junction capacitance"
+    ],
+    "correctAnswer": "It lowers the threshold voltage (Vt), increasing drive current and speed while exponentially increasing subthreshold leakage",
+    "topic": "Body Biasing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the primary purpose of an isolation strategy where the isolation value is set to 'latch' rather than '0' or '1'?",
+    "options": [
+      "To maintain the last known valid state at the boundary of a powered-down domain without requiring a full retention register",
+      "To force all connected registers to reset upon power-up",
+      "To prevent short-circuit currents in level shifters",
+      "To automatically wake up the power domain when data arrives"
+    ],
+    "correctAnswer": "To maintain the last known valid state at the boundary of a powered-down domain without requiring a full retention register",
+    "topic": "Power Gating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "In low-power asynchronous design, what replaces the global clock tree to eliminate clock power?",
+    "options": [
+      "Handshake protocols (e.g., request/acknowledge signals)",
+      "Delay-locked loops (DLL)",
+      "Phase-locked loops (PLL)",
+      "Distributed clock gating cells"
+    ],
+    "correctAnswer": "Handshake protocols (e.g., request/acknowledge signals)",
+    "topic": "Dynamic Power",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the impact of process variations on leakage power in sub-nanometer CMOS designs?",
+    "options": [
+      "Exponential variation in leakage current due to microscopic fluctuations in channel length and threshold voltage",
+      "Linear reduction in leakage power across all dies",
+      "Zero impact on static power, affecting only dynamic capacitance",
+      "Completely predictable leakage behavior across corners"
+    ],
+    "correctAnswer": "Exponential variation in leakage current due to microscopic fluctuations in channel length and threshold voltage",
+    "topic": "Leakage Power",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "When analyzing short-circuit power in a CMOS inverter, how does the rise/fall time of the input signal affect it?",
+    "options": [
+      "Slower input transition times increase the duration both transistors are simultaneously conducting, increasing short-circuit power",
+      "Faster input transition times increase short-circuit power quadratically",
+      "Input transition time has zero effect on short-circuit current",
+      "Short-circuit power occurs only when input transition time is zero"
+    ],
+    "correctAnswer": "Slower input transition times increase the duration both transistors are simultaneously conducting, increasing short-circuit power",
+    "topic": "Dynamic Power",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "How does 'power state transition energy' factor into the decision of whether to power down a block?",
+    "options": [
+      "There is an energy break-even point; the energy saved during sleep must exceed the energy overhead spent shutting down and waking up",
+      "Power state transitions consume negligible energy compared to dynamic switching",
+      "Power gating is always net-positive regardless of how short the sleep duration is",
+      "Transition energy only affects static leakage, not dynamic power"
+    ],
+    "correctAnswer": "There is an energy break-even point; the energy saved during sleep must exceed the energy overhead spent shutting down and waking up",
+    "topic": "Power Gating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Low-Power Design",
+    "question": "What is the primary limitation of using stacked transistors (the stack effect) for leakage reduction?",
+    "options": [
+      "It significantly increases path delay and area overhead while providing diminishing returns for leakage reduction in deeper stacks",
+      "It increases dynamic switching power quadratically",
+      "It causes permanent gate-oxide breakdown",
+      "It prevents the use of multi-Vt optimization"
+    ],
+    "correctAnswer": "It significantly increases path delay and area overhead while providing diminishing returns for leakage reduction in deeper stacks",
+    "topic": "Leakage Power",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

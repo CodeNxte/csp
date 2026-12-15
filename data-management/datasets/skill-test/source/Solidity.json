@@ -1,0 +1,2074 @@
+[
+  {
+    "skillName": "Solidity",
+    "question": "What is the primary purpose of the 'pragma solidity' statement?",
+    "options": [
+      "To import external libraries",
+      "To define the compiler version",
+      "To declare contract inheritance",
+      "To optimize gas usage"
+    ],
+    "correctAnswer": "To define the compiler version",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which of the following is not a basic data type in Solidity?",
+    "options": [
+      "bool",
+      "uint256",
+      "string",
+      "array"
+    ],
+    "correctAnswer": "array",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which visibility specifier makes a function accessible only from within the current contract?",
+    "options": [
+      "public",
+      "external",
+      "internal",
+      "private"
+    ],
+    "correctAnswer": "private",
+    "topic": "Visibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the default visibility for state variables in Solidity?",
+    "options": [
+      "public",
+      "external",
+      "internal",
+      "private"
+    ],
+    "correctAnswer": "internal",
+    "topic": "Visibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword is used to inherit another contract in Solidity?",
+    "options": [
+      "implements",
+      "extends",
+      "is",
+      "inherits"
+    ],
+    "correctAnswer": "is",
+    "topic": "Inheritance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What does the 'msg.sender' global variable represent?",
+    "options": [
+      "The address that deployed the contract",
+      "The address that initiated the current transaction",
+      "The immediate caller of the function",
+      "The balance of the sender"
+    ],
+    "correctAnswer": "The immediate caller of the function",
+    "topic": "Global Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you send Ether from a contract to an address using the most recommended modern approach?",
+    "options": [
+      "address.send()",
+      "address.transfer()",
+      "address.call{value: amount}(\"\")",
+      "address.pay()"
+    ],
+    "correctAnswer": "address.call{value: amount}(\"\")",
+    "topic": "Ether Transfer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the function executed when a contract receives Ether with no accompanying data?",
+    "options": [
+      "fallback()",
+      "receive()",
+      "pay()",
+      "deposit()"
+    ],
+    "correctAnswer": "receive()",
+    "topic": "Special Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword defines a constant state variable whose value cannot be changed after compilation?",
+    "options": [
+      "immutable",
+      "constant",
+      "fixed",
+      "readonly"
+    ],
+    "correctAnswer": "constant",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword defines a state variable whose value can be set once during deployment and never again?",
+    "options": [
+      "immutable",
+      "constant",
+      "fixed",
+      "final"
+    ],
+    "correctAnswer": "immutable",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the correct syntax to create an event in Solidity?",
+    "options": [
+      "emit Transfer(from, to, amount);",
+      "event Transfer(address from, address to, uint256 amount);",
+      "log Transfer(from, to, amount);",
+      "trigger Transfer(from, to, amount);"
+    ],
+    "correctAnswer": "event Transfer(address from, address to, uint256 amount);",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword is used to trigger an event?",
+    "options": [
+      "trigger",
+      "log",
+      "emit",
+      "fire"
+    ],
+    "correctAnswer": "emit",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the maximum number of indexed parameters an event can have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which function modifier is used to declare that a function only reads state variables and does not modify them?",
+    "options": [
+      "pure",
+      "view",
+      "constant",
+      "readonly"
+    ],
+    "correctAnswer": "view",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which function modifier indicates that a function neither reads nor writes from/to the blockchain state?",
+    "options": [
+      "pure",
+      "view",
+      "stateless",
+      "constant"
+    ],
+    "correctAnswer": "pure",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the correct way to get the current block timestamp?",
+    "options": [
+      "now",
+      "block.timestamp",
+      "block.time",
+      "msg.timestamp"
+    ],
+    "correctAnswer": "block.timestamp",
+    "topic": "Global Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which data location is valid only for function arguments and local variables of reference types?",
+    "options": [
+      "storage",
+      "memory",
+      "calldata",
+      "stack"
+    ],
+    "correctAnswer": "calldata",
+    "topic": "Data Locations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Where are state variables stored by default?",
+    "options": [
+      "memory",
+      "calldata",
+      "storage",
+      "stack"
+    ],
+    "correctAnswer": "storage",
+    "topic": "Data Locations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you check the balance of Ether in a contract?",
+    "options": [
+      "address(this).balance",
+      "msg.sender.balance",
+      "this.balance",
+      "balance(this)"
+    ],
+    "correctAnswer": "address(this).balance",
+    "topic": "Ether",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the smallest denomination of Ether in Solidity?",
+    "options": [
+      "Gwei",
+      "Finney",
+      "Wei",
+      "Ether"
+    ],
+    "correctAnswer": "Wei",
+    "topic": "Units",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How many Wei are in 1 Ether?",
+    "options": [
+      "10^9",
+      "10^12",
+      "10^15",
+      "10^18"
+    ],
+    "correctAnswer": "10^18",
+    "topic": "Units",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword is used to define custom error types for gas efficiency?",
+    "options": [
+      "error",
+      "exception",
+      "throw",
+      "revert"
+    ],
+    "correctAnswer": "error",
+    "topic": "Errors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you raise a custom error named 'Unauthorized'?",
+    "options": [
+      "throw Unauthorized();",
+      "revert Unauthorized();",
+      "error(Unauthorized);",
+      "raise Unauthorized();"
+    ],
+    "correctAnswer": "revert Unauthorized();",
+    "topic": "Errors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which function can be used to safely delete a state variable, resetting it to its default value?",
+    "options": [
+      "remove()",
+      "clear()",
+      "delete",
+      "destroy"
+    ],
+    "correctAnswer": "delete",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What does the 'mapping' data type store?",
+    "options": [
+      "Key-value pairs with iterable keys",
+      "Key-value pairs where keys are not stored explicitly",
+      "Ordered lists of elements",
+      "Unique sets of addresses"
+    ],
+    "correctAnswer": "Key-value pairs where keys are not stored explicitly",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Can mappings be iterated over directly in Solidity?",
+    "options": [
+      "Yes, using standard loops",
+      "Yes, using iterator methods",
+      "No, keys are not stored or enumerable",
+      "Only if declared as public"
+    ],
+    "correctAnswer": "No, keys are not stored or enumerable",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the return type of a function that does not explicitly return any value?",
+    "options": [
+      "void",
+      "null",
+      "nil",
+      "Nothing (no return type specified)"
+    ],
+    "correctAnswer": "Nothing (no return type specified)",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which modifier is commonly used to restrict function execution to the contract owner?",
+    "options": [
+      "onlyOwner",
+      "restricted",
+      "adminOnly",
+      "protected"
+    ],
+    "correctAnswer": "onlyOwner",
+    "topic": "Modifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you declare a constructor in Solidity?",
+    "options": [
+      "function constructor() public",
+      "constructor()",
+      "init()",
+      "function initialize()"
+    ],
+    "correctAnswer": "constructor()",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What happens to state changes if a transaction fails and reverts?",
+    "options": [
+      "They are saved partially",
+      "They are completely undone",
+      "They require manual rollback",
+      "They incur double gas fees"
+    ],
+    "correctAnswer": "They are completely undone",
+    "topic": "Transactions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which of these is a valid integer type alias in Solidity?",
+    "options": [
+      "int",
+      "int8",
+      "int256",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is 'uint' an alias for in Solidity?",
+    "options": [
+      "uint8",
+      "uint64",
+      "uint128",
+      "uint256"
+    ],
+    "correctAnswer": "uint256",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword is used to create a user-defined type representing a set of named constants?",
+    "options": [
+      "struct",
+      "enum",
+      "mapping",
+      "array"
+    ],
+    "correctAnswer": "enum",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you define a custom composite data type containing multiple variables?",
+    "options": [
+      "struct",
+      "enum",
+      "mapping",
+      "union"
+    ],
+    "correctAnswer": "struct",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the purpose of the 'payable' keyword on a function?",
+    "options": [
+      "To allow the function to pay gas fees",
+      "To allow the function to receive Ether",
+      "To allow the function to send ERC20 tokens",
+      "To make the function execute faster"
+    ],
+    "correctAnswer": "To allow the function to receive Ether",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which statement about the 'fallback' function is true?",
+    "options": [
+      "It is executed when no other function matches the function identifier, or Ether is sent with calldata",
+      "It must be named fallback() and cannot take arguments",
+      "It can return values",
+      "It is optional and cannot receive Ether"
+    ],
+    "correctAnswer": "It is executed when no other function matches the function identifier, or Ether is sent with calldata",
+    "topic": "Special Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the global variable that holds the amount of Ether sent with a transaction?",
+    "options": [
+      "msg.value",
+      "msg.ether",
+      "block.value",
+      "tx.value"
+    ],
+    "correctAnswer": "msg.value",
+    "topic": "Global Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which library provides mathematical functions with overflow and underflow checks prior to Solidity 0.8.0?",
+    "options": [
+      "SafeMath",
+      "MathLib",
+      "CheckMath",
+      "OverflowMath"
+    ],
+    "correctAnswer": "SafeMath",
+    "topic": "Libraries",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Starting from Solidity 0.8.0, how are arithmetic overflows and underflows handled by default?",
+    "options": [
+      "They wrap around silently",
+      "They trigger an automatic panic error and revert",
+      "They return zero",
+      "They require SafeMath to be used"
+    ],
+    "correctAnswer": "They trigger an automatic panic error and revert",
+    "topic": "Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you bypass overflow checks in Solidity 0.8.0+ when performing arithmetic?",
+    "options": [
+      "Using unchecked { ... } block",
+      "Using SafeMath library",
+      "Using unsafe keyword",
+      "Using raw arithmetic"
+    ],
+    "correctAnswer": "Using unchecked { ... } block",
+    "topic": "Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which of the following is a valid address literal format in Solidity?",
+    "options": [
+      "0x5B38Da6a701c568545dCfcB03FcB875f56beddC4",
+      "5B38Da6a701c568545dCfcB03FcB875f56beddC4",
+      "0x5B38...eddC4",
+      "address(5B38)"
+    ],
+    "correctAnswer": "0x5B38Da6a701c568545dCfcB03FcB875f56beddC4",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the difference between 'address' and 'address payable'?",
+    "options": [
+      "'address payable' can receive Ether, regular 'address' cannot",
+      "'address' can receive Ether, 'address payable' cannot",
+      "There is no difference in modern Solidity",
+      "'address payable' is used only for smart contracts"
+    ],
+    "correctAnswer": "'address payable' can receive Ether, regular 'address' cannot",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword is used to import code from another file in Solidity?",
+    "options": [
+      "include",
+      "require",
+      "import",
+      "using"
+    ],
+    "correctAnswer": "import",
+    "topic": "Imports",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the purpose of the 'interface' keyword in Solidity?",
+    "options": [
+      "To define functions without implementation for other contracts to interact with",
+      "To create deployable user interfaces",
+      "To handle frontend communication",
+      "To manage multiple inheritances"
+    ],
+    "correctAnswer": "To define functions without implementation for other contracts to interact with",
+    "topic": "Interfaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Can an interface in Solidity contain state variables?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if they are constant",
+      "Only if they are private"
+    ],
+    "correctAnswer": "No",
+    "topic": "Interfaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which access visibility allows a function to be called both from inside the contract and externally via transactions?",
+    "options": [
+      "private",
+      "internal",
+      "public",
+      "external"
+    ],
+    "correctAnswer": "public",
+    "topic": "Visibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which access visibility allows a function to be called ONLY from outside the contract via transactions or other contracts?",
+    "options": [
+      "public",
+      "internal",
+      "private",
+      "external"
+    ],
+    "correctAnswer": "external",
+    "topic": "Visibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the length property for arrays in Solidity?",
+    "options": [
+      "arr.size()",
+      "arr.length",
+      "arr.count",
+      "arr.len"
+    ],
+    "correctAnswer": "arr.length",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you add an element to the end of a dynamic memory array?",
+    "options": [
+      "push()",
+      "add()",
+      "Dynamic memory arrays cannot be resized with push()",
+      "append()"
+    ],
+    "correctAnswer": "Dynamic memory arrays cannot be resized with push()",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which array type supports the '.push()' method in Solidity?",
+    "options": [
+      "Fixed-size storage arrays",
+      "Dynamic storage arrays",
+      "Memory arrays",
+      "Calldata arrays"
+    ],
+    "correctAnswer": "Dynamic storage arrays",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the gas cost of a storage write operation that changes a non-zero value to another non-zero value in modern Solidity?",
+    "options": [
+      "20,000 gas",
+      "5,000 gas",
+      "2,900 gas",
+      "200 gas"
+    ],
+    "correctAnswer": "2,900 gas",
+    "topic": "Gas Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What gas refund does a user receive when clearing a storage slot (setting a non-zero value to zero) in modern Ethereum upgrades?",
+    "options": [
+      "Full gas refund",
+      "No gas refund (gas savings/reduction instead)",
+      "15,000 gas",
+      "2,900 gas"
+    ],
+    "correctAnswer": "No gas refund (gas savings/reduction instead)",
+    "topic": "Gas Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How does Solidity pack state variables into 32-byte storage slots?",
+    "options": [
+      "Variables larger than 32 bytes are packed automatically",
+      "Consecutive variables that fit within 32 bytes are packed into a single slot",
+      "Solidity does not pack storage variables",
+      "Variables are packed based on their names alphabetically"
+    ],
+    "correctAnswer": "Consecutive variables that fit within 32 bytes are packed into a single slot",
+    "topic": "Storage Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Given 'uint128 a; uint64 b; uint128 c;', how many storage slots do these three variables occupy?",
+    "options": [
+      "1 slot",
+      "2 slots",
+      "3 slots",
+      "4 slots"
+    ],
+    "correctAnswer": "2 slots",
+    "topic": "Storage Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the function selector in Solidity low-level calls?",
+    "options": [
+      "The first 4 bytes of the keccak256 hash of the function signature",
+      "The last 4 bytes of the keccak256 hash of the function signature",
+      "The first 8 bytes of the SHA256 hash",
+      "The contract address combined with function index"
+    ],
+    "correctAnswer": "The first 4 bytes of the keccak256 hash of the function signature",
+    "topic": "Low-level Calls",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which low-level call type executes code in the context of the calling contract (preserving msg.sender and msg.value)?",
+    "options": [
+      "call",
+      "delegatecall",
+      "staticcall",
+      "send"
+    ],
+    "correctAnswer": "delegatecall",
+    "topic": "Low-level Calls",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which low-level call type ensures that no state modifications can occur during the execution?",
+    "options": [
+      "call",
+      "delegatecall",
+      "staticcall",
+      "send"
+    ],
+    "correctAnswer": "staticcall",
+    "topic": "Low-level Calls",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the primary vulnerability associated with using 'delegatecall' to untrusted implementations?",
+    "options": [
+      "Reentrancy",
+      "Storage collision / arbitrary state modification",
+      "Integer overflow",
+      "Front-running"
+    ],
+    "correctAnswer": "Storage collision / arbitrary state modification",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you check the return value of a low-level 'call' in Solidity?",
+    "options": [
+      "(bool success, bytes memory data) = address.call(...);",
+      "bool success = address.call(...);",
+      "try address.call(...) { ... }",
+      "require(address.call(...) == true);"
+    ],
+    "correctAnswer": "(bool success, bytes memory data) = address.call(...);",
+    "topic": "Low-level Calls",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a Reentrancy attack?",
+    "options": [
+      "Calling a contract multiple times in the same transaction from a frontend",
+      "An attacker repeatedly calling back into a vulnerable contract before the first invocation finishes state updates",
+      "Overriding inherited functions incorrectly",
+      "Deploying two contracts with identical code"
+    ],
+    "correctAnswer": "An attacker repeatedly calling back into a vulnerable contract before the first invocation finishes state updates",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What design pattern is most effective against reentrancy attacks?",
+    "options": [
+      "Observer pattern",
+      "Checks-Effects-Interactions pattern",
+      "Factory pattern",
+      "Singleton pattern"
+    ],
+    "correctAnswer": "Checks-Effects-Interactions pattern",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "In the Checks-Effects-Interactions pattern, what order should operations follow?",
+    "options": [
+      "Interactions -> Effects -> Checks",
+      "Effects -> Checks -> Interactions",
+      "Checks -> Interactions -> Effects",
+      "Checks -> Effects -> Interactions"
+    ],
+    "correctAnswer": "Checks -> Effects -> Interactions",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is front-running in the context of Ethereum transactions?",
+    "options": [
+      "Executing code before the compiler finishes",
+      "An actor observing a pending transaction in the mempool and submitting their own with a higher gas price to execute first",
+      "Using inheritance incorrectly",
+      "Calling an external contract before constructor execution"
+    ],
+    "correctAnswer": "An actor observing a pending transaction in the mempool and submitting their own with a higher gas price to execute first",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a 'library' in Solidity?",
+    "options": [
+      "A contract that can hold Ether and state variables",
+      "A stateless piece of code deployed once that can be called via 'using for' or direct calls",
+      "An external file containing interface definitions only",
+      "An abstract contract with constructor arguments"
+    ],
+    "correctAnswer": "A stateless piece of code deployed once that can be called via 'using for' or direct calls",
+    "topic": "Libraries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Can libraries have state variables?",
+    "options": [
+      "Yes, any number of state variables",
+      "No, except for constants",
+      "Yes, but only private ones",
+      "Only if deployed as independent contracts"
+    ],
+    "correctAnswer": "No, except for constants",
+    "topic": "Libraries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What does the 'using A for B;' directive do?",
+    "options": [
+      "Inherits contract A into contract B",
+      "Attaches library functions of A as member methods to type B",
+      "Imports contract A from folder B",
+      "Casts type B to type A"
+    ],
+    "correctAnswer": "Attaches library functions of A as member methods to type B",
+    "topic": "Libraries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is an abstract contract?",
+    "options": [
+      "A contract that cannot be compiled",
+      "A contract containing at least one function without implementation, serving as a base for other contracts",
+      "A contract that only contains constants",
+      "A contract without a constructor"
+    ],
+    "correctAnswer": "A contract containing at least one function without implementation, serving as a base for other contracts",
+    "topic": "Contracts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Can an abstract contract be deployed directly using 'new Contract()'?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if it has a constructor",
+      "Only if all functions are virtual"
+    ],
+    "correctAnswer": "No",
+    "topic": "Contracts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword must be used in a base contract function if a derived contract intends to override it?",
+    "options": [
+      "override",
+      "virtual",
+      "abstract",
+      "modifier"
+    ],
+    "correctAnswer": "virtual",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which keyword must be used in a derived contract function when overriding a base contract function?",
+    "options": [
+      "virtual",
+      "override",
+      "base",
+      "super"
+    ],
+    "correctAnswer": "override",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is C3 Linearization?",
+    "options": [
+      "The algorithm Solidity uses to determine the order of inheritance and resolve method resolution order",
+      "A gas optimization technique for loops",
+      "An encryption standard used for signatures",
+      "A method for ordering array elements"
+    ],
+    "correctAnswer": "The algorithm Solidity uses to determine the order of inheritance and resolve method resolution order",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "When inheriting multiple contracts, how should base contracts be listed in the inheritance header?",
+    "options": [
+      "From most derived to most base",
+      "From most base to most derived",
+      "In alphabetical order",
+      "Order does not matter"
+    ],
+    "correctAnswer": "From most base to most derived",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What does the 'super' keyword do in Solidity inheritance?",
+    "options": [
+      "Refers to the parent contract directly above in the inheritance graph",
+      "Calls functions in the base contracts according to C3 linearization",
+      "Accesses the deployer's address",
+      "Bypasses all modifier checks"
+    ],
+    "correctAnswer": "Calls functions in the base contracts according to C3 linearization",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you handle try/catch blocks for external calls in Solidity?",
+    "options": [
+      "try externalContract.func() { ... } catch { ... }",
+      "try { externalContract.func(); } catch Error(string memory reason) { ... }",
+      "try/catch is not supported in Solidity",
+      "try { ... } catch (Exception e) { ... }"
+    ],
+    "correctAnswer": "try { externalContract.func(); } catch Error(string memory reason) { ... }",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What are function modifiers primarily used for?",
+    "options": [
+      "Changing function visibility",
+      "Declaratively modifying the behavior of functions, such as for access control",
+      "Optimizing bytecode size",
+      "Returning multiple values"
+    ],
+    "correctAnswer": "Declaratively modifying the behavior of functions, such as for access control",
+    "topic": "Modifiers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What represents the placeholder for the actual function code inside a custom modifier?",
+    "options": [
+      "_;",
+      "function();",
+      "run();",
+      "execute;"
+    ],
+    "correctAnswer": "_;",
+    "topic": "Modifiers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What happens if a modifier does not include the underscore placeholder ('_;')?",
+    "options": [
+      "The compiler throws an error",
+      "The wrapped function code will never execute",
+      "The function executes twice",
+      "Gas consumption is reduced"
+    ],
+    "correctAnswer": "The wrapped function code will never execute",
+    "topic": "Modifiers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the return type of 'keccak256(bytes memory)'?",
+    "options": [
+      "address",
+      "bytes32",
+      "string",
+      "uint256"
+    ],
+    "correctAnswer": "bytes32",
+    "topic": "Cryptography",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which function should be used to concatenate multiple arguments securely for hashing to avoid collision vulnerabilities?",
+    "options": [
+      "abi.encodePacked()",
+      "abi.encode()",
+      "string.concat()",
+      "bytes.concat()"
+    ],
+    "correctAnswer": "abi.encode()",
+    "topic": "ABI Encoding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the primary risk of using 'abi.encodePacked()' with dynamic types?",
+    "options": [
+      "High gas consumption",
+      "Hash collision vulnerabilities",
+      "Data truncation",
+      "Type casting errors"
+    ],
+    "correctAnswer": "Hash collision vulnerabilities",
+    "topic": "ABI Encoding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you perform type casting from an address to a payable address in Solidity?",
+    "options": [
+      "payable(addr)",
+      "addr.toPayable()",
+      "address(payable)(addr)",
+      "Both payable(addr) and address(payable)(addr)"
+    ],
+    "correctAnswer": "Both payable(addr) and address(payable)(addr)",
+    "topic": "Casting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What does a 'mapping(address => uint256)' return when querying a key that has not been set?",
+    "options": [
+      "An error",
+      "The address of the caller",
+      "Zero (0)",
+      "A null pointer exception"
+    ],
+    "correctAnswer": "Zero (0)",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Can a struct contain an instance of itself?",
+    "options": [
+      "Yes, directly",
+      "No, but it can contain an array or mapping or pointer of the struct",
+      "No, structs cannot reference themselves in any way",
+      "Yes, if defined as memory"
+    ],
+    "correctAnswer": "No, but it can contain an array or mapping or pointer of the struct",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is Yul/Inline Assembly in Solidity?",
+    "options": [
+      "A high-level frontend framework",
+      "A low-level language accessible within Solidity contracts for fine-grained EVM control and gas optimization",
+      "A testing framework similar to Hardhat",
+      "An off-chain oracle network"
+    ],
+    "correctAnswer": "A low-level language accessible within Solidity contracts for fine-grained EVM control and gas optimization",
+    "topic": "Assembly",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you open an inline assembly block in Solidity?",
+    "options": [
+      "assembly { ... }",
+      "evm { ... }",
+      "inline { ... }",
+      "yul { ... }"
+    ],
+    "correctAnswer": "assembly { ... }",
+    "topic": "Assembly",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which opcode in assembly returns data from a call?",
+    "options": [
+      "RETURN",
+      "REVERT",
+      "STOP",
+      "SELFDESTRUCT"
+    ],
+    "correctAnswer": "RETURN",
+    "topic": "Assembly",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the purpose of the 'virtual' keyword when applied to state variables?",
+    "options": [
+      "State variables cannot be declared virtual in Solidity",
+      "It allows them to be overridden in derived contracts",
+      "It stores them in memory instead of storage",
+      "It makes them readable externally"
+    ],
+    "correctAnswer": "State variables cannot be declared virtual in Solidity",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is an ERC-20 token standard?",
+    "options": [
+      "An NFT standard for unique assets",
+      "A technical standard for fungible tokens implemented via a specific interface",
+      "A security standard for multisig wallets",
+      "A governance voting protocol"
+    ],
+    "correctAnswer": "A technical standard for fungible tokens implemented via a specific interface",
+    "topic": "Tokens",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which function in ERC-20 allows a spender to withdraw tokens multiple times up to a specified total allowance?",
+    "options": [
+      "transfer()",
+      "approve() and transferFrom()",
+      "send()",
+      "delegate()"
+    ],
+    "correctAnswer": "approve() and transferFrom()",
+    "topic": "Tokens",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the standard interface ID for ERC-165 (Standard Interface Detection)?",
+    "options": [
+      "0x01ffc9a7",
+      "0x80ac58cd",
+      "0x7f5828d0",
+      "0x3b3b57de"
+    ],
+    "correctAnswer": "0x01ffc9a7",
+    "topic": "Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you check if a contract supports a specific interface using ERC-165?",
+    "options": [
+      "contract.supportsInterface(interfaceId)",
+      "contract.interfaceId()",
+      "ERC165(contract).supportsInterface(interfaceId)",
+      "contract.checkInterface(interfaceId)"
+    ],
+    "correctAnswer": "ERC165(contract).supportsInterface(interfaceId)",
+    "topic": "Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the role of Hardhat or Foundry in Solidity development?",
+    "options": [
+      "They are compiler versions",
+      "They are development environments for compiling, testing, and deploying smart contracts",
+      "They are Ethereum wallet extensions",
+      "They are decentralized oracles"
+    ],
+    "correctAnswer": "They are development environments for compiling, testing, and deploying smart contracts",
+    "topic": "Tooling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Which testing framework allows writing tests directly in Solidity instead of JavaScript/TypeScript?",
+    "options": [
+      "Hardhat",
+      "Truffle",
+      "Foundry",
+      "Ganache"
+    ],
+    "correctAnswer": "Foundry",
+    "topic": "Tooling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What does Fuzz testing mean in smart contract development?",
+    "options": [
+      "Testing with randomly generated inputs to find edge cases and invariant violations",
+      "Testing contracts under high network congestion",
+      "Testing user interface responsiveness",
+      "Testing gas consumption optimization manually"
+    ],
+    "correctAnswer": "Testing with randomly generated inputs to find edge cases and invariant violations",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is an invariant test?",
+    "options": [
+      "A test verifying that certain properties or conditions always remain true across any sequence of function calls",
+      "A test checking constant variable values",
+      "A test running on immutable storage",
+      "A test ensuring gas fees never change"
+    ],
+    "correctAnswer": "A test verifying that certain properties or conditions always remain true across any sequence of function calls",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the purpose of the 'needing initialization' check on proxy upgradeable contracts?",
+    "options": [
+      "Proxies cannot be upgradeable",
+      "To prevent initializers from being called more than once using modifiers like 'initializer'",
+      "To speed up constructor execution",
+      "To clear storage slots automatically"
+    ],
+    "correctAnswer": "To prevent initializers from being called more than once using modifiers like 'initializer'",
+    "topic": "Upgrades",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Why are constructors replaced by 'initialize' functions in upgradeable proxy contracts?",
+    "options": [
+      "Constructors execute in the context of the proxy contract instead of the implementation contract",
+      "Logic contract constructors set state in the implementation contract, not the proxy contract where storage resides",
+      "Constructors are deprecated in Solidity",
+      "Proxy contracts cannot accept constructor arguments"
+    ],
+    "correctAnswer": "Logic contract constructors set state in the implementation contract, not the proxy contract where storage resides",
+    "topic": "Upgrades",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a Transparent Upgradeable Proxy pattern issue?",
+    "options": [
+      "Admin function collision where callers mixing admin calls with user calls get unexpected behavior",
+      "Gas prices are transparent",
+      "Storage layout can never be modified",
+      "Proxies cannot hold Ether"
+    ],
+    "correctAnswer": "Admin function collision where callers mixing admin calls with user calls get unexpected behavior",
+    "topic": "Upgrades",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How does the UUPS (Universal Upgradeable Proxy Standard) differ from Transparent Proxies?",
+    "options": [
+      "UUPS puts upgrade logic in the implementation contract, saving gas and reducing proxy complexity",
+      "UUPS does not use delegatecall",
+      "UUPS cannot be upgraded",
+      "UUPS stores upgrade logic in the proxy contract"
+    ],
+    "correctAnswer": "UUPS puts upgrade logic in the implementation contract, saving gas and reducing proxy complexity",
+    "topic": "Upgrades",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is memory shadowing hazard in low-level Yul assembly?",
+    "options": [
+      "Declaring variable names in assembly that shadow outer Solidity variables, leading to incorrect stack manipulation",
+      "Using too much memory allocation",
+      "Writing data outside the scratch space without proper free memory pointer updates",
+      "Calling external functions with mismatched selectors"
+    ],
+    "correctAnswer": "Writing data outside the scratch space without proper free memory pointer updates",
+    "topic": "Assembly",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the free memory pointer location in EVM memory?",
+    "options": [
+      "0x00",
+      "0x20",
+      "0x40",
+      "0x60"
+    ],
+    "correctAnswer": "0x40",
+    "topic": "EVM Memory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What are memory regions 0x00 to 0x3f reserved for in EVM specification?",
+    "options": [
+      "The free memory pointer",
+      "Hash computations (scratch space) and temporary assembly storage",
+      "Contract bytecode storage",
+      "ABI encoding headers"
+    ],
+    "correctAnswer": "Hash computations (scratch space) and temporary assembly storage",
+    "topic": "EVM Memory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What does the 'mload(0x40)' instruction retrieve?",
+    "options": [
+      "The length of the calldata",
+      "The current free memory pointer value",
+      "The hash of the previous block",
+      "The address of the current contract"
+    ],
+    "correctAnswer": "The current free memory pointer value",
+    "topic": "Assembly",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How is a storage slot for a mapping element 'mapping(key => value)' calculated in EVM storage layout?",
+    "options": [
+      "keccak256(key)",
+      "keccak256(abi.encodePacked(key, slot))",
+      "keccak256(abi.encodePacked(slot, key))",
+      "slot + key"
+    ],
+    "correctAnswer": "keccak256(abi.encodePacked(key, slot))",
+    "topic": "Storage Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How is the base storage slot for a dynamic array calculated in EVM storage layout?",
+    "options": [
+      "slot",
+      "keccak256(slot)",
+      "slot + 1",
+      "keccak256(abi.encodePacked(slot))"
+    ],
+    "correctAnswer": "keccak256(abi.encodePacked(slot))",
+    "topic": "Storage Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a read-only reentrancy attack?",
+    "options": [
+      "An attacker reading storage values while a view function is half-executed during a state transition",
+      "An attacker calling a view function that queries a contract during an intermediate state of an external call, exploiting inconsistent view data",
+      "Reading state variables without paying gas",
+      "Accessing private storage via memory pointers"
+    ],
+    "correctAnswer": "An attacker calling a view function that queries a contract during an intermediate state of an external call, exploiting inconsistent view data",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is precision loss in Solidity fixed-point math emulation (like in AMMs or lending protocols)?",
+    "options": [
+      "Truncation errors caused by integer division before multiplication",
+      "Overflowing uint256 limits",
+      "Loss of gas during compilation",
+      "Loss of event logs due to index limits"
+    ],
+    "correctAnswer": "Truncation errors caused by integer division before multiplication",
+    "topic": "Math",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "To prevent precision loss when calculating '(a * b) / c', what is the best practice order of operations?",
+    "options": [
+      "(a / c) * b",
+      "(a * b) / c (multiplication first)",
+      "c / (a * b)",
+      "Division should always precede multiplication"
+    ],
+    "correctAnswer": "(a * b) / c (multiplication first)",
+    "topic": "Math",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is signature malleability in ECDSA signatures (e.g., EIP-712)?",
+    "options": [
+      "Validating signatures with incorrect chain IDs",
+      "The ability to transform a valid signature (r, s, v) into another valid signature for the same message by manipulating 's' and 'v'",
+      "Duplicating nonce values across different transactions",
+      "Forging a signature without the private key"
+    ],
+    "correctAnswer": "The ability to transform a valid signature (r, s, v) into another valid signature for the same message by manipulating 's' and 'v'",
+    "topic": "Cryptography",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you protect against signature replay attacks across different forks or chains?",
+    "options": [
+      "Including block.timestamp in the signature",
+      "Including chainId and contract address in the typed data digest (EIP-712)",
+      "Using increasing nonces only",
+      "Using keccak256 hashing"
+    ],
+    "correctAnswer": "Including chainId and contract address in the typed data digest (EIP-712)",
+    "topic": "Cryptography",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the purpose of EIP-712 in Solidity?",
+    "options": [
+      "Defining standard ERC-20 token events",
+      "Providing a standard for typed structured data hashing and signing for safer off-chain signing",
+      "Optimizing EVM gas consumption for loops",
+      "Implementing upgradeable proxy patterns"
+    ],
+    "correctAnswer": "Providing a standard for typed structured data hashing and signing for safer off-chain signing",
+    "topic": "Cryptography",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a 'Phantom Function' vulnerability or selector clash?",
+    "options": [
+      "Calling a function that does not exist",
+      "When two different function signatures produce the same 4-byte selector, allowing unexpected function invocation if both exist in the contract",
+      "A function that executes invisibly in the mempool",
+      "An event log collision"
+    ],
+    "correctAnswer": "When two different function signatures produce the same 4-byte selector, allowing unexpected function invocation if both exist in the contract",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a Sandwich Attack in DeFi?",
+    "options": [
+      "Wrapping a contract deployment inside another contract",
+      "An attacker placing a transaction right before and right after a victim's swap transaction in the same block to profit from slippage",
+      "Executing three external calls simultaneously",
+      "Combining multiple inheritance graphs"
+    ],
+    "correctAnswer": "An attacker placing a transaction right before and right after a victim's swap transaction in the same block to profit from slippage",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How can a decentralized exchange (DEX) protect users from sandwich attacks?",
+    "options": [
+      "By removing slippage parameters",
+      "By enforcing strict minimum output amounts (slippage tolerance) and deadline parameters",
+      "By increasing gas fees for all users",
+      "By disabling flash loans"
+    ],
+    "correctAnswer": "By enforcing strict minimum output amounts (slippage tolerance) and deadline parameters",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a flash loan attack vector?",
+    "options": [
+      "Loans that fail due to network latency",
+      "Exploiting flash-borrowed capital to manipulate oracle prices or governance states within a single atomic transaction",
+      "Stealing funds from liquidity pools via reentrancy",
+      "Borrowing Ether without collateral limits"
+    ],
+    "correctAnswer": "Exploiting flash-borrowed capital to manipulate oracle prices or governance states within a single atomic transaction",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Why is relying solely on 'block.timestamp' for critical logic insecure?",
+    "options": [
+      "Miners/validators can manipulate timestamps within a small window (approx. 15 seconds)",
+      "Timestamps update only once per hour",
+      "Timestamps are stored in calldata instead of block headers",
+      "Timestamps can be negative numbers"
+    ],
+    "correctAnswer": "Miners/validators can manipulate timestamps within a small window (approx. 15 seconds)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the 'Stack Too Deep' error in Solidity?",
+    "options": [
+      "Too many active local variables or function parameters exceeding the EVM 16-stack-slot limit",
+      "Exceeding recursion depth limits in contract calls",
+      "Running out of call stack memory",
+      "Exceeding gas limits during deployment"
+    ],
+    "correctAnswer": "Too many active local variables or function parameters exceeding the EVM 16-stack-slot limit",
+    "topic": "Compiler",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How can you resolve a 'Stack Too Deep' error?",
+    "options": [
+      "By increasing block gas limit",
+      "By grouping local variables into structs, scoping variables with extra brackets, or splitting functions",
+      "By using more global variables",
+      "By declaring all variables as memory"
+    ],
+    "correctAnswer": "By grouping local variables into structs, scoping variables with extra brackets, or splitting functions",
+    "topic": "Compiler",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the 'CREATE2' opcode used for in Solidity?",
+    "options": [
+      "Creating contracts with predictable addresses determined by bytecode and a salt",
+      "Deleting contracts permanently",
+      "Duplicating storage slots",
+      "Compressing contract bytecode"
+    ],
+    "correctAnswer": "Creating contracts with predictable addresses determined by bytecode and a salt",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How is a CREATE2 contract address deterministically calculated?",
+    "options": [
+      "keccak256(abi.encodePacked(bytes1(0xff), sender, salt, keccak256(bytecode)))",
+      "keccak256(abi.encodePacked(sender, nonce))",
+      "keccak256(bytecode)",
+      "sha256(salt + sender)"
+    ],
+    "correctAnswer": "keccak256(abi.encodePacked(bytes1(0xff), sender, salt, keccak256(bytecode)))",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the difference between CREATE and CREATE2 address derivation?",
+    "options": [
+      "CREATE uses sender address and nonce; CREATE2 uses sender address, salt, and bytecode hash",
+      "CREATE2 uses transaction hash; CREATE uses block number",
+      "There is no difference",
+      "CREATE is deterministic; CREATE2 is random"
+    ],
+    "correctAnswer": "CREATE uses sender address and nonce; CREATE2 uses sender address, salt, and bytecode hash",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is an ERC-4626 Tokenized Vault standard?",
+    "options": [
+      "A standard for multi-sig governance",
+      "A standard interface for yield-bearing vaults representing shares of underlying ERC-20 tokens",
+      "An NFT rental protocol",
+      "A flash loan provider standard"
+    ],
+    "correctAnswer": "A standard interface for yield-bearing vaults representing shares of underlying ERC-20 tokens",
+    "topic": "Standards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the inflation attack vector in ERC-4626 or share-based pool contracts?",
+    "options": [
+      "Minting too many tokens via flash loans",
+      "An attacker donating underlying assets directly to the vault before shares are minted to manipulate the share price ratio, stealing subsequent depositors' funds",
+      "Inflating gas prices during deposit",
+      "Overflowing share balances"
+    ],
+    "correctAnswer": "An attacker donating underlying assets directly to the vault before shares are minted to manipulate the share price ratio, stealing subsequent depositors' funds",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How can the ERC-4626 inflation/first-depositor attack be mitigated?",
+    "options": [
+      "By disabling withdrawals",
+      "By locking a minimum amount of shares (e.g., virtual shares/assets offset or dead shares minted on initialization)",
+      "By using SafeMath library",
+      "By making deposit functions private"
+    ],
+    "correctAnswer": "By locking a minimum amount of shares (e.g., virtual shares/assets offset or dead shares minted on initialization)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a self-destruct (SELFDESTRUCT / SENDALL) hazard in modern Ethereum upgrades (Cancun upgrade onwards)?",
+    "options": [
+      "SELFDESTRUCT no longer deletes contract code or clears storage fully, only sending remaining Ether, rendering old suicide-based proxy destruction patterns obsolete",
+      "SELFDESTRUCT costs zero gas",
+      "SELFDESTRUCT automatically refunds all contract deployers",
+      "SELFDESTRUCT is completely removed from the EVM without sending Ether"
+    ],
+    "correctAnswer": "SELFDESTRUCT no longer deletes contract code or clears storage fully, only sending remaining Ether, rendering old suicide-based proxy destruction patterns obsolete",
+    "topic": "EVM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is transient storage (TSTORE / TLOAD introduced in EIP-1153)?",
+    "options": [
+      "Storage that persists across multiple transactions",
+      "Low-cost gas storage that persists only for the duration of a single transaction frame / atomic transaction",
+      "Memory storage that is cleared after every function call",
+      "Off-chain storage accessed via oracles"
+    ],
+    "correctAnswer": "Low-cost gas storage that persists only for the duration of a single transaction frame / atomic transaction",
+    "topic": "EVM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How is transient storage utilized in Solidity 0.8.24+?",
+    "options": [
+      "Using the 'transient' keyword for state variables",
+      "Using storage keyword",
+      "Using memory keyword",
+      "Using calldata keyword"
+    ],
+    "correctAnswer": "Using the 'transient' keyword for state variables",
+    "topic": "EVM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a reentrancy guard implemented using transient storage (TSTORE/TLOAD) superior to standard storage-based guards?",
+    "options": [
+      "It doesn't require gas",
+      "It avoids SSTORE gas costs and storage refunds, significantly saving gas during locking and unlocking",
+      "It allows reentrancy safely",
+      "It works across multiple blocks"
+    ],
+    "correctAnswer": "It avoids SSTORE gas costs and storage refunds, significantly saving gas during locking and unlocking",
+    "topic": "Gas Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a Denial of Service (DoS) vulnerability with unbounded loops in Solidity?",
+    "options": [
+      "Loops that exceed block gas limits due to growing arrays, making functions permanently revert and lock contract state",
+      "Loops running infinitely without halting",
+      "Loops that consume zero gas",
+      "Loops returning incorrect calculation values"
+    ],
+    "correctAnswer": "Loops that exceed block gas limits due to growing arrays, making functions permanently revert and lock contract state",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the pull over push payment pattern?",
+    "options": [
+      "Contracts send Ether directly to users automatically",
+      "Users withdraw (pull) their funds themselves rather than the contract iterating through a list to push payments to everyone",
+      "Tokens are pulled via transferFrom",
+      "Oracles push data on-chain"
+    ],
+    "correctAnswer": "Users withdraw (pull) their funds themselves rather than the contract iterating through a list to push payments to everyone",
+    "topic": "Design Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the danger of unchecked low-level calls when transferring Ether?",
+    "options": [
+      "Gas fees increase",
+      "If the recipient contract fails or rejects the transfer, execution continues silently without reverting unless the boolean return value is checked",
+      "It causes integer overflow",
+      "It triggers reentrancy automatically"
+    ],
+    "correctAnswer": "If the recipient contract fails or rejects the transfer, execution continues silently without reverting unless the boolean return value is checked",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Why is 'address.transfer()' discouraged in modern Solidity code?",
+    "options": [
+      "It is deprecated by the compiler",
+      "It forwards a fixed gas stipend of 2,300 gas, which can fail if EVM gas costs change or recipient fallback logic requires more gas",
+      "It consumes too much gas",
+      "It does not support returning boolean values"
+    ],
+    "correctAnswer": "It forwards a fixed gas stipend of 2,300 gas, which can fail if EVM gas costs change or recipient fallback logic requires more gas",
+    "topic": "Best Practices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is calldata corruption or buffer overflow risk in raw assembly external calls?",
+    "options": [
+      "Overwriting memory regions outside allocated bounds when preparing calldata buffers in assembly",
+      "Exceeding transaction size limits",
+      "Corrupting contract bytecode storage",
+      "Invalid function selector hashes"
+    ],
+    "correctAnswer": "Overwriting memory regions outside allocated bounds when preparing calldata buffers in assembly",
+    "topic": "Assembly",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is an oracle manipulation vulnerability?",
+    "options": [
+      "Manipulating spot prices on a decentralized exchange within the same atomic transaction to feed a distorted price to a lending protocol oracle",
+      "Hacking the chainlink node infrastructure directly",
+      "Stealing private keys of oracle providers",
+      "Changing block timestamps"
+    ],
+    "correctAnswer": "Manipulating spot prices on a decentralized exchange within the same atomic transaction to feed a distorted price to a lending protocol oracle",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Why are Time-Weighted Average Prices (TWAPs) safer than spot prices from AMMs?",
+    "options": [
+      "TWAPs are updated off-chain by trusted parties",
+      "TWAPs smooth out price fluctuations over time, making price manipulation within a single block expensive and ineffective",
+      "TWAPs consume less gas",
+      "TWAPs prevent front-running entirely"
+    ],
+    "correctAnswer": "TWAPs smooth out price fluctuations over time, making price manipulation within a single block expensive and ineffective",
+    "topic": "DeFi",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is initializer reinitialization protection in upgradeable contracts (e.g., OpenZeppelin Initializable)?",
+    "options": [
+      "Ensuring initializer functions can be called multiple times",
+      "Using version numbers and 'reinitializer' modifiers to control upgrade steps and prevent re-running initialization logic",
+      "Clearing storage slots during upgrades",
+      "Preventing proxy deployment"
+    ],
+    "correctAnswer": "Using version numbers and 'reinitializer' modifiers to control upgrade steps and prevent re-running initialization logic",
+    "topic": "Upgrades",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a storage collision in proxy upgrade patterns?",
+    "options": [
+      "When two different implementation contracts declare state variables at different storage slot indices, overwriting critical data upon upgrade",
+      "When proxy contracts run out of storage",
+      "When two contracts have the same name",
+      "When event logs collide"
+    ],
+    "correctAnswer": "When two different implementation contracts declare state variables at different storage slot indices, overwriting critical data upon upgrade",
+    "topic": "Upgrades",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the EIP-1967 implementation slot hash formula?",
+    "options": [
+      "keccak256(\"eip1967.proxy.implementation\") - 1",
+      "bytes32(uint256(keccak256(\"eip1967.proxy.implementation\")) - 1)",
+      "keccak256(\"implementation\")",
+      "0x3bc1f16..."
+    ],
+    "correctAnswer": "bytes32(uint256(keccak256(\"eip1967.proxy.implementation\")) - 1)",
+    "topic": "Upgrades",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is gas griefing in meta-transactions or relayer contracts?",
+    "options": [
+      "A relayer failing to submit a transaction",
+      "An attacker crafting a meta-transaction such that it runs out of gas during execution, causing the relayer to lose gas fees without receiving expected compensation",
+      "Refusing to accept gas payments",
+      "Inflating base gas fees on the network"
+    ],
+    "correctAnswer": "An attacker crafting a meta-transaction such that it runs out of gas during execution, causing the relayer to lose gas fees without receiving expected compensation",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a malicious implementation contract risk in UUPS upgradeable proxies?",
+    "options": [
+      "If an implementation contract is upgraded to one containing an upgrade function that destroys itself or removes upgrade logic, the proxy can be permanently bricked",
+      "The proxy loses all Ether balances",
+      "Storage slots become unreadable",
+      "Event logs stop emitting"
+    ],
+    "correctAnswer": "If an implementation contract is upgraded to one containing an upgrade function that destroys itself or removes upgrade logic, the proxy can be permanently bricked",
+    "topic": "Upgrades",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is assembly 'mstore' instruction used for?",
+    "options": [
+      "Writing a 32-byte word to a specified memory address",
+      "Storing data in contract storage",
+      "Reading calldata into memory",
+      "Loading variables from stack"
+    ],
+    "correctAnswer": "Writing a 32-byte word to a specified memory address",
+    "topic": "Assembly",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is assembly 'mload' instruction used for?",
+    "options": [
+      "Reading a 32-byte word from a specified memory address",
+      "Loading storage variables",
+      "Reading calldata length",
+      "Allocating free memory pointer"
+    ],
+    "correctAnswer": "Reading a 32-byte word from a specified memory address",
+    "topic": "Assembly",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the purpose of 'extcodesize' check in smart contract wallet detection?",
+    "options": [
+      "Checking if an address is a smart contract by examining the length of its deployed bytecode",
+      "Checking storage slot size",
+      "Checking gas limit of an external call",
+      "Checking signature validity"
+    ],
+    "correctAnswer": "Checking if an address is a smart contract by examining the length of its deployed bytecode",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "Why can 'extcodesize == 0' be bypassed during a contract's constructor execution?",
+    "options": [
+      "Because during constructor execution, the contract bytecode has not yet been stored to the address, so extcodesize returns 0",
+      "Because constructors run on L2 networks",
+      "Because bytecode is stored in memory temporarily",
+      "Because extcodesize is deprecated"
+    ],
+    "correctAnswer": "Because during constructor execution, the contract bytecode has not yet been stored to the address, so extcodesize returns 0",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is a initialization front-running vulnerability on factory-deployed contracts?",
+    "options": [
+      "Front-running the deployment transaction to steal contract ownership if the constructor initialization logic is separated into an unprotected external 'initialize' function",
+      "Stealing factory deployment fees",
+      "Overriding constructor arguments",
+      "Copying contract bytecode"
+    ],
+    "correctAnswer": "Front-running the deployment transaction to steal contract ownership if the constructor initialization logic is separated into an unprotected external 'initialize' function",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "How do you securely initialize a factory-deployed contract to prevent initialization front-running?",
+    "options": [
+      "Passing initialization parameters directly into the constructor or atomically calling initialize inside the factory creation call",
+      "Using public visibility for initialize",
+      "Deploying without any initialization",
+      "Using immutable variables exclusively"
+    ],
+    "correctAnswer": "Passing initialization parameters directly into the constructor or atomically calling initialize inside the factory creation call",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is the function of the 'RETURNDATASIZE' and 'RETURNDATACOPY' assembly opcodes?",
+    "options": [
+      "To safely copy variable-length return data from low-level calls without knowing its exact size beforehand",
+      "To return data from constructors",
+      "To measure memory allocation size",
+      "To copy calldata into storage"
+    ],
+    "correctAnswer": "To safely copy variable-length return data from low-level calls without knowing its exact size beforehand",
+    "topic": "Assembly",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Solidity",
+    "question": "What is an unchecked return value vulnerability in ERC-20 token transfers?",
+    "options": [
+      "Some non-standard tokens (like USDT) return 'false' or nothing on failure instead of reverting, which causes silent failures if the return value is not checked or wrapped with SafeERC20",
+      "Tokens failing due to gas limits",
+      "Tokens reverting without reason",
+      "Tokens having incorrect decimals"
+    ],
+    "correctAnswer": "Some non-standard tokens (like USDT) return 'false' or nothing on failure instead of reverting, which causes silent failures if the return value is not checked or wrapped with SafeERC20",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

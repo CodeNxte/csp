@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Sharding",
+    "question": "What is database sharding primarily used for?",
+    "options": [
+      "To vertically scale a single machine",
+      "To horizontally partition data across multiple machines",
+      "To create backups of a database",
+      "To encrypt sensitive user data"
+    ],
+    "correctAnswer": "To horizontally partition data across multiple machines",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Which term describes adding more CPU and RAM to an existing database server instead of sharding?",
+    "options": [
+      "Horizontal scaling",
+      "Vertical scaling",
+      "Distributed locking",
+      "Replication lag"
+    ],
+    "correctAnswer": "Vertical scaling",
+    "topic": "Scaling Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a 'shard key' used for in a sharded database?",
+    "options": [
+      "To encrypt the database",
+      "To determine which shard a specific document or row belongs to",
+      "To authenticate administrator access",
+      "To compress database indexes"
+    ],
+    "correctAnswer": "To determine which shard a specific document or row belongs to",
+    "topic": "Shard Keys",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "In a sharded architecture, what does a routing service or mongos do?",
+    "options": [
+      "Stores all the actual data shards",
+      "Directs client requests to the appropriate shard",
+      "Performs automatic hard resets",
+      "Replaces the need for backups"
+    ],
+    "correctAnswer": "Directs client requests to the appropriate shard",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a major benefit of sharding a large database?",
+    "options": [
+      "Eliminating the need for indexes",
+      "Distributing the read and write load",
+      "Ensuring zero network latency",
+      "Simplifying application code"
+    ],
+    "correctAnswer": "Distributing the read and write load",
+    "topic": "Benefits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What does a 'shared-nothing' architecture mean in the context of database sharding?",
+    "options": [
+      "Shards do not share memory or storage",
+      "The database has no tables",
+      "No queries are allowed",
+      "Clients do not share a network"
+    ],
+    "correctAnswer": "Shards do not share memory or storage",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Which of the following is a common challenge introduced by sharding?",
+    "options": [
+      "Data is automatically perfectly balanced",
+      "Joins across multiple shards become complex and expensive",
+      "Hardware costs always decrease",
+      "Network cables are no longer needed"
+    ],
+    "correctAnswer": "Joins across multiple shards become complex and expensive",
+    "topic": "Challenges",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is horizontal partitioning another term for?",
+    "options": [
+      "Sharding",
+      "Clustering",
+      "Indexing",
+      "Caching"
+    ],
+    "correctAnswer": "Sharding",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Which component typically stores metadata and configuration settings for a sharded cluster?",
+    "options": [
+      "Config servers",
+      "Application cache",
+      "Load balancers",
+      "Client browsers"
+    ],
+    "correctAnswer": "Config servers",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is an independent database instance that holds a subset of data in a sharded cluster called?",
+    "options": [
+      "A replica",
+      "A shard",
+      "A pointer",
+      "A cluster"
+    ],
+    "correctAnswer": "A shard",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the primary role of a replica set within an individual shard?",
+    "options": [
+      "To provide high availability and fault tolerance",
+      "To increase the shard key cardinality",
+      "To route queries to other databases",
+      "To handle configuration updates"
+    ],
+    "correctAnswer": "To provide high availability and fault tolerance",
+    "topic": "Replication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Why might a poorly chosen shard key cause performance degradation?",
+    "options": [
+      "It encrypts the data too slowly",
+      "It can result in a 'hot spot' where all writes go to a single shard",
+      "It deletes old records automatically",
+      "It prevents any queries from running"
+    ],
+    "correctAnswer": "It can result in a 'hot spot' where all writes go to a single shard",
+    "topic": "Shard Keys",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Which database operation is generally hardest to execute efficiently across multiple shards?",
+    "options": [
+      "Single-document lookups by shard key",
+      "Complex distributed JOINs and aggregations",
+      "Writing to a local cache",
+      "Reading from config servers"
+    ],
+    "correctAnswer": "Complex distributed JOINs and aggregations",
+    "topic": "Queries",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Can you easily change a collection's shard key in most distributed databases after it has been set?",
+    "options": [
+      "Yes, it happens instantly with zero downtime",
+      "No, changing a shard key is typically complex and often requires a migration or collection re-creation",
+      "Yes, by editing a text configuration file",
+      "No, shard keys are hardcoded into the hardware"
+    ],
+    "correctAnswer": "No, changing a shard key is typically complex and often requires a migration or collection re-creation",
+    "topic": "Shard Keys",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the purpose of adding more shards to an existing sharded cluster?",
+    "options": [
+      "To reduce storage capacity",
+      "To scale out storage and throughput capacity",
+      "To increase network latency",
+      "To disable replication"
+    ],
+    "correctAnswer": "To scale out storage and throughput capacity",
+    "topic": "Scaling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is range-based sharding?",
+    "options": [
+      "Partitioning data based on contiguous ranges of shard key values",
+      "Hashing the shard key to determine the shard",
+      "Randomly assigning rows to available shards",
+      "Storing data based on the time of day"
+    ],
+    "correctAnswer": "Partitioning data based on contiguous ranges of shard key values",
+    "topic": "Sharding Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is hashed sharding?",
+    "options": [
+      "Encrypting shard keys using SHA-256",
+      "Applying a cryptographic hash function to the shard key to determine the shard",
+      "Splitting tables based on file sizes",
+      "Storing passwords in a separate shard"
+    ],
+    "correctAnswer": "Applying a cryptographic hash function to the shard key to determine the shard",
+    "topic": "Sharding Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a major advantage of hashed sharding over range-based sharding?",
+    "options": [
+      "It guarantees efficient range-based query routing",
+      "It ensures an even distribution of writes, preventing hot spots",
+      "It eliminates the need for config servers",
+      "It allows cross-shard joins without latency"
+    ],
+    "correctAnswer": "It ensures an even distribution of writes, preventing hot spots",
+    "topic": "Sharding Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a 'hot spot' in a sharded database cluster?",
+    "options": [
+      "A shard experiencing significantly higher traffic or load than others",
+      "A region with fast fiber-optic connections",
+      "A high-temperature server rack",
+      "A cached query result"
+    ],
+    "correctAnswer": "A shard experiencing significantly higher traffic or load than others",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is 'chunk migration' in the context of database sharding (such as MongoDB)?",
+    "options": [
+      "Moving data chunks between shards to rebalance the cluster",
+      "Deleting old log files",
+      "Upgrading the database software version",
+      "Backing up data to cloud storage"
+    ],
+    "correctAnswer": "Moving data chunks between shards to rebalance the cluster",
+    "topic": "Cluster Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Why is high cardinality important when selecting a shard key?",
+    "options": [
+      "It ensures the key has many possible values, allowing for fine-grained distribution",
+      "It encrypts the database more securely",
+      "It reduces the size of indexes",
+      "It makes queries run on a single thread"
+    ],
+    "correctAnswer": "It ensures the key has many possible values, allowing for fine-grained distribution",
+    "topic": "Shard Keys",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What happens during a scatter-gather query in a sharded database?",
+    "options": [
+      "The query is sent to all shards, and results are aggregated by the router",
+      "Data is compressed and sent to cold storage",
+      "Replicas are synchronized in parallel",
+      "Indexes are rebuilt across all nodes"
+    ],
+    "correctAnswer": "The query is sent to all shards, and results are aggregated by the router",
+    "topic": "Query Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the primary drawback of a scatter-gather query?",
+    "options": [
+      "It uses excessive network and compute resources across all shards",
+      "It only works on non-indexed fields",
+      "It permanently deletes records",
+      "It bypasses the config servers entirely"
+    ],
+    "correctAnswer": "It uses excessive network and compute resources across all shards",
+    "topic": "Query Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a monotonic increasing shard key (like an auto-incrementing integer or timestamp) known to cause?",
+    "options": [
+      "Perfect load balancing across all shards",
+      "All new writes going to the same shard, creating a hot spot",
+      "Instantaneous cross-shard joins",
+      "Automatic data compression"
+    ],
+    "correctAnswer": "All new writes going to the same shard, creating a hot spot",
+    "topic": "Shard Keys",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "How does tag-aware sharding (or zone sharding) typically function?",
+    "options": [
+      "It associates specific ranges of shard keys with specific shards or data centers",
+      "It tags queries with user IDs",
+      "It marks old data for deletion",
+      "It encrypts database tags"
+    ],
+    "correctAnswer": "It associates specific ranges of shard keys with specific shards or data centers",
+    "topic": "Advanced Sharding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the function of a balancer process in a sharded cluster?",
+    "options": [
+      "To monitor chunk distribution and migrate chunks to maintain balance",
+      "To route incoming client connections",
+      "To balance electricity usage in data centers",
+      "To manage user password policies"
+    ],
+    "correctAnswer": "To monitor chunk distribution and migrate chunks to maintain balance",
+    "topic": "Cluster Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a targeted query in a sharded database?",
+    "options": [
+      "A query that includes the shard key, allowing the router to send it to a single specific shard",
+      "A query that targets all shards simultaneously",
+      "A query that deletes user accounts",
+      "A query that fails due to missing indexes"
+    ],
+    "correctAnswer": "A query that includes the shard key, allowing the router to send it to a single specific shard",
+    "topic": "Query Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Why are distributed transactions more complex and slower in sharded databases compared to single-instance databases?",
+    "options": [
+      "They require coordination protocols like Two-Phase Commit (2PC) across multiple nodes",
+      "They cannot use indexes",
+      "They require manual intervention for every transaction",
+      "They disable network communication"
+    ],
+    "correctAnswer": "They require coordination protocols like Two-Phase Commit (2PC) across multiple nodes",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is composite shard key design?",
+    "options": [
+      "Using multiple fields combined as the shard key to achieve better cardinality and distribution",
+      "Using a random number generator for every row",
+      "Encrypting the shard key twice",
+      "Splitting tables into separate databases manually"
+    ],
+    "correctAnswer": "Using multiple fields combined as the shard key to achieve better cardinality and distribution",
+    "topic": "Shard Keys",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the impact of network partitioning (split-brain) on a sharded cluster with replica sets?",
+    "options": [
+      "It requires consensus protocols (like Raft or Paxos) within each shard's replica set to elect primary nodes safely",
+      "It automatically heals all network links",
+      "It destroys all data on all shards",
+      "It converts the database into a non-sharded system"
+    ],
+    "correctAnswer": "It requires consensus protocols (like Raft or Paxos) within each shard's replica set to elect primary nodes safely",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "How do distributed databases typically handle cross-shard referential integrity (foreign keys)?",
+    "options": [
+      "Most distributed databases do not enforce foreign key constraints across shards, leaving it to application-level logic",
+      "They automatically create foreign keys across all shards with zero latency",
+      "They lock the entire cluster during any insert",
+      "Foreign keys are strictly enforced by config servers"
+    ],
+    "correctAnswer": "Most distributed databases do not enforce foreign key constraints across shards, leaving it to application-level logic",
+    "topic": "Data Integrity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "In distributed consensus algorithms used by config servers (like Raft), what is the role of a leader election?",
+    "options": [
+      "To elect a single node to manage metadata writes and ensure consistency",
+      "To choose which shard gets the most storage",
+      "To balance network traffic between clients",
+      "To delete old cluster logs"
+    ],
+    "correctAnswer": "To elect a single node to manage metadata writes and ensure consistency",
+    "topic": "Consensus",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the 'split brain' problem in sharded replica sets, and how is it mitigated?",
+    "options": [
+      "Two partitions believe they are the primary; mitigated by requiring a majority quorum (e.g., majority of replica set members)",
+      "The brain of the database splits into two shards; mitigated by adding RAM",
+      "Network latency splits queries; mitigated by caching",
+      "Config servers split metadata; mitigated by restarting clients"
+    ],
+    "correctAnswer": "Two partitions believe they are the primary; mitigated by requiring a majority quorum (e.g., majority of replica set members)",
+    "topic": "High Availability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What mechanism do distributed sharded databases use to ensure atomicity in multi-document transactions across different shards?",
+    "options": [
+      "Two-Phase Commit (2PC) or distributed transaction coordinators",
+      "Single-threaded execution on the client",
+      "Automatic table locking on all nodes",
+      "Network packet prioritization"
+    ],
+    "correctAnswer": "Two-Phase Commit (2PC) or distributed transaction coordinators",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a major architectural challenge when implementing global secondary indexes in a sharded database?",
+    "options": [
+      "A write to the base table may require updating index entries across multiple remote shards, increasing write latency and complexity",
+      "Global secondary indexes cannot be indexed",
+      "They eliminate the need for shard keys",
+      "They require all data to fit in memory"
+    ],
+    "correctAnswer": "A write to the base table may require updating index entries across multiple remote shards, increasing write latency and complexity",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "How does Consistent Hashing minimize data movement when scaling a sharded cluster?",
+    "options": [
+      "By mapping nodes and keys to a virtual ring, ensuring only a fraction of keys need to be reassigned when nodes are added or removed",
+      "By randomly moving all data every hour",
+      "By keeping all data on the primary node until a threshold is met",
+      "By eliminating shard keys entirely"
+    ],
+    "correctAnswer": "By mapping nodes and keys to a virtual ring, ensuring only a fraction of keys need to be reassigned when nodes are added or removed",
+    "topic": "Algorithms",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the purpose of 'epoch' numbers or term numbers in distributed config server metadata?",
+    "options": [
+      "To track configuration generations and prevent stale nodes from accepting writes during network partitions",
+      "To measure the exact time elapsed since database startup",
+      "To version client application code",
+      "To calculate database query execution time"
+    ],
+    "correctAnswer": "To track configuration generations and prevent stale nodes from accepting writes during network partitions",
+    "topic": "Metadata Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is query routing overhead in a large-scale sharded system?",
+    "options": [
+      "The latency and CPU cost incurred by the routing layer (e.g., mongos) to consult metadata and dispatch queries to the correct shards",
+      "The cost of physical network cables",
+      "The time required to back up config servers",
+      "The overhead of compiling SQL queries"
+    ],
+    "correctAnswer": "The latency and CPU cost incurred by the routing layer (e.g., mongos) to consult metadata and dispatch queries to the correct shards",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the CAP theorem implication for a distributed sharded database during a network partition?",
+    "options": [
+      "The system must choose between Consistency (C) and Availability (A) for distributed operations",
+      "The database can achieve infinite scalability with zero trade-offs",
+      "Consistency and availability are both fully guaranteed at all times",
+      "Partition tolerance becomes irrelevant"
+    ],
+    "correctAnswer": "The system must choose between Consistency (C) and Availability (A) for distributed operations",
+    "topic": "Distributed Systems Theory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "How do distributed databases handle chunk migration safely without causing downtime or inconsistent reads?",
+    "options": [
+      "Using distributed locks, writing to the recipient shard while cloning, maintaining change streams, and updating config metadata atomically",
+      "Locking the entire database cluster until migration completes",
+      "Copying raw disk files via FTP while offline",
+      "Disabling all read traffic during migration"
+    ],
+    "correctAnswer": "Using distributed locks, writing to the recipient shard while cloning, maintaining change streams, and updating config metadata atomically",
+    "topic": "Cluster Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is a 'skewed workload' in a sharded cluster, and what causes it?",
+    "options": [
+      "An uneven distribution of read/write requests caused by poor shard key selection or highly popular data entities (e.g., celebrity accounts)",
+      "A bug in the client driver parsing queries",
+      "Hardware failure on a single disk",
+      "Corrupted index files on config servers"
+    ],
+    "correctAnswer": "An uneven distribution of read/write requests caused by poor shard key selection or highly popular data entities (e.g., celebrity accounts)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the difference between local secondary indexes and global secondary indexes in sharded systems?",
+    "options": [
+      "Local indexes are scoped to a single shard (efficient writes, scatter-gather reads), while global indexes span across shards (efficient reads, expensive distributed writes)",
+      "Local indexes are stored in RAM; global indexes are stored on disk",
+      "Local indexes are used for range queries; global indexes for hashed queries",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Local indexes are scoped to a single shard (efficient writes, scatter-gather reads), while global indexes span across shards (efficient reads, expensive distributed writes)",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "Why can unbounded chunk growth lead to performance degradation in range-based sharded systems?",
+    "options": [
+      "Large chunks become difficult and slow to split and migrate, causing balancer bottlenecks and extended lock times",
+      "It causes config servers to run out of memory",
+      "It automatically deletes index definitions",
+      "It increases network packet size beyond Ethernet limits"
+    ],
+    "correctAnswer": "Large chunks become difficult and slow to split and migrate, causing balancer bottlenecks and extended lock times",
+    "topic": "Storage Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "What is the role of optimistic concurrency control (OCC) in distributed sharded transactions?",
+    "options": [
+      "Transactions execute without locks, validating at commit time that no conflicting writes occurred across shards, aborting if a conflict is detected",
+      "It locks all shards pessimistically before any read occurs",
+      "It prevents transactions from ever failing",
+      "It replaces the need for shard keys"
+    ],
+    "correctAnswer": "Transactions execute without locks, validating at commit time that no conflicting writes occurred across shards, aborting if a conflict is detected",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Sharding",
+    "question": "How do distributed hash tables (DHT) and consistent hashing differ in database sharding implementations?",
+    "options": [
+      "DHTs are peer-to-peer routing overlays often used in decentralized systems, whereas consistent hashing is an algorithmic mapping strategy frequently used in centralized sharded clusters",
+      "DHTs do not use hashing functions",
+      "Consistent hashing requires every node to store all data",
+      "There is no technical difference"
+    ],
+    "correctAnswer": "DHTs are peer-to-peer routing overlays often used in decentralized systems, whereas consistent hashing is an algorithmic mapping strategy frequently used in centralized sharded clusters",
+    "topic": "Algorithms",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

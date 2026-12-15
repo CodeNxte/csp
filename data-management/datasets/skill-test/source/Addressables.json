@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Addressables",
+    "question": "What is the primary package manager used to install Addressables in Unity?",
+    "options": [
+      "Asset Store",
+      "Unity Package Manager",
+      "NuGet",
+      "GitHub Submodules"
+    ],
+    "correctAnswer": "Unity Package Manager",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Which attribute marks an asset as addressable in the Unity Editor?",
+    "options": [
+      "IsAddressable",
+      "[AddressableAsset]",
+      "AddressableAssetSettings",
+      "Checking the 'Addressable' checkbox in the Inspector"
+    ],
+    "correctAnswer": "Checking the 'Addressable' checkbox in the Inspector",
+    "topic": "Basic Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What class is used to load an asset asynchronously by its address?",
+    "options": [
+      "Resources.LoadAsync",
+      "Addressables.LoadAssetAsync",
+      "AssetBundle.LoadAsync",
+      "UnityWebRequest.LoadAsset"
+    ],
+    "correctAnswer": "Addressables.LoadAssetAsync",
+    "topic": "Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the file extension typically associated with Addressables groups built locally?",
+    "options": [
+      ".unity",
+      ".bundle",
+      ".json",
+      ".asset"
+    ],
+    "correctAnswer": ".bundle",
+    "topic": "Builds",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Which interface represents an asynchronous operation in Addressables?",
+    "options": [
+      "IEnumerator",
+      "AsyncOperationHandle",
+      "Task",
+      "Future"
+    ],
+    "correctAnswer": "AsyncOperationHandle",
+    "topic": "Async Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How do you release a loaded Addressable asset to free memory?",
+    "options": [
+      "Resources.UnloadUnusedAssets",
+      "Addressables.Release",
+      "DestroyImmediate",
+      "GC.Collect"
+    ],
+    "correctAnswer": "Addressables.Release",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Where is the main configuration window for Addressables located in the Unity editor?",
+    "options": [
+      "Window > Asset Management > Addressables",
+      "Window > Window > Addressables > Groups",
+      "Edit > Project Settings > Addressables",
+      "Window > Asset Bundles"
+    ],
+    "correctAnswer": "Window > Asset Management > Addressables",
+    "topic": "Editor",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the default string used as an address for an asset if not customized?",
+    "options": [
+      "The asset GUID",
+      "The asset path relative to the project",
+      "The file name",
+      "The asset path relative to the Assets folder"
+    ],
+    "correctAnswer": "The asset path relative to the Assets folder",
+    "topic": "Addresses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Which method is used to instantiate a GameObject directly using Addressables?",
+    "options": [
+      "GameObject.Instantiate",
+      "Addressables.InstantiateAsync",
+      "Addressables.LoadAndInstantiate",
+      "AssetBundle.LoadAsset"
+    ],
+    "correctAnswer": "Addressables.InstantiateAsync",
+    "topic": "Instantiation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What happens when you call Addressables.Release on an instantiated GameObject loaded via Addressables?",
+    "options": [
+      "It throws an error",
+      "It destroys the GameObject and releases its asset",
+      "It only hides the GameObject",
+      "It unloads all assets in the project"
+    ],
+    "correctAnswer": "It destroys the GameObject and releases its asset",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Which tool in Addressables allows you to inspect build layout and bundle sizes?",
+    "options": [
+      "Profiler",
+      "Analyze Rules",
+      "Hosting Services",
+      "Hosting Window"
+    ],
+    "correctAnswer": "Analyze Rules",
+    "topic": "Diagnostics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Can you load Addressables assets from a remote server?",
+    "options": [
+      "No, only locally",
+      "Yes, using remote build paths",
+      "Only on mobile devices",
+      "Only in the Unity Editor"
+    ],
+    "correctAnswer": "Yes, using remote build paths",
+    "topic": "Remote Content",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What component is typically attached to a GameObject to track its Addressables lifecycle automatically?",
+    "options": [
+      "AddressableAssetSettings",
+      "AssetReference",
+      "AddressableInstance",
+      "AssetReferenceGameObject"
+    ],
+    "correctAnswer": "AssetReference",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the file format of the Addressables settings data stored in the project?",
+    "options": [
+      ".json",
+      ".asset",
+      ".txt",
+      ".bytes"
+    ],
+    "correctAnswer": ".asset",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Which event can you check to see if an AsyncOperationHandle has completed successfully?",
+    "options": [
+      "handle.IsDone",
+      "handle.Status == AsyncOperationStatus.Succeeded",
+      "handle.Completed",
+      "handle.IsValid()"
+    ],
+    "correctAnswer": "handle.Status == AsyncOperationStatus.Succeeded",
+    "topic": "Async Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How can you load multiple assets that share a specific label at once?",
+    "options": [
+      "Addressables.LoadAssetsAsync",
+      "Addressables.LoadAssetAsync",
+      "Addressables.LoadAllAssets",
+      "Addressables.LoadGroupAsync"
+    ],
+    "correctAnswer": "Addressables.LoadAssetsAsync",
+    "topic": "Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the purpose of the Addressables Hosting Services window?",
+    "options": [
+      "To publish builds to the cloud",
+      "To serve local AssetBundles to a running player or editor instance for testing",
+      "To host multiplayer game sessions",
+      "To store remote catalogs on Unity Cloud"
+    ],
+    "correctAnswer": "To serve local AssetBundles to a running player or editor instance for testing",
+    "topic": "Hosting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What does checking 'Update Previous Version' do during a content update build?",
+    "options": [
+      "Deletes old bundles",
+      "Generates a Content State file to track changes and flag modified assets",
+      "Reverts all assets to the last stable commit",
+      "Forces a full rebuild of all bundles"
+    ],
+    "correctAnswer": "Generates a Content State file to track changes and flag modified assets",
+    "topic": "Content Updates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Which class represents a serializable reference to an Addressable asset in custom components?",
+    "options": [
+      "AssetReference",
+      "AddressableAsset",
+      "AssetBundleReference",
+      "ObjectReference"
+    ],
+    "correctAnswer": "AssetReference",
+    "topic": "Scripting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the function of Addressables.InitializeAsync()?",
+    "options": [
+      "It is required to be called manually before loading any asset",
+      "It initializes the Addressables system, though it is usually called automatically on first load",
+      "It downloads all remote catalogs",
+      "It clears the local cache"
+    ],
+    "correctAnswer": "It initializes the Addressables system, though it is usually called automatically on first load",
+    "topic": "Initialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How do you check for content updates at runtime before loading assets?",
+    "options": [
+      "Addressables.CheckForCatalogUpdates",
+      "Addressables.UpdateCatalogs",
+      "Addressables.DownloadDependenciesAsync",
+      "Addressables.GetDownloadSizeAsync"
+    ],
+    "correctAnswer": "Addressables.CheckForCatalogUpdates",
+    "topic": "Remote Content",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the benefit of grouping assets with the 'Pack Separately' bundle packing mode?",
+    "options": [
+      "Each asset in the group is placed into its own unique AssetBundle",
+      "All assets are compressed into a single ZIP file",
+      "It improves build time significantly",
+      "It prevents assets from being loaded into memory"
+    ],
+    "correctAnswer": "Each asset in the group is placed into its own unique AssetBundle",
+    "topic": "Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How do you clear the local Addressables caching directory via code?",
+    "options": [
+      "Caching.ClearCache()",
+      "Addressables.ClearCacheAsync()",
+      "Addressables.CleanBundleCache()",
+      "Caching.CleanCache()"
+    ],
+    "correctAnswer": "Caching.ClearCache()",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the purpose of an Addressables Profile?",
+    "options": [
+      "To store user profile data in the game",
+      "To manage variable paths like local and remote build/load paths across different environments",
+      "To profile CPU performance during loading",
+      "To restrict asset access by user login"
+    ],
+    "correctAnswer": "To manage variable paths like local and remote build/load paths across different environments",
+    "topic": "Profiles",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What method should you use to find out the download size of dependencies for a given address or label?",
+    "options": [
+      "Addressables.GetDownloadSizeAsync",
+      "Addressables.GetAssetSize",
+      "Addressables.CheckBundleSize",
+      "Addressables.DownloadDependenciesSize"
+    ],
+    "correctAnswer": "Addressables.GetDownloadSizeAsync",
+    "topic": "Downloads",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What happens when you load an Addressable asset that has already been loaded previously?",
+    "options": [
+      "A duplicate copy is loaded into memory",
+      "It returns the existing handle and increments the reference count without reloading from disk/network",
+      "It throws an exception",
+      "It forces a reload from the source"
+    ],
+    "correctAnswer": "It returns the existing handle and increments the reference count without reloading from disk/network",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "Which build script setting determines whether Addressables build bundles during a standard Player build?",
+    "options": [
+      "Build Remote Catalogs",
+      "Auto-Clean Build",
+      "Build Addressables on Player Build",
+      "Bundle Mode"
+    ],
+    "correctAnswer": "Build Addressables on Player Build",
+    "topic": "Builds",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How do you restrict an AssetReference field in the inspector to only accept assets with a specific label?",
+    "options": [
+      "Using the [AssetReferenceLabelRestriction] attribute",
+      "Using the [AddressableLabel] attribute",
+      "It is not possible in the inspector",
+      "Setting it in the Addressables window"
+    ],
+    "correctAnswer": "Using the [AssetReferenceLabelRestriction] attribute",
+    "topic": "Scripting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the primary role of the Addressables.Analyze tool?",
+    "options": [
+      "To profile runtime memory leaks",
+      "To identify packaging issues such as duplicate dependencies across groups",
+      "To measure network latency when downloading bundles",
+      "To compress textures automatically"
+    ],
+    "correctAnswer": "To identify packaging issues such as duplicate dependencies across groups",
+    "topic": "Diagnostics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How can you release an instantiated GameObject without holding onto the original AsyncOperationHandle?",
+    "options": [
+      "Addressables.ReleaseInstance(gameObject)",
+      "GameObject.Destroy(gameObject)",
+      "Addressables.Release(gameObject)",
+      "It cannot be done"
+    ],
+    "correctAnswer": "Addressables.ReleaseInstance(gameObject)",
+    "topic": "Instantiation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How does Addressables handle indirect dependencies (e.g., a material referencing a texture that is in another group) during a build?",
+    "options": [
+      "It throws a missing reference error",
+      "It automatically packs the dependency into the same bundle or handles it via explicit dependency rules based on group settings",
+      "It ignores the dependency",
+      "It duplicates the texture into every bundle"
+    ],
+    "correctAnswer": "It automatically packs the dependency into the same bundle or handles it via explicit dependency rules based on group settings",
+    "topic": "Builds",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the exact mechanism used by Addressables to resolve custom catalog updates at runtime when hosting remotely?",
+    "options": [
+      "A local JSON file overrides remote settings",
+      "Addressables downloads the updated catalog.json and catalog.hash files from the remote Catalog Build Path",
+      "Unity WebGL automatically patches the player binary",
+      "AssetBundles are streamed via TCP sockets"
+    ],
+    "correctAnswer": "Addressables downloads the updated catalog.json and catalog.hash files from the remote Catalog Build Path",
+    "topic": "Remote Content",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "When implementing a custom IDataBuilder, which method must be overridden to define the core building logic?",
+    "options": [
+      "BuildData<T>",
+      "RunDataBuilder",
+      "BuildContent<T>",
+      "ExecuteBuild"
+    ],
+    "correctAnswer": "BuildContent<T>",
+    "topic": "Custom Builders",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the consequence of modifying an asset in a remote Addressables group without changing its GUID, and running a Content Update build?",
+    "options": [
+      "The update system will fail to detect the change because GUIDs remain identical",
+      "The content update build will correctly flag it as changed using the Content State file and assign it to a new update bundle",
+      "Unity will automatically assign a new GUID",
+      "The game will crash on startup"
+    ],
+    "correctAnswer": "The content update build will correctly flag it as changed using the Content State file and assign it to a new update bundle",
+    "topic": "Content Updates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How do you handle custom serialization for an AssetReference subclass in Unity?",
+    "options": [
+      "By implementing ISerializationCallbackReceiver",
+      "By using a custom PropertyDrawer and ensuring the subclass inherits from AssetReference with the correct generic constraint",
+      "By marking fields with [SerializeField]",
+      "Custom serialization is unsupported for AssetReferences"
+    ],
+    "correctAnswer": "By using a custom PropertyDrawer and ensuring the subclass inherits from AssetReference with the correct generic constraint",
+    "topic": "Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What underlying Unity system does Addressables use to manage web requests and caching for remote AssetBundles?",
+    "options": [
+      "WWW class",
+      "UnityWebRequest and Unity's Caching system",
+      "System.Net.Http",
+      "FTP client"
+    ],
+    "correctAnswer": "UnityWebRequest and Unity's Caching system",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "In Addressables, what is the specific purpose of the 'Deterministic GUIDs' setting in group schemas?",
+    "options": [
+      "To generate random GUIDs on every build",
+      "To ensure bundle file names remain consistent across builds if contents do not change, preventing unnecessary redownloads",
+      "To encrypt asset identifiers",
+      "To speed up editor load times"
+    ],
+    "correctAnswer": "To ensure bundle file names remain consistent across builds if contents do not change, preventing unnecessary redownloads",
+    "topic": "Builds",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How can you intercept or modify individual AssetBundle requests (e.g., for custom encryption or decryption) before they are loaded?",
+    "options": [
+      "Addressables.WebRequestOverride",
+      "Setting up an IWebRequestOverride callback or utilizing AssetBundle.LoadFromFile with custom decryption methods combined with Addressables hooks",
+      "Overriding MonoBehaviour.Awake",
+      "Modifying the Unity Editor source code"
+    ],
+    "correctAnswer": "Setting up an IWebRequestOverride callback or utilizing AssetBundle.LoadFromFile with custom decryption methods combined with Addressables hooks",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the memory implication of calling Addressables.LoadAssetAsync on a scene asset compared to a standard asset?",
+    "options": [
+      "Scenes are loaded into memory instantly without handles",
+      "Scene loading via Addressables returns an AsyncOperationHandle whose completed result is a SceneInstance, requiring explicit unloading via Addressables.UnloadSceneAsync",
+      "Scenes cannot be loaded with Addressables",
+      "Scenes automatically unload previous scenes"
+    ],
+    "correctAnswer": "Scene loading via Addressables returns an AsyncOperationHandle whose completed result is a SceneInstance, requiring explicit unloading via Addressables.UnloadSceneAsync",
+    "topic": "Scenes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How does the Addressables AssetBundle Layout group schema option 'Bundle Per Directory' impact bundle generation?",
+    "options": [
+      "It groups all assets found within the same source directory into a single AssetBundle",
+      "It creates a separate bundle for each subfolder recursively",
+      "It separates assets by their file extension",
+      "It disables bundle compression"
+    ],
+    "correctAnswer": "It groups all assets found within the same source directory into a single AssetBundle",
+    "topic": "Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What role does the Hash file (.hash) play when downloading remote Addressables content?",
+    "options": [
+      "It stores user passwords",
+      "It contains the MD5/SHA hash of the catalog to allow Addressables to check if a newer catalog version exists on the server before downloading it",
+      "It is used to decrypt AssetBundles",
+      "It lists all scene indices"
+    ],
+    "correctAnswer": "It contains the MD5/SHA hash of the catalog to allow Addressables to check if a newer catalog version exists on the server before downloading it",
+    "topic": "Remote Content",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "When writing unit tests for code that uses Addressables, how should you handle asynchronous initialization in test runners?",
+    "options": [
+      "Use Thread.Sleep",
+      "AWAIT Addressables.InitializeAsync() or yield return Addressables.InitializeAsync() within a UnityTest IEnumerator method",
+      "Mock all Addressables calls entirely",
+      "Run tests synchronously"
+    ],
+    "correctAnswer": "AWAIT Addressables.InitializeAsync() or yield return Addressables.InitializeAsync() within a UnityTest IEnumerator method",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What happens if you release an AsyncOperationHandle twice in Addressables code?",
+    "options": [
+      "Reference count decrements below zero, potentially causing memory corruption, reference leaks, or invalid handle exceptions",
+      "Nothing, Addressables handles double-releases safely",
+      "The application automatically restarts",
+      "The asset is reloaded"
+    ],
+    "correctAnswer": "Reference count decrements below zero, potentially causing memory corruption, reference leaks, or invalid handle exceptions",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "What is the purpose of the Addressables player build script 'UpdateABContent'?",
+    "options": [
+      "To perform a full clean build of all assets",
+      "To build only modified bundles and generate the content update patch files based on the previous build's bin/json state",
+      "To update the Unity Editor version",
+      "To convert legacy AssetBundles to Addressables"
+    ],
+    "correctAnswer": "To build only modified bundles and generate the content update patch files based on the previous build's bin/json state",
+    "topic": "Content Updates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Addressables",
+    "question": "How can you programmatically override the remote catalog load path at runtime before Addressables initializes?",
+    "options": [
+      "Modifying Addressables.RebuildData",
+      "Setting Addressables.LoadCatalogAsync parameters or providing a custom initialization method / overriding InitializationParameters",
+      "Changing the Project Settings asset via script during play mode",
+      "Remote load paths cannot be changed at runtime"
+    ],
+    "correctAnswer": "Setting Addressables.LoadCatalogAsync parameters or providing a custom initialization method / overriding InitializationParameters",
+    "topic": "Runtime Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

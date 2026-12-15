@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the primary goal of Chaos Engineering?",
+    "options": [
+      "To intentionally break systems in production to find weaknesses before they cause outages",
+      "To stress test code exclusively in local development environments",
+      "To eliminate the need for automated testing frameworks",
+      "To slow down the deployment pipeline for security audits"
+    ],
+    "correctAnswer": "To intentionally break systems in production to find weaknesses before they cause outages",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which of the following best defines a 'steady state' in Chaos Engineering?",
+    "options": [
+      "A period where no deployments are made",
+      "A measurable output of a system that indicates normal behavior",
+      "The exact moment a server CPU reaches 100% utilization",
+      "When all developers are offline for the weekend"
+    ],
+    "correctAnswer": "A measurable output of a system that indicates normal behavior",
+    "topic": "Steady State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Why is Chaos Engineering often practiced in production environments rather than staging?",
+    "options": [
+      "Production environments are cheaper to run experiments in",
+      "Staging environments can never replicate real user traffic and complexity",
+      "Production guarantees that no users will be affected",
+      "Staging environments do not run any software"
+    ],
+    "correctAnswer": "Staging environments can never replicate real user traffic and complexity",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is a 'blast radius' in the context of chaos experiments?",
+    "options": [
+      "The physical damage caused to data center hardware",
+      "The extent of the system impacted by a chaos experiment",
+      "The volume of log data generated during a test",
+      "The total financial cost of running an experiment"
+    ],
+    "correctAnswer": "The extent of the system impacted by a chaos experiment",
+    "topic": "Safety",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which tool is widely known for injecting chaos into Kubernetes clusters?",
+    "options": [
+      "Chaos Mesh",
+      "Wireshark",
+      "Jenkins",
+      "Nmap"
+    ],
+    "correctAnswer": "Chaos Mesh",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the name of the pioneering chaos engineering tool created by Netflix to terminate EC2 instances?",
+    "options": [
+      "Chaos Monkey",
+      "Gremlin",
+      "LitmusChaos",
+      "Simian Army"
+    ],
+    "correctAnswer": "Chaos Monkey",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which of the following is considered a hypothesis in a chaos experiment?",
+    "options": [
+      "If we terminate this database replica, read latency will remain under 50ms",
+      "We should run experiments every Tuesday afternoon",
+      "Our cloud provider might experience a region outage",
+      "All microservices must be rewritten in Rust"
+    ],
+    "correctAnswer": "If we terminate this database replica, read latency will remain under 50ms",
+    "topic": "Hypothesis",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What should be the immediate action if a chaos experiment violates a critical safety threshold?",
+    "options": [
+      "Continue the experiment to gather more failure data",
+      "Abort the experiment and revert the system to steady state",
+      "Blame the development team for the failure",
+      "Wait for the automated timeout to trigger"
+    ],
+    "correctAnswer": "Abort the experiment and revert the system to steady state",
+    "topic": "Safety",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which of the following best describes the difference between Chaos Engineering and traditional QA testing?",
+    "options": [
+      "QA verifies expected behavior, while Chaos Engineering uncovers unknown systemic vulnerabilities",
+      "QA is performed in production, while Chaos Engineering is done in staging",
+      "QA focuses only on hardware, while Chaos Engineering focuses on software",
+      "There is no difference between them"
+    ],
+    "correctAnswer": "QA verifies expected behavior, while Chaos Engineering uncovers unknown systemic vulnerabilities",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is a common metric used to define steady state in web applications?",
+    "options": [
+      "Requests per second (RPS) and error rate",
+      "Number of lines of code committed per day",
+      "Coffee consumption of the engineering team",
+      "Total disk space available on developer laptops"
+    ],
+    "correctAnswer": "Requests per second (RPS) and error rate",
+    "topic": "Steady State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which organization popularized the term 'Chaos Engineering' with their cloud migration and resiliency work?",
+    "options": [
+      "Netflix",
+      "Google",
+      "Amazon",
+      "Microsoft"
+    ],
+    "correctAnswer": "Netflix",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is 'Game Day' in the context of Chaos Engineering?",
+    "options": [
+      "A company-wide video game tournament",
+      "A scheduled event where teams run a series of chaos experiments to test system resilience",
+      "The day a new product feature is launched to the public",
+      "An annual performance review meeting"
+    ],
+    "correctAnswer": "A scheduled event where teams run a series of chaos experiments to test system resilience",
+    "topic": "Practices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which of the following is a network-level fault injection technique?",
+    "options": [
+      "Adding artificial latency to packet transmission",
+      "Upgrading the RAM on a database server",
+      "Refactoring legacy Java code into Python",
+      "Increasing the number of replica sets"
+    ],
+    "correctAnswer": "Adding artificial latency to packet transmission",
+    "topic": "Fault Injection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the primary purpose of automating chaos experiments?",
+    "options": [
+      "To ensure continuous validation of system resilience as code changes",
+      "To replace human engineers entirely",
+      "to increase cloud computing bills",
+      "To slow down the CI/CD pipeline"
+    ],
+    "correctAnswer": "To ensure continuous validation of system resilience as code changes",
+    "topic": "Automation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which principle is fundamental when starting with Chaos Engineering?",
+    "options": [
+      "Start small and scale the blast radius as confidence grows",
+      "Begin by shutting down the entire primary data center",
+      "Only test systems that have never experienced an outage",
+      "Perform experiments without informing any stakeholders"
+    ],
+    "correctAnswer": "Start small and scale the blast radius as confidence grows",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "When designing a chaos experiment, what is the significance of establishing a rollback mechanism?",
+    "options": [
+      "It allows you to quickly undo the injected fault if the system enters an unrecoverable state",
+      "It automatically rewrites the code to fix the bug",
+      "It backs up the entire production database to local storage",
+      "It restarts the corporate Wi-Fi network"
+    ],
+    "correctAnswer": "It allows you to quickly undo the injected fault if the system enters an unrecoverable state",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "How does automated continuous verification differ from a one-off Game Day?",
+    "options": [
+      "Continuous verification runs experiments regularly in the deployment pipeline, whereas Game Days are coordinated collaborative events",
+      "Continuous verification only tests staging environments, while Game Days test production",
+      "Continuous verification requires manual triggers for every test",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Continuous verification runs experiments regularly in the deployment pipeline, whereas Game Days are coordinated collaborative events",
+    "topic": "Automation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "In a microservices architecture, what is a cascading failure, and how does chaos engineering help prevent it?",
+    "options": [
+      "A failure in one service that overwhelms downstream dependencies; chaos engineering tests circuit breakers and timeouts",
+      "A physical water leak in the server room; chaos engineering tests waterproof racks",
+      "A failure in the database index; chaos engineering rebuilds the B-tree",
+      "A sequential deployment error; chaos engineering rolls back git commits"
+    ],
+    "correctAnswer": "A failure in one service that overwhelms downstream dependencies; chaos engineering tests circuit breakers and timeouts",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What role do observability and metrics play during a chaos experiment?",
+    "options": [
+      "They are unnecessary overhead that slows down execution",
+      "They provide real-time feedback to evaluate the steady-state hypothesis and detect anomalies",
+      "They are only used after the experiment is completed for compliance reporting",
+      "They replace the need for an explicit hypothesis"
+    ],
+    "correctAnswer": "They provide real-time feedback to evaluate the steady-state hypothesis and detect anomalies",
+    "topic": "Observability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which of the following scenarios best demonstrates the principle of 'limiting the blast radius'?",
+    "options": [
+      "Injecting packet loss to a single canary pod instead of the entire service fleet",
+      "Simulating a total region failure across all global endpoints simultaneously",
+      "Disabling authentication for all users during peak traffic hours",
+      "Dropping the production database tables without backups"
+    ],
+    "correctAnswer": "Injecting packet loss to a single canary pod instead of the entire service fleet",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the primary purpose of injecting resource exhaustion (CPU/Memory stress) into a container?",
+    "options": [
+      "To test autoscaling policies and resource limit configurations",
+      "To permanently damage the underlying physical hardware",
+      "To bypass container security policies",
+      "To increase the speed of garbage collection"
+    ],
+    "correctAnswer": "To test autoscaling policies and resource limit configurations",
+    "topic": "Fault Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Why might a team choose to inject DNS blackholing during a chaos experiment?",
+    "options": [
+      "To verify how a service handles total network partition or unresponsive external dependencies",
+      "To speed up domain name resolution times",
+      "To permanently block malicious IP addresses",
+      "To test SSL certificate renewal processes"
+    ],
+    "correctAnswer": "To verify how a service handles total network partition or unresponsive external dependencies",
+    "topic": "Fault Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the relationship between Chaos Engineering and Site Reliability Engineering (SRE)?",
+    "options": [
+      "Chaos Engineering is an advanced practice utilized by SREs to proactively test and improve system reliability",
+      "They are completely unrelated disciplines managed by different departments",
+      "Chaos Engineering replaces all SRE responsibilities entirely",
+      "SRE focuses on writing code, while Chaos Engineering focuses on HR policies"
+    ],
+    "correctAnswer": "Chaos Engineering is an advanced practice utilized by SREs to proactively test and improve system reliability",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "When testing a distributed consensus system (like etcd or Raft), what is a typical chaos experiment to run?",
+    "options": [
+      "Isolating a minority or majority of nodes to observe leader election and quorum behavior",
+      "Changing the database password during normal operations",
+      "Adding more disk space to the follower nodes",
+      "Updating the operating system kernel on a single client"
+    ],
+    "correctAnswer": "Isolating a minority or majority of nodes to observe leader election and quorum behavior",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "How should an organization handle cultural resistance when introducing Chaos Engineering?",
+    "options": [
+      "By running unannounced destructive tests to catch teams off guard",
+      "By starting with collaborative Game Days, transparently sharing results, and focusing on systemic fixes rather than blame",
+      "By mandating that engineers pay out-of-pocket for production outages",
+      "By keeping chaos experiments secret from executive leadership"
+    ],
+    "correctAnswer": "By starting with collaborative Game Days, transparently sharing results, and focusing on systemic fixes rather than blame",
+    "topic": "Culture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the significance of testing 'unknown unknowns' versus 'known unknowns'?",
+    "options": [
+      "Chaos engineering specifically targets unknown unknowns-failures we haven't anticipated-whereas traditional testing covers known unknowns",
+      "Unknown unknowns are bugs that have already been documented in Jira",
+      "Known unknowns can never be tested using automation",
+      "There is no operational distinction between the two"
+    ],
+    "correctAnswer": "Chaos engineering specifically targets unknown unknowns-failures we haven't anticipated-whereas traditional testing covers known unknowns",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Which experiment design validates the effectiveness of a retry storm mitigation strategy?",
+    "options": [
+      "Injecting transient errors into a dependency while monitoring client request concurrency and exponential backoff behavior",
+      "Terminating all database instances at midnight",
+      "Deleting all log files from the server cluster",
+      "Doubling the CPU allocation across all nodes"
+    ],
+    "correctAnswer": "Injecting transient errors into a dependency while monitoring client request concurrency and exponential backoff behavior",
+    "topic": "Fault Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is a 'steady state hypothesis' failure condition?",
+    "options": [
+      "The exact metric threshold or threshold breach that dictates the experiment must be stopped immediately",
+      "When the experiment runner crashes due to syntax errors",
+      "The point at which the database runs out of disk space permanently",
+      "When developers forget to write unit tests"
+    ],
+    "correctAnswer": "The exact metric threshold or threshold breach that dictates the experiment must be stopped immediately",
+    "topic": "Steady State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "In the context of chaos engineering, what does 'fault injection' mean?",
+    "options": [
+      "Deliberately introducing anomalies or errors into a system to observe how it reacts",
+      "Physically swapping motherboard components while powered on",
+      "Injecting malicious malware payloads to test antivirus software",
+      "Injecting SQL queries into a web form"
+    ],
+    "correctAnswer": "Deliberately introducing anomalies or errors into a system to observe how it reacts",
+    "topic": "Fault Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "Why is it important to analyze blast radius containment after a chaos experiment?",
+    "options": [
+      "To verify that unintended systems were not affected by the fault injection",
+      "To calculate the exact financial savings of the test",
+      "To determine which developer caused the initial bug",
+      "To ensure the CI/CD pipeline runs faster next time"
+    ],
+    "correctAnswer": "To verify that unintended systems were not affected by the fault injection",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "When implementing chaos engineering in a multi-tenant cloud environment, what is a primary risk of improper namespace isolation?",
+    "options": [
+      "Experiments could inadvertently impact other tenants or critical shared infrastructure outside the intended scope",
+      "The cloud provider will automatically terminate your account",
+      "Data will be encrypted using obsolete cryptographic algorithms",
+      "Network bandwidth will increase by exactly 50%"
+    ],
+    "correctAnswer": "Experiments could inadvertently impact other tenants or critical shared infrastructure outside the intended scope",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "How do you design a chaos experiment to validate distributed tracing and observability tool accuracy during partial network partitions?",
+    "options": [
+      "Inject packet drops between collector agents and backends while verifying if span drop rates and trace completeness alerts trigger accurately",
+      "Restart the observability dashboard UI and check if login works",
+      "Send dummy HTTP requests and count how many return a 200 OK status",
+      "Delete all tracing spans from the database and verify disk recovery"
+    ],
+    "correctAnswer": "Inject packet drops between collector agents and backends while verifying if span drop rates and trace completeness alerts trigger accurately",
+    "topic": "Observability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the theoretical and practical challenge of testing Byzantine fault tolerance via chaos engineering?",
+    "options": [
+      "Simulating arbitrary, malicious, or intentionally corrupted node behavior rather than simple crashes requires specialized injection frameworks",
+      "Byzantine faults only occur in relational databases, which cannot be tested in the cloud",
+      "It requires physical access to server rooms to disconnect power cables manually",
+      "There are no challenges; Byzantine faults are identical to network latency"
+    ],
+    "correctAnswer": "Simulating arbitrary, malicious, or intentionally corrupted node behavior rather than simple crashes requires specialized injection frameworks",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "In a service mesh like Istio, how can traffic shifting combined with fault injection be utilized for advanced chaos validation?",
+    "options": [
+      "By routing a fraction of production traffic to a faulty v2 microservice injected with custom latency to test graceful degradation",
+      "By completely shutting down the service mesh control plane",
+      "By rewriting application source code on the fly using proxy sidecars",
+      "By disabling all encryption between services permanently"
+    ],
+    "correctAnswer": "By routing a fraction of production traffic to a faulty v2 microservice injected with custom latency to test graceful degradation",
+    "topic": "Fault Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "When executing chaos experiments on serverless architectures (e.g., AWS Lambda), what constraint complicates stateful fault injection?",
+    "options": [
+      "Ephemeral execution environments and managed underlying infrastructure limit direct OS or network manipulation",
+      "Serverless functions do not generate logs or metrics",
+      "Lambda functions run indefinitely, preventing clean state resets",
+      "Serverless architectures never fail, making chaos engineering redundant"
+    ],
+    "correctAnswer": "Ephemeral execution environments and managed underlying infrastructure limit direct OS or network manipulation",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "How can time-skew (clock drift) injection expose vulnerabilities in distributed systems?",
+    "options": [
+      "It tests whether token expiration, distributed locks, database transaction ordering, and TTL mechanisms handle asynchronous time accurately",
+      "It speeds up CPU clock cycles to make applications run faster",
+      "It synchronizes all servers to UTC with zero latency",
+      "It causes programming languages to compile faster"
+    ],
+    "correctAnswer": "It tests whether token expiration, distributed locks, database transaction ordering, and TTL mechanisms handle asynchronous time accurately",
+    "topic": "Fault Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is a major risk when running automated chaos experiments in a CI/CD pipeline without proper blast-radius controls?",
+    "options": [
+      "Continuous automated regressions can compound failures, leading to systemic pipeline-wide outages or production degradation during releases",
+      "The CI/CD pipeline will execute code faster than anticipated",
+      "Developers will stop writing unit tests altogether",
+      "Cloud storage costs will decrease due to container restarts"
+    ],
+    "correctAnswer": "Continuous automated regressions can compound failures, leading to systemic pipeline-wide outages or production degradation during releases",
+    "topic": "Automation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "How do you empirically validate that a circuit breaker pattern heals correctly under load during a chaos test?",
+    "options": [
+      "Inject prolonged failures to trip the breaker, reduce the failure rate, and measure whether half-open state probing successfully restores traffic",
+      "Verify that the circuit breaker never opens regardless of error rates",
+      "Manually restart the application server every 5 minutes",
+      "Check that error logs are being written to standard output"
+    ],
+    "correctAnswer": "Inject prolonged failures to trip the breaker, reduce the failure rate, and measure whether half-open state probing successfully restores traffic",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the primary limitation of relying solely on CPU and memory throttling to simulate hardware degradation?",
+    "options": [
+      "Synthetic resource limitation does not replicate nuanced real-world hardware anomalies like cache corruption, memory bit flips, or bus errors",
+      "It is too expensive to run in cloud environments",
+      "It requires physical access to server motherboards",
+      "It immediately destroys the operating system kernel"
+    ],
+    "correctAnswer": "Synthetic resource limitation does not replicate nuanced real-world hardware anomalies like cache corruption, memory bit flips, or bus errors",
+    "topic": "Fault Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "In database replication chaos engineering, what is the impact of split-brain syndrome simulation on consistency models?",
+    "options": [
+      "It verifies how application layers handle conflicting writes, eventual consistency divergence, and data reconciliation logic",
+      "It automatically repairs all corrupted database rows instantly",
+      "It forces the database to convert from NoSQL to SQL architecture",
+      "It increases query execution speed across all shards"
+    ],
+    "correctAnswer": "It verifies how application layers handle conflicting writes, eventual consistency divergence, and data reconciliation logic",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "When performing packet duplication or corruption testing in high-throughput data pipelines, what failure mode is typically uncovered?",
+    "options": [
+      "Inadequate idempotency handling, leading to duplicate message processing or stream processing desynchronization",
+      "Network interface cards overheating and melting",
+      "Encryption keys rotating faster than expected",
+      "Database connection pools shrinking to zero"
+    ],
+    "correctAnswer": "Inadequate idempotency handling, leading to duplicate message processing or stream processing desynchronization",
+    "topic": "Fault Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "How does statistical modeling (such as Monte Carlo simulations) integrate with advanced chaos engineering programs?",
+    "options": [
+      "By predicting compound failure probabilities and probabilistic systemic risk across multi-tier dependency graphs",
+      "By replacing all automated tests with random guessing algorithms",
+      "By calculating the exact salary of the SRE team",
+      "By determining the color scheme of monitoring dashboards"
+    ],
+    "correctAnswer": "By predicting compound failure probabilities and probabilistic systemic risk across multi-tier dependency graphs",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "What is the precise role of eBPF (Extended Berkeley Packet Filter) in modern Linux-based chaos engineering tools?",
+    "options": [
+      "It enables low-overhead, kernel-level tracing and fault injection without requiring application code modifications or container image rebuilds",
+      "It replaces the Linux kernel with a real-time operating system",
+      "It encrypts all network packets passing through the network card",
+      "It increases CPU clock speeds dynamically during experiments"
+    ],
+    "correctAnswer": "It enables low-overhead, kernel-level tracing and fault injection without requiring application code modifications or container image rebuilds",
+    "topic": "Tools",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "When testing multi-region failover automation, what subtle failure condition often evades detection until a chaos drill is executed?",
+    "options": [
+      "Client-side DNS caching or hardcoded endpoint IP configurations preventing traffic redirection to the healthy region",
+      "The physical fiber optic cables breaking under high data load",
+      "Cloud providers billing twice for cross-region data transfer",
+      "Databases syncing too fast and overloading storage disks"
+    ],
+    "correctAnswer": "Client-side DNS caching or hardcoded endpoint IP configurations preventing traffic redirection to the healthy region",
+    "topic": "Advanced Scenarios",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Chaos Engineering",
+    "question": "How can you validate that an autoscaling group's cooldown period is appropriately tuned using chaos engineering?",
+    "options": [
+      "By repeatedly inducing rapid traffic spikes and node terminations to check if the system thrashes or scales stably",
+      "By turning off autoscaling and measuring manual intervention time",
+      "By keeping CPU utilization at exactly 50% for 24 hours",
+      "By deleting the autoscaling configuration file"
+    ],
+    "correctAnswer": "By repeatedly inducing rapid traffic spikes and node terminations to check if the system thrashes or scales stably",
+    "topic": "Fault Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

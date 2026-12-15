@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "SRE Practices",
+    "question": "What does SRE stand for in the context of software engineering and operations?",
+    "options": [
+      "System Reliability Engineering",
+      "Site Reliability Engineering",
+      "Software Reliability Execution",
+      "Secure Runtime Environment"
+    ],
+    "correctAnswer": "Site Reliability Engineering",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which of the following best defines an SLO?",
+    "options": [
+      "Service Level Objective",
+      "System Level Optimization",
+      "Standardized Logging Output",
+      "Secure Latency Operation"
+    ],
+    "correctAnswer": "Service Level Objective",
+    "topic": "SLIs, SLOs, and SLAs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary purpose of a post-mortem in SRE culture?",
+    "options": [
+      "To assign blame to the engineer who caused an outage",
+      "To document what happened and learn how to prevent recurrence",
+      "To calculate the financial penalty of a downtime",
+      "To update customer billing records"
+    ],
+    "correctAnswer": "To document what happened and learn how to prevent recurrence",
+    "topic": "Incident Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is toil in the context of SRE?",
+    "options": [
+      "Manual, repetitive work devoid of enduring value that scales with service growth",
+      "High-level architectural planning and system design",
+      "Writing automated test suites for continuous integration",
+      "Monitoring CPU utilization using dashboards"
+    ],
+    "correctAnswer": "Manual, repetitive work devoid of enduring value that scales with service growth",
+    "topic": "Eliminating Toil",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which term describes a metric that measures the performance of a service, such as latency or error rate?",
+    "options": [
+      "SLI",
+      "SLA",
+      "KPI",
+      "CPU"
+    ],
+    "correctAnswer": "SLI",
+    "topic": "SLIs, SLOs, and SLAs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "According to Google SRE guidelines, what is the recommended upper limit for spending time on toil?",
+    "options": [
+      "10%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "correctAnswer": "50%",
+    "topic": "Eliminating Toil",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What does an SLA typically include that an SLO generally does not?",
+    "options": [
+      "Internal code reviews",
+      "Consequences or business penalties for missing the target",
+      "The exact number of daily deployments",
+      "Detailed infrastructure topologies"
+    ],
+    "correctAnswer": "Consequences or business penalties for missing the target",
+    "topic": "SLIs, SLOs, and SLAs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which tool is commonly used for centralized log aggregation in modern architectures?",
+    "options": [
+      "Elasticsearch",
+      "GCC Compiler",
+      "Git",
+      "SSH"
+    ],
+    "correctAnswer": "Elasticsearch",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the main goal of establishing an error budget?",
+    "options": [
+      "To limit spending on cloud infrastructure",
+      "To balance the speed of releasing features with system reliability",
+      "To track employee working hours",
+      "To determine maximum network bandwidth"
+    ],
+    "correctAnswer": "To balance the speed of releasing features with system reliability",
+    "topic": "Error Budgets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which practice involves intentionally injecting failures into a system to test its resilience?",
+    "options": [
+      "Chaos Engineering",
+      "Load Testing",
+      "Penetration Testing",
+      "Unit Testing"
+    ],
+    "correctAnswer": "Chaos Engineering",
+    "topic": "Chaos Engineering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is a 'blameless post-mortem'?",
+    "options": [
+      "A report that hides who caused the outage",
+      "An analysis focused on system and process failures rather than individual human error",
+      "A meeting where no notes are taken",
+      "An automated script that generates incident summaries"
+    ],
+    "correctAnswer": "An analysis focused on system and process failures rather than individual human error",
+    "topic": "Incident Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What does the acronym CI/CD stand for?",
+    "options": [
+      "Continuous Integration / Continuous Delivery",
+      "Code Inspection / Code Deployment",
+      "Cloud Infrastructure / Cloud Distribution",
+      "Container Isolation / Container Deployment"
+    ],
+    "correctAnswer": "Continuous Integration / Continuous Delivery",
+    "topic": "Release Engineering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which of the following is considered a 'golden signal' of monitoring according to SRE principles?",
+    "options": [
+      "Latency",
+      "Disk capacity",
+      "Line count",
+      "Branch coverage"
+    ],
+    "correctAnswer": "Latency",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Why do SREs prefer automated remediation over manual runbooks where possible?",
+    "options": [
+      "To eliminate human error and reduce time to recovery",
+      "To reduce the need for code repositories",
+      "To increase the amount of toil",
+      "To make systems slower"
+    ],
+    "correctAnswer": "To eliminate human error and reduce time to recovery",
+    "topic": "Automation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary role of an Incident Commander during an active outage?",
+    "options": [
+      "Writing hotfixes directly to production",
+      "Coordinating the response and delegating tasks",
+      "Contacting angry customers",
+      "Reviewing financial statements"
+    ],
+    "correctAnswer": "Coordinating the response and delegating tasks",
+    "topic": "Incident Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "If a service has an availability SLO of 99.9% over a 30-day window, approximately how many minutes of downtime are allowed?",
+    "options": [
+      "About 43 minutes",
+      "About 4.3 hours",
+      "About 7.2 hours",
+      "About 43 hours"
+    ],
+    "correctAnswer": "About 43 minutes",
+    "topic": "SLIs, SLOs, and SLAs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which of the following best describes the 'four golden signals' of monitoring?",
+    "options": [
+      "Latency, Traffic, Errors, Saturation",
+      "CPU, Memory, Disk, Network",
+      "Uptime, Downtime, Response Time, Throughput",
+      "Requests, Replies, Resets, Retries"
+    ],
+    "correctAnswer": "Latency, Traffic, Errors, Saturation",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What happens when an error budget is completely exhausted?",
+    "options": [
+      "The company goes bankrupt immediately",
+      "All feature releases are frozen until the budget recovers or is refilled",
+      "The engineering team is laid off",
+      "Production traffic is permanently blocked"
+    ],
+    "correctAnswer": "All feature releases are frozen until the budget recovers or is refilled",
+    "topic": "Error Budgets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which of the following activities is classified as toil rather than engineering work?",
+    "options": [
+      "Manually provisioning virtual machines for a new developer daily",
+      "Designing a new caching layer to improve database throughput",
+      "Writing an automated tool to handle VM provisioning",
+      "Refactoring legacy authentication code"
+    ],
+    "correctAnswer": "Manually provisioning virtual machines for a new developer daily",
+    "topic": "Eliminating Toil",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary benefit of canary deployments in release engineering?",
+    "options": [
+      "They completely eliminate the need for testing in staging",
+      "They roll out changes to a small subset of users to detect issues before full deployment",
+      "They automatically increase server capacity",
+      "They encrypt all data in transit"
+    ],
+    "correctAnswer": "They roll out changes to a small subset of users to detect issues before full deployment",
+    "topic": "Release Engineering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "In monitoring, what is alert fatigue and how do SREs combat it?",
+    "options": [
+      "Hardware overheating caused by dashboards; solved by adding fans",
+      "Engineers ignoring alerts due to high volume of actionable/noisy pages; solved by tuning thresholds and ensuring alerts are actionable",
+      "Network congestion caused by polling; solved by increasing polling intervals",
+      "Users getting tired of looking at graphs; solved by hiding metrics"
+    ],
+    "correctAnswer": "Engineers ignoring alerts due to high volume of actionable/noisy pages; solved by tuning thresholds and ensuring alerts are actionable",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the difference between horizontal and vertical scaling in distributed systems?",
+    "options": [
+      "Horizontal adds more machines; vertical adds more resources to an existing machine",
+      "Horizontal adds storage; vertical adds memory",
+      "Horizontal is manual; vertical is automated",
+      "Horizontal increases latency; vertical decreases latency"
+    ],
+    "correctAnswer": "Horizontal adds more machines; vertical adds more resources to an existing machine",
+    "topic": "Architecture and Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "When designing an SLI for a web service, why is measuring latency at the load balancer often preferred over measuring it inside the application container?",
+    "options": [
+      "It captures the end-user network and queueing time more accurately",
+      "Load balancers never fail",
+      "Application containers cannot measure time",
+      "Load balancers are cheaper to run"
+    ],
+    "correctAnswer": "It captures the end-user network and queueing time more accurately",
+    "topic": "SLIs, SLOs, and SLAs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Which principle states that systems should be designed to handle component failures gracefully without total service collapse?",
+    "options": [
+      "Design for Failure",
+      "Zero-Trust Architecture",
+      "Waterfall Development",
+      "Monolithic Integrity"
+    ],
+    "correctAnswer": "Design for Failure",
+    "topic": "System Resilience",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the purpose of load shedding in high-traffic distributed systems?",
+    "options": [
+      "To drop excess incoming requests gracefully to protect the core service from crashing",
+      "To turn off idle server racks to save electricity",
+      "To delete old log files automatically",
+      "To clear browser cookies for all users"
+    ],
+    "correctAnswer": "To drop excess incoming requests gracefully to protect the core service from crashing",
+    "topic": "Traffic Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary objective of introducing a circuit breaker pattern in microservices?",
+    "options": [
+      "To prevent cascading failures when a downstream dependency becomes unresponsive",
+      "To protect hardware from electrical surges",
+      "To enforce strict access control policies",
+      "To compress network payloads"
+    ],
+    "correctAnswer": "To prevent cascading failures when a downstream dependency becomes unresponsive",
+    "topic": "System Resilience",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "How do SRE teams typically handle operational work (operations vs. development split)?",
+    "options": [
+      "Capping operational work at 50% max, with the remainder spent on software engineering/automation",
+      "Requiring 100% of time to be spent on manual server administration",
+      "Outsourcing all operational tasks to third-party vendors",
+      "Rotating developers into support roles permanently"
+    ],
+    "correctAnswer": "Capping operational work at 50% max, with the remainder spent on software engineering/automation",
+    "topic": "Eliminating Toil",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is distributed tracing used for in complex microservice architectures?",
+    "options": [
+      "Tracking the lifecycle and latency of requests as they propagate across multiple services",
+      "Mapping physical server locations across data centers",
+      "Tracing source code git commits to pull requests",
+      "Monitoring power consumption of individual microchips"
+    ],
+    "correctAnswer": "Tracking the lifecycle and latency of requests as they propagate across multiple services",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the role of a 'Black Box' monitoring test?",
+    "options": [
+      "Testing the system from the outside based on external outputs, simulating user experience",
+      "Inspecting internal source code variables",
+      "Analyzing kernel crash dumps",
+      "Running static code analysis tools"
+    ],
+    "correctAnswer": "Testing the system from the outside based on external outputs, simulating user experience",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the key advantage of Immutable Infrastructure?",
+    "options": [
+      "Servers are never modified in place; updates are done by replacing instances, eliminating drift",
+      "Servers can be modified freely without version control",
+      "It reduces hardware costs by sharing CPU cores",
+      "It prevents all network security breaches"
+    ],
+    "correctAnswer": "Servers are never modified in place; updates are done by replacing instances, eliminating drift",
+    "topic": "Infrastructure as Code",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "When implementing multi-region failover, what is the primary challenge regarding data consistency?",
+    "options": [
+      "CAP theorem trade-offs between consistency and availability during network partitions",
+      "Physical distance causing hardware cables to degrade",
+      "Higher costs of electricity in different time zones",
+      "Incompatibility of operating system kernels across regions"
+    ],
+    "correctAnswer": "CAP theorem trade-offs between consistency and availability during network partitions",
+    "topic": "High Availability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary risk of cascading failures in distributed systems, and how can retry storms exacerbate it?",
+    "options": [
+      "Uncoordinated client retries amplify traffic spikes, overwhelming recovering downstream services",
+      "Retries cause infinite loops in the CPU instruction cache",
+      "Retries permanently corrupt database schemas",
+      "Retries violate TLS handshake protocols"
+    ],
+    "correctAnswer": "Uncoordinated client retries amplify traffic spikes, overwhelming recovering downstream services",
+    "topic": "System Resilience",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "How should an SRE team approach setting SLO thresholds for a service with high baseline volatility?",
+    "options": [
+      "Use rolling windows and percentile-based metrics (e.g., p99 latency) rather than hard averages",
+      "Set the SLO to 100% availability to force perfection",
+      "Ignore alerts until users complain",
+      "Double the error budget arbitrarily"
+    ],
+    "correctAnswer": "Use rolling windows and percentile-based metrics (e.g., p99 latency) rather than hard averages",
+    "topic": "SLIs, SLOs, and SLAs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the mathematical definition of availability in an SLO context?",
+    "options": [
+      "(Good events / Total events) * 100%",
+      "(Total uptime / Total planned time) * 100%",
+      "Total requests processed per second",
+      "1 - (Mean Time To Recovery / Mean Time Between Failures)"
+    ],
+    "correctAnswer": "(Good events / Total events) * 100%",
+    "topic": "SLIs, SLOs, and SLAs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "In chaos engineering, what is the principle of 'steady state'?",
+    "options": [
+      "A quantitative definition of normal behavior of a system using key metrics before injecting chaos",
+      "A state where the CPU utilization is exactly 50%",
+      "A configuration where no deployments are allowed",
+      "The resting state of a server when powered off"
+    ],
+    "correctAnswer": "A quantitative definition of normal behavior of a system using key metrics before injecting chaos",
+    "topic": "Chaos Engineering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the difference between Mean Time to Detect (MTTD) and Mean Time to Recovery (MTTR), and which one typically dominates outage duration?",
+    "options": [
+      "MTTD is time to identify the issue; MTTR is time to restore service. MTTD often dominates in complex distributed systems.",
+      "MTTD is time to fix; MTTR is time to report. MTTR always dominates.",
+      "There is no functional difference in SRE metrics.",
+      "MTTD only applies to hardware; MTTR only applies to software."
+    ],
+    "correctAnswer": "MTTD is time to identify the issue; MTTR is time to restore service. MTTD often dominates in complex distributed systems.",
+    "topic": "Incident Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "Why can relying solely on CPU and memory utilization for autoscaling lead to suboptimal resilience?",
+    "options": [
+      "High CPU/memory does not necessarily correlate with poor user experience or request queue buildup",
+      "CPU and memory metrics cannot be measured in cloud environments",
+      "Scaling based on CPU causes network packets to drop",
+      "Autoscaling groups ignore CPU metrics by default"
+    ],
+    "correctAnswer": "High CPU/memory does not necessarily correlate with poor user experience or request queue buildup",
+    "topic": "Architecture and Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary architectural challenge when implementing distributed rate limiting across multiple global data centers?",
+    "options": [
+      "Maintaining low latency state synchronization without violating partition tolerance (CAP theorem)",
+      "Finding hardware that supports rate limiting",
+      "Configuring DNS records correctly",
+      "Writing regex rules for IP filtering"
+    ],
+    "correctAnswer": "Maintaining low latency state synchronization without violating partition tolerance (CAP theorem)",
+    "topic": "Traffic Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "How do error budget policies alter the dynamic between product development and SRE teams?",
+    "options": [
+      "They replace subjective arguments about release speed with objective, data-driven gates tied to reliability",
+      "They give developers total control over production infrastructure",
+      "They eliminate the need for QA testing",
+      "They mandate that SREs write all feature code"
+    ],
+    "correctAnswer": "They replace subjective arguments about release speed with objective, data-driven gates tied to reliability",
+    "topic": "Error Budgets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is a 'poison pill' message in message-queue architectures, and how do resilient systems handle it?",
+    "options": [
+      "A malformed message that repeatedly causes consumer crashes; handled by moving it to a Dead Letter Queue (DLQ)",
+      "A message containing malware; handled by firewall blocking",
+      "A message that exceeds maximum packet size; handled by dropping the queue",
+      "A message sent during off-peak hours; handled by batching"
+    ],
+    "correctAnswer": "A malformed message that repeatedly causes consumer crashes; handled by moving it to a Dead Letter Queue (DLQ)",
+    "topic": "System Resilience",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "When designing alerting rules, what makes an alert 'actionable' versus informational?",
+    "options": [
+      "An actionable alert requires immediate human intervention and specifies a clear remediation path",
+      "An actionable alert is sent via email instead of PagerDuty",
+      "An actionable alert triggers automatically every hour",
+      "An informational alert can only be viewed by managers"
+    ],
+    "correctAnswer": "An actionable alert requires immediate human intervention and specifies a clear remediation path",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary purpose of shadow testing (dark launching) in release engineering?",
+    "options": [
+      "Duplicating production traffic to a new service version silently to evaluate performance and correctness without impacting users",
+      "Hiding new features from competitors",
+      "Encrypting database backups in the dark",
+      "Running tests only during midnight maintenance windows"
+    ],
+    "correctAnswer": "Duplicating production traffic to a new service version silently to evaluate performance and correctness without impacting users",
+    "topic": "Release Engineering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "In the context of distributed consensus algorithms like Raft or Paxos, what role do they play in high-availability SRE architectures?",
+    "options": [
+      "They ensure consistent state replication across distributed nodes even in the presence of network partitions",
+      "They balance network traffic across web servers",
+      "They compile source code faster",
+      "They automatically scale container clusters"
+    ],
+    "correctAnswer": "They ensure consistent state replication across distributed nodes even in the presence of network partitions",
+    "topic": "High Availability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "How does tail latency (e.g., p99 or p99.9) differ from average latency, and why is it critical in large microservice call graphs?",
+    "options": [
+      "Tail latency measures worst-case user experiences; in deep call graphs, even a small percentage of slow calls compounds into widespread user impact",
+      "Tail latency is always lower than average latency",
+      "Tail latency only matters for database writes",
+      "Average latency is more important for identifying memory leaks"
+    ],
+    "correctAnswer": "Tail latency measures worst-case user experiences; in deep call graphs, even a small percentage of slow calls compounds into widespread user impact",
+    "topic": "Monitoring and Alerting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SRE Practices",
+    "question": "What is the primary SRE concern regarding configuration drift in infrastructure management?",
+    "options": [
+      "Untracked manual changes create divergence between environments, leading to unreproducible failures and outages",
+      "Configuration files take up too much disk space",
+      "Drift causes software licenses to expire",
+      "It prevents git commits from merging"
+    ],
+    "correctAnswer": "Untracked manual changes create divergence between environments, leading to unreproducible failures and outages",
+    "topic": "Infrastructure as Code",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Core Data",
+    "question": "What is the primary class responsible for managing the Core Data stack's model?",
+    "options": [
+      "NSManagedObjectContext",
+      "NSManagedObjectModel",
+      "NSPersistentStoreCoordinator",
+      "NSPersistentContainer"
+    ],
+    "correctAnswer": "NSManagedObjectModel",
+    "topic": "Data Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which component in Core Data acts as an in-memory scratchpad for manipulating and tracking changes to managed objects?",
+    "options": [
+      "NSPersistentStoreCoordinator",
+      "NSManagedObjectModel",
+      "NSManagedObjectContext",
+      "NSPersistentStore"
+    ],
+    "correctAnswer": "NSManagedObjectContext",
+    "topic": "Managed Object Context",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is the convenience class introduced in iOS 10 that simplifies setting up the Core Data stack?",
+    "options": [
+      "NSPersistentContainer",
+      "NSCoreDataStack",
+      "NSPersistentStoreCoordinator",
+      "NSManagedObjectContextManager"
+    ],
+    "correctAnswer": "NSPersistentContainer",
+    "topic": "Stack Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which class represents an individual model object instance in Core Data?",
+    "options": [
+      "NSManagedObject",
+      "NSDataModel",
+      "NSPersistentObject",
+      "NSModelObject"
+    ],
+    "correctAnswer": "NSManagedObject",
+    "topic": "Managed Objects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which file extension is used for a Core Data data model file in Xcode?",
+    "options": [
+      ".sqlite",
+      ".xcdatamodeld",
+      ".plist",
+      ".json"
+    ],
+    "correctAnswer": ".xcdatamodeld",
+    "topic": "Data Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What method must be called on an NSManagedObjectContext to save changes made to its objects?",
+    "options": [
+      "commit()",
+      "write()",
+      "save()",
+      "persist()"
+    ],
+    "correctAnswer": "save()",
+    "topic": "Managed Object Context",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which class is used to fetch records from a persistent store in Core Data?",
+    "options": [
+      "NSFetchRequest",
+      "NSQuery",
+      "NSPredicateQuery",
+      "NSDataFetcher"
+    ],
+    "correctAnswer": "NSFetchRequest",
+    "topic": "Fetching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is the default persistent store type used by Core Data on iOS?",
+    "options": [
+      "XML Store",
+      "Binary Store",
+      "SQLite Store",
+      "In-Memory Store"
+    ],
+    "correctAnswer": "SQLite Store",
+    "topic": "Persistent Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which class is used to evaluate conditions and filter fetch requests in Core Data?",
+    "options": [
+      "NSExpression",
+      "NSPredicate",
+      "NSFilter",
+      "NSCondition"
+    ],
+    "correctAnswer": "NSPredicate",
+    "topic": "Fetching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What type is typically used for a relationship in a Core Data model that can contain multiple objects?",
+    "options": [
+      "NSSet",
+      "NSArray",
+      "Dictionary",
+      "NSOrderedSet"
+    ],
+    "correctAnswer": "NSSet",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which object acts as the bridge between the persistent store and the managed object context?",
+    "options": [
+      "NSPersistentStoreCoordinator",
+      "NSManagedObjectModel",
+      "NSPersistentContainer",
+      "NSStoreBridge"
+    ],
+    "correctAnswer": "NSPersistentStoreCoordinator",
+    "topic": "Persistent Store Coordinator",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "How do you delete a managed object from its context?",
+    "options": [
+      "context.remove(_:)",
+      "context.delete(_:)",
+      "object.destroy()",
+      "context.purge(_)"
+    ],
+    "correctAnswer": "context.delete(_:)",
+    "topic": "Managed Object Context",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which attribute type in the Core Data modeler is used to store raw binary data like images?",
+    "options": [
+      "String",
+      "Binary Data",
+      "Transformable",
+      "Blob"
+    ],
+    "correctAnswer": "Binary Data",
+    "topic": "Attributes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What function on NSPersistentContainer loads the persistent stores asynchronously?",
+    "options": [
+      "loadPersistentStores(completionHandler:)",
+      "startContainer(completion:)",
+      "initStores(completion:)",
+      "openStores(handler:)"
+    ],
+    "correctAnswer": "loadPersistentStores(completionHandler:)",
+    "topic": "Stack Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which property wrapper is used in SwiftUI to fetch data from a Core Data store automatically?",
+    "options": [
+      "@StateObject",
+      "@FetchRequest",
+      "@ObservedObject",
+      "@CoreDataQuery"
+    ],
+    "correctAnswer": "@FetchRequest",
+    "topic": "SwiftUI Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is the primary purpose of an NSFetchedResultsController?",
+    "options": [
+      "To manage background thread syncing",
+      "To bridge Core Data fetch requests with UI table or collection views",
+      "To handle schema migrations automatically",
+      "To encrypt SQLite databases"
+    ],
+    "correctAnswer": "To bridge Core Data fetch requests with UI table or collection views",
+    "topic": "Fetched Results Controller",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which concurrency type is specified when creating a managed object context intended to be used on the main queue?",
+    "options": [
+      "NSPrivateQueueConcurrencyType",
+      "NSConfinementConcurrencyType",
+      "NSMainQueueConcurrencyType",
+      "NSUIQueueConcurrencyType"
+    ],
+    "correctAnswer": "NSMainQueueConcurrencyType",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "How should you safely interact with a managed object context configured with `NSPrivateQueueConcurrencyType`?",
+    "options": [
+      "Directly on any thread",
+      "Using DispatchQueue.main.async",
+      "Using context.perform(_:) or context.performAndWait(_:)",
+      "Using a serial dispatch queue"
+    ],
+    "correctAnswer": "Using context.perform(_:) or context.performAndWait(_:)",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What type of migration does Core Data perform automatically when basic additions are made to the model without explicit mapping models?",
+    "options": [
+      "Manual Migration",
+      "Destructive Migration",
+      "Lightweight Migration",
+      "In-Memory Migration"
+    ],
+    "correctAnswer": "Lightweight Migration",
+    "topic": "Migration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which option dictionary key must be set to true alongside a migration option to enable lightweight migration?",
+    "options": [
+      "NSMigratePersistentStoresAutomaticallyOption",
+      "NSInferMappingModelAutomaticallyOption",
+      "NSAllowDestructiveMigrationOption",
+      "NSAutoMigrationOption"
+    ],
+    "correctAnswer": "NSInferMappingModelAutomaticallyOption",
+    "topic": "Migration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is a fault in Core Data?",
+    "options": [
+      "An error thrown during database corruption",
+      "A placeholder object that represents a managed object whose properties have not yet been loaded from the store",
+      "A failed fetch request",
+      "A constraint violation in the SQLite file"
+    ],
+    "correctAnswer": "A placeholder object that represents a managed object whose properties have not yet been loaded from the store",
+    "topic": "Faulting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What happens when you call `context.refresh(_:mergeChanges:)` with `mergeChanges` set to false on a managed object?",
+    "options": [
+      "The object is deleted from the persistent store",
+      "The object is turned into a fault, discarding its property values",
+      "The object's changes are saved to disk",
+      "The context is reset completely"
+    ],
+    "correctAnswer": "The object is turned into a fault, discarding its property values",
+    "topic": "Managed Object Context",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which class is used to perform batch updates directly on the persistent store without loading objects into memory?",
+    "options": [
+      "NSBatchUpdateRequest",
+      "NSDirectStoreUpdate",
+      "NSBatchDeleteRequest",
+      "NSPersistentStoreRequest"
+    ],
+    "correctAnswer": "NSBatchUpdateRequest",
+    "topic": "Batch Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What notification is posted by an NSManagedObjectContext when changes are saved, which can be observed to sync contexts across threads?",
+    "options": [
+      "NSManagedObjectContextDidSaveNotification",
+      "NSContextDidUpdateNotification",
+      "NSPersistentStoreDidSaveNotification",
+      "NSCoreDataStoreChangedNotification"
+    ],
+    "correctAnswer": "NSManagedObjectContextDidSaveNotification",
+    "topic": "Notifications",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "How do you merge changes from one managed object context into another context?",
+    "options": [
+      "context.mergeChanges(fromContextDidSave:) or context.mergeChanges(fromRemoteContextSave:)",
+      "context.sync(with:)",
+      "context.saveChanges(from:)",
+      "context.refreshAllObjects()"
+    ],
+    "correctAnswer": "context.mergeChanges(fromContextDidSave:) or context.mergeChanges(fromRemoteContextSave:)",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What does setting a relationship's delete rule to 'Nullify' do when the source object is deleted?",
+    "options": [
+      "Deletes the destination object as well",
+      "Throws an error preventing deletion",
+      "Sets the relationship reference on the destination object to nil",
+      "Does nothing to the relationship"
+    ],
+    "correctAnswer": "Sets the relationship reference on the destination object to nil",
+    "topic": "Delete Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which delete rule prevents the deletion of a source object if related destination objects still exist?",
+    "options": [
+      "Cascade",
+      "Nullify",
+      "Deny",
+      "No Action"
+    ],
+    "correctAnswer": "Deny",
+    "topic": "Delete Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is the purpose of setting `returnsObjectsAsFaults = false` on an NSFetchRequest?",
+    "options": [
+      "To speed up fetching by delaying property loading",
+      "To pre-fetch and populate object property values immediately into memory during the fetch",
+      "To return only primary keys",
+      "To prevent faults from ever occurring"
+    ],
+    "correctAnswer": "To pre-fetch and populate object property values immediately into memory during the fetch",
+    "topic": "Fetching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which method is used to configure fetched properties or set batch fetch limits on an NSFetchRequest?",
+    "options": [
+      "fetchBatchSize",
+      "setFetchLimit",
+      "Both fetchBatchSize and setFetchLimit",
+      "setBatchSizeLimit"
+    ],
+    "correctAnswer": "Both fetchBatchSize and setFetchLimit",
+    "topic": "Fetching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is an NSFetchedPropertyDescription used for?",
+    "options": [
+      "Representing a one-to-many relationship evaluated via a fetch request template",
+      "Defining computed attributes in code",
+      "Storing transient properties",
+      "Handling automatic migrations"
+    ],
+    "correctAnswer": "Representing a one-to-many relationship evaluated via a fetch request template",
+    "topic": "Data Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "When implementing custom conflict resolution in Core Data, which merge policy keeps changes from both the persistent store and the current object by combining them field-by-field?",
+    "options": [
+      "NSErrorMergePolicy",
+      "NSOverwriteMergePolicy",
+      "NSRollbackMergePolicy",
+      "NSMergeByPropertyStoreTrumpMergePolicy or NSMergeByPropertyObjectTrumpMergePolicy"
+    ],
+    "correctAnswer": "NSMergeByPropertyStoreTrumpMergePolicy or NSMergeByPropertyObjectTrumpMergePolicy",
+    "topic": "Conflict Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "How do you configure an NSPersistentContainer to support CloudKit synchronization?",
+    "options": [
+      "Use NSPersistentCloudKitContainer",
+      "Enable iCloud capability and set store options manually in SQLite",
+      "Use NSCloudKitManager",
+      "Override the persistent store coordinator with a CloudKit wrapper"
+    ],
+    "correctAnswer": "Use NSPersistentCloudKitContainer",
+    "topic": "CloudKit Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What class is used to perform batch deletions in Core Data without loading the objects into memory?",
+    "options": [
+      "NSBatchDeleteRequest",
+      "NSDeleteBatchRequest",
+      "NSBatchRemoveRequest",
+      "NSPersistentStoreDeleteRequest"
+    ],
+    "correctAnswer": "NSBatchDeleteRequest",
+    "topic": "Batch Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "When executing an NSBatchDeleteRequest, why must you manually merge the changes into your active NSManagedObjectContexts?",
+    "options": [
+      "Because batch deletes execute directly on the persistent store, bypassing the context's memory and change-tracking",
+      "Because batch deletes throw an exception if contexts are active",
+      "Because SQLite locks the database file during the operation",
+      "Because batch deletes automatically reset the entire persistent store coordinator"
+    ],
+    "correctAnswer": "Because batch deletes execute directly on the persistent store, bypassing the context's memory and change-tracking",
+    "topic": "Batch Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is the function of `NSMappingModel` during a complex Core Data migration?",
+    "options": [
+      "It defines how entities and attributes from an old model map to a new model",
+      "It automatically generates SQLite migration scripts",
+      "It validates the integrity of the new data model schema",
+      "It provides rollback instructions if a migration fails"
+    ],
+    "correctAnswer": "It defines how entities and attributes from an old model map to a new model",
+    "topic": "Migration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "When writing a custom migration policy subclassing `NSEntityMigrationPolicy`, which method do you override to perform custom transformations on individual instances?",
+    "options": [
+      "beginMigration(for:)",
+      "createDestinationInstances(forSource:in:)",
+      "performCustomTransformation(for:)",
+      "endMigration(for:)"
+    ],
+    "correctAnswer": "createDestinationInstances(forSource:in:)",
+    "topic": "Migration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is a persistent history tracking feature in Core Data used for?",
+    "options": [
+      "Keeping an audit trail of changes made to the store across app launches and multiple processes or extensions",
+      "Undoing user actions within a text field",
+      "Debugging fetch requests in Xcode console",
+      "Creating automatic undo/redo stacks"
+    ],
+    "correctAnswer": "Keeping an audit trail of changes made to the store across app launches and multiple processes or extensions",
+    "topic": "Persistent History",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "How do you enable persistent history tracking on an NSPersistentStoreDescription?",
+    "options": [
+      "description.setOption(true as NSNumber, forKey: NSPersistentHistoryTrackingKey)",
+      "description.isHistoryTrackingEnabled = true",
+      "description.setOption(true as NSNumber, forKey: \"NSPersistentStoreHistoryTrackingEnabledKey\")",
+      "description.enablePersistentHistory()"
+    ],
+    "correctAnswer": "description.setOption(true as NSNumber, forKey: NSPersistentHistoryTrackingKey)",
+    "topic": "Persistent History",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "Which class represents a request to fetch history transactions when implementing persistent history tracking?",
+    "options": [
+      "NSPersistentHistoryChangeRequest",
+      "NSHistoryFetchRequest",
+      "NSPersistentStoreHistoryRequest",
+      "NSFetchHistoryRequest"
+    ],
+    "correctAnswer": "NSPersistentHistoryChangeRequest",
+    "topic": "Persistent History",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is the primary purpose of setting uniqueness constraints on an entity in the Core Data model editor?",
+    "options": [
+      "To enforce database-level or store-level uniqueness on one or more attributes, preventing duplicate entries",
+      "To automatically index properties for faster search performance",
+      "To generate primary key UUIDs automatically",
+      "To optimize memory usage during fetch requests"
+    ],
+    "correctAnswer": "To enforce database-level or store-level uniqueness on one or more attributes, preventing duplicate entries",
+    "topic": "Data Model",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What happens during a conflict when a save encounters objects that violate a uniqueness constraint and the merge policy is set to `NSMergeByPropertyObjectTrumpMergePolicy`?",
+    "options": [
+      "The persistent store values overwrite the in-memory object values",
+      "The in-memory object values overwrite the conflicting store values",
+      "An error is thrown and the transaction is aborted",
+      "The conflicting objects are deleted"
+    ],
+    "correctAnswer": "The in-memory object values overwrite the conflicting store values",
+    "topic": "Conflict Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "How can you optimize a fetch request that only needs to retrieve specific property values (like a single attribute) rather than full managed objects?",
+    "options": [
+      "Set `resultType` to `.dictionaryResultType` and specify `propertiesToFetch`",
+      "Set `returnsObjectsAsFaults` to true",
+      "Use an NSFetchedResultsController",
+      "Set `includesPropertyValues` to false"
+    ],
+    "correctAnswer": "Set `resultType` to `.dictionaryResultType` and specify `propertiesToFetch`",
+    "topic": "Fetching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is an `NSAsynchronousFetchRequest` used for?",
+    "options": [
+      "Executing fetch requests in the background without blocking the calling queue, returning an `NSAsynchronousFetchResult` via progress tracking or completion block",
+      "Automatically fetching relationships lazily",
+      "Querying remote CloudKit databases asynchronously",
+      "Fetching data on a secondary thread with automatic thread-hopping"
+    ],
+    "correctAnswer": "Executing fetch requests in the background without blocking the calling queue, returning an `NSAsynchronousFetchResult` via progress tracking or completion block",
+    "topic": "Fetching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "What is the effect of setting `shouldAddStoreAsynchronously` on an `NSPersistentStoreDescription`?",
+    "options": [
+      "The persistent store is loaded on a background queue, preventing UI blocking during setup",
+      "The store is synchronized with CloudKit in the background",
+      "Fetch requests are automatically queued asynchronously",
+      "Migrations are deferred until the app goes to the background"
+    ],
+    "correctAnswer": "The persistent store is loaded on a background queue, preventing UI blocking during setup",
+    "topic": "Stack Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Core Data",
+    "question": "When implementing a Spotlight index search using Core Data, which framework provides integration to index managed objects into the system Spotlight index?",
+    "options": [
+      "CoreSpotlight / CoreDataSpotlightIntegration (NSCoreSpotlightDelegate)",
+      "SearchKit",
+      "QuickLook",
+      "WebKit"
+    ],
+    "correctAnswer": "CoreSpotlight / CoreDataSpotlightIntegration (NSCoreSpotlightDelegate)",
+    "topic": "Spotlight Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

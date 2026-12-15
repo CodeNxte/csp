@@ -1,0 +1,1864 @@
+[
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is SQLAlchemy in Python?",
+    "options": [
+      "A relational database management system",
+      "A SQL database toolkit and Object Relational Mapper (ORM)",
+      "A web framework with built-in database support",
+      "A NoSQL database driver"
+    ],
+    "correctAnswer": "A SQL database toolkit and Object Relational Mapper (ORM)",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which module in SQLAlchemy provides the core SQL expression language?",
+    "options": [
+      "sqlalchemy.orm",
+      "sqlalchemy.engine",
+      "sqlalchemy.sql",
+      "sqlalchemy.ext"
+    ],
+    "correctAnswer": "sqlalchemy.sql",
+    "topic": "Core",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you create a base class for declarative models in SQLAlchemy ORM?",
+    "options": [
+      "db.Model()",
+      "declarative_base()",
+      "create_base()",
+      "orm.base()"
+    ],
+    "correctAnswer": "declarative_base()",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which function is used to establish a connection to a database?",
+    "options": [
+      "connect()",
+      "create_engine()",
+      "init_db()",
+      "open_connection()"
+    ],
+    "correctAnswer": "create_engine()",
+    "topic": "Engine",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What class represents a session in SQLAlchemy ORM?",
+    "options": [
+      "SessionManager",
+      "DatabaseSession",
+      "Session",
+      "ORM了个Session"
+    ],
+    "correctAnswer": "Session",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which parameter in Column definition specifies that the column is the primary key?",
+    "options": [
+      "key=True",
+      "primary_key=True",
+      "unique=True",
+      "id=True"
+    ],
+    "correctAnswer": "primary_key=True",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which data type represents standard text/strings in SQLAlchemy?",
+    "options": [
+      "Text",
+      "String",
+      "Char",
+      "Varchar"
+    ],
+    "correctAnswer": "String",
+    "topic": "Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you commit the current transaction in a SQLAlchemy session?",
+    "options": [
+      "session.save()",
+      "session.commit()",
+      "session.write()",
+      "session.flush()"
+    ],
+    "correctAnswer": "session.commit()",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method on a Session is used to add a new model instance?",
+    "options": [
+      "insert()",
+      "persist()",
+      "add()",
+      "append()"
+    ],
+    "correctAnswer": "add()",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you query all records of a model named User using a Session?",
+    "options": [
+      "session.all(User)",
+      "session.query(User).all()",
+      "session.select(User)",
+      "User.query.all()"
+    ],
+    "correctAnswer": "session.query(User).all()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does ORM stand for in the context of SQLAlchemy?",
+    "options": [
+      "Object Relational Mapping",
+      "Online Relational Management",
+      "Object Retrieval Method",
+      "Operational Routine Manager"
+    ],
+    "correctAnswer": "Object Relational Mapping",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method is used to roll back a transaction in a Session?",
+    "options": [
+      "session.undo()",
+      "session.revert()",
+      "session.rollback()",
+      "session.reset()"
+    ],
+    "correctAnswer": "session.rollback()",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which class represents an integer column type in SQLAlchemy?",
+    "options": [
+      "Number",
+      "Integer",
+      "Int",
+      "Digit"
+    ],
+    "correctAnswer": "Integer",
+    "topic": "Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you mark a class attribute as a table column in SQLAlchemy ORM?",
+    "options": [
+      "Field()",
+      "Column()",
+      "Attribute()",
+      "Property()"
+    ],
+    "correctAnswer": "Column()",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which function creates all tables defined by declarative base models?",
+    "options": [
+      "Base.metadata.create_all(engine)",
+      "engine.create_tables()",
+      "metadata.build()",
+      "db.create_all()"
+    ],
+    "correctAnswer": "Base.metadata.create_all(engine)",
+    "topic": "Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which module contains common data types like Integer, String, and Boolean?",
+    "options": [
+      "sqlalchemy.types",
+      "sqlalchemy",
+      "sqlalchemy.schema",
+      "sqlalchemy.sql.sqltypes"
+    ],
+    "correctAnswer": "sqlalchemy",
+    "topic": "Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you filter query results by a specific condition in SQLAlchemy?",
+    "options": [
+      "where()",
+      "filter_by()",
+      "search()",
+      "select()"
+    ],
+    "correctAnswer": "filter_by()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the primary purpose of `sqlalchemy.exc`?",
+    "options": [
+      "Exception handling",
+      "Database execution",
+      "Expression composition",
+      "Extension loading"
+    ],
+    "correctAnswer": "Exception handling",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you specify a foreign key in a SQLAlchemy Column?",
+    "options": [
+      "ForeignKey('other_table.id')",
+      "reference='other_table.id'",
+      "link='other_table.id'",
+      "rel='other_table.id'"
+    ],
+    "correctAnswer": "ForeignKey('other_table.id')",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which function is used to define a relationship between two ORM models?",
+    "options": [
+      "relation()",
+      "relationship()",
+      "link()",
+      "assoc()"
+    ],
+    "correctAnswer": "relationship()",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does the `echo=True` argument do in `create_engine()`?",
+    "options": [
+      "Echoes user inputs",
+      "Logs all SQL statements to standard output",
+      "Enables verbose debugging for Python exceptions",
+      "Echoes web requests"
+    ],
+    "correctAnswer": "Logs all SQL statements to standard output",
+    "topic": "Engine",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you delete an object using a session?",
+    "options": [
+      "session.remove(obj)",
+      "session.delete(obj)",
+      "session.drop(obj)",
+      "session.erase(obj)"
+    ],
+    "correctAnswer": "session.delete(obj)",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method retrieves a single object by its primary key in SQLAlchemy ORM?",
+    "options": [
+      "session.find()",
+      "session.get()",
+      "session.fetch()",
+      "session.load()"
+    ],
+    "correctAnswer": "session.get()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which SQLAlchemy object holds information about tables, columns, and constraints?",
+    "options": [
+      "Registry",
+      "MetaData",
+      "SchemaStore",
+      "Blueprint"
+    ],
+    "correctAnswer": "MetaData",
+    "topic": "Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which data type is used for boolean values in SQLAlchemy?",
+    "options": [
+      "Bool",
+      "Boolean",
+      "Bit",
+      "Logical"
+    ],
+    "correctAnswer": "Boolean",
+    "topic": "Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you specify a custom table name for an ORM model?",
+    "options": [
+      "name = 'table_name'",
+      "table_name = 'table_name'",
+      "__tablename__ = 'table_name'",
+      "tablename = 'table_name'"
+    ],
+    "correctAnswer": "__tablename__ = 'table_name'",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method is used to close a SQLAlchemy Session?",
+    "options": [
+      "session.exit()",
+      "session.close()",
+      "session.terminate()",
+      "session.disconnect()"
+    ],
+    "correctAnswer": "session.close()",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the return type of `create_engine()`?",
+    "options": [
+      "Connection",
+      "Engine",
+      "Session",
+      "MetaData"
+    ],
+    "correctAnswer": "Engine",
+    "topic": "Engine",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which SQLAlchemy construct represents a SQL SELECT statement in the Core API?",
+    "options": [
+      "query()",
+      "select()",
+      "find()",
+      "get()"
+    ],
+    "correctAnswer": "select()",
+    "topic": "Core",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which parameter ensures that column values must be unique in a table?",
+    "options": [
+      "distinct=True",
+      "unique=True",
+      "index=True",
+      "primary_key=True"
+    ],
+    "correctAnswer": "unique=True",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you limit the number of results returned by a query?",
+    "options": [
+      "query.max(10)",
+      "query.limit(10)",
+      "query.take(10)",
+      "query.slice(10)"
+    ],
+    "correctAnswer": "query.limit(10)",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which module provides session management tools like `sessionmaker`?",
+    "options": [
+      "sqlalchemy.orm",
+      "sqlalchemy.session",
+      "sqlalchemy.engine",
+      "sqlalchemy.ext"
+    ],
+    "correctAnswer": "sqlalchemy.orm",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which type represents floating-point numbers in SQLAlchemy?",
+    "options": [
+      "Float",
+      "Double",
+      "Real",
+      "Decimal"
+    ],
+    "correctAnswer": "Float",
+    "topic": "Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you order query results in ascending order by a column?",
+    "options": [
+      "order_by(User.name)",
+      "sort_by(User.name)",
+      "order(User.name)",
+      "sort(User.name)"
+    ],
+    "correctAnswer": "order_by(User.name)",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `nullable=False` mean when defining a Column?",
+    "options": [
+      "The column accepts NULL values",
+      "The column cannot accept NULL values",
+      "The column is read-only",
+      "The column defaults to NULL"
+    ],
+    "correctAnswer": "The column cannot accept NULL values",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method executes raw SQL strings directly on an engine or connection?",
+    "options": [
+      "engine.run()",
+      "engine.execute()",
+      "connection.execute()",
+      "engine.query()"
+    ],
+    "correctAnswer": "connection.execute()",
+    "topic": "Engine",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which SQLAlchemy data type is used for storing date and time values?",
+    "options": [
+      "Timestamp",
+      "Datetime",
+      "DateTime",
+      "Date"
+    ],
+    "correctAnswer": "DateTime",
+    "topic": "Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you specify a default value for a column?",
+    "options": [
+      "default=value",
+      "initial=value",
+      "fallback=value",
+      "set=value"
+    ],
+    "correctAnswer": "default=value",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method is used to count the number of rows matching a query?",
+    "options": [
+      "query.count()",
+      "query.size()",
+      "query.length()",
+      "query.total()"
+    ],
+    "correctAnswer": "query.count()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which database dialect is NOT built-in or supported by SQLAlchemy?",
+    "options": [
+      "PostgreSQL",
+      "MySQL",
+      "Oracle",
+      "MongoDB"
+    ],
+    "correctAnswer": "MongoDB",
+    "topic": "Engine",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is `sessionmaker()` used for?",
+    "options": [
+      "Creating database engines",
+      "Configuring a factory for Session classes",
+      "Creating database tables",
+      "Generating SQL queries"
+    ],
+    "correctAnswer": "Configuring a factory for Session classes",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which SQLAlchemy module is used for declarative ORM mapping in modern SQLAlchemy?",
+    "options": [
+      "sqlalchemy.orm",
+      "sqlalchemy.ext.declarative",
+      "sqlalchemy.declarative",
+      "sqlalchemy.orm.declarative"
+    ],
+    "correctAnswer": "sqlalchemy.orm",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you retrieve the first result from a query?",
+    "options": [
+      "query.head()",
+      "query.first()",
+      "query.one()",
+      "query.single()"
+    ],
+    "correctAnswer": "query.first()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does the `autocommit=False` parameter typically mean in session configuration?",
+    "options": [
+      "Transactions must be committed explicitly",
+      "Transactions are committed automatically after every statement",
+      "Transactions are disabled",
+      "Transactions are read-only"
+    ],
+    "correctAnswer": "Transactions must be committed explicitly",
+    "topic": "Session",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method is used to offset query results?",
+    "options": [
+      "skip()",
+      "offset()",
+      "start()",
+      "paginate()"
+    ],
+    "correctAnswer": "offset()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which class is the base for all SQL expressions in SQLAlchemy Core?",
+    "options": [
+      "ClauseElement",
+      "SQLElement",
+      "Expression",
+      "Node"
+    ],
+    "correctAnswer": "ClauseElement",
+    "topic": "Core",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you check if a column has an index created for it?",
+    "options": [
+      "index=True",
+      "indexed=True",
+      "key=True",
+      "searchable=True"
+    ],
+    "correctAnswer": "index=True",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What function is used to convert an ORM object into a dictionary-like state representation in some extensions?",
+    "options": [
+      "to_dict()",
+      "as_dict()",
+      "Inspect()",
+      "Depends on user implementation or specific extensions"
+    ],
+    "correctAnswer": "Depends on user implementation or specific extensions",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "Which method writes pending changes to the database without committing the transaction?",
+    "options": [
+      "session.flush()",
+      "session.save()",
+      "session.sync()",
+      "session.write()"
+    ],
+    "correctAnswer": "session.flush()",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of the `lazy='dynamic'` option on a relationship?",
+    "options": [
+      "It disables lazy loading entirely",
+      "It returns a Query object instead of a collection for dynamic evaluation",
+      "It loads the related items asynchronously",
+      "It creates a dynamic SQL view"
+    ],
+    "correctAnswer": "It returns a Query object instead of a collection for dynamic evaluation",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How does `joinedload()` work in SQLAlchemy queries?",
+    "options": [
+      "It performs an INNER or LEFT OUTER JOIN and populates the related attribute in a single query",
+      "It executes a secondary separate SELECT query for the relationship",
+      "It creates a database view for joining tables",
+      "It validates the foreign key constraints before joining"
+    ],
+    "correctAnswer": "It performs an INNER or LEFT OUTER JOIN and populates the related attribute in a single query",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the difference between `subqueryload()` and `joinedload()`?",
+    "options": [
+      "subqueryload uses a second SELECT query with a subquery/IN clause; joinedload uses a JOIN clause",
+      "subqueryload uses a JOIN clause; joinedload uses a subquery",
+      "There is no difference in generated SQL",
+      "subqueryload only works for many-to-many relationships"
+    ],
+    "correctAnswer": "subqueryload uses a second SELECT query with a subquery/IN clause; joinedload uses a JOIN clause",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `back_populates` in relationships?",
+    "options": [
+      "To automatically delete related records",
+      "To establish a bidirectional relationship between two models explicitly",
+      "To reverse the sorting order of query results",
+      "To handle database schema migrations"
+    ],
+    "correctAnswer": "To establish a bidirectional relationship between two models explicitly",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you execute an aggregate function like `func.count()` in SQLAlchemy Core or ORM?",
+    "options": [
+      "session.query(func.count(User.id))",
+      "session.aggregate(User.id, 'count')",
+      "session.query(User).count_all()",
+      "User.query.aggregate(count)"
+    ],
+    "correctAnswer": "session.query(func.count(User.id))",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does the `cascade` option `all, delete-orphan` mean?",
+    "options": [
+      "Deletes the parent when a child is deleted",
+      "Deletes orphan child objects when they are removed from the parent collection or parent is deleted",
+      "Prevents deletion of records with children",
+      "Copies all child objects upon parent duplication"
+    ],
+    "correctAnswer": "Deletes orphan child objects when they are removed from the parent collection or parent is deleted",
+    "topic": "Cascades",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you implement an explicit association table for a many-to-many relationship in SQLAlchemy?",
+    "options": [
+      "Using a `Table` construct with `secondary` parameter in `relationship()`",
+      "Using a standard Base model with a primary key",
+      "Using an Enum field",
+      "Using `db.merge()`"
+    ],
+    "correctAnswer": "Using a `Table` construct with `secondary` parameter in `relationship()`",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the function of `session.merge(obj)`?",
+    "options": [
+      "Merges two database transactions into one",
+      "Copies the state of a detached instance into a new or existing persistent instance in the session",
+      "Performs an SQL MERGE (UPSERT) statement",
+      "Merges two tables into a view"
+    ],
+    "correctAnswer": "Copies the state of a detached instance into a new or existing persistent instance in the session",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "In SQLAlchemy 2.0 style, how do you execute a select statement?",
+    "options": [
+      "session.query(User).all()",
+      "session.scalars(select(User)).all()",
+      "engine.query(User)",
+      "db.fetch(User)"
+    ],
+    "correctAnswer": "session.scalars(select(User)).all()",
+    "topic": "SQLAlchemy 2.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the role of `sqlalchemy.inspect()`?",
+    "options": [
+      "To debug SQL syntax errors",
+      "To inspect runtime state and mapping details of engines, metadata, and ORM instances",
+      "To inspect database security permissions",
+      "To profile query performance"
+    ],
+    "correctAnswer": "To inspect runtime state and mapping details of engines, metadata, and ORM instances",
+    "topic": "Inspection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you handle polymorphic inheritance (single table inheritance) in SQLAlchemy?",
+    "options": [
+      "Using `polymorphic_on` and `polymorphic_identity` parameters in mapper configuration",
+      "Using multiple separate tables with foreign keys",
+      "Using a JSON column for subclass attributes",
+      "Inheritance is not supported in SQLAlchemy"
+    ],
+    "correctAnswer": "Using `polymorphic_on` and `polymorphic_identity` parameters in mapper configuration",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the difference between `filter()` and `filter_by()`?",
+    "options": [
+      "filter uses Python/SQL expression syntax (User.name == 'Alice'); filter_by uses keyword arguments (name='Alice')",
+      "filter only works on Core; filter_by only works on ORM",
+      "filter_by is deprecated; filter is new",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "filter uses Python/SQL expression syntax (User.name == 'Alice'); filter_by uses keyword arguments (name='Alice')",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you perform a LEFT OUTER JOIN in SQLAlchemy Core/ORM queries?",
+    "options": [
+      "query.join(Address, isouter=True)",
+      "query.outerjoin(Address)",
+      "query.left_join(Address)",
+      "query.join(Address, left=True)"
+    ],
+    "correctAnswer": "query.outerjoin(Address)",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `expire_on_commit=False` do in `sessionmaker`?",
+    "options": [
+      "Prevents database connection expiration",
+      "Keeps instance attributes accessible and populated after a session commit without triggering a refresh",
+      "Forces all attributes to expire on commit",
+      "Disables transaction commits"
+    ],
+    "correctAnswer": "Keeps instance attributes accessible and populated after a session commit without triggering a refresh",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you define a composite primary key spanning multiple columns in a declarative model?",
+    "options": [
+      "PrimaryKey(col1, col2)",
+      "Using `primary_key=True` on multiple columns or via `__table_args__` with `PrimaryKeyConstraint`",
+      "Setting `composite_pk=True`",
+      "Using a tuple in Column definition"
+    ],
+    "correctAnswer": "Using `primary_key=True` on multiple columns or via `__table_args__` with `PrimaryKeyConstraint`",
+    "topic": "ORM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is a SQLAlchemy `Proxy` or hybrid attribute (`hybrid_property`)?",
+    "options": [
+      "An attribute that exists in Python and can be used in both ORM instance operations and SQL queries",
+      "A database view exposed as a property",
+      "An attribute that proxies requests to an external API",
+      "A cached database column"
+    ],
+    "correctAnswer": "An attribute that exists in Python and can be used in both ORM instance operations and SQL queries",
+    "topic": "Hybrid Attributes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you specify a check constraint on a table?",
+    "options": [
+      "check='age > 0'",
+      "CheckConstraint('age > 0', name='check_age_positive')",
+      "validate='age > 0'",
+      "constraint(age > 0)"
+    ],
+    "correctAnswer": "CheckConstraint('age > 0', name='check_age_positive')",
+    "topic": "Constraints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `session.refresh(obj)` do?",
+    "options": [
+      "Updates the session instance with current database state by re-querying",
+      "Commits the object to the database",
+      "Deletes and re-adds the object",
+      "Clears the session cache"
+    ],
+    "correctAnswer": "Updates the session instance with current database state by re-querying",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you perform a GROUP BY query in SQLAlchemy?",
+    "options": [
+      "query.group_by(User.department)",
+      "query.groupBy(User.department)",
+      "query.aggregate(User.department)",
+      "query.partition(User.department)"
+    ],
+    "correctAnswer": "query.group_by(User.department)",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `text()` construct in SQLAlchemy?",
+    "options": [
+      "To define a text data type",
+      "To construct textual SQL statements that can be executed directly or embedded",
+      "To sanitize user string inputs",
+      "To convert binary data to string"
+    ],
+    "correctAnswer": "To construct textual SQL statements that can be executed directly or embedded",
+    "topic": "Core",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you add a unique constraint across multiple columns?",
+    "options": [
+      "UniqueConstraint('col1', 'col2', name='uq_col1_col2')",
+      "unique=('col1', 'col2')",
+      "Column(unique=['col1', 'col2'])",
+      "Index(unique=True, 'col1', 'col2')"
+    ],
+    "correctAnswer": "UniqueConstraint('col1', 'col2', name='uq_col1_col2')",
+    "topic": "Constraints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is connection pooling in SQLAlchemy?",
+    "options": [
+      "Pooling multiple database servers together for load balancing",
+      "A mechanism that maintains a cache of active database connections to reduce connection overhead",
+      "Pooling query results in memory",
+      "Pooling threads in the web server"
+    ],
+    "correctAnswer": "A mechanism that maintains a cache of active database connections to reduce connection overhead",
+    "topic": "Engine",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you handle database transactions manually using the Core connection?",
+    "options": [
+      "with engine.begin() as conn: ...",
+      "conn.transaction()",
+      "conn.start_transaction()",
+      "engine.commit()"
+    ],
+    "correctAnswer": "with engine.begin() as conn: ...",
+    "topic": "Core",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `sqlalchemy.event` system?",
+    "options": [
+      "To handle asynchronous web events",
+      "To register listener functions that intercept lifecycle events (e.g., before_insert, engine connect)",
+      "To manage UI events in desktop apps",
+      "To log errors"
+    ],
+    "correctAnswer": "To register listener functions that intercept lifecycle events (e.g., before_insert, engine connect)",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you query distinct records in SQLAlchemy?",
+    "options": [
+      "query.unique()",
+      "query.distinct()",
+      "query.unique_results()",
+      "query.filter(distinct=True)"
+    ],
+    "correctAnswer": "query.distinct()",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `session.expunge(obj)` do?",
+    "options": [
+      "Deletes the object from the database",
+      "Removes the instance from the session, making it detached",
+      "Marks the object for deletion on next commit",
+      "Clears all attributes of the object"
+    ],
+    "correctAnswer": "Removes the instance from the session, making it detached",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you perform a bulk insert of multiple dictionaries or objects efficiently in SQLAlchemy?",
+    "options": [
+      "session.add_all() or connection.execute(insert(table), list_of_dicts)",
+      "session.bulk_insert()",
+      "session.insert_many()",
+      "engine.insert_all()"
+    ],
+    "correctAnswer": "session.add_all() or connection.execute(insert(table), list_of_dicts)",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the role of `__table_args__` in a declarative model?",
+    "options": [
+      "To define table-level options, constraints, and indexes",
+      "To pass constructor arguments",
+      "To define model inheritance arguments",
+      "To configure logging"
+    ],
+    "correctAnswer": "To define table-level options, constraints, and indexes",
+    "topic": "ORM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you implement a one-to-one relationship in SQLAlchemy ORM?",
+    "options": [
+      "Using `relationship()` with `uselist=False` on the parent side",
+      "Using `one_to_one=True` parameter",
+      "Using a single table with all columns",
+      "One-to-one is not supported"
+    ],
+    "correctAnswer": "Using `relationship()` with `uselist=False` on the parent side",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `selectinload()` do?",
+    "options": [
+      "Loads related collections or scalar references using a separate SELECT query with an IN clause for the primary keys",
+      "Loads related items using JOIN",
+      "Loads items lazily upon access",
+      "Loads items via subquery"
+    ],
+    "correctAnswer": "Loads related collections or scalar references using a separate SELECT query with an IN clause for the primary keys",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you write a custom column type in SQLAlchemy?",
+    "options": [
+      "By subclassing `TypeDecorator` or `UserDefinedType`",
+      "By writing a raw SQL string",
+      "By subclassing `Column`",
+      "Custom types are not allowed"
+    ],
+    "correctAnswer": "By subclassing `TypeDecorator` or `UserDefinedType`",
+    "topic": "Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `session.autoflush=True`?",
+    "options": [
+      "Automatically flushes pending changes to the database before any query is executed",
+      "Automatically commits transactions",
+      "Automatically closes sessions",
+      "Automatically rolls back on error"
+    ],
+    "correctAnswer": "Automatically flushes pending changes to the database before any query is executed",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you sort query results in descending order?",
+    "options": [
+      "order_by(User.name.desc())",
+      "order_by(desc(User.name))",
+      "Both options are valid",
+      "sort_desc(User.name)"
+    ],
+    "correctAnswer": "Both options are valid",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is `AliasedClass` used for in SQLAlchemy?",
+    "options": [
+      "To create an alias of an ORM model for self-joins or complex multi-table queries",
+      "To rename database tables",
+      "To create python type aliases",
+      "To alias column names"
+    ],
+    "correctAnswer": "To create an alias of an ORM model for self-joins or complex multi-table queries",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you specify a foreign key with cascade delete rules at the database schema level?",
+    "options": [
+      "ForeignKey('parent.id', ondelete='CASCADE')",
+      "cascade='delete'",
+      "delete_cascade=True",
+      "on_delete='cascade'"
+    ],
+    "correctAnswer": "ForeignKey('parent.id', ondelete='CASCADE')",
+    "topic": "Constraints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `with_for_update()` do on a query?",
+    "options": [
+      "Locks selected rows for update (SELECT ... FOR UPDATE) across the transaction",
+      "Updates the records immediately",
+      "Marks records as read-only",
+      "Performs an async update"
+    ],
+    "correctAnswer": "Locks selected rows for update (SELECT ... FOR UPDATE) across the transaction",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you execute a database migration using SQLAlchemy ecosystem tools?",
+    "options": [
+      "Using Alembic",
+      "Using SQLAlchemy's built-in migration engine",
+      "Using pandas",
+      "Using raw SQL scripts only"
+    ],
+    "correctAnswer": "Using Alembic",
+    "topic": "Alembic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `session.no_autoflush` context manager?",
+    "options": [
+      "Temporarily disables autoflush behavior within the block",
+      "Disables database commits",
+      "Disables session queries",
+      "Enables auto-commit"
+    ],
+    "correctAnswer": "Temporarily disables autoflush behavior within the block",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you query JSON fields in SQLAlchemy (e.g., PostgreSQL JSONB)?",
+    "options": [
+      "Using column indexing like `Model.data['key'].as_string()`",
+      "JSON querying is not supported",
+      "Using raw SQL only",
+      "Using `Model.data.key`"
+    ],
+    "correctAnswer": "Using column indexing like `Model.data['key'].as_string()`",
+    "topic": "Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the function of `session.is_modified(obj)`?",
+    "options": [
+      "Checks if any object attributes have been modified since last load/flush",
+      "Checks if the database record was modified by another user",
+      "Modifies the object",
+      "Commits modifications"
+    ],
+    "correctAnswer": "Checks if any object attributes have been modified since last load/flush",
+    "topic": "Session",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you perform a UNION query in SQLAlchemy?",
+    "options": [
+      "union(query1, query2)",
+      "query1.union(query2)",
+      "Both options are valid depending on Core vs ORM syntax",
+      "merge_queries(query1, query2)"
+    ],
+    "correctAnswer": "Both options are valid depending on Core vs ORM syntax",
+    "topic": "Querying",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `passive_deletes=True` on a relationship mean?",
+    "options": [
+      "Prevents SQLAlchemy from issuing SELECT/UPDATE statements to load or nullify child foreign keys during parent deletion, relying on database-level ON DELETE CASCADE",
+      "Deletes children passively",
+      "Disables cascading deletes",
+      "Deletes parents without children"
+    ],
+    "correctAnswer": "Prevents SQLAlchemy from issuing SELECT/UPDATE statements to load or nullify child foreign keys during parent deletion, relying on database-level ON DELETE CASCADE",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you define a table index spanning multiple columns with custom name?",
+    "options": [
+      "Index('idx_name', table.c.col1, table.c.col2)",
+      "Index(col1, col2, name='idx_name')",
+      "Table.add_index('idx_name', col1, col2)",
+      "Column(index=['col1', 'col2'])"
+    ],
+    "correctAnswer": "Index('idx_name', table.c.col1, table.c.col2)",
+    "topic": "Metadata",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `sqlalchemy.ext.asyncio`?",
+    "options": [
+      "To provide asynchronous support for engines, connections, and sessions using Python's `asyncio`",
+      "To run queries in multi-threaded thread pools",
+      "To handle asynchronous web sockets",
+      "To compile SQL asynchronously"
+    ],
+    "correctAnswer": "To provide asynchronous support for engines, connections, and sessions using Python's `asyncio`",
+    "topic": "AsyncIO",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you instantiate an asynchronous engine in SQLAlchemy?",
+    "options": [
+      "create_async_engine('postgresql+asyncpg://...')",
+      "create_engine(..., async=True)",
+      "create_engine('async://...')",
+      "async_engine()"
+    ],
+    "correctAnswer": "create_async_engine('postgresql+asyncpg://...')",
+    "topic": "AsyncIO",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the core difference between `Session` and `AsyncSession` execution of queries?",
+    "options": [
+      "AsyncSession requires `await session.execute()` and does not support synchronous query execution",
+      "AsyncSession runs queries in background threads automatically",
+      "There is no difference",
+      "AsyncSession does not support transactions"
+    ],
+    "correctAnswer": "AsyncSession requires `await session.execute()` and does not support synchronous query execution",
+    "topic": "AsyncIO",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you implement a custom loader option or apply options like `joinedload` in SQLAlchemy 2.0 style queries?",
+    "options": [
+      "stmt.options(joinedload(User.addresses))",
+      "query(User).options(joinedload(...))",
+      "stmt.load(joinedload(...))",
+      "query.joinpath(...)"
+    ],
+    "correctAnswer": "stmt.options(joinedload(User.addresses))",
+    "topic": "SQLAlchemy 2.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `orm.declarative_base()` vs `declarative_base()` from `sqlalchemy.orm` in SQLAlchemy 2.0?",
+    "options": [
+      "`declarative_base()` is legacy; SQLAlchemy 2.0 recommends `DeclarativeBase` class as a base class instead of a factory function",
+      "They are identical aliases",
+      "`DeclarativeBase` is only for Core",
+      "`declarative_base()` is asynchronous"
+    ],
+    "correctAnswer": "`declarative_base()` is legacy; SQLAlchemy 2.0 recommends `DeclarativeBase` class as a base class instead of a factory function",
+    "topic": "SQLAlchemy 2.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `orm.aliased()` do when applied to a polymorphic hierarchy or joined inheritance model?",
+    "options": [
+      "Allows querying specific subclasses within an inheritance tree using aliased joins",
+      "Renames columns",
+      "Creates database views",
+      "Disables polymorphism"
+    ],
+    "correctAnswer": "Allows querying specific subclasses within an inheritance tree using aliased joins",
+    "topic": "Inheritance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you configure a custom column loader/expression using `column_property`?",
+    "options": [
+      "total_price = column_property(Order.quantity * Order.price)",
+      "total_price = Column(Formula(...))",
+      "total_price = hybrid_property(...)",
+      "total_price = computed_column(...)"
+    ],
+    "correctAnswer": "total_price = column_property(Order.quantity * Order.price)",
+    "topic": "ORM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is a SQLAlchemy `Comparator` used for?",
+    "options": [
+      "To define custom comparison operators and behavior for custom types or hybrid attributes in SQL expressions",
+      "To compare two database sessions",
+      "To sort query results",
+      "To validate JSON schemas"
+    ],
+    "correctAnswer": "To define custom comparison operators and behavior for custom types or hybrid attributes in SQL expressions",
+    "topic": "Advanced Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you implement table partitioning or sharding in SQLAlchemy?",
+    "options": [
+      "Using the Horizontal Sharding extension (`sqlalchemy.ext.horizontal_shard`)",
+      "Using standard foreign keys",
+      "Sharding is natively handled by connection strings",
+      "It is impossible in SQLAlchemy"
+    ],
+    "correctAnswer": "Using the Horizontal Sharding extension (`sqlalchemy.ext.horizontal_shard`)",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `session.connection()`?",
+    "options": [
+      "Returns the database Connection object currently being used by the session transaction",
+      "Establishes a new database connection",
+      "Tests database connectivity",
+      "Closes the session connection"
+    ],
+    "correctAnswer": "Returns the database Connection object currently being used by the session transaction",
+    "topic": "Session",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you implement optimistic concurrency control in SQLAlchemy?",
+    "options": [
+      "Using a version_id_col on the mapper configuration (e.g., `__mapper_args__ = {'version_id_col': version}`)",
+      "Using `with_for_update()`",
+      "Using database triggers",
+      "Optimistic locking is not supported"
+    ],
+    "correctAnswer": "Using a version_id_col on the mapper configuration (e.g., `__mapper_args__ = {'version_id_col': version}`)",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What happens when an optimistic concurrency check fails (StaleDataError)?",
+    "options": [
+      "SQLAlchemy raises a StaleDataError because the version ID in the database does not match the instance version during flush",
+      "The transaction is automatically retried 3 times",
+      "The database overwrites the record silently",
+      "A connection timeout occurs"
+    ],
+    "correctAnswer": "SQLAlchemy raises a StaleDataError because the version ID in the database does not match the instance version during flush",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you create a deferred column that is only loaded when explicitly accessed?",
+    "options": [
+      "Using `deferred(Column(...))` or `defer()` loader option",
+      "Using `lazy=True` on a column",
+      "Setting `nullable=True`",
+      "Using `delayed_load=True`"
+    ],
+    "correctAnswer": "Using `deferred(Column(...))` or `defer()` loader option",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the function of `sqlalchemy.ext.mutable`?",
+    "options": [
+      "Allows scalar mutable types like JSON, Pickle, or lists/dicts to track in-place mutations and trigger session flushes",
+      "Makes immutable objects mutable in Python",
+      "Allows dynamic model creation",
+      "Tracks session state mutations"
+    ],
+    "correctAnswer": "Allows scalar mutable types like JSON, Pickle, or lists/dicts to track in-place mutations and trigger session flushes",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you execute a bulk update or delete operation without loading objects into the ORM session (ORM-enabled UPDATE/DELETE)?",
+    "options": [
+      "Using `update(Model).where(...).values(...)` or `delete(Model).where(...)` executed via session.execute()",
+      "Using `session.bulk_update()`",
+      "Using raw SQL strings",
+      "ORM does not support bulk updates"
+    ],
+    "correctAnswer": "Using `update(Model).where(...).values(...)` or `delete(Model).where(...)` executed via session.execute()",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `with_loader_criteria()`?",
+    "options": [
+      "To apply global or query-time additional filter criteria automatically whenever a particular relationship or entity is loaded",
+      "To filter query results by date",
+      "To validate loader options",
+      "To handle criteria exceptions"
+    ],
+    "correctAnswer": "To apply global or query-time additional filter criteria automatically whenever a particular relationship or entity is loaded",
+    "topic": "Advanced Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you map a SQLAlchemy model to an existing database view instead of a table?",
+    "options": [
+      "Using a standard `Table` definition with `autoload_with=engine` or defining it as a view; SQLAlchemy treats tables and views identically in mapping",
+      "Views require a special View class",
+      "Views cannot be mapped in SQLAlchemy",
+      "Using `view=True` in Column"
+    ],
+    "correctAnswer": "Using a standard `Table` definition with `autoload_with=engine` or defining it as a view; SQLAlchemy treats tables and views identically in mapping",
+    "topic": "Core",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is `select_from()` used for in a query?",
+    "options": [
+      "To explicitly define the FROM clause of a SELECT statement, especially when joins or anonymous tables are ambiguous",
+      "To select records from a specific session",
+      "To load data from a backup",
+      "To specify database schema"
+    ],
+    "correctAnswer": "To explicitly define the FROM clause of a SELECT statement, especially when joins or anonymous tables are ambiguous",
+    "topic": "Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you write a self-referential many-to-many relationship (e.g., a social network friendship or employee hierarchy)?",
+    "options": [
+      "Using an association table with two foreign keys pointing to the same parent table and two `relationship()` declarations with `secondary`",
+      "Self-referential many-to-many is not supported",
+      "Using `parent_id` foreign key only",
+      "Using polymorphic inheritance"
+    ],
+    "correctAnswer": "Using an association table with two foreign keys pointing to the same parent table and two `relationship()` declarations with `secondary`",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `sqlalchemy.pool.QueuePool`?",
+    "options": [
+      "The default connection pool implementation that maintains a fixed-size pool of connections in a queue",
+      "A pool for background query execution threads",
+      "A queue for event listeners",
+      "A transaction pool"
+    ],
+    "correctAnswer": "The default connection pool implementation that maintains a fixed-size pool of connections in a queue",
+    "topic": "Engine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you handle composite foreign keys referencing a composite primary key?",
+    "options": [
+      "Passing a list of `ForeignKey` or `ForeignKeyConstraint([col1, col2], [parent.col1, parent.col2])`",
+      "Composite foreign keys are automatic",
+      "Using a single string in ForeignKey",
+      "Using `composite_fk=True`"
+    ],
+    "correctAnswer": "Passing a list of `ForeignKey` or `ForeignKeyConstraint([col1, col2], [parent.col1, parent.col2])`",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `session.invalidate()` do on a connection?",
+    "options": [
+      "Discards the underlying DBAPI connection associated with the session connection, forcing reconnection on next use",
+      "Invalidates the session instance",
+      "Rolls back the session",
+      "Deletes all session objects"
+    ],
+    "correctAnswer": "Discards the underlying DBAPI connection associated with the session connection, forcing reconnection on next use",
+    "topic": "Session",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you implement a custom SQL function in SQLAlchemy Core expression language?",
+    "options": [
+      "Using `sqlalchemy.sql.functions.generic` or `func.coalesce`, or defining a custom `signed` function subclassing `GenericFunction`",
+      "Using raw SQL only",
+      "Custom functions are unsupported",
+      "Using `text()` wrapper"
+    ],
+    "correctAnswer": "Using `sqlalchemy.sql.functions.generic` or `func.coalesce`, or defining a custom `signed` function subclassing `GenericFunction`",
+    "topic": "Core",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `with_parent()` query criterion helper?",
+    "options": [
+      "To filter query results that belong to a specific parent instance via a relationship (e.g., `Session.query(Address).with_parent(user, 'addresses')`)",
+      "To query parent records from child",
+      "To check parent existence",
+      "To join parent and child tables"
+    ],
+    "correctAnswer": "To filter query results that belong to a specific parent instance via a relationship (e.g., `Session.query(Address).with_parent(user, 'addresses')`)",
+    "topic": "Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you configure connection pool recycling time to prevent stale connection drops by database servers?",
+    "options": [
+      "Passing `pool_recycle=3600` to `create_engine()`",
+      "Passing `recycle_time=3600`",
+      "Setting `engine.recycle()`",
+      "Configuring DBAPI directly"
+    ],
+    "correctAnswer": "Passing `pool_recycle=3600` to `create_engine()`",
+    "topic": "Engine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `lazy='raise'` or `lazy='raise_on_load'` do on a relationship?",
+    "options": [
+      "Raises an exception if code attempts to lazy-load a relationship that was not eager-loaded, preventing N+1 query bugs",
+      "Raises an error if relationship is empty",
+      "Raises an error on commit",
+      "Raises an error on save"
+    ],
+    "correctAnswer": "Raises an exception if code attempts to lazy-load a relationship that was not eager-loaded, preventing N+1 query bugs",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you implement a lateral join (`LATERAL JOIN`) in SQLAlchemy?",
+    "options": [
+      "Using `.select_from(table.lateral())` or `outerjoin(..., lateral=True)` constructs",
+      "Using standard `.join()`",
+      "Lateral joins are not supported",
+      "Using raw SQL strings"
+    ],
+    "correctAnswer": "Using `.select_from(table.lateral())` or `outerjoin(..., lateral=True)` constructs",
+    "topic": "Advanced Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `sqlalchemy.ext.serializer`?",
+    "options": [
+      "To serialize and deserialize SQLAlchemy query objects and mapper instances (using pickle)",
+      "To serialize models to JSON",
+      "To serialize database schemas",
+      "To handle API serialization"
+    ],
+    "correctAnswer": "To serialize and deserialize SQLAlchemy query objects and mapper instances (using pickle)",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you perform window functions (e.g., `ROW_NUMBER() OVER (...)`) in SQLAlchemy?",
+    "options": [
+      "Using `.over()` modifier on SQL functions like `func.row_number().over(partition_by=..., order_by=...)`",
+      "Window functions are unsupported",
+      "Using raw SQL only",
+      "Using `window()` query method"
+    ],
+    "correctAnswer": "Using `.over()` modifier on SQL functions like `func.row_number().over(partition_by=..., order_by=...)`",
+    "topic": "Advanced Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `autoflush=False` combined with async sessions imply?",
+    "options": [
+      "Prevents implicit synchronous flushes during async query execution, avoiding blocking or greenlet context errors",
+      "Disables database transactions entirely",
+      "Makes database read-only",
+      "Enables auto-commit"
+    ],
+    "correctAnswer": "Prevents implicit synchronous flushes during async query execution, avoiding blocking or greenlet context errors",
+    "topic": "AsyncIO",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you inspect the SQL statement generated by a SQLAlchemy query object without executing it?",
+    "options": [
+      "`str(query.statement.compile(compile_kwargs={'literal_binds': True}))`",
+      "`print(query)`",
+      "Both options work depending on version and context",
+      "`query.to_sql()`"
+    ],
+    "correctAnswer": "Both options work depending on version and context",
+    "topic": "Core",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the role of `sqlalchemy.orm.attributes.instrumentation`?",
+    "options": [
+      "The internal subsystem that instruments Python classes and attributes to track changes and manage lazy loading",
+      "A tool for performance benchmarking",
+      "An error instrumentation logger",
+      "A database monitor"
+    ],
+    "correctAnswer": "The internal subsystem that instruments Python classes and attributes to track changes and manage lazy loading",
+    "topic": "ORM Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you handle database deadlocks or serialization failures with retry logic in SQLAlchemy transactions?",
+    "options": [
+      "Writing a custom retry loop catching `OperationalError` or `DBAPIError` and calling `session.rollback()`",
+      "SQLAlchemy retries deadlocks automatically",
+      "Using `retry=True` in create_engine",
+      "Deadlocks cannot be caught"
+    ],
+    "correctAnswer": "Writing a custom retry loop catching `OperationalError` or `DBAPIError` and calling `session.rollback()`",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is `subquery()` method on a Query or Select object used for?",
+    "options": [
+      "Wraps the query or statement in a SQL subquery construct that can be joined or queried against as a table",
+      "Executes a subquery immediately",
+      "Performs lazy loading",
+      "Creates a CTE"
+    ],
+    "correctAnswer": "Wraps the query or statement in a SQL subquery construct that can be joined or queried against as a table",
+    "topic": "Advanced Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you define and use Common Table Expressions (CTEs) in SQLAlchemy Core/ORM?",
+    "options": [
+      "Using `.cte()` on a select statement (e.g., `stmt.cte('alias')`) and querying from it",
+      "Using `CTE()` class constructor",
+      "Using raw SQL only",
+      "CTEs are not supported"
+    ],
+    "correctAnswer": "Using `.cte()` on a select statement (e.g., `stmt.cte('alias')`) and querying from it",
+    "topic": "Advanced Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the purpose of `sqlalchemy.dialects` submodules?",
+    "options": [
+      "To provide database-specific SQL compilation rules, data types, and DBAPI integration for backends like PostgreSQL, MySQL, and SQLite",
+      "To translate SQL dialects between databases",
+      "To handle language localizations",
+      "To provide ORM templates"
+    ],
+    "correctAnswer": "To provide database-specific SQL compilation rules, data types, and DBAPI integration for backends like PostgreSQL, MySQL, and SQLite",
+    "topic": "Engine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you enforce case-insensitive collation or search on a String column across different databases?",
+    "options": [
+      "Using `.ilike()` or database-specific collation parameters in column definitions",
+      "Using `.lower()` on both sides",
+      "Case-insensitive is default",
+      "Using `case_sensitive=False`"
+    ],
+    "correctAnswer": "Using `.ilike()` or database-specific collation parameters in column definitions",
+    "topic": "Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What does `orm.Bundle` do in SQLAlchemy queries?",
+    "options": [
+      "Allows grouping columns or expressions together into a composite column or tuple structure in query results",
+      "Bundles multiple sessions",
+      "Bundles database tables",
+      "Bundles connection pools"
+    ],
+    "correctAnswer": "Allows grouping columns or expressions together into a composite column or tuple structure in query results",
+    "topic": "Querying",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you perform a bulk upsert (INSERT ... ON CONFLICT / ON DUPLICATE KEY UPDATE) in SQLAlchemy 2.0?",
+    "options": [
+      "Using dialect-specific insert constructs like `dialects.postgresql.insert(...).on_conflict_do_update(...)`",
+      "Using `session.upsert()`",
+      "Using `session.merge()` exclusively",
+      "Upserting is unsupported"
+    ],
+    "correctAnswer": "Using dialect-specific insert constructs like `dialects.postgresql.insert(...).on_conflict_do_update(...)`",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "What is the function of `sqlalchemy.orm.scoped_session`?",
+    "options": [
+      "Provides a thread-local (or context-local) proxy to Session instances, ensuring a single session per thread/request",
+      "Scopes database queries",
+      "Manages transaction scopes",
+      "Creates global sessions"
+    ],
+    "correctAnswer": "Provides a thread-local (or context-local) proxy to Session instances, ensuring a single session per thread/request",
+    "topic": "Session",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SQLAlchemy",
+    "question": "How do you define a custom constraint that spans multiple tables (e.g., exclusion constraint)?",
+    "options": [
+      "Using database-specific DDL constructs or `CheckConstraint` / `Index` with specialized expressions via `__table_args__`",
+      "Using standard `ForeignKey`",
+      "Cross-table constraints are impossible",
+      "Using `relationship()` constraints"
+    ],
+    "correctAnswer": "Using database-specific DDL constructs or `CheckConstraint` / `Index` with specialized expressions via `__table_args__`",
+    "topic": "Constraints",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

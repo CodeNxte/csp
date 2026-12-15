@@ -1,0 +1,1724 @@
+[
+  {
+    "skillName": "Django",
+    "question": "What is Django?",
+    "options": [
+      "A Python web framework",
+      "A database management system",
+      "A JavaScript library",
+      "An operating system"
+    ],
+    "correctAnswer": "A Python web framework",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which architectural pattern does Django follow?",
+    "options": [
+      "Model-View-Controller (MVC)",
+      "Model-View-Template (MVT)",
+      "Model-View-ViewModel (MVVM)",
+      "Microservices"
+    ],
+    "correctAnswer": "Model-View-Template (MVT)",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which command is used to create a new Django project?",
+    "options": [
+      "django-admin startproject",
+      "python -m django create",
+      "django-admin new project",
+      "python manage.py start"
+    ],
+    "correctAnswer": "django-admin startproject",
+    "topic": "Project Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which file is used to run administrative tasks in a Django project?",
+    "options": [
+      "settings.py",
+      "manage.py",
+      "wsgi.py",
+      "urls.py"
+    ],
+    "correctAnswer": "manage.py",
+    "topic": "Project Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you create a new app within a Django project?",
+    "options": [
+      "python manage.py startapp",
+      "django-admin createapp",
+      "python manage.py newapp",
+      "django-admin startapp"
+    ],
+    "correctAnswer": "python manage.py startapp",
+    "topic": "Apps",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Where are Django project settings typically configured?",
+    "options": [
+      "config.json",
+      "settings.py",
+      "setup.cfg",
+      "django.ini"
+    ],
+    "correctAnswer": "settings.py",
+    "topic": "Settings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which command is used to apply database migrations in Django?",
+    "options": [
+      "python manage.py migrate",
+      "python manage.py makemigrations",
+      "python manage.py syncdb",
+      "python manage.py update_db"
+    ],
+    "correctAnswer": "python manage.py migrate",
+    "topic": "Migrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which command creates migration files based on changes made to models.py?",
+    "options": [
+      "python manage.py migrate",
+      "python manage.py makemigrations",
+      "python manage.py create_migration",
+      "python manage.py sqlmigrate"
+    ],
+    "correctAnswer": "python manage.py makemigrations",
+    "topic": "Migrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the built-in database used by Django by default?",
+    "options": [
+      "PostgreSQL",
+      "MySQL",
+      "SQLite",
+      "MongoDB"
+    ],
+    "correctAnswer": "SQLite",
+    "topic": "Databases",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you start the local development server in Django?",
+    "options": [
+      "python manage.py runserver",
+      "python manage.py startserver",
+      "django-admin run",
+      "python manage.py serve"
+    ],
+    "correctAnswer": "python manage.py runserver",
+    "topic": "Development Server",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which file maps URLs to views in a Django app?",
+    "options": [
+      "views.py",
+      "models.py",
+      "urls.py",
+      "admin.py"
+    ],
+    "correctAnswer": "urls.py",
+    "topic": "URL dispatcher",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the primary purpose of Django's `models.py` file?",
+    "options": [
+      "Defining database schemas",
+      "Writing HTML templates",
+      "Handling HTTP requests",
+      "Defining URL routes"
+    ],
+    "correctAnswer": "Defining database schemas",
+    "topic": "Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which class should Django models inherit from?",
+    "options": [
+      "django.db.Model",
+      "django.db.models.Model",
+      "models.BaseModel",
+      "django.Model"
+    ],
+    "correctAnswer": "django.db.models.Model",
+    "topic": "Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which field type is best suited for storing a short string with a maximum length in Django?",
+    "options": [
+      "TextField",
+      "CharField",
+      "SlugField",
+      "StringField"
+    ],
+    "correctAnswer": "CharField",
+    "topic": "Model Fields",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which field type is best suited for large blocks of text?",
+    "options": [
+      "CharField",
+      "TextField",
+      "LongTextField",
+      "StringField"
+    ],
+    "correctAnswer": "TextField",
+    "topic": "Model Fields",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you register a model with the Django admin interface?",
+    "options": [
+      "admin.site.register(MyModel)",
+      "admin.register(MyModel)",
+      "MyModel.admin.register()",
+      "admin.site.add(MyModel)"
+    ],
+    "correctAnswer": "admin.site.register(MyModel)",
+    "topic": "Admin",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which command is used to create a superuser for accessing the Django admin?",
+    "options": [
+      "python manage.py createsuperuser",
+      "python manage.py addadmin",
+      "django-admin createsuperuser",
+      "python manage.py makeadmin"
+    ],
+    "correctAnswer": "python manage.py createsuperuser",
+    "topic": "Admin",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the return type of a standard function-based view in Django?",
+    "options": [
+      "An HttpResponse object",
+      "A JSON string",
+      "An HTML string",
+      "A Template object"
+    ],
+    "correctAnswer": "An HttpResponse object",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which Python library does Django use for template rendering?",
+    "options": [
+      "Jinja2",
+      "Django Templates",
+      "Mako",
+      "Blade"
+    ],
+    "correctAnswer": "Django Templates",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which template tag is used to include another template?",
+    "options": [
+      "{% include %}",
+      "{% load %}",
+      "{% import %}",
+      "{% extend %}"
+    ],
+    "correctAnswer": "{% include %}",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which template tag is used for template inheritance?",
+    "options": [
+      "{% include %}",
+      "{% extends %}",
+      "{% inherit %}",
+      "{% parent %}"
+    ],
+    "correctAnswer": "{% extends %}",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you display a variable inside a Django template?",
+    "options": [
+      "{{ variable }}",
+      "{% variable %}",
+      "${variable}",
+      "{{{ variable }}}"
+    ],
+    "correctAnswer": "{{ variable }}",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which symbol is used for template tags in Django templates?",
+    "options": [
+      "{{ }}",
+      "{% %}",
+      "{# #}",
+      "$$ $$"
+    ],
+    "correctAnswer": "{% %}",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which setting specifies the list of installed apps in a Django project?",
+    "options": [
+      "INSTALLED_APPS",
+      "APPS_LIST",
+      "DJANGO_APPS",
+      "ACTIVE_APPS"
+    ],
+    "correctAnswer": "INSTALLED_APPS",
+    "topic": "Settings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which setting defines the location of the root URLconf file?",
+    "options": [
+      "ROOT_URLCONF",
+      "URL_CONF",
+      "URLS_FILE",
+      "MAIN_URLS"
+    ],
+    "correctAnswer": "ROOT_URLCONF",
+    "topic": "Settings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which setting defines database connection configurations in Django?",
+    "options": [
+      "DB_CONFIG",
+      "DATABASES",
+      "DATABASE_SETTINGS",
+      "SQL_CONFIG"
+    ],
+    "correctAnswer": "DATABASES",
+    "topic": "Settings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of the `__str__` method in a Django model?",
+    "options": [
+      "To return a human-readable representation of the model instance",
+      "To convert the model to JSON",
+      "To define the table name",
+      "To generate database queries"
+    ],
+    "correctAnswer": "To return a human-readable representation of the model instance",
+    "topic": "Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which field parameter makes a model field optional in forms and database?",
+    "options": [
+      "null=True, blank=True",
+      "optional=True",
+      "required=False",
+      "default=None"
+    ],
+    "correctAnswer": "null=True, blank=True",
+    "topic": "Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which field type represents true/false values in a Django model?",
+    "options": [
+      "BooleanField",
+      "BoolField",
+      "BinaryField",
+      "LogicalField"
+    ],
+    "correctAnswer": "BooleanField",
+    "topic": "Model Fields",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which field type is used to store dates without times?",
+    "options": [
+      "DateTimeField",
+      "DateField",
+      "TimeField",
+      "CalendarField"
+    ],
+    "correctAnswer": "DateField",
+    "topic": "Model Fields",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which field type automatically sets the date and time when an object is first created?",
+    "options": [
+      "auto_now_add=True",
+      "auto_now=True",
+      "default=timezone.now",
+      "default=datetime.now"
+    ],
+    "correctAnswer": "auto_now_add=True",
+    "topic": "Model Fields",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which field type automatically updates the date and time every time an object is saved?",
+    "options": [
+      "auto_now=True",
+      "auto_now_add=True",
+      "update_on_save=True",
+      "auto_update=True"
+    ],
+    "correctAnswer": "auto_now=True",
+    "topic": "Model Fields",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you retrieve all objects of a model named `Article`?",
+    "options": [
+      "Article.objects.all()",
+      "Article.objects.get_all()",
+      "Article.all()",
+      "Article.query.all()"
+    ],
+    "correctAnswer": "Article.objects.all()",
+    "topic": "Querysets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which QuerySet method is used to filter records based on specific criteria?",
+    "options": [
+      "filter()",
+      "where()",
+      "search()",
+      "find()"
+    ],
+    "correctAnswer": "filter()",
+    "topic": "Querysets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which QuerySet method returns a single object matching a condition?",
+    "options": [
+      "get()",
+      "filter()",
+      "find()",
+      "single()"
+    ],
+    "correctAnswer": "get()",
+    "topic": "Querysets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What happens if `Model.objects.get()` returns multiple objects?",
+    "options": [
+      "It raises a MultipleObjectsReturned exception",
+      "It returns a QuerySet",
+      "It returns the first object",
+      "It returns None"
+    ],
+    "correctAnswer": "It raises a MultipleObjectsReturned exception",
+    "topic": "Querysets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What happens if `Model.objects.get()` finds no matching objects?",
+    "options": [
+      "It raises a DoesNotExist exception",
+      "It returns an empty QuerySet",
+      "It returns None",
+      "It raises an IndexError"
+    ],
+    "correctAnswer": "It raises a DoesNotExist exception",
+    "topic": "Querysets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which Django module provides classes for generating HTML forms from models?",
+    "options": [
+      "django.forms",
+      "django.html",
+      "django.views",
+      "django.contrib.forms"
+    ],
+    "correctAnswer": "django.forms",
+    "topic": "Forms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which form class automatically generates form fields based on a Django model?",
+    "options": [
+      "ModelForm",
+      "AutoForm",
+      "DatabaseForm",
+      "EntityForm"
+    ],
+    "correctAnswer": "ModelForm",
+    "topic": "Forms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you check if form data submitted via a POST request is valid?",
+    "options": [
+      "form.is_valid()",
+      "form.check()",
+      "form.validate()",
+      "form.is_secure()"
+    ],
+    "correctAnswer": "form.is_valid()",
+    "topic": "Forms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Where are cleaned and validated form data stored after `is_valid()` returns True?",
+    "options": [
+      "form.cleaned_data",
+      "form.data",
+      "form.valid_data",
+      "form.sanitized"
+    ],
+    "correctAnswer": "form.cleaned_data",
+    "topic": "Forms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which HTTP method is typically used to submit sensitive form data like passwords?",
+    "options": [
+      "POST",
+      "GET",
+      "PUT",
+      "HEAD"
+    ],
+    "correctAnswer": "POST",
+    "topic": "HTTP",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the primary function of CSRF middleware in Django?",
+    "options": [
+      "Protecting against Cross-Site Request Forgery attacks",
+      "Sanitizing user input against XSS",
+      "Hashing user passwords",
+      "Preventing SQL injection"
+    ],
+    "correctAnswer": "Protecting against Cross-Site Request Forgery attacks",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which template tag is required inside forms using POST to pass CSRF validation?",
+    "options": [
+      "{% csrf_token %}",
+      "{% token %}",
+      "{% security_token %}",
+      "{% csrf %}"
+    ],
+    "correctAnswer": "{% csrf_token %}",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which setting determines whether detailed error pages are shown in the browser?",
+    "options": [
+      "DEBUG",
+      "VERBOSE_ERRORS",
+      "SHOW_TRACEBACK",
+      "DEVELOPMENT_MODE"
+    ],
+    "correctAnswer": "DEBUG",
+    "topic": "Settings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What value should `DEBUG` be set to in a production environment?",
+    "options": [
+      "False",
+      "True",
+      "None",
+      "1"
+    ],
+    "correctAnswer": "False",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which setting specifies the domains/hosts that the Django site can serve?",
+    "options": [
+      "ALLOWED_HOSTS",
+      "SERVER_NAMES",
+      "DOMAINS",
+      "HOST_WHITELIST"
+    ],
+    "correctAnswer": "ALLOWED_HOSTS",
+    "topic": "Settings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you redirect a user to a different URL within a view?",
+    "options": [
+      "redirect('url_name')",
+      "forward('url_name')",
+      "jump('url_name')",
+      "nav('url_name')"
+    ],
+    "correctAnswer": "redirect('url_name')",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which shortcut function renders a template with a context and returns an HttpResponse?",
+    "options": [
+      "render()",
+      "template()",
+      "display()",
+      "make_response()"
+    ],
+    "correctAnswer": "render()",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which shortcut function retrieves an object or raises a 404 error if it does not exist?",
+    "options": [
+      "get_object_or_404()",
+      "find_or_404()",
+      "fetch_or_fail()",
+      "retrieve_or_404()"
+    ],
+    "correctAnswer": "get_object_or_404()",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's `F` expression?",
+    "options": [
+      "To reference model field values directly in the database without pulling them into Python memory",
+      "To filter querysets alphabetically",
+      "To format floating-point numbers",
+      "To define foreign key relationships"
+    ],
+    "correctAnswer": "To reference model field values directly in the database without pulling them into Python memory",
+    "topic": "Querysets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How does `Q` object usage differ from standard filter keyword arguments in Django QuerySets?",
+    "options": [
+      "Q objects allow complex lookups using logical operators like AND (&), OR (|), and NOT (~)",
+      "Q objects are only used for aggregations",
+      "Q objects bypass database indexing",
+      "Q objects are required for all foreign key lookups"
+    ],
+    "correctAnswer": "Q objects allow complex lookups using logical operators like AND (&), OR (|), and NOT (~)",
+    "topic": "Querysets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the difference between `select_related()` and `prefetch_related()`?",
+    "options": [
+      "select_related uses SQL JOINs for foreign-to-one relationships, while prefetch_related does separate queries for many-to-many and reverse foreign keys",
+      "select_related is for many-to-many, prefetch_related is for foreign keys",
+      "select_related fetches all fields, prefetch_related fetches specific fields",
+      "There is no difference; they are aliases"
+    ],
+    "correctAnswer": "select_related uses SQL JOINs for foreign-to-one relationships, while prefetch_related does separate queries for many-to-many and reverse foreign keys",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "When does a Django QuerySet evaluate (hit the database)?",
+    "options": [
+      "When sliced, iterated, pickled, or evaluated with functions like repr() or len()",
+      "Immediately upon assignment to a variable",
+      "Only when explicitly calling .evaluate()",
+      "Only when rendered in a template"
+    ],
+    "correctAnswer": "When sliced, iterated, pickled, or evaluated with functions like repr() or len()",
+    "topic": "Querysets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's database transaction management `atomic` decorator/context manager?",
+    "options": [
+      "To ensure database operations succeed or fail as a single unit, rolling back on exception",
+      "To lock database tables against concurrent writes",
+      "To speed up bulk database inserts",
+      "To encrypt database rows"
+    ],
+    "correctAnswer": "To ensure database operations succeed or fail as a single unit, rolling back on exception",
+    "topic": "Database Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you define a custom manager in a Django model?",
+    "options": [
+      "By subclassing `models.Manager` and assigning an instance to a model attribute",
+      "By adding methods directly inside the `Meta` inner class",
+      "By overriding the `save()` method",
+      "By using a decorator `@django_manager` on the model"
+    ],
+    "correctAnswer": "By subclassing `models.Manager` and assigning an instance to a model attribute",
+    "topic": "Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of the `Meta` inner class inside a Django model?",
+    "options": [
+      "To define model-level metadata such as table name, ordering, and unique constraints",
+      "To define custom database indexes only",
+      "To declare form validation rules",
+      "To configure view caching behavior"
+    ],
+    "correctAnswer": "To define model-level metadata such as table name, ordering, and unique constraints",
+    "topic": "Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you perform an aggregation (e.g., finding the average of a field) across a QuerySet?",
+    "options": [
+      "Using the `.aggregate()` method with an aggregation function like `Avg()`",
+      "Using the `.annotate()` method",
+      "Using the `.summarize()` method",
+      "Using Python's built-in `sum()` function on the queryset"
+    ],
+    "correctAnswer": "Using the `.aggregate()` method with an aggregation function like `Avg()`",
+    "topic": "Querysets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the difference between `annotate()` and `aggregate()`?",
+    "options": [
+      "aggregate returns a dictionary of summary values for the whole queryset, while annotate returns a QuerySet with an added attribute for each object",
+      "annotate returns a single scalar value, aggregate returns a list",
+      "There is no functional difference",
+      "annotate is for SQL views, aggregate is for tables"
+    ],
+    "correctAnswer": "aggregate returns a dictionary of summary values for the whole queryset, while annotate returns a QuerySet with an added attribute for each object",
+    "topic": "Querysets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is middleware in Django?",
+    "options": [
+      "A framework of hooks into Django's request/response processing cycle",
+      "A tool for managing database connections",
+      "A template rendering engine",
+      "A background task queue manager"
+    ],
+    "correctAnswer": "A framework of hooks into Django's request/response processing cycle",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "In what order are middleware executed during an incoming request?",
+    "options": [
+      "Top to bottom in `MIDDLEWARE` setting",
+      "Bottom to top in `MIDDLEWARE` setting",
+      "Alphabetically by module name",
+      "Randomly based on load"
+    ],
+    "correctAnswer": "Top to bottom in `MIDDLEWARE` setting",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you pass extra context to a Class-Based Generic View?",
+    "options": [
+      "By overriding the `get_context_data()` method",
+      "By passing a dictionary in `url()`, kwargs",
+      "By defining a `context` attribute on the class",
+      "By using a middleware"
+    ],
+    "correctAnswer": "By overriding the `get_context_data()` method",
+    "topic": "Class-Based Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which Class-Based View is best suited for displaying a list of database objects?",
+    "options": [
+      "ListView",
+      "DetailView",
+      "TemplateView",
+      "QueryView"
+    ],
+    "correctAnswer": "ListView",
+    "topic": "Class-Based Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you restrict access to a function-based view for logged-in users only?",
+    "options": [
+      "Using the `@login_required` decorator",
+      "Using the `@authenticated` decorator",
+      "Checking `request.user.is_active` manually",
+      "Using middleware settings"
+    ],
+    "correctAnswer": "Using the `@login_required` decorator",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you restrict access to a Class-Based View for logged-in users?",
+    "options": [
+      "By including `LoginRequiredMixin` in the inheritance list",
+      "By adding `@login_required` to the `dispatch` method",
+      "By setting `login_required = True` as a class attribute",
+      "Both A and B"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's Signals framework?",
+    "options": [
+      "To allow decoupled senders to notify receivers when certain actions occur",
+      "To send WebSocket messages to clients",
+      "To handle asynchronous task processing",
+      "To route HTTP requests between apps"
+    ],
+    "correctAnswer": "To allow decoupled senders to notify receivers when certain actions occur",
+    "topic": "Signals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which built-in Django signal is triggered right before a model's `save()` method is called?",
+    "options": [
+      "pre_save",
+      "post_save",
+      "pre_init",
+      "post_migrate"
+    ],
+    "correctAnswer": "pre_save",
+    "topic": "Signals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of the `apps.py` file in a Django app?",
+    "options": [
+      "To configure application-specific settings and metadata, such as ready() hooks",
+      "To store model definitions",
+      "To register URL routes",
+      "To define database migrations"
+    ],
+    "correctAnswer": "To configure application-specific settings and metadata, such as ready() hooks",
+    "topic": "Apps",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you define a Many-to-One relationship in Django models?",
+    "options": [
+      "Using `models.ForeignKey`",
+      "Using `models.ManyToManyField`",
+      "Using `models.OneToOneField`",
+      "Using `models.ManyToOneField`"
+    ],
+    "correctAnswer": "Using `models.ForeignKey`",
+    "topic": "Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What argument is required when defining a `ForeignKey` to establish the relationship target?",
+    "options": [
+      "The target model class or string 'app_label.ModelName'",
+      "The table name as a string",
+      "db_column",
+      "related_name"
+    ],
+    "correctAnswer": "The target model class or string 'app_label.ModelName'",
+    "topic": "Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the default behavior of a foreign key when the referenced object is deleted (`on_delete`)?",
+    "options": [
+      "models.CASCADE",
+      "models.PROTECT",
+      "models.SET_NULL",
+      "models.DO_NOTHING"
+    ],
+    "correctAnswer": "models.CASCADE",
+    "topic": "Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What does `related_name` do in a relation field like `ForeignKey`?",
+    "options": [
+      "Specifies the name of the reverse relation from the target model back to the source model",
+      "Sets the database column name",
+      "Defines the display name in the admin panel",
+      "Names the primary key constraint"
+    ],
+    "correctAnswer": "Specifies the name of the reverse relation from the target model back to the source model",
+    "topic": "Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you write a custom validator function for a Django form field or model field?",
+    "options": [
+      "A function that takes a value and raises `ValidationError` if invalid",
+      "A class inheriting from `BaseValidator` with a `validate()` method",
+      "Both A and B are valid approaches",
+      "By defining a method starting with `validate_` on the form"
+    ],
+    "correctAnswer": "Both A and B are valid approaches",
+    "topic": "Forms & Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you perform pagination in Django views?",
+    "options": [
+      "Using Django's `Paginator` class",
+      "Using the `paginate_by` attribute in ListView",
+      "Both A and B",
+      "Using the template tag `{% paginate %}`"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Pagination",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you handle file uploads in Django views and forms?",
+    "options": [
+      "By passing `request.FILES` to the form and setting `enctype='multipart/form-data'` in the HTML form",
+      "By using `request.POST` alone",
+      "By configuring `MEDIA_ROOT` and saving manually in views",
+      "Using `FileField` without any special form settings"
+    ],
+    "correctAnswer": "By passing `request.FILES` to the form and setting `enctype='multipart/form-data'` in the HTML form",
+    "topic": "Forms & Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of `MEDIA_URL` and `MEDIA_ROOT` settings?",
+    "options": [
+      "MEDIA_ROOT specifies the absolute file system path to user-uploaded files, while MEDIA_URL is the public URL for serving them",
+      "MEDIA_ROOT is for static CSS/JS files, MEDIA_URL is for database backups",
+      "MEDIA_ROOT is for template storage",
+      "They define CDN endpoints for static assets"
+    ],
+    "correctAnswer": "MEDIA_ROOT specifies the absolute file system path to user-uploaded files, while MEDIA_URL is the public URL for serving them",
+    "topic": "Settings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you serve user-uploaded media files during local development?",
+    "options": [
+      "By adding `static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)` to root `urls.py`",
+      "It happens automatically without configuration",
+      "By running `python manage.py servemedia`",
+      "By configuring the static files middleware"
+    ],
+    "correctAnswer": "By adding `static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)` to root `urls.py`",
+    "topic": "Development",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of the `staticfiles` app (`django.contrib.staticfiles`)?",
+    "options": [
+      "To collect static assets (CSS, JavaScript, images) from all apps into a single directory for production deployment",
+      "To compress and minify HTML templates",
+      "To optimize database queries for static data",
+      "To manage user session files"
+    ],
+    "correctAnswer": "To collect static assets (CSS, JavaScript, images) from all apps into a single directory for production deployment",
+    "topic": "Static Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which management command collects all static files into `STATIC_ROOT`?",
+    "options": [
+      "python manage.py collectstatic",
+      "python manage.py gatherstatic",
+      "python manage.py buildstatic",
+      "python manage.py updatestatic"
+    ],
+    "correctAnswer": "python manage.py collectstatic",
+    "topic": "Static Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you reference a static file inside a Django template?",
+    "options": [
+      "{% static 'css/style.css' %}",
+      "{{ STATIC_URL }}css/style.css",
+      "{% load static %}",
+      "Both A and C (with {% load static %} declared first)"
+    ],
+    "correctAnswer": "Both A and C (with {% load static %} declared first)",
+    "topic": "Templates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is caching in Django and how can backends be configured?",
+    "options": [
+      "Storing expensive calculation results in memory/cache backends configured via `CACHES` setting",
+      "Storing compiled Python bytecode",
+      "Caching database queries automatically in SQLite",
+      "Minifying HTML output"
+    ],
+    "correctAnswer": "Storing expensive calculation results in memory/cache backends configured via `CACHES` setting",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's `cache_page` decorator?",
+    "options": [
+      "To cache the entire output of a view for a specified duration",
+      "To cache individual database query results",
+      "To prevent page reloads in the browser",
+      "To cache static file assets"
+    ],
+    "correctAnswer": "To cache the entire output of a view for a specified duration",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you write custom management commands in Django?",
+    "options": [
+      "By creating a Python file inside `management/commands/` of an app, subclassing `BaseCommand`, and implementing `handle()`",
+      "By adding functions to `manage.py`",
+      "By writing scripts in a `scripts/` folder",
+      "By using `@cli_command` decorator in `views.py`"
+    ],
+    "correctAnswer": "By creating a Python file inside `management/commands/` of an app, subclassing `BaseCommand`, and implementing `handle()`",
+    "topic": "Management Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is Django's built-in unit testing framework based on?",
+    "options": [
+      "Python's standard library `unittest` module",
+      "pytest",
+      "Nose",
+      "Jasmine"
+    ],
+    "correctAnswer": "Python's standard library `unittest` module",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which test client class does Django provide to simulate HTTP requests in tests?",
+    "options": [
+      "django.test.Client",
+      "django.test.HttpClient",
+      "django.test.TestClient",
+      "django.test.RequestSimulator"
+    ],
+    "correctAnswer": "django.test.Client",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "Which command runs tests in Django?",
+    "options": [
+      "python manage.py test",
+      "pytest django",
+      "python manage.py runtests",
+      "django-admin test"
+    ],
+    "correctAnswer": "python manage.py test",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's `TestCase` class compared to standard `unittest.TestCase`?",
+    "options": [
+      "It provides test database setup/tear-down and transaction rollback for isolation",
+      "It automatically starts the development server during tests",
+      "It mocks external API requests",
+      "It generates code coverage reports"
+    ],
+    "correctAnswer": "It provides test database setup/tear-down and transaction rollback for isolation",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you define URL namespacing in Django?",
+    "options": [
+      "By specifying `app_name = 'myapp'` in `urls.py` and referencing as `{% url 'myapp:detail' obj.id %}`",
+      "By using namespaces in settings.py",
+      "By prefixing model names with app names",
+      "By using URL regex groups"
+    ],
+    "correctAnswer": "By specifying `app_name = 'myapp'` in `urls.py` and referencing as `{% url 'myapp:detail' obj.id %}`",
+    "topic": "URL dispatcher",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of the `path()` function in URLconfs introduced in Django 2.0?",
+    "options": [
+      "To provide cleaner, easier-to-read path converters instead of complex regexes",
+      "To replace URLconfs entirely with decorator-based routing",
+      "To handle asynchronous URL routing only",
+      "To serve static files automatically"
+    ],
+    "correctAnswer": "To provide cleaner, easier-to-read path converters instead of complex regexes",
+    "topic": "URL dispatcher",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you write a custom path converter in Django?",
+    "options": [
+      "By creating a class with `regex`, `to_python()`, and `to_url()` methods and registering it with `register_converter()`",
+      "By writing a regex string in `urls.py`",
+      "By subclassing `URLResolver`",
+      "Custom path converters are not supported"
+    ],
+    "correctAnswer": "By creating a class with `regex`, `to_python()`, and `to_url()` methods and registering it with `register_converter()`",
+    "topic": "URL dispatcher",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the role of the `ContentType` framework (`django.contenttypes`) in Django?",
+    "options": [
+      "To track all installed models in the project and enable generic/polymorphic relations",
+      "To validate MIME types of uploaded files",
+      "To serialize model instances to JSON or XML",
+      "To manage content security policy headers"
+    ],
+    "correctAnswer": "To track all installed models in the project and enable generic/polymorphic relations",
+    "topic": "Contenttypes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you implement generic foreign keys in Django using `ContentType`?",
+    "options": [
+      "Using `GenericForeignKey` combined with a `ForeignKey` to `ContentType` and a positive integer field for the object ID",
+      "Using `models.AnyModelField`",
+      "By subclassing `GenericModel`",
+      "By enabling polymorphic flag in model Meta"
+    ],
+    "correctAnswer": "Using `GenericForeignKey` combined with a `ForeignKey` to `ContentType` and a positive integer field for the object ID",
+    "topic": "Contenttypes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the internal mechanism of Django's database connection persistence across requests?",
+    "options": [
+      "Connections are opened per thread/request and closed or recycled via connection handlers and request signals",
+      "A single global connection is shared across all concurrent threads permanently",
+      "Connections are pooled via external connection poolers managed by WSGI",
+      "A new connection is opened and closed for every single ORM query"
+    ],
+    "correctAnswer": "Connections are opened per thread/request and closed or recycled via connection handlers and request signals",
+    "topic": "Database Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you configure database routers in Django to route queries to multiple databases?",
+    "options": [
+      "By creating a class implementing `db_for_read`, `db_for_write`, `allow_relation`, and `allow_migrate`, and listing it in `DATABASE_ROUTERS`",
+      "By setting `USING_DB` on individual QuerySets",
+      "By configuring multiple database keys in `DATABASES` and using middleware",
+      "By using database table prefixes"
+    ],
+    "correctAnswer": "By creating a class implementing `db_for_read`, `db_for_write`, `allow_relation`, and `allow_migrate`, and listing it in `DATABASE_ROUTERS`",
+    "topic": "Multiple Databases",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of database indexes and how do you add a composite/multi-column index in Django models?",
+    "options": [
+      "Using `models.Index(fields=['col1', 'col2'])` inside the model's `Meta.indexes` list",
+      "By setting `index=True` on multiple fields",
+      "By adding `db_index=True` to the `Meta` class",
+      "Composite indexes are not supported in Django"
+    ],
+    "correctAnswer": "Using `models.Index(fields=['col1', 'col2'])` inside the model's `Meta.indexes` list",
+    "topic": "Models & Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you implement optimistic locking or handle concurrent updates safely in Django ORM?",
+    "options": [
+      "By using F-expressions for atomic updates (e.g. `F('counter') + 1`) or using database row locking with `select_for_update()`",
+      "By locking the entire database table via raw SQL",
+      "Django handles optimistic locking automatically on every save",
+      "By setting `lock=True` in model fields"
+    ],
+    "correctAnswer": "By using F-expressions for atomic updates (e.g. `F('counter') + 1`) or using database row locking with `select_for_update()`",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the difference between `defer()` and `only()` in Django QuerySets?",
+    "options": [
+      "defer() excludes specified fields from retrieval (loading them on demand), while only() includes *only* the specified fields (deferring all others)",
+      "defer() is for foreign keys, only() is for primitive fields",
+      "defer() caches fields, only() fetches from database directly",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "defer() excludes specified fields from retrieval (loading them on demand), while only() includes *only* the specified fields (deferring all others)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you write custom database functions or expressions in Django ORM?",
+    "options": [
+      "By subclassing `django.db.models.expressions.Func` and defining `function`, `template`, and expressions",
+      "By writing raw SQL strings wrapped in `RawSQL` only",
+      "By overriding `get_sql()` in the model manager",
+      "Custom database functions are unsupported"
+    ],
+    "correctAnswer": "By subclassing `django.db.models.expressions.Func` and defining `function`, `template`, and expressions",
+    "topic": "ORM Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's `RawSQL` expression?",
+    "options": [
+      "To allow explicit SQL expressions in QuerySet clauses (like `filter()` or `annotate()`) where Django's built-in expressions fall short",
+      "To execute arbitrary raw SQL queries that return model instances",
+      "To bypass the Django ORM entirely for all queries",
+      "To create raw database tables during migrations"
+    ],
+    "correctAnswer": "To allow explicit SQL expressions in QuerySet clauses (like `filter()` or `annotate()`) where Django's built-in expressions fall short",
+    "topic": "ORM Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How does Django handle custom user models and why is it recommended to configure `AUTH_USER_MODEL` from the start?",
+    "options": [
+      "Subclassing `AbstractUser` or `AbstractBaseUser` and setting `AUTH_USER_MODEL` in settings.py allows altering user fields without complex migration pain later",
+      "It is required for SQLite compatibility",
+      "It disables the default admin panel for security",
+      "It enables automatic JWT token generation"
+    ],
+    "correctAnswer": "Subclassing `AbstractUser` or `AbstractBaseUser` and setting `AUTH_USER_MODEL` in settings.py allows altering user fields without complex migration pain later",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the architectural difference between `AbstractUser` and `AbstractBaseUser`?",
+    "options": [
+      "AbstractUser provides full default user implementation with existing fields; AbstractBaseUser provides core authentication features with only password and last_login, requiring a completely custom field set and manager",
+      "AbstractBaseUser is deprecated, AbstractUser is the modern standard",
+      "AbstractBaseUser is for admin users, AbstractUser is for regular users",
+      "There is no structural difference"
+    ],
+    "correctAnswer": "AbstractUser provides full default user implementation with existing fields; AbstractBaseUser provides core authentication features with only password and last_login, requiring a completely custom field set and manager",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you implement custom authentication backends in Django?",
+    "options": [
+      "By creating a class with `authenticate(request, username, password, **kwargs)` and `get_user(user_id)` methods and adding it to `AUTHENTICATION_BACKENDS`",
+      "By overriding the login view entirely",
+      "By writing custom middleware that intercepts requests",
+      "By subclassing `ModelBackend` and overriding `save()`"
+    ],
+    "correctAnswer": "By creating a class with `authenticate(request, username, password, **kwargs)` and `get_user(user_id)` methods and adding it to `AUTHENTICATION_BACKENDS`",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's permission system and object-level permissions?",
+    "options": [
+      "Django built-in permissions are model-level (add, change, delete, view); object-level permissions require third-party packages like django-guardian because built-in ORM doesn't scope per instance",
+      "Django natively supports instance-level permissions out of the box via model Meta",
+      "Permissions are handled strictly at the middleware level",
+      "Object-level permissions are deprecated"
+    ],
+    "correctAnswer": "Django built-in permissions are model-level (add, change, delete, view); object-level permissions require third-party packages like django-guardian because built-in ORM doesn't scope per instance",
+    "topic": "Permissions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you write asynchronous views in Django (introduced in Django 3.1+)?",
+    "options": [
+      "By defining the view function with `async def` and using async-compatible ORM methods or `sync_to_async` / `async_to_sync` wrappers",
+      "By running views inside Celery workers automatically",
+      "By setting `ASYNC = True` in settings.py",
+      "Asynchronous views are only supported in Django REST Framework"
+    ],
+    "correctAnswer": "By defining the view function with `async def` and using async-compatible ORM methods or `sync_to_async` / `async_to_sync` wrappers",
+    "topic": "Async",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of `asgiref.sync.sync_to_async` and `async_to_sync`?",
+    "options": [
+      "To bridge synchronous and asynchronous code blocks, allowing synchronous code (like ORM calls) to run in async views and vice versa",
+      "To convert WSGI middleware into ASGI middleware",
+      "To serialize database models to JSON asynchronously",
+      "To manage background Celery task queues"
+    ],
+    "correctAnswer": "To bridge synchronous and asynchronous code blocks, allowing synchronous code (like ORM calls) to run in async views and vice versa",
+    "topic": "Async",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is WSGI vs. ASGI in the context of Django deployment?",
+    "options": [
+      "WSGI is the synchronous standard interface for Python web apps; ASGI is the asynchronous successor supporting WebSockets, HTTP/2, and long-polling",
+      "ASGI is obsolete, WSGI supports async natively",
+      "WSGI is for development, ASGI is for production only",
+      "There is no difference in capability"
+    ],
+    "correctAnswer": "WSGI is the synchronous standard interface for Python web apps; ASGI is the asynchronous successor supporting WebSockets, HTTP/2, and long-polling",
+    "topic": "Deployment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you write custom migration operations in Django?",
+    "options": [
+      "By using `migrations.RunPython` or `migrations.RunSQL` inside a migration file's `operations` list",
+      "By modifying the database schema directly with raw SQL in models.py",
+      "By overriding the `migrate` management command",
+      "Custom migration operations are not allowed"
+    ],
+    "correctAnswer": "By using `migrations.RunPython` or `migrations.RunSQL` inside a migration file's `operations` list",
+    "topic": "Migrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is a data migration in Django and when should it be used?",
+    "options": [
+      "A migration that modifies database data (e.g. populating new fields or data transformation) rather than schema structure, created via `python manage.py makemigrations --empty`",
+      "A migration that exports database contents to CSV",
+      "A migration that changes column data types",
+      "A migration for backing up SQLite databases"
+    ],
+    "correctAnswer": "A migration that modifies database data (e.g. populating new fields or data transformation) rather than schema structure, created via `python manage.py makemigrations --empty`",
+    "topic": "Migrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you handle zero-downtime deployments with schema migrations in Django?",
+    "options": [
+      "By breaking breaking-changes into multiple deployment steps (e.g., add nullable field -> deploy code writing to both -> backfill data -> make non-nullable)",
+      "By running `migrate` with the `--force` flag",
+      "By locking database tables during migration execution",
+      "Zero-downtime migrations are impossible in Django"
+    ],
+    "correctAnswer": "By breaking breaking-changes into multiple deployment steps (e.g., add nullable field -> deploy code writing to both -> backfill data -> make non-nullable)",
+    "topic": "Migrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's system check framework (`django.core.checks`)?",
+    "options": [
+      "To run validation checks on project configuration and models at startup to detect common problems or security misconfigurations",
+      "To check Python package version compatibility",
+      "To run unit tests automatically before server start",
+      "To monitor server CPU and memory usage"
+    ],
+    "correctAnswer": "To run validation checks on project configuration and models at startup to detect common problems or security misconfigurations",
+    "topic": "System Checks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you write a custom system check in Django?",
+    "options": [
+      "By registering a function with the `@register` decorator from `django.core.checks` that returns a list of `Error`, `Warning`, or `Info` objects",
+      "By subclassing `BaseSystemCheck` in `settings.py`",
+      "By adding check methods to model Meta",
+      "Custom system checks are not supported"
+    ],
+    "correctAnswer": "By registering a function with the `@register` decorator from `django.core.checks` that returns a list of `Error`, `Warning`, or `Info` objects",
+    "topic": "System Checks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you implement model inheritance where each concrete model has its own independent database table with a pointer to a parent model?",
+    "options": [
+      "Multi-table inheritance (default when inheriting from a non-abstract model)",
+      "Abstract base classes (`abstract = True` in Meta)",
+      "Proxy models",
+      "Generic relation inheritance"
+    ],
+    "correctAnswer": "Multi-table inheritance (default when inheriting from a non-abstract model)",
+    "topic": "Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is a Proxy Model in Django and what is its primary use case?",
+    "options": [
+      "A model that changes Python-level behavior (like default ordering or custom manager methods) for an existing model without creating a new database table",
+      "A model that proxies requests to an external database",
+      "A model used exclusively for caching database queries",
+      "An interface for database views"
+    ],
+    "correctAnswer": "A model that changes Python-level behavior (like default ordering or custom manager methods) for an existing model without creating a new database table",
+    "topic": "Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What are Abstract Base Classes in Django model inheritance?",
+    "options": [
+      "Models with `abstract = True` in their `Meta` class used to put common fields into child models without creating a database table for the base class itself",
+      "Models that cannot be instantiated or queried",
+      "Interface definitions for Python type hinting",
+      "Models mapped to database views"
+    ],
+    "correctAnswer": "Models with `abstract = True` in their `Meta` class used to put common fields into child models without creating a database table for the base class itself",
+    "topic": "Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How does Django's signing framework (`django.core.signing`) work for secure data serialization?",
+    "options": [
+      "It uses cryptographic signing (HMAC with SECRET_KEY) to safely sign and verify data passed through untrusted channels like cookies or query parameters",
+      "It encrypts data using AES-256 and stores it in the database",
+      "It generates JSON Web Tokens (JWT) for API authentication",
+      "It hashes passwords using PBKDF2"
+    ],
+    "correctAnswer": "It uses cryptographic signing (HMAC with SECRET_KEY) to safely sign and verify data passed through untrusted channels like cookies or query parameters",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of Django's `sensitive_variables` and `sensitive_post_parameters` decorators?",
+    "options": [
+      "To hide sensitive data (like passwords or tokens) from traceback debug pages if an exception occurs",
+      "To prevent browsers from caching form submissions",
+      "To encrypt request payload data in transit",
+      "To restrict access to specific view parameters based on user roles"
+    ],
+    "correctAnswer": "To hide sensitive data (like passwords or tokens) from traceback debug pages if an exception occurs",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you customize the Django admin site header, title, and index title?",
+    "options": [
+      "By overriding attributes on `admin.site` (e.g., `admin.site.site_header = 'My Admin'`) in `admin.py` or `apps.py`",
+      "By modifying Django's source code templates",
+      "By setting `ADMIN_TITLE` in settings.py",
+      "By using custom admin middleware"
+    ],
+    "correctAnswer": "By overriding attributes on `admin.site` (e.g., `admin.site.site_header = 'My Admin'`) in `admin.py` or `apps.py`",
+    "topic": "Admin",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you add custom inline models in the Django admin interface?",
+    "options": [
+      "By subclassing `admin.TabularInline` or `admin.StackedInline` and adding them to the parent model admin's `inlines` list",
+      "By registering both models separately and using foreign key widgets",
+      "By overriding `get_formsets()` in ModelAdmin",
+      "By using inline template tags"
+    ],
+    "correctAnswer": "By subclassing `admin.TabularInline` or `admin.StackedInline` and adding them to the parent model admin's `inlines` list",
+    "topic": "General",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of `ModelAdmin.get_queryset(request)` override?",
+    "options": [
+      "To filter the objects displayed in the admin changelist based on the current request or user permissions",
+      "To optimize database queries using select_related",
+      "To add custom aggregated annotations to admin lists",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Admin",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you implement custom action methods in Django admin changelist?",
+    "options": [
+      "By defining a method on `ModelAdmin` taking `(self, request, queryset)`, decorating or listing it in `actions`, and performing bulk operations",
+      "By writing custom JavaScript in the admin template",
+      "By adding custom buttons in the model's `Meta` class",
+      "By overriding `changelist_view` completely"
+    ],
+    "correctAnswer": "By defining a method on `ModelAdmin` taking `(self, request, queryset)`, decorating or listing it in `actions`, and performing bulk operations",
+    "topic": "Admin",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the purpose of `prefetch_related_objects()` function in Django?",
+    "options": [
+      "To prefetch relations on model instances that have already been fetched or evaluated outside of a standard QuerySet chain",
+      "To force immediate evaluation of a QuerySet",
+      "To execute recursive prefetching on deeply nested foreign keys",
+      "To clear the prefetch cache of an instance"
+    ],
+    "correctAnswer": "To prefetch relations on model instances that have already been fetched or evaluated outside of a standard QuerySet chain",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "How do you use `Prefetch` objects with `prefetch_related()` for advanced filtering on related querysets?",
+    "options": [
+      "By passing `Prefetch('related_name', queryset=Model.objects.filter(...), to_attr='custom_name')` to `prefetch_related()`",
+      "By chaining `.filter()` directly after `prefetch_related()`",
+      "By defining custom managers on the target model",
+      "Advanced filtering on prefetches is not supported"
+    ],
+    "correctAnswer": "By passing `Prefetch('related_name', queryset=Model.objects.filter(...), to_attr='custom_name')` to `prefetch_related()`",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django",
+    "question": "What is the internal execution flow of a Django request/response lifecycle from WSGI/ASGI server to view return?",
+    "options": [
+      "Server -> WSGI/ASGI handler -> Middleware stack (request phase) -> URL resolver -> View -> Middleware stack (response phase) -> Server",
+      "Server -> View -> Middleware -> URL resolver -> Response",
+      "Server -> Template engine -> Database -> View -> Response",
+      "Server -> Database router -> Middleware -> View"
+    ],
+    "correctAnswer": "Server -> WSGI/ASGI handler -> Middleware stack (request phase) -> URL resolver -> View -> Middleware stack (response phase) -> Server",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

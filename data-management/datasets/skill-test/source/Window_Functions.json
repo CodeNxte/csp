@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Window Functions",
+    "question": "Which clause is specifically used with window functions to define the set of rows on which the window function operates?",
+    "options": [
+      "GROUP BY",
+      "PARTITION BY",
+      "HAVING",
+      "ORDER BY"
+    ],
+    "correctAnswer": "PARTITION BY",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the primary difference between a window function and an aggregate function used with GROUP BY?",
+    "options": [
+      "Window functions retain individual row identities in the output",
+      "Aggregate functions are faster",
+      "Window functions cannot use partitions",
+      "GROUP BY cannot use aggregate functions"
+    ],
+    "correctAnswer": "Window functions retain individual row identities in the output",
+    "topic": "Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which keyword introduces a window function in a SELECT query?",
+    "options": [
+      "WINDOW",
+      "OVER",
+      "PARTITION",
+      "ANALYTIC"
+    ],
+    "correctAnswer": "OVER",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which ranking function assigns the same rank to identical values with no gaps in the ranking sequence?",
+    "options": [
+      "ROW_NUMBER()",
+      "RANK()",
+      "DENSE_RANK()",
+      "NTILE()"
+    ],
+    "correctAnswer": "DENSE_RANK()",
+    "topic": "Ranking Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which window function assigns a unique sequential integer to each row within its partition starting from 1?",
+    "options": [
+      "ROW_NUMBER()",
+      "RANK()",
+      "DENSE_RANK()",
+      "SUM()"
+    ],
+    "correctAnswer": "ROW_NUMBER()",
+    "topic": "Ranking Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What does the RANK() function do when there is a tie in the ordering values?",
+    "options": [
+      "Skips rank numbers after the tie",
+      "Assigns sequential unique numbers",
+      "Assigns a decimal rank",
+      "Errors out"
+    ],
+    "correctAnswer": "Skips rank numbers after the tie",
+    "topic": "Ranking Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Can standard aggregate functions like SUM() and AVG() be used as window functions?",
+    "options": [
+      "Yes, by adding the OVER clause",
+      "No, never",
+      "Only in the WHERE clause",
+      "Only without partitions"
+    ],
+    "correctAnswer": "Yes, by adding the OVER clause",
+    "topic": "Aggregate Window Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "In the execution order of a SQL query, when are window functions evaluated?",
+    "options": [
+      "Before WHERE",
+      "After GROUP BY and HAVING, but before SELECT/ORDER BY",
+      "After the final ORDER BY",
+      "Before FROM"
+    ],
+    "correctAnswer": "After GROUP BY and HAVING, but before SELECT/ORDER BY",
+    "topic": "Execution Order",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which function allows you to distribute rows of a partition into a specified number of roughly equal groups?",
+    "options": [
+      "NTILE()",
+      "ROW_NUMBER()",
+      "GROUPING()",
+      "SPLIT()"
+    ],
+    "correctAnswer": "NTILE()",
+    "topic": "Distribution Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which value function returns the value from a physical preceding row within the partition?",
+    "options": [
+      "LEAD()",
+      "LAG()",
+      "FIRST_VALUE()",
+      "PREVIOUS()"
+    ],
+    "correctAnswer": "LAG()",
+    "topic": "Value Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which value function returns the value from a physical following row within the partition?",
+    "options": [
+      "LEAD()",
+      "LAG()",
+      "NEXT_VALUE()",
+      "LAST_VALUE()"
+    ],
+    "correctAnswer": "LEAD()",
+    "topic": "Value Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Where can window functions legally appear in a standard SQL SELECT statement?",
+    "options": [
+      "In the SELECT list and ORDER BY clause",
+      "In the WHERE clause",
+      "In the GROUP BY clause",
+      "In the HAVING clause"
+    ],
+    "correctAnswer": "In the SELECT list and ORDER BY clause",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the default window frame if ORDER BY is specified in the OVER clause for an aggregate window function in standard SQL?",
+    "options": [
+      "RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW",
+      "ROWS BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING",
+      "ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING",
+      "RANGE BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING"
+    ],
+    "correctAnswer": "RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW",
+    "topic": "Frames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the default window frame if ORDER BY is NOT specified in the OVER clause?",
+    "options": [
+      "RANGE BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING",
+      "ROWS BETWEEN CURRENT ROW AND CURRENT ROW",
+      "RANGE BETWEEN 1 PRECEDING AND CURRENT ROW",
+      "ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW"
+    ],
+    "correctAnswer": "RANGE BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING",
+    "topic": "Frames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which function returns the value of the first row in the window frame?",
+    "options": [
+      "FIRST_VALUE()",
+      "START_VALUE()",
+      "BEGIN_VALUE()",
+      "HEAD()"
+    ],
+    "correctAnswer": "FIRST_VALUE()",
+    "topic": "Value Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Why might a query with a window function throw an error if placed inside a WHERE clause?",
+    "options": [
+      "Window functions are evaluated after the WHERE clause during query execution",
+      "WHERE clauses cannot contain any functions",
+      "Window functions require a GROUP BY clause",
+      "WHERE clauses only accept boolean literals"
+    ],
+    "correctAnswer": "Window functions are evaluated after the WHERE clause during query execution",
+    "topic": "Execution Order",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the output of `CUME_DIST()`?",
+    "options": [
+      "A relative position value between 0 and 1",
+      "An integer representing row rank",
+      "A bucket number from 1 to N",
+      "A boolean flag indicating ties"
+    ],
+    "correctAnswer": "A relative position value between 0 and 1",
+    "topic": "Distribution Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "How does `PERCENT_RANK()` calculate its result?",
+    "options": [
+      "(rank - 1) / (total_rows - 1)",
+      "rank / total_rows",
+      "total_rows / rank",
+      "(rank + 1) / total_rows"
+    ],
+    "correctAnswer": "(rank - 1) / (total_rows - 1)",
+    "topic": "Distribution Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "When using `LAST_VALUE()`, what unexpected result often occurs if the default window frame is used with an ORDER BY clause?",
+    "options": [
+      "It evaluates only relative to the current row, returning the current row's value rather than the true partition end",
+      "It throws a syntax error",
+      "It always returns NULL",
+      "It returns the first value instead"
+    ],
+    "correctAnswer": "It evaluates only relative to the current row, returning the current row's value rather than the true partition end",
+    "topic": "Frames",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "To fix `LAST_VALUE()` to look at the end of the entire partition when ORDER BY is specified, what frame clause must be added?",
+    "options": [
+      "ROWS BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING",
+      "ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW",
+      "RANGE BETWEEN CURRENT ROW AND CURRENT ROW",
+      "ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING"
+    ],
+    "correctAnswer": "ROWS BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING",
+    "topic": "Frames",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What does the second argument in `LAG(column_name, 2)` specify?",
+    "options": [
+      "The offset of rows to look backward",
+      "The default value if out of bounds",
+      "The partition size",
+      "The sort direction"
+    ],
+    "correctAnswer": "The offset of rows to look backward",
+    "topic": "Value Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the purpose of the third argument in functions like `LAG(col, 1, 0)`?",
+    "options": [
+      "Provides a default value when the offset goes beyond the partition boundary",
+      "Specifies the sort order",
+      "Defines the number of partitions",
+      "Sets the frame exclusion mode"
+    ],
+    "correctAnswer": "Provides a default value when the offset goes beyond the partition boundary",
+    "topic": "Value Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "How can you filter the results of a window function without using a subtable or Common Table Expression (CTE)?",
+    "options": [
+      "You cannot; window functions cannot be filtered directly in WHERE or HAVING clauses",
+      "Using the FILTER keyword in the HAVING clause",
+      "Using a QUALIFY clause (supported in some dialects like Snowflake/BigQuery)",
+      "Using a WINDOW filter clause"
+    ],
+    "correctAnswer": "You cannot; window functions cannot be filtered directly in WHERE or HAVING clauses",
+    "topic": "Execution Order",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What does the `EXCLUDE CURRENT ROW` clause do within a window frame definition?",
+    "options": [
+      "Excludes the current row from the window frame calculation",
+      "Deletes the current row from the table",
+      "Skips the current row in the ORDER BY sequence",
+      "Excludes NULL values"
+    ],
+    "correctAnswer": "Excludes the current row from the window frame calculation",
+    "topic": "Frames",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which of the following describes the difference between `ROWS` and `RANGE` frame types?",
+    "options": [
+      "ROWS specifies physical row offsets, while RANGE specifies logical value offsets based on the ORDER BY expression",
+      "ROWS is for numbers, RANGE is for dates",
+      "RANGE is faster than ROWS",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "ROWS specifies physical row offsets, while RANGE specifies logical value offsets based on the ORDER BY expression",
+    "topic": "Frames",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "If you define a named window using a `WINDOW` clause, where must the `WINDOW` clause appear in the query?",
+    "options": [
+      "After the WHERE and GROUP BY clauses, typically before ORDER BY",
+      "Before the FROM clause",
+      "Inside the SELECT list",
+      "At the very end of the statement after LIMIT"
+    ],
+    "correctAnswer": "After the WHERE and GROUP BY clauses, typically before ORDER BY",
+    "topic": "Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What will `NTILE(4)` produce if a partition contains 10 rows?",
+    "options": [
+      "Two groups of 3 rows and two groups of 2 rows",
+      "Four equal groups of 2.5 rows",
+      "Four groups of 2 rows and two leftover rows dropped",
+      "An error because 10 is not divisible by 4"
+    ],
+    "correctAnswer": "Two groups of 3 rows and two groups of 2 rows",
+    "topic": "Distribution Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Can window functions be nested inside one another directly (e.g., `SUM(ROW_NUMBER() OVER (...)) OVER (...)`) in standard SQL?",
+    "options": [
+      "No, nesting window functions directly is prohibited",
+      "Yes, infinitely",
+      "Only if both use the same partition",
+      "Yes, but only with aggregate functions"
+    ],
+    "correctAnswer": "No, nesting window functions directly is prohibited",
+    "topic": "Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "How do window functions handle NULL values in the `ORDER BY` clause by default in most SQL databases?",
+    "options": [
+      "NULLs are treated as the lowest possible values (appearing first in ASC)",
+      "NULLs are ignored entirely",
+      "NULLs throw a runtime error",
+      "NULLs are treated as the highest possible values"
+    ],
+    "correctAnswer": "NULLs are treated as the lowest possible values (appearing first in ASC)",
+    "topic": "Ranking Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the primary benefit of using a named window clause (`WINDOW w AS (...)`)?",
+    "options": [
+      "To avoid repeating the same OVER definition across multiple window functions",
+      "To improve query execution speed automatically",
+      "To allow window functions in the WHERE clause",
+      "To bypass partition limits"
+    ],
+    "correctAnswer": "To avoid repeating the same OVER definition across multiple window functions",
+    "topic": "Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Consider a running total query: `SUM(val) OVER (ORDER BY dt ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW)`. What happens if there are duplicate values in `dt`?",
+    "options": [
+      "Each row is evaluated independently based on its physical row position, resulting in a step-wise running total for ties",
+      "Rows with duplicate `dt` values are grouped together into a single frame evaluation",
+      "It throws a duplicate key error",
+      "The sum skips duplicate rows"
+    ],
+    "correctAnswer": "Each row is evaluated independently based on its physical row position, resulting in a step-wise running total for ties",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "How does switching from `ROWS` to `RANGE` affect the frame `RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW` when there are duplicate values in the `ORDER BY` column?",
+    "options": [
+      "All peer rows with the same ORDER BY value are included in the frame together up to the current peer group",
+      "It causes a syntax error because RANGE cannot use UNBOUNDED",
+      "It processes rows strictly one by one ignoring peers",
+      "It reverses the sort order for ties"
+    ],
+    "correctAnswer": "All peer rows with the same ORDER BY value are included in the frame together up to the current peer group",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Which frame exclusion clause excludes the current row and all its peers from the frame?",
+    "options": [
+      "EXCLUDE GROUP",
+      "EXCLUDE TIES",
+      "EXCLUDE CURRENT ROW",
+      "EXCLUDE NO OTHERS"
+    ],
+    "correctAnswer": "EXCLUDE GROUP",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "In a database supporting the `QUALIFY` clause (like Snowflake), what is its primary use case?",
+    "options": [
+      "Filtering the result set based on window function output without needing a subquery or CTE",
+      "Defining custom window frames inline",
+      "Replacing the PARTITION BY clause",
+      "Optimizing join performance"
+    ],
+    "correctAnswer": "Filtering the result set based on window function output without needing a subquery or CTE",
+    "topic": "Execution Order",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the output behavior of `NTH_VALUE(col, 2)` when the window frame contains only 1 row?",
+    "options": [
+      "Returns NULL",
+      "Returns the value of the 1st row",
+      "Throws an out-of-bounds error",
+      "Returns 0"
+    ],
+    "correctAnswer": "Returns NULL",
+    "topic": "Value Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "By default, what is the frame restriction for `RANGE` mode in SQL window functions when `ORDER BY` is specified?",
+    "options": [
+      "RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW",
+      "RANGE BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING",
+      "RANGE BETWEEN 1 PRECEDING AND 1 FOLLOWING",
+      "RANGE BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING"
+    ],
+    "correctAnswer": "RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Why are `RANGE` frames restricted to numeric or datetime ORDER BY expressions in many database implementations?",
+    "options": [
+      "Because RANGE requires performing arithmetic offset calculations (like current_value - interval/number)",
+      "Because text values cannot be ordered",
+      "To prevent memory overflow",
+      "It is a legacy restriction with no technical reason"
+    ],
+    "correctAnswer": "Because RANGE requires performing arithmetic offset calculations (like current_value - interval/number)",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "If you need to calculate a centered moving average of 3 rows (1 preceding, current row, 1 following), which frame specification should you use?",
+    "options": [
+      "ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING",
+      "ROWS BETWEEN UNBOUNDED PRECEDING AND 1 FOLLOWING",
+      "RANGE BETWEEN 1 PRECEDING AND CURRENT ROW",
+      "ROWS BETWEEN CURRENT ROW AND 2 FOLLOWING"
+    ],
+    "correctAnswer": "ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What does the `EXCLUDE TIES` window frame clause accomplish?",
+    "options": [
+      "Excludes peer rows of the current row from the frame while keeping the current row",
+      "Excludes the current row but keeps its peers",
+      "Excludes all duplicate rows from the partition entirely",
+      "Removes rows with tied ranks from the SELECT output"
+    ],
+    "correctAnswer": "Excludes peer rows of the current row from the frame while keeping the current row",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "Can an aggregate window function with an explicit frame clause contain DISTINCT inside the aggregate function (e.g., `SUM(DISTINCT val) OVER (...)`) in standard SQL?",
+    "options": [
+      "No, standard SQL does not allow DISTINCT inside windowed aggregate functions with explicit frames",
+      "Yes, it removes duplicate values within the frame",
+      "Yes, but only with RANGE frames",
+      "Only if PARTITION BY is omitted"
+    ],
+    "correctAnswer": "No, standard SQL does not allow DISTINCT inside windowed aggregate functions with explicit frames",
+    "topic": "Aggregate Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "How can you achieve the effect of an expanding window frame starting from 5 rows prior up to the current row?",
+    "options": [
+      "ROWS BETWEEN 5 PRECEDING AND CURRENT ROW",
+      "ROWS BETWEEN UNBOUNDED PRECEDING AND 5 PRECEDING",
+      "RANGE BETWEEN 5 FOLLOWING AND CURRENT ROW",
+      "ROWS BETWEEN CURRENT ROW AND 5 FOLLOWING"
+    ],
+    "correctAnswer": "ROWS BETWEEN 5 PRECEDING AND CURRENT ROW",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What is the behavior of `NTH_VALUE(col, 2) FROM LAST` if supported by the SQL dialect?",
+    "options": [
+      "It evaluates the Nth value counting backward from the end of the window frame",
+      "It returns the second to last row of the entire table regardless of partitions",
+      "It throws a syntax error",
+      "It reverses the partition order before calculation"
+    ],
+    "correctAnswer": "It evaluates the Nth value counting backward from the end of the window frame",
+    "topic": "Value Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "In a complex query involving GROUP BY, JOINs, WHERE, and window functions, why might an optimizer evaluate window functions after the FROM/WHERE/GROUP BY/HAVING phases?",
+    "options": [
+      "Because window functions operate over the aggregated or filtered result set representing the virtual table produced prior to the SELECT phase",
+      "To ensure indexes are never used",
+      "Because window functions must execute on raw disk blocks",
+      "To allow window functions to modify the underlying base tables"
+    ],
+    "correctAnswer": "Because window functions operate over the aggregated or filtered result set representing the virtual table produced prior to the SELECT phase",
+    "topic": "Execution Order",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "What does the `EXCLUDE NO OTHERS` frame exclusion clause do?",
+    "options": [
+      "It is the default behavior, meaning no rows or peers are excluded from the frame",
+      "It excludes all rows from the frame",
+      "It excludes only NULL values",
+      "It throws an error as it is deprecated"
+    ],
+    "correctAnswer": "It is the default behavior, meaning no rows or peers are excluded from the frame",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Window Functions",
+    "question": "When computing moving calculations on date ranges using `RANGE BETWEEN INTERVAL '7' DAY PRECEDING AND CURRENT ROW`, what constraint must be met by the ORDER BY expression?",
+    "options": [
+      "The ORDER BY expression must be of a datetime or interval compatible data type",
+      "The table must be clustered by date",
+      "There can be no duplicate dates",
+      "The partition must be sorted in descending order"
+    ],
+    "correctAnswer": "The ORDER BY expression must be of a datetime or interval compatible data type",
+    "topic": "Frames",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

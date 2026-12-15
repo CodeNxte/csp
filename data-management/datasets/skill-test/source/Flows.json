@@ -1,0 +1,590 @@
+[
+  {
+    "skillName": "Flows",
+    "question": "What is the primary purpose of a Salesforce Flow?",
+    "options": [
+      "To write custom Apex code",
+      "To automate business processes",
+      "To design user interfaces",
+      "To generate PDF invoices"
+    ],
+    "correctAnswer": "To automate business processes",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which tool replaced Workflow Rules and Process Builder?",
+    "options": [
+      "Approval Processes",
+      "Apex Triggers",
+      "Salesforce Flow",
+      "Visualforce"
+    ],
+    "correctAnswer": "Salesforce Flow",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which type of flow is triggered when a record is created or updated?",
+    "options": [
+      "Screen Flow",
+      "Schedule-Triggered Flow",
+      "Record-Triggered Flow",
+      "Auto-Launched Flow"
+    ],
+    "correctAnswer": "Record-Triggered Flow",
+    "topic": "Flow Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which flow type requires user interaction through a UI form?",
+    "options": [
+      "Record-Triggered Flow",
+      "Screen Flow",
+      "Auto-Launched Flow",
+      "Platform Event-Triggered Flow"
+    ],
+    "correctAnswer": "Screen Flow",
+    "topic": "Flow Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the name of the canvas element used to collect data from users?",
+    "options": [
+      "Assignment",
+      "Action",
+      "Screen",
+      "Get Records"
+    ],
+    "correctAnswer": "Screen",
+    "topic": "Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which element is used to query Salesforce records?",
+    "options": [
+      "Create Records",
+      "Update Records",
+      "Get Records",
+      "Delete Records"
+    ],
+    "correctAnswer": "Get Records",
+    "topic": "Data Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What element would you use to set variable values in a flow?",
+    "options": [
+      "Assignment",
+      "Decision",
+      "Loop",
+      "Get Records"
+    ],
+    "correctAnswer": "Assignment",
+    "topic": "Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which element allows a flow to branch into multiple paths based on conditions?",
+    "options": [
+      "Loop",
+      "Decision",
+      "Assignment",
+      "Screen"
+    ],
+    "correctAnswer": "Decision",
+    "topic": "Logic Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the maximum number of iterations allowed in a single flow loop?",
+    "options": [
+      "100",
+      "500",
+      "1000",
+      "2000"
+    ],
+    "correctAnswer": "2000",
+    "topic": "Limits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which feature allows you to debug a flow and view the execution path?",
+    "options": [
+      "Developer Console",
+      "Flow Debugger",
+      "Apex Debug Logs",
+      "System Overview"
+    ],
+    "correctAnswer": "Flow Debugger",
+    "topic": "Debugging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What type of variable can hold multiple values of the same data type?",
+    "options": [
+      "Text Variable",
+      "Record Variable",
+      "Collection Variable",
+      "Boolean Variable"
+    ],
+    "correctAnswer": "Collection Variable",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which element is used to insert a new record into Salesforce?",
+    "options": [
+      "Get Records",
+      "Create Records",
+      "Update Records",
+      "Save Records"
+    ],
+    "correctAnswer": "Create Records",
+    "topic": "Data Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which flow type runs in the background on a recurring schedule?",
+    "options": [
+      "Screen Flow",
+      "Schedule-Triggered Flow",
+      "Record-Triggered Flow",
+      "Platform Event Flow"
+    ],
+    "correctAnswer": "Schedule-Triggered Flow",
+    "topic": "Flow Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which button saves a new version of an existing flow without activating it immediately?",
+    "options": [
+      "Save",
+      "Save As",
+      "Activate",
+      "Run"
+    ],
+    "correctAnswer": "Save As",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "When configuring a Record-Triggered flow, which trigger option runs AFTER the record is saved to the database?",
+    "options": [
+      "Fast Field Updates",
+      "Actions and Related Records",
+      "Before Save",
+      "Validation Flow"
+    ],
+    "correctAnswer": "Actions and Related Records",
+    "topic": "Record-Triggered Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the primary benefit of choosing 'Fast Field Updates' on a Record-Triggered flow?",
+    "options": [
+      "It allows sending emails",
+      "It executes faster without triggering another save",
+      "It allows calling external APIs",
+      "It supports screen components"
+    ],
+    "correctAnswer": "It executes faster without triggering another save",
+    "topic": "Record-Triggered Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which component allows you to iterate over a collection of records one by one?",
+    "options": [
+      "Decision",
+      "Assignment",
+      "Loop",
+      "Collection Sort"
+    ],
+    "correctAnswer": "Loop",
+    "topic": "Logic Elements",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "How should you handle DML operations (Create, Update, Delete) inside a loop to avoid governor limits?",
+    "options": [
+      "Place DML inside the loop",
+      "Store records in a collection and perform DML outside the loop",
+      "Use an Apex action for every iteration",
+      "Delete records one by one"
+    ],
+    "correctAnswer": "Store records in a collection and perform DML outside the loop",
+    "topic": "Best Practices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the function of the 'Collection Sort' element?",
+    "options": [
+      "To filter records by criteria",
+      "To order items in a collection variable",
+      "To remove duplicate records",
+      "To count the number of items"
+    ],
+    "correctAnswer": "To order items in a collection variable",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which tool can be used to invoke a flow asynchronously?",
+    "options": [
+      "Invocable Apex",
+      "Platform Event-Triggered Flow",
+      "Custom Button",
+      "List View Action"
+    ],
+    "correctAnswer": "Platform Event-Triggered Flow",
+    "topic": "Advanced Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "How do you pass record IDs from a Lightning Record Page into a Screen Flow?",
+    "options": [
+      "Using a global constant",
+      "Using a text variable named 'recordId'",
+      "Using an Apex controller",
+      "Using a formula field"
+    ],
+    "correctAnswer": "Using a text variable named 'recordId'",
+    "topic": "Screen Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What happens if a 'Get Records' element finds no matching records and the store option is set to 'Automatically store all fields'?",
+    "options": [
+      "The flow throws an unhandled exception",
+      "The record variable is null and fields are empty",
+      "The flow automatically creates a new record",
+      "The flow terminates immediately"
+    ],
+    "correctAnswer": "The record variable is null and fields are empty",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which fault path connection allows a flow to handle runtime errors gracefully?",
+    "options": [
+      "Connecting any element to an error email alert",
+      "Connecting a fault connector from a data element to a screen or notification",
+      "Writing an Apex trigger for rollback",
+      "Configuring custom profiles"
+    ],
+    "correctAnswer": "Connecting a fault connector from a data element to a screen or notification",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the purpose of subflows in Salesforce Flow?",
+    "options": [
+      "To run flows in parallel",
+      "To reuse standard flow logic across multiple flows",
+      "To bypass governor limits",
+      "To replace Apex triggers"
+    ],
+    "correctAnswer": "To reuse standard flow logic across multiple flows",
+    "topic": "Advanced Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "When using a Scheduled Path in a Record-Triggered Flow, what is required on the object?",
+    "options": [
+      "Custom Tab",
+      "Tracking via History",
+      "Set up of Time-Based Workflow queue equivalents",
+      "Nothing, it works natively"
+    ],
+    "correctAnswer": "Set up of Time-Based Workflow queue equivalents",
+    "topic": "Schedule-Triggered Paths",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "How can you pass multiple records from a Screen Flow to an Invocable Apex method?",
+    "options": [
+      "Using a single text variable",
+      "Using a collection variable as an input parameter",
+      "Using global variables",
+      "Using URL parameters"
+    ],
+    "correctAnswer": "Using a collection variable as an input parameter",
+    "topic": "Apex Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which visibility setting allows a component on a Screen Flow to appear only when a specific checkbox is true?",
+    "options": [
+      "Field Validation",
+      "Component Visibility Filter",
+      "Conditional Routing",
+      "Dynamic Forms"
+    ],
+    "correctAnswer": "Component Visibility Filter",
+    "topic": "Screen Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is a major limitation of using Roll-Up Summary fields that can be solved using Record-Triggered Flows?",
+    "options": [
+      "They only work on Master-Detail relationships",
+      "They require custom code",
+      "They cannot count tasks",
+      "They are asynchronous only"
+    ],
+    "correctAnswer": "They only work on Master-Detail relationships",
+    "topic": "Record-Triggered Flows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "In a Record-Triggered Flow with asynchronous paths, how are transactions executed relative to the primary transaction?",
+    "options": [
+      "Synchronously in the same transaction",
+      "Asynchronously in a separate transaction after the original transaction commits",
+      "In a continuous loop until completion",
+      "In a rollback state"
+    ],
+    "correctAnswer": "Asynchronously in a separate transaction after the original transaction commits",
+    "topic": "Advanced Flows",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "How does the 'ISCHANGED' function behave inside a Before-Save Record-Triggered Flow compared to After-Save?",
+    "options": [
+      "It is not supported in Before-Save flows",
+      "It compares the current record field value against $Record__Prior",
+      "It requires Apex to evaluate",
+      "It only works on formula fields"
+    ],
+    "correctAnswer": "It compares the current record field value against $Record__Prior",
+    "topic": "Record-Triggered Flows",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What happens to uncommitted local transactions when a fault path is triggered and successfully executed without a Rollback Records element?",
+    "options": [
+      "All previous database changes in the transaction are automatically rolled back",
+      "Prior changes in the transaction persist unless explicitly rolled back via 'Rollback Records'",
+      "The transaction is paused",
+      "An exception is thrown to the user interface"
+    ],
+    "correctAnswer": "Prior changes in the transaction persist unless explicitly rolled back via 'Rollback Records'",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "How can you optimize a flow that needs to process thousands of records without hitting CPU or Heap size limits?",
+    "options": [
+      "Use a Screen Flow with pagination",
+      "Use an Auto-launched Flow invoked by Batch Apex or Platform Events",
+      "Increase the loop limit property",
+      "Use nested loops"
+    ],
+    "correctAnswer": "Use an Auto-launched Flow invoked by Batch Apex or Platform Events",
+    "topic": "Performance Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the behavior of recursive record-triggered flows in Salesforce?",
+    "options": [
+      "They run infinitely by default",
+      "They are governed by Flow trigger metadata and recursion limits set in setup",
+      "Recursion is completely blocked at the database level",
+      "They automatically convert to batch jobs"
+    ],
+    "correctAnswer": "They are governed by Flow trigger metadata and recursion limits set in setup",
+    "topic": "Recursion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "When building a custom Lightning Web Component (LWC) for a Screen Flow, how do you expose reactive properties back to the flow?",
+    "options": [
+      "Using @api decorators and flowAttributeChangeEvent",
+      "Using standard HTML event listeners",
+      "Using SOQL queries inside the LWC",
+      "Using custom Apex controllers exclusively"
+    ],
+    "correctAnswer": "Using @api decorators and flowAttributeChangeEvent",
+    "topic": "LWC Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the distinct advantage of using Custom Error elements in Before-Save Record-Triggered Flows over traditional Validation Rules?",
+    "options": [
+      "They execute faster",
+      "They can target specific screen components and custom error message locations on the page",
+      "They bypass user profile permissions",
+      "They do not consume SOQL limits"
+    ],
+    "correctAnswer": "They can target specific screen components and custom error message locations on the page",
+    "topic": "Validation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "In a complex flow with multiple Decision branches, how does Salesforce evaluate default outcomes?",
+    "options": [
+      "First-match-wins; if no prior conditions are met, the default outcome executes",
+      "All outcomes execute in parallel",
+      "Default outcomes always execute first",
+      "Default outcomes throw compilation errors if not overridden"
+    ],
+    "correctAnswer": "First-match-wins; if no prior conditions are met, the default outcome executes",
+    "topic": "Logic Evaluation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "How do external service invocations handle authentication credentials within Flow Actions?",
+    "options": [
+      "Plain text headers stored in flow variables",
+      "Named Credentials configured in Setup",
+      "Hardcoded API tokens in formulas",
+      "OAuth tokens passed via screen inputs"
+    ],
+    "correctAnswer": "Named Credentials configured in Setup",
+    "topic": "External Services",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What happens when you reference a record variable field that evaluates to null within a formula resource inside a Flow?",
+    "options": [
+      "The flow throws a null pointer exception at runtime",
+      "The formula evaluates to null or defaults safely depending on formula settings",
+      "The flow skips the entire element",
+      "Salesforce automatically creates the parent record"
+    ],
+    "correctAnswer": "The formula evaluates to null or defaults safely depending on formula settings",
+    "topic": "Formulas",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "Which execution context applies when a Record-Triggered Flow runs in 'System Context with Sharing-Enforce User Permissions'?",
+    "options": [
+      "Sharing rules of the running user are applied, but object/field permissions are ignored",
+      "Sharing rules are ignored, but FLS is enforced",
+      "Both sharing rules and object/field-level security of the running user are enforced",
+      "Runs strictly as the System User with no restrictions"
+    ],
+    "correctAnswer": "Both sharing rules and object/field-level security of the running user are enforced",
+    "topic": "Security Context",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "How can you dynamically reference an object type at runtime inside a generic Flow template?",
+    "options": [
+      "Using sObject variable types and dynamic schema tokens",
+      "Using standard text strings for all queries",
+      "It is natively impossible without Apex wrappers",
+      "Using global action variables"
+    ],
+    "correctAnswer": "Using sObject variable types and dynamic schema tokens",
+    "topic": "Advanced Data Structures",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "What is the architectural impact of mixing Before-Save and After-Save flows on the same object during a single DML operation?",
+    "options": [
+      "Before-Save runs first in the order of execution, allowing field modifications without an extra DML; After-Save runs post-commit or post-save with ID availability",
+      "They run concurrently causing deadlocks",
+      "After-Save always overrides Before-Save changes",
+      "They cannot coexist on the same object"
+    ],
+    "correctAnswer": "Before-Save runs first in the order of execution, allowing field modifications without an extra DML; After-Save runs post-commit or post-save with ID availability",
+    "topic": "Order of Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flows",
+    "question": "When utilizing 'Invocable Methods' in Apex to be called from Flows, what annotation is strictly required on the method?",
+    "options": [
+      "@AuraEnabled",
+      "@InvocableMethod",
+      "@Future",
+      "@RemoteAction"
+    ],
+    "correctAnswer": "@InvocableMethod",
+    "topic": "Apex Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

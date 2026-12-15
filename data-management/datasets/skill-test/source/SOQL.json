@@ -1,0 +1,1934 @@
+[
+  {
+    "skillName": "SOQL",
+    "question": "What does SOQL stand for?",
+    "options": [
+      "Salesforce Object Query Language",
+      "Simple Object Query Language",
+      "Salesforce Online Query Language",
+      "Structured Object Query Language"
+    ],
+    "correctAnswer": "Salesforce Object Query Language",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which SOQL clause is used to retrieve data from a specific object?",
+    "options": [
+      "FROM",
+      "SELECT",
+      "WHERE",
+      "RETRIEVE"
+    ],
+    "correctAnswer": "FROM",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which operator is used for pattern matching in a SOQL WHERE clause?",
+    "options": [
+      "LIKE",
+      "EQUALS",
+      "MATCHES",
+      "CONTAINS"
+    ],
+    "correctAnswer": "LIKE",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which of the following is the correct syntax to retrieve the Name field from the Account object?",
+    "options": [
+      "SELECT Name FROM Account",
+      "GET Name FROM Account",
+      "FIND Name IN Account",
+      "SELECT Account FROM Name"
+    ],
+    "correctAnswer": "SELECT Name FROM Account",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which wildcard character represents zero or more characters in a SOQL LIKE clause?",
+    "options": [
+      "%",
+      "_",
+      "*",
+      "?"
+    ],
+    "correctAnswer": "%",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which wildcard character represents a single character in a SOQL LIKE clause?",
+    "options": [
+      "_",
+      "%",
+      "?",
+      "."
+    ],
+    "correctAnswer": "_",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you limit the number of rows returned in a SOQL query?",
+    "options": [
+      "LIMIT clause",
+      "TOP clause",
+      "ROWCOUNT clause",
+      "MAX clause"
+    ],
+    "correctAnswer": "LIMIT clause",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the maximum number of records that a single SOQL query can return synchronously in Apex?",
+    "options": [
+      "50,000",
+      "10,000",
+      "100,000",
+      "1,000,000"
+    ],
+    "correctAnswer": "50,000",
+    "topic": "Governors and Limits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which keyword is used to sort the results of a SOQL query?",
+    "options": [
+      "ORDER BY",
+      "SORT BY",
+      "GROUP BY",
+      "ARRANGE BY"
+    ],
+    "correctAnswer": "ORDER BY",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the default sort order when using the ORDER BY clause in SOQL?",
+    "options": [
+      "Ascending (ASC)",
+      "Descending (DESC)",
+      "Random",
+      "Unsorted"
+    ],
+    "correctAnswer": "Ascending (ASC)",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which keyword is used to specify a descending sort order in SOQL?",
+    "options": [
+      "DESC",
+      "DSC",
+      "DOWN",
+      "REVERSE"
+    ],
+    "correctAnswer": "DESC",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which logical operator is used to combine multiple conditions where ALL must be true?",
+    "options": [
+      "AND",
+      "OR",
+      "NOT",
+      "BOTH"
+    ],
+    "correctAnswer": "AND",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which logical operator is used to combine multiple conditions where AT LEAST ONE must be true?",
+    "options": [
+      "OR",
+      "AND",
+      "EITHER",
+      "SOME"
+    ],
+    "correctAnswer": "OR",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which function is used to count the number of rows in a SOQL query?",
+    "options": [
+      "COUNT()",
+      "TOTAL()",
+      "SUM()",
+      "NUMBER()"
+    ],
+    "correctAnswer": "COUNT()",
+    "topic": "Aggregate Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which tool in Salesforce Developer Console allows you to execute SOQL queries?",
+    "options": [
+      "Query Editor",
+      "Execute Anonymous",
+      "Log Inspector",
+      "Data Loader"
+    ],
+    "correctAnswer": "Query Editor",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can SOQL queries be written directly inside Apex code?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in Triggers",
+      "Only in Visualforce"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the syntax to assign the result of a SOQL query directly to a single sObject variable in Apex?",
+    "options": [
+      "Account a = [SELECT Id, Name FROM Account LIMIT 1];",
+      "SELECT Account a FROM Account;",
+      "Account a = SELECT Id FROM Account;",
+      "sObject a = GET Account;"
+    ],
+    "correctAnswer": "Account a = [SELECT Id, Name FROM Account LIMIT 1];",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What type does a SOQL query returning multiple records evaluate to when assigned to a variable in Apex?",
+    "options": [
+      "List of sObjects",
+      "Map of sObjects",
+      "Single sObject",
+      "Set of sObjects"
+    ],
+    "correctAnswer": "List of sObjects",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which operator checks if a field value is null in SOQL?",
+    "options": [
+      "= NULL",
+      "IS NULL",
+      "== NULL",
+      "ISNULL()"
+    ],
+    "correctAnswer": "= NULL",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which operator checks if a field value is not null in SOQL?",
+    "options": [
+      "!= NULL",
+      "IS NOT NULL",
+      "<> NULL",
+      "NOT NULL"
+    ],
+    "correctAnswer": "!= NULL",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Are SOQL queries case-sensitive regarding field and object names?",
+    "options": [
+      "No",
+      "Yes",
+      "Only for custom objects",
+      "Only for custom fields"
+    ],
+    "correctAnswer": "No",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which clause is used to filter records based on field values?",
+    "options": [
+      "WHERE",
+      "FILTER",
+      "HAVING",
+      "CONDITIONS"
+    ],
+    "correctAnswer": "WHERE",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which object suffix is typically used for custom objects in SOQL?",
+    "options": [
+      "__c",
+      "__custom",
+      "__obj",
+      "__s"
+    ],
+    "correctAnswer": "__c",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which suffix is typically used for custom fields in SOQL?",
+    "options": [
+      "__c",
+      "__f",
+      "__custom",
+      "__field"
+    ],
+    "correctAnswer": "__c",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What punctuation surrounds inline SOQL queries in Apex code?",
+    "options": [
+      "Square brackets []",
+      "Parentheses ()",
+      "Curly braces {}",
+      "Double quotes \"\""
+    ],
+    "correctAnswer": "Square brackets []",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which standard object can be queried using SOQL?",
+    "options": [
+      "Account",
+      "ProcessDefinition",
+      "WorkflowRule",
+      "ApexClass"
+    ],
+    "correctAnswer": "Account",
+    "topic": "Standard Objects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use an asterisk (*) to select all fields in SOQL like in SQL?",
+    "options": [
+      "No",
+      "Yes",
+      "Only in custom objects",
+      "Only with LIMIT 1"
+    ],
+    "correctAnswer": "No",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which aggregate function calculates the sum of a numeric field?",
+    "options": [
+      "SUM()",
+      "TOTAL()",
+      "ADD()",
+      "COUNT()"
+    ],
+    "correctAnswer": "SUM()",
+    "topic": "Aggregate Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which aggregate function finds the highest value of a field?",
+    "options": [
+      "MAX()",
+      "HIGHEST()",
+      "TOP()",
+      "UPPER()"
+    ],
+    "correctAnswer": "MAX()",
+    "topic": "Aggregate Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which aggregate function finds the lowest value of a field?",
+    "options": [
+      "MIN()",
+      "LOWEST()",
+      "BOTTOM()",
+      "LEAST()"
+    ],
+    "correctAnswer": "MIN()",
+    "topic": "Aggregate Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which aggregate function calculates the average value of a numeric field?",
+    "options": [
+      "AVG()",
+      "AVERAGE()",
+      "MEAN()",
+      "MEDIAN()"
+    ],
+    "correctAnswer": "AVG()",
+    "topic": "Aggregate Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the maximum number of SOQL queries allowed in a single synchronous Apex transaction?",
+    "options": [
+      "100",
+      "200",
+      "50",
+      "500"
+    ],
+    "correctAnswer": "100",
+    "topic": "Governors and Limits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which operator is used to check if a field's value matches any value in a specified list?",
+    "options": [
+      "IN",
+      "WITH",
+      "CONTAINS",
+      "MATCHES"
+    ],
+    "correctAnswer": "IN",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which operator is used to check if a field's value does NOT match any value in a specified list?",
+    "options": [
+      "NOT IN",
+      "EXCEPT",
+      "NONE OF",
+      "IS NOT"
+    ],
+    "correctAnswer": "NOT IN",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the primary difference between SOQL and SOSL?",
+    "options": [
+      "SOQL queries a single object and its related objects; SOSL searches across multiple objects and fields textually.",
+      "SOQL is for writing data; SOSL is for reading data.",
+      "SOSL can query up to 1 million records; SOQL cannot.",
+      "There is no difference."
+    ],
+    "correctAnswer": "SOQL queries a single object and its related objects; SOSL searches across multiple objects and fields textually.",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can SOQL queries be executed from JavaScript using Salesforce REST API?",
+    "options": [
+      "Yes",
+      "No",
+      "Only via SOAP API",
+      "Only via Apex Web Services"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which data type does the LIMIT clause accept?",
+    "options": [
+      "Integer",
+      "String",
+      "Decimal",
+      "Boolean"
+    ],
+    "correctAnswer": "Integer",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you separate multiple fields in a SELECT clause?",
+    "options": [
+      "Comma (,)",
+      "Semicolon (;)",
+      "Ampersand (&)",
+      "Space ( )"
+    ],
+    "correctAnswer": "Comma (,)",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What happens if a SOQL query in Apex returns 0 rows when assigned to a single sObject variable?",
+    "options": [
+      "The variable is set to null.",
+      "A QueryException is thrown.",
+      "A NullPointerException is thrown immediately.",
+      "The transaction rolls back automatically."
+    ],
+    "correctAnswer": "The variable is set to null.",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What happens if a SOQL query in Apex returns more than 1 row when assigned to a single sObject variable?",
+    "options": [
+      "A QueryException is thrown.",
+      "Only the first record is assigned.",
+      "Only the last record is assigned.",
+      "A List is automatically created."
+    ],
+    "correctAnswer": "A QueryException is thrown.",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which keyword is used to include deleted records (from the Recycle Bin) in query results?",
+    "options": [
+      "ALL ROWS",
+      "INCLUDE DELETED",
+      "WITH RECYCLE_BIN",
+      "UNDELETE"
+    ],
+    "correctAnswer": "ALL ROWS",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which standard object field represents the unique 18-character or 15-character record identifier?",
+    "options": [
+      "Id",
+      "Name",
+      "UUID",
+      "RecordId"
+    ],
+    "correctAnswer": "Id",
+    "topic": "Standard Fields",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which keyword can be used with ORDER BY to put null values at the beginning of the result set?",
+    "options": [
+      "NULLS FIRST",
+      "NULLS START",
+      "FIRST NULL",
+      "NULLS TOP"
+    ],
+    "correctAnswer": "NULLS FIRST",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which keyword can be used with ORDER BY to put null values at the end of the result set?",
+    "options": [
+      "NULLS LAST",
+      "NULLS END",
+      "LAST NULL",
+      "NULLS BOTTOM"
+    ],
+    "correctAnswer": "NULLS LAST",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use aliases for fields or objects in SOQL?",
+    "options": [
+      "No",
+      "Yes, for both fields and objects",
+      "Only for objects",
+      "Only for fields"
+    ],
+    "correctAnswer": "No",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which of the following is a valid SOQL query for the Contact object?",
+    "options": [
+      "SELECT FirstName, LastName FROM Contact",
+      "SELECT Name FROM ContactList",
+      "GET FirstName FROM Contact",
+      "SELECT * FROM Contact"
+    ],
+    "correctAnswer": "SELECT FirstName, LastName FROM Contact",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which Salesforce feature allows you to build dynamic SOQL queries in Apex using variable binding?",
+    "options": [
+      "Database.query()",
+      "System.query()",
+      "Apex.query()",
+      "Dynamic.query()"
+    ],
+    "correctAnswer": "Database.query()",
+    "topic": "Dynamic SOQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the term for referencing an Apex variable inside a SOQL query using a colon (:)?",
+    "options": [
+      "Bind variable",
+      "Inline variable",
+      "Dynamic variable",
+      "Anchor variable"
+    ],
+    "correctAnswer": "Bind variable",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which symbol is prefixed to an Apex variable when used as a bind variable in SOQL?",
+    "options": [
+      ":",
+      "@",
+      "#",
+      "$"
+    ],
+    "correctAnswer": ":",
+    "topic": "Apex Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the purpose of the LIMIT clause in SOQL?",
+    "options": [
+      "To restrict the maximum number of records returned by the query",
+      "To restrict the maximum number of fields returned",
+      "To restrict the query execution time",
+      "To limit governor limits"
+    ],
+    "correctAnswer": "To restrict the maximum number of records returned by the query",
+    "topic": "Clauses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you write a child-to-parent relationship query in SOQL?",
+    "options": [
+      "SELECT Account.Name FROM Contact",
+      "SELECT Name FROM Account.Contact",
+      "SELECT (SELECT Name FROM Contacts) FROM Account",
+      "SELECT Name FROM Account JOIN Contact"
+    ],
+    "correctAnswer": "SELECT Account.Name FROM Contact",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you write a parent-to-child relationship query in SOQL?",
+    "options": [
+      "SELECT Name, (SELECT LastName FROM Contacts) FROM Account",
+      "SELECT Name, Contacts__r FROM Account",
+      "SELECT Name, Contacts FROM Account",
+      "SELECT Name FROM Account WHERE Contact.Account = Id"
+    ],
+    "correctAnswer": "SELECT Name, (SELECT LastName FROM Contacts) FROM Account",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the relationship name suffix for custom parent-to-child relationships in SOQL?",
+    "options": [
+      "__r",
+      "__c",
+      "__rels",
+      "__x"
+    ],
+    "correctAnswer": "__r",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the field suffix for custom lookup/master-detail relationships when querying parent fields from a child object?",
+    "options": [
+      "__r",
+      "__c",
+      "__p",
+      "__id"
+    ],
+    "correctAnswer": "__r",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which clause is used in conjunction with aggregate functions to filter grouped results?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "GROUP FILTER",
+      "FILTER BY"
+    ],
+    "correctAnswer": "HAVING",
+    "topic": "Aggregate Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which clause is used to group aggregate query results by one or more fields?",
+    "options": [
+      "GROUP BY",
+      "CLUSTER BY",
+      "COLLECT BY",
+      "AGGREGATE BY"
+    ],
+    "correctAnswer": "GROUP BY",
+    "topic": "Aggregate Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What return type do SOQL queries with aggregate functions return when executed in Apex?",
+    "options": [
+      "List<AggregateResult>",
+      "List<sObject>",
+      "AggregateResult[]",
+      "List<Map<String, Object>>"
+    ],
+    "correctAnswer": "List<AggregateResult>",
+    "topic": "Aggregate Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you access the value of an aggregate result in Apex?",
+    "options": [
+      "ar.get('expr0') or ar.get('fieldName')",
+      "ar['fieldName']",
+      "ar.fieldName",
+      "ar.getValue('fieldName')"
+    ],
+    "correctAnswer": "ar.get('expr0') or ar.get('fieldName')",
+    "topic": "Aggregate Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the default alias given to an unnamed aggregate expression in SOQL?",
+    "options": [
+      "expr0, expr1, etc.",
+      "agg0, agg1, etc.",
+      "sum0, sum1, etc.",
+      "result0, result1, etc."
+    ],
+    "correctAnswer": "expr0, expr1, etc.",
+    "topic": "Aggregate Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use an alias for aggregate functions in SOQL?",
+    "options": [
+      "Yes, using the format: SELECT COUNT(Id) totalCount FROM Account",
+      "No, aliases are not supported for aggregate functions",
+      "Yes, using AS keyword: SELECT COUNT(Id) AS totalCount FROM Account",
+      "Only in dynamic SOQL"
+    ],
+    "correctAnswer": "Yes, using the format: SELECT COUNT(Id) totalCount FROM Account",
+    "topic": "Aggregate Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which SOQL clause allows filtering based on related object fields without writing a join?",
+    "options": [
+      "USING subqueries in WHERE clause (e.g., WHERE AccountId IN (SELECT Id FROM Account WHERE ...))",
+      "JOIN clause",
+      "INCLUDE clause",
+      "LINK clause"
+    ],
+    "correctAnswer": "USING subqueries in WHERE clause (e.g., WHERE AccountId IN (SELECT Id FROM Account WHERE ...))",
+    "topic": "Subqueries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is a semi-join in SOQL?",
+    "options": [
+      "A query using IN (SELECT ...) to filter parent records based on child criteria",
+      "A query combining Account and Contact using FULL OUTER JOIN",
+      "A query retrieving half of the records",
+      "A query joining two unrelated custom objects"
+    ],
+    "correctAnswer": "A query using IN (SELECT ...) to filter parent records based on child criteria",
+    "topic": "Subqueries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is an anti-join in SOQL?",
+    "options": [
+      "A query using NOT IN (SELECT ...) to filter records that do not have matching related records",
+      "A query excluding deleted records",
+      "A query using != operator on text fields",
+      "A query that rolls back changes"
+    ],
+    "correctAnswer": "A query using NOT IN (SELECT ...) to filter records that do not have matching related records",
+    "topic": "Subqueries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How many levels of parent relationship traversal are allowed in a single SOQL query?",
+    "options": [
+      "Up to 5 levels",
+      "Up to 1 level",
+      "Up to 3 levels",
+      "Unlimited"
+    ],
+    "correctAnswer": "Up to 5 levels",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How many levels of child-to-parent subqueries are allowed in a single SOQL query?",
+    "options": [
+      "Up to 1 level",
+      "Up to 2 levels",
+      "Up to 5 levels",
+      "Unlimited"
+    ],
+    "correctAnswer": "Up to 1 level",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which query keyword is used to enforce sharing rules in Apex queries?",
+    "options": [
+      "WITH SECURITY_ENFORCED",
+      "WITH SHARING",
+      "ENFORCE SHARING",
+      "SECURITY CHECK"
+    ],
+    "correctAnswer": "WITH SECURITY_ENFORCED",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What does the WITH SECURITY_ENFORCED clause do in SOQL?",
+    "options": [
+      "Applies object and field-level security (FLS) checks to the query",
+      "Enforces sharing rules on the query",
+      "Enforces validation rules",
+      "Enforces profile permissions"
+    ],
+    "correctAnswer": "Applies object and field-level security (FLS) checks to the query",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What happens if a user lacks field-level permission for a field queried with WITH SECURITY_ENFORCED?",
+    "options": [
+      "A System.QueryException is thrown.",
+      "The field returns null.",
+      "The field is silently omitted.",
+      "The query returns 0 rows."
+    ],
+    "correctAnswer": "A System.QueryException is thrown.",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which SOQL clause is used to filter query results based on User or Team membership (e.g., territory management or queues)?",
+    "options": [
+      "USING SCOPE",
+      "WITH PERMISSION",
+      "WHERE SCOPE",
+      "FILTER SCOPE"
+    ],
+    "correctAnswer": "USING SCOPE",
+    "topic": "Clauses",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you query Task or Event objects related to polymorphic fields like WhoId or WhatId?",
+    "options": [
+      "Using relationship fields and type checks (e.g., Who.Type)",
+      "Using JOIN statements",
+      "Using polymorphic casts",
+      "Polymorphic fields cannot be queried"
+    ],
+    "correctAnswer": "Using relationship fields and type checks (e.g., Who.Type)",
+    "topic": "Polymorphism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which operator can be used to query date ranges relative to today, such as 'next 30 days'?",
+    "options": [
+      "CALENDAR_YEAR, TODAY, NEXT_N_DAYS, etc.",
+      "DATEADD()",
+      "BETWEEN",
+      "DATERANGE"
+    ],
+    "correctAnswer": "CALENDAR_YEAR, TODAY, NEXT_N_DAYS, etc.",
+    "topic": "Date Literals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the correct syntax to query records created today?",
+    "options": [
+      "SELECT Id FROM Account WHERE CreatedDate = TODAY",
+      "SELECT Id FROM Account WHERE CreatedDate = 'TODAY'",
+      "SELECT Id FROM Account WHERE CreatedDate = TODAY()",
+      "SELECT Id FROM Account WHERE TODAY(CreatedDate)"
+    ],
+    "correctAnswer": "SELECT Id FROM Account WHERE CreatedDate = TODAY",
+    "topic": "Date Literals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the correct syntax for a date literal checking the fiscal year?",
+    "options": [
+      "THIS_FISCAL_YEAR",
+      "FISCAL_YEAR = THIS",
+      "CURRENT_FISCAL_YEAR",
+      "YEAR_FISCAL"
+    ],
+    "correctAnswer": "THIS_FISCAL_YEAR",
+    "topic": "Date Literals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can SOQL queries be used in Salesforce Flow via Get Records element?",
+    "options": [
+      "Yes, Flow builds and executes SOQL behind the scenes",
+      "No, Flow uses SOSL exclusively",
+      "Only via Apex Invocable actions",
+      "Flow does not support database queries"
+    ],
+    "correctAnswer": "Yes, Flow builds and executes SOQL behind the scenes",
+    "topic": "Declarative Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the maximum offset value allowed in a SOQL OFFSET clause?",
+    "options": [
+      "2,000",
+      "50,000",
+      "10,000",
+      "Unlimited"
+    ],
+    "correctAnswer": "2,000",
+    "topic": "Governors and Limits",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the purpose of the OFFSET clause in SOQL?",
+    "options": [
+      "To skip a specified number of rows before beginning to return rows",
+      "To jump to the last page of results",
+      "To sort records in reverse order",
+      "To offset timezones in date fields"
+    ],
+    "correctAnswer": "To skip a specified number of rows before beginning to return rows",
+    "topic": "Clauses",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which of the following is true regarding SOQL FOR UPDATE locking?",
+    "options": [
+      "It locks the retrieved sObject records for the duration of the transaction to prevent race conditions",
+      "It updates the records automatically in the database",
+      "It locks the table schema",
+      "It creates a backup of the records"
+    ],
+    "correctAnswer": "It locks the retrieved sObject records for the duration of the transaction to prevent race conditions",
+    "topic": "Locking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the correct syntax to lock records using FOR UPDATE in SOQL?",
+    "options": [
+      "SELECT Id FROM Account FOR UPDATE",
+      "SELECT Id FROM Account UPDATE LOCK",
+      "SELECT Id FROM Account WITH LOCK",
+      "LOCK SELECT Id FROM Account"
+    ],
+    "correctAnswer": "SELECT Id FROM Account FOR UPDATE",
+    "topic": "Locking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How can you query compound geolocation fields (like BillingAddress or custom geolocation fields)?",
+    "options": [
+      "By querying its constituent latitude and longitude components (e.g., BillingLatitude, BillingLongitude)",
+      "By querying BillingAddress directly as a single object",
+      "Geolocation fields cannot be queried in SOQL",
+      "By using DISTANCE() function exclusively"
+    ],
+    "correctAnswer": "By querying its constituent latitude and longitude components (e.g., BillingLatitude, BillingLongitude)",
+    "topic": "Compound Fields",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which function is used to calculate proximity/distance between geolocation fields in SOQL?",
+    "options": [
+      "DISTANCE()",
+      "GEOLOCATION_DISTANCE()",
+      "NEAR()",
+      "RADIUS()"
+    ],
+    "correctAnswer": "DISTANCE()",
+    "topic": "Geolocation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which function is used to specify a coordinate pair for geolocation queries?",
+    "options": [
+      "GEOLOCATION(latitude, longitude)",
+      "COORDINATES(lat, lon)",
+      "GPS(lat, lon)",
+      "LOC(lat, lon)"
+    ],
+    "correctAnswer": "GEOLOCATION(latitude, longitude)",
+    "topic": "Geolocation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you perform arithmetic operations directly in SOQL SELECT clauses (e.g., SELECT Amount * 2 FROM Opportunity)?",
+    "options": [
+      "No, arithmetic expressions are not supported in SELECT clauses",
+      "Yes, all standard operators are supported",
+      "Only in aggregate functions",
+      "Only in custom formula fields"
+    ],
+    "correctAnswer": "No, arithmetic expressions are not supported in SELECT clauses",
+    "topic": "Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you handle pagination in SOQL when processing large data volumes exceeding the 50,000 row limit?",
+    "options": [
+      "Using SOQL For Loops (e.g., for (Account a : [SELECT ...]) { ... })",
+      "Using infinite OFFSET clauses",
+      "Using LIMIT 1000000",
+      "Using multi-threading in Apex"
+    ],
+    "correctAnswer": "Using SOQL For Loops (e.g., for (Account a : [SELECT ...]) { ... })",
+    "topic": "Large Data Volumes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the primary benefit of using a SOQL for loop in Apex?",
+    "options": [
+      "It processes records in chunks of 200 using heap-efficient iteration, avoiding heap size limits",
+      "It executes queries faster than standard lists",
+      "It automatically commits records to the database",
+      "It bypasses governor limits on query count"
+    ],
+    "correctAnswer": "It processes records in chunks of 200 using heap-efficient iteration, avoiding heap size limits",
+    "topic": "Apex Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you query encrypted fields (Shield Platform Encryption) in the WHERE clause of a SOQL query?",
+    "options": [
+      "Generally no, deterministic encryption allows some equality queries, but probabilistic encryption does not support WHERE clauses",
+      "Yes, always",
+      "Never under any circumstances",
+      "Only if the user is an Administrator"
+    ],
+    "correctAnswer": "Generally no, deterministic encryption allows some equality queries, but probabilistic encryption does not support WHERE clauses",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the syntax error when writing 'SELECT Name FROM Account WHERE Name = \"Test\"' in SOQL?",
+    "options": [
+      "String literals in SOQL must use single quotes ('Test'), not double quotes (\"Test\")",
+      "Table names cannot be capitalized",
+      "SELECT is missing an alias",
+      "WHERE clause requires a numeric value"
+    ],
+    "correctAnswer": "String literals in SOQL must use single quotes ('Test'), not double quotes (\"Test\")",
+    "topic": "Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you query picklist values or metadata attributes in SOQL?",
+    "options": [
+      "Picklist values cannot be queried via SOQL (requires Schema describe methods)",
+      "SELECT PicklistValues FROM Account",
+      "SELECT Values FROM FieldDefinition",
+      "SELECT Options FROM Picklist"
+    ],
+    "correctAnswer": "Picklist values cannot be queried via SOQL (requires Schema describe methods)",
+    "topic": "Metadata",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use the OR operator between fields of different objects in a single WHERE clause?",
+    "options": [
+      "No, conditions must pertain to the queried object or use subqueries",
+      "Yes, freely across any objects",
+      "Only if an outer join is established",
+      "Only in custom settings"
+    ],
+    "correctAnswer": "No, conditions must pertain to the queried object or use subqueries",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is a compound condition grouping in SOQL?",
+    "options": [
+      "Using parentheses to control the evaluation order of AND and OR operators (e.g., WHERE (A = 1 OR B = 2) AND C = 3)",
+      "Combining two objects into one query",
+      "Using multiple LIMIT clauses",
+      "Grouping aggregate results"
+    ],
+    "correctAnswer": "Using parentheses to control the evaluation order of AND and OR operators (e.g., WHERE (A = 1 OR B = 2) AND C = 3)",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "When querying Task fields related to WhoId, how do you specifically filter for contacts versus leads?",
+    "options": [
+      "WHERE Who.Type = 'Contact'",
+      "WHERE WhoId.Name = 'Contact'",
+      "WHERE Who = 'Contact'",
+      "WHERE Type__c = 'Contact'"
+    ],
+    "correctAnswer": "WHERE Who.Type = 'Contact'",
+    "topic": "Polymorphism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the behavior of the TOLABEL() function in SOQL?",
+    "options": [
+      "Transforms picklist values and standard field labels into the user's language locale",
+      "Translates text fields into English",
+      "Converts labels to lowercase",
+      "Adds a label to query results"
+    ],
+    "correctAnswer": "Transforms picklist values and standard field labels into the user's language locale",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which keyword is used to retrieve currency conversion rates or convert currencies in multi-currency organizations?",
+    "options": [
+      "CONVERTCURRENCY()",
+      "CURRENCY()",
+      "EXCHANGE()",
+      "MULTI_CURRENCY()"
+    ],
+    "correctAnswer": "CONVERTCURRENCY()",
+    "topic": "Multi-Currency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the purpose of the FORMAT() function in SOQL?",
+    "options": [
+      "Applies formatting to number, date, time, and currency fields based on the user's locale",
+      "Converts strings to uppercase",
+      "Formats query syntax automatically",
+      "Removes special characters from fields"
+    ],
+    "correctAnswer": "Applies formatting to number, date, time, and currency fields based on the user's locale",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use bind variables inside the IN clause with a List of IDs in Apex?",
+    "options": [
+      "Yes, e.g., WHERE Id IN :idList",
+      "No, bind variables only work with single primitive values",
+      "Only with Sets, not Lists",
+      "Only in Dynamic SOQL"
+    ],
+    "correctAnswer": "Yes, e.g., WHERE Id IN :idList",
+    "topic": "Apex Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the maximum character length of a SOQL query string in Apex?",
+    "options": [
+      "100,000 characters",
+      "10,000 characters",
+      "1,000,000 characters",
+      "No explicit limit other than heap size"
+    ],
+    "correctAnswer": "100,000 characters",
+    "topic": "Governors and Limits",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How does Salesforce optimize SOQL query performance behind the scenes?",
+    "options": [
+      "By using query optimizer and indexes on standard/custom fields (like Id, Name, external IDs, foreign keys)",
+      "By caching all records in browser memory",
+      "By converting SOQL to SQL Server syntax",
+      "By indexing all text fields automatically"
+    ],
+    "correctAnswer": "By using query optimizer and indexes on standard/custom fields (like Id, Name, external IDs, foreign keys)",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is a non-selective query in SOQL?",
+    "options": [
+      "A query on a large custom object filtering on unindexed fields without selective criteria, resulting in a QueryException",
+      "A query that returns all records without a LIMIT clause",
+      "A query that uses LIKE '%abc%'",
+      "A query that joins more than two objects"
+    ],
+    "correctAnswer": "A query on a large custom object filtering on unindexed fields without selective criteria, resulting in a QueryException",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "At what threshold of record count does Salesforce's query optimizer begin enforcing selectivity on custom objects?",
+    "options": [
+      "200,000 total records (or custom threshold)",
+      "10,000 total records",
+      "1,000,000 total records",
+      "50,000 total records"
+    ],
+    "correctAnswer": "200,000 total records (or custom threshold)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What percentage of matching rows must a filter criteria meet to be considered selective on a custom index for large tables?",
+    "options": [
+      "Typically less than 10% for custom indexes (or first 100,000 records)",
+      "Less than 50%",
+      "Less than 1%",
+      "Exact matches only"
+    ],
+    "correctAnswer": "Typically less than 10% for custom indexes (or first 100,000 records)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which of the following field types are automatically indexed by Salesforce?",
+    "options": [
+      "Id, Name, CreatedDate, SystemModstamp, Master-Detail/Lookup foreign keys, External ID, Unique fields",
+      "All custom text fields",
+      "All long text area fields",
+      "All formula fields"
+    ],
+    "correctAnswer": "Id, Name, CreatedDate, SystemModstamp, Master-Detail/Lookup foreign keys, External ID, Unique fields",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Why does a query with a leading wildcard in a LIKE clause (e.g., LIKE '%Smith') cause non-selectivity?",
+    "options": [
+      "B-tree indexes cannot evaluate leading wildcards efficiently as they require scanning the entire index",
+      "It violates SOQL syntax rules",
+      "It exceeds string length limits",
+      "It triggers currency conversion errors"
+    ],
+    "correctAnswer": "B-tree indexes cannot evaluate leading wildcards efficiently as they require scanning the entire index",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How can you query Big Objects in Salesforce using SOQL?",
+    "options": [
+      "Queries on Big Objects must include all index components of the primary key in the WHERE clause in order",
+      "Big Objects can be queried with standard SELECT and LIMIT statements without indexes",
+      "Big Objects require asynchronous batch Apex",
+      "Big Objects cannot be queried using SOQL"
+    ],
+    "correctAnswer": "Queries on Big Objects must include all index components of the primary key in the WHERE clause in order",
+    "topic": "Big Objects",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What operators are supported in WHERE clauses when querying Big Objects?",
+    "options": [
+      "=, <, <=, >, >=, AND",
+      "LIKE, IN, NOT IN, !=, OR",
+      "CONTAINS, EXCLUDES",
+      "ALL operators available for standard objects"
+    ],
+    "correctAnswer": "=, <, <=, >, >=, AND",
+    "topic": "Big Objects",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Are aggregate functions (like COUNT, SUM, AVG) supported in SOQL queries on Big Objects?",
+    "options": [
+      "No, aggregate functions are not supported for Big Objects",
+      "Yes, fully supported",
+      "Only COUNT() is supported",
+      "Only SUM() on custom currency fields"
+    ],
+    "correctAnswer": "No, aggregate functions are not supported for Big Objects",
+    "topic": "Big Objects",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is formula field evaluation behavior in SOQL queries?",
+    "options": [
+      "Formula fields are evaluated on-the-fly during query execution, which can impact performance and cannot be indexed directly",
+      "Formula fields are pre-calculated and stored in database indexes",
+      "Formula fields cannot be queried in SOQL",
+      "Formula fields always return null in SOQL"
+    ],
+    "correctAnswer": "Formula fields are evaluated on-the-fly during query execution, which can impact performance and cannot be indexed directly",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use GROUP BY CUBE or GROUP BY ROLLUP in SOQL to generate subtotal and grand total rows?",
+    "options": [
+      "Yes, CUBE and ROLLUP are supported in GROUP BY clauses for aggregate queries",
+      "No, multi-level grouping requires custom Apex logic",
+      "Only in Enterprise edition and above via API version 50+",
+      "Yes, but only for standard objects"
+    ],
+    "correctAnswer": "Yes, CUBE and ROLLUP are supported in GROUP BY clauses for aggregate queries",
+    "topic": "Aggregate Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the difference between GROUP BY ROLLUP and GROUP BY CUBE?",
+    "options": [
+      "ROLLUP generates hierarchical subtotals and grand totals, whereas CUBE generates subtotals for all possible combinations of grouping fields",
+      "ROLLUP is for dates; CUBE is for numbers",
+      "There is no difference",
+      "ROLLUP only works on parent-to-child queries"
+    ],
+    "correctAnswer": "ROLLUP generates hierarchical subtotals and grand totals, whereas CUBE generates subtotals for all possible combinations of grouping fields",
+    "topic": "Aggregate Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you determine if an aggregate row returned by ROLLUP or CUBE represents a subtotals/grand totals row?",
+    "options": [
+      "Using the GROUPING() function (e.g., GROUPING(fieldName))",
+      "By checking if the field value is null",
+      "By checking ar.get('isTotal') method",
+      "Subtotal rows cannot be identified"
+    ],
+    "correctAnswer": "Using the GROUPING() function (e.g., GROUPING(fieldName))",
+    "topic": "Aggregate Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the behavior of currency conversion in SOQL when querying dated exchange rates in Advanced Currency Management?",
+    "options": [
+      "Using CONVERTCURRENCY() with OpportunityLineItem / Opportunity retrieves amounts converted using exchange rates effective on the Opportunity CloseDate",
+      "Currency conversion is disabled in SOQL",
+      "All queries automatically convert to corporate currency",
+      "Dated exchange rates must be queried via custom Apex code"
+    ],
+    "correctAnswer": "Using CONVERTCURRENCY() with OpportunityLineItem / Opportunity retrieves amounts converted using exchange rates effective on the Opportunity CloseDate",
+    "topic": "Multi-Currency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is a Skinny Table in Salesforce and how does it relate to SOQL?",
+    "options": [
+      "A custom table containing frequently used fields kept in sync with base tables by Salesforce to bypass join performance bottlenecks in complex SOQL queries",
+      "A table with fewer columns created manually by developers",
+      "A temporary table created during query execution",
+      "An index table for Big Objects"
+    ],
+    "correctAnswer": "A custom table containing frequently used fields kept in sync with base tables by Salesforce to bypass join performance bottlenecks in complex SOQL queries",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Who can create or modify Skinny Tables for an organization?",
+    "options": [
+      "Salesforce Customer Support",
+      "System Administrators via Setup",
+      "Any developer with Modify All Data permission",
+      "Skinny tables are deprecated and no longer created"
+    ],
+    "correctAnswer": "Salesforce Customer Support",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is Query Plan tool in Developer Console used for?",
+    "options": [
+      "To analyze the performance cost, estimated row scans, and index usage of a SOQL query",
+      "To generate Apex test data",
+      "To convert SQL queries into SOQL",
+      "To inspect governor limit consumption in real-time"
+    ],
+    "correctAnswer": "To analyze the performance cost, estimated row scans, and index usage of a SOQL query",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "In the Query Plan tool, what does 'Cardinality' represent?",
+    "options": [
+      "The estimated number of rows that the query or a specific filter condition will return",
+      "The number of fields queried",
+      "The number of child relationships",
+      "The query execution time in milliseconds"
+    ],
+    "correctAnswer": "The estimated number of rows that the query or a specific filter condition will return",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you perform DML operations (Insert, Update, Delete) directly inside a SOQL query statement?",
+    "options": [
+      "No, SOQL is strictly a query language (Read-only)",
+      "Yes, using the EXECUTE keyword",
+      "Yes, when using Database.query()",
+      "Only for custom objects"
+    ],
+    "correctAnswer": "No, SOQL is strictly a query language (Read-only)",
+    "topic": "Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you query Knowledge Articles or Article Types in SOQL?",
+    "options": [
+      "Using the `__kav` object suffix (e.g., `SELECT Id, Title FROM FAQ__kav`) and utilizing `WITH DATA CATEGORY`",
+      "Using standard `Knowledge__c` object with LIKE operator",
+      "Knowledge articles cannot be queried via SOQL",
+      "Using SOSL exclusively"
+    ],
+    "correctAnswer": "Using the `__kav` object suffix (e.g., `SELECT Id, Title FROM FAQ__kav`) and utilizing `WITH DATA CATEGORY`",
+    "topic": "Knowledge",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the syntax for filtering data categories in a SOQL Knowledge query?",
+    "options": [
+      "WITH DATA CATEGORY categoryGroup_name operator (category_name)",
+      "WHERE DataCategory = 'name'",
+      "FILTER CATEGORY group AT (name)",
+      "USING CATEGORY (group__c)"
+    ],
+    "correctAnswer": "WITH DATA CATEGORY categoryGroup_name operator (category_name)",
+    "topic": "Knowledge",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What operators are valid inside a WITH DATA CATEGORY clause?",
+    "options": [
+      "AT, ABOVE, BELOW, ABOVE_OR_BELOW",
+      "IN, NOT IN, LIKE",
+      "EQUALS, CONTAINS",
+      "MATCHES, IS"
+    ],
+    "correctAnswer": "AT, ABOVE, BELOW, ABOVE_OR_BELOW",
+    "topic": "Knowledge",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the consequence of exceeding the maximum heap size limit when executing a SOQL query that returns a massive list of sObjects?",
+    "options": [
+      "A System.LimitException: Heap size limit exceeded is thrown, aborting the transaction",
+      "The query automatically truncates results to fit heap size",
+      "Records are spilled to disk automatically",
+      "The transaction completes with a warning log"
+    ],
+    "correctAnswer": "A System.LimitException: Heap size limit exceeded is thrown, aborting the transaction",
+    "topic": "Governors and Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you query custom metadata types using SOQL?",
+    "options": [
+      "Using the `__mdt` object suffix (e.g., `SELECT MasterLabel, DeveloperName FROM MySetting__mdt`)",
+      "Using `__c` suffix",
+      "Using `__meta` suffix",
+      "Custom metadata cannot be queried via SOQL"
+    ],
+    "correctAnswer": "Using the `__mdt` object suffix (e.g., `SELECT MasterLabel, DeveloperName FROM MySetting__mdt`)",
+    "topic": "Custom Metadata",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you query custom settings (Hierarchy or List custom settings) in SOQL?",
+    "options": [
+      "Using the `__c` or `__settings` suffix (e.g., `SELECT SetupOwnerId, Value__c FROM MySetting__c`)",
+      "Using `__set` suffix",
+      "Custom settings can only be retrieved via Apex methods like `CustomSetting.getInstance()`",
+      "Using `__cust` suffix"
+    ],
+    "correctAnswer": "Using the `__c` or `__settings` suffix (e.g., `SELECT SetupOwnerId, Value__c FROM MySetting__c`)",
+    "topic": "Custom Settings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you query External Objects (Salesforce Connect) using standard SOQL?",
+    "options": [
+      "Yes, external objects support standard SOQL queries, though filtering and sorting capabilities depend on the external data provider capabilities",
+      "No, external objects require OData queries exclusively",
+      "Only via SOSL search",
+      "External objects cannot be queried in Apex"
+    ],
+    "correctAnswer": "Yes, external objects support standard SOQL queries, though filtering and sorting capabilities depend on the external data provider capabilities",
+    "topic": "External Objects",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the `USING SCOPE` option `delegated` used for in SOQL?",
+    "options": [
+      "Retrieves records that have been delegated to the current user (e.g., approval requests or tasks)",
+      "Retrieves records owned by subordinate users in role hierarchy",
+      "Retrieves records shared via manual sharing rules",
+      "Retrieves inactive user records"
+    ],
+    "correctAnswer": "Retrieves records that have been delegated to the current user (e.g., approval requests or tasks)",
+    "topic": "Clauses",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How does SOQL injection occur in Dynamic SOQL, and how do you prevent it?",
+    "options": [
+      "Occurs when user input is concatenated directly into query strings; prevented by using bind variables or String.escapeSingleQuotes()",
+      "Occurs when queries exceed 50,000 rows; prevented by using LIMIT",
+      "Occurs when FLS checks are omitted; prevented by WITH SECURITY_ENFORCED",
+      "Occurs when unindexed fields are queried; prevented by custom indexes"
+    ],
+    "correctAnswer": "Occurs when user input is concatenated directly into query strings; prevented by using bind variables or String.escapeSingleQuotes()",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which method is specifically recommended by Salesforce to sanitize dynamic strings against SOQL injection when bind variables cannot be used?",
+    "options": [
+      "String.escapeSingleQuotes()",
+      "String.escapeHtml4()",
+      "EncodingUtil.urlEncode()",
+      "Database.sanitize()"
+    ],
+    "correctAnswer": "String.escapeSingleQuotes()",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you query parent fields of a parent object across a polymorphic relationship (e.g., Task -> Who -> Account Name)?",
+    "options": [
+      "No, polymorphic relationships only allow traversing up to `Type` and direct polymorphic fields without multi-level parent traversal on the target",
+      "Yes, up to 5 levels",
+      "Yes, using casting syntax",
+      "Only if both target objects share identical fields"
+    ],
+    "correctAnswer": "No, polymorphic relationships only allow traversing up to `Type` and direct polymorphic fields without multi-level parent traversal on the target",
+    "topic": "Polymorphism",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the maximum number of child relationships that can be queried in a single SOQL query statement?",
+    "options": [
+      "Up to 20 child subqueries per query",
+      "Up to 1 child subquery per query",
+      "Up to 50 child subqueries per query",
+      "Unlimited"
+    ],
+    "correctAnswer": "Up to 20 child subqueries per query",
+    "topic": "Governors and Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the maximum number of rows that can be processed in total across all SOQL queries in a single asynchronous transaction (Batch Apex)?",
+    "options": [
+      "50,000,000 rows (cumulative across transaction)",
+      "50,000 rows",
+      "500,000 rows",
+      "Unlimited"
+    ],
+    "correctAnswer": "50,000,000 rows (cumulative across transaction)",
+    "topic": "Governors and Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How does the `FORMAT()` function interact with currency fields in multi-currency organizations when executed via REST API?",
+    "options": [
+      "It formats the currency amount according to the locale and appends the ISO currency code (or formats based on API header settings)",
+      "It strips the currency symbol entirely",
+      "It converts all currencies to USD automatically",
+      "It returns raw decimal values without formatting"
+    ],
+    "correctAnswer": "It formats the currency amount according to the locale and appends the ISO currency code (or formats based on API header settings)",
+    "topic": "Multi-Currency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What happens when you execute a query on `ContentDocumentLink` without filtering by `LinkedEntityId` or `ContentDocumentId`?",
+    "options": [
+      "It results in a non-selective query error because ContentDocumentLink requires a filter on LinkedEntityId or ContentDocumentId",
+      "It returns all file links in the organization",
+      "It returns a maximum of 200 records",
+      "It times out after 10 seconds"
+    ],
+    "correctAnswer": "It results in a non-selective query error because ContentDocumentLink requires a filter on LinkedEntityId or ContentDocumentId",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Which objects in Salesforce require specialized sharing queries or restriction rules rather than standard sharing evaluation?",
+    "options": [
+      "Objects like User, Pricebook2, Asset, or certain setup objects have unique sharing behaviors or are globally viewable",
+      "Only custom objects",
+      "All standard objects behave identically",
+      "Campaign members only"
+    ],
+    "correctAnswer": "Objects like User, Pricebook2, Asset, or certain setup objects have unique sharing behaviors or are globally viewable",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do Restriction Rules in Salesforce affect SOQL query results?",
+    "options": [
+      "They act as automated record-level security filters applied at the database level to SOQL queries for users matching criteria",
+      "They throw an exception if unauthorized records are queried",
+      "They log unauthorized query attempts to audit trails",
+      "They restrict the number of rows returned to 100"
+    ],
+    "correctAnswer": "They act as automated record-level security filters applied at the database level to SOQL queries for users matching criteria",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use `ORDER BY` on aggregate expression aliases in SOQL?",
+    "options": [
+      "Yes, you can order by aggregate aliases or expressions (e.g., GROUP BY Status ORDER BY COUNT(Id) DESC)",
+      "No, ordering on aggregate results is prohibited",
+      "Only if the alias is prefixed with colon",
+      "Only in API version 30 and below"
+    ],
+    "correctAnswer": "Yes, you can order by aggregate aliases or expressions (e.g., GROUP BY Status ORDER BY COUNT(Id) DESC)",
+    "topic": "Aggregate Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the significance of `SystemModstamp` versus `CreatedDate` or `LastModifiedDate` in SOQL query optimization?",
+    "options": [
+      "SystemModstamp is automatically indexed and changes whenever record data or related child records/system metadata updates, making it highly reliable for incremental data sync",
+      "SystemModstamp cannot be queried in WHERE clauses",
+      "CreatedDate is indexed while SystemModstamp is not",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "SystemModstamp is automatically indexed and changes whenever record data or related child records/system metadata updates, making it highly reliable for incremental data sync",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you query EventLogFiles using SOQL for Salesforce Event Monitoring?",
+    "options": [
+      "SELECT LogFile, LogFileLength, LogDate FROM EventLogFile WHERE EventType = 'Api' AND LogDate = TODAY",
+      "SELECT * FROM EventLog",
+      "SELECT Data FROM AuditTrail",
+      "Event logs cannot be queried via SOQL"
+    ],
+    "correctAnswer": "SELECT LogFile, LogFileLength, LogDate FROM EventLogFile WHERE EventType = 'Api' AND LogDate = TODAY",
+    "topic": "Event Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the restriction when querying `LogFile` field from `EventLogFile` in Apex?",
+    "options": [
+      "The LogFile field returns a Blob and can only be accessed or iterated carefully to prevent heap size exhaustion",
+      "LogFile cannot be queried in Apex, only via REST API",
+      "LogFile is encrypted and requires a private key",
+      "LogFile queries are limited to 1 per transaction"
+    ],
+    "correctAnswer": "The LogFile field returns a Blob and can only be accessed or iterated carefully to prevent heap size exhaustion",
+    "topic": "Event Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "Can you use bind variables for object names or field names in standard static SOQL?",
+    "options": [
+      "No, object and field names cannot be bind variables in static SOQL; they require Dynamic SOQL (Database.query)",
+      "Yes, bind variables work for any part of the query",
+      "Only for custom objects",
+      "Only in test classes"
+    ],
+    "correctAnswer": "No, object and field names cannot be bind variables in static SOQL; they require Dynamic SOQL (Database.query)",
+    "topic": "Dynamic SOQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "What is the impact of executing a SOQL query inside an Apex trigger loop (anti-pattern)?",
+    "options": [
+      "It quickly exhausts the SOQL queries governor limit (100 queries per transaction), causing a LimitException",
+      "It optimizes database retrieval through batching",
+      "It automatically caches query results for subsequent iterations",
+      "It causes deadlock exceptions"
+    ],
+    "correctAnswer": "It quickly exhausts the SOQL queries governor limit (100 queries per transaction), causing a LimitException",
+    "topic": "Governors and Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SOQL",
+    "question": "How do you correctly write a SOQL query to support bulkified Apex triggers?",
+    "options": [
+      "Query outside the trigger loop by collecting IDs into a Set and performing a single query using the IN operator (e.g., WHERE Id IN :accountIds)",
+      "Execute one query per trigger record",
+      "Use LIMIT 1 inside the loop",
+      "Use Database.query for every iteration"
+    ],
+    "correctAnswer": "Query outside the trigger loop by collecting IDs into a Set and performing a single query using the IN operator (e.g., WHERE Id IN :accountIds)",
+    "topic": "Apex Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

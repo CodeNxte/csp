@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the primary objective of a Red Team engagement compared to a standard vulnerability assessment?",
+    "options": [
+      "To identify all known software bugs in an application",
+      "To emulate real-world threat actors and test organizational defense",
+      "To patch as many system vulnerabilities as possible in a week",
+      "To ensure compliance with PCI-DSS standards"
+    ],
+    "correctAnswer": "To emulate real-world threat actors and test organizational defense",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "Which phase of the Cyber Kill Chain involves establishing a command and control (C2) channel?",
+    "options": [
+      "Reconnaissance",
+      "Exploitation",
+      "Command and Control",
+      "Actions on Objectives"
+    ],
+    "correctAnswer": "Command and Control",
+    "topic": "Kill Chain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What does OSINT stand for in the context of target reconnaissance?",
+    "options": [
+      "Open Source Intelligence",
+      "Operating System Internal Network Technology",
+      "Operational Security Incident Notification Tool",
+      "Offensive Security Internal Network Testing"
+    ],
+    "correctAnswer": "Open Source Intelligence",
+    "topic": "Reconnaissance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "Which protocol is commonly used by adversaries for covert command and control communication over standard web traffic?",
+    "options": [
+      "Telnet",
+      "HTTPS",
+      "FTP",
+      "SNMP"
+    ],
+    "correctAnswer": "HTTPS",
+    "topic": "Command and Control",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is phishing primarily used for during the initial access phase of an operation?",
+    "options": [
+      "Denial of service",
+      "Credible social engineering to gain execution or credentials",
+      "Encrypting target files for ransom",
+      "Scanning open ports on a firewall"
+    ],
+    "correctAnswer": "Credible social engineering to gain execution or credentials",
+    "topic": "Social Engineering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "In Windows environments, what is the purpose of Mimikatz?",
+    "options": [
+      "To scan the local network for active hosts",
+      "To extract plaintext passwords and Kerberos tickets from memory",
+      "To bypass local firewall rules",
+      "To monitor outgoing network traffic"
+    ],
+    "correctAnswer": "To extract plaintext passwords and Kerberos tickets from memory",
+    "topic": "Credential Access",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is 'living off the land' in offensive security?",
+    "options": [
+      "Using native administrative tools already present on the system to avoid detection",
+      "Living in the organization's physical server room during an engagement",
+      "Using open-source penetration testing frameworks exclusively",
+      "Relying on external cloud storage for malware staging"
+    ],
+    "correctAnswer": "Using native administrative tools already present on the system to avoid detection",
+    "topic": "Defense Evasion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What does the acronym MITRE ATT&CK stand for?",
+    "options": [
+      "Mainframe Integrated Threat Reconnaissance & Tactical Control Kit",
+      "Malicious Intent Tracking and Target Assessment Checklist",
+      "Adversarial Tactics, Techniques, and Common Knowledge",
+      "Advanced Threat Technology & Countermeasure Keys"
+    ],
+    "correctAnswer": "Adversarial Tactics, Techniques, and Common Knowledge",
+    "topic": "Frameworks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "Which of the following describes a 'water hole' attack?",
+    "options": [
+      "Poisoning local DNS servers on a target network",
+      "Compromising a specific website frequently visited by the target audience",
+      "Flooding an email gateway with spam attachments",
+      "Stealing physical water bottle data from executives"
+    ],
+    "correctAnswer": "Compromising a specific website frequently visited by the target audience",
+    "topic": "Initial Access",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the main goal of lateral movement?",
+    "options": [
+      "Moving physical hardware to another room",
+      "Expanding access across a network to reach high-value targets",
+      "Exfiltrating data directly to the internet",
+      "Downgrading encryption protocols"
+    ],
+    "correctAnswer": "Expanding access across a network to reach high-value targets",
+    "topic": "Lateral Movement",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "Which term describes hiding data or code inside another innocent-looking file, such as an image or audio file?",
+    "options": [
+      "Encryption",
+      "Obfuscation",
+      "Steganography",
+      "Compression"
+    ],
+    "correctAnswer": "Steganography",
+    "topic": "Defense Evasion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is a 'reverse shell'?",
+    "options": [
+      "A shell where the target machine connects back to the attacker's listener",
+      "A shell that reverts system patches automatically",
+      "A command prompt that only reads backwards",
+      "An encrypted shell used exclusively for legal compliance audits"
+    ],
+    "correctAnswer": "A shell where the target machine connects back to the attacker's listener",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "Which tool is widely known as a commercial adversary simulation and command-and-control platform?",
+    "options": [
+      "Wireshark",
+      "Cobalt Strike",
+      "Nmap",
+      "John the Ripper"
+    ],
+    "correctAnswer": "Cobalt Strike",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the purpose of establishing persistence?",
+    "options": [
+      "To maintain access to a compromised system across reboots and disruptions",
+      "To ensure the security team never finds the initial vulnerability",
+      "To persistently run malware at maximum CPU usage",
+      "To keep network latency low during data transfer"
+    ],
+    "correctAnswer": "To maintain access to a compromised system across reboots and disruptions",
+    "topic": "Persistence",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is exfiltration?",
+    "options": [
+      "The process of securely deleting logs from a compromised machine",
+      "The unauthorized transfer of data from a target network to an external location",
+      "The extraction of boot images from a virtual machine",
+      "The injection of shellcode into system memory"
+    ],
+    "correctAnswer": "The unauthorized transfer of data from a target network to an external location",
+    "topic": "Exfiltration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "How does Pass-the-Hash (PtH) function as an authentication attack technique?",
+    "options": [
+      "It cracks the plaintext password from an offline hash file using rainbow tables",
+      "It uses an NTLM or LanMan hash directly to authenticate to a service without knowing the plaintext password",
+      "It generates random hashes until a collision is found",
+      "It forces the domain controller to reset all user hashes"
+    ],
+    "correctAnswer": "It uses an NTLM or LanMan hash directly to authenticate to a service without knowing the plaintext password",
+    "topic": "Credential Access",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is Kerberoasting?",
+    "options": [
+      "Extracting TGT tickets from memory using a kernel driver",
+      "Requesting service tickets for service principal names (SPNs) and cracking them offline to recover user passwords",
+      "Flooding the Key Distribution Center with invalid auth requests to cause a denial of service",
+      "Intercepting AS-REP packets to perform a brute-force attack"
+    ],
+    "correctAnswer": "Requesting service tickets for service principal names (SPNs) and cracking them offline to recover user passwords",
+    "topic": "Active Directory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is domain poisoning or LLMNR/NBT-NS spoofing primarily used for?",
+    "options": [
+      "Bypassing web application firewalls",
+      "Capturing network authentication hashes by responding to local name resolution requests",
+      "Injecting malicious DLLs into running processes",
+      "Forcing a domain controller to downgrade its functional level"
+    ],
+    "correctAnswer": "Capturing network authentication hashes by responding to local name resolution requests",
+    "topic": "Network Attacks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is process injection, and why is it used by red teams?",
+    "options": [
+      "Running multiple scripts simultaneously to speed up enumeration",
+      "Executing code in the address space of another running process to evade security monitoring",
+      "Injecting packets into a live TCP stream to hijack a session",
+      "Adding new rules to the Windows Registry to persist execution"
+    ],
+    "correctAnswer": "Executing code in the address space of another running process to evade security monitoring",
+    "topic": "Defense Evasion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "In the context of red teaming and Active Directory, what is BloodHound used for?",
+    "options": [
+      "Automated vulnerability scanning of web applications",
+      "Mapping, visualizing, and analyzing Active Directory attack paths and relationships",
+      "Brute-forcing domain user accounts using GPU acceleration",
+      "Monitoring blue team defensive responses in real-time"
+    ],
+    "correctAnswer": "Mapping, visualizing, and analyzing Active Directory attack paths and relationships",
+    "topic": "Active Directory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the primary difference between a bind shell and a reverse shell?",
+    "options": [
+      "A bind shell uses UDP while a reverse shell uses TCP",
+      "A bind shell opens a listening port on the target for the attacker to connect to, whereas a reverse shell makes the target connect out to the attacker",
+      "A reverse shell requires administrative privileges, but a bind shell does not",
+      "A bind shell is encrypted by default, while a reverse shell is plaintext"
+    ],
+    "correctAnswer": "A bind shell opens a listening port on the target for the attacker to connect to, whereas a reverse shell makes the target connect out to the attacker",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is domain-fronting and how does it assist Command and Control traffic?",
+    "options": [
+      "Routing traffic through compromised routers at the perimeter of a network",
+      "Using different domain names for each stage of malware execution",
+      "Utilizing a high-reputation CDN to mask the true destination of C2 traffic within the TLS SNI and HTTP Host header",
+      "Spoofing the source IP address of C2 packets to bypass ingress filtering"
+    ],
+    "correctAnswer": "Utilizing a high-reputation CDN to mask the true destination of C2 traffic within the TLS SNI and HTTP Host header",
+    "topic": "Command and Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is an Access Control List (ACL) abuse in Active Directory?",
+    "options": [
+      "Disabling the Windows Firewall via group policy",
+      "Exploiting misconfigured permissions on AD objects that allow a lower-privileged user to modify high-privilege objects",
+      "Modifying local registry keys to bypass User Account Control (UAC)",
+      "Deleting security logs to hide malicious activity"
+    ],
+    "correctAnswer": "Exploiting misconfigured permissions on AD objects that allow a lower-privileged user to modify high-privilege objects",
+    "topic": "Active Directory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What does Living off the Land Binaries (Lolbins) refer to?",
+    "options": [
+      "Malicious executables disguised as benign system utilities",
+      "Legitimate, signed binaries native to the operating system that can be repurposed by attackers for malicious tasks",
+      "Binaries stored in temporary system folders to avoid antivirus scans",
+      "Open-source penetration testing tools compiled for Linux systems"
+    ],
+    "correctAnswer": "Legitimate, signed binaries native to the operating system that can be repurposed by attackers for malicious tasks",
+    "topic": "Defense Evasion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is AS-REP Roasting?",
+    "options": [
+      "Cracking encrypted service tickets gathered via Kerberos ticket granting service requests",
+      "Attacking accounts that do not require pre-authentication in Active Directory to obtain an AS-REP response containing a hash crackable offline",
+      "Flooding the Authentication Service with malformed requests to cause a crash",
+      "Stealing NTLM hashes by forcing an SMB connection to a malicious share"
+    ],
+    "correctAnswer": "Attacking accounts that do not require pre-authentication in Active Directory to obtain an AS-REP response containing a hash crackable offline",
+    "topic": "Active Directory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the purpose of obfuscating PowerShell scripts during execution?",
+    "options": [
+      "To compress the file size for faster payload delivery",
+      "To evade signature-based detection mechanisms and AMSI (Antimalware Scan Interface)",
+      "To convert Windows commands into Linux-compatible syntax",
+      "To ensure the script runs with SYSTEM level privileges automatically"
+    ],
+    "correctAnswer": "To evade signature-based detection mechanisms and AMSI (Antimalware Scan Interface)",
+    "topic": "Defense Evasion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "In red teaming, what is a 'beacon'?",
+    "options": [
+      "A hardware device plugged into a switch to sniff network packets",
+      "A payload that periodically calls back to a command and control server to check for instructions",
+      "An alert triggered by a SIEM when unauthorized scanning is detected",
+      "A wireless access point set up to capture corporate credentials"
+    ],
+    "correctAnswer": "A payload that periodically calls back to a command and control server to check for instructions",
+    "topic": "Command and Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is DLL hijacking?",
+    "options": [
+      "Replacing a legitimate DLL with a malicious one by leveraging search order vulnerabilities in applications",
+      "Intercepting network traffic exchanged between a DLL and an API",
+      "Injecting raw assembly into a loaded DLL in memory",
+      "Modifying the Windows registry to prevent DLLs from loading"
+    ],
+    "correctAnswer": "Replacing a legitimate DLL with a malicious one by leveraging search order vulnerabilities in applications",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the function of a red team 'stager'?",
+    "options": [
+      "A staging server used to host phishing campaign landing pages",
+      "A small payload designed to download and execute a larger, more complex payload on the target system",
+      "A physical staging area set up outside the target facility for social engineers",
+      "A tool used to organize findings into a report template"
+    ],
+    "correctAnswer": "A small payload designed to download and execute a larger, more complex payload on the target system",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is local privilege escalation (LPE)?",
+    "options": [
+      "Moving from a standard user account on one machine to a domain admin account across the network",
+      "Gaining initial access to a corporate network from an external IP address",
+      "Elevating a low-privileged user account to administrator or SYSTEM level on the same host",
+      "Bypassing network perimeter firewalls using covert tunneling"
+    ],
+    "correctAnswer": "Elevating a low-privileged user account to administrator or SYSTEM level on the same host",
+    "topic": "Privilege Escalation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "Explain how Golden Ticket attacks work in an Active Directory environment and how they achieve domain persistence.",
+    "options": [
+      "By stealing the Krbtgt account password hash, an attacker can forge valid Ticket Granting Tickets (TGTs) granting unrestricted access to any resource in the domain.",
+      "By exploiting a vulnerability in MS-RPC to promote a standard computer account to a Domain Controller.",
+      "By cracking the Administrator password using rainbow tables and logging in via Remote Desktop.",
+      "By injecting malicious code into the LSASS process and modifying Group Policy Objects."
+    ],
+    "correctAnswer": "By stealing the Krbtgt account password hash, an attacker can forge valid Ticket Granting Tickets (TGTs) granting unrestricted access to any resource in the domain.",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is a Silver Ticket attack, and how does it differ fundamentally from a Golden Ticket attack?",
+    "options": [
+      "A Silver Ticket forges a TGT for the entire domain, whereas a Golden Ticket forges a Service Ticket for a specific service.",
+      "A Silver Ticket forges a Service Ticket (TGS) for a specific service using a service account hash, whereas a Golden Ticket forges a TGT using the Krbtgt hash, granting domain-wide access.",
+      "A Silver Ticket requires administrative privileges on a Domain Controller, while a Golden Ticket can be executed from any standard workstation.",
+      "A Silver Ticket exploits Kerberos pre-authentication flaws, whereas Golden Tickets exploit ACL misconfigurations."
+    ],
+    "correctAnswer": "A Silver Ticket forges a Service Ticket (TGS) for a specific service using a service account hash, whereas a Golden Ticket forges a TGT using the Krbtgt hash, granting domain-wide access.",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "In advanced defense evasion, what is 'Direct System Calls' and why do red teams implement them?",
+    "options": [
+      "Executing shellcode directly from BIOS without loading an operating system",
+      "Bypassing user-mode API hooks placed by Endpoint Detection and Response (EDR) solutions by invoking kernel system service numbers (SSNs) directly from assembly",
+      "Using PowerShell commands instead of command prompt to avoid script logging",
+      "Routing network packets directly to the default gateway without ARP resolution"
+    ],
+    "correctAnswer": "Bypassing user-mode API hooks placed by Endpoint Detection and Response (EDR) solutions by invoking kernel system service numbers (SSNs) directly from assembly",
+    "topic": "Defense Evasion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is Unconstrained Delegation in Active Directory, and how can an attacker abuse it?",
+    "options": [
+      "A setting that allows a domain controller to delegate authentication to any server without restriction, allowing attackers who compromise the delegated server to capture TGTs of any user connecting to it.",
+      "A misconfiguration where any user can reset the domain administrator password.",
+      "A feature that permits plaintext password transmission across unencrypted LDAP channels.",
+      "A mechanism enabling workstations to cache credential hashes indefinitely in the registry."
+    ],
+    "correctAnswer": "A setting that allows a domain controller to delegate authentication to any server without restriction, allowing attackers who compromise the delegated server to capture TGTs of any user connecting to it.",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "How does User Account Control (UAC) bypass via COM object hijacking (e.g., eventvwr.msc) function?",
+    "options": [
+      "By forcing the system to reboot into Safe Mode with administrative privileges enabled",
+      "By exploiting auto-elevation binaries that load external COM objects without validating their paths, causing them to execute under a high-integrity process context",
+      "By injecting shellcode directly into the winlogon.exe process memory space",
+      "By modifying the Security Account Manager (SAM) registry hive directly from a standard user prompt"
+    ],
+    "correctAnswer": "By exploiting auto-elevation binaries that load external COM objects without validating their paths, causing them to execute under a high-integrity process context",
+    "topic": "Privilege Escalation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the mechanism behind a DCSync attack, and what privileges are required to perform it?",
+    "options": [
+      "Simulating a Domain Controller to request replication data using MS-DRSR APIs; requires Replicating Directory Changes rights (typically Domain Admin or Enterprise Admin).",
+      "Synchronizing local group policies with a rogue domain controller over SMBv1.",
+      "Cracking the Active Directory database file (NTDS.dit) offline using GPU clusters.",
+      "Forcing domain controllers to downgrade their NTLM protocol version."
+    ],
+    "correctAnswer": "Simulating a Domain Controller to request replication data using MS-DRSR APIs; requires Replicating Directory Changes rights (typically Domain Admin or Enterprise Admin).",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is reflective DLL injection, and how does it evade traditional disk-based and memory-based detection?",
+    "options": [
+      "It loads a DLL from memory rather than using the Windows API LoadLibrary function, avoiding disk writes and leaving minimal traces in standard process module lists.",
+      "It reflects inbound network packets back to the source to avoid firewall inspection.",
+      "It encrypts the PE header of a DLL on disk and decrypts it only during system shutdown.",
+      "It replaces system DLLs in the System32 directory while the operating system is offline."
+    ],
+    "correctAnswer": "It loads a DLL from memory rather than using the Windows API LoadLibrary function, avoiding disk writes and leaving minimal traces in standard process module lists.",
+    "topic": "Defense Evasion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "Explain how Constrained Delegation with Protocol Transition (S4U2Self / S4U2Proxy) can be abused for privilege escalation.",
+    "options": [
+      "An attacker with control of a service account configured for constrained delegation can use S4U2Self to obtain a service ticket for any user (including Domain Admins) to themselves, and S4U2Proxy to forward that ticket to another service.",
+      "It allows an unauthenticated user to execute arbitrary remote code execution exploits via SMB.",
+      "It forces the Key Distribution Center to issue arbitrary TGT tickets without cryptographic verification.",
+      "It downgrades Kerberos encryption to DES, allowing instant offline key recovery."
+    ],
+    "correctAnswer": "An attacker with control of a service account configured for constrained delegation can use S4U2Self to obtain a service ticket for any user (including Domain Admins) to themselves, and S4U2Proxy to forward that ticket to another service.",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is process hollowing, and what steps are typically involved in its execution?",
+    "options": [
+      "Terminating a process and restarting it with elevated privileges using a scheduled task",
+      "Creating a legitimate process in a suspended state, unmapping its memory image, allocating new memory within its space, writing malicious payload, and resuming execution",
+      "Injecting a malicious thread into an existing process and waiting for it to crash",
+      "Hooking Windows API functions to redirect process execution flow to external scripts"
+    ],
+    "correctAnswer": "Creating a legitimate process in a suspended state, unmapping its memory image, allocating new memory within its space, writing malicious payload, and resuming execution",
+    "topic": "Defense Evasion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "How does BloodHound leverage graph theory to identify complex attack paths in Active Directory?",
+    "options": [
+      "By calculating the shortest path between two random network hosts using Dijkstra's algorithm",
+      "By modeling Active Directory objects (users, computers, groups, ACLs) as nodes and edges, allowing algorithms to query compound privilege escalation chains (e.g., GenericAll -> AddMember -> DomainAdmin)",
+      "By running a genetic algorithm to mutate brute-force passwords until a domain admin account is found",
+      "By analyzing network packet capture graphs for anomalous authentication spikes"
+    ],
+    "correctAnswer": "By modeling Active Directory objects (users, computers, groups, ACLs) as nodes and edges, allowing algorithms to query compound privilege escalation chains (e.g., GenericAll -> AddMember -> DomainAdmin)",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is Application Whitelisting bypass via 'Squiblydoo' or 'Squiblytwo', and what Windows binaries are involved?",
+    "options": [
+      "Bypassing AppLocker using regsvr32.exe to execute remote COM scripting payloads (SCT files)",
+      "Bypassing Windows Defender using certutil.exe to download encoded binaries",
+      "Executing unauthorized PowerShell scripts using mshta.exe",
+      "Injecting malicious macros into Microsoft Word documents via rundll32.exe"
+    ],
+    "correctAnswer": "Bypassing AppLocker using regsvr32.exe to execute remote COM scripting payloads (SCT files)",
+    "topic": "Defense Evasion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is PKINIT in Active Directory, and how can it be leveraged in advanced certificate-based attacks (AD CS)?",
+    "options": [
+      "Public Key Cryptography for Initial Authentication; attackers can abuse misconfigured Certificate Templates (ESC1) to request certificates on behalf of other users, including Domain Admins, for domain persistence or authentication.",
+      "A protocol for encrypting Kerberos tickets using RSA-4096 keys stored on smart cards.",
+      "A method for authenticating domain controllers over IPsec tunnels using pre-shared keys.",
+      "A mechanism to enforce multi-factor authentication for remote desktop connections."
+    ],
+    "correctAnswer": "Public Key Cryptography for Initial Authentication; attackers can abuse misconfigured Certificate Templates (ESC1) to request certificates on behalf of other users, including Domain Admins, for domain persistence or authentication.",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is the primary risk associated with NTML Relay attacks, and how can SMB Signing mitigate it?",
+    "options": [
+      "NTLM Relay captures authentication traffic and forwards it to another service to gain unauthorized access; SMB Signing cryptographically signs SMB packets, preventing man-in-the-middle relay modifications.",
+      "NTLM Relay decrypts domain hashes offline; SMB Signing enforces strong AES encryption on all network shares.",
+      "NTLM Relay causes denial of service via packet flooding; SMB Signing limits maximum concurrent connection requests.",
+      "NTLM Relay forces protocol downgrades; SMB Signing disables insecure LANMAN authentication."
+    ],
+    "correctAnswer": "NTLM Relay captures authentication traffic and forwards it to another service to gain unauthorized access; SMB Signing cryptographically signs SMB packets, preventing man-in-the-middle relay modifications.",
+    "topic": "Network Attacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "How do EDR solutions detect memory injection techniques, and what advanced technique do red teams use to blind EDR user-mode hooks?",
+    "options": [
+      "EDRs monitor thread creation and memory allocation; red teams unhook DLLs (likentdll.dll) by reloading clean copies directly from disk into memory to remove API hooks.",
+      "EDRs scan disk files continuously; red teams use encryption to hide payloads on disk.",
+      "EDRs analyze network packet signatures; red teams use HTTPS tunneling exclusively.",
+      "EDRs track registry modifications; red teams avoid touching the registry entirely."
+    ],
+    "correctAnswer": "EDRs monitor thread creation and memory allocation; red teams unhook DLLs (likentdll.dll) by reloading clean copies directly from disk into memory to remove API hooks.",
+    "topic": "Defense Evasion",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Red Teaming",
+    "question": "What is a Skeleton Key attack in Active Directory, and how does it achieve stealthy persistence?",
+    "options": [
+      "It patches the LSASS process on a Domain Controller to accept a master password for any user account while still allowing valid authentications to succeed normally.",
+      "It installs a hidden backdoor service that listens on port 4444 for incoming reverse shells.",
+      "It modifies the Active Directory database schema to include an un-auditable master administrator account.",
+      "It forces all domain users to cache their plaintext passwords in the local user profile registry hive."
+    ],
+    "correctAnswer": "It patches the LSASS process on a Domain Controller to accept a master password for any user account while still allowing valid authentications to succeed normally.",
+    "topic": "Active Directory",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

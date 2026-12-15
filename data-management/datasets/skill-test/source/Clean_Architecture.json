@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Clean Architecture",
+    "question": "Who is the primary author credited with defining Clean Architecture?",
+    "options": [
+      "Martin Fowler",
+      "Robert C. Martin",
+      "Uncle Bob's assistant",
+      "Eric Evans"
+    ],
+    "correctAnswer": "Robert C. Martin",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the main goal of Clean Architecture?",
+    "options": [
+      "To make the code run faster",
+      "To separate concerns and achieve decoupling",
+      "To eliminate the need for databases",
+      "To minimize the number of files in a project"
+    ],
+    "correctAnswer": "To separate concerns and achieve decoupling",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "In Clean Architecture, what shape does the classic architectural diagram typically take?",
+    "options": [
+      "A pyramid",
+      "A series of concentric circles",
+      "A flat horizontal layer",
+      "A star topology"
+    ],
+    "correctAnswer": "A series of concentric circles",
+    "topic": "Diagrams",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "According to the Dependency Rule, source code dependencies must point in which direction?",
+    "options": [
+      "Outwards, toward low-level details",
+      "Inwards, toward high-level policies",
+      "Horizontally across modules",
+      "Randomly based on convenience"
+    ],
+    "correctAnswer": "Inwards, toward high-level policies",
+    "topic": "Dependency Rule",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Which layer sits at the absolute center of Clean Architecture?",
+    "options": [
+      "Controllers",
+      "Entities",
+      "Databases",
+      "Web UI"
+    ],
+    "correctAnswer": "Entities",
+    "topic": "Layers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What do Entities represent in Clean Architecture?",
+    "options": [
+      "Database tables",
+      "Enterprise-wide business rules",
+      "HTTP requests",
+      "User interface components"
+    ],
+    "correctAnswer": "Enterprise-wide business rules",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Which layer typically contains application-specific business rules?",
+    "options": [
+      "Use Cases",
+      "Frameworks and Drivers",
+      "UI",
+      "Database"
+    ],
+    "correctAnswer": "Use Cases",
+    "topic": "Use Cases",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Where do UI, frameworks, and databases reside in the concentric circles?",
+    "options": [
+      "In the innermost circle",
+      "In the Use Cases circle",
+      "In the outermost circle",
+      "Outside the architecture entirely"
+    ],
+    "correctAnswer": "In the outermost circle",
+    "topic": "Layers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "True or False: Business logic should know about the database it uses.",
+    "options": [
+      "True",
+      "False",
+      "Only in legacy systems",
+      "Only for relational databases"
+    ],
+    "correctAnswer": "False",
+    "topic": "Database Independence",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the primary benefit of making business logic independent of the UI?",
+    "options": [
+      "Easier testing and UI flexibility",
+      "Smaller bundle sizes",
+      "Faster CPU performance",
+      "Less memory consumption"
+    ],
+    "correctAnswer": "Easier testing and UI flexibility",
+    "topic": "Testability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Which of the following is considered an external detail in Clean Architecture?",
+    "options": [
+      "A business use case",
+      "An enterprise entity",
+      "A relational database",
+      "A domain model validator"
+    ],
+    "correctAnswer": "A relational database",
+    "topic": "Details",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What does a Controller do in the context of Clean Architecture?",
+    "options": [
+      "Executes direct database queries",
+      "Parses external input and passes it to a Use Case",
+      "Contains all core business logic",
+      "Renders HTML templates directly"
+    ],
+    "correctAnswer": "Parses external input and passes it to a Use Case",
+    "topic": "Interface Adapters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Why are frameworks treated as details in Clean Architecture?",
+    "options": [
+      "Because they change frequently and should not pollute business rules",
+      "Because they are free to use",
+      "Because they are written in C++",
+      "Because they slow down compilation"
+    ],
+    "correctAnswer": "Because they change frequently and should not pollute business rules",
+    "topic": "Frameworks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the role of Presenters in Interface Adapters?",
+    "options": [
+      "To format data from use cases for the UI",
+      "To fetch data from the database",
+      "To validate user credentials",
+      "To handle network routing"
+    ],
+    "correctAnswer": "To format data from use cases for the UI",
+    "topic": "Interface Adapters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Can an inner circle directly import classes or functions from an outer circle?",
+    "options": [
+      "Yes, always",
+      "No, never",
+      "Only if authorized by the lead architect",
+      "Only during testing phases"
+    ],
+    "correctAnswer": "No, never",
+    "topic": "Dependency Rule",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "How can a Use Case communicate with an outer circle (like a database or presenter) without violating the Dependency Rule?",
+    "options": [
+      "By using global variables",
+      "By using interfaces/ports",
+      "By direct method invocation",
+      "By writing to a shared file"
+    ],
+    "correctAnswer": "By using interfaces/ports",
+    "topic": "Dependency Inversion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the primary purpose of boundary interfaces in Clean Architecture?",
+    "options": [
+      "To enforce type safety at compile time",
+      "To invert dependencies between layers",
+      "To restrict access to public methods",
+      "To speed up HTTP requests"
+    ],
+    "correctAnswer": "To invert dependencies between layers",
+    "topic": "Boundaries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is a 'Model' or 'Data Transfer Object (DTO)' used for across architectural boundaries?",
+    "options": [
+      "To pass data structures without exposing internal entity behaviors",
+      "To map directly to database tables",
+      "To hold UI styling information",
+      "To manage multi-threading locks"
+    ],
+    "correctAnswer": "To pass data structures without exposing internal entity behaviors",
+    "topic": "DTOs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "In Clean Architecture, how should database schema changes affect the core business logic?",
+    "options": [
+      "They should require rewriting the use cases",
+      "They should have zero impact on the business logic",
+      "They should automatically update entity classes",
+      "They should break unit tests"
+    ],
+    "correctAnswer": "They should have zero impact on the business logic",
+    "topic": "Decoupling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Which layer is responsible for converting data from a database format into data structures usable by use cases?",
+    "options": [
+      "Frameworks and Drivers",
+      "Interface Adapters (Gateways/Repositories)",
+      "Entities",
+      "UI Components"
+    ],
+    "correctAnswer": "Interface Adapters (Gateways/Repositories)",
+    "topic": "Interface Adapters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What does the Dependency Inversion Principle (DIP) state in the context of Clean Architecture?",
+    "options": [
+      "High-level modules must depend on low-level modules",
+      "Abstractions must not depend on details; details must depend on abstractions",
+      "Classes should have only one reason to change",
+      "Functions should be small and do one thing"
+    ],
+    "correctAnswer": "Abstractions must not depend on details; details must depend on abstractions",
+    "topic": "SOLID",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "When building a web application using Clean Architecture, where should routing and HTTP parsing logic live?",
+    "options": [
+      "In the Use Cases layer",
+      "In the Entities layer",
+      "In the Frameworks and Drivers layer",
+      "In the Domain layer"
+    ],
+    "correctAnswer": "In the Frameworks and Drivers layer",
+    "topic": "Web Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Why is keeping UI frameworks out of the core business logic considered advantageous?",
+    "options": [
+      "It allows swapping UI frameworks (e.g., from React to Angular) without rewriting business logic",
+      "It prevents memory leaks in the browser",
+      "It reduces network latency",
+      "It makes CSS styling easier"
+    ],
+    "correctAnswer": "It allows swapping UI frameworks (e.g., from React to Angular) without rewriting business logic",
+    "topic": "Flexibility",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the role of a Repository interface placed within the Use Case layer?",
+    "options": [
+      "To define data persistence operations required by the use case without specifying the database technology",
+      "To execute SQL queries directly against a MySQL database",
+      "To cache HTTP responses in memory",
+      "To generate mock data for tests"
+    ],
+    "correctAnswer": "To define data persistence operations required by the use case without specifying the database technology",
+    "topic": "Repositories",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "Which of the following best describes 'Application Business Rules'?",
+    "options": [
+      "Rules that apply to any enterprise, regardless of the application",
+      "Rules specific to the automated system, defining use cases",
+      "Rules governing database indexing and partitioning",
+      "Rules defining user interface color schemes"
+    ],
+    "correctAnswer": "Rules specific to the automated system, defining use cases",
+    "topic": "Use Cases",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is a common symptom of violating Clean Architecture principles in a codebase?",
+    "options": [
+      "High test coverage and fast test execution",
+      "Database models leaking directly into the user interface",
+      "Strict separation of concerns",
+      "Independent deployment of features"
+    ],
+    "correctAnswer": "Database models leaking directly into the user interface",
+    "topic": "Anti-patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "How are cross-cutting concerns (like logging or security checks) typically handled in Clean Architecture without violating layer boundaries?",
+    "options": [
+      "Through decorators, middlewares, or interceptors in the outer layers or via explicit boundaries",
+      "By putting logging code inside every single entity",
+      "By using global static methods across all layers",
+      "By disabling logs in inner layers"
+    ],
+    "correctAnswer": "Through decorators, middlewares, or interceptors in the outer layers or via explicit boundaries",
+    "topic": "Cross-cutting Concerns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "In Clean Architecture, what is the purpose of mapping data models between layers (e.g., Entity to DTO)?",
+    "options": [
+      "To avoid tight coupling and prevent data structures from leaking implementation details across boundaries",
+      "To increase memory usage",
+      "To enforce strict database normalization",
+      "To make code execution slower and safer"
+    ],
+    "correctAnswer": "To avoid tight coupling and prevent data structures from leaking implementation details across boundaries",
+    "topic": "Data Mapping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the primary benefit of test-driving use cases in a Clean Architecture setup?",
+    "options": [
+      "Tests can run instantly in-memory without needing a real database or UI server",
+      "Tests automatically generate the UI",
+      "Tests require a running Kubernetes cluster",
+      "Tests ensure the database schema is correct"
+    ],
+    "correctAnswer": "Tests can run instantly in-memory without needing a real database or UI server",
+    "topic": "Testability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "When should database transaction management (commit/rollback) be handled in a Clean Architecture application?",
+    "options": [
+      "Directly inside the UI controller",
+      "In the Frameworks/Adapters or coordinated via use case boundaries using transaction wrappers",
+      "Inside the Entity constructors",
+      "It should never be handled"
+    ],
+    "correctAnswer": "In the Frameworks/Adapters or coordinated via use case boundaries using transaction wrappers",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "How does Clean Architecture address the 'Database-Driven Design' anti-pattern?",
+    "options": [
+      "By forcing developers to design the database schema before writing code",
+      "By placing the database as an outer detail rather than the core driver of the application",
+      "By eliminating databases entirely",
+      "By using only NoSQL databases"
+    ],
+    "correctAnswer": "By placing the database as an outer detail rather than the core driver of the application",
+    "topic": "Architecture Philosophy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "In a complex Clean Architecture system, how should data traversing multiple layers be handled if data structures differ significantly between layers?",
+    "options": [
+      "Share the exact same ORM model across all layers",
+      "Perform explicit mapping at each boundary using dedicated request/response models or DTOs",
+      "Use dynamic typing to bypass structure checks",
+      "Let inner layers depend on outer layer structures"
+    ],
+    "correctAnswer": "Perform explicit mapping at each boundary using dedicated request/response models or DTOs",
+    "topic": "Data Mapping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the architectural implication of passing an Active Record entity from an ORM directly into a Use Case?",
+    "options": [
+      "It tightly couples the business logic to the specific ORM and database schema, violating Clean Architecture",
+      "It optimizes query performance",
+      "It ensures type safety",
+      "It is the recommended best practice for enterprise systems"
+    ],
+    "correctAnswer": "It tightly couples the business logic to the specific ORM and database schema, violating Clean Architecture",
+    "topic": "Active Record vs Domain Model",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "How does the Common Closure Principle (CCP) relate to the component structure of Clean Architecture?",
+    "options": [
+      "Classes that change together for the same reason should be packaged together within the same architectural boundary",
+      "All classes should be placed in a single package",
+      "Components should contain unrelated classes to maximize reuse",
+      "Packages should be organized by technical layer only, ignoring business domains"
+    ],
+    "correctAnswer": "Classes that change together for the same reason should be packaged together within the same architectural boundary",
+    "topic": "Component Principles",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the role of the Interactor in Robert C. Martin's description of Clean Architecture?",
+    "options": [
+      "An implementation of a Use Case that orchestrates business rules and flow of data",
+      "An HTTP router handling incoming webhooks",
+      "A database migration script runner",
+      "A UI component rendering forms"
+    ],
+    "correctAnswer": "An implementation of a Use Case that orchestrates business rules and flow of data",
+    "topic": "Use Cases",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "How does Clean Architecture handle asynchronous event-driven architectures across boundaries?",
+    "options": [
+      "By defining event producer/consumer interfaces in the inner layers and implementing adapters in the outer layers",
+      "By letting inner layers directly call message broker SDKs like RabbitMQ",
+      "By ignoring asynchronous workflows",
+      "By storing events in global variables"
+    ],
+    "correctAnswer": "By defining event producer/consumer interfaces in the inner layers and implementing adapters in the outer layers",
+    "topic": "Event-Driven",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the Dependency Reuse Principle (DRP) and how does it impact Clean Architecture packaging?",
+    "options": [
+      "The classes in a component should be reusable together; fat components should not force users to depend on things they don't need",
+      "Reuse all code everywhere regardless of dependencies",
+      "Never reuse code across components",
+      "Depend on as many external libraries as possible"
+    ],
+    "correctAnswer": "The classes in a component should be reusable together; fat components should not force users to depend on things they don't need",
+    "topic": "Component Principles",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "In terms of component coupling, what does the Acyclic Dependencies Principle (ADP) prevent?",
+    "options": [
+      "Circular dependency cycles between components which make them impossible to compile and test independently",
+      "Too many classes in a single package",
+      "Database deadlocks",
+      "Memory leaks in garbage-collected languages"
+    ],
+    "correctAnswer": "Circular dependency cycles between components which make them impossible to compile and test independently",
+    "topic": "Component Coupling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "When implementing CQRS (Command Query Responsibility Segregation) within Clean Architecture, how should queries bypass or interact with use cases?",
+    "options": [
+      "Queries can use dedicated query handlers or read-model gateways that bypass heavy domain entities for performance, while maintaining boundary rules",
+      "Queries should directly query the UI layer",
+      "Queries must write to the database",
+      "Queries are forbidden in Clean Architecture"
+    ],
+    "correctAnswer": "Queries can use dedicated query handlers or read-model gateways that bypass heavy domain entities for performance, while maintaining boundary rules",
+    "topic": "CQRS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the main architectural challenge when applying Clean Architecture to microservices?",
+    "options": [
+      "Deciding whether service boundaries align with domain use cases or technical layers, and managing distributed transactions",
+      "Writing unit tests for entities",
+      "Choosing between REST and GraphQL",
+      "Configuring CSS frameworks"
+    ],
+    "correctAnswer": "Deciding whether service boundaries align with domain use cases or technical layers, and managing distributed transactions",
+    "topic": "Microservices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "How does Clean Architecture facilitate 'Partial Deferment of Architectural Decisions'?",
+    "options": [
+      "By designing core business logic so that framework, database, and transport mechanisms can be chosen late in the project lifecycle",
+      "By postponing writing tests until production release",
+      "By avoiding documentation",
+      "By using dynamic languages exclusively"
+    ],
+    "correctAnswer": "By designing core business logic so that framework, database, and transport mechanisms can be chosen late in the project lifecycle",
+    "topic": "Architecture Design",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the distinction between 'Boundary Interfaces' and 'Boundary Methods' in Clean Architecture communication?",
+    "options": [
+      "Boundary interfaces define the contract (ports) between layers, while boundary methods are the specific entry points invoked across those contracts",
+      "There is no functional distinction",
+      "Boundary interfaces are for UI, methods are for databases",
+      "Boundary methods are only used in testing"
+    ],
+    "correctAnswer": "Boundary interfaces define the contract (ports) between layers, while boundary methods are the specific entry points invoked across those contracts",
+    "topic": "Boundaries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "How should multi-tenant data isolation be structured across layers in a Clean Architecture application?",
+    "options": [
+      "Tenant context should be passed via request boundaries into use cases, allowing repository adapters to scope queries appropriately without contaminating business logic with tenant lookup mechanisms",
+      "Tenant checks must be hardcoded inside every UI component",
+      "Tenant IDs should be stored in global process memory",
+      "Tenant isolation is impossible in Clean Architecture"
+    ],
+    "correctAnswer": "Tenant context should be passed via request boundaries into use cases, allowing repository adapters to scope queries appropriately without contaminating business logic with tenant lookup mechanisms",
+    "topic": "Multi-tenancy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "What is the primary architectural risk of over-engineering a small application with strict Clean Architecture layers?",
+    "options": [
+      "Unnecessary boilerplate, excessive mapping overhead, and slowed feature delivery without proportional architectural benefit",
+      "Automatic failure of database migrations",
+      "Incompatibility with modern IDEs",
+      "Violation of object-oriented syntax rules"
+    ],
+    "correctAnswer": "Unnecessary boilerplate, excessive mapping overhead, and slowed feature delivery without proportional architectural benefit",
+    "topic": "Trade-offs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Clean Architecture",
+    "question": "In a Clean Architecture setup, how do Dependency Injection (DI) containers fit into the architecture?",
+    "options": [
+      "They belong in the outermost composition root layer to wire up dependencies and inject outer implementations into inner interfaces",
+      "They belong in the core Entities layer",
+      "They should be avoided completely",
+      "They replace use cases entirely"
+    ],
+    "correctAnswer": "They belong in the outermost composition root layer to wire up dependencies and inject outer implementations into inner interfaces",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

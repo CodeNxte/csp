@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the primary purpose of Docker Compose?",
+    "options": [
+      "To build single Docker images",
+      "To define and run multi-container Docker applications",
+      "To manage Kubernetes clusters",
+      "To monitor container CPU usage"
+    ],
+    "correctAnswer": "To define and run multi-container Docker applications",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which file format is used by default to configure Docker Compose?",
+    "options": [
+      "JSON",
+      "XML",
+      "YAML",
+      "INI"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the default filename for a Docker Compose configuration file?",
+    "options": [
+      "docker-compose.json",
+      "compose.yaml",
+      "dockerfile",
+      "container-config.yml"
+    ],
+    "correctAnswer": "compose.yaml",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command is used to start containers defined in a Docker Compose file in the background?",
+    "options": [
+      "docker-compose start",
+      "docker-compose up -d",
+      "docker-compose run",
+      "docker-compose init"
+    ],
+    "correctAnswer": "docker-compose up -d",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command stops and removes containers, networks, and volumes created by 'docker-compose up'?",
+    "options": [
+      "docker-compose stop",
+      "docker-compose rm",
+      "docker-compose down",
+      "docker-compose clean"
+    ],
+    "correctAnswer": "docker-compose down",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which key in a compose file is used to specify the Docker image for a service?",
+    "options": [
+      "container_name",
+      "image",
+      "build",
+      "source"
+    ],
+    "correctAnswer": "image",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you view the output logs of running containers in Docker Compose?",
+    "options": [
+      "docker-compose logs",
+      "docker-compose output",
+      "docker-compose status",
+      "docker-compose view"
+    ],
+    "correctAnswer": "docker-compose logs",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which keyword is used to map ports between the host machine and the container?",
+    "options": [
+      "expose",
+      "ports",
+      "links",
+      "mapping"
+    ],
+    "correctAnswer": "ports",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command lists the status of containers managed by Docker Compose?",
+    "options": [
+      "docker-compose list",
+      "docker-compose ps",
+      "docker-compose status",
+      "docker-compose show"
+    ],
+    "correctAnswer": "docker-compose ps",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which top-level element in a compose file defines the different applications components?",
+    "options": [
+      "containers",
+      "services",
+      "nodes",
+      "apps"
+    ],
+    "correctAnswer": "services",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'environment' key define in a service configuration?",
+    "options": [
+      "Operating system type",
+      "Environment variables",
+      "Network environment",
+      "Directory path"
+    ],
+    "correctAnswer": "Environment variables",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command builds or rebuilds services defined in the compose file?",
+    "options": [
+      "docker-compose make",
+      "docker-compose compile",
+      "docker-compose build",
+      "docker-compose create"
+    ],
+    "correctAnswer": "docker-compose build",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you scale a specific service in Docker Compose?",
+    "options": [
+      "docker-compose scale service=3",
+      "docker-compose up --scale service=3",
+      "docker-compose resize service 3",
+      "docker-compose grow service 3"
+    ],
+    "correctAnswer": "docker-compose up --scale service=3",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which instruction specifies a path to a Dockerfile for building an image locally?",
+    "options": [
+      "file",
+      "dockerfile",
+      "build",
+      "context"
+    ],
+    "correctAnswer": "build",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command stops running services without removing them?",
+    "options": [
+      "docker-compose halt",
+      "docker-compose pause",
+      "docker-compose stop",
+      "docker-compose down"
+    ],
+    "correctAnswer": "docker-compose stop",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command restarts stopped services?",
+    "options": [
+      "docker-compose restart",
+      "docker-compose reboot",
+      "docker-compose reload",
+      "docker-compose refresh"
+    ],
+    "correctAnswer": "docker-compose restart",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the 'volumes' top-level element?",
+    "options": [
+      "To store logs",
+      "To define persistent storage volumes",
+      "To allocate memory",
+      "To set up networking"
+    ],
+    "correctAnswer": "To define persistent storage volumes",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command validates and parses the Docker Compose file?",
+    "options": [
+      "docker-compose check",
+      "docker-compose validate",
+      "docker-compose config",
+      "docker-compose test"
+    ],
+    "correctAnswer": "docker-compose config",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does 'docker-compose pull' do?",
+    "options": [
+      "Pulls code from Git",
+      "Downloads newer versions of service images",
+      "Downloads volumes",
+      "Extracts container archives"
+    ],
+    "correctAnswer": "Downloads newer versions of service images",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which property allows you to assign a custom name to a container?",
+    "options": [
+      "title",
+      "hostname",
+      "container_name",
+      "id"
+    ],
+    "correctAnswer": "container_name",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which option allows running a one-off command on a service?",
+    "options": [
+      "docker-compose exec",
+      "docker-compose run",
+      "docker-compose start",
+      "docker-compose cmd"
+    ],
+    "correctAnswer": "docker-compose run",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the primary language used to write Docker Compose files?",
+    "options": [
+      "Python",
+      "JSON",
+      "YAML",
+      "Bash"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command runs a command inside a running container?",
+    "options": [
+      "docker-compose run",
+      "docker-compose exec",
+      "docker-compose attach",
+      "docker-compose enter"
+    ],
+    "correctAnswer": "docker-compose exec",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you specify a custom compose file name when running commands?",
+    "options": [
+      "-f filename.yml",
+      "--file filename.yml",
+      "Both -f and --file work",
+      "-c filename.yml"
+    ],
+    "correctAnswer": "Both -f and --file work",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'networks' top-level element configure?",
+    "options": [
+      "Internet service provider",
+      "Docker networks for communication between services",
+      "Firewall rules",
+      "DNS servers"
+    ],
+    "correctAnswer": "Docker networks for communication between services",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which version string was historically required at the top of older docker-compose files?",
+    "options": [
+      "version: '3.8'",
+      "docker: '1.0'",
+      "compose: 'v2'",
+      "api: 'latest'"
+    ],
+    "correctAnswer": "version: '3.8'",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you follow log output in real-time using Docker Compose?",
+    "options": [
+      "docker-compose logs -f",
+      "docker-compose logs --follow",
+      "Both are correct",
+      "docker-compose tail"
+    ],
+    "correctAnswer": "Both are correct",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command removes stopped containers and unused networks/images?",
+    "options": [
+      "docker-compose prune",
+      "docker-compose clean",
+      "docker-compose system prune",
+      "docker-compose rm --all"
+    ],
+    "correctAnswer": "docker-compose system prune",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'restart: always' policy do?",
+    "options": [
+      "Restarts the container only on system reboot",
+      "Restarts the container whenever it exits",
+      "Restarts the container every hour",
+      "Never restarts the container"
+    ],
+    "correctAnswer": "Restarts the container whenever it exits",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which option forces Docker Compose to recreate containers even if configuration hasn't changed?",
+    "options": [
+      "--force",
+      "--recreate",
+      "--force-recreate",
+      "--renew"
+    ],
+    "correctAnswer": "--force-recreate",
+    "topic": "CLI Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How does Docker Compose handle environment variable substitution in compose files by default?",
+    "options": [
+      "Using $VARIABLE or ${VARIABLE}",
+      "Using {{VARIABLE}}",
+      "Using %VARIABLE%",
+      "Using #VARIABLE#"
+    ],
+    "correctAnswer": "Using $VARIABLE or ${VARIABLE}",
+    "topic": "Environment Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the 'env_file' configuration option?",
+    "options": [
+      "To specify a file containing build arguments",
+      "To read environment variables from a separate file",
+      "To export container logs to a file",
+      "To mount a configuration volume"
+    ],
+    "correctAnswer": "To read environment variables from a separate file",
+    "topic": "Environment Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you pass a default value to an environment variable in a compose file if it is not set in the environment?",
+    "options": [
+      "${VAR:-default}",
+      "${VAR:=default}",
+      "VAR=default",
+      "${VAR?default}"
+    ],
+    "correctAnswer": "${VAR:-default}",
+    "topic": "Environment Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'depends_on' configuration option do?",
+    "options": [
+      "Ensures exact container build order",
+      "Expresses startup dependency between services",
+      "Links network ports automatically",
+      "Mounts shared volumes between dependent services"
+    ],
+    "correctAnswer": "Expresses startup dependency between services",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Does 'depends_on' wait for a database container to be fully ready to accept connections by default?",
+    "options": [
+      "Yes, always",
+      "No, it only waits for the container to start unless healthchecks are configured",
+      "Yes, if using version 3.8+",
+      "No, depends_on has been deprecated"
+    ],
+    "correctAnswer": "No, it only waits for the container to start unless healthchecks are configured",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How are multiple compose files combined when running a command?",
+    "options": [
+      "docker-compose -f file1.yml -f file2.yml up",
+      "docker-compose up file1.yml file2.yml",
+      "docker-compose merge file1.yml file2.yml",
+      "docker-compose combine -f file1,file2"
+    ],
+    "correctAnswer": "docker-compose -f file1.yml -f file2.yml up",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of anonymous volumes in Docker Compose?",
+    "options": [
+      "Volumes created without a explicit host path or name, often for generated data",
+      "Volumes that encrypt all container data",
+      "Temporary volumes that persist across reboots",
+      "Volumes shared across all docker hosts"
+    ],
+    "correctAnswer": "Volumes created without a explicit host path or name, often for generated data",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which restart policy restarts a container only when it exits with a non-zero exit status?",
+    "options": [
+      "always",
+      "on-failure",
+      "unless-stopped",
+      "conditional"
+    ],
+    "correctAnswer": "on-failure",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the default driver used by Docker Compose when creating networks?",
+    "options": [
+      "overlay",
+      "macvlan",
+      "bridge",
+      "host"
+    ],
+    "correctAnswer": "bridge",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do containers resolve each other's addresses within a custom Docker Compose network?",
+    "options": [
+      "Via IP addresses assigned dynamically",
+      "By service name as a DNS hostname",
+      "Through the host machine's DNS server",
+      "Using static MAC address mapping"
+    ],
+    "correctAnswer": "By service name as a DNS hostname",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'profiles' feature in Docker Compose allow you to do?",
+    "options": [
+      "Set user security permissions",
+      "Group services together so they only start under specific conditions or profiles",
+      "Define different CPU resource profiles",
+      "Switch between development and production environments automatically"
+    ],
+    "correctAnswer": "Group services together so they only start under specific conditions or profiles",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command builds images without using cache?",
+    "options": [
+      "docker-compose build --clean",
+      "docker-compose build --no-cache",
+      "docker-compose build --fresh",
+      "docker-compose build --uncached"
+    ],
+    "correctAnswer": "docker-compose build --no-cache",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you pass build-time variables (ARG) in Docker Compose?",
+    "options": [
+      "Using the 'args' property under the 'build' section",
+      "Using environment variables exclusively",
+      "Using the 'build_args' top-level key",
+      "Using passing parameters in the image string"
+    ],
+    "correctAnswer": "Using the 'args' property under the 'build' section",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the difference between 'docker-compose down' and 'docker-compose down -v'?",
+    "options": [
+      "-v removes named volumes declared in the volumes section",
+      "-v deletes the compose file",
+      "-v removes all unused Docker images",
+      "-v restarts instead of stopping"
+    ],
+    "correctAnswer": "-v removes named volumes declared in the volumes section",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you specify a health check for a service in a compose file?",
+    "options": [
+      "Using the 'healthcheck' property with test, interval, timeout, etc.",
+      "Using the 'monitor' keyword",
+      "Using 'status_check' sub-key",
+      "Using external healthcheck scripts only"
+    ],
+    "correctAnswer": "Using the 'healthcheck' property with test, interval, timeout, etc.",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the 'expose' key in a service configuration?",
+    "options": [
+      "Publishes ports to the host machine",
+      "Exposes ports to linked services on the network without publishing them to the host",
+      "Makes ports accessible via public internet",
+      "Opens ports for debugging purposes"
+    ],
+    "correctAnswer": "Exposes ports to linked services on the network without publishing them to the host",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How does Docker Compose derive the default project name if not explicitly specified?",
+    "options": [
+      "From the hostname of the machine",
+      "FromName of the parent directory containing the compose file",
+      "From the 'name' field in the system environment",
+      "It generates a random UUID"
+    ],
+    "correctAnswer": "FromName of the parent directory containing the compose file",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you override the default project name?",
+    "options": [
+      "Using the -p or --project-name command line option",
+      "Using COMPOSE_PROJECT_NAME environment variable",
+      "Both are valid methods",
+      "Only by renaming the root directory"
+    ],
+    "correctAnswer": "Both are valid methods",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the 'extra_hosts' configuration option?",
+    "options": [
+      "To add hostname mappings to the container's /etc/hosts file",
+      "To configure secondary Docker daemon hosts",
+      "To specify backup servers",
+      "To route traffic to external proxies"
+    ],
+    "correctAnswer": "To add hostname mappings to the container's /etc/hosts file",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the function of the 'deploy' configuration section in Docker Compose?",
+    "options": [
+      "Specifies deployment and resource constraints, primarily used in swarm mode or modern compose",
+      "Deploys code directly from GitHub",
+      "Uploads images to Docker Hub",
+      "Deploys cloud infrastructure"
+    ],
+    "correctAnswer": "Specifies deployment and resource constraints, primarily used in swarm mode or modern compose",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you limit a service's memory usage in a compose file?",
+    "options": [
+      "mem_limit: 512m",
+      "memory: 512m under deploy.resources.limits",
+      "Both are valid depending on compose format version",
+      "max_memory: 512m"
+    ],
+    "correctAnswer": "Both are valid depending on compose format version",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'read_only: true' setting do for a service?",
+    "options": [
+      "Mounts the container's root filesystem as read-only",
+      "Makes environment variables read-only",
+      "Prevents writing logs",
+      "Makes all mounted volumes read-only automatically"
+    ],
+    "correctAnswer": "Mounts the container's root filesystem as read-only",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the role of an '.env' file in Docker Compose?",
+    "options": [
+      "It sets environment variables for the containers at runtime",
+      "It sets default environment variables for variable substitution in the compose file itself",
+      "It stores database credentials securely",
+      "It defines container networking parameters"
+    ],
+    "correctAnswer": "It sets default environment variables for variable substitution in the compose file itself",
+    "topic": "Environment Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command shows containers that are currently paused or stopped as well as running ones?",
+    "options": [
+      "docker-compose ps -a",
+      "docker-compose list --all",
+      "docker-compose status --complete",
+      "docker-compose ps --stopped"
+    ],
+    "correctAnswer": "docker-compose ps -a",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you target a single service when running 'docker-compose up'?",
+    "options": [
+      "docker-compose up [service_name]",
+      "docker-compose start [service_name]",
+      "docker-compose run [service_name]",
+      "docker-compose service [service_name] up"
+    ],
+    "correctAnswer": "docker-compose up [service_name]",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does 'docker-compose top' display?",
+    "options": [
+      "CPU and memory statistics for all services",
+      "The running processes of each service container",
+      "Network bandwidth usage",
+      "Top active Docker volumes"
+    ],
+    "correctAnswer": "The running processes of each service container",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the 'sysctls' configuration parameter?",
+    "options": [
+      "To configure kernel parameters inside the container",
+      "To execute systemctl commands",
+      "To manage system logging",
+      "To control host system services"
+    ],
+    "correctAnswer": "To configure kernel parameters inside the container",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How is Docker Compose V2 implemented compared to Docker Compose V1?",
+    "options": [
+      "It is written in Python as a separate script",
+      "It is integrated directly into the Docker CLI as a Go plugin ('docker compose')",
+      "It runs entirely inside a Kubernetes cluster",
+      "It is a browser-based extension"
+    ],
+    "correctAnswer": "It is integrated directly into the Docker CLI as a Go plugin ('docker compose')",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'restart: unless-stopped' policy do?",
+    "options": [
+      "Restarts container always except when explicitly stopped by user",
+      "Never restarts container",
+      "Restarts only on system boot",
+      "Restarts only if an error occurs"
+    ],
+    "correctAnswer": "Restarts container always except when explicitly stopped by user",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "Which command removes all stopped containers, unused networks, and dangling images associated with the compose project?",
+    "options": [
+      "docker-compose rm",
+      "docker-compose down --rmi all",
+      "docker-compose down --remove-orphans",
+      "docker-compose prune"
+    ],
+    "correctAnswer": "docker-compose down --remove-orphans",
+    "topic": "CLI Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "In advanced healthcheck configuration, what does 'condition: service_healthy' under 'depends_on' achieve?",
+    "options": [
+      "It waits until the dependent service reports a healthy status via its healthcheck",
+      "It checks if the service container exists",
+      "It ensures the network is healthy",
+      "It pings the service IP address"
+    ],
+    "correctAnswer": "It waits until the dependent service reports a healthy status via its healthcheck",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you reference an externally created Docker network in a compose file so that Compose doesn't try to create it?",
+    "options": [
+      "external: true under the network definition",
+      "type: external under networks",
+      "shared: true",
+      "external_network: yes"
+    ],
+    "correctAnswer": "external: true under the network definition",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the exact syntax for specifying a named volume with an external driver (e.g., local storage plugin) in a compose file?",
+    "options": [
+      "driver: custom-driver\n  driver_opts: ...",
+      "volume_driver: custom",
+      "external_driver: true",
+      "storage: custom"
+    ],
+    "correctAnswer": "driver: custom-driver\n  driver_opts: ...",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "When extending services using the extension fields (often called YAML anchors/aliases with '&' and '*'), how does Docker Compose handle merging lists like 'ports' or 'environment'?",
+    "options": [
+      "Lists are appended or overwritten depending on syntax, but standard YAML anchors overwrite scalar keys and replace or merge lists depending on specification",
+      "Lists are automatically concatenated without duplicates",
+      "YAML anchors do not support lists",
+      "Lists throw a compilation error"
+    ],
+    "correctAnswer": "Lists are appended or overwritten depending on syntax, but standard YAML anchors overwrite scalar keys and replace or merge lists depending on specification",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the top-level 'include' feature introduced in recent Compose specification versions?",
+    "options": [
+      "To include other Compose files modularly within a main Compose file",
+      "To include external shell scripts",
+      "To import environment files",
+      "To download remote Docker images"
+    ],
+    "correctAnswer": "To include other Compose files modularly within a main Compose file",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How does setting 'init: true' for a service affect the container?",
+    "options": [
+      "It runs an init process (like tini) as PID 1 inside the container to reap zombie processes and forward signals properly",
+      "It initializes the database automatically",
+      "It runs the Dockerfile entrypoint twice",
+      "It initializes container networking"
+    ],
+    "correctAnswer": "It runs an init process (like tini) as PID 1 inside the container to reap zombie processes and forward signals properly",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the behavior of 'docker-compose up --build' regarding existing running containers for the specified services?",
+    "options": [
+      "It stops, rebuilds images, and recreates the containers",
+      "It fails if containers are already running",
+      "It rebuilds images in the background without affecting running containers",
+      "It restarts containers without rebuilding"
+    ],
+    "correctAnswer": "It stops, rebuilds images, and recreates the containers",
+    "topic": "CLI Commands",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "When using multiple compose files (e.g., docker-compose.yml and docker-compose.override.yml), how does Docker Compose merge the 'volumes' definitions?",
+    "options": [
+      "Volume definitions are merged by volume name; duplicate names in override replace previous definitions",
+      "Override volumes are completely ignored",
+      "All volumes are duplicated",
+      "It throws a collision error"
+    ],
+    "correctAnswer": "Volume definitions are merged by volume name; duplicate names in override replace previous definitions",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the exact mechanism by which Docker Compose communicates with the Docker daemon?",
+    "options": [
+      "Via the Docker Remote API using Unix sockets or TCP/TLS",
+      "Via direct kernel system calls",
+      "Via SSH tunneling exclusively",
+      "Via containerized REST proxies"
+    ],
+    "correctAnswer": "Via the Docker Remote API using Unix sockets or TCP/TLS",
+    "topic": "Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you configure secret management in Docker Compose for production-grade secure deployment without plain-text exposure in environment variables?",
+    "options": [
+      "Using the top-level 'secrets' configuration mapped into containers via files",
+      "Using encrypted YAML strings",
+      "Using Docker Hub token injection",
+      "Using base64 encoding in environment keys"
+    ],
+    "correctAnswer": "Using the top-level 'secrets' configuration mapped into containers via files",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the difference between defining ports using short syntax ('- \"8080:80\"') vs long syntax ('target: 80, published: 8080, protocol: tcp, mode: host')?",
+    "options": [
+      "Long syntax supports advanced parameters like protocol, host IP binding mode, and publish mode (ingress vs host)",
+      "Short syntax is deprecated",
+      "Long syntax only works in swarm mode",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Long syntax supports advanced parameters like protocol, host IP binding mode, and publish mode (ingress vs host)",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you prevent Docker Compose from stopping dependent services when you stop a parent service?",
+    "options": [
+      "Docker Compose stops services based on the command given; stopping one service via 'stop' does not automatically stop its dependencies unless 'down' is used across the project",
+      "Using --no-deps flag on stop",
+      "Using isolate: true",
+      "Dependencies cannot be isolated"
+    ],
+    "correctAnswer": "Docker Compose stops services based on the command given; stopping one service via 'stop' does not automatically stop its dependencies unless 'down' is used across the project",
+    "topic": "CLI Commands",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'develop' configuration block enable in modern Docker Compose?",
+    "options": [
+      "Watch rules for automatic file synchronization and container rebuilding/restarting during development",
+      "Production debugging mode",
+      "Automated unit test execution",
+      "Code linting before build"
+    ],
+    "correctAnswer": "Watch rules for automatic file synchronization and container rebuilding/restarting during development",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "In a custom network configuration, what does 'internal: true' accomplish for a Docker Compose network?",
+    "options": [
+      "Restricts external external connectivity (blocks outbound internet access from containers on that network)",
+      "Allows only internal loopback traffic",
+      "Encrypts all network packets",
+      "Isolates containers from each other"
+    ],
+    "correctAnswer": "Restricts external external connectivity (blocks outbound internet access from containers on that network)",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you override the container's default entrypoint specified in its Dockerfile from within a Docker Compose file?",
+    "options": [
+      "Using the 'entrypoint' property with a string or list format",
+      "Using the 'command' property exclusively",
+      "Using 'override_entrypoint: true'",
+      "Entrypoint cannot be overridden in Compose"
+    ],
+    "correctAnswer": "Using the 'entrypoint' property with a string or list format",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the 'credential_spec' configuration property in a service?",
+    "options": [
+      "To configure managed service accounts or group Managed Service Accounts (gMSA) on Windows containers",
+      "To store Docker Hub credentials",
+      "To authenticate with private Git repositories",
+      "To manage SSH keys"
+    ],
+    "correctAnswer": "To configure managed service accounts or group Managed Service Accounts (gMSA) on Windows containers",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How does `docker compose watch` differ from traditional file-watching tools?",
+    "options": [
+      "It is built directly into Compose V2, offering synchronized file syncing, image rebuilding, and service restarting based on compose file rules",
+      "It requires external Python daemons",
+      "It only works with Node.js applications",
+      "It replaces the Docker daemon socket"
+    ],
+    "correctAnswer": "It is built directly into Compose V2, offering synchronized file syncing, image rebuilding, and service restarting based on compose file rules",
+    "topic": "CLI Commands",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What happens when you specify multiple network interfaces for a single container service in Docker Compose?",
+    "options": [
+      "The container joins all specified networks and can communicate across all of them",
+      "Only the last network in the list is applied",
+      "Docker Compose throws a network conflict error",
+      "The container alternates interfaces randomly"
+    ],
+    "correctAnswer": "The container joins all specified networks and can communicate across all of them",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the exact evaluation order when Docker Compose looks for environment variables for substitution?",
+    "options": [
+      "Process environment -> .env file in project directory",
+      ".env file -> Process environment",
+      "System configuration -> Docker daemon -> .env",
+      "Hardcoded compose defaults -> Process environment"
+    ],
+    "correctAnswer": "Process environment -> .env file in project directory",
+    "topic": "Environment Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you pass device mappings (such as a GPU or USB device) to a container in Docker Compose?",
+    "options": [
+      "Using the 'devices' configuration option listing host-to-container paths",
+      "Using the 'hardware' key",
+      "Using 'ports' mapping",
+      "Devices cannot be passed via Compose"
+    ],
+    "correctAnswer": "Using the 'devices' configuration option listing host-to-container paths",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the function of the 'ipc: host' setting in a service configuration?",
+    "options": [
+      "Shares the host's IPC (Inter-Process Communication) namespace with the container",
+      "Enables inter-container TCP communication",
+      "Uses shared memory for logs",
+      "Disables all container IPC mechanisms"
+    ],
+    "correctAnswer": "Shares the host's IPC (Inter-Process Communication) namespace with the container",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How does Docker Compose handle orphan containers when running `docker-compose up`?",
+    "options": [
+      "Containers that were created for services no longer present in the compose file are left running unless `--remove-orphans` is specified",
+      "Orphan containers are automatically deleted",
+      "Compose halts execution with an error",
+      "Orphan containers are restarted"
+    ],
+    "correctAnswer": "Containers that were created for services no longer present in the compose file are left running unless `--remove-orphans` is specified",
+    "topic": "CLI Commands",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the purpose of the 'shm_size' configuration parameter?",
+    "options": [
+      "To configure the size of /dev/shm (shared memory) inside the container",
+      "To set the shell timeout size",
+      "To limit swap memory size",
+      "To allocate shared storage volume size"
+    ],
+    "correctAnswer": "To configure the size of /dev/shm (shared memory) inside the container",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "When defining dynamic scaling with `replicas` in a compose file under `deploy`, which Docker execution mode is natively required for full multi-node orchestration?",
+    "options": [
+      "Docker Swarm mode",
+      "Kubernetes mode",
+      "Standard standalone Docker daemon",
+      "Docker Enterprise Server"
+    ],
+    "correctAnswer": "Docker Swarm mode",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How can you specify custom DNS servers for containers in a Docker Compose file?",
+    "options": [
+      "Using the 'dns' option with a list of IP addresses under the service configuration",
+      "Using the 'nameserver' top-level key",
+      "Using network configuration options exclusively",
+      "DNS cannot be customized in Compose"
+    ],
+    "correctAnswer": "Using the 'dns' option with a list of IP addresses under the service configuration",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What does the 'volume_driver' property at the service level specify?",
+    "options": [
+      "The driver to use for volumes defined locally within that service if not using the top-level volumes section",
+      "The filesystem driver for host mounts",
+      "The network storage driver",
+      "The backup driver"
+    ],
+    "correctAnswer": "The driver to use for volumes defined locally within that service if not using the top-level volumes section",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the effect of setting 'privileged: true' on a service container?",
+    "options": [
+      "Gives the container full access to all host devices and disables kernel security restrictions",
+      "Grants root user privileges inside the application only",
+      "Allows running Docker commands inside the container (Docker-in-Docker)",
+      "Both gives full device access and enables Docker-in-Docker capabilities"
+    ],
+    "correctAnswer": "Both gives full device access and enables Docker-in-Docker capabilities",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "How do you specify a custom pull policy (e.g., 'always', 'never', 'missing') in a service configuration?",
+    "options": [
+      "Using the 'pull_policy' attribute",
+      "Using 'image_pull: always'",
+      "Using CLI flags only",
+      "Using the 'build' policy parameter"
+    ],
+    "correctAnswer": "Using the 'pull_policy' attribute",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker Compose",
+    "question": "What is the primary role of the Compose Specification (compose-spec)?",
+    "options": [
+      "An open standard defining the multi-container Docker application file format across multiple orchestration engines",
+      "A proprietary specification owned exclusively by Docker Inc.",
+      "A configuration standard for Kubernetes manifests",
+      "A Python library definition"
+    ],
+    "correctAnswer": "An open standard defining the multi-container Docker application file format across multiple orchestration engines",
+    "topic": "Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

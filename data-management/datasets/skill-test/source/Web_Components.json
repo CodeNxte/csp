@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Web Components",
+    "question": "Which of the following is NOT a core technology of Web Components?",
+    "options": [
+      "Custom Elements",
+      "Shadow DOM",
+      "HTML Templates",
+      "Virtual DOM"
+    ],
+    "correctAnswer": "Virtual DOM",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which HTML element is used to declare a template whose contents are not rendered immediately when the page loads?",
+    "options": [
+      "<script>",
+      "<template>",
+      "<slot>",
+      "<shadow>"
+    ],
+    "correctAnswer": "<template>",
+    "topic": "HTML Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which method is called on a Custom Element when it is inserted into the DOM?",
+    "options": [
+      "connectedCallback()",
+      "disconnectedCallback()",
+      "attributeChangedCallback()",
+      "adoptedCallback()"
+    ],
+    "correctAnswer": "connectedCallback()",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What function is used to register a custom element with the browser?",
+    "options": [
+      "customElements.define()",
+      "document.registerElement()",
+      "window.defineComponent()",
+      "customElements.register()"
+    ],
+    "correctAnswer": "customElements.define()",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the primary purpose of the Shadow DOM?",
+    "options": [
+      "Encapsulation of styles and markup",
+      "Faster network requests",
+      "Server-side rendering",
+      "State management"
+    ],
+    "correctAnswer": "Encapsulation of styles and markup",
+    "topic": "Shadow DOM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which element acts as a placeholder inside a Shadow DOM where external HTML can be inserted?",
+    "options": [
+      "<placeholder>",
+      "<slot>",
+      "<insert>",
+      "<content>"
+    ],
+    "correctAnswer": "<slot>",
+    "topic": "Slots",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is a naming requirement for Custom Elements?",
+    "options": [
+      "Must start with a capital letter",
+      "Must contain a hyphen (-)",
+      "Must be a single word",
+      "Must start with an underscore (_)"
+    ],
+    "correctAnswer": "Must contain a hyphen (-)",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which lifecycle callback is invoked when a custom element is removed from the DOM?",
+    "options": [
+      "removedCallback()",
+      "disconnectedCallback()",
+      "deletedCallback()",
+      "unmountedCallback()"
+    ],
+    "correctAnswer": "disconnectedCallback()",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which property on a template element provides access to its contents as a DocumentFragment?",
+    "options": [
+      "content",
+      "innerHTML",
+      "fragment",
+      "body"
+    ],
+    "correctAnswer": "content",
+    "topic": "HTML Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do you attach a Shadow DOM to an element instance?",
+    "options": [
+      "element.createShadowRoot()",
+      "element.attachShadow()",
+      "element.shadowRoot = true",
+      "document.appendShadow()"
+    ],
+    "correctAnswer": "element.attachShadow()",
+    "topic": "Shadow DOM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which base class must JavaScript classes extend to create a Custom Element?",
+    "options": [
+      "HTMLElement",
+      "WebComponent",
+      "DOMElement",
+      "CustomElement"
+    ],
+    "correctAnswer": "HTMLElement",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which method on the `customElements` registry is used to check if an element is defined?",
+    "options": [
+      "get()",
+      "whenDefined()",
+      "isDefined()",
+      "Both get() and whenDefined()"
+    ],
+    "correctAnswer": "Both get() and whenDefined()",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the mode value required for a shadow root to be accessible via JavaScript outside the component?",
+    "options": [
+      "open",
+      "public",
+      "exposed",
+      "visible"
+    ],
+    "correctAnswer": "open",
+    "topic": "Shadow DOM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What happens if a shadow root is created with `{ mode: 'closed' }`?",
+    "options": [
+      "Styles cannot be applied",
+      "element.shadowRoot returns null",
+      "The component cannot be rendered",
+      "Slots cannot be used"
+    ],
+    "correctAnswer": "element.shadowRoot returns null",
+    "topic": "Shadow DOM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which attribute is used to assign light DOM children to a specific named slot?",
+    "options": [
+      "slot",
+      "target",
+      "name",
+      "child"
+    ],
+    "correctAnswer": "slot",
+    "topic": "Slots",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which JavaScript method is typically used to clone the content of a template before appending it?",
+    "options": [
+      "cloneNode(true)",
+      "copyNode()",
+      "duplicate()",
+      "deepCopy()"
+    ],
+    "correctAnswer": "cloneNode(true)",
+    "topic": "HTML Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which callback is called when a custom element is moved to a new document?",
+    "options": [
+      "movedCallback()",
+      "adoptedCallback()",
+      "documentChangedCallback()",
+      "transferredCallback()"
+    ],
+    "correctAnswer": "adoptedCallback()",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which static getter property is used to observe attributes in a custom element?",
+    "options": [
+      "observedAttributes",
+      "watchedAttributes",
+      "monitoredAttributes",
+      "trackedAttributes"
+    ],
+    "correctAnswer": "observedAttributes",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which callback is triggered when an observed attribute changes?",
+    "options": [
+      "attributeChangedCallback()",
+      "onAttributeChange()",
+      "propertyChangedCallback()",
+      "updateCallback()"
+    ],
+    "correctAnswer": "attributeChangedCallback()",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Can standard built-in HTML elements be extended using Custom Elements?",
+    "options": [
+      "Yes, using the 'is' attribute",
+      "No, it is deprecated and unsupported",
+      "Only in Firefox",
+      "Only via polyfills"
+    ],
+    "correctAnswer": "Yes, using the 'is' attribute",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the term for HTML markup written outside the Shadow DOM of a component?",
+    "options": [
+      "Light DOM",
+      "Outer DOM",
+      "Parent DOM",
+      "Global DOM"
+    ],
+    "correctAnswer": "Light DOM",
+    "topic": "Shadow DOM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which CSS pseudo-class matches the custom element itself in the document stylesheet?",
+    "options": [
+      ":host",
+      ":self",
+      ":custom",
+      ":root"
+    ],
+    "correctAnswer": ":host",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which CSS pseudo-element selects any element placed inside a slot?",
+    "options": [
+      ":slotted()",
+      "::slotted()",
+      ":slot",
+      "::slot()"
+    ],
+    "correctAnswer": "::slotted()",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which object represents the global registry for custom elements?",
+    "options": [
+      "window.customElements",
+      "document.customElements",
+      "navigator.customElements",
+      "HTMLElement.registry"
+    ],
+    "correctAnswer": "window.customElements",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which method returns a Promise that resolves when the specified custom element is defined?",
+    "options": [
+      "customElements.whenDefined()",
+      "customElements.isReady()",
+      "customElements.await()",
+      "customElements.resolve()"
+    ],
+    "correctAnswer": "customElements.whenDefined()",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What type of node is returned by `template.content`?",
+    "options": [
+      "DocumentFragment",
+      "HTMLTemplateElement",
+      "ShadowRoot",
+      "Element"
+    ],
+    "correctAnswer": "DocumentFragment",
+    "topic": "HTML Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "When creating a custom element class constructor, what is the mandatory first function call?",
+    "options": [
+      "super()",
+      "this.init()",
+      "this.attachShadow()",
+      "constructor()"
+    ],
+    "correctAnswer": "super()",
+    "topic": "Custom Elements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which of these elements does NOT inherently support a Shadow DOM?",
+    "options": [
+      "<div>",
+      "<span>",
+      "<img>",
+      "All elements can host a shadow root"
+    ],
+    "correctAnswer": "<img>",
+    "topic": "Shadow DOM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the default value of the `slot` attribute for child elements if none is explicitly provided?",
+    "options": [
+      "An empty string (assigned to the default slot)",
+      "Null",
+      "undefined",
+      "default"
+    ],
+    "correctAnswer": "An empty string (assigned to the default slot)",
+    "topic": "Slots",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Are styles defined inside a Shadow DOM scoped exclusively to that component?",
+    "options": [
+      "Yes, they do not leak out or get affected by external styles (mostly)",
+      "No, they are always global",
+      "Only if scoped attribute is set",
+      "Only in strict mode"
+    ],
+    "correctAnswer": "Yes, they do not leak out or get affected by external styles (mostly)",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How can you pass complex data objects (like arrays or objects) to a Web Component?",
+    "options": [
+      "Via JavaScript properties assigned to the DOM element instance",
+      "Only via HTML attributes as JSON strings",
+      "Through global window variables",
+      "Via the <slot> element only"
+    ],
+    "correctAnswer": "Via JavaScript properties assigned to the DOM element instance",
+    "topic": "Medium Topics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the purpose of CSS Custom Properties (CSS variables) in Web Components?",
+    "options": [
+      "To pierce the shadow DOM boundary for styling customization",
+      "To store component state",
+      "To define custom element tags",
+      "To optimize CSS parsing speed"
+    ],
+    "correctAnswer": "To pierce the shadow DOM boundary for styling customization",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What does the `composed: true` option in a CustomEvent initialization allow?",
+    "options": [
+      "The event to cross the shadow DOM boundary and propagate upward",
+      "The event to be asynchronous",
+      "The event to bypass CORS",
+      "The event to be intercepted by CSS"
+    ],
+    "correctAnswer": "The event to cross the shadow DOM boundary and propagate upward",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the default value of `composed` for standard DOM events dispatched from inside a Shadow DOM?",
+    "options": [
+      "false",
+      "true",
+      "null",
+      "undefined"
+    ],
+    "correctAnswer": "false",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What does `bubbles: true` do when dispatching an event from a Web Component?",
+    "options": [
+      "Allows the event to bubble up through the DOM tree",
+      "Makes the event trigger CSS animations",
+      "Repeats the event dispatch automatically",
+      "Fires the event on every child node"
+    ],
+    "correctAnswer": "Allows the event to bubble up through the DOM tree",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do you obtain the nodes assigned to a specific slot via JavaScript?",
+    "options": [
+      "slotElement.assignedNodes()",
+      "slotElement.getChildren()",
+      "slotElement.childNodes",
+      "shadowRoot.getAssignedNodes()"
+    ],
+    "correctAnswer": "slotElement.assignedNodes()",
+    "topic": "Slots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the difference between `assignedNodes()` and `assignedElements()` on a slot?",
+    "options": [
+      "assignedNodes includes text and comment nodes, assignedElements only includes element nodes",
+      "assignedNodes is deprecated, assignedElements is modern",
+      "assignedElements includes light DOM and shadow DOM",
+      "There is no difference"
+    ],
+    "correctAnswer": "assignedNodes includes text and comment nodes, assignedElements only includes element nodes",
+    "topic": "Slots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which event fires on a slot element when its assigned nodes change?",
+    "options": [
+      "slotchange",
+      "change",
+      "slotupdate",
+      "nodeschanged"
+    ],
+    "correctAnswer": "slotchange",
+    "topic": "Slots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "When extending a built-in element (e.g., `<button is=\"my-button\">`), what is the third argument passed to `customElements.define()`?",
+    "options": [
+      "{ extends: 'button' }",
+      "{ base: 'button' }",
+      "{ builtin: true }",
+      "Nothing is needed"
+    ],
+    "correctAnswer": "{ extends: 'button' }",
+    "topic": "Custom Elements",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Why might a developer prefer Element-scoped styles via `<style>` tags inside the shadow root over global stylesheets?",
+    "options": [
+      "To prevent style collision and ensure complete encapsulation",
+      "To execute JavaScript inside CSS",
+      "To improve server-side rendering performance",
+      "To bypass browser cache"
+    ],
+    "correctAnswer": "To prevent style collision and ensure complete encapsulation",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the function of `CSSStyleSheet()` constructor and `adoptedStyleSheets` in modern Web Components?",
+    "options": [
+      "To share constructed stylesheets efficiently across multiple shadow roots",
+      "To compile LESS/SASS in the browser",
+      "To load external CSS files via fetch automatically",
+      "To animate shadow DOM elements"
+    ],
+    "correctAnswer": "To share constructed stylesheets efficiently across multiple shadow roots",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do you apply constructed stylesheets to a shadow root?",
+    "options": [
+      "shadowRoot.adoptedStyleSheets = [sheet]",
+      "shadowRoot.stylesheets.add(sheet)",
+      "shadowRoot.addStyleSheet(sheet)",
+      "document.adoptedStyleSheets = [sheet]"
+    ],
+    "correctAnswer": "shadowRoot.adoptedStyleSheets = [sheet]",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What happens if you attempt to register a Custom Element tag name that does not contain a hyphen?",
+    "options": [
+      "An error (DOMException) is thrown",
+      "It works fine in modern browsers",
+      "It falls back to a <div>",
+      "It triggers a console warning only"
+    ],
+    "correctAnswer": "An error (DOMException) is thrown",
+    "topic": "Custom Elements",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What does the `:host(.active)` pseudo-class selector target?",
+    "options": [
+      "The custom element itself only when it has the class 'active'",
+      "Any child element with the class 'active'",
+      "The parent element if it has the class 'active'",
+      "A slot named 'active'"
+    ],
+    "correctAnswer": "The custom element itself only when it has the class 'active'",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What does the `:host-context(.dark-theme)` selector do?",
+    "options": [
+      "Target the host element if it or any of its ancestors has the class 'dark-theme'",
+      "Target child elements inside a dark theme",
+      "Check if the browser is in dark mode",
+      "Target sibling elements with dark themes"
+    ],
+    "correctAnswer": "Target the host element if it or any of its ancestors has the class 'dark-theme'",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "In attributeChangedCallback(name, oldValue, newValue), when is this callback invoked?",
+    "options": [
+      "Only when an attribute listed in `observedAttributes` changes",
+      "Whenever any attribute on the element changes",
+      "Only when properties are updated via JavaScript",
+      "When the element is connected to the DOM"
+    ],
+    "correctAnswer": "Only when an attribute listed in `observedAttributes` changes",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How can a Web Component expose a method so that a parent component can call it directly?",
+    "options": [
+      "Define the method publicly on the custom element class instance",
+      "Register the method in `observedAttributes`",
+      "Dispatch a custom event with the method name",
+      "Define the method inside the shadowRoot object"
+    ],
+    "correctAnswer": "Define the method publicly on the custom element class instance",
+    "topic": "Custom Elements",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the purpose of `delegatesFocus: true` when creating a shadow root?",
+    "options": [
+      "If the shadow root is clicked, focus is delegated to the first focusable element inside it",
+      "It prevents elements inside the shadow root from gaining focus",
+      "It automatically focuses the host element on page load",
+      "It enables tab navigation between shadow DOMs"
+    ],
+    "correctAnswer": "If the shadow root is clicked, focus is delegated to the first focusable element inside it",
+    "topic": "Shadow DOM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Can you style light DOM children from inside the shadow DOM using standard selectors like `div`?",
+    "options": [
+      "No, light DOM children are outside the shadow tree scope",
+      "Yes, styles always penetrate the light DOM",
+      "Only if `penetrate: true` is set",
+      "Only for span and div tags"
+    ],
+    "correctAnswer": "No, light DOM children are outside the shadow tree scope",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the recommended way to reflect a JavaScript property value to an HTML attribute?",
+    "options": [
+      "In the property setter, call `this.setAttribute(attrName, value)`",
+      "In connectedCallback, set `this.property = value`",
+      "Use the `reflect` decorator automatically",
+      "Properties and attributes reflect automatically in all cases"
+    ],
+    "correctAnswer": "In the property setter, call `this.setAttribute(attrName, value)`",
+    "topic": "Custom Elements",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What happens if you register the same custom element tag name twice?",
+    "options": [
+      "An error is thrown (\"NotSupportedError: DOMException\")",
+      "The second registration overwrites the first",
+      "The browser ignores the second registration silently",
+      "The page reloads automatically"
+    ],
+    "correctAnswer": "An error is thrown (\"NotSupportedError: DOMException\")",
+    "topic": "Custom Elements",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do you select an element inside a shadow root from outside when `mode: 'open'`?",
+    "options": [
+      "element.shadowRoot.querySelector('#id')",
+      "element.querySelector('#id')",
+      "element.shadow('#id')",
+      "document.findInShadow(element, '#id')"
+    ],
+    "correctAnswer": "element.shadowRoot.querySelector('#id')",
+    "topic": "Shadow DOM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the main limitation of using Custom Built-in Elements (e.g., `<button is=\"my-btn\">`) in web development?",
+    "options": [
+      "Lack of support in Safari/WebKit and some frameworks",
+      "They cannot have shadow DOM",
+      "They cannot fire events",
+      "They are deprecated in HTML5"
+    ],
+    "correctAnswer": "Lack of support in Safari/WebKit and some frameworks",
+    "topic": "Custom Elements",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Which tool or library created by the Polymer team provides a lightweight base class (LitElement) for building Web Components?",
+    "options": [
+      "Lit",
+      "Stencil",
+      "Slim.js",
+      "X-Tag"
+    ],
+    "correctAnswer": "Lit",
+    "topic": "Ecosystem",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do template elements improve performance when rendering multiple component instances?",
+    "options": [
+      "Cloning a pre-parsed template DOM fragment is faster than parsing HTML strings repeatedly via innerHTML",
+      "Templates are compiled into WebAssembly",
+      "Templates run on a separate Web Worker thread",
+      "Templates eliminate garbage collection"
+    ],
+    "correctAnswer": "Cloning a pre-parsed template DOM fragment is faster than parsing HTML strings repeatedly via innerHTML",
+    "topic": "HTML Templates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the purpose of `event.composedPath()` when handling events in Web Components?",
+    "options": [
+      "Returns the array of nodes through which the event bubbled, including shadow DOM nodes",
+      "Returns the CSS path of the target element",
+      "Cancels event bubbling across shadow boundaries",
+      "Returns the URL path of the component"
+    ],
+    "correctAnswer": "Returns the array of nodes through which the event bubbled, including shadow DOM nodes",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Can a Web Component contain another Web Component inside its Shadow DOM?",
+    "options": [
+      "Yes, Web Components are fully composable and nestable",
+      "No, nesting shadow DOMs causes a stack overflow",
+      "Only if the parent component has `mode: 'closed'`",
+      "Only if both components share the same class"
+    ],
+    "correctAnswer": "Yes, Web Components are fully composable and nestable",
+    "topic": "Shadow DOM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the primary function of Stencil.js in the context of Web Components?",
+    "options": [
+      "A compiler that generates standards-compliant Web Components with virtual DOM and lazy-loading",
+      "A runtime polyfill for old Internet Explorer versions",
+      "A CSS preprocessor designed for Shadow DOM",
+      "An end-to-end testing framework for custom elements"
+    ],
+    "correctAnswer": "A compiler that generates standards-compliant Web Components with virtual DOM and lazy-loading",
+    "topic": "Ecosystem",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How can you style a component based on whether it currently has any nodes assigned to a specific slot?",
+    "options": [
+      "CSS alone cannot detect slot population natively without JavaScript assistance (or specific future proposals)",
+      "Using the ::has-slotted pseudo-class",
+      "Using the :empty-slot selector",
+      "Using slot[assigned] CSS selector"
+    ],
+    "correctAnswer": "CSS alone cannot detect slot population natively without JavaScript assistance (or specific future proposals)",
+    "topic": "Slots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the behavior of the `slotchange` event when a custom element is initially parsed in the DOM?",
+    "options": [
+      "It does not necessarily fire for initial slot assignment during parsing, only when assignments change post-connection",
+      "It always fires immediately before connectedCallback",
+      "It fires once per slot attribute found",
+      "It replaces connectedCallback"
+    ],
+    "correctAnswer": "It does not necessarily fire for initial slot assignment during parsing, only when assignments change post-connection",
+    "topic": "Slots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How does Declarative Shadow DOM (DSD) allow server-side rendering of Web Components?",
+    "options": [
+      "By using a `<template shadowrootmode=\"open\">` tag directly inside HTML sent from the server",
+      "By executing Node.js inside the browser parser",
+      "By converting custom elements into server-side PHP classes",
+      "By using iframe tags automatically on the server"
+    ],
+    "correctAnswer": "By using a `<template shadowrootmode=\"open\">` tag directly inside HTML sent from the server",
+    "topic": "Advanced Shadow DOM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What security consideration must be taken into account when using Declarative Shadow DOM in HTML streams?",
+    "options": [
+      "Sanitizing inner HTML to prevent XSS since shadow roots can contain executable scripts or markup",
+      "Preventing SQL injection on the client side",
+      "Ensuring HTTPS is disabled for shadow roots",
+      "Encrypting the shadow root content with AES"
+    ],
+    "correctAnswer": "Sanitizing inner HTML to prevent XSS since shadow roots can contain executable scripts or markup",
+    "topic": "Advanced Shadow DOM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do CSS Scope Variables inherit through Shadow DOM boundaries?",
+    "options": [
+      "Custom properties (--*) inherit across shadow boundaries naturally, unlike standard CSS properties",
+      "CSS variables cannot cross shadow boundaries under any circumstances",
+      "Only variables defined with !important can pierce shadow roots",
+      "CSS variables must be explicitly re-declared using @apply"
+    ],
+    "correctAnswer": "Custom properties (--*) inherit across shadow boundaries naturally, unlike standard CSS properties",
+    "topic": "Styling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the purpose of the CSS ::part() pseudo-element?",
+    "options": [
+      "Allows external styles to target specific internal elements of a shadow tree that have a `part` attribute",
+      "Allows internal shadow elements to style external parent elements",
+      "Splits a shadow root into multiple sub-shadows",
+      "Divides CSS rules into modular chunks"
+    ],
+    "correctAnswer": "Allows external styles to target specific internal elements of a shadow tree that have a `part` attribute",
+    "topic": "Styling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the CSS ::theme() pseudo-element (or global part styling mechanism)?",
+    "options": [
+      "A mechanism allowing a theme to pierce multiple shadow boundaries targeting elements with exportparts",
+      "A way to switch between dark and light mode automatically",
+      "A global stylesheet injector for custom elements",
+      "An alias for :root styling"
+    ],
+    "correctAnswer": "A mechanism allowing a theme to pierce multiple shadow boundaries targeting elements with exportparts",
+    "topic": "Styling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What does the `exportparts` attribute do in nested Web Components?",
+    "options": [
+      "Forwards a part defined in a nested shadow DOM so the outer component can style it",
+      "Exports component methods to global scope",
+      "Shares HTML templates across documents",
+      "Publishes custom events to window"
+    ],
+    "correctAnswer": "Forwards a part defined in a nested shadow DOM so the outer component can style it",
+    "topic": "Styling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "Why might `connectedCallback()` fire multiple times during an element's lifecycle, and how do you handle it?",
+    "options": [
+      "If the element is moved around in the DOM; guard initialization logic with a boolean flag or check `this.isConnected`",
+      "Because the browser parses HTML twice",
+      "Due to attribute changes triggering reconnects",
+      "It never fires more than once"
+    ],
+    "correctAnswer": "If the element is moved around in the DOM; guard initialization logic with a boolean flag or check `this.isConnected`",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How can you implement lazy loading or code splitting for a Web Component before it is rendered?",
+    "options": [
+      "Use `customElements.whenDefined()` combined with dynamic `import()` for the component module",
+      "Use HTML `async` attribute on custom element tags",
+      "Wrap the element inside a <lazy> tag",
+      "Web Components do not support code splitting"
+    ],
+    "correctAnswer": "Use `customElements.whenDefined()` combined with dynamic `import()` for the component module",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the memory management pitfall associated with event listeners attached to global objects (like `window` or `document`) inside a Web Component?",
+    "options": [
+      "Failing to remove listeners in `disconnectedCallback()` causes memory leaks because the component instance remains referenced",
+      "Global listeners automatically garbage collect the component",
+      "Memory leaks occur only inside shadow DOM",
+      "Event listeners cannot be attached to window from custom elements"
+    ],
+    "correctAnswer": "Failing to remove listeners in `disconnectedCallback()` causes memory leaks because the component instance remains referenced",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do form-associated custom elements integrate with native HTML `<form>` submission and validation?",
+    "options": [
+      "By setting static `formAssociated = true` and using `ElementInternals` API",
+      "By manually appending hidden inputs inside connectedCallback",
+      "By listening to form submit events and modifying FormData globally",
+      "Form integration is natively impossible for custom elements"
+    ],
+    "correctAnswer": "By setting static `formAssociated = true` and using `ElementInternals` API",
+    "topic": "Form Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What object provides access to form internals such as `setFormValue()`, `setValidity()`, and `form` reference?",
+    "options": [
+      "this.attachInternals()",
+      "this.formInternals",
+      "this.internals",
+      "document.getInternals(this)"
+    ],
+    "correctAnswer": "this.attachInternals()",
+    "topic": "Form Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do you handle constraint validation reporting (like validation messages and invalid states) in a form-associated custom element?",
+    "options": [
+      "Using `internals.setValidity()` along with validity flags and error messages",
+      "Using standard HTML alert dialogs",
+      "Throwing a JavaScript error in the setter",
+      "Returning false from connectedCallback"
+    ],
+    "correctAnswer": "Using `internals.setValidity()` along with validity flags and error messages",
+    "topic": "Form Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the purpose of `internals.states` (Custom State Set) in modern form-associated custom elements?",
+    "options": [
+      "To add custom state pseudo-classes (like `:--invalid` or `:--loading`) usable in CSS selector matching",
+      "To persist component state to localStorage automatically",
+      "To synchronize state with Redux stores",
+      "To manage component rendering cycles"
+    ],
+    "correctAnswer": "To add custom state pseudo-classes (like `:--invalid` or `:--loading`) usable in CSS selector matching",
+    "topic": "Form Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How does accessibility (A11y) tree construction work with Shadow DOM encapsulation?",
+    "options": [
+      "ARIA attributes inside shadow trees map to the accessibility tree; `ElementInternals` also allows setting accessibility roles and states on the host",
+      "Accessibility trees cannot penetrate shadow DOM at all",
+      "Screen readers ignore all custom elements",
+      "A11y requires disabling shadow DOM encapsulation entirely"
+    ],
+    "correctAnswer": "ARIA attributes inside shadow trees map to the accessibility tree; `ElementInternals` also allows setting accessibility roles and states on the host",
+    "topic": "Accessibility",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the behavior of event retargeting when an event originates inside a Shadow DOM and bubbles out?",
+    "options": [
+      "The event target is retargeted to the host element when viewed from outside the shadow root to maintain encapsulation",
+      "The event target remains the deep internal child node",
+      "The event is automatically cancelled at the shadow boundary",
+      "The event target becomes the document object"
+    ],
+    "correctAnswer": "The event target is retargeted to the host element when viewed from outside the shadow root to maintain encapsulation",
+    "topic": "Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How can a parent component inspect the true un-retargeted event target that originated deep inside a shadow tree?",
+    "options": [
+      "By using `event.composedPath()[0]`",
+      "By checking `event.target` directly",
+      "By calling `event.getOriginalTarget()`",
+      "It is strictly impossible due to security restrictions"
+    ],
+    "correctAnswer": "By using `event.composedPath()[0]`",
+    "topic": "Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the main architectural challenge when implementing SSR (Server-Side Rendering) for Web Components without Declarative Shadow DOM?",
+    "options": [
+      "Lack of DOM APIs in server environments (like Node.js) requiring heavy DOM shims or specialized compilers",
+      "Server CPUs cannot parse HTML templates",
+      "Network protocols do not support custom tags",
+      "CSS rules cause server crashes"
+    ],
+    "correctAnswer": "Lack of DOM APIs in server environments (like Node.js) requiring heavy DOM shims or specialized compilers",
+    "topic": "SSR",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do you style a custom element differently based on whether it matches user print media preferences versus screen media?",
+    "options": [
+      "Using standard `@media print` queries inside the component's adopted stylesheets or shadow style tags",
+      "Using `window.matchMedia` exclusively in JS",
+      "Print styles cannot be applied inside shadow DOM",
+      "Using the `:print` pseudo-class"
+    ],
+    "correctAnswer": "Using standard `@media print` queries inside the component's adopted stylesheets or shadow style tags",
+    "topic": "Styling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the performance implication of cloning templates using `document.importNode(template.content, true)` vs `template.content.cloneNode(true)`?",
+    "options": [
+      "Both clone the fragment deeply; `importNode` is needed if cloning from a template defined in a different document/import",
+      "importNode is asynchronous while cloneNode is synchronous",
+      "cloneNode is deprecated in favor of importNode",
+      "There is no functional or performance difference"
+    ],
+    "correctAnswer": "Both clone the fragment deeply; `importNode` is needed if cloning from a template defined in a different document/import",
+    "topic": "HTML Templates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How can you prevent a custom element from executing its upgrade logic multiple times if defined after being inserted into the DOM?",
+    "options": [
+      "The browser automatically handles upgrades atomically; constructor runs once when upgraded",
+      "Use a global mutex lock in window",
+      "Check `this.hasAttribute('upgraded')` manually in constructor",
+      "Upgrade logic cannot be controlled"
+    ],
+    "correctAnswer": "The browser automatically handles upgrades atomically; constructor runs once when upgraded",
+    "topic": "Custom Elements",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What happens to light DOM children when a shadow root is attached to an element that already has children, if no `<slot>` element is present in the shadow root?",
+    "options": [
+      "The light DOM children are hidden (not rendered), though they remain in the DOM tree",
+      "The light DOM children are automatically deleted from the DOM",
+      "An error is thrown by the browser",
+      "The shadow root fails to attach"
+    ],
+    "correctAnswer": "The light DOM children are hidden (not rendered), though they remain in the DOM tree",
+    "topic": "Shadow DOM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How does `MutationObserver` behave when observing changes inside a Shadow DOM?",
+    "options": [
+      "It can observe mutations inside a shadow root if configured with the correct shadow root reference and options",
+      "It cannot cross shadow boundaries at all under any configuration",
+      "It automatically observes all shadow roots globally",
+      "It only observes light DOM changes"
+    ],
+    "correctAnswer": "It can observe mutations inside a shadow root if configured with the correct shadow root reference and options",
+    "topic": "Advanced Shadow DOM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the purpose of `ElementInternals.ariaLabel` and related ARIA property setters?",
+    "options": [
+      "To programmatically reflect accessibility properties onto the host custom element without relying solely on attributes",
+      "To style aria labels via CSS",
+      "To animate screen reader announcements",
+      "To validate form inputs against ARIA specs"
+    ],
+    "correctAnswer": "To programmatically reflect accessibility properties onto the host custom element without relying solely on attributes",
+    "topic": "Accessibility",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "In a complex application, how can you share a single constructed stylesheet across hundreds of component instances without duplicating CSS in memory?",
+    "options": [
+      "Instantiate `new CSSStyleSheet()` once, populate it, and assign the exact same sheet instance to `shadowRoot.adoptedStyleSheets` across all components",
+      "Store the CSS string in localStorage and parse it per component",
+      "Import the CSS file inside every template tag",
+      "Rely on browser stylesheet caching automatically"
+    ],
+    "correctAnswer": "Instantiate `new CSSStyleSheet()` once, populate it, and assign the exact same sheet instance to `shadowRoot.adoptedStyleSheets` across all components",
+    "topic": "Styling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the correct way to handle cleanup of timers, animation frames, and intersection observers in a Web Component?",
+    "options": [
+      "Cancel/disconnect them inside `disconnectedCallback()`",
+      "Let garbage collection handle them automatically when the element is removed",
+      "Reset them inside `attributeChangedCallback()`",
+      "Call `element.destroy()` manually from parent"
+    ],
+    "correctAnswer": "Cancel/disconnect them inside `disconnectedCallback()`",
+    "topic": "Lifecycle Callbacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How does CSS encapsulation affect global font-family and color inheritance in Shadow DOM?",
+    "options": [
+      "Inheritable properties (like color, font-family, font-size) pierce shadow DOM boundaries by default",
+      "No CSS properties inherit into shadow DOM",
+      "All CSS properties inherit globally into shadow DOM",
+      "Only properties explicitly declared with !important inherit"
+    ],
+    "correctAnswer": "Inheritable properties (like color, font-family, font-size) pierce shadow DOM boundaries by default",
+    "topic": "Styling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the outcome if you call `this.attachShadow()` a second time on an element that already has a shadow root?",
+    "options": [
+      "An error (`InvalidStateError: DOMException`) is thrown",
+      "The existing shadow root is replaced with a new one",
+      "The call is silently ignored and returns the old shadow root",
+      "The browser crashes"
+    ],
+    "correctAnswer": "An error (`InvalidStateError: DOMException`) is thrown",
+    "topic": "Shadow DOM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How can a Web Component support fallback content if no light DOM children are provided to a slot?",
+    "options": [
+      "Place default HTML markup inside the `<slot>...</slot>` tags in the shadow DOM",
+      "Use the `:fallback` CSS pseudo-class",
+      "Check `slot.assignedNodes().length === 0` in JavaScript and render manually",
+      "Both placing HTML inside slot tags and checking via JS are valid approaches"
+    ],
+    "correctAnswer": "Both placing HTML inside slot tags and checking via JS are valid approaches",
+    "topic": "Slots",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "What is the precise definition of an \"Autonomous Custom Element\" vs a \"Custom Built-in Element\"?",
+    "options": [
+      "Autonomous extends HTMLElement and defines a completely new tag; Custom Built-in extends a specific standard element using the `is` attribute",
+      "Autonomous can use Shadow DOM while Custom Built-in cannot",
+      "Autonomous elements are deprecated",
+      "There is no technical distinction"
+    ],
+    "correctAnswer": "Autonomous extends HTMLElement and defines a completely new tag; Custom Built-in extends a specific standard element using the `is` attribute",
+    "topic": "Custom Elements",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Components",
+    "question": "How do you ensure that changes to complex properties (like nested objects) trigger component re-rendering if properties don't automatically trigger attribute observation?",
+    "options": [
+      "Implement custom getters/setters that invoke an internal update rendering method when properties are assigned",
+      "List the property names in `observedAttributes`",
+      "Dispatch a global window event on property write",
+      "Use Object.observe() which is built into modern browsers"
+    ],
+    "correctAnswer": "Implement custom getters/setters that invoke an internal update rendering method when properties are assigned",
+    "topic": "Custom Elements",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

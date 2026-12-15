@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "GitOps",
+    "question": "What is the primary source of truth in a GitOps workflow?",
+    "options": [
+      "The production Kubernetes cluster",
+      "A Git repository",
+      "The CI/CD pipeline server",
+      "Local developer workstations"
+    ],
+    "correctAnswer": "A Git repository",
+    "topic": "Core Principles",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Which tool is commonly used as a declarative continuous delivery tool for Kubernetes in GitOps?",
+    "options": [
+      "Jenkins",
+      "Argo CD",
+      "Ansible",
+      "Terraform Cloud"
+    ],
+    "correctAnswer": "Argo CD",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Which component in GitOps automatically detects divergence between the desired state in Git and the live cluster state?",
+    "options": [
+      "The reconciliation loop controller",
+      "The webhook listener",
+      "The DNS resolver",
+      "The container runtime"
+    ],
+    "correctAnswer": "The reconciliation loop controller",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What does 'declarative' configuration mean in the context of GitOps?",
+    "options": [
+      "Specifying step-by-step shell commands to achieve a state",
+      "Describing the desired end state of the system",
+      "Writing imperative scripts for deployment",
+      "Using manual CLI commands for every update"
+    ],
+    "correctAnswer": "Describing the desired end state of the system",
+    "topic": "Core Principles",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Which of the following is a CNCF-incubating continuous delivery tool built specifically for Kubernetes GitOps?",
+    "options": [
+      "Flux",
+      "Maven",
+      "Gradle",
+      "Nagios"
+    ],
+    "correctAnswer": "Flux",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "In a GitOps model, how are infrastructure or application updates typically initiated?",
+    "options": [
+      "By pushing a commit or Pull Request to Git",
+      "By logging into the production server via SSH",
+      "By running an ad-hoc kubectl command",
+      "By manually restarting pods"
+    ],
+    "correctAnswer": "By pushing a commit or Pull Request to Git",
+    "topic": "Workflow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the main benefit of using Pull requests in GitOps?",
+    "options": [
+      "Faster local compilation",
+      "Peer review, auditability, and collaboration",
+      "Automatic hardware provisioning",
+      "Elimination of Git history"
+    ],
+    "correctAnswer": "Peer review, auditability, and collaboration",
+    "topic": "Workflow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Which of these is NOT considered a core tenet of GitOps?",
+    "options": [
+      "Declarative description of the system",
+      "Manual SSH access for hotfixes",
+      "Software agents matching live state to Git",
+      "Continuous reconciliation"
+    ],
+    "correctAnswer": "Manual SSH access for hotfixes",
+    "topic": "Core Principles",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is a 'drift' in the context of GitOps?",
+    "options": [
+      "When developers commit code too frequently",
+      "When the live state of the cluster diverges from the Git desired state",
+      "When the Git server goes offline",
+      "When container images become outdated"
+    ],
+    "correctAnswer": "When the live state of the cluster diverges from the Git desired state",
+    "topic": "Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Which artifact format is most commonly managed in Git for Kubernetes GitOps repositories?",
+    "options": [
+      "YAML manifests",
+      "Binary executables",
+      "Windows registry files",
+      "Compiled Java class files"
+    ],
+    "correctAnswer": "YAML manifests",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the primary role of a GitOps agent running inside a Kubernetes cluster?",
+    "options": [
+      "To pull changes from Git and apply them to the cluster",
+      "To compile source code into container images",
+      "To manage physical server hardware",
+      "To act as an ingress load balancer"
+    ],
+    "correctAnswer": "To pull changes from Git and apply them to the cluster",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Why is secret management challenging in GitOps?",
+    "options": [
+      "Git repositories are public or shared, so plain-text secrets shouldn't be committed",
+      "Kubernetes does not support secrets",
+      "Git cannot store files larger than 1KB",
+      "Secrets expire every hour automatically"
+    ],
+    "correctAnswer": "Git repositories are public or shared, so plain-text secrets shouldn't be committed",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What does CI stand for in the context of CI/CD pipelines preceding GitOps?",
+    "options": [
+      "Continuous Integration",
+      "Container Isolation",
+      "Cluster Initialization",
+      "Cloud Infrastructure"
+    ],
+    "correctAnswer": "Continuous Integration",
+    "topic": "CI/CD",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What does CD stand for in GitOps?",
+    "options": [
+      "Continuous Delivery / Deployment",
+      "Cluster Destruction",
+      "Container Debugging",
+      "Code Documentation"
+    ],
+    "correctAnswer": "Continuous Delivery / Deployment",
+    "topic": "CI/CD",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Which of the following is an advantage of GitOps over traditional CI/CD push pipelines?",
+    "options": [
+      "Enhanced audit trail and easy rollback via Git history",
+      "No need for any testing",
+      "Faster hardware CPU speeds",
+      "Elimination of container registries"
+    ],
+    "correctAnswer": "Enhanced audit trail and easy rollback via Git history",
+    "topic": "Core Principles",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How does Argo CD handle differences between the live cluster and the Git repository when configured for automated sync?",
+    "options": [
+      "It automatically applies the manifest from Git to match the desired state",
+      "It deletes the entire cluster",
+      "It sends an email and waits for human approval",
+      "It commits the live changes back to Git"
+    ],
+    "correctAnswer": "It automatically applies the manifest from Git to match the desired state",
+    "topic": "Argo CD",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the purpose of tools like Sealed Secrets or SOPS in a GitOps workflow?",
+    "options": [
+      "To encrypt secrets before committing them to Git",
+      "To speed up container build times",
+      "To monitor CPU utilization",
+      "To automatically scale pods"
+    ],
+    "correctAnswer": "To encrypt secrets before committing them to Git",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "In Flux v2, what custom resource is typically used to define a source repository?",
+    "options": [
+      "GitRepository",
+      "CodeSource",
+      "GitSourceRef",
+      "RepositoryManifest"
+    ],
+    "correctAnswer": "GitRepository",
+    "topic": "Flux",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is a common pattern for managing multi-environment configurations (e.g., dev, staging, prod) in GitOps?",
+    "options": [
+      "Using separate branches, directories, or dedicated repositories for each environment",
+      "Writing a single shell script for all environments",
+      "Hardcoding environment flags in the application code",
+      "Using manual kubectl apply for production only"
+    ],
+    "correctAnswer": "Using separate branches, directories, or dedicated repositories for each environment",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "Which tool is commonly used alongside Argo CD or Flux for template rendering and parameterization of Kubernetes manifests?",
+    "options": [
+      "Kustomize or Helm",
+      "Webpack",
+      "Babel",
+      "Gulp"
+    ],
+    "correctAnswer": "Kustomize or Helm",
+    "topic": "Configuration Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is 'Self-Healing' in a GitOps deployment tool?",
+    "options": [
+      "The ability to automatically revert manual out-of-band changes made directly to the cluster",
+      "The ability to reboot physical nodes when they overheat",
+      "The ability to refactor spaghetti code automatically",
+      "The ability to patch kernel vulnerabilities"
+    ],
+    "correctAnswer": "The ability to automatically revert manual out-of-band changes made directly to the cluster",
+    "topic": "Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How does a webhook improve GitOps reconciliation speed compared to polling alone?",
+    "options": [
+      "It notifies the GitOps agent immediately upon a Git push event",
+      "It compiles the code faster",
+      "It compresses the Git repository size",
+      "It bypasses the Kubernetes API server"
+    ],
+    "correctAnswer": "It notifies the GitOps agent immediately upon a Git push event",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the primary difference between a push-based CI/CD pipeline and a pull-based GitOps pipeline?",
+    "options": [
+      "In push, the CI system pushes updates to the cluster; in pull, an agent inside the cluster pulls changes from Git",
+      "In push, Git is not used",
+      "In pull, the developer manually deploys code",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "In push, the CI system pushes updates to the cluster; in pull, an agent inside the cluster pulls changes from Git",
+    "topic": "Core Principles",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "When using Helm charts with Argo CD, where are the chart values usually defined for GitOps practices?",
+    "options": [
+      "Committed as values files in the Git repository alongside application manifests",
+      "Hardcoded into the Argo CD binary",
+      "Stored locally on the developer's laptop only",
+      "Fetched randomly from the public internet at runtime"
+    ],
+    "correctAnswer": "Committed as values files in the Git repository alongside application manifests",
+    "topic": "Tools",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is an ApplicationSet in Argo CD?",
+    "options": [
+      "A feature to automate the creation and management of multiple Argo CD Applications across clusters and environments",
+      "A set of unit tests for Argo CD",
+      "A database schema for storing user credentials",
+      "A webhook handler for GitHub"
+    ],
+    "correctAnswer": "A feature to automate the creation and management of multiple Argo CD Applications across clusters and environments",
+    "topic": "Argo CD",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How can database migrations be handled in a GitOps workflow?",
+    "options": [
+      "Using init containers, Job manifests triggered via Git, or operator-based patterns",
+      "By running raw SQL commands manually in production via telnet",
+      "Database migrations are impossible in GitOps",
+      "By embedding SQL queries in the Git commit message"
+    ],
+    "correctAnswer": "Using init containers, Job manifests triggered via Git, or operator-based patterns",
+    "topic": "Advanced Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the function of Kustomize in a GitOps workflow?",
+    "options": [
+      "To customize Kubernetes manifests declaratively without templating languages",
+      "To compile Go binaries for Kubernetes operators",
+      "To execute integration tests",
+      "To manage TLS certificates"
+    ],
+    "correctAnswer": "To customize Kubernetes manifests declaratively without templating languages",
+    "topic": "Configuration Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "In Flux, what is the role of the `Kustomization` custom resource?",
+    "options": [
+      "To define how a set of Kubernetes manifests should be applied from a source repository",
+      "To encrypt secrets",
+      "To generate container images",
+      "To manage cluster node scaling"
+    ],
+    "correctAnswer": "To define how a set of Kubernetes manifests should be applied from a source repository",
+    "topic": "Flux",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What security advantage does the pull-based model offer regarding cluster credentials?",
+    "options": [
+      "The cluster only needs outbound access to the Git repository, avoiding the exposure of kubeconfig credentials to external CI/CD servers",
+      "Credentials are never required",
+      "The cluster has full administrative rights over the Git provider",
+      "SSH keys are hardcoded into public containers"
+    ],
+    "correctAnswer": "The cluster only needs outbound access to the Git repository, avoiding the exposure of kubeconfig credentials to external CI/CD servers",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How are image updates (e.g., new container tags built by CI) typically synchronized back into the GitOps repository?",
+    "options": [
+      "Using dedicated image update automation tools (like Argo CD Image Updater or Flux Image Automation) that commit tag changes back to Git",
+      "By SSHing into the cluster and changing tags",
+      "By manually editing the deployment YAML every time",
+      "Images cannot be updated in GitOps"
+    ],
+    "correctAnswer": "Using dedicated image update automation tools (like Argo CD Image Updater or Flux Image Automation) that commit tag changes back to Git",
+    "topic": "Workflow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "When implementing GitOps across multiple clusters (Fleet Management), what is a primary architectural challenge?",
+    "options": [
+      "Maintaining consistency while allowing environment-specific overrides without code duplication",
+      "Connecting clusters via dial-up modems",
+      "Avoiding the use of Git entirely",
+      "Preventing the Git repository from storing YAML files"
+    ],
+    "correctAnswer": "Maintaining consistency while allowing environment-specific overrides without code duplication",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How does Argo CD handle custom resource definitions (CRDs) when they are deployed alongside the custom resources that use them?",
+    "options": [
+      "CRDs must be synced or managed in the correct order, often via pre-sync hooks or separate wave configurations",
+      "CRDs are automatically ignored by Argo CD",
+      "CRDs cause an unrecoverable crash of the Kubernetes API server",
+      "Custom resources can exist without CRDs in GitOps"
+    ],
+    "correctAnswer": "CRDs must be synced or managed in the correct order, often via pre-sync hooks or separate wave configurations",
+    "topic": "Argo CD",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the function of resource sync waves and hooks in Argo CD?",
+    "options": [
+      "To orchestrate the precise ordering of resource deployment and run tasks before or after sync",
+      "To surf web traffic through the cluster ingress",
+      "To scale CPU nodes based on ocean tides",
+      "To measure network latency between pods"
+    ],
+    "correctAnswer": "To orchestrate the precise ordering of resource deployment and run tasks before or after sync",
+    "topic": "Argo CD",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "In a secure GitOps setup using SOPS with Age or GPG, where are private decryption keys stored?",
+    "options": [
+      "Stored securely within the cluster (e.g., as a Kubernetes Secret) accessible only by the GitOps controller",
+      "Committed in plaintext in the public Git repository",
+      "Hardcoded in the application Dockerfile",
+      "Shared publicly on developer Slack channels"
+    ],
+    "correctAnswer": "Stored securely within the cluster (e.g., as a Kubernetes Secret) accessible only by the GitOps controller",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the potential race condition when a CI pipeline updates an image tag in Git while a human developer is simultaneously submitting a PR for code changes?",
+    "options": [
+      "Git commit conflicts (merge conflicts) or one change overwriting the other if not properly automated/locked",
+      "Total corruption of the container runtime",
+      "Permanent deletion of the Kubernetes cluster",
+      "Automatic promotion to production without review"
+    ],
+    "correctAnswer": "Git commit conflicts (merge conflicts) or one change overwriting the other if not properly automated/locked",
+    "topic": "Workflow",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How can you implement progressive delivery (e.g., Canary or Blue/Green deployments) natively integrated with a GitOps workflow?",
+    "options": [
+      "Using controllers like Argo Rollouts or Flagger combined with GitOps synchronization",
+      "By manually switching DNS records at midnight",
+      "By writing custom Bash scripts executed on developer laptops",
+      "Progressive delivery is incompatible with GitOps"
+    ],
+    "correctAnswer": "Using controllers like Argo Rollouts or Flagger combined with GitOps synchronization",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the primary architectural trade-off of storing all cluster configurations in a single monolithic Git repository ('Monorepo') versus multiple repositories ('Polyrepo')?",
+    "options": [
+      "Monorepo provides atomic cross-component changes and easier global visibility, but can suffer from scaling bottlenecks, permission complexities, and blast radius concerns",
+      "Monorepo requires no disk space",
+      "Polyrepo guarantees zero network latency",
+      "Polyrepo eliminates the need for Git"
+    ],
+    "correctAnswer": "Monorepo provides atomic cross-component changes and easier global visibility, but can suffer from scaling bottlenecks, permission complexities, and blast radius concerns",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How do GitOps operators handle transient API server failures or network partitions when attempting to reconcile state?",
+    "options": [
+      "They implement exponential backoff retry logic and maintain their internal cache until connectivity is restored",
+      "They immediately delete all running pods in the cluster",
+      "They shut down the Kubernetes control plane",
+      "They revert the Git repository to the last commit"
+    ],
+    "correctAnswer": "They implement exponential backoff retry logic and maintain their internal cache until connectivity is restored",
+    "topic": "Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is 'App of Apps' pattern in Argo CD?",
+    "options": [
+      "A structural pattern where a parent Argo CD application manages a manifest containing multiple other Argo CD application definitions",
+      "An application that runs other applications inside a single container",
+      "A mobile app for monitoring Kubernetes clusters",
+      "A recursive function in Helm charts"
+    ],
+    "correctAnswer": "A structural pattern where a parent Argo CD application manages a manifest containing multiple other Argo CD application definitions",
+    "topic": "Argo CD",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "When configuring automated pruning in Argo CD, what risk must administrators manage carefully?",
+    "options": [
+      "Accidental deletion of live cluster resources if a manifest is inadvertently removed from Git",
+      "Excessive CPU usage by the ingress controller",
+      "Automatic generation of infinite Git commits",
+      "Loss of connection to the container registry"
+    ],
+    "correctAnswer": "Accidental deletion of live cluster resources if a manifest is inadvertently removed from Git",
+    "topic": "Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "In Flux v2, how do you handle dependencies between different `Kustomization` or `HelmRelease` resources?",
+    "options": [
+      "Using the `dependsOn` field in the resource specification to enforce sequential application order",
+      "Using alphabetical file naming conventions only",
+      "Dependencies cannot be managed in Flux",
+      "By combining all resources into a single monolithic YAML file"
+    ],
+    "correctAnswer": "Using the `dependsOn` field in the resource specification to enforce sequential application order",
+    "topic": "Flux",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How can external non-Kubernetes infrastructure (such as cloud provider VPCs, DNS, or IAM roles) be managed via GitOps?",
+    "options": [
+      "By using infrastructure-as-code tools (like Terraform, Crossplane, or AWS Controllers for Kubernetes) whose state is driven by Git",
+      "It is impossible; GitOps only works for Docker containers",
+      "By manually logging into the cloud console and exporting configurations",
+      "By writing custom Python scripts run locally"
+    ],
+    "correctAnswer": "By using infrastructure-as-code tools (like Terraform, Crossplane, or AWS Controllers for Kubernetes) whose state is driven by Git",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is the role of custom health checks in Argo CD?",
+    "options": [
+      "To define Lua-based scripts that determine when complex or custom Kubernetes resources reach a healthy state",
+      "To check the physical health of server hardware fans",
+      "To test the latency of external database connections",
+      "To run unit tests on application source code"
+    ],
+    "correctAnswer": "To define Lua-based scripts that determine when complex or custom Kubernetes resources reach a healthy state",
+    "topic": "Argo CD",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "What is a major security consideration regarding webhook authenticity verification in GitOps engines?",
+    "options": [
+      "Ensuring the GitOps controller validates webhook HMAC signatures from the Git provider to prevent forged events",
+      "Disabling all SSL/TLS certificates for faster packet transfer",
+      "Allowing unauthenticated POST requests from any IP address",
+      "Storing webhook secrets in plain text in the README file"
+    ],
+    "correctAnswer": "Ensuring the GitOps controller validates webhook HMAC signatures from the Git provider to prevent forged events",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "GitOps",
+    "question": "How does Crossplane extend GitOps principles to cloud-native infrastructure management?",
+    "options": [
+      "By turning infrastructure components into Kubernetes custom resources that are declaratively managed alongside application manifests via Git",
+      "By replacing Git with an SQL database",
+      "By running virtual machines on developer laptops",
+      "By compiling infrastructure code into C++ binaries"
+    ],
+    "correctAnswer": "By turning infrastructure components into Kubernetes custom resources that are declaratively managed alongside application manifests via Git",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

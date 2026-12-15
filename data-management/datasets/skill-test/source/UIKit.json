@@ -1,0 +1,1962 @@
+[
+  {
+    "skillName": "UIKit",
+    "question": "Which class is the root of the UIKit view hierarchy?",
+    "options": [
+      "UIView",
+      "UIResponder",
+      "UIViewController",
+      "UIWindow"
+    ],
+    "correctAnswer": "UIResponder",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the primary purpose of UIWindow?",
+    "options": [
+      "To host view controllers",
+      "To provide a backdrop for your views",
+      "To manage network requests",
+      "To handle database storage"
+    ],
+    "correctAnswer": "To provide a backdrop for your views",
+    "topic": "UIWindow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method is called on a view controller when its view has been loaded into memory?",
+    "options": [
+      "viewWillAppear:",
+      "viewDidLoad",
+      "viewDidAppear:",
+      "loadView"
+    ],
+    "correctAnswer": "viewDidLoad",
+    "topic": "View Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property of UIView determines its visibility?",
+    "options": [
+      "visible",
+      "isHidden",
+      "opacity",
+      "alpha"
+    ],
+    "correctAnswer": "isHidden",
+    "topic": "UIView",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which UI control is best suited for a binary (on/off) choice?",
+    "options": [
+      "UISegmentedControl",
+      "UISlider",
+      "UISwitch",
+      "UIPickerView"
+    ],
+    "correctAnswer": "UISwitch",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you add a subview to a parent view in UIKit?",
+    "options": [
+      "parentView.add(subview)",
+      "parentView.addSubview(subview)",
+      "subview.append(parentView)",
+      "subview.addTo(parentView)"
+    ],
+    "correctAnswer": "parentView.addSubview(subview)",
+    "topic": "UIView",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class is used to display static text in UIKit?",
+    "options": [
+      "UITextField",
+      "UITextView",
+      "UILabel",
+      "UILabelView"
+    ],
+    "correctAnswer": "UILabel",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the name of the design pattern heavily used in UIKit for delegation and data sources?",
+    "options": [
+      "Singleton",
+      "Observer",
+      "Delegate pattern",
+      "Factory"
+    ],
+    "correctAnswer": "Delegate pattern",
+    "topic": "Design Patterns",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property sets the corner radius of a UIView?",
+    "options": [
+      "borderRad",
+      "cornerRadius",
+      "cornerCurve",
+      "radius"
+    ],
+    "correctAnswer": "cornerRadius",
+    "topic": "UIView",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which view allows users to input multi-line editable text?",
+    "options": [
+      "UITextField",
+      "UILabel",
+      "UITextView",
+      "UIEditView"
+    ],
+    "correctAnswer": "UITextView",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method is called immediately before a view is added to a view hierarchy and becomes visible?",
+    "options": [
+      "viewDidLoad",
+      "viewWillAppear:",
+      "viewDidAppear:",
+      "viewWillLayoutSubviews"
+    ],
+    "correctAnswer": "viewWillAppear:",
+    "topic": "View Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the standard class used for displaying scrollable lists of data in rows?",
+    "options": [
+      "UIScrollView",
+      "UICollectionView",
+      "UITableView",
+      "UIStackView"
+    ],
+    "correctAnswer": "UITableView",
+    "topic": "Table Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class represents a single row in a UITableView?",
+    "options": [
+      "UITableViewCell",
+      "UICollectionCell",
+      "UITableRow",
+      "UIRowCell"
+    ],
+    "correctAnswer": "UITableViewCell",
+    "topic": "Table Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which UI component provides a stack-based navigation scheme?",
+    "options": [
+      "UINavigationBar",
+      "UINavigationController",
+      "UITabBarController",
+      "UISplitViewController"
+    ],
+    "correctAnswer": "UINavigationController",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you push a new view controller onto a navigation stack?",
+    "options": [
+      "navigationController?.add(vc)",
+      "navigationController?.pushViewController(vc, animated: true)",
+      "navigationController?.show(vc)",
+      "navigationController?.present(vc, animated: true)"
+    ],
+    "correctAnswer": "navigationController?.pushViewController(vc, animated: true)",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method is used to present a view controller modally?",
+    "options": [
+      "showViewController(_:animated:)",
+      "present(_:animated:completion:)",
+      "pushViewController(_:animated:)",
+      "addChild(_:)"
+    ],
+    "correctAnswer": "present(_:animated:completion:)",
+    "topic": "View Controllers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which layout mechanism uses constraints to define relationships between views?",
+    "options": [
+      "Springs and Struts",
+      "Auto Layout",
+      "Frame Layout",
+      "Flexbox"
+    ],
+    "correctAnswer": "Auto Layout",
+    "topic": "Auto Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What property must be set to false when programmatically creating Auto Layout constraints on a view?",
+    "options": [
+      "isUserInteractionEnabled",
+      "translatesAutoresizingMaskIntoConstraints",
+      "isHidden",
+      "clipsToBounds"
+    ],
+    "correctAnswer": "translatesAutoresizingMaskIntoConstraints",
+    "topic": "Auto Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class simplifies the layout of a row or column of views without Auto Layout constraints?",
+    "options": [
+      "UIView",
+      "UIScrollView",
+      "UIStackView",
+      "UIGridView"
+    ],
+    "correctAnswer": "UIStackView",
+    "topic": "Stack Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which delegate method is typically used to dismiss the software keyboard when pressing return in a UITextField?",
+    "options": [
+      "textFieldDidEndEditing:",
+      "textFieldShouldReturn:",
+      "textField:shouldChangeCharactersInRange:replacementString:",
+      "textFieldDidBeginEditing:"
+    ],
+    "correctAnswer": "textFieldShouldReturn:",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class is used to load and display images in UIKit?",
+    "options": [
+      "UIImageView",
+      "UIImage",
+      "UIconView",
+      "UIPhotoView"
+    ],
+    "correctAnswer": "UIImageView",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What class represents the actual image data in memory?",
+    "options": [
+      "UIImageView",
+      "UIImage",
+      "CGImage",
+      "CIImage"
+    ],
+    "correctAnswer": "UIImage",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which UI component allows users to select a value from a continuous range?",
+    "options": [
+      "UISwitch",
+      "UISlider",
+      "UIStepper",
+      "UIPickerView"
+    ],
+    "correctAnswer": "UISlider",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which control provides plus and minus buttons to increment or decrement a value?",
+    "options": [
+      "UISlider",
+      "UIStepper",
+      "UISegmentedControl",
+      "UISwitch"
+    ],
+    "correctAnswer": "UIStepper",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What gesture recognizer detects a single tap on a view?",
+    "options": [
+      "UILongPressGestureRecognizer",
+      "UIPanGestureRecognizer",
+      "UITapGestureRecognizer",
+      "UISwipeGestureRecognizer"
+    ],
+    "correctAnswer": "UITapGestureRecognizer",
+    "topic": "Gestures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which object coordinates a tab-based user interface?",
+    "options": [
+      "UINavigationController",
+      "UITabBarController",
+      "UISplitViewController",
+      "UIPageViewController"
+    ],
+    "correctAnswer": "UITabBarController",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method on UIViewController is called to dismiss a modally presented view controller?",
+    "options": [
+      "popViewController(animated:)",
+      "dismiss(animated:completion:)",
+      "removeFromParent()",
+      "close()"
+    ],
+    "correctAnswer": "dismiss(animated:completion:)",
+    "topic": "View Controllers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the return type of the tableView(_:numberOfRowsInSection:) data source method?",
+    "options": [
+      "Int",
+      "Void",
+      "Bool",
+      "UITableViewCell"
+    ],
+    "correctAnswer": "Int",
+    "topic": "Table Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method is required when implementing UITableViewDataSource to provide cells?",
+    "options": [
+      "tableView(_:cellForRowAt:)",
+      "tableView(_:didSelectRowAt:)",
+      "tableView(_:heightForRowAt:)",
+      "tableView(_:canEditRowAt:)"
+    ],
+    "correctAnswer": "tableView(_:cellForRowAt:)",
+    "topic": "Table Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which delegate method handles user taps on a table view row?",
+    "options": [
+      "tableView(_:cellForRowAt:)",
+      "tableView(_:didSelectRowAt:)",
+      "tableView(_:numberOfRowsInSection:)",
+      "tableView(_:titleForHeaderInSection:)"
+    ],
+    "correctAnswer": "tableView(_:didSelectRowAt:)",
+    "topic": "Table Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class is used to present an alert dialog to the user?",
+    "options": [
+      "UIAlertView",
+      "UIActionSheet",
+      "UIAlertController",
+      "UIDialogController"
+    ],
+    "correctAnswer": "UIAlertController",
+    "topic": "Alerts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What property of a UIView determines its background color?",
+    "options": [
+      "color",
+      "backgroundColor",
+      "tintColor",
+      "fillColor"
+    ],
+    "correctAnswer": "backgroundColor",
+    "topic": "UIView",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property of a UIView defines its location and size in its superview's coordinate system?",
+    "options": [
+      "bounds",
+      "center",
+      "frame",
+      "transform"
+    ],
+    "correctAnswer": "frame",
+    "topic": "Geometry",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property of a UIView defines its internal coordinate system and size?",
+    "options": [
+      "frame",
+      "bounds",
+      "center",
+      "origin"
+    ],
+    "correctAnswer": "bounds",
+    "topic": "Geometry",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you trigger a relayout of a view immediately in UIKit?",
+    "options": [
+      "setNeedsLayout()",
+      "layoutIfNeeded()",
+      "setNeedsDisplay()",
+      "reloadInputViews()"
+    ],
+    "correctAnswer": "layoutIfNeeded()",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method tells the view that its drawing needs to be redrawn?",
+    "options": [
+      "layoutSubviews()",
+      "setNeedsDisplay()",
+      "setNeedsLayout()",
+      "draw(_:)"
+    ],
+    "correctAnswer": "setNeedsDisplay()",
+    "topic": "Drawing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which UI component represents a collection of buttons or tabs in a segmented fashion?",
+    "options": [
+      "UISwitch",
+      "UISegmentedControl",
+      "UITabBar",
+      "UIStackView"
+    ],
+    "correctAnswer": "UISegmentedControl",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class is the base class for all UIKit gestures?",
+    "options": [
+      "UIGestureRecognizer",
+      "UIResponder",
+      "UITouch",
+      "UIAction"
+    ],
+    "correctAnswer": "UIGestureRecognizer",
+    "topic": "Gestures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the default value of userInteractionEnabled on a UIImageView?",
+    "options": [
+      "true",
+      "false",
+      "nil",
+      "Depends on the image"
+    ],
+    "correctAnswer": "false",
+    "topic": "UIView",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the default value of userInteractionEnabled on a UIView?",
+    "options": [
+      "true",
+      "false",
+      "nil",
+      "Depends on subclass"
+    ],
+    "correctAnswer": "true",
+    "topic": "UIView",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property on a UICollectionView or UITableView is used to register a cell class?",
+    "options": [
+      "register(_:forCellReuseIdentifier:)",
+      "enqueueReusableCell(withReuseIdentifier:for:)",
+      "addCell(_:id:)",
+      "setCellClass(_:for:)"
+    ],
+    "correctAnswer": "register(_:forCellReuseIdentifier:)",
+    "topic": "Collections",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method is used to dequeue a reusable table view cell?",
+    "options": [
+      "dequeueReusableCell(withIdentifier:for:)",
+      "getReusableCell(withId:)",
+      "dequeueCell(withReuseIdentifier:)",
+      "fetchCell(_:)"
+    ],
+    "correctAnswer": "dequeueReusableCell(withIdentifier:for:)",
+    "topic": "Table Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which object represents the current device in UIKit?",
+    "options": [
+      "UIScreen.main",
+      "UIDevice.current",
+      "UIWindow.key",
+      "UIApplication.shared"
+    ],
+    "correctAnswer": "UIDevice.current",
+    "topic": "Device",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class provides access to app-level states and behaviors like opening URLs?",
+    "options": [
+      "UIDevice",
+      "UIScreen",
+      "UIApplication",
+      "UIWindow"
+    ],
+    "correctAnswer": "UIApplication",
+    "topic": "Application",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method is called when the app receives a memory warning?",
+    "options": [
+      "didReceiveMemoryWarning()",
+      "viewDidUnload()",
+      "applicationDidReceiveMemoryWarning(_:)",
+      "memoryWarning()"
+    ],
+    "correctAnswer": "didReceiveMemoryWarning()",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property on UIActivityIndicatorView automatically starts or stops the animation?",
+    "options": [
+      "isAnimating",
+      "hidesWhenStopped",
+      "animating",
+      "autoStart"
+    ],
+    "correctAnswer": "hidesWhenStopped",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which control presents a spinner-like interface for selecting date and/or time values?",
+    "options": [
+      "UIPickerView",
+      "UIDatePicker",
+      "UISlider",
+      "UIWheelView"
+    ],
+    "correctAnswer": "UIDatePicker",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you make the software keyboard disappear from a text field?",
+    "options": [
+      "textField.hideKeyboard()",
+      "textField.resignFirstResponder()",
+      "textField.endEditing()",
+      "textField.blur()"
+    ],
+    "correctAnswer": "textField.resignFirstResponder()",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property determines the tint color applied to navigation bars, buttons, and other controls?",
+    "options": [
+      "backgroundColor",
+      "tintColor",
+      "barTintColor",
+      "accentColor"
+    ],
+    "correctAnswer": "tintColor",
+    "topic": "Appearance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which class is used to display rich web content inside an iOS app?",
+    "options": [
+      "UIWebView",
+      "WKWebView",
+      "UIWebKit",
+      "SafariView"
+    ],
+    "correctAnswer": "WKWebView",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the primary class used to create custom drawing and graphics contexts in UIKit?",
+    "options": [
+      "CGContext",
+      "UIGraphicsImageRenderer",
+      "UIImageDrawer",
+      "UIViewPainter"
+    ],
+    "correctAnswer": "UIGraphicsImageRenderer",
+    "topic": "Graphics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which UICollectionViewLayout subclass is typically used for a standard grid layout with sections?",
+    "options": [
+      "UICollectionViewFlowLayout",
+      "UICollectionViewGridLayout",
+      "UICollectionViewTableLayout",
+      "UICollectionViewVerticalLayout"
+    ],
+    "correctAnswer": "UICollectionViewFlowLayout",
+    "topic": "Collection Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you perform a batch update on a UITableView or UICollectionView?",
+    "options": [
+      "tableView.reloadData()",
+      "tableView.performBatchUpdates(_:completion:)",
+      "tableView.updateRows()",
+      "tableView.beginUpdates()"
+    ],
+    "correctAnswer": "tableView.performBatchUpdates(_:completion:)",
+    "topic": "Table Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UICollectionViewCompositionalLayout?",
+    "options": [
+      "To create complex, flexible layouts using sections, groups, and items",
+      "To replace Auto Layout entirely inside UIViews",
+      "To handle table view cell reuse efficiently",
+      "To manage master-detail split views on iPad"
+    ],
+    "correctAnswer": "To create complex, flexible layouts using sections, groups, and items",
+    "topic": "Collection Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which property on UIScrollView determines whether it bounces past the edge of content?",
+    "options": [
+      "bounces",
+      "alwaysBounceVertical",
+      "scrollEnabled",
+      "rubberBanding"
+    ],
+    "correctAnswer": "bounces",
+    "topic": "Scroll View",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How can you implement pinch-to-zoom functionality in a UIScrollView?",
+    "options": [
+      "Add a UIPinchGestureRecognizer manually",
+      "Set maximumZoomScale and minimumZoomScale and implement viewForZooming(in:)",
+      "Enable zoomEnabled = true",
+      "Use UIZoomView subclass"
+    ],
+    "correctAnswer": "Set maximumZoomScale and minimumZoomScale and implement viewForZooming(in:)",
+    "topic": "Scroll View",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the difference between intrinsicContentSize and layout constraints?",
+    "options": [
+      "Intrinsic content size is the natural size derived from a view's content, while constraints define external rules or fixed sizes",
+      "Intrinsic content size only applies to UIViews, constraints only apply to UIViewController",
+      "There is no difference",
+      "Intrinsic content size replaces Auto Layout"
+    ],
+    "correctAnswer": "Intrinsic content size is the natural size derived from a view's content, while constraints define external rules or fixed sizes",
+    "topic": "Auto Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What do content hugging and content compression resistance priorities control in Auto Layout?",
+    "options": [
+      "Hugging prevents a view from growing larger than its intrinsic size; compression resistance prevents it from shrinking smaller than its intrinsic size",
+      "Hugging controls opacity; compression controls scale",
+      "Hugging controls stack view spacing; compression controls corner radius",
+      "Both control animation speeds"
+    ],
+    "correctAnswer": "Hugging prevents a view from growing larger than its intrinsic size; compression resistance prevents it from shrinking smaller than its intrinsic size",
+    "topic": "Auto Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you animate changes to Auto Layout constraints?",
+    "options": [
+      "Call view.layoutIfNeeded() inside a UIView.animate block after changing constraint constants",
+      "Set constraint.constant and call constraint.animate()",
+      "Animate the frame property directly",
+      "Constraints cannot be animated"
+    ],
+    "correctAnswer": "Call view.layoutIfNeeded() inside a UIView.animate block after changing constraint constants",
+    "topic": "Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which UIView property allows you to apply 2D scaling, rotation, and translation transformations?",
+    "options": [
+      "layer.transform",
+      "transform",
+      "bounds.transform",
+      "frameTransform"
+    ],
+    "correctAnswer": "transform",
+    "topic": "Transformations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the difference between bounds.origin and frame.origin?",
+    "options": [
+      "Frame origin is relative to the superview's coordinate space; bounds origin is relative to the view's own internal coordinate space",
+      "Bounds origin is relative to the screen; frame origin is relative to the window",
+      "They are identical",
+      "Frame origin is mutable, bounds origin is read-only"
+    ],
+    "correctAnswer": "Frame origin is relative to the superview's coordinate space; bounds origin is relative to the view's own internal coordinate space",
+    "topic": "Geometry",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which UIResponder method receives touch events when a touch begins?",
+    "options": [
+      "touchesBegan(_:with:)",
+      "touchDidStart(_:)",
+      "pressesBegan(_:with:)",
+      "didReceiveTouch(_:)"
+    ],
+    "correctAnswer": "touchesBegan(_:with:)",
+    "topic": "Event Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you prevent a gesture recognizer from blocking other gesture recognizers on simultaneous touches?",
+    "options": [
+      "Implement UIGestureRecognizerDelegate method gestureRecognizer(_:shouldRecognizeSimultaneouslyWith:)",
+      "Set cancelsTouchesInView = false",
+      "Set delaysTouchesBegan = true",
+      "Use UIConcurrentGestureRecognizer"
+    ],
+    "correctAnswer": "Implement UIGestureRecognizerDelegate method gestureRecognizer(_:shouldRecognizeSimultaneouslyWith:)",
+    "topic": "Gestures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UICollectionViewDiffableDataSource?",
+    "options": [
+      "To manage data and provide snapshot updates for collection views declaratively",
+      "To automatically calculate cell heights",
+      "To cache images asynchronously",
+      "To serialize JSON data into models"
+    ],
+    "correctAnswer": "To manage data and provide snapshot updates for collection views declaratively",
+    "topic": "Collection Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What class is paired with UITableViewDiffableDataSource to represent sections and items?",
+    "options": [
+      "NSDiffableDataSourceSnapshot",
+      "UITableViewSnapshot",
+      "UICollectionSnapshot",
+      "UIDataSnapshot"
+    ],
+    "correctAnswer": "NSDiffableDataSourceSnapshot",
+    "topic": "Table Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement self-sizing cells in a UITableView?",
+    "options": [
+      "Set rowHeight = UITableView.automaticDimension and provide valid Auto Layout constraints from top to bottom inside the cell",
+      "Call tableView.sizeToFit()",
+      "Implement tableView(_:heightForRowAt:) and return a hardcoded height",
+      "Set estimatedRowHeight = 0"
+    ],
+    "correctAnswer": "Set rowHeight = UITableView.automaticDimension and provide valid Auto Layout constraints from top to bottom inside the cell",
+    "topic": "Table Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the primary role of a UIViewController's loadView() method?",
+    "options": [
+      "To programmatically create and assign the view controller's root view",
+      "To load data from disk after the view loads",
+      "To layout subviews after constraints change",
+      "To handle memory warnings"
+    ],
+    "correctAnswer": "To programmatically create and assign the view controller's root view",
+    "topic": "View Controllers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "When should you override viewWillLayoutSubviews()?",
+    "options": [
+      "When you need to perform custom layout calculations right before subviews are laid out",
+      "When you want to initialize network calls",
+      "When you want to setup view constraints",
+      "When the app goes to the background"
+    ],
+    "correctAnswer": "When you need to perform custom layout calculations right before subviews are laid out",
+    "topic": "View Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the difference between present(_:animated:completion:) and show(_:sender:) on UIViewController?",
+    "options": [
+      "show adapts its presentation style based on context (like pushing in a navigation controller), whereas present always displays modally",
+      "present is asynchronous, show is synchronous",
+      "show only works on iPad",
+      "There is no difference"
+    ],
+    "correctAnswer": "show adapts its presentation style based on context (like pushing in a navigation controller), whereas present always displays modally",
+    "topic": "View Controllers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement a custom container view controller?",
+    "options": [
+      "Call addChild(_:), add its view as a subview, and call didMove(toParent:)",
+      "Simply set containerView.subviews = [childVC.view]",
+      "Use UIViewControllerContainer",
+      "Call present(_:animated:)"
+    ],
+    "correctAnswer": "Call addChild(_:), add its view as a subview, and call didMove(toParent:)",
+    "topic": "View Controllers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UIGraphicsBeginImageContextWithOptions?",
+    "options": [
+      "To create a bitmap graphics context for drawing custom images programmatically",
+      "To take a screenshot of the entire device screen",
+      "To compress JPEG images",
+      "To resize UIViews"
+    ],
+    "correctAnswer": "To create a bitmap graphics context for drawing custom images programmatically",
+    "topic": "Graphics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which CALayer property is used to mask content to a rounded corner or custom shape?",
+    "options": [
+      "mask",
+      "cornerRadius",
+      "clipsToBounds",
+      "shadowPath"
+    ],
+    "correctAnswer": "mask",
+    "topic": "Core Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you render a shadow efficiently on a complex UIView without affecting performance?",
+    "options": [
+      "Set shadowPath on the layer in addition to shadowColor, shadowOpacity, and shadowOffset",
+      "Set clipsToBounds = true",
+      "Set cornerRadius to a high value",
+      "Avoid using shadows entirely"
+    ],
+    "correctAnswer": "Set shadowPath on the layer in addition to shadowColor, shadowOpacity, and shadowOffset",
+    "topic": "Core Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What does the UIStackView property distribution equal spacing do?",
+    "options": [
+      "Sizes arranged views to their natural size and distributes empty space evenly between them",
+      "Stretches all arranged views to equal widths or heights",
+      "Centers views with equal margins",
+      "Hides overflowing views"
+    ],
+    "correctAnswer": "Sizes arranged views to their natural size and distributes empty space evenly between them",
+    "topic": "Stack Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you handle safe area insets manually when not using Auto Layout constraints?",
+    "options": [
+      "Read safeAreaInsets property of the view in viewDidLayoutSubviews()",
+      "Read UIScreen.main.bounds",
+      "Use UIDevice.current.statusBarHeight",
+      "Subtract 44 points from all frames"
+    ],
+    "correctAnswer": "Read safeAreaInsets property of the view in viewDidLayoutSubviews()",
+    "topic": "Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of layoutMarginsGuide on a UIView?",
+    "options": [
+      "A UILayoutGuide representing standard spacing margins inside a view for aligning subviews",
+      "A guide for setting scroll view content size",
+      "A guide for handling safe area notch insets",
+      "A constraint debugging tool"
+    ],
+    "correctAnswer": "A UILayoutGuide representing standard spacing margins inside a view for aligning subviews",
+    "topic": "Auto Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "Which method on UIViewController is called when the device rotates or trait collection changes?",
+    "options": [
+      "traitCollectionDidChange(_:)",
+      "viewWillTransition(to:with:)",
+      "deviceDidRotate()",
+      "viewDidResize()"
+    ],
+    "correctAnswer": "viewWillTransition(to:with:)",
+    "topic": "Adaptivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What are UITraitCollection properties used for?",
+    "options": [
+      "To describe environmental traits like user interface style (dark/light), size classes, and display scale",
+      "To store user preferences in UserDefaults",
+      "To configure accessibility labels",
+      "To style table view cells"
+    ],
+    "correctAnswer": "To describe environmental traits like user interface style (dark/light), size classes, and display scale",
+    "topic": "Adaptivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you support Dark Mode colors dynamically in code?",
+    "options": [
+      "Using UIColor { collection in ... } or dynamic system colors like .systemBackground",
+      "Checking traitCollection.userInterfaceStyle in viewDidLoad",
+      "Registering for NSNotificationCenter dark mode events",
+      "Reloading the root view controller"
+    ],
+    "correctAnswer": "Using UIColor { collection in ... } or dynamic system colors like .systemBackground",
+    "topic": "Appearance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the function of UIMenu in modern UIKit context menus?",
+    "options": [
+      "To display hierarchical popup menus and context menus when users long-press or tap elements",
+      "To replace the main navigation bar",
+      "To display slide-out sidebars on iPhone",
+      "To manage app icon shortcut items"
+    ],
+    "correctAnswer": "To display hierarchical popup menus and context menus when users long-press or tap elements",
+    "topic": "Menus",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement pull-to-refresh on a UIScrollView or UITableView?",
+    "options": [
+      "Assign a UIRefreshControl to the refreshControl property",
+      "Add a UIGestureRecognizer for vertical swipe",
+      "Implement UIScrollViewDelegate method scrollViewDidPullDown",
+      "Manually animate contentOffset"
+    ],
+    "correctAnswer": "Assign a UIRefreshControl to the refreshControl property",
+    "topic": "Scroll View",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the role of UIResponder in the responder chain?",
+    "options": [
+      "To handle events (touch, motion, remote control) and pass unhandled events up the responder chain to superviews or the view controller",
+      "To dispatch network requests",
+      "To render views to the GPU",
+      "To coordinate navigation stack pushes"
+    ],
+    "correctAnswer": "To handle events (touch, motion, remote control) and pass unhandled events up the responder chain to superviews or the view controller",
+    "topic": "Responder Chain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you become the first responder in the responder chain?",
+    "options": [
+      "Call becomeFirstResponder() on the view or control",
+      "Set isFirst = true",
+      "Call setNeedsFocusUpdate()",
+      "Override canBecomeFirstResponder to false"
+    ],
+    "correctAnswer": "Call becomeFirstResponder() on the view or control",
+    "topic": "Responder Chain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the difference between layoutSubviews() and setNeedsLayout()?",
+    "options": [
+      "setNeedsLayout marks a view as needing layout and coalesces updates; layoutSubviews performs the immediate layout calculations",
+      "layoutSubviews is asynchronous; setNeedsLayout is synchronous",
+      "They are aliases for the same method",
+      "layoutSubviews only works on layers"
+    ],
+    "correctAnswer": "setNeedsLayout marks a view as needing layout and coalesces updates; layoutSubviews performs the immediate layout calculations",
+    "topic": "Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How can you debug layout constraint conflicts in UIKit?",
+    "options": [
+      "Inspect the console error output generated by Auto Layout when a conflict occurs, which prints ambiguous or conflicting constraints",
+      "Set breakpoints in layoutSubviews",
+      "Use print(view.frame)",
+      "Check the compiler warnings"
+    ],
+    "correctAnswer": "Inspect the console error output generated by Auto Layout when a conflict occurs, which prints ambiguous or conflicting constraints",
+    "topic": "Auto Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UILayoutGuide?",
+    "options": [
+      "A rectangular area defined for layout purposes that does not participate in the view hierarchy or render pixels",
+      "A visible guide line drawn on screen during debugging",
+      "A container view for organizing subviews",
+      "A scroll view manager"
+    ],
+    "correctAnswer": "A rectangular area defined for layout purposes that does not participate in the view hierarchy or render pixels",
+    "topic": "Auto Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you create a conditional constraint that is only active under certain conditions?",
+    "options": [
+      "Toggle the isActive property of the NSLayoutConstraint object",
+      "Remove the constraint from the superview and recreate it",
+      "Set constant to zero",
+      "Change its priority to 1000"
+    ],
+    "correctAnswer": "Toggle the isActive property of the NSLayoutConstraint object",
+    "topic": "Auto Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the significance of constraint priority in Auto Layout?",
+    "options": [
+      "Values from 1 to 1000 where 1000 is required; lower priority constraints are satisfied if higher priority ones don't conflict",
+      "Higher numbers mean lower priority",
+      "Priority only applies to animation",
+      "Priority determines rendering order"
+    ],
+    "correctAnswer": "Values from 1 to 1000 where 1000 is required; lower priority constraints are satisfied if higher priority ones don't conflict",
+    "topic": "Auto Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you handle keyboard appearance avoiding overlap with input fields?",
+    "options": [
+      "Listen to UIResponder.keyboardWillShowNotification, read keyboard frame, and adjust scroll view content inset or bottom constraint",
+      "Use automaticKeyboardAvoidance = true",
+      "Set textField.enablesReturnKeyAutomatically = true",
+      "Push view controller on keyboard show"
+    ],
+    "correctAnswer": "Listen to UIResponder.keyboardWillShowNotification, read keyboard frame, and adjust scroll view content inset or bottom constraint",
+    "topic": "Controls",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UIBarButtonSystemItem?",
+    "options": [
+      "An enum providing standard system items like done, edit, trash, and add for navigation and toolbar buttons",
+      "A list of system fonts",
+      "A set of predefined alert buttons",
+      "A collection of table view styles"
+    ],
+    "correctAnswer": "An enum providing standard system items like done, edit, trash, and add for navigation and toolbar buttons",
+    "topic": "Navigation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement swipe actions (like delete or share) on a UITableView row?",
+    "options": [
+      "Implement tableView(_:trailingSwipeActionsConfigurationForRowAt:)",
+      "Implement tableView(_:commit:forRowAt:)",
+      "Add a UISwipeGestureRecognizer to the cell",
+      "Set allowsSwipeToEdit = true"
+    ],
+    "correctAnswer": "Implement tableView(_:trailingSwipeActionsConfigurationForRowAt:)",
+    "topic": "Table Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the difference between UITableViewStyle.plain and UITableViewStyle.grouped?",
+    "options": [
+      "Plain sections have floating headers/footers that stick to the top during scrolling; grouped sections have headers/footers that scroll with the section content and distinct inset styling",
+      "Grouped tables cannot have cells",
+      "Plain tables only support one section",
+      "There is no difference"
+    ],
+    "correctAnswer": "Plain sections have floating headers/footers that stick to the top during scrolling; grouped sections have headers/footers that scroll with the section content and distinct inset styling",
+    "topic": "Table Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you prefetch data for cells in a UITableView or UICollectionView using iOS prefetching APIs?",
+    "options": [
+      "Adopt UITableViewDataSourcePrefetching and implement tableView(_:prefetchRowsAt:)",
+      "Implement scrollViewDidScroll and load ahead",
+      "Use operation queues in cellForRowAt",
+      "Prefetching happens automatically without delegates"
+    ],
+    "correctAnswer": "Adopt UITableViewDataSourcePrefetching and implement tableView(_:prefetchRowsAt:)",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the primary purpose of UICollectionViewDelegateFlowLayout?",
+    "options": [
+      "To provide dynamic cell sizes, section insets, and minimum spacing per section or item in a flow layout",
+      "To handle collection view scrolling animations",
+      "To manage diffable data source snapshots",
+      "To register supplementary views"
+    ],
+    "correctAnswer": "To provide dynamic cell sizes, section insets, and minimum spacing per section or item in a flow layout",
+    "topic": "Collection Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you present a view controller as a sheet that can be resized or dismissed interactively (iOS 15+)?",
+    "options": [
+      "Configure sheetPresentationController on the view controller before presentation",
+      "Set modalPresentationStyle = .formSheet and enable interactiveResize",
+      "Use UIPresentationController subclass",
+      "Call presentSheet(_:)"
+    ],
+    "correctAnswer": "Configure sheetPresentationController on the view controller before presentation",
+    "topic": "View Controllers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the role of UISceneDelegate in modern iOS lifecycle management?",
+    "options": [
+      "To manage UI instances (windows and scenes) of your app, decoupling app lifecycle from scene lifecycle for multi-window support",
+      "To replace AppDelegate entirely for all background tasks",
+      "To handle push notifications",
+      "To manage Core Data stacks"
+    ],
+    "correctAnswer": "To manage UI instances (windows and scenes) of your app, decoupling app lifecycle from scene lifecycle for multi-window support",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement custom layout animations using UIViewPropertyAnimator?",
+    "options": [
+      "Create a property animator with duration and curve, add animations closure, and call startAnimation() or control fractionComplete interactively",
+      "Call UIView.beginAnimations and commitAnimations",
+      "Use Core Animation CABasicAnimation exclusively",
+      "Modify layout constraints without animation blocks"
+    ],
+    "correctAnswer": "Create a property animator with duration and curve, add animations closure, and call startAnimation() or control fractionComplete interactively",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the underlying rendering engine used by UIKit to draw views and animations?",
+    "options": [
+      "Core Animation (QuartzCore / CALayer)",
+      "Metal directly",
+      "OpenGL ES",
+      "SpriteKit"
+    ],
+    "correctAnswer": "Core Animation (QuartzCore / CALayer)",
+    "topic": "Core Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you synchronize layer animations with UIKit view animations or interactive touch tracking?",
+    "options": [
+      "Using UIViewPropertyAnimator or CALayer implicit/explicit animations with CASpringAnimation / UIView.animate alongside fractionComplete",
+      "By calling setNeedsDisplay on every touch frame",
+      "Using CADisplayLink with manual frame calculations",
+      "It is not possible to synchronize layer and view animations"
+    ],
+    "correctAnswer": "Using UIViewPropertyAnimator or CALayer implicit/explicit animations with CASpringAnimation / UIView.animate alongside fractionComplete",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What happens during the offscreen rendering pass, and why should it be minimized?",
+    "options": [
+      "The GPU must allocate a separate buffer to render complex effects like shadows, masks, or blur before compositing, which degrades scrolling performance and drops frames",
+      "It speeds up drawing by caching view hierarchies in system RAM",
+      "It forces the CPU to render pixels instead of the GPU",
+      "It prevents memory leaks in view controllers"
+    ],
+    "correctAnswer": "The GPU must allocate a separate buffer to render complex effects like shadows, masks, or blur before compositing, which degrades scrolling performance and drops frames",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you create a custom UIViewController interactive transition usingUIViewControllerAnimatedTransitioning and UIViewControllerInteractiveTransitioning?",
+    "options": [
+      "Implement transitionDuration and animateTransition(using:) in the animator, and subclass UIPercentDrivenInteractiveTransition for gesture-driven control",
+      "Override pushViewController in UINavigationController",
+      "Use UIViewControllerTransitionManager",
+      "Call presentModallyWithGesture(_:)"
+    ],
+    "correctAnswer": "Implement transitionDuration and animateTransition(using:) in the animator, and subclass UIPercentDrivenInteractiveTransition for gesture-driven control",
+    "topic": "Transitions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of implementing collision behavior or dynamic animations using UIDynamicAnimator?",
+    "options": [
+      "To simulate physics-based animations like gravity, collisions, attachments, and pushes on UIViews",
+      "To handle Auto Layout constraint conflicts",
+      "To animate table view cell reordering",
+      "To build 3D OpenGL games within UIKit"
+    ],
+    "correctAnswer": "To simulate physics-based animations like gravity, collisions, attachments, and pushes on UIViews",
+    "topic": "UIKit Dynamics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you optimize a UITableView or UICollectionView with complex, highly dynamic cell heights to prevent stuttering?",
+    "options": [
+      "Precalculate and cache cell heights or use self-sizing cells with estimatedRowHeight carefully provided alongside efficient cell reuse and asynchronous image loading",
+      "Always return a fixed row height of 44",
+      "Disable recycling by setting maximumCacheSize to infinity",
+      "Load all cells in viewDidLoad"
+    ],
+    "correctAnswer": "Precalculate and cache cell heights or use self-sizing cells with estimatedRowHeight carefully provided alongside efficient cell reuse and asynchronous image loading",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the difference between layoutSubviews(), setNeedsLayout(), and layoutIfNeeded() in terms of the UIKit layout engine pass?",
+    "options": [
+      "setNeedsLayout is asynchronous and marks dirty; layoutIfNeeded forces immediate layout of dirty views; layoutSubviews is the method called by the system to layout subviews of a specific view",
+      "All three execute synchronously on the main thread immediately",
+      "layoutSubviews is called by developers, the other two are private",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "setNeedsLayout is asynchronous and marks dirty; layoutIfNeeded forces immediate layout of dirty views; layoutSubviews is the method called by the system to layout subviews of a specific view",
+    "topic": "Layout Engine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement a custom UIGestureRecognizer that recognizes a complex multi-touch multi-stroke gesture?",
+    "options": [
+      "Subclass UIGestureRecognizer, override touchesBegan, touchesMoved, touchesEnded, and update the state property (.began, .changed, .ended, .failed)",
+      "Implement UIResponder methods in a custom view",
+      "Use CADisplayLink to track touch coordinates",
+      "Register for UIWindow touch notifications"
+    ],
+    "correctAnswer": "Subclass UIGestureRecognizer, override touchesBegan, touchesMoved, touchesEnded, and update the state property (.began, .changed, .ended, .failed)",
+    "topic": "Gestures",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How does UICollectionViewCompositionalLayout handle hierarchical layouts with nested groups?",
+    "options": [
+      "By combining NSCollectionLayoutItem into horizontal or vertical NSCollectionLayoutGroup objects, which are then combined into NSCollectionLayoutSection objects",
+      "By using recursive table views inside collection cells",
+      "By overriding layoutAttributesForElements(in:)",
+      "By calling layoutSubviews recursively"
+    ],
+    "correctAnswer": "By combining NSCollectionLayoutItem into horizontal or vertical NSCollectionLayoutGroup objects, which are then combined into NSCollectionLayoutSection objects",
+    "topic": "Collection Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the architectural role of UIWindowScene in iOS 13+?",
+    "options": [
+      "Manages the life cycle of a single instance of your app's user interface running on a screen",
+      "Replaces the root view controller entirely",
+      "Handles background audio playback sessions",
+      "Manages iCloud document synchronization"
+    ],
+    "correctAnswer": "Manages the life cycle of a single instance of your app's user interface running on a screen",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you intercept and customize touches passing through overlapping transparent views?",
+    "options": [
+      "Override point(inside:with:) on the hit-tested view to return false when touches should pass through to views underneath",
+      "Set userInteractionEnabled = false on all subviews",
+      "Override hitTest(_:with:) to return nil",
+      "Use UIGestureRecognizer exclusive touch settings"
+    ],
+    "correctAnswer": "Override point(inside:with:) on the hit-tested view to return false when touches should pass through to views underneath",
+    "topic": "Responder Chain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the exact mechanism of hitTest(_:with:) in the UIKit hit-testing algorithm?",
+    "options": [
+      "It traverses the view hierarchy recursively from back to front, calling point(inside:with:) on each subview to find the deepest descendant view that contains the touch point",
+      "It finds the view with the highest Auto Layout priority",
+      "It checks which view became first responder last",
+      "It calculates bounding box intersections using CGGeometry"
+    ],
+    "correctAnswer": "It traverses the view hierarchy recursively from back to front, calling point(inside:with:) on each subview to find the deepest descendant view that contains the touch point",
+    "topic": "Responder Chain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement custom drawing using Core Graphics in a UIView subclass?",
+    "options": [
+      "Override draw(_ rect: CGRect), obtain the current CGContext via UIGraphicsGetCurrentContext(), and perform drawing operations",
+      "Implement drawRect asynchronously on a background queue",
+      "Use CALayer drawInContext without overriding UIView methods",
+      "Call render(in:) on the layer"
+    ],
+    "correctAnswer": "Override draw(_ rect: CGRect), obtain the current CGContext via UIGraphicsGetCurrentContext(), and perform drawing operations",
+    "topic": "Graphics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What performance pitfall occurs when overriding draw(_:) carelessly on views that frequently update or scroll?",
+    "options": [
+      "It forces software backing store allocation and CPU-based rendering on every display refresh, causing severe frame drops",
+      "It causes retain cycles in view controllers",
+      "It triggers infinite Auto Layout constraint loops",
+      "It crashes the app due to memory exhaustion"
+    ],
+    "correctAnswer": "It forces software backing store allocation and CPU-based rendering on every display refresh, causing severe frame drops",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you configure a custom UIPresentationController to dim background views and handle custom frame presentation?",
+    "options": [
+      "Subclass UIPresentationController, override presentationTransitionWillBegin to add a custom dimming view, and provide frameOfPresentedViewInContainerView",
+      "Implement UIViewControllerTransitioningDelegate exclusively",
+      "Use modalPresentationStyle = .custom and set backgroundEffect",
+      "Override presentModally in AppDelegate"
+    ],
+    "correctAnswer": "Subclass UIPresentationController, override presentationTransitionWillBegin to add a custom dimming view, and provide frameOfPresentedViewInContainerView",
+    "topic": "View Controllers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of NSDiffableDataSourceReorderingHandlers in modern collection and table views?",
+    "options": [
+      "To support drag-and-drop cell reordering by handling reordering intents and updating the underlying data source snapshot accordingly",
+      "To sort table rows alphabetically",
+      "To animate insertions and deletions automatically",
+      "To reload sections when data changes"
+    ],
+    "correctAnswer": "To support drag-and-drop cell reordering by handling reordering intents and updating the underlying data source snapshot accordingly",
+    "topic": "Table Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you build a custom container view controller that supports interactive transitions between child view controllers?",
+    "options": [
+      "Use transition(from:to:duration:options:animations:completion:) combined with child view controller containment methods and custom animation controllers",
+      "Push children onto a hidden UINavigationController",
+      "Call addChild and set view.isHidden flags",
+      "Use UIPageViewController exclusively"
+    ],
+    "correctAnswer": "Use transition(from:to:duration:options:animations:completion:) combined with child view controller containment methods and custom animation controllers",
+    "topic": "View Controllers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the exact lifecycle sequence when a view controller is presented modally over another view controller?",
+    "options": [
+      "Presenting VC's viewWillDisappear -> Presented VC's loadView/viewDidLoad/viewWillAppear -> Presenting VC's viewDidDisappear -> Presented VC's viewDidAppear",
+      "Presented VC's viewDidLoad -> Presenting VC's viewWillDisappear -> Presented VC's viewDidAppear",
+      "Presenting VC's viewDidDisappear -> Presented VC's viewDidLoad",
+      "All lifecycle methods run simultaneously on different threads"
+    ],
+    "correctAnswer": "Presenting VC's viewWillDisappear -> Presented VC's loadView/viewDidLoad/viewWillAppear -> Presenting VC's viewDidDisappear -> Presented VC's viewDidAppear",
+    "topic": "View Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you optimize Auto Layout performance when dealing with hundreds of complex subviews?",
+    "options": [
+      "Minimize constraint count, avoid unnecessary nested UIStackViews, use layout guides judiciously, and leverage manual frame layout if constraint solving overhead becomes a bottleneck",
+      "Always set constraint priorities to 1000",
+      "Call layoutIfNeeded() after every constraint change",
+      "Disable translatesAutoresizingMaskIntoConstraints on superviews"
+    ],
+    "correctAnswer": "Minimize constraint count, avoid unnecessary nested UIStackViews, use layout guides judiciously, and leverage manual frame layout if constraint solving overhead becomes a bottleneck",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the role of CADisplayLink in UIKit applications?",
+    "options": [
+      "A timer object that allows your application to synchronize its drawing to the refresh rate of the display (typically 60Hz or 120Hz)",
+      "A link for displaying web pages inside UIKit",
+      "A replacement for URLSession for streaming video",
+      "A utility for caching images on disk"
+    ],
+    "correctAnswer": "A timer object that allows your application to synchronize its drawing to the refresh rate of the display (typically 60Hz or 120Hz)",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you handle memory management correctly when using CADisplayLink with a view controller to prevent retain cycles?",
+    "options": [
+      "Use a proxy object or capture a weak reference inside the target selector closure/invocation to prevent the display link from strongly retaining the target",
+      "Call displayLink.invalidate() in deinit only",
+      "Set displayLink = nil in viewDidDisappear without invalidating",
+      "CADisplayLink does not create retain cycles"
+    ],
+    "correctAnswer": "Use a proxy object or capture a weak reference inside the target selector closure/invocation to prevent the display link from strongly retaining the target",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the difference between a CALayer and a UIView in terms of event handling and rendering?",
+    "options": [
+      "UIView is a UIResponder that handles touch events and manages a backing CALayer, which is purely responsible for rendering visual content and animations",
+      "CALayer handles touch events; UIView handles rendering",
+      "They are identical classes",
+      "CALayer cannot be animated, UIView can be animated"
+    ],
+    "correctAnswer": "UIView is a UIResponder that handles touch events and manages a backing CALayer, which is purely responsible for rendering visual content and animations",
+    "topic": "Core Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement async image loading with placeholder and cancellation in a custom UITableView or UICollectionView cell?",
+    "options": [
+      "Store an image loading task reference in the cell, cancel any ongoing task when prepareForReuse is called, and start a new async task",
+      "Load images synchronously on the main thread inside cellForRowAt",
+      "Use UIImageView built-in download methods",
+      "Rely entirely on table view caching without cancellation"
+    ],
+    "correctAnswer": "Store an image loading task reference in the cell, cancel any ongoing task when prepareForReuse is called, and start a new async task",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UILayoutPriority in Auto Layout constraint system?",
+    "options": [
+      "A raw float value wrapper representing constraint strictness, allowing constraints to be broken gracefully when conflicts arise",
+      "An integer determining subview stacking order",
+      "A priority level for network requests",
+      "A thread execution priority for layout passes"
+    ],
+    "correctAnswer": "A raw float value wrapper representing constraint strictness, allowing constraints to be broken gracefully when conflicts arise",
+    "topic": "Auto Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you construct complex scroll view zooming with paging and dual-axis scrolling simultaneously?",
+    "options": [
+      "By embedding the zoomed content inside a UIScrollView configured with proper contentInsets, maximumZoomScale, and nested container views handling individual axes",
+      "By subclassing UIScrollView and overriding scrollRectToVisible",
+      "By setting pagingEnabled = true and zoomScale = 2.0",
+      "It is natively unsupported by UIKit"
+    ],
+    "correctAnswer": "By embedding the zoomed content inside a UIScrollView configured with proper contentInsets, maximumZoomScale, and nested container views handling individual axes",
+    "topic": "Scroll View",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the exact sequence of events when a view's frame is modified directly versus when its constraints are modified?",
+    "options": [
+      "Frame modification immediately updates layout without running the constraint engine; constraint modification marks constraints dirty and triggers layout engine solver passes during the next layout cycle",
+      "Both immediately update Auto Layout constraints",
+      "Constraint modification updates frames instantly without layout passes",
+      "Frame modification deletes all active constraints"
+    ],
+    "correctAnswer": "Frame modification immediately updates layout without running the constraint engine; constraint modification marks constraints dirty and triggers layout engine solver passes during the next layout cycle",
+    "topic": "Layout Engine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement accessibility (VoiceOver) support for custom views containing multiple interactive sub-elements?",
+    "options": [
+      "Override accessibilityElements to return an array of UIAccessibilityElement objects representing sub-components, or configure isAccessibilityElement and accessibilityTraits",
+      "Set accessibilityLabel on the superview only",
+      "Use accessibilityScroll(_:) for all elements",
+      "VoiceOver automatically reads all subviews without configuration"
+    ],
+    "correctAnswer": "Override accessibilityElements to return an array of UIAccessibilityElement objects representing sub-components, or configure isAccessibilityElement and accessibilityTraits",
+    "topic": "Accessibility",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the role of UIIndirectSensing or pointer interaction APIs in iPadOS UIKit applications?",
+    "options": [
+      "To support trackpad and mouse pointer hover effects, pointer styles, and clicks on custom views",
+      "To handle Apple Pencil pressure sensitivity",
+      "To track external game controller inputs",
+      "To monitor Wi-Fi signal strength"
+    ],
+    "correctAnswer": "To support trackpad and mouse pointer hover effects, pointer styles, and clicks on custom views",
+    "topic": "iPadOS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you create a custom split view interface (Master-Detail) on iPad using UISplitViewController?",
+    "options": [
+      "Initialize UISplitViewController with style (.tripleColumn or .doubleColumn), and assign view controllers to respective view controller properties",
+      "Embed two navigation controllers inside a UITabBarController",
+      "Use UIViewController containment with manual frame splitting",
+      "UISplitViewController is deprecated in modern UIKit"
+    ],
+    "correctAnswer": "Initialize UISplitViewController with style (.tripleColumn or .doubleColumn), and assign view controllers to respective view controller properties",
+    "topic": "Navigation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What causes the infamous 'Auto Layout constraint recursion / unsatisfiable layout' runtime warning?",
+    "options": [
+      "Mutually exclusive constraints or circular dependencies that prevent the constraint engine from finding a single mathematical solution",
+      "Adding too many subviews to a UIStackView",
+      "Animating constraints without calling layoutIfNeeded()",
+      "Using frame layout alongside Auto Layout without disabling autoresizing masks"
+    ],
+    "correctAnswer": "Mutually exclusive constraints or circular dependencies that prevent the constraint engine from finding a single mathematical solution",
+    "topic": "Auto Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement smooth pagination with custom cell sizing in a horizontal UICollectionView?",
+    "options": [
+      "Use UICollectionViewFlowLayout with isPagingEnabled = false and implement targetContentOffset(forProposedContentOffset:withScrollingVelocity:) for snapping behavior",
+      "Set isPagingEnabled = true and ensure all cells match collection view bounds",
+      "Use UIPageViewController exclusively",
+      "Override scrollViewDidScroll with manual offset rounding"
+    ],
+    "correctAnswer": "Use UICollectionViewFlowLayout with isPagingEnabled = false and implement targetContentOffset(forProposedContentOffset:withScrollingVelocity:) for snapping behavior",
+    "topic": "Collection Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UIBackgroundConfiguration in modern list cells (UICollectionViewListCell / UITableViewCell)?",
+    "options": [
+      "To configure background color, strokes, corner radius, and custom background views in a declarative, reusable manner",
+      "To fetch background data over the network",
+      "To manage background task execution limits",
+      "To style navigation bar backgrounds"
+    ],
+    "correctAnswer": "To configure background color, strokes, corner radius, and custom background views in a declarative, reusable manner",
+    "topic": "Table Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you perform snapshot rendering of a view hierarchy into a UIImage efficiently?",
+    "options": [
+      "Use UIGraphicsImageRenderer to render the view hierarchy into an image context via view.layer.render(in:) or view.drawHierarchy(in:afterScreenUpdates:)",
+      "Call view.takeSnapshot()",
+      "Iterate through subviews and draw each layer manually",
+      "Use CoreGraphics bitmap contexts without renderer"
+    ],
+    "correctAnswer": "Use UIGraphicsImageRenderer to render the view hierarchy into an image context via view.layer.render(in:) or view.drawHierarchy(in:afterScreenUpdates:)",
+    "topic": "Graphics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the exact relationship between UIResponder, UIWindow, and UIApplication during event dispatch?",
+    "options": [
+      "UIApplication receives touch from hardware, passes it to key UIWindow, which hits the root view controller's view and initiates hit-testing down the view responder chain",
+      "UIWindow dispatches touches directly to view controllers, bypassing views",
+      "Hardware touches are handled exclusively by UIGestureRecognizer",
+      "The responder chain travels downward from application to root view"
+    ],
+    "correctAnswer": "UIApplication receives touch from hardware, passes it to key UIWindow, which hits the root view controller's view and initiates hit-testing down the view responder chain",
+    "topic": "Responder Chain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement dynamic type (text scaling based on user accessibility font settings) in custom labels and text views?",
+    "options": [
+      "Set adjustsFontForContentSizeCategory = true and assign fonts using UIFont.preferredFont(forTextStyle:)",
+      "Listen to NSNotificationCenter font change events and reload all views",
+      "Multiply all font sizes by UIScreen scale",
+      "Dynamic type only works in SwiftUI, not UIKit"
+    ],
+    "correctAnswer": "Set adjustsFontForContentSizeCategory = true and assign fonts using UIFont.preferredFont(forTextStyle:)",
+    "topic": "Accessibility",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of UIContentConfiguration and UIContentView in modern UIKit cell architectures?",
+    "options": [
+      "To decouple cell content state (models) from cell views, enabling modular, configuration-driven rendering for lists and collection views",
+      "To manage database storage for table view items",
+      "To handle asynchronous network caching",
+      "To replace UIViewController navigation"
+    ],
+    "correctAnswer": "To decouple cell content state (models) from cell views, enabling modular, configuration-driven rendering for lists and collection views",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you handle memory pressure and image cache eviction in a custom image-heavy UIKit application?",
+    "options": [
+      "Observe UIApplication.didReceiveMemoryWarningNotification and clear in-memory caches (like NSCache), while letting NSCache evict items automatically under pressure",
+      "Store all images in a global Swift Dictionary",
+      "Restart the application automatically",
+      "Disable image caching entirely"
+    ],
+    "correctAnswer": "Observe UIApplication.didReceiveMemoryWarningNotification and clear in-memory caches (like NSCache), while letting NSCache evict items automatically under pressure",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the purpose of overrideUserInterfaceStyle on UIViewController or UIView?",
+    "options": [
+      "To force a specific light or dark appearance mode on a particular view controller or view hierarchy, overriding the system-wide setting",
+      "To change the application accent tint color",
+      "To enable high contrast accessibility modes",
+      "To toggle iPad window split-screen support"
+    ],
+    "correctAnswer": "To force a specific light or dark appearance mode on a particular view controller or view hierarchy, overriding the system-wide setting",
+    "topic": "Appearance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you create custom layout constraints programmatically using NSLayoutAnchor with multipliers or constants?",
+    "options": [
+      "Call anchor.constraint(equalTo: otherAnchor, multiplier: c, constant: c) and activate the resulting constraint",
+      "Instantiate NSLayoutConstraint with raw string formats",
+      "Set view.frame multipliers directly",
+      "Use UIConstraintFactory"
+    ],
+    "correctAnswer": "Call anchor.constraint(equalTo: otherAnchor, multiplier: c, constant: c) and activate the resulting constraint",
+    "topic": "Auto Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the function of directionalLayoutMargins on UIView compared to standard layoutMargins?",
+    "options": [
+      "Directional layout margins support right-to-left (RTL) languages automatically by using leading and trailing edges instead of absolute left and right",
+      "Directional margins only apply to UIStackViews",
+      "Directional margins account for status bar height",
+      "There is no difference"
+    ],
+    "correctAnswer": "Directional layout margins support right-to-left (RTL) languages automatically by using leading and trailing edges instead of absolute left and right",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you implement custom cell configuration state updates in UICollectionViewCell using UICellConfigurationState?",
+    "options": [
+      "Override updateConfiguration(using state: UICellConfigurationState) in a custom cell subclass and apply styling based on state.isHighlighted, state.isSelected, etc.",
+      "Implement tableView(_:willDisplay:forRowAt:)",
+      "Listen to gesture recognizer state changes inside the cell",
+      "Use cell.selectedBackgroundView exclusively"
+    ],
+    "correctAnswer": "Override updateConfiguration(using state: UICellConfigurationState) in a custom cell subclass and apply styling based on state.isHighlighted, state.isSelected, etc.",
+    "topic": "Collection Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "What is the primary architectural advantage of using Diffable Data Sources over traditional UITableViewDataSource/UICollectionViewDataSource methods?",
+    "options": [
+      "Eliminates index-out-of-range crashes and automatically computes batch animations between state snapshotsdeclaratively",
+      "Drastically reduces network latency",
+      "Removes the need for cell reuse identifiers",
+      "Allows table views to render without constraints"
+    ],
+    "correctAnswer": "Eliminates index-out-of-range crashes and automatically computes batch animations between state snapshotsdeclaratively",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "UIKit",
+    "question": "How do you ensure smooth 60fps scrolling in table/collection views when cells contain complex nested views and images?",
+    "options": [
+      "Asynchronously load and decode images off the main thread, keep view hierarchies flat, avoid opaque overlapping views, and precompute layout metrics",
+      "Set cell.layer.shouldRasterize = true on every cell",
+      "Disable cell recycling",
+      "Run all layout calculations on the main thread synchronously"
+    ],
+    "correctAnswer": "Asynchronously load and decode images off the main thread, keep view hierarchies flat, avoid opaque overlapping views, and precompute layout metrics",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

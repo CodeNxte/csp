@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Composition API",
+    "question": "What is the primary function used to create reactive state for primitive values in Vue 3 Composition API?",
+    "options": [
+      "reactive",
+      "ref",
+      "computed",
+      "toRef"
+    ],
+    "correctAnswer": "ref",
+    "topic": "Reactivity Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which macro is used to define props in a `<script setup>` component?",
+    "options": [
+      "defineProps",
+      "defineEmits",
+      "defineModel",
+      "useProps"
+    ],
+    "correctAnswer": "defineProps",
+    "topic": "Script Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do you access the value of a `ref` inside the `<script>` block?",
+    "options": [
+      ".value",
+      ".current",
+      ".val",
+      "Directly without properties"
+    ],
+    "correctAnswer": ".value",
+    "topic": "Reactivity Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which lifecycle hook is replaced by the setup scope itself in Composition API?",
+    "options": [
+      "beforeCreate and created",
+      "mounted",
+      "updated",
+      "unmounted"
+    ],
+    "correctAnswer": "beforeCreate and created",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which function is used to declare emitted events in `<script setup>`?",
+    "options": [
+      "defineEmits",
+      "defineProps",
+      "useEmit",
+      "emit"
+    ],
+    "correctAnswer": "defineEmits",
+    "topic": "Script Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which utility creates a read-only proxy of a reactive object?",
+    "options": [
+      "readonly",
+      "reactive",
+      "ref",
+      "toReadonly"
+    ],
+    "correctAnswer": "readonly",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What does the `computed()` function return?",
+    "options": [
+      "A read-only ref",
+      "A reactive object",
+      "A plain value",
+      "A function"
+    ],
+    "correctAnswer": "A read-only ref",
+    "topic": "Computed Properties",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which function is used to register a callback to be called after the component is mounted?",
+    "options": [
+      "onMounted",
+      "onMount",
+      "mounted",
+      "useMounted"
+    ],
+    "correctAnswer": "onMounted",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which function is used to create a reactive object for complex data structures like arrays and objects?",
+    "options": [
+      "reactive",
+      "ref",
+      "toRefs",
+      "shallowRef"
+    ],
+    "correctAnswer": "reactive",
+    "topic": "Reactivity Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do you check if a value is a ref object in Vue 3?",
+    "options": [
+      "isRef",
+      "isReactive",
+      "checkRef",
+      "hasRef"
+    ],
+    "correctAnswer": "isRef",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which hook is triggered when a component is unmounted?",
+    "options": [
+      "onUnmounted",
+      "onDestroyed",
+      "unmounted",
+      "onBeforeUnmount"
+    ],
+    "correctAnswer": "onUnmounted",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the purpose of `defineModel()` in Vue 3.4+?",
+    "options": [
+      "To simplify two-way data binding with v-model",
+      "To define component props",
+      "To manage global state",
+      "To define custom directives"
+    ],
+    "correctAnswer": "To simplify two-way data binding with v-model",
+    "topic": "Script Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which function allows you to execute side effects when reactive dependencies change?",
+    "options": [
+      "watch",
+      "computed",
+      "reactive",
+      "effect"
+    ],
+    "correctAnswer": "watch",
+    "topic": "Watchers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Can you destructure a `reactive` object directly without losing reactivity?",
+    "options": [
+      "No, it loses reactivity",
+      "Yes, always",
+      "Only if using const",
+      "Only inside computed properties"
+    ],
+    "correctAnswer": "No, it loses reactivity",
+    "topic": "Reactivity Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which helper function returns a plain object from a reactive object, where each property is a ref pointing to the original property?",
+    "options": [
+      "toRefs",
+      "toRef",
+      "unref",
+      "readonly"
+    ],
+    "correctAnswer": "toRefs",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How can you make a computed property writable in Vue 3?",
+    "options": [
+      "By passing an object with get and set functions",
+      "By using the writeableComputed helper",
+      "By modifying its .value directly",
+      "Computed properties cannot be writable"
+    ],
+    "correctAnswer": "By passing an object with get and set functions",
+    "topic": "Computed Properties",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the difference between `watch` and `watchEffect`?",
+    "options": [
+      "watchEffect tracks dependencies automatically and runs immediately, while watch is lazy and requires explicit sources",
+      "watch runs immediately, while watchEffect is lazy",
+      "watch can track multiple sources, watchEffect cannot",
+      "There is no difference"
+    ],
+    "correctAnswer": "watchEffect tracks dependencies automatically and runs immediately, while watch is lazy and requires explicit sources",
+    "topic": "Watchers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "When should you use `shallowRef` instead of `ref`?",
+    "options": [
+      "When dealing with large data structures where deep reactivity is unnecessary or performance is critical",
+      "When you want the value to be read-only",
+      "When working with primitive values only",
+      "When you want automatic DOM updates"
+    ],
+    "correctAnswer": "When dealing with large data structures where deep reactivity is unnecessary or performance is critical",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do you clean up side effects in a `watchEffect` or `watch` callback?",
+    "options": [
+      "By accepting an onCleanup function as the third argument in the callback",
+      "By returning a cleanup promise",
+      "By calling clearWatcher()",
+      "Using the cleanup lifecycle hook"
+    ],
+    "correctAnswer": "By accepting an onCleanup function as the third argument in the callback",
+    "topic": "Watchers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What does the `unref()` utility function do?",
+    "options": [
+      "Returns the inner value if it's a ref, otherwise returns the value as-is",
+      "Mutates the ref to a plain value",
+      "Destroys the ref reactivity",
+      "Throws an error if the argument is not a ref"
+    ],
+    "correctAnswer": "Returns the inner value if it's a ref, otherwise returns the value as-is",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do you force a component to trigger an update manually when using `shallowRef`?",
+    "options": [
+      "triggerRef(myRef)",
+      "myRef.update()",
+      "forceUpdate()",
+      "refreshRef(myRef)"
+    ],
+    "correctAnswer": "triggerRef(myRef)",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the purpose of the `flush: 'post'` option in `watch`?",
+    "options": [
+      "To defer the watcher callback until after the component has updated",
+      "To run the watcher before DOM updates",
+      "To execute the watcher synchronously",
+      "To run the watcher only once"
+    ],
+    "correctAnswer": "To defer the watcher callback until after the component has updated",
+    "topic": "Watchers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Which function allows you to create a ref for a property on a source reactive object, keeping it reactive and linked to the source?",
+    "options": [
+      "toRef",
+      "ref",
+      "toRefs",
+      "customRef"
+    ],
+    "correctAnswer": "toRef",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do you use custom directives created in the Composition API inside `<script setup>`?",
+    "options": [
+      "Any camelCase variable starting with 'v' prefixed in the scope can be used as a custom directive",
+      "By registering them via app.directive() only",
+      "By importing them inside defineDirective()",
+      "Custom directives are not supported in script setup"
+    ],
+    "correctAnswer": "Any camelCase variable starting with 'v' prefixed in the scope can be used as a custom directive",
+    "topic": "Script Setup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the correct way to type props with defaults using `defineProps` in TypeScript and `<script setup>`?",
+    "options": [
+      "withDefaults(defineProps<{ prop?: string }>(), { prop: 'default' })",
+      "defineProps({ prop: { type: String, default: 'default' } })",
+      "defineProps<{ prop: string = 'default' }>()",
+      "withDefaults(defineProps(), { prop: 'default' })"
+    ],
+    "correctAnswer": "withDefaults(defineProps<{ prop?: string }>(), { prop: 'default' })",
+    "topic": "TypeScript Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What does `customRef` allow you to do?",
+    "options": [
+      "Explicitly control track and trigger operations for dependency tracking and updates",
+      "Create custom Vue components programmatically",
+      "Override the default ref template compilation",
+      "Intercept property access on reactive objects"
+    ],
+    "correctAnswer": "Explicitly control track and trigger operations for dependency tracking and updates",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do you access template refs in `<script setup>`?",
+    "options": [
+      "Define a ref with the exact same name as the ref attribute in the template",
+      "Use getCurrentInstance().refs",
+      "Use document.querySelector()",
+      "Use useTemplateRef() exclusively"
+    ],
+    "correctAnswer": "Define a ref with the exact same name as the ref attribute in the template",
+    "topic": "Template Refs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What happens when you pass a getter function to `watch()` instead of a ref or reactive object?",
+    "options": [
+      "It watches the return value of the getter function",
+      "It throws a runtime error",
+      "It watches the entire component instance",
+      "It runs the callback immediately"
+    ],
+    "correctAnswer": "It watches the return value of the getter function",
+    "topic": "Watchers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "Why might you use `effectScope()` in Vue 3?",
+    "options": [
+      "To collect reactive effects so they can be disposed of together as a group",
+      "To isolate component styles",
+      "To create asynchronous computed properties",
+      "To improve performance of loops in templates"
+    ],
+    "correctAnswer": "To collect reactive effects so they can be disposed of together as a group",
+    "topic": "Advanced Reactivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do you provide a value to descendant components using Provide / Inject in `<script setup>`?",
+    "options": [
+      "provide(key, value)",
+      "useProvide(key, value)",
+      "inject.set(key, value)",
+      "defineProvide(key, value)"
+    ],
+    "correctAnswer": "provide(key, value)",
+    "topic": "Provide / Inject",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How does Vue's reactivity system handle property additions on a `reactive` object?",
+    "options": [
+      "New properties added dynamically are automatically reactive because `reactive` uses JavaScript Proxies",
+      "You must use Vue.set() or set() helper",
+      "New properties are not reactive unless defined initially",
+      "Only top-level properties are reactive"
+    ],
+    "correctAnswer": "New properties added dynamically are automatically reactive because `reactive` uses JavaScript Proxies",
+    "topic": "Reactivity Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is a major edge case when destructuring properties from `toRefs(myReactiveObj)`?",
+    "options": [
+      "None, destructuring toRefs maintains reactivity because each property is converted into an individual Ref",
+      "It completely breaks reactivity for all properties",
+      "It throws a TypeScript compilation error",
+      "It makes the properties read-only"
+    ],
+    "correctAnswer": "None, destructuring toRefs maintains reactivity because each property is converted into an individual Ref",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "In a custom Composition API function (composables), why should reactive state returned by the composable generally be wrapped in `toRefs` if it returns a `reactive` object?",
+    "options": [
+      "To allow consumers of the composable to destructure the returned object without losing reactivity",
+      "To prevent memory leaks",
+      "To make the state read-only",
+      "To optimize garbage collection"
+    ],
+    "correctAnswer": "To allow consumers of the composable to destructure the returned object without losing reactivity",
+    "topic": "Composables Design",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How does `shallowReactive()` differ from `reactive()` regarding nested objects?",
+    "options": [
+      "Only root-level properties are reactive; nested objects remain plain, unproxied JavaScript objects",
+      "Nested objects are converted to refs automatically",
+      "Nested objects become read-only",
+      "It throws an error if nested objects are present"
+    ],
+    "correctAnswer": "Only root-level properties are reactive; nested objects remain plain, unproxied JavaScript objects",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "When using `watch` with `{ deep: true }` on a large reactive object, what is a primary performance concern?",
+    "options": [
+      "It recursively traverses all nested properties, creating dependency entries for every single property, which can cause significant overhead",
+      "It leaks memory upon component unmount",
+      "It causes infinite recursion loops automatically",
+      "It disables asynchronous rendering"
+    ],
+    "correctAnswer": "It recursively traverses all nested properties, creating dependency entries for every single property, which can cause significant overhead",
+    "topic": "Watchers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the execution context of code written directly inside a `<script setup>` block?",
+    "options": [
+      "It is evaluated every time the component instance is created, acting as the setup() function scope",
+      "It is evaluated only once globally when the module is imported",
+      "It runs inside the global window context",
+      "It executes only when the component is mounted"
+    ],
+    "correctAnswer": "It is evaluated every time the component instance is created, acting as the setup() function scope",
+    "topic": "Script Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How can you prevent a watcher from running immediately upon creation when `immediate: true` is not desired?",
+    "options": [
+      "It is lazy by default; you don't need to do anything extra unless immediate: true is explicitly passed",
+      "By passing lazy: true",
+      "By wrapping the source in a computed property",
+      "By using watchEffect instead"
+    ],
+    "correctAnswer": "It is lazy by default; you don't need to do anything extra unless immediate: true is explicitly passed",
+    "topic": "Watchers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the purpose of `getCurrentScope()` and when does it return `undefined`?",
+    "options": [
+      "It returns the currently active EffectScope, and returns undefined if called outside of any active effect scope or setup function",
+      "It returns the current component instance, returning undefined outside of components",
+      "It returns the router scope, returning undefined outside routes",
+      "It returns the Vue application instance, returning undefined before app.mount()"
+    ],
+    "correctAnswer": "It returns the currently active EffectScope, and returns undefined if called outside of any active effect scope or setup function",
+    "topic": "Advanced Reactivity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "When defining generic components in TypeScript with `<script setup>`, how do you declare generic type parameters?",
+    "options": [
+      "Using the generic attribute on the script setup tag like `<script setup lang=\"ts\" generic=\"T\">\n`",
+      "Using standard TypeScript interface extension on defineProps",
+      "Using genericDefineProps macro",
+      "Generics are not supported in script setup"
+    ],
+    "correctAnswer": "Using the generic attribute on the script setup tag like `<script setup lang=\"ts\" generic=\"T\">\n`",
+    "topic": "TypeScript Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the underlying mechanism Vue 3 uses to track dependencies in `ref`?",
+    "options": [
+      "A custom Dependency class managing a `Set` of subscriber reactive effects",
+      "ES6 Symbol properties",
+      "Object.defineProperty getters and setters",
+      "Polling intervals checking state diffs"
+    ],
+    "correctAnswer": "A custom Dependency class managing a `Set` of subscriber reactive effects",
+    "topic": "Reactivity Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How does `toRaw()` behave when passed a reactive proxy?",
+    "options": [
+      "It returns the original, unproxied JavaScript object",
+      "It creates a deep clone of the object",
+      "It strips all reactivity from nested properties only",
+      "It returns a read-only snapshot"
+    ],
+    "correctAnswer": "It returns the original, unproxied JavaScript object",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What happens if you use `provide` and `inject` with standard JS primitives without wrapping them in `ref` or `reactive`?",
+    "options": [
+      "The injected value is static and will not be reactive when the provider updates the value",
+      "It throws a reactivity exception",
+      "Vue automatically wraps primitives in refs during injection",
+      "It causes a circular dependency error"
+    ],
+    "correctAnswer": "The injected value is static and will not be reactive when the provider updates the value",
+    "topic": "Provide / Inject",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "What is the purpose of `markRaw()`?",
+    "options": [
+      "To turn an object into a non-reactive object so Vue's Proxy will never convert it",
+      "To mark a ref as needing immediate flushing",
+      "To force raw DOM rendering in templates",
+      "To convert a reactive object back to a primitive ref"
+    ],
+    "correctAnswer": "To turn an object into a non-reactive object so Vue's Proxy will never convert it",
+    "topic": "Reactivity Utilities",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "In asynchronous setup functions (using `async/await` directly inside `<script setup>`), what Vue feature is required by parent components to handle the suspense boundary?",
+    "options": [
+      "<Suspense>",
+      "<AsyncBoundary>",
+      "<ErrorBoundary>",
+      "<LazyLoad>"
+    ],
+    "correctAnswer": "<Suspense>",
+    "topic": "Script Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Composition API",
+    "question": "How do `watchPostEffect` and `watchSyncEffect` differ from standard `watchEffect` regarding timing?",
+    "options": [
+      "watchPostEffect runs after DOM updates (like flush: 'post'), while watchSyncEffect runs synchronously before DOM updates (like flush: 'sync')",
+      "watchPostEffect runs before DOM updates, watchSyncEffect runs after DOM updates",
+      "There is no timing difference, only syntax difference",
+      "watchSyncEffect runs asynchronously in a worker thread"
+    ],
+    "correctAnswer": "watchPostEffect runs after DOM updates (like flush: 'post'), while watchSyncEffect runs synchronously before DOM updates (like flush: 'sync')",
+    "topic": "Watchers",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

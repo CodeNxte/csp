@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the primary function of Kubernetes?",
+    "options": [
+      "Container orchestration",
+      "Operating system virtualization",
+      "Source code management",
+      "Database administration"
+    ],
+    "correctAnswer": "Container orchestration",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which of the following is the smallest deployable unit in Kubernetes?",
+    "options": [
+      "Pod",
+      "Container",
+      "Node",
+      "Cluster"
+    ],
+    "correctAnswer": "Pod",
+    "topic": "Pods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the command-line tool used to interact with a Kubernetes cluster?",
+    "options": [
+      "kubectl",
+      "kubeadm",
+      "docker",
+      "k8s-cli"
+    ],
+    "correctAnswer": "kubectl",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which component acts as the brain of the Kubernetes cluster, managing the control plane?",
+    "options": [
+      "kube-apiserver",
+      "kubelet",
+      "kube-proxy",
+      "container runtime"
+    ],
+    "correctAnswer": "kube-apiserver",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which Kubernetes object is used to maintain a stable set of replica Pods running a given state?",
+    "options": [
+      "Deployment",
+      "Service",
+      "ConfigMap",
+      "Volume"
+    ],
+    "correctAnswer": "Deployment",
+    "topic": "Workloads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the name of the node-level agent that runs on every worker node in a Kubernetes cluster?",
+    "options": [
+      "kubelet",
+      "kube-proxy",
+      "etcd",
+      "scheduler"
+    ],
+    "correctAnswer": "kubelet",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which Kubernetes object provides a persistent key-value store for all cluster data?",
+    "options": [
+      "etcd",
+      "Redis",
+      "MySQL",
+      "MongoDB"
+    ],
+    "correctAnswer": "etcd",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the default network proxy that runs on each node in a Kubernetes cluster, maintaining network rules?",
+    "options": [
+      "kube-proxy",
+      "iptables-mgr",
+      "net-router",
+      "kube-router"
+    ],
+    "correctAnswer": "kube-proxy",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which Kubernetes object is used to expose an application running on a set of Pods as a network service?",
+    "options": [
+      "Service",
+      "Ingress",
+      "Endpoint",
+      "Route"
+    ],
+    "correctAnswer": "Service",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which command is used to view the logs of a specific pod named 'my-pod'?",
+    "options": [
+      "kubectl logs my-pod",
+      "kubectl view my-pod",
+      "kubectl get logs my-pod",
+      "kubectl describe pod my-pod"
+    ],
+    "correctAnswer": "kubectl logs my-pod",
+    "topic": "Troubleshooting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What Kubernetes object is used to store non-confidential data in key-value pairs?",
+    "options": [
+      "ConfigMap",
+      "Secret",
+      "Volume",
+      "PersistentVolume"
+    ],
+    "correctAnswer": "ConfigMap",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What Kubernetes object is used to store sensitive data, such as passwords or tokens?",
+    "options": [
+      "Secret",
+      "ConfigMap",
+      "KeyVault",
+      "SecureMap"
+    ],
+    "correctAnswer": "Secret",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which command lists all pods running in the current namespace?",
+    "options": [
+      "kubectl get pods",
+      "kubectl list pods",
+      "kubectl show pods",
+      "kubectl pods"
+    ],
+    "correctAnswer": "kubectl get pods",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What format is commonly used to define Kubernetes resource configurations?",
+    "options": [
+      "YAML",
+      "XML",
+      "JSON",
+      "INI"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which component in the control plane is responsible for watching for newly created Pods and assigning them to nodes?",
+    "options": [
+      "kube-scheduler",
+      "kube-apiserver",
+      "kubelet",
+      "etcd"
+    ],
+    "correctAnswer": "kube-scheduler",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the term for an isolated virtual cluster backed by the same physical cluster, used to separate groups of users?",
+    "options": [
+      "Namespace",
+      "Subcluster",
+      "Domain",
+      "Partition"
+    ],
+    "correctAnswer": "Namespace",
+    "topic": "Namespaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which command would you use to delete a deployment named 'web-app'?",
+    "options": [
+      "kubectl delete deployment web-app",
+      "kubectl remove deployment web-app",
+      "kubectl destroy deployment web-app",
+      "kubectl drop deployment web-app"
+    ],
+    "correctAnswer": "kubectl delete deployment web-app",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the default container runtime that Kubernetes uses to run containers?",
+    "options": [
+      "containerd",
+      "VirtualBox",
+      "Hyper-V",
+      "KVM"
+    ],
+    "correctAnswer": "containerd",
+    "topic": "Runtimes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which kubectl command opens an interactive shell inside a running container?",
+    "options": [
+      "kubectl exec -it <pod-name> -- /bin/sh",
+      "kubectl shell <pod-name>",
+      "kubectl run -it <pod-name>",
+      "kubectl attach <pod-name>"
+    ],
+    "correctAnswer": "kubectl exec -it <pod-name> -- /bin/sh",
+    "topic": "Troubleshooting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of a Kubernetes Label?",
+    "options": [
+      "To attach identifying attributes to objects for selection and grouping",
+      "To encrypt container payloads",
+      "To define network routing paths",
+      "To store persistent environment variables"
+    ],
+    "correctAnswer": "To attach identifying attributes to objects for selection and grouping",
+    "topic": "Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What does a Kubernetes Annotation store compared to a Label?",
+    "options": [
+      "Non-identifying metadata, often used for tooling or larger data",
+      "Indexed key-value pairs for routing and pod selection",
+      "Encrypted passwords for container registries",
+      "Network firewall rules"
+    ],
+    "correctAnswer": "Non-identifying metadata, often used for tooling or larger data",
+    "topic": "Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which command scales a deployment named 'my-app' to 5 replicas?",
+    "options": [
+      "kubectl scale deployment my-app --replicas=5",
+      "kubectl resize deployment my-app 5",
+      "kubectl update deployment my-app --replicas=5",
+      "kubectl set replicas my-app=5"
+    ],
+    "correctAnswer": "kubectl scale deployment my-app --replicas=5",
+    "topic": "Workloads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which object represents a piece of storage in the cluster that has been provisioned by an administrator?",
+    "options": [
+      "PersistentVolume (PV)",
+      "PersistentVolumeClaim (PVC)",
+      "StorageClass",
+      "Volume"
+    ],
+    "correctAnswer": "PersistentVolume (PV)",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which object represents a request for storage by a user, consuming a PersistentVolume?",
+    "options": [
+      "PersistentVolumeClaim (PVC)",
+      "PersistentVolume (PV)",
+      "StorageRequest",
+      "VolumeClaim"
+    ],
+    "correctAnswer": "PersistentVolumeClaim (PVC)",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the primary purpose of a Kubernetes Ingress?",
+    "options": [
+      "Manage external HTTP/HTTPS access to cluster services",
+      "Route internal cluster traffic between pods",
+      "Provide load balancing for raw TCP streams",
+      "Create firewall rules for worker nodes"
+    ],
+    "correctAnswer": "Manage external HTTP/HTTPS access to cluster services",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which command displays detailed information about a specific Kubernetes node?",
+    "options": [
+      "kubectl describe node <node-name>",
+      "kubectl get node <node-name>",
+      "kubectl show node <node-name>",
+      "kubectl details node <node-name>"
+    ],
+    "correctAnswer": "kubectl describe node <node-name>",
+    "topic": "Troubleshooting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What does a Job object do in Kubernetes?",
+    "options": [
+      "Runs one or more pods to completion and then stops",
+      "Runs a continuous infinite loop of background tasks",
+      "Monitors node health and restarts failed nodes",
+      "Manages database backups automatically"
+    ],
+    "correctAnswer": "Runs one or more pods to completion and then stops",
+    "topic": "Workloads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How do CronJobs differ from standard Jobs in Kubernetes?",
+    "options": [
+      "CronJobs run on a time-based schedule",
+      "CronJobs can run forever without completing",
+      "CronJobs only run on master nodes",
+      "CronJobs are used exclusively for networking"
+    ],
+    "correctAnswer": "CronJobs run on a time-based schedule",
+    "topic": "Workloads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which section of a Kubernetes manifest file specifies the schema version of the API object being created?",
+    "options": [
+      "apiVersion",
+      "kind",
+      "metadata",
+      "spec"
+    ],
+    "correctAnswer": "apiVersion",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which command applies a configuration from a file named 'deployment.yaml'?",
+    "options": [
+      "kubectl apply -f deployment.yaml",
+      "kubectl create deployment.yaml",
+      "kubectl submit -f deployment.yaml",
+      "kubectl push deployment.yaml"
+    ],
+    "correctAnswer": "kubectl apply -f deployment.yaml",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How does a DaemonSet ensure that all (or some) nodes run a copy of a Pod?",
+    "options": [
+      "By automatically scheduling a pod on every matching node as nodes join the cluster",
+      "By scaling a deployment based on node CPU usage",
+      "By using a static systemd service on each node",
+      "By replicating pods via container network interfaces"
+    ],
+    "correctAnswer": "By automatically scheduling a pod on every matching node as nodes join the cluster",
+    "topic": "Workloads",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the main difference between a Liveness Probe and a Readiness Probe?",
+    "options": [
+      "Liveness restarts a container if it fails; Readiness stops routing traffic to the container if it's not ready",
+      "Liveness checks network traffic; Readiness checks disk I/O",
+      "Readiness restarts the container; Liveness removes it from the service endpoint",
+      "There is no functional difference between them"
+    ],
+    "correctAnswer": "Liveness restarts a container if it fails; Readiness stops routing traffic to the container if it's not ready",
+    "topic": "Probes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a StatefulSet used for in Kubernetes?",
+    "options": [
+      "Managing stateful applications that require unique network identifiers and persistent storage",
+      "Running stateless web servers with high horizontal scaling",
+      "Executing batch tasks that terminate after completion",
+      "Managing singleton background system processes"
+    ],
+    "correctAnswer": "Managing stateful applications that require unique network identifiers and persistent storage",
+    "topic": "Workloads",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Which Kubernetes feature prevents pods from being scheduled onto nodes unless those nodes have matching keys?",
+    "options": [
+      "Node Affinity / Node Selectors",
+      "Pod Disruption Budgets",
+      "Network Policies",
+      "Resource Quotas"
+    ],
+    "correctAnswer": "Node Affinity / Node Selectors",
+    "topic": "Scheduling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the function of a Taint on a Kubernetes node?",
+    "options": [
+      "To repel a set of pods unless those pods have a matching toleration",
+      "To attract specific pods to run on high-performance hardware",
+      "To mark a node as tainted and automatically delete it",
+      "To restrict incoming network traffic to the node"
+    ],
+    "correctAnswer": "To repel a set of pods unless those pods have a matching toleration",
+    "topic": "Scheduling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What does a Toleration allow a Pod to do?",
+    "options": [
+      "Be scheduled on a node with a matching taint",
+      "Bypass network security policies",
+      "Ignore container resource limits",
+      "Access protected storage volumes across namespaces"
+    ],
+    "correctAnswer": "Be scheduled on a node with a matching taint",
+    "topic": "Scheduling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a Headless Service in Kubernetes?",
+    "options": [
+      "A Service with ClusterIP set to 'None', which does not allocate a cluster IP and returns DNS records of pod IPs directly",
+      "A service that lacks any backend pods",
+      "A service that only exposes TCP traffic without UDP support",
+      "An Ingress controller without an external load balancer"
+    ],
+    "correctAnswer": "A Service with ClusterIP set to 'None', which does not allocate a cluster IP and returns DNS records of pod IPs directly",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How do Network Policies enforce traffic isolation in Kubernetes?",
+    "options": [
+      "By utilizing the underlying Container Network Interface (CNI) plugin to drop packets via iptables or eBPF",
+      "By encrypting traffic at the application layer using TLS certificates",
+      "By configuring the cloud provider's external security groups",
+      "By modifying DNS resolution responses in CoreDNS"
+    ],
+    "correctAnswer": "By utilizing the underlying Container Network Interface (CNI) plugin to drop packets via iptables or eBPF",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of a Horizontal Pod Autoscaler (HPA)?",
+    "options": [
+      "Automatically scales the number of pods in a deployment based on observed CPU utilization or other metrics",
+      "Automatically adds worker nodes to the underlying cloud infrastructure cluster",
+      "Increases container memory limits when limits are reached",
+      "Scales storage volume capacities dynamically"
+    ],
+    "correctAnswer": "Automatically scales the number of pods in a deployment based on observed CPU utilization or other metrics",
+    "topic": "Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the function of a Pod Disruption Budget (PDB)?",
+    "options": [
+      "Limits the number of concurrent disruptions that can be experienced by a set of pods during voluntary maintenance",
+      "Guarantees minimum CPU and memory allocations for pods",
+      "Restricts total resource consumption per namespace",
+      "Prevents pods from exceeding their specified memory limits"
+    ],
+    "correctAnswer": "Limits the number of concurrent disruptions that can be experienced by a set of pods during voluntary maintenance",
+    "topic": "Reliability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a Custom Resource Definition (CRD)?",
+    "options": [
+      "An extension of the Kubernetes API that allows users to create their own custom resource types",
+      "A mechanism to override default container runtime configurations",
+      "A script used to define custom environment variables",
+      "A security policy restricting custom user permissions"
+    ],
+    "correctAnswer": "An extension of the Kubernetes API that allows users to create their own custom resource types",
+    "topic": "Extensibility",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is an Operator in Kubernetes?",
+    "options": [
+      "A software extension to Kubernetes that uses custom resources to manage applications and their operational tasks",
+      "A human systems administrator managing the cluster control plane",
+      "A background daemon running on each node to collect metrics",
+      "An automated script for upgrading the kubelet binary"
+    ],
+    "correctAnswer": "A software extension to Kubernetes that uses custom resources to manage applications and their operational tasks",
+    "topic": "Extensibility",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the difference between rolling update and recreate deployment strategies?",
+    "options": [
+      "Rolling update replaces pods incrementally; Recreate terminates all old pods before creating new ones",
+      "Rolling update takes down all pods first; Recreate updates them one by one",
+      "Rolling update only applies to statefulsets; Recreate applies to deployments",
+      "There is no difference in downtime"
+    ],
+    "correctAnswer": "Rolling update replaces pods incrementally; Recreate terminates all old pods before creating new ones",
+    "topic": "Workloads",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of the kube-controller-manager?",
+    "options": [
+      "Runs controller processes that regulate the state of the cluster (e.g., node controller, replication controller)",
+      "Proxies network traffic to backend services",
+      "Stores persistent cluster state data",
+      "Schedules pods onto worker nodes"
+    ],
+    "correctAnswer": "Runs controller processes that regulate the state of the cluster (e.g., node controller, replication controller)",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a ClusterIP service type?",
+    "options": [
+      "Exposes the Service on a cluster-internal IP, making it reachable only from within the cluster",
+      "Exposes the Service externally using a cloud provider's load balancer",
+      "Exposes the Service on each node's IP at a static port",
+      "Maps the Service to an external DNS name"
+    ],
+    "correctAnswer": "Exposes the Service on a cluster-internal IP, making it reachable only from within the cluster",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a NodePort service type?",
+    "options": [
+      "Exposes the Service on each node's IP at a static port, enabling external access via <NodeIP>:<NodePort>",
+      "Provides internal cluster routing only",
+      "Integrates directly with cloud load balancers",
+      "Creates an Ingress resource automatically"
+    ],
+    "correctAnswer": "Exposes the Service on each node's IP at a static port, enabling external access via <NodeIP>:<NodePort>",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a LoadBalancer service type in Kubernetes?",
+    "options": [
+      "Exposes the Service externally using a cloud provider's load balancer infrastructure",
+      "Balances internal traffic between pods without external exposure",
+      "Manages traffic across multiple clusters",
+      "Performs DNS round-robin balancing inside a pod"
+    ],
+    "correctAnswer": "Exposes the Service externally using a cloud provider's load balancer infrastructure",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What does a ServiceAccount provide in Kubernetes?",
+    "options": [
+      "An identity for processes that run in a Pod, granting them API access permissions",
+      "A login username and password for cluster administrators",
+      "An external authentication mechanism via OAuth2",
+      "SSH access credentials for worker nodes"
+    ],
+    "correctAnswer": "An identity for processes that run in a Pod, granting them API access permissions",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is Role-Based Access Control (RBAC) used for?",
+    "options": [
+      "Regulating access to Kubernetes cluster resources based on the roles of individual users or service accounts",
+      "Encrypting database connections at rest",
+      "Limiting the memory consumption of individual pods",
+      "Controlling network bandwidth between namespaces"
+    ],
+    "correctAnswer": "Regulating access to Kubernetes cluster resources based on the roles of individual users or service accounts",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the difference between a ClusterRole and a Role?",
+    "options": [
+      "A ClusterRole applies cluster-wide permissions, whereas a Role applies permissions within a specific namespace",
+      "A Role applies cluster-wide permissions, whereas a ClusterRole is namespace-scoped",
+      "A ClusterRole is only for administrative nodes, while Roles are for pods",
+      "There is no difference; they are interchangeable"
+    ],
+    "correctAnswer": "A ClusterRole applies cluster-wide permissions, whereas a Role applies permissions within a specific namespace",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is an Init Container?",
+    "options": [
+      "A specialized container that runs before application containers in a Pod and completes to setup preconditions",
+      "A container that runs indefinitely alongside the main application for logging",
+      "A container responsible for handling liveness probes",
+      "A temporary container injected for debugging purposes"
+    ],
+    "correctAnswer": "A specialized container that runs before application containers in a Pod and completes to setup preconditions",
+    "topic": "Pods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of a ResourceQuota object?",
+    "options": [
+      "To limit aggregate resource consumption (CPU, memory, storage, object counts) per namespace",
+      "To enforce strict security constraints on container root privileges",
+      "To scale the number of worker nodes based on cluster load",
+      "To set default container image pull policies"
+    ],
+    "correctAnswer": "To limit aggregate resource consumption (CPU, memory, storage, object counts) per namespace",
+    "topic": "Governance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What does a LimitRange object do?",
+    "options": [
+      "Sets default resource requests/limits and constraints on minimum/maximum resource usage per container or pod in a namespace",
+      "Restricts the network ports a pod can bind to",
+      "Limits the maximum number of replicas in a deployment",
+      "Specifies which nodes can host specific namespaces"
+    ],
+    "correctAnswer": "Sets default resource requests/limits and constraints on minimum/maximum resource usage per container or pod in a namespace",
+    "topic": "Governance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the function of CoreDNS in a Kubernetes cluster?",
+    "options": [
+      "Provides cluster-internal DNS service discovery, translating service names to IP addresses",
+      "Manages external DNS records in public cloud providers",
+      "Routes HTTP traffic through Ingress controllers",
+      "Authenticates API requests using DNS certificates"
+    ],
+    "correctAnswer": "Provides cluster-internal DNS service discovery, translating service names to IP addresses",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of kubectl port-forward?",
+    "options": [
+      "Forwarding one or more local ports to a pod or service for debugging purposes",
+      "Configuring permanent external access to a cluster service",
+      "Setting up load balancing across worker nodes",
+      "Redirecting API server traffic to backup controllers"
+    ],
+    "correctAnswer": "Forwarding one or more local ports to a pod or service for debugging purposes",
+    "topic": "Troubleshooting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is an Ephemeral Container?",
+    "options": [
+      "A temporary container added to a running pod for troubleshooting and debugging",
+      "A container that runs for 5 seconds and automatically terminates",
+      "A primary container used in serverless workloads",
+      "A container that stores transient logs in memory"
+    ],
+    "correctAnswer": "A temporary container added to a running pod for troubleshooting and debugging",
+    "topic": "Troubleshooting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is Helm in the context of Kubernetes?",
+    "options": [
+      "A package manager for Kubernetes used to define, install, and upgrade complex applications",
+      "A container runtime engine alternative to containerd",
+      "A security scanning tool for container images",
+      "A network policy editor"
+    ],
+    "correctAnswer": "A package manager for Kubernetes used to define, install, and upgrade complex applications",
+    "topic": "Tooling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a Helm Chart?",
+    "options": [
+      "A collection of files that describe a related set of Kubernetes resources",
+      "A graphical dashboard displaying cluster metrics",
+      "A YAML configuration file for ingress routing rules",
+      "A log aggregation pipeline specification"
+    ],
+    "correctAnswer": "A collection of files that describe a related set of Kubernetes resources",
+    "topic": "Tooling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What happens when a container exceeds its specified memory 'limit'?",
+    "options": [
+      "It is typically terminated (OOMKilled) by the kernel",
+      "It is throttled and CPU performance is reduced",
+      "It automatically scales up its memory limit",
+      "It writes swap data to persistent storage"
+    ],
+    "correctAnswer": "It is typically terminated (OOMKilled) by the kernel",
+    "topic": "Resource Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How does the Kubernetes scheduler handle Pod Anti-Affinity?",
+    "options": [
+      "It ensures that pods with matching labels are not scheduled onto the same node, rack, or zone, maximizing high availability",
+      "It prevents pods from running if CPU usage is too high",
+      "It forces pods to run on the same node as a specific database",
+      "It deletes pods that conflict with existing workloads"
+    ],
+    "correctAnswer": "It ensures that pods with matching labels are not scheduled onto the same node, rack, or zone, maximizing high availability",
+    "topic": "Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the exact sequence of events when a Pod is deleted in a Kubernetes cluster?",
+    "options": [
+      "API request received -> PreStop hook executed -> SIGTERM sent -> Grace period countdown -> SIGKILL sent -> Object removed from etcd",
+      "SIGKILL sent immediately -> Pod terminated -> PreStop hook executed -> Object removed from etcd",
+      "API request received -> SIGKILL sent -> Grace period -> Object removed from etcd",
+      "PreStop hook executed -> SIGKILL sent -> Pod deleted without grace period"
+    ],
+    "correctAnswer": "API request received -> PreStop hook executed -> SIGTERM sent -> Grace period countdown -> SIGKILL sent -> Object removed from etcd",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "Explain how kube-proxy implements 'iptables' mode versus 'IPVS' mode.",
+    "options": [
+      "iptables uses linear rule evaluation for packet filtering which scales poorly with large numbers of services; IPVS uses hash tables for O(1) lookups scaling efficiently to thousands of services",
+      "iptables uses IPVS kernels internally for hardware acceleration",
+      "IPVS is limited to TCP traffic only while iptables handles both TCP and UDP",
+      "There is no performance difference; IPVS is just a deprecated alias for iptables"
+    ],
+    "correctAnswer": "iptables uses linear rule evaluation for packet filtering which scales poorly with large numbers of services; IPVS uses hash tables for O(1) lookups scaling efficiently to thousands of services",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the function of a MutatingWebhookConfiguration in Kubernetes admission control?",
+    "options": [
+      "It intercepts requests to the Kubernetes API server and can modify the object content before it is persisted",
+      "It validates object schemas and rejects invalid manifests before admission",
+      "It intercepts egress network traffic and modifies destination IPs",
+      "It converts custom resources between different API versions"
+    ],
+    "correctAnswer": "It intercepts requests to the Kubernetes API server and can modify the object content before it is persisted",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the difference between a ValidatingWebhookConfiguration and a MutatingWebhookConfiguration?",
+    "options": [
+      "Mutating webhooks can modify the request object before persistence; Validating webhooks can only accept or reject the request",
+      "Validating webhooks execute before mutating webhooks and alter the object; Mutating webhooks only reject objects",
+      "Mutating webhooks apply to pods only; Validating webhooks apply to cluster-level resources",
+      "There is no difference in execution order or capability"
+    ],
+    "correctAnswer": "Mutating webhooks can modify the request object before persistence; Validating webhooks can only accept or reject the request",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How does etcd achieve consensus and maintain consistency across nodes in a cluster?",
+    "options": [
+      "By using the Raft consensus algorithm",
+      "By utilizing Paxos leader election protocols",
+      "By relying on synchronous database replication via MySQL binlogs",
+      "Through multi-master active-active replication over HTTP/2"
+    ],
+    "correctAnswer": "By using the Raft consensus algorithm",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of the Container Network Interface (CNI) specification in Kubernetes?",
+    "options": [
+      "A generic plugin-based specification that defines how network connectivity and IP address allocation are handled for containers",
+      "A security standard for encrypting container network traffic with IPSec",
+      "A protocol for routing external traffic through Ingress controllers",
+      "A standard for measuring container network bandwidth consumption"
+    ],
+    "correctAnswer": "A generic plugin-based specification that defines how network connectivity and IP address allocation are handled for containers",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a PersistentVolume 'Reclaim Policy' of type 'Retain', and how does it behave?",
+    "options": [
+      "When the PVC is deleted, the PV remains in a released state, and the underlying data is preserved for manual recovery",
+      "When the PVC is deleted, the PV and its underlying storage are automatically deleted",
+      "When the PVC is deleted, the PV is automatically recycled and wiped of all files",
+      "The volume cannot be unbound under any circumstances"
+    ],
+    "correctAnswer": "When the PVC is deleted, the PV remains in a released state, and the underlying data is preserved for manual recovery",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How does the Kubernetes Garbage Collector handle OwnerReferences and cascading deletions?",
+    "options": [
+      "When an owner object is deleted, dependent objects with matching OwnerReferences are automatically deleted based on the propagation policy",
+      "Dependent objects are unlinked and remain running indefinitely",
+      "OwnerReferences only apply to namespaces and have no effect on workloads",
+      "Garbage collection must be manually triggered via kubectl gc run"
+    ],
+    "correctAnswer": "When an owner object is deleted, dependent objects with matching OwnerReferences are automatically deleted based on the propagation policy",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a PodSecurityStandard profile level that enforces restricted hardening (preventing privilege escalation, restricting root access, etc.)?",
+    "options": [
+      "Restricted",
+      "Baseline",
+      "Privileged",
+      "Secure"
+    ],
+    "correctAnswer": "Restricted",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of kube-apiserver's authentication modules, and in what order are they evaluated?",
+    "options": [
+      "Client certificates, token files/tokens, Webhook token authentication, and Authenticator proxies evaluated in sequence until one succeeds",
+      "Username/password authentication, followed by DNS lookup, then RBAC",
+      "Anonymous access is always evaluated first, followed by cluster-admin certificates",
+      "Authentication is handled entirely by etcd before reaching the API server"
+    ],
+    "correctAnswer": "Client certificates, token files/tokens, Webhook token authentication, and Authenticator proxies evaluated in sequence until one succeeds",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How do StatefulSets guarantee ordered, graceful deployment and scaling?",
+    "options": [
+      "Pods are deployed sequentially from index 0 to N-1, and each pod must be Running and Ready before the next pod is created",
+      "Pods are launched in parallel and sorted by their IP addresses",
+      "StatefulSets rely on external load balancers to sequence traffic",
+      "Ordering is handled by manual administrator intervention only"
+    ],
+    "correctAnswer": "Pods are deployed sequentially from index 0 to N-1, and each pod must be Running and Ready before the next pod is created",
+    "topic": "Workloads",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the mechanism behind Kubernetes API Server watch streams (`kubectl get pods -w`)?",
+    "options": [
+      "HTTP Chunked Transfer Encoding / Server-Sent Events (SSE) backed by etcd watch mechanism",
+      "Long-polling via standard REST requests queried every 5 seconds",
+      "WebSocket connections established directly with worker node kubelets",
+      "UDP broadcast packets sent across the cluster network"
+    ],
+    "correctAnswer": "HTTP Chunked Transfer Encoding / Server-Sent Events (SSE) backed by etcd watch mechanism",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a StorageClass in dynamic volume provisioning?",
+    "options": [
+      "An object that defines the provisioner (plugin) and parameters (e.g., IOPS, file system type) used to dynamically create PersistentVolumes",
+      "A static mapping of existing cloud storage disks to cluster nodes",
+      "A security policy restricting which users can access storage volumes",
+      "A cache layer for speeding up container volume I/O operations"
+    ],
+    "correctAnswer": "An object that defines the provisioner (plugin) and parameters (e.g., IOPS, file system type) used to dynamically create PersistentVolumes",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of a Custom Resource Definition (CRD) subresource named `/status`?",
+    "options": [
+      "It separates operational status updates from the main resource specification (`.spec`), allowing controllers to update status without triggering spec validation conflicts",
+      "It stores backup configuration snapshots of the resource",
+      "It provides an endpoint to reboot the custom controller",
+      "It tracks user audit logs for the specific custom resource"
+    ],
+    "correctAnswer": "It separates operational status updates from the main resource specification (`.spec`), allowing controllers to update status without triggering spec validation conflicts",
+    "topic": "Extensibility",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How does `kubeadm` handle certificate management during cluster bootstrapping?",
+    "options": [
+      "It generates all required PKI assets and certificates (CA, apiserver, etcd, kubelet client certs) stored in `/etc/kubernetes/pki`",
+      "It downloads certificates from a public certificate authority over the internet",
+      "It delegates all certificate generation to external HashiCorp Vault instances",
+      "It runs HTTP without encryption unless explicitly configured"
+    ],
+    "correctAnswer": "It generates all required PKI assets and certificates (CA, apiserver, etcd, kubelet client certs) stored in `/etc/kubernetes/pki`",
+    "topic": "Cluster Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the function of the `kube-scheduler` extension point known as 'Extenders' or 'Scheduling Framework Plugins'?",
+    "options": [
+      "To allow custom filtering, scoring, and binding logic to be injected into the scheduling cycle",
+      "To extend the storage capacity of worker nodes",
+      "To add extra network routing paths to worker nodes",
+      "To scale the number of API server replicas dynamically"
+    ],
+    "correctAnswer": "To allow custom filtering, scoring, and binding logic to be injected into the scheduling cycle",
+    "topic": "Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the difference between `ReadWriteOnce` (RWO), `ReadOnlyMany` (ROX), and `ReadWriteMany` (RWX) access modes in PersistentVolumes?",
+    "options": [
+      "RWO allows mounting by a single node for read/write; ROX allows multiple nodes for read-only; RWX allows multiple nodes for read/write",
+      "RWO allows multiple nodes for read/write; RWX allows a single node only",
+      "There is no functional distinction between volume access modes in modern Kubernetes",
+      "ROX allows write operations from multiple nodes simultaneously while locking out read operations"
+    ],
+    "correctAnswer": "RWO allows mounting by a single node for read/write; ROX allows multiple nodes for read-only; RWX allows multiple nodes for read/write",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the role of an Ingress Controller (e.g., NGINX Ingress, Traefik) in Kubernetes?",
+    "options": [
+      "To read Ingress resource definitions and dynamically configure reverse proxy/load balancing rules to route incoming traffic",
+      "To manage container runtime environments on worker nodes",
+      "To enforce NetworkPolicies at the Linux kernel packet filtering level",
+      "To allocate IP addresses to pods via CNI plugins"
+    ],
+    "correctAnswer": "To read Ingress resource definitions and dynamically configure reverse proxy/load balancing rules to route incoming traffic",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How does Kubernetes handle split-brain scenarios in etcd clusters?",
+    "options": [
+      "etcd relies on Raft quorum (N/2 + 1) to ensure writes succeed only when a majority of nodes agree, preventing divergent state",
+      "Kubernetes master nodes elect a new leader via randomized heartbeats",
+      "The API server automatically partitions conflicting keys",
+      "Split-brain is handled by cloud provider load balancers"
+    ],
+    "correctAnswer": "etcd relies on Raft quorum (N/2 + 1) to ensure writes succeed only when a majority of nodes agree, preventing divergent state",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of the `topologySpreadConstraints` field in a Pod specification?",
+    "options": [
+      "To control how pods are spread across failure domains (such as regions, zones, or nodes) to ensure high availability",
+      "To restrict pod scheduling to specific CPU architectures (e.g., ARM64 vs AMD64)",
+      "To manage network bandwidth distribution across worker nodes",
+      "To enforce storage volume proximity to running pods"
+    ],
+    "correctAnswer": "To control how pods are spread across failure domains (such as regions, zones, or nodes) to ensure high availability",
+    "topic": "Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a Garbage Collection mechanism for dangling PersistentVolumeClaims or Volumes in dynamic provisioning?",
+    "options": [
+      "Volume deletion protection and finalizers ensure provisioned backing storage is cleaned up when PVCs are deleted",
+      "Kubernetes automatically deletes all volumes every 24 hours",
+      "Dangling volumes are migrated to archive namespaces automatically",
+      "Garbage collection only applies to Pod logs and has no effect on storage"
+    ],
+    "correctAnswer": "Volume deletion protection and finalizers ensure provisioned backing storage is cleaned up when PVCs are deleted",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of the `kubelet` TLS bootstrapping process?",
+    "options": [
+      "Allows a new worker node to securely generate its own private key, submit a CSR to the API server, and obtain a signed certificate for secure communication with the control plane",
+      "Encrypts container container disk images at rest",
+      "Secures internal pod-to-pod database connections",
+      "Manages external TLS termination certificates for Ingress controllers"
+    ],
+    "correctAnswer": "Allows a new worker node to securely generate its own private key, submit a CSR to the API server, and obtain a signed certificate for secure communication with the control plane",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How do you perform a zero-downtime migration of a stateful workload from one storage backend to another in Kubernetes?",
+    "options": [
+      "Using VolumeSnapshot and cloning APIs or snapshotting persistent volumes while coordinating replica scaling or data sync",
+      "By deleting the StatefulSet and recreating it with new storage parameters",
+      "By editing the PV YAML manifest directly in etcd",
+      "Zero-downtime storage migration is impossible in Kubernetes"
+    ],
+    "correctAnswer": "Using VolumeSnapshot and cloning APIs or snapshotting persistent volumes while coordinating replica scaling or data sync",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the function of the `HorizontalPodAutoscaler` custom metrics API (Metrics Server vs Prometheus Adapter)?",
+    "options": [
+      "Metrics Server provides basic resource metrics (CPU/memory); Prometheus Adapter allows HPA to scale based on arbitrary or custom application metrics",
+      "Metrics Server handles external cloud bills; Prometheus Adapter handles container runtimes",
+      "There is no functional difference; they are interchangeable API groups",
+      "Prometheus Adapter replaces etcd for cluster data storage"
+    ],
+    "correctAnswer": "Metrics Server provides basic resource metrics (CPU/memory); Prometheus Adapter allows HPA to scale based on arbitrary or custom application metrics",
+    "topic": "Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the difference between `kubectl apply` and `kubectl replace`?",
+    "options": [
+      "`apply` performs a three-way merge patch preserving fields managed by other tools; `replace` deletes the existing resource and creates a new one from the manifest",
+      "`replace` performs a three-way merge patch; `apply` overwrites the entire object",
+      "`apply` only works on deployments; `replace` works on all resources",
+      "There is no operational difference between them"
+    ],
+    "correctAnswer": "`apply` performs a three-way merge patch preserving fields managed by other tools; `replace` deletes the existing resource and creates a new one from the manifest",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is a Kubernetes Finalizer and how does it delay object deletion?",
+    "options": [
+      "Finalizers are keys in metadata that instruct the API server to delay deletion until controllers have cleaned up external dependencies associated with the object",
+      "Finalizers encrypt object payloads before deletion",
+      "Finalizers prevent users from running kubectl delete commands",
+      "Finalizers automatically create backups of objects prior to removal"
+    ],
+    "correctAnswer": "Finalizers are keys in metadata that instruct the API server to delay deletion until controllers have cleaned up external dependencies associated with the object",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "How does the Kubernetes API server handle optimistic concurrency control during updates?",
+    "options": [
+      "By checking the resource's `.metadata.resourceVersion` field and rejecting updates if version mismatch occurs",
+      "By locking the entire etcd database table during writes",
+      "By queuing update requests sequentially without version checking",
+      "By automatically merging conflicting YAML fields using AI"
+    ],
+    "correctAnswer": "By checking the resource's `.metadata.resourceVersion` field and rejecting updates if version mismatch occurs",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the purpose of the `Seccomp` (Secure Computing Mode) profile in Kubernetes security contexts?",
+    "options": [
+      "To filter system calls (syscalls) that containers can make to the host operating system kernel",
+      "To limit CPU time slices per container process",
+      "To encrypt memory segments used by container workloads",
+      "To isolate network socket access between containers"
+    ],
+    "correctAnswer": "To filter system calls (syscalls) that containers can make to the host operating system kernel",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes",
+    "question": "What is the role of `AppArmor` or `SELinux` in Kubernetes pod security?",
+    "options": [
+      "Mandatory Access Control (MAC) systems enforced via kernel security modules to restrict programs' capabilities on the host",
+      "Network packet encryption protocols for inter-pod communication",
+      "Storage volume encryption standards at the block level",
+      "DNS resolution security extensions preventing DNS spoofing"
+    ],
+    "correctAnswer": "Mandatory Access Control (MAC) systems enforced via kernel security modules to restrict programs' capabilities on the host",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

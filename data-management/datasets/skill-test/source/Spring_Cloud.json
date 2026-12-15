@@ -1,0 +1,1206 @@
+[
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the primary purpose of Spring Cloud?",
+    "options": [
+      "To provide tools for quickly building common patterns in distributed systems",
+      "To replace the Spring Framework with a cloud-native engine",
+      "To manage relational database migrations",
+      "To provide a replacement for HTML and CSS"
+    ],
+    "correctAnswer": "To provide tools for quickly building common patterns in distributed systems",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which component is commonly used for service discovery in Spring Cloud?",
+    "options": [
+      "Spring Cloud Netflix Eureka",
+      "Spring Cloud Gateway",
+      "Spring Cloud Config",
+      "Spring Cloud Sleuth"
+    ],
+    "correctAnswer": "Spring Cloud Netflix Eureka",
+    "topic": "Service Discovery",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of Spring Cloud Config?",
+    "options": [
+      "To manage externalized configuration for distributed systems in a central place",
+      "To configure network routers in the cloud",
+      "To set up database connection pools automatically",
+      "To compile Java code dynamically at runtime"
+    ],
+    "correctAnswer": "To manage externalized configuration for distributed systems in a central place",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which annotation is used to enable the Eureka Server in a Spring Boot application?",
+    "options": [
+      "@EnableEurekaServer",
+      "@EnableEurekaClient",
+      "@EnableDiscoveryClient",
+      "@SpringCloudApplication"
+    ],
+    "correctAnswer": "@EnableEurekaServer",
+    "topic": "Service Discovery",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is Spring Cloud Gateway designed to replace in newer Spring Cloud architectures?",
+    "options": [
+      "Zuul",
+      "Eureka",
+      "Ribbon",
+      "Hystrix"
+    ],
+    "correctAnswer": "Zuul",
+    "topic": "API Gateway",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which dependency management mechanism does Spring Cloud use?",
+    "options": [
+      "Spring Cloud BOM (Bill of Materials)",
+      "Maven Central Repository plugins only",
+      "Gradle plugins exclusive repository",
+      "An external XML parser"
+    ],
+    "correctAnswer": "Spring Cloud BOM (Bill of Materials)",
+    "topic": "Dependencies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the default port for a Spring Cloud Config Server?",
+    "options": [
+      "8888",
+      "8080",
+      "8761",
+      "9000"
+    ],
+    "correctAnswer": "8888",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the default port for a Netflix Eureka Server?",
+    "options": [
+      "8761",
+      "8080",
+      "8888",
+      "9411"
+    ],
+    "correctAnswer": "8761",
+    "topic": "Service Discovery",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which annotation enables a service to register itself with a discovery server like Eureka?",
+    "options": [
+      "@EnableDiscoveryClient",
+      "@EnableServer",
+      "@RegisterClient",
+      "@CloudClient"
+    ],
+    "correctAnswer": "@EnableDiscoveryClient",
+    "topic": "Service Discovery",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What does Spring Cloud Sleuth provide?",
+    "options": [
+      "Distributed tracing correlation IDs",
+      "Database connection pooling",
+      "Circuit breaking functionality",
+      "Reactive stream processing"
+    ],
+    "correctAnswer": "Distributed tracing correlation IDs",
+    "topic": "Observability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which library was traditionally used for client-side load balancing in Spring Cloud before being maintenance-mode/deprecated?",
+    "options": [
+      "Netflix Ribbon",
+      "Spring Cloud LoadBalancer",
+      "Apache HttpClient",
+      "OkHttp"
+    ],
+    "correctAnswer": "Netflix Ribbon",
+    "topic": "Load Balancing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which project provides circuit breaker capabilities in modern Spring Cloud?",
+    "options": [
+      "Resilience4j",
+      "Netflix Hystrix",
+      "Spring Retry",
+      "Apache Commons Pool"
+    ],
+    "correctAnswer": "Resilience4j",
+    "topic": "Fault Tolerance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the configuration file name typically used by Spring Cloud Config Client?",
+    "options": [
+      "bootstrap.properties (or bootstrap.yml)",
+      "application.dat",
+      "cloud.config",
+      "service.properties"
+    ],
+    "correctAnswer": "bootstrap.properties (or bootstrap.yml)",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which sub-project handles message-driven microservices via binder implementations?",
+    "options": [
+      "Spring Cloud Stream",
+      "Spring Cloud Bus",
+      "Spring Cloud Task",
+      "Spring Cloud Function"
+    ],
+    "correctAnswer": "Spring Cloud Stream",
+    "topic": "Messaging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What does Spring Cloud Bus use to propagate configuration changes across instances?",
+    "options": [
+      "A lightweight message broker like RabbitMQ or Kafka",
+      "Direct HTTP GET requests to all known IPs",
+      "Shared network filesystem polling",
+      "Database triggers"
+    ],
+    "correctAnswer": "A lightweight message broker like RabbitMQ or Kafka",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which client-side load balancer replaced Netflix Ribbon in Spring Cloud?",
+    "options": [
+      "Spring Cloud LoadBalancer",
+      "Spring Cloud Router",
+      "Spring LoadClient",
+      "Spring Balancer"
+    ],
+    "correctAnswer": "Spring Cloud LoadBalancer",
+    "topic": "Load Balancing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which annotation triggers a refresh of configuration beans when using Spring Cloud Config and Actuator?",
+    "options": [
+      "@RefreshScope",
+      "@ReloadBeans",
+      "@DynamicConfig",
+      "@UpdateScope"
+    ],
+    "correctAnswer": "@RefreshScope",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is Spring Cloud Task used for?",
+    "options": [
+      "Short-lived microservices that run to completion",
+      "Long-running web server applications",
+      "Asynchronous message queue consumers",
+      "Database schema generation"
+    ],
+    "correctAnswer": "Short-lived microservices that run to completion",
+    "topic": "Task",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which protocol is Spring Cloud Gateway primarily built on?",
+    "options": [
+      "Reactive / Non-blocking (Spring WebFlux / Netty)",
+      "Traditional Servlet / Blocking (Spring MVC / Tomcat)",
+      "Raw TCP sockets",
+      "GraphQL exclusively"
+    ],
+    "correctAnswer": "Reactive / Non-blocking (Spring WebFlux / Netty)",
+    "topic": "API Gateway",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the primary function of Zipkin in the Spring Cloud ecosystem?",
+    "options": [
+      "Distributed tracing data collection and visualization",
+      "Centralized logging file storage",
+      "Secret management and encryption",
+      "Load testing web endpoints"
+    ],
+    "correctAnswer": "Distributed tracing data collection and visualization",
+    "topic": "Observability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is Spring Cloud Function designed to do?",
+    "options": [
+      "Support the implementation of business logic via functions across serverless providers",
+      "Provide functional programming paradigms for JPA repositories",
+      "Replace Java lambdas with XML configuration",
+      "Execute scheduled cron jobs"
+    ],
+    "correctAnswer": "Support the implementation of business logic via functions across serverless providers",
+    "topic": "Serverless",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which actuator endpoint is used to trigger a refresh of config properties when Spring Cloud Bus is not used?",
+    "options": [
+      "/actuator/refresh",
+      "/actuator/config",
+      "/actuator/reload",
+      "/actuator/env"
+    ],
+    "correctAnswer": "/actuator/refresh",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What core library does Spring Cloud OpenFeign build upon to create declarative REST clients?",
+    "options": [
+      "Netflix Feign",
+      "Apache CXF",
+      "Jersey Client",
+      "Spring RestTemplate"
+    ],
+    "correctAnswer": "Netflix Feign",
+    "topic": "Service Communication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which annotation enables OpenFeign clients in a Spring Boot application?",
+    "options": [
+      "@EnableFeignClients",
+      "@EnableRestClient",
+      "@FeignConfiguration",
+      "@DiscoveryClient"
+    ],
+    "correctAnswer": "@EnableFeignClients",
+    "topic": "Service Communication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of Spring Cloud Zookeeper?",
+    "options": [
+      "Integration with Apache Zookeeper for service discovery and configuration",
+      "Providing a distributed caching layer using Redis",
+      "Managing database transactions across microservices",
+      "Monitoring CPU utilization"
+    ],
+    "correctAnswer": "Integration with Apache Zookeeper for service discovery and configuration",
+    "topic": "Service Discovery",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which annotation combines @Configuration, @EnableAutoConfiguration, and @ComponentScan, often used in Spring Cloud apps?",
+    "options": [
+      "@SpringBootApplication",
+      "@SpringCloudApplication",
+      "@MicroserviceApplication",
+      "@CloudConfigApplication"
+    ],
+    "correctAnswer": "@SpringBootApplication",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What does a Circuit Breaker do when a downstream service fails repeatedly?",
+    "options": [
+      "Trips the circuit to prevent cascading failures and returns a fallback response",
+      "Continues to spam the failing service until it recovers",
+      "Shuts down the entire JVM process",
+      "Automatically scales up database instances"
+    ],
+    "correctAnswer": "Trips the circuit to prevent cascading failures and returns a fallback response",
+    "topic": "Fault Tolerance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which property file format is natively supported out-of-the-box by Spring Boot and Spring Cloud?",
+    "options": [
+      "properties and yml",
+      "xml and ini",
+      "json and csv",
+      "toml and rtf"
+    ],
+    "correctAnswer": "properties and yml",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the primary role of a Load Balancer in Spring Cloud?",
+    "options": [
+      "Distribute incoming network traffic across multiple service instances",
+      "Compress HTTP responses to save bandwidth",
+      "Encrypt database payloads",
+      "Generate unique correlation IDs"
+    ],
+    "correctAnswer": "Distribute incoming network traffic across multiple service instances",
+    "topic": "Load Balancing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which tool provides AWS-specific integration services within Spring Cloud?",
+    "options": [
+      "Spring Cloud AWS",
+      "Spring Cloud Azure",
+      "Spring Cloud GCP",
+      "Spring Cloud Kubernetes"
+    ],
+    "correctAnswer": "Spring Cloud AWS",
+    "topic": "Cloud Platforms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud Config Server typically back its configuration storage by default?",
+    "options": [
+      "A Git repository",
+      "An Oracle relational database",
+      "Local in-memory hash maps",
+      "An FTP server"
+    ],
+    "correctAnswer": "A Git repository",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Spring Cloud Gateway, what are the three main components that make up a route?",
+    "options": [
+      "Predicates, Filters, and IDs/URIs",
+      "Interceptors, Servlets, and Dispatchers",
+      "Routers, Endpoints, and Handlers",
+      "Clients, Servers, and Binders"
+    ],
+    "correctAnswer": "Predicates, Filters, and IDs/URIs",
+    "topic": "API Gateway",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What happens when a Spring Cloud Config Client cannot connect to the Config Server at startup by default?",
+    "options": [
+      "The application fails to start up",
+      "It ignores configuration and uses hardcoded defaults without warning",
+      "It switches automatically to an embedded H2 database",
+      "It pauses indefinitely until the server comes online"
+    ],
+    "correctAnswer": "The application fails to start up",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of Spring Cloud Kubernetes?",
+    "options": [
+      "To leverage native Kubernetes primitives for service discovery, configuration, and leadership election",
+      "To deploy Docker containers onto AWS ECS",
+      "To replace Kubernetes control plane with Spring beans",
+      "To compile native Linux binaries"
+    ],
+    "correctAnswer": "To leverage native Kubernetes primitives for service discovery, configuration, and leadership election",
+    "topic": "Cloud Platforms",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which component in Spring Cloud Stream represents the abstraction for producing and consuming messages?",
+    "options": [
+      "Binder and Binding",
+      "Dispatcher and Handler",
+      "Producer and Consumer threads",
+      "Publisher and Subscriber pools"
+    ],
+    "correctAnswer": "Binder and Binding",
+    "topic": "Messaging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud LoadBalancer select a service instance by default?",
+    "options": [
+      "Round-robin algorithm",
+      "Random selection algorithm",
+      "Least-connections algorithm",
+      "Geographic proximity algorithm"
+    ],
+    "correctAnswer": "Round-robin algorithm",
+    "topic": "Load Balancing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the difference between bootstrap.yml and application.yml in a Spring Cloud application?",
+    "options": [
+      "bootstrap.yml is loaded with a parent Spring context and handles external config setup, whereas application.yml is loaded later",
+      "bootstrap.yml is for production only, while application.yml is for development",
+      "bootstrap.yml configures Maven plugins, whereas application.yml configures Spring beans",
+      "There is no difference; they are aliases for the same file"
+    ],
+    "correctAnswer": "bootstrap.yml is loaded with a parent Spring context and handles external config setup, whereas application.yml is loaded later",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which Spring Cloud project provides support for distributed transactions (Saga pattern/two-phase commit)?",
+    "options": [
+      "Spring Cloud Seata / Spring Cloud Alibaba (or custom Saga implementations)",
+      "Spring Cloud Task",
+      "Spring Cloud Config",
+      "Spring Cloud Sleuth"
+    ],
+    "correctAnswer": "Spring Cloud Seata / Spring Cloud Alibaba (or custom Saga implementations)",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Resilience4j configured with Spring Cloud CircuitBreaker, what are the three standard states of a circuit breaker?",
+    "options": [
+      "CLOSED, OPEN, and HALF_OPEN",
+      "ACTIVE, INACTIVE, and STANDBY",
+      "ENABLED, DISABLED, and PENDING",
+      "HEALTHY, FAILING, and RECOVERING"
+    ],
+    "correctAnswer": "CLOSED, OPEN, and HALF_OPEN",
+    "topic": "Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How can you pass custom headers down-stream using Spring Cloud Gateway?",
+    "options": [
+      "Using the AddRequestHeader filter in route definitions",
+      "By modifying standard Java socket streams",
+      "Using @HeaderParam annotations on controller methods",
+      "Through the Eureka server dashboard"
+    ],
+    "correctAnswer": "Using the AddRequestHeader filter in route definitions",
+    "topic": "API Gateway",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What role does a Eureka Client's local registry cache play?",
+    "options": [
+      "It caches service instance locations locally so calls don't require hitting the Eureka Server every time",
+      "It stores SQL database query results for faster performance",
+      "It caches HTTP request bodies for retry logic",
+      "It stores SSL certificates for HTTPS termination"
+    ],
+    "correctAnswer": "It caches service instance locations locally so calls don't require hitting the Eureka Server every time",
+    "topic": "Service Discovery",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of Spring Cloud Vault?",
+    "options": [
+      "Integration with HashiCorp Vault for managing secret credentials and external configuration",
+      "Encryption of local file system directories using AES-256",
+      "Providing secure password hashing algorithms for Spring Security",
+      "Managing Docker container namespaces"
+    ],
+    "correctAnswer": "Integration with HashiCorp Vault for managing secret credentials and external configuration",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud Sleuth integrate tracing context into HTTP requests made via RestTemplate or WebClient?",
+    "options": [
+      "By automatically injecting trace and span IDs into HTTP headers (e.g., b3 headers)",
+      "By opening a secondary TCP socket for metadata",
+      "By appending parameters to the URL query string",
+      "By storing context in a shared Redis cache"
+    ],
+    "correctAnswer": "By automatically injecting trace and span IDs into HTTP headers (e.g., b3 headers)",
+    "topic": "Observability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the function of the Spring Cloud Config Server 'encrypt' and 'decrypt' endpoints?",
+    "options": [
+      "To encrypt and decrypt sensitive property values stored in configuration files",
+      "To manage HTTPS certificates for the server itself",
+      "To handle user authentication payloads",
+      "To compress log files before shipping to Zipkin"
+    ],
+    "correctAnswer": "To encrypt and decrypt sensitive property values stored in configuration files",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Spring Cloud Stream, what annotation is used to bind functional beans (like Function, Consumer, Supplier) to messaging channels?",
+    "options": [
+      "Functions are automatically detected and bound based on naming conventions and properties (e.g., spring.cloud.function.definition)",
+      "@StreamListener",
+      "@MessageChannel",
+      "@KafkaListener"
+    ],
+    "correctAnswer": "Functions are automatically detected and bound based on naming conventions and properties (e.g., spring.cloud.function.definition)",
+    "topic": "Messaging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is a major advantage of using Spring Cloud LoadBalancer over Netflix Ribbon?",
+    "options": [
+      "Spring Cloud LoadBalancer supports reactive (WebFlux) applications natively and is actively maintained",
+      "Spring Cloud LoadBalancer requires an external Apache Zookeeper cluster to function",
+      "Ribbon is faster because it uses native C++ code",
+      "Ribbon integrates with Kubernetes ConfigMaps out of the box"
+    ],
+    "correctAnswer": "Spring Cloud LoadBalancer supports reactive (WebFlux) applications natively and is actively maintained",
+    "topic": "Load Balancing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Netflix Eureka handle network partitions or client disconnections?",
+    "options": [
+      "Through a self-preservation mode and lease expiration heartbeats",
+      "By instantly deleting all instance records across all nodes",
+      "By promoting a random client to server status",
+      "By restarting the Eureka server process automatically"
+    ],
+    "correctAnswer": "Through a self-preservation mode and lease expiration heartbeats",
+    "topic": "Service Discovery",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the role of Spring Cloud Consul?",
+    "options": [
+      "Provides service discovery and configuration management using HashiCorp Consul",
+      "Provides clustering support for MySQL databases",
+      "Implements reactive API gateways",
+      "Manages OAuth2 token revocation lists"
+    ],
+    "correctAnswer": "Provides service discovery and configuration management using HashiCorp Consul",
+    "topic": "Service Discovery",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Spring Cloud Gateway, what is a Route Predicate Factory used for?",
+    "options": [
+      "To match incoming HTTP requests against given criteria (e.g., path, method, headers) before routing",
+      "To modify the request body before it reaches the backend service",
+      "To authenticate users via LDAP",
+      "To load balance across multiple Eureka instances"
+    ],
+    "correctAnswer": "To match incoming HTTP requests against given criteria (e.g., path, method, headers) before routing",
+    "topic": "API Gateway",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How can you override properties fetched from a Spring Cloud Config Server locally in a client application?",
+    "options": [
+      "By setting properties in application.properties/yml, which take precedence over remote configuration by default",
+      "It is impossible; remote configuration always overrides local files",
+      "By using the @OverrideConfig annotation on the main class",
+      "By deleting the bootstrap.yml file"
+    ],
+    "correctAnswer": "By setting properties in application.properties/yml, which take precedence over remote configuration by default",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of the Spring Cloud Task execution repository?",
+    "options": [
+      "To record metadata about task runs (start time, end time, exit code) in a database",
+      "To store compiled Java bytecode for cloud functions",
+      "To queue failed batch jobs for retry",
+      "To cache HTTP responses for gateway routes"
+    ],
+    "correctAnswer": "To record metadata about task runs (start time, end time, exit code) in a database",
+    "topic": "Task",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "When using Spring Cloud OpenFeign with Eureka, how does Feign know the target URL of a service?",
+    "options": [
+      "It uses the service name specified in the @FeignClient(name=\"...\") value to query the discovery client",
+      "It reads the hosts file of the operating system",
+      "It broadcasts a UDP ping across the local subnet",
+      "It defaults to localhost:8080 for all services"
+    ],
+    "correctAnswer": "It uses the service name specified in the @FeignClient(name=\"...\") value to query the discovery client",
+    "topic": "Service Communication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of Spring Cloud Bus refresh notifications?",
+    "options": [
+      "To broadcast an event (via a message broker) instructing all listening microservices to refresh their configuration",
+      "To reboot remote virtual machines",
+      "To clear browser caches of end users",
+      "To renew Eureka lease heartbeats"
+    ],
+    "correctAnswer": "To broadcast an event (via a message broker) instructing all listening microservices to refresh their configuration",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "Which of the following is true regarding Micrometer Tracing in recent Spring Cloud versions?",
+    "options": [
+      "It replaced Spring Cloud Sleuth as the core instrumentation engine for distributed tracing",
+      "It is an extension specifically for Netflix Eureka clustering",
+      "It provides database connection pooling for reactive applications",
+      "It is deprecated in favor of manual logging"
+    ],
+    "correctAnswer": "It replaced Spring Cloud Sleuth as the core instrumentation engine for distributed tracing",
+    "topic": "Observability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How do you define a custom Global Filter in Spring Cloud Gateway?",
+    "options": [
+      "By implementing the GlobalFilter and Ordered interfaces as a Spring bean",
+      "By writing a Servlet Filter in web.xml",
+      "By adding an annotation @GlobalFilter to a standard controller",
+      "By configuring routes in an XML file"
+    ],
+    "correctAnswer": "By implementing the GlobalFilter and Ordered interfaces as a Spring bean",
+    "topic": "API Gateway",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the main benefit of using a Discovery Client abstraction in Spring Cloud?",
+    "options": [
+      "It decouples microservices from hardcoded IP addresses and ports, allowing dynamic scaling",
+      "It automatically generates SQL schemas for multi-tenant databases",
+      "It provides enterprise-grade encryption for all REST payloads",
+      "It eliminates the need for any network routing"
+    ],
+    "correctAnswer": "It decouples microservices from hardcoded IP addresses and ports, allowing dynamic scaling",
+    "topic": "Service Discovery",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the primary mechanism by which Spring Cloud Config Server locates property files in a Git backend?",
+    "options": [
+      "By cloning the Git repository to a local directory (or using cached working trees) and matching application name and profile naming conventions",
+      "By executing native git bash scripts on the operating system",
+      "By parsing raw binary object files directly from Git's .git folder",
+      "By downloading a single ZIP file from GitHub via HTTP once per lifetime"
+    ],
+    "correctAnswer": "By cloning the Git repository to a local directory (or using cached working trees) and matching application name and profile naming conventions",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Resilience4j circuit breaker, how does the sliding window type (COUNT_BASED vs TIME_BASED) affect failure rate calculations?",
+    "options": [
+      "COUNT_BASED aggregates the result of a fixed number of recent calls, whereas TIME_BASED aggregates calls recorded over a fixed time duration",
+      "COUNT_BASED measures seconds between failures, whereas TIME_BASED counts thread pool saturation",
+      "There is no functional difference; they are performance aliases",
+      "TIME_BASED only works with reactive streams, while COUNT_BASED works exclusively with JDBC"
+    ],
+    "correctAnswer": "COUNT_BASED aggregates the result of a fixed number of recent calls, whereas TIME_BASED aggregates calls recorded over a fixed time duration",
+    "topic": "Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud LoadBalancer allow developers to plug in custom load-balancing algorithms (e.g., Weighted Response Time)?",
+    "options": [
+      "By creating a custom implementation of the ReactorServiceInstanceLoadBalancer interface and exposing it as a bean",
+      "By overriding application.properties with custom Java bytecode files",
+      "By configuring Ribbon load balancer rules in bootstrap.yml",
+      "By subclassing the EurekaClient class"
+    ],
+    "correctAnswer": "By creating a custom implementation of the ReactorServiceInstanceLoadBalancer interface and exposing it as a bean",
+    "topic": "Load Balancing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What internal mechanism does Spring Cloud Gateway use to execute filters in a specific order?",
+    "options": [
+      "The Ordered interface implementation or the @Order annotation combined with gateway filter sorting logic",
+      "Lexicographical sorting of class file names on the classpath",
+      "Random execution order determined by Netty event loops",
+      "FIFO queue managed by an embedded Apache Kafka broker"
+    ],
+    "correctAnswer": "The Ordered interface implementation or the @Order annotation combined with gateway filter sorting logic",
+    "topic": "API Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "When utilizing Spring Cloud Config Server with Vault backend, how does the server handle lease renewals for dynamic secrets?",
+    "options": [
+      "It manages background scheduled tasks to renew Vault leases and propagate changes or trigger reloads",
+      "It drops all database connections whenever a token expires",
+      "It relies entirely on clients to manually authenticate with Vault directly",
+      "Vault leases cannot be renewed within Spring Cloud Config"
+    ],
+    "correctAnswer": "It manages background scheduled tasks to renew Vault leases and propagate changes or trigger reloads",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the architectural implication of using Spring Cloud Stream's functional programming model with multiple output bindings?",
+    "options": [
+      "Functions can return a Tuple or a Reactive Flux containing SendTo annotations or use FunctionCatalog / StreamBridge to dynamically route messages",
+      "It forces the application to run as a single-threaded batch job",
+      "It disables all consumer bindings and converts the app into a pure producer",
+      "It requires an explicit XML schema definition for every outgoing message payload"
+    ],
+    "correctAnswer": "Functions can return a Tuple or a Reactive Flux containing SendTo annotations or use FunctionCatalog / StreamBridge to dynamically route messages",
+    "topic": "Messaging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In a secure Spring Cloud microservice architecture, how does OAuth2 token propagation work across Feign client calls?",
+    "options": [
+      "By configuring a RequestInterceptor that extracts the Bearer token from the current SecurityContext and adds it to outgoing Feign headers",
+      "By storing the token in a public system property accessible by all threads",
+      "By re-authenticating with the authorization server on every outgoing method call",
+      "OAuth2 tokens cannot be propagated across Feign clients automatically"
+    ],
+    "correctAnswer": "By configuring a RequestInterceptor that extracts the Bearer token from the current SecurityContext and adds it to outgoing Feign headers",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Eureka Server's 'self-preservation mode' protect the service registry during network glitches?",
+    "options": [
+      "If a threshold of heartbeats is lost within a time window, it stops expiring leases to prevent mass eviction of healthy instances due to network partitions",
+      "It locks all database tables associated with the registry",
+      "It switches from HTTP to encrypted TCP communication instantly",
+      "It restarts all client virtual machines automatically"
+    ],
+    "correctAnswer": "If a threshold of heartbeats is lost within a time window, it stops expiring leases to prevent mass eviction of healthy instances due to network partitions",
+    "topic": "Service Discovery",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the exact behavior of @RefreshScope beans when /actuator/refresh is invoked?",
+    "options": [
+      "The bean is destroyed from the Spring container cache, and a new instance is lazily re-created on the next method invocation with updated environment properties",
+      "The existing bean instance has its private fields mutated via reflection without re-initialization",
+      "The entire JVM process is restarted seamlessly",
+      "The bean is permanently deleted and throws an exception on subsequent calls"
+    ],
+    "correctAnswer": "The bean is destroyed from the Spring container cache, and a new instance is lazily re-created on the next method invocation with updated environment properties",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Micrometer Tracing (with Brave or OpenTelemetry) propagate baggage items across distributed service boundaries in Spring Cloud?",
+    "options": [
+      "By serializing specific key-value pairs into carrier-specific transport headers (e.g., W3C baggage headers)",
+      "By saving baggage items to a centralized SQL database queried by each hop",
+      "By appending them to the HTTP request body JSON payload",
+      "Baggage items cannot be propagated across process boundaries"
+    ],
+    "correctAnswer": "By serializing specific key-value pairs into carrier-specific transport headers (e.g., W3C baggage headers)",
+    "topic": "Observability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Spring Cloud Gateway, how can you implement rate limiting based on client IP or user principal?",
+    "options": [
+      "By using the RequestRateLimiter gateway filter along with a KeyResolver bean implementation (e.g., Redis-backed token bucket)",
+      "By writing a custom Java timer inside a Servlet filter",
+      "By configuring maximum connection limits in application.yml for Tomcat",
+      "Rate limiting is not supported natively in Spring Cloud Gateway"
+    ],
+    "correctAnswer": "By using the RequestRateLimiter gateway filter along with a KeyResolver bean implementation (e.g., Redis-backed token bucket)",
+    "topic": "API Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What happens when a Spring Cloud Config Client uses composite configuration repositories?",
+    "options": [
+      "The Config Server queries multiple backends (e.g., Git, SVN, JDBC) in a defined order and merges the resulting property sources",
+      "It splits the application into multiple JVMs automatically",
+      "It compresses all configuration files into a single tarball",
+      "It executes parallel database transactions across all backends"
+    ],
+    "correctAnswer": "The Config Server queries multiple backends (e.g., Git, SVN, JDBC) in a defined order and merges the resulting property sources",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud Kubernetes achieve service discovery without an external registry like Eureka?",
+    "options": [
+      "By querying the Kubernetes API server directly or using standard Kubernetes DNS resolution for Services and Headless Services",
+      "By polling Docker daemon sockets on every cluster node",
+      "By reading local Kubernetes configuration YAML files from disk every 5 seconds",
+      "It cannot discover services without Eureka"
+    ],
+    "correctAnswer": "By querying the Kubernetes API server directly or using standard Kubernetes DNS resolution for Services and Headless Services",
+    "topic": "Cloud Platforms",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the underlying mechanism used by Spring Cloud OpenFeign to parse method annotations and build HTTP requests?",
+    "options": [
+      "Dynamic JDK proxies combined with Contract implementations (e.g., SpringMvcContract)",
+      "AspectJ compile-time weaving",
+      "CGLIB bytecode subclassing without interface requirements",
+      "DOM XML parsing at runtime"
+    ],
+    "correctAnswer": "Dynamic JDK proxies combined with Contract implementations (e.g., SpringMvcContract)",
+    "topic": "Service Communication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Spring Cloud Stream, what is the purpose of a Custom Binder implementation?",
+    "options": [
+      "To bridge Spring Cloud Stream's uniform messaging abstractions with a non-supported or custom message broker",
+      "To bind database entities to JPA repositories",
+      "To compile Groovy scripts into Java classes at runtime",
+      "To manage HTTP session replication across Tomcat clusters"
+    ],
+    "correctAnswer": "To bridge Spring Cloud Stream's uniform messaging abstractions with a non-supported or custom message broker",
+    "topic": "Messaging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud Config Client handle encryption/decryption of properties locally when encrypted properties start with '{laps}' or '{cipher}'?",
+    "options": [
+      "The Config Server decrypts them before sending them over the wire to the client (unless client-side decryption is explicitly configured)",
+      "The client JVM decrypts them using a private RSA key stored in bootstrap.yml",
+      "The operating system decrypts them via kernel-level modules",
+      "Encrypted properties cannot be processed by clients"
+    ],
+    "correctAnswer": "The Config Server decrypts them before sending them over the wire to the client (unless client-side decryption is explicitly configured)",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Resilience4j bulkhead pattern implemented via Spring Cloud CircuitBreaker, what is the difference between SEMAPHORE and THREAD_POOL isolation?",
+    "options": [
+      "SEMAPHORE limits the number of concurrent calls on the calling thread, whereas THREAD_POOL executes calls on a separate dedicated thread pool with a bounded queue",
+      "SEMAPHORE uses database locks, while THREAD_POOL uses network sockets",
+      "THREAD_POOL is reactive-only, while SEMAPHORE is servlet-only",
+      "There is no operational difference between the two isolation types"
+    ],
+    "correctAnswer": "SEMAPHORE limits the number of concurrent calls on the calling thread, whereas THREAD_POOL executes calls on a separate dedicated thread pool with a bounded queue",
+    "topic": "Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the function of Spring Cloud Task's @EnableTask annotation?",
+    "options": [
+      "It registers a TaskExecutionListener and database sink to record the lifecycle events of a short-lived microservice",
+      "It turns a standard class into a Quartz scheduled cron job runner",
+      "It enables asynchronous multithreading for REST controllers",
+      "It activates Kubernetes horizontal pod autoscaling"
+    ],
+    "correctAnswer": "It registers a TaskExecutionListener and database sink to record the lifecycle events of a short-lived microservice",
+    "topic": "Task",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud Gateway handle backpressure in its reactive routing pipeline?",
+    "options": [
+      "By leveraging Project Reactor's Reactive Streams specification, ensuring data flows only as fast as the downstream consumer can process it",
+      "By dropping packets randomly when network buffers overflow",
+      "By blocking servlet request threads until memory is freed up",
+      "Backpressure is not supported in Netty-based gateways"
+    ],
+    "correctAnswer": "By leveraging Project Reactor's Reactive Streams specification, ensuring data flows only as fast as the downstream consumer can process it",
+    "topic": "API Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In a Spring Cloud Netflix Eureka cluster, how do peer nodes synchronize their registry state?",
+    "options": [
+      "By replicating registrations, renewals, cancellations, status updates, and expirations directly to each other via HTTP replication endpoints",
+      "Through a Raft consensus algorithm leader election",
+      "By writing updates to a shared NFS storage directory",
+      "Eureka nodes do not communicate with each other; clients register with all nodes independently"
+    ],
+    "correctAnswer": "By replicating registrations, renewals, cancellations, status updates, and expirations directly to each other via HTTP replication endpoints",
+    "topic": "Service Discovery",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of the Spring Cloud Config Monitor webhooks?",
+    "options": [
+      "To receive push notifications from Git repositories (like GitHub/GitLab) and automatically trigger Spring Cloud Bus refresh events",
+      "To monitor CPU and memory usage of Config Server nodes",
+      "To send email alerts when database connections fail",
+      "To execute continuous integration test suites"
+    ],
+    "correctAnswer": "To receive push notifications from Git repositories (like GitHub/GitLab) and automatically trigger Spring Cloud Bus refresh events",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How can you implement custom load balancing rules using Spring Cloud LoadBalancer with specific zone awareness?",
+    "options": [
+      "By providing a custom ServiceInstanceListSupplier bean (such as ZonePreferenceServiceInstanceListSupplier) in your configuration",
+      "By editing the hosts file of every virtual machine",
+      "By configuring AWS security groups manually",
+      "Zone awareness is deprecated and cannot be implemented"
+    ],
+    "correctAnswer": "By providing a custom ServiceInstanceListSupplier bean (such as ZonePreferenceServiceInstanceListSupplier) in your configuration",
+    "topic": "Load Balancing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Spring Cloud OpenFeign, how can you configure custom error decoding (e.g., translating 4xx/5xx responses into specific domain exceptions)?",
+    "options": [
+      "By defining a custom bean that implements the Feign ErrorDecoder interface",
+      "By throwing RuntimeExceptions inside @RequestMapping methods",
+      "By using standard Java try-catch blocks around Feign interface calls",
+      "By configuring Spring Security exception translation filters"
+    ],
+    "correctAnswer": "By defining a custom bean that implements the Feign ErrorDecoder interface",
+    "topic": "Service Communication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the role of the Spring Cloud Stream 'errorChannel' in messaging applications?",
+    "options": [
+      "It acts as a destination where messaging errors (like deserialization failures or listener exceptions) are published for centralized error handling",
+      "It terminates the application JVM immediately upon encountering a message queue timeout",
+      "It stores dead letter queue messages indefinitely on disk",
+      "It routes traffic away from unhealthy database instances"
+    ],
+    "correctAnswer": "It acts as a destination where messaging errors (like deserialization failures or listener exceptions) are published for centralized error handling",
+    "topic": "Messaging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud Kubernetes handle dynamic reloading of ConfigMaps and Secrets without restarting the pod?",
+    "options": [
+      "By using a Kubernetes ConfigMap/Secret informer thread pool that triggers context refresh events when watched resources change",
+      "By polling the file system every 24 hours",
+      "By restarting the container via Kubernetes liveness probe failures",
+      "Dynamic reloading is not possible without a full pod restart"
+    ],
+    "correctAnswer": "By using a Kubernetes ConfigMap/Secret informer thread pool that triggers context refresh events when watched resources change",
+    "topic": "Cloud Platforms",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In distributed tracing with Micrometer and Spring Cloud, what causes trace continuity to break across asynchronous thread boundaries (e.g., CompletableFuture or Reactor)?",
+    "options": [
+      "Failure to wrap executor pools or subscribe hooks with tracing context decorators (like MDCCurrentTraceContext or Mono.publishOn)",
+      "Using Java 8 instead of Java 17",
+      "Enabling GZIP compression on HTTP responses",
+      "Using WebClient instead of RestTemplate"
+    ],
+    "correctAnswer": "Failure to wrap executor pools or subscribe hooks with tracing context decorators (like MDCCurrentTraceContext or Mono.publishOn)",
+    "topic": "Observability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the purpose of Spring Cloud Contract in a microservices testing strategy?",
+    "options": [
+      "To enable Consumer-Driven Contracts by generating wireMock stubs for consumers and integration tests for producers based on shared specs",
+      "To enforce legal compliance and SLA agreements between enterprise departments",
+      "To automatically generate OpenAPI Swagger documentation from Java code",
+      "To validate database schema constraints across distributed nodes"
+    ],
+    "correctAnswer": "To enable Consumer-Driven Contracts by generating wireMock stubs for consumers and integration tests for producers based on shared specs",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "In Spring Cloud Gateway, how do you implement custom caching or response modification using a GatewayFilter?",
+    "options": [
+      "By extending AbstractGatewayFilterFactory and mutating the ServerHttpResponseDecorator to intercept and modify the output flux body",
+      "By saving responses to an in-memory HashMap inside a standard Servlet filter",
+      "By configuring Redis caching properties in application.yml",
+      "Response modification is strictly prohibited in Spring Cloud Gateway"
+    ],
+    "correctAnswer": "By extending AbstractGatewayFilterFactory and mutating the ServerHttpResponseDecorator to intercept and modify the output flux body",
+    "topic": "API Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "How does Spring Cloud Config Server handle label matching when fetching configurations from Git?",
+    "options": [
+      "The label parameter in the URL path (e.g., /{name}/{profile}/{label}) maps directly to a Git branch, tag, or commit hash",
+      "Labels represent user roles in an LDAP directory",
+      "Labels are used exclusively for database sharding keys",
+      "Labels determine the compression algorithm used for property files"
+    ],
+    "correctAnswer": "The label parameter in the URL path (e.g., /{name}/{profile}/{label}) maps directly to a Git branch, tag, or commit hash",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Cloud",
+    "question": "What is the function of the Spring Cloud Bus RemoteApplicationEvent hierarchy?",
+    "options": [
+      "It provides abstract event classes (like RefreshRemoteApplicationEvent) that are serialized and broadcasted across message brokers to all subscribed nodes",
+      "It manages remote SSH connections to cloud virtual machines",
+      "It handles WebSocket communication between web browsers and backend servers",
+      "It executes distributed database backup routines"
+    ],
+    "correctAnswer": "It provides abstract event classes (like RefreshRemoteApplicationEvent) that are serialized and broadcasted across message brokers to all subscribed nodes",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,2004 @@
+[
+  {
+    "skillName": "Embedded C",
+    "question": "What is the primary purpose of the 'volatile' keyword in Embedded C?",
+    "options": [
+      "To optimize variable access speed",
+      "To prevent the compiler from optimizing out variable reads/writes",
+      "To store variables permanently in ROM",
+      "To make variables thread-safe without mutexes"
+    ],
+    "correctAnswer": "To prevent the compiler from optimizing out variable reads/writes",
+    "topic": "Keywords",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which header file is typically included for fixed-width integer types like uint32_t?",
+    "options": [
+      "<stdint.h>",
+      "<stdbool.h>",
+      "<stdlib.h>",
+      "<stdio.h>"
+    ],
+    "correctAnswer": "<stdint.h>",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you define an infinite loop in Embedded C?",
+    "options": [
+      "for(;;)",
+      "loop()",
+      "while(1)",
+      "Both for(;;) and while(1)"
+    ],
+    "correctAnswer": "Both for(;;) and while(1)",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the 'const' keyword mean when applied to a pointer variable like 'const int *ptr'?",
+    "options": [
+      "The pointer address cannot be changed",
+      "The data pointed to cannot be changed through the pointer",
+      "Both pointer and data are constant",
+      "The variable is stored in RAM"
+    ],
+    "correctAnswer": "The data pointed to cannot be changed through the pointer",
+    "topic": "Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which bitwise operator is used to set a specific bit in a register?",
+    "options": [
+      "AND (&)",
+      "OR (|)",
+      "XOR (^)",
+      "NOT (~)"
+    ],
+    "correctAnswer": "OR (|)",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which bitwise operator is typically used to clear a specific bit in a register?",
+    "options": [
+      "AND (&) with inverted mask",
+      "OR (|)",
+      "XOR (^)",
+      "Shift left (<<)"
+    ],
+    "correctAnswer": "AND (&) with inverted mask",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the standard macro used to indicate a successful program exit in C?",
+    "options": [
+      "EXIT_SUCCESS",
+      "SUCCESS",
+      "0",
+      "OK"
+    ],
+    "correctAnswer": "EXIT_SUCCESS",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the 'static' keyword mean when used inside a function in C?",
+    "options": [
+      "The variable is shared globally",
+      "The variable retains its value between function calls",
+      "The variable is placed in ROM",
+      "The function cannot be called recursively"
+    ],
+    "correctAnswer": "The variable retains its value between function calls",
+    "topic": "Storage Classes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which operator is used to access members of a structure using a pointer to the structure?",
+    "options": [
+      ".",
+      "->",
+      "*",
+      "&"
+    ],
+    "correctAnswer": "->",
+    "topic": "Structures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the size of a standard integer ('int') on a typical 32-bit ARM Cortex-M microcontroller?",
+    "options": [
+      "1 byte",
+      "2 bytes",
+      "4 bytes",
+      "8 bytes"
+    ],
+    "correctAnswer": "4 bytes",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which header file provides standard boolean types (bool, true, false) in C99 and later?",
+    "options": [
+      "<bool.h>",
+      "<stdbool.h>",
+      "<stdint.h>",
+      "<types.h>"
+    ],
+    "correctAnswer": "<stdbool.h>",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which keyword is used to define a macro constant?",
+    "options": [
+      "#define",
+      "const",
+      "static",
+      "macro"
+    ],
+    "correctAnswer": "#define",
+    "topic": "Preprocessors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the '#endif' preprocessor directive?",
+    "options": [
+      "Ends the program execution",
+      "Closes an #if, #ifdef, or #ifndef block",
+      "Terminates a loop",
+      "Frees allocated memory"
+    ],
+    "correctAnswer": "Closes an #if, #ifdef, or #ifndef block",
+    "topic": "Preprocessors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the return type of an Interrupt Service Routine (ISR) in standard Embedded C?",
+    "options": [
+      "int",
+      "void",
+      "bool",
+      "Depends on the interrupt"
+    ],
+    "correctAnswer": "void",
+    "topic": "Interrupts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which type qualifier tells the compiler that a variable can be modified by hardware outside the control of the application?",
+    "options": [
+      "const",
+      "static",
+      "volatile",
+      "register"
+    ],
+    "correctAnswer": "volatile",
+    "topic": "Keywords",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the expression `1 << 3` evaluate to?",
+    "options": [
+      "3",
+      "6",
+      "8",
+      "16"
+    ],
+    "correctAnswer": "8",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which symbol is used for conditional inclusion checks in header guards?",
+    "options": [
+      "#ifdef",
+      "#include",
+      "#define",
+      "#pragma"
+    ],
+    "correctAnswer": "#ifdef",
+    "topic": "Preprocessors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which of the following is an unsigned 8-bit integer type?",
+    "options": [
+      "int8_t",
+      "uint8_t",
+      "char",
+      "short"
+    ],
+    "correctAnswer": "uint8_t",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the result of `0x0F & 0x55` in hexadecimal?",
+    "options": [
+      "0x05",
+      "0x55",
+      "0x0F",
+      "0x5F"
+    ],
+    "correctAnswer": "0x05",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the `sizeof` operator return?",
+    "options": [
+      "The address of a variable",
+      "The size of a type or variable in bytes",
+      "The number of elements in an array",
+      "The execution time of a function"
+    ],
+    "correctAnswer": "The size of a type or variable in bytes",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which of the following describes a global variable with file scope in C?",
+    "options": [
+      "Declared with 'extern'",
+      "Declared with 'static' at file scope",
+      "Declared inside main()",
+      "Declared with 'volatile'"
+    ],
+    "correctAnswer": "Declared with 'static' at file scope",
+    "topic": "Storage Classes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you access the 4th element of an array named `data`?",
+    "options": [
+      "data[4]",
+      "data[3]",
+      "*(data + 4)",
+      "data.4"
+    ],
+    "correctAnswer": "data[3]",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the primary function of a linker in the Embedded C build process?",
+    "options": [
+      "Translates C code to assembly",
+      "Combines object files and resolves addresses to create an executable image",
+      "Uploads the binary to the microcontroller",
+      "Preprocesses macros and header files"
+    ],
+    "correctAnswer": "Combines object files and resolves addresses to create an executable image",
+    "topic": "Toolchain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which compilation stage resolves `#include` directives and macro expansions?",
+    "options": [
+      "Compiling",
+      "Assembling",
+      "Preprocessing",
+      "Linking"
+    ],
+    "correctAnswer": "Preprocessing",
+    "topic": "Toolchain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does an embedded system designer use `#pragma once` for?",
+    "options": [
+      "To optimize loops",
+      "As a non-standard alternative to header guards",
+      "To define a volatile variable",
+      "To allocate memory dynamically"
+    ],
+    "correctAnswer": "As a non-standard alternative to header guards",
+    "topic": "Preprocessors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does a pointer hold?",
+    "options": [
+      "The value of a variable",
+      "The memory address of a variable",
+      "The size of a variable",
+      "The data type of a variable"
+    ],
+    "correctAnswer": "The memory address of a variable",
+    "topic": "Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which of the following is true about a local variable without an explicit initialization?",
+    "options": [
+      "It is initialized to 0",
+      "It contains an indeterminate (garbage) value",
+      "It causes a compilation error",
+      "It is stored in flash memory"
+    ],
+    "correctAnswer": "It contains an indeterminate (garbage) value",
+    "topic": "Storage Classes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the result of `0x0F | 0xF0`?",
+    "options": [
+      "0x00",
+      "0x0F",
+      "0xF0",
+      "0xFF"
+    ],
+    "correctAnswer": "0xFF",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which of these is a signed 16-bit integer type?",
+    "options": [
+      "uint16_t",
+      "int16_t",
+      "char16_t",
+      "short16_t"
+    ],
+    "correctAnswer": "int16_t",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you declare a pointer to a constant integer?",
+    "options": [
+      "const int *ptr;",
+      "int * const ptr;",
+      "const int * const ptr;",
+      "int const * const ptr;"
+    ],
+    "correctAnswer": "const int *ptr;",
+    "topic": "Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `break` statement inside a `switch` block?",
+    "options": [
+      "Exits the entire function",
+      "Terminates the switch statement execution",
+      "Resets the switch variable",
+      "Continues to the next case"
+    ],
+    "correctAnswer": "Terminates the switch statement execution",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which function is typically used for unformatted character output to a debug console?",
+    "options": [
+      "putchar()",
+      "getchar()",
+      "scanf()",
+      "printf()"
+    ],
+    "correctAnswer": "putchar()",
+    "topic": "IO",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the extension of a compiled object file in GCC toolchains?",
+    "options": [
+      ".c",
+      ".h",
+      ".o",
+      ".hex"
+    ],
+    "correctAnswer": ".o",
+    "topic": "Toolchain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which logical operator represents logical AND?",
+    "options": [
+      "&",
+      "&&",
+      "|",
+      "||"
+    ],
+    "correctAnswer": "&&",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the keyword `extern` indicate?",
+    "options": [
+      "The variable is defined in another source file",
+      "The variable is stored externally in EEPROM",
+      "The variable is local to the block",
+      "The function is deprecated"
+    ],
+    "correctAnswer": "The variable is defined in another source file",
+    "topic": "Storage Classes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of an array in C?",
+    "options": [
+      "To store a collection of elements of the same data type in contiguous memory",
+      "To store dynamic variables of different data types",
+      "To manage hardware interrupts",
+      "To execute code concurrently"
+    ],
+    "correctAnswer": "To store a collection of elements of the same data type in contiguous memory",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which bitwise operation is used to toggle (invert) a bit?",
+    "options": [
+      "AND (&)",
+      "OR (|)",
+      "XOR (^)",
+      "NOT (~)"
+    ],
+    "correctAnswer": "XOR (^)",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the output file format typically flashed onto microcontrollers?",
+    "options": [
+      ".exe",
+      ".hex or .bin",
+      ".txt",
+      ".zip"
+    ],
+    "correctAnswer": ".hex or .bin",
+    "topic": "Toolchain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which keyword hints to the compiler that a function should be expanded inline?",
+    "options": [
+      "fast",
+      "inline",
+      "static",
+      "volatile"
+    ],
+    "correctAnswer": "inline",
+    "topic": "Keywords",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the default value of a global variable initialized without an explicit value in C?",
+    "options": [
+      "Garbage value",
+      "Zero",
+      "Minus one",
+      "Null pointer"
+    ],
+    "correctAnswer": "Zero",
+    "topic": "Storage Classes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which operator is used to get the memory address of a variable?",
+    "options": [
+      "*",
+      "&",
+      "->",
+      "."
+    ],
+    "correctAnswer": "&",
+    "topic": "Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a major characteristic of an embedded system compared to a general-purpose computer?",
+    "options": [
+      "Runs a desktop OS like Windows",
+      "Dedicated to a specific function or set of functions",
+      "Infinite RAM capacity",
+      "Uses a mechanical hard drive"
+    ],
+    "correctAnswer": "Dedicated to a specific function or set of functions",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which library function is used for dynamic memory allocation in standard C?",
+    "options": [
+      "alloc()",
+      "malloc()",
+      "mem_alloc()",
+      "new()"
+    ],
+    "correctAnswer": "malloc()",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the complement of `0x00` using the bitwise NOT operator (`~0x00`) on an 8-bit integer?",
+    "options": [
+      "0x00",
+      "0x01",
+      "0xFF",
+      "0x80"
+    ],
+    "correctAnswer": "0xFF",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which loop guarantees that the loop body executes at least once?",
+    "options": [
+      "for",
+      "while",
+      "do-while",
+      "foreach"
+    ],
+    "correctAnswer": "do-while",
+    "topic": "Control Flow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does ASCII stand for?",
+    "options": [
+      "American Standard Code for Information Interchange",
+      "Automated System Code for Internal Integration",
+      "Application Standard Control Information Interface",
+      "Advanced Serial Communication Interface Code"
+    ],
+    "correctAnswer": "American Standard Code for Information Interchange",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Which tool translates assembly code into machine code (object file)?",
+    "options": [
+      "Compiler",
+      "Assembler",
+      "Linker",
+      "Loader"
+    ],
+    "correctAnswer": "Assembler",
+    "topic": "Toolchain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of a typedef in C?",
+    "options": [
+      "To allocate memory",
+      "To create an alias for an existing data type",
+      "To define a hardware register",
+      "To create a macro"
+    ],
+    "correctAnswer": "To create an alias for an existing data type",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you correctly access a memory-mapped I/O register at address `0x40021000` as a 32-bit integer?",
+    "options": [
+      "*((uint32_t *)0x40021000)",
+      "uint32_t reg = 0x40021000;",
+      "&0x40021000",
+      "int reg = 0x40021000;"
+    ],
+    "correctAnswer": "*((uint32_t *)0x40021000)",
+    "topic": "Memory Mapping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the primary danger of using dynamic memory allocation (`malloc`/`free`) in bare-metal real-time embedded systems?",
+    "options": [
+      "Compiler errors",
+      "Memory fragmentation and deterministic timing issues",
+      "High CPU frequency requirement",
+      "Excessive flash memory usage"
+    ],
+    "correctAnswer": "Memory fragmentation and deterministic timing issues",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the `offsetof` macro from `<stddef.h>` return?",
+    "options": [
+      "The size of a structure",
+      "The byte offset of a member from the beginning of its parent structure",
+      "The memory address of a pointer",
+      "The alignment requirement of a variable"
+    ],
+    "correctAnswer": "The byte offset of a member from the beginning of its parent structure",
+    "topic": "Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Why is structure padding used by compilers?",
+    "options": [
+      "To minimize ROM usage",
+      "To align data members to word/half-word boundaries for efficient CPU access",
+      "To encrypt structure contents",
+      "To prevent buffer overflows"
+    ],
+    "correctAnswer": "To align data members to word/half-word boundaries for efficient CPU access",
+    "topic": "Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you prevent a compiler from packing structure members on a 32-bit architecture?",
+    "options": [
+      "Use the volatile keyword",
+      "Use `#pragma pack` or `__attribute__((packed))`",
+      "Use the static keyword",
+      "Define all members as uint32_t"
+    ],
+    "correctAnswer": "Use `#pragma pack` or `__attribute__((packed))`",
+    "topic": "Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a reentrant function?",
+    "options": [
+      "A function that can be interrupted and called again safely before its previous invocation completes",
+      "A function that uses recursion",
+      "A function that runs inside an infinite loop",
+      "A function that modifies global variables directly"
+    ],
+    "correctAnswer": "A function that can be interrupted and called again safely before its previous invocation completes",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the difference between a pointer to a constant (`const int *p`) and a constant pointer (`int * const p`)?",
+    "options": [
+      "No difference",
+      "The first allows changing the pointer address; the second allows changing the data value",
+      "The first prevents changing the data; the second prevents changing the pointer address",
+      "Both prevent changing the data"
+    ],
+    "correctAnswer": "The first prevents changing the data; the second prevents changing the pointer address",
+    "topic": "Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of a linker script (`.ld` file) in embedded development?",
+    "options": [
+      "To define variable types",
+      "To map sections (.text, .data, .bss) to specific physical memory regions (Flash, RAM)",
+      "To configure peripheral registers",
+      "To write unit tests"
+    ],
+    "correctAnswer": "To map sections (.text, .data, .bss) to specific physical memory regions (Flash, RAM)",
+    "topic": "Toolchain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the `.bss` section store in an embedded C program?",
+    "options": [
+      "Initialized global and static variables",
+      "Uninitialized global and static variables",
+      "Executable machine code",
+      "Constant read-only data"
+    ],
+    "correctAnswer": "Uninitialized global and static variables",
+    "topic": "Memory Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the `.data` section store?",
+    "options": [
+      "Uninitialized variables",
+      "Initialized global and static variables",
+      "Stack frames",
+      "Heap allocations"
+    ],
+    "correctAnswer": "Initialized global and static variables",
+    "topic": "Memory Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Why must variables shared between an ISR and mainline code typically be declared as `volatile`?",
+    "options": [
+      "To speed up access",
+      "To ensure the compiler does not cache the variable in a CPU register and detects updates made inside the ISR",
+      "To place them in flash memory",
+      "To make them thread-safe"
+    ],
+    "correctAnswer": "To ensure the compiler does not cache the variable in a CPU register and detects updates made inside the ISR",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a common issue when reading a multi-byte peripheral register (e.g., 32-bit register on a 16-bit bus) without atomic access?",
+    "options": [
+      "Memory leak",
+      "Data corruption or race conditions if an interrupt occurs midway through the read",
+      "Compiler syntax error",
+      "Stack overflow"
+    ],
+    "correctAnswer": "Data corruption or race conditions if an interrupt occurs midway through the read",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is function pointer syntax for a function taking an integer and returning void?",
+    "options": [
+      "void (*fp)(int);",
+      "int (*fp)(void);",
+      "void *fp(int);",
+      "void fp(int *);"
+    ],
+    "correctAnswer": "void (*fp)(int);",
+    "topic": "Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the primary role of startup code (crt0.s / startup.c) in an embedded system?",
+    "options": [
+      "Initialize hardware clocks, copy .data from flash to RAM, zero out .bss, and jump to main()",
+      "Compile user code",
+      "Format the flash memory",
+      "Handle network packets"
+    ],
+    "correctAnswer": "Initialize hardware clocks, copy .data from flash to RAM, zero out .bss, and jump to main()",
+    "topic": "Bootup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a bit-field in a C structure used for?",
+    "options": [
+      "To encrypt data",
+      "To allocate precise bit-widths for structure members, useful for hardware register mapping",
+      "To speed up pointer arithmetic",
+      "To create dynamic arrays"
+    ],
+    "correctAnswer": "To allocate precise bit-widths for structure members, useful for hardware register mapping",
+    "topic": "Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a potential pitfall of using bit-fields for hardware registers across different compiler vendors?",
+    "options": [
+      "Bit allocation order (endianness/bit-ordering) is implementation-defined",
+      "Bit-fields are illegal in C",
+      "Bit-fields only work on 64-bit systems",
+      "They consume too much RAM"
+    ],
+    "correctAnswer": "Bit allocation order (endianness/bit-ordering) is implementation-defined",
+    "topic": "Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the keyword `inline` suggest to the compiler?",
+    "options": [
+      "Execute the function asynchronously",
+      "Substitute the function body directly at the call site to eliminate function call overhead",
+      "Store the function in RAM",
+      "Make the function thread-safe"
+    ],
+    "correctAnswer": "Substitute the function body directly at the call site to eliminate function call overhead",
+    "topic": "Keywords",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a watchdog timer (WDT) reset handled in software?",
+    "options": [
+      "Feeding or refreshing the watchdog periodically to prevent system reset",
+      "Disabling interrupts",
+      "Allocating memory",
+      "Triggering a breakpoint"
+    ],
+    "correctAnswer": "Feeding or refreshing the watchdog periodically to prevent system reset",
+    "topic": "Peripherals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you declare a constant variable that is guaranteed to be placed in Flash memory (ROM) in some microcontrollers using standard extensions or qualifiers?",
+    "options": [
+      "const uint32_t var = 10;",
+      "volatile uint32_t var = 10;",
+      "static uint32_t var = 10;",
+      "extern uint32_t var = 10;"
+    ],
+    "correctAnswer": "const uint32_t var = 10;",
+    "topic": "Memory Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `__attribute__((weak))` directive in GCC?",
+    "options": [
+      "Declares a variable that can be easily modified",
+      "Allows a function definition to be overridden by a strong definition elsewhere in the project",
+      "Reduces function execution priority",
+      "Marks a variable as uninitialized"
+    ],
+    "correctAnswer": "Allows a function definition to be overridden by a strong definition elsewhere in the project",
+    "topic": "Toolchain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a common use case for weak symbols in embedded systems?",
+    "options": [
+      "Defining default dummy interrupt handlers that users can override",
+      "Allocating heap memory",
+      "Setting compiler optimization flags",
+      "Defining constants"
+    ],
+    "correctAnswer": "Defining default dummy interrupt handlers that users can override",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does a union do in C?",
+    "options": [
+      "Combines multiple structures sequentially",
+      "Allocates enough storage for the largest member, with all members sharing the same memory location",
+      "Performs arithmetic addition on pointers",
+      "Merges two source files"
+    ],
+    "correctAnswer": "Allocates enough storage for the largest member, with all members sharing the same memory location",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Why might a union be useful in Embedded C?",
+    "options": [
+      "To implement inheritance",
+      "To interpret the same raw memory bytes as different data types (e.g., float as four bytes)",
+      "To speed up multiplication",
+      "To replace pointers"
+    ],
+    "correctAnswer": "To interpret the same raw memory bytes as different data types (e.g., float as four bytes)",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a circular buffer (ring buffer) typically used for in embedded systems?",
+    "options": [
+      "Managing persistent storage in flash",
+      "Buffering streaming asynchronous data like UART communication",
+      "Replacing the system stack",
+      "Managing CPU registers"
+    ],
+    "correctAnswer": "Buffering streaming asynchronous data like UART communication",
+    "topic": "Data Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "In a ring buffer implementation, how do you typically handle pointer wrap-around efficiently without a slow modulo operator?",
+    "options": [
+      "Using bitwise AND if the buffer size is a power of 2",
+      "Using dynamic memory allocation",
+      "Using floating-point division",
+      "Using recursion"
+    ],
+    "correctAnswer": "Using bitwise AND if the buffer size is a power of 2",
+    "topic": "Data Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is integer promotion in C expression evaluation?",
+    "options": [
+      "Converting integers to floats automatically",
+      "Converting smaller integer types (like `char` or `short`) to `int` or `unsigned int` before an operation",
+      "Promoting local variables to global scope",
+      "Casting pointers to larger types"
+    ],
+    "correctAnswer": "Converting smaller integer types (like `char` or `short`) to `int` or `unsigned int` before an operation",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the potential issue with a macro like `#define MAX(a, b) ((a) > (b) ? (a) : (b))` when called as `MAX(x++, y++)`?",
+    "options": [
+      "Compilation error",
+      "Side effects occur because arguments with increment operators are evaluated multiple times",
+      "Memory leak",
+      "Infinite loop"
+    ],
+    "correctAnswer": "Side effects occur because arguments with increment operators are evaluated multiple times",
+    "topic": "Preprocessors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `restrict` keyword introduced in C99?",
+    "options": [
+      "Restricts variable scope to a function",
+      "Promotes pointer optimization by assuring the compiler that the pointer is the sole means of accessing the pointed-to object",
+      "Restricts variable value ranges",
+      "Prevents multi-threading"
+    ],
+    "correctAnswer": "Promotes pointer optimization by assuring the compiler that the pointer is the sole means of accessing the pointed-to object",
+    "topic": "Keywords",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a stack overflow in an embedded system?",
+    "options": [
+      "Flash memory is completely filled",
+      "The call stack exceeds its allocated memory region, corrupting adjacent RAM data",
+      "Too many global variables are defined",
+      "The heap runs out of space"
+    ],
+    "correctAnswer": "The call stack exceeds its allocated memory region, corrupting adjacent RAM data",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you detect stack overflow during development?",
+    "options": [
+      "Using stack canaries, sentinel values (stack watermarking), or MPU (Memory Protection Unit) configuration",
+      "Using printf statements inside ISRs",
+      "Checking the heap size",
+      "Using #pragma stack"
+    ],
+    "correctAnswer": "Using stack canaries, sentinel values (stack watermarking), or MPU (Memory Protection Unit) configuration",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does the term 'endianness' refer to?",
+    "options": [
+      "The clock speed of the processor",
+      "The byte ordering of multi-byte data types in memory (Big-Endian vs Little-Endian)",
+      "The priority order of interrupts",
+      "The direction of stack growth"
+    ],
+    "correctAnswer": "The byte ordering of multi-byte data types in memory (Big-Endian vs Little-Endian)",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "If a 32-bit integer `0x12345678` is stored at memory address `0x20000000` in a Little-Endian system, what byte is at `0x20000000`?",
+    "options": [
+      "0x12",
+      "0x34",
+      "0x56",
+      "0x78"
+    ],
+    "correctAnswer": "0x78",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a common technique to implement software delays in embedded C when hardware timers are unavailable?",
+    "options": [
+      "Using a `for` or `while` loop (though prone to compiler optimization issues if not careful)",
+      "Using `sleep()` from standard libraries",
+      "Using dynamic memory allocation",
+      "Using recursive function calls"
+    ],
+    "correctAnswer": "Using a `for` or `while` loop (though prone to compiler optimization issues if not careful)",
+    "topic": "Timing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `assert()` macro from `<assert.h>`?",
+    "options": [
+      "To allocate memory",
+      "To test an expression and terminate/abort if the condition evaluates to false during debugging",
+      "To optimize execution speed",
+      "To define assertions in hardware"
+    ],
+    "correctAnswer": "To test an expression and terminate/abort if the condition evaluates to false during debugging",
+    "topic": "Debugging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you disable `assert()` checks in a production release build?",
+    "options": [
+      "Define the `NDEBUG` macro before including `<assert.h>`",
+      "Delete the assert statements",
+      "Use the volatile keyword",
+      "Change optimization flags to -O3"
+    ],
+    "correctAnswer": "Define the `NDEBUG` macro before including `<assert.h>`",
+    "topic": "Debugging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does a memory barrier (or memory fence) instruction ensure in embedded C systems with optimizing compilers and out-of-order execution?",
+    "options": [
+      "Memory is cleared to zero",
+      "Instructions across the barrier are not reordered by the compiler or CPU",
+      "RAM is switched to low-power mode",
+      "Cache is disabled permanently"
+    ],
+    "correctAnswer": "Instructions across the barrier are not reordered by the compiler or CPU",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is fixed-point arithmetic, and why is it used in some embedded systems?",
+    "options": [
+      "Using floating-point numbers with fixed precision",
+      "Representing fractional numbers using integers to avoid the overhead of a hardware or software floating-point unit",
+      "Rounding all numbers to integers",
+      "Locking variables so they cannot change"
+    ],
+    "correctAnswer": "Representing fractional numbers using integers to avoid the overhead of a hardware or software floating-point unit",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `__attribute__((section(\".my_section\")))` syntax in GCC?",
+    "options": [
+      "To place a specific variable or function into a custom memory section defined in the linker script",
+      "To divide code into multiple source files",
+      "To create a secure execution sandbox",
+      "To compress function code"
+    ],
+    "correctAnswer": "To place a specific variable or function into a custom memory section defined in the linker script",
+    "topic": "Toolchain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a magic number in embedded C code, and why is it often discouraged?",
+    "options": [
+      "An unexplainable constant literal embedded directly in code, which reduces readability and maintainability",
+      "A compiler error code",
+      "A special hardware register address",
+      "An encryption key"
+    ],
+    "correctAnswer": "An unexplainable constant literal embedded directly in code, which reduces readability and maintainability",
+    "topic": "Best Practices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you declare an array of 5 function pointers, where each function takes no arguments and returns `void`?",
+    "options": [
+      "void (*fp_array[5])(void);",
+      "void *fp_array(void)[5];",
+      "int (*fp_array[5])();",
+      "void (fp_array[5])(void);"
+    ],
+    "correctAnswer": "void (*fp_array[5])(void);",
+    "topic": "Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `offsetof` macro implementation using `((size_t) &(((type *)0)->member))`?",
+    "options": [
+      "Dereferences a null pointer to crash the system",
+      "Casts null to a structure pointer, takes the address of a member to compute its byte offset relative to zero",
+      "Allocates memory at address zero",
+      "Calculates structure size"
+    ],
+    "correctAnswer": "Casts null to a structure pointer, takes the address of a member to compute its byte offset relative to zero",
+    "topic": "Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the difference between `const int *p`, `int const *p`, and `int * const p`?",
+    "options": [
+      "The first two are identical (pointer to constant int); the third is a constant pointer to non-constant int",
+      "All three are identical",
+      "The third is a constant pointer to constant int",
+      "None of them are valid C syntax"
+    ],
+    "correctAnswer": "The first two are identical (pointer to constant int); the third is a constant pointer to non-constant int",
+    "topic": "Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "In a resource-constrained microcontroller, what is the impact of excessive recursion?",
+    "options": [
+      "Faster execution",
+      "Quick exhaustion of stack space leading to stack overflow",
+      "Heap fragmentation",
+      "Increased flash memory consumption"
+    ],
+    "correctAnswer": "Quick exhaustion of stack space leading to stack overflow",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does MISRA C compliance aim to achieve?",
+    "options": [
+      "Faster compiler speed",
+      "Higher code safety, reliability, and portability by restricting unsafe C language features",
+      "Automatic hardware driver generation",
+      "Reduction of binary file size"
+    ],
+    "correctAnswer": "Higher code safety, reliability, and portability by restricting unsafe C language features",
+    "topic": "Best Practices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Why is the `goto` statement generally avoided in C, yet sometimes used in embedded error-handling?",
+    "options": [
+      "It causes syntax errors",
+      "It simplifies clean-up and centralized exit paths in functions with multiple resource allocations, avoiding deep nesting",
+      "It is required by the MISRA standard",
+      "It speeds up interrupt handling"
+    ],
+    "correctAnswer": "It simplifies clean-up and centralized exit paths in functions with multiple resource allocations, avoiding deep nesting",
+    "topic": "Best Practices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you implement a critical section (protecting shared data from concurrent interrupt access) on a single-core Cortex-M microcontroller using CMSIS?",
+    "options": [
+      "__disable_irq() and __enable_irq() (or PRIMASK manipulation)",
+      "malloc() and free()",
+      "Using volatile variables alone",
+      "Using infinite loops"
+    ],
+    "correctAnswer": "__disable_irq() and __enable_irq() (or PRIMASK manipulation)",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is priority inversion in a real-time operating system (RTOS), and how is it mitigated?",
+    "options": [
+      "High priority task waits for a low priority task holding a resource; mitigated via priority inheritance protocols",
+      "Interrupts executing in reverse order; mitigated by disabling interrupts",
+      "Stack overflowing into heap; mitigated by watermarking",
+      "Linker script misconfiguration; mitigated by remapping sections"
+    ],
+    "correctAnswer": "High priority task waits for a low priority task holding a resource; mitigated via priority inheritance protocols",
+    "topic": "RTOS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the exact mechanism by which a Cortex-M microcontroller executes a context switch in an RTOS?",
+    "options": [
+      "Triggering a PendSV (Pendable Service Call) exception",
+      "Modifying the program counter directly in C",
+      "Executing a software breakpoint instruction",
+      "Resetting the CPU core"
+    ],
+    "correctAnswer": "Triggering a PendSV (Pendable Service Call) exception",
+    "topic": "RTOS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Why is PendSV used for context switching in ARM Cortex-M instead of SVC (Supervisor Call)?",
+    "options": [
+      "PendSV can be pended and executed at the lowest system exception priority, ensuring it doesn't interrupt active high-priority IRQs",
+      "SVC is restricted to kernel space only",
+      "PendSV requires fewer clock cycles",
+      "SVC cannot access memory"
+    ],
+    "correctAnswer": "PendSV can be pended and executed at the lowest system exception priority, ensuring it doesn't interrupt active high-priority IRQs",
+    "topic": "RTOS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is zero-copy networking / buffering in embedded systems, and why is it used?",
+    "options": [
+      "Eliminating intermediate buffer-to-buffer memory copies of packet data to reduce CPU overhead and latency",
+      "Deleting all buffers on startup",
+      "Using zero bytes of RAM",
+      "Sending data without an internet connection"
+    ],
+    "correctAnswer": "Eliminating intermediate buffer-to-buffer memory copies of packet data to reduce CPU overhead and latency",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `__builtin___clear_cache` or equivalent instruction cache synchronization in bootloaders or self-modifying code?",
+    "options": [
+      "To clear RAM before sleep",
+      "To invalidate instruction cache so the CPU fetches newly written code from flash/RAM rather than stale cached data",
+      "To reset the peripheral bus",
+      "To clear UART buffers"
+    ],
+    "correctAnswer": "To invalidate instruction cache so the CPU fetches newly written code from flash/RAM rather than stale cached data",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you write a type-safe macro or inline function wrapper in C11 using `_Generic` selection?",
+    "options": [
+      "Using `#define print(x) _Generic((x), int: print_int, double: print_double)(x)`",
+      "Using `#ifdef` checks",
+      "Using pointer casting",
+      "Using union overlays"
+    ],
+    "correctAnswer": "Using `#define print(x) _Generic((x), int: print_int, double: print_double)(x)`",
+    "topic": "Advanced C",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the UB (Undefined Behavior) associated with strict aliasing rules in C (`-fstrict-aliasing`)?",
+    "options": [
+      "Accessing an object through a pointer of an incompatible type (other than `char*`)",
+      "Using volatile variables",
+      "Declaring functions static",
+      "Using bitwise operators on signed integers"
+    ],
+    "correctAnswer": "Accessing an object through a pointer of an incompatible type (other than `char*`)",
+    "topic": "Advanced C",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you safely violate or work around strict aliasing rules in GCC without disabling the optimization globally?",
+    "options": [
+      "Using `memcpy` to copy data between types, or using `__attribute__((may_alias))` / unions",
+      "Using pointer casts directly",
+      "Using the volatile keyword",
+      "Using global variables"
+    ],
+    "correctAnswer": "Using `memcpy` to copy data between types, or using `__attribute__((may_alias))` / unions",
+    "topic": "Advanced C",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a memory leak in embedded systems, and why is it critical even if the system has abundant RAM?",
+    "options": [
+      "Hardware corrosion; it causes physical short circuits",
+      "Gradual consumption of heap memory over time leading to allocation failures and system crash",
+      "Loss of flash sector endurance",
+      "Drainage of the backup coin cell battery"
+    ],
+    "correctAnswer": "Gradual consumption of heap memory over time leading to allocation failures and system crash",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the Vector Table in an ARM Cortex-M microcontroller?",
+    "options": [
+      "Stores floating-point lookup constants",
+      "Contains the initial stack pointer value and exception/interrupt vector handler function pointers",
+      "Lists all active tasks in an RTOS",
+      "Stores network routing tables"
+    ],
+    "correctAnswer": "Contains the initial stack pointer value and exception/interrupt vector handler function pointers",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can a bootloader relocate the Vector Table at runtime in Cortex-M3/M4/M7 cores?",
+    "options": [
+      "By writing the new vector table address to the VTOR (Vector Table Offset Register)",
+      "By modifying the linker script",
+      "By rebooting the microcontroller",
+      "By overwriting flash memory directly"
+    ],
+    "correctAnswer": "By writing the new vector table address to the VTOR (Vector Table Offset Register)",
+    "topic": "Bootloader",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is dead code stripping (-ffunction-sections and -fdata-sections combined with --gc-sections)?",
+    "options": [
+      "Removing comments during preprocessing",
+      "A linker/compiler optimization that discards unused functions and variables from the final binary image",
+      "Zeroing out uninitialized RAM",
+      "Disabling unused peripherals in hardware"
+    ],
+    "correctAnswer": "A linker/compiler optimization that discards unused functions and variables from the final binary image",
+    "topic": "Toolchain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the technical consequence of calling a non-reentrant library function (e.g., `strtok` or standard `rand`) inside both an ISR and mainline code?",
+    "options": [
+      "Faster execution",
+      "Data corruption due to shared static internal state being overwritten mid-execution",
+      "Compilation error",
+      "CPU exception"
+    ],
+    "correctAnswer": "Data corruption due to shared static internal state being overwritten mid-execution",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a memory pool allocator, and why is it preferred over `malloc`/`free` in hard real-time embedded systems?",
+    "options": [
+      "Allocator that manages fixed-size blocks, guaranteeing O(1) time complexity and zero fragmentation",
+      "Allocator that uses virtual memory paging",
+      "Allocator that allocates all RAM on startup",
+      "Allocator designed exclusively for flash memory"
+    ],
+    "correctAnswer": "Allocator that manages fixed-size blocks, guaranteeing O(1) time complexity and zero fragmentation",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is Lock-Free programming using Atomic operations (`stdatomic.h`)?",
+    "options": [
+      "Programming without locks or mutexes by utilizing hardware-supported atomic CPU instructions (like load-link/store-conditional or compare-and-swap)",
+      "Programming with global variables disabled",
+      "Using read-only memory",
+      "Disabling all interrupts permanently"
+    ],
+    "correctAnswer": "Programming without locks or mutexes by utilizing hardware-supported atomic CPU instructions (like load-link/store-conditional or compare-and-swap)",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What does a Compare-And-Swap (CAS) operation achieve?",
+    "options": [
+      "Compares two memory locations and swaps their values if equal",
+      "Atomically compares the value at a memory address with an expected value, and if they match, updates it to a new value",
+      "Compares task priorities in an RTOS",
+      "Swaps stack and heap memory regions"
+    ],
+    "correctAnswer": "Atomically compares the value at a memory address with an expected value, and if they match, updates it to a new value",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a HardFault exception in ARM Cortex-M, and what are its common causes?",
+    "options": [
+      "A power supply failure; caused by low battery",
+      "A synchronous exception triggered by illegal memory access, unaligned access, division by zero, or executing an invalid instruction",
+      "A normal exit condition from main()",
+      "A timer overflow interrupt"
+    ],
+    "correctAnswer": "A synchronous exception triggered by illegal memory access, unaligned access, division by zero, or executing an invalid instruction",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you extract the stacked program counter (PC) when a HardFault occurs to debug the faulting instruction?",
+    "options": [
+      "By inspecting the exception stack frame saved on the stack (MSP/PSP) in the HardFault handler",
+      "By restarting the microcontroller",
+      "By reading the UART buffer",
+      "By checking the linker map file"
+    ],
+    "correctAnswer": "By inspecting the exception stack frame saved on the stack (MSP/PSP) in the HardFault handler",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the MPU (Memory Protection Unit) in advanced microcontrollers?",
+    "options": [
+      "To encrypt flash memory contents",
+      "To define memory region access permissions (privileged/unprivileged, execute-never, read/write), isolating tasks and trapping illegal accesses",
+      "To manage flash wear leveling",
+      "To cache frequently used variables"
+    ],
+    "correctAnswer": "To define memory region access permissions (privileged/unprivileged, execute-never, read/write), isolating tasks and trapping illegal accesses",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the Execute-Never (XN) bit feature in an MPU / MMU configuration?",
+    "options": [
+      "Prevents the CPU from executing instructions out of specified data memory regions (mitigating code injection exploits)",
+      "Disables execution of main()",
+      "Prevents writing to flash memory",
+      "Stops the watchdog timer"
+    ],
+    "correctAnswer": "Prevents the CPU from executing instructions out of specified data memory regions (mitigating code injection exploits)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the difference between Main Stack Pointer (MSP) and Process Stack Pointer (PSP) in ARM Cortex-M?",
+    "options": [
+      "No difference",
+      "MSP is used by the OS kernel and exception/interrupt handlers; PSP is typically used by thread/task execution in an RTOS",
+      "PSP is for bootloader; MSP is for application",
+      "PSP is stored in Flash; MSP is in RAM"
+    ],
+    "correctAnswer": "MSP is used by the OS kernel and exception/interrupt handlers; PSP is typically used by thread/task execution in an RTOS",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How does tail-chaining optimization work in ARM Cortex-M interrupt handling?",
+    "options": [
+      "It links multiple source files together",
+      "If an interrupt occurs while servicing another, the CPU bypasses full stack pop/push overhead between exceptions, reducing latency to a few cycles",
+      "It chains multiple tasks in an RTOS queue",
+      "It optimizes loop execution"
+    ],
+    "correctAnswer": "If an interrupt occurs while servicing another, the CPU bypasses full stack pop/push overhead between exceptions, reducing latency to a few cycles",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the significance of the `__ICI` or DWB/DSB/ISB instructions in ARM assembly / embedded C intrinsics?",
+    "options": [
+      "Data Synchronization Barrier (DSB), Instruction Synchronization Barrier (ISB), and Data Memory Barrier (DMB) ensure memory transaction ordering and pipeline flushing",
+      "They perform floating-point division",
+      "They configure UART baud rates",
+      "They start the watchdog timer"
+    ],
+    "correctAnswer": "Data Synchronization Barrier (DSB), Instruction Synchronization Barrier (ISB), and Data Memory Barrier (DMB) ensure memory transaction ordering and pipeline flushing",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Why is volatile insufficient for multi-threaded or multi-core synchronization without mutexes or atomic operations?",
+    "options": [
+      "Volatile does not guarantee atomicity of multi-instruction operations (like read-modify-write) or prevent CPU out-of-order execution across cores",
+      "Volatile is deprecated in C11",
+      "Volatile disables interrupts",
+      "Volatile stores variables in ROM"
+    ],
+    "correctAnswer": "Volatile does not guarantee atomicity of multi-instruction operations (like read-modify-write) or prevent CPU out-of-order execution across cores",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a DMA (Direct Memory Access) double-buffering scheme (ping-pong buffering), and how is it implemented in C?",
+    "options": [
+      "Using two buffers where the DMA fills one while the CPU processes the other, swapping roles upon completion interrupts",
+      "Allocating two identical tasks in an RTOS",
+      "Using two microcontrollers in parallel",
+      "Writing to flash twice for redundancy"
+    ],
+    "correctAnswer": "Using two buffers where the DMA fills one while the CPU processes the other, swapping roles upon completion interrupts",
+    "topic": "Peripherals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is cache coherency issue in Cortex-M7 or multi-core Cortex-A systems utilizing DMA?",
+    "options": [
+      "DMA writes directly to RAM while CPU reads stale data from its data cache, requiring explicit cache invalidation/clean operations",
+      "DMA causes cache memory leaks",
+      "CPU cannot access RAM when DMA is active",
+      "Cache overflows into flash memory"
+    ],
+    "correctAnswer": "DMA writes directly to RAM while CPU reads stale data from its data cache, requiring explicit cache invalidation/clean operations",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of a CRC (Cyclic Redundancy Check) calculation over firmware image in bootloaders?",
+    "options": [
+      "To encrypt the firmware",
+      "To verify integrity and detect corruption of the firmware binary before executing it",
+      "To compress the binary size",
+      "To speed up boot time"
+    ],
+    "correctAnswer": "To verify integrity and detect corruption of the firmware binary before executing it",
+    "topic": "Bootloader",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How do you implement a software-based interrupt or trigger a software interrupt request (NVIC) in an ARM Cortex-M microcontroller from C?",
+    "options": [
+      "By writing to the STIR (Software Trigger Interrupt Register)",
+      "By calling main() recursively",
+      "By executing an illegal instruction",
+      "By resetting the stack pointer"
+    ],
+    "correctAnswer": "By writing to the STIR (Software Trigger Interrupt Register)",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is code coverage analysis (e.g., MC/DC - Modified Condition/Decision Coverage) in safety-critical embedded systems?",
+    "options": [
+      "Measuring how many lines of code are formatted correctly",
+      "Ensuring every decision has taken all possible outcomes at least once and every condition has been shown to independently affect that decision",
+      "Counting the number of source files",
+      "Measuring execution clock speed"
+    ],
+    "correctAnswer": "Ensuring every decision has taken all possible outcomes at least once and every condition has been shown to independently affect that decision",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is static code analysis, and how does it differ from dynamic testing?",
+    "options": [
+      "Static analysis analyzes source code without executing it (using tools like Clang-Tidy or Coverity); dynamic testing executes the code",
+      "Static analysis runs code on target hardware; dynamic runs on host PC",
+      "Static testing checks only comments; dynamic checks binaries",
+      "There is no difference"
+    ],
+    "correctAnswer": "Static analysis analyzes source code without executing it (using tools like Clang-Tidy or Coverity); dynamic testing executes the code",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the significance of the `_etext`, `_sdata`, `_edata`, `_sbss`, and `_ebss` symbols typically found in a linker script?",
+    "options": [
+      "They are markers defined by the linker script representing section boundaries used by startup code to copy and clear memory",
+      "They are compiler error codes",
+      "They are RTOS task identifiers",
+      "They are cryptographic keys"
+    ],
+    "correctAnswer": "They are markers defined by the linker script representing section boundaries used by startup code to copy and clear memory",
+    "topic": "Toolchain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you implement a zero-overhead or minimal-overhead logging/tracing mechanism in high-speed embedded systems?",
+    "options": [
+      "Using printf to UART",
+      "Using ITM (Instrumentation Trace Macrocell) / SWO (Serial Wire Output) or circular RAM buffers with binary event IDs",
+      "Using file I/O on an SD card",
+      "Using breakpoints in a debugger"
+    ],
+    "correctAnswer": "Using ITM (Instrumentation Trace Macrocell) / SWO (Serial Wire Output) or circular RAM buffers with binary event IDs",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the danger of calling non-reentrant printf implementations inside an ISR?",
+    "options": [
+      "Nothing, printf is safe in ISRs",
+      "Blocking execution for too long, priority inversion, and potential crash due to shared buffer corruption",
+      "It triggers a compiler warning",
+      "It switches CPU to low power mode"
+    ],
+    "correctAnswer": "Blocking execution for too long, priority inversion, and potential crash due to shared buffer corruption",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a Watchdog Petting anti-pattern in safety-critical firmware?",
+    "options": [
+      "Feeding the watchdog inside a high-priority periodic timer interrupt rather than verifying that all main loop tasks are running successfully",
+      "Disabling the watchdog entirely",
+      "Feeding the watchdog too frequently",
+      "Using a hardware watchdog instead of software"
+    ],
+    "correctAnswer": "Feeding the watchdog inside a high-priority periodic timer interrupt rather than verifying that all main loop tasks are running successfully",
+    "topic": "Best Practices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How does link-time optimization (LTO, `-flto`) improve embedded C binaries?",
+    "options": [
+      "It formats code into neat indents",
+      "It allows the compiler/linker to optimize across different translation units (files), enabling inlining and dead-code removal globally",
+      "It speeds up compilation time",
+      "It relocates code to RAM automatically"
+    ],
+    "correctAnswer": "It allows the compiler/linker to optimize across different translation units (files), enabling inlining and dead-code removal globally",
+    "topic": "Toolchain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is an ODR (One Definition Rule) violation in C, and what happens when it occurs?",
+    "options": [
+      "Defining a variable or function multiple times across translation units, leading to linker errors or undefined behavior",
+      "Using a variable without declaring it",
+      "Including a header file twice without guards",
+      "Using struct padding incorrectly"
+    ],
+    "correctAnswer": "Defining a variable or function multiple times across translation units, leading to linker errors or undefined behavior",
+    "topic": "Advanced C",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `__attribute__((constructor))` and `__attribute__((destructor))` extensions in GCC?",
+    "options": [
+      "To define object-oriented classes",
+      "To execute functions automatically before `main()` starts (constructor) or after `main()` exits (destructor)",
+      "To allocate heap memory",
+      "To initialize hardware peripherals"
+    ],
+    "correctAnswer": "To execute functions automatically before `main()` starts (constructor) or after `main()` exits (destructor)",
+    "topic": "Toolchain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How does a bootloader safely jump to a newly flashed application image at address `0x08004000`?",
+    "options": [
+      "By calling the application main function directly",
+      "By reading the application's initial MSP value, setting the stack pointer, extracting the reset vector, and jumping to that function pointer",
+      "By executing a software reset",
+      "By modifying the VTOR register only"
+    ],
+    "correctAnswer": "By reading the application's initial MSP value, setting the stack pointer, extracting the reset vector, and jumping to that function pointer",
+    "topic": "Bootloader",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the precise C syntax required in a bootloader to jump to an application located at `app_address`?",
+    "options": [
+      "((void (*)(void))app_address)();",
+      "goto *(void*)app_address;",
+      "jump_to(app_address);",
+      "asm(\"jmp app_address\");"
+    ],
+    "correctAnswer": "((void (*)(void))app_address)();",
+    "topic": "Bootloader",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the main risk of using unaligned memory accesses on architectures that do not support hardware-handled unaligned access?",
+    "options": [
+      "Slower execution speed only",
+      "HardFault exception or silent incorrect data reading",
+      "Compiler warning",
+      "Stack overflow"
+    ],
+    "correctAnswer": "HardFault exception or silent incorrect data reading",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a memory barrier macro implementation in GCC for ARM Cortex-M?",
+    "options": [
+      "`#define __DSB() __asm__ __volatile__ (\"dsb\" ::: \"memory\")`",
+      "`#define __DSB() asm(\"memory\")`",
+      "`#define __DSB() volatile int x;`",
+      "`#define __DSB() barrier();`"
+    ],
+    "correctAnswer": "`#define __DSB() __asm__ __volatile__ (\"dsb\" ::: \"memory\")`",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `clobber` list (`::: \"memory\"`) in inline GNU assembly (`__asm__ __volatile__`)?",
+    "options": [
+      "To clear memory to zero",
+      "To inform the compiler that the assembly code modifies memory locations, preventing the compiler from optimizing out or reordering memory reads/writes around the block",
+      "To free heap memory",
+      "To flush the CPU cache"
+    ],
+    "correctAnswer": "To inform the compiler that the assembly code modifies memory locations, preventing the compiler from optimizing out or reordering memory reads/writes around the block",
+    "topic": "Advanced C",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is an interrupt storming / livelock scenario in embedded systems?",
+    "options": [
+      "A storm of data packets over UART",
+      "A condition where interrupts occur so frequently that the CPU spends 100% of its time servicing ISRs, starving mainline tasks of CPU cycles",
+      "A lightning strike hitting the microcontroller",
+      "An infinite loop in main()"
+    ],
+    "correctAnswer": "A condition where interrupts occur so frequently that the CPU spends 100% of its time servicing ISRs, starving mainline tasks of CPU cycles",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "How can you mitigate interrupt storming in a high-throughput communication driver?",
+    "options": [
+      "Disabling interrupts permanently",
+      "Switching from interrupt-driven to polling or implementing Nagle's algorithm / interrupt throttling (deferred interrupt handling)",
+      "Using dynamic memory allocation",
+      "Increasing CPU clock frequency"
+    ],
+    "correctAnswer": "Switching from interrupt-driven to polling or implementing Nagle's algorithm / interrupt throttling (deferred interrupt handling)",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is the purpose of the `__attribute__((naked))` function attribute in GCC?",
+    "options": [
+      "The function runs without security checks",
+      "The compiler does not generate function prologue and epilogue code (stack frame setup/teardown), allowing manual assembly control",
+      "The function returns no value",
+      "The function executes in unprivileged mode"
+    ],
+    "correctAnswer": "The compiler does not generate function prologue and epilogue code (stack frame setup/teardown), allowing manual assembly control",
+    "topic": "Advanced C",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "Why must a `naked` function in ARM Cortex-M be written entirely in inline assembly or careful stub code?",
+    "options": [
+      "Because C return statements and local variable access rely on the missing stack prologue/epilogue, leading to corruption or crashes if written purely in C",
+      "Because naked functions cannot be called from C",
+      "Because they run in flash memory",
+      "Because they disable interrupts"
+    ],
+    "correctAnswer": "Because C return statements and local variable access rely on the missing stack prologue/epilogue, leading to corruption or crashes if written purely in C",
+    "topic": "Advanced C",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is WCET (Worst-Case Execution Time) analysis, and why is it critical in hard real-time embedded systems?",
+    "options": [
+      "Measuring average power consumption",
+      "Determining the maximum possible time a task or ISR can take to execute to guarantee deadline compliance under all conditions",
+      "Measuring bootloader size",
+      "Calculating flash wear limits"
+    ],
+    "correctAnswer": "Determining the maximum possible time a task or ISR can take to execute to guarantee deadline compliance under all conditions",
+    "topic": "Real-Time",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What factor makes WCET extremely difficult to calculate precisely in modern high-performance microcontrollers?",
+    "options": [
+      "C language syntax complexity",
+      "Hardware features like instruction caches, branch predictors, pipelines, and bus contention",
+      "Operating system scheduling",
+      "Compiler warning levels"
+    ],
+    "correctAnswer": "Hardware features like instruction caches, branch predictors, pipelines, and bus contention",
+    "topic": "Real-Time",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Embedded C",
+    "question": "What is a CRC lookup table optimization technique in Embedded C?",
+    "options": [
+      "Precomputing a 256-entry table of CRC remainders to replace slow bit-by-bit bitwise shift calculations with fast array lookups",
+      "Storing lookup values in EEPROM",
+      "Using floating-point math for CRC",
+      "Using dynamic memory for table generation"
+    ],
+    "correctAnswer": "Precomputing a 256-entry table of CRC remainders to replace slow bit-by-bit bitwise shift calculations with fast array lookups",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

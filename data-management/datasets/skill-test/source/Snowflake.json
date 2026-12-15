@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Snowflake",
+    "question": "What type of cloud data platform is Snowflake architected upon?",
+    "options": [
+      "Shared-disk architecture",
+      "Shared-nothing architecture",
+      "Multi-cluster shared data architecture",
+      "Peer-to-peer distributed architecture"
+    ],
+    "correctAnswer": "Multi-cluster shared data architecture",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which of the following is the standard data format used internally by Snowflake to store table data?",
+    "options": [
+      "CSV",
+      "Parquet",
+      "Optimized columnar format",
+      "JSON"
+    ],
+    "correctAnswer": "Optimized columnar format",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the name of the Snowflake architectural layer that manages metadata, security, and query optimization?",
+    "options": [
+      "Storage Layer",
+      "Virtual Warehouse Layer",
+      "Cloud Services Layer",
+      "Compute Layer"
+    ],
+    "correctAnswer": "Cloud Services Layer",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which SQL command is used to load data from a staged file into a Snowflake table?",
+    "options": [
+      "INSERT INTO",
+      "COPY INTO",
+      "IMPORT FROM",
+      "LOAD DATA"
+    ],
+    "correctAnswer": "COPY INTO",
+    "topic": "Data Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is a Snowflake virtual warehouse primarily used for?",
+    "options": [
+      "Storing table data",
+      "Executing queries and DML operations",
+      "Managing user authentication",
+      "Hosting web interfaces"
+    ],
+    "correctAnswer": "Executing queries and DML operations",
+    "topic": "Compute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How long is the default Time Travel period for Snowflake Enterprise Edition?",
+    "options": [
+      "1 day",
+      "7 days",
+      "30 days",
+      "90 days"
+    ],
+    "correctAnswer": "90 days",
+    "topic": "Time Travel",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command allows you to view the definition of a table in Snowflake?",
+    "options": [
+      "DESCRIBE TABLE",
+      "SHOW TABLE",
+      "VIEW TABLE",
+      "EXPLAIN TABLE"
+    ],
+    "correctAnswer": "DESCRIBE TABLE",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the maximum retention period for Time Travel on Snowflake Standard Edition?",
+    "options": [
+      "1 day",
+      "7 days",
+      "14 days",
+      "30 days"
+    ],
+    "correctAnswer": "1 day",
+    "topic": "Time Travel",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which of the following functions returns the current session's user in Snowflake?",
+    "options": [
+      "CURRENT_USER()",
+      "GET_USER()",
+      "WHOAMI()",
+      "SESSION_USER()"
+    ],
+    "correctAnswer": "CURRENT_USER()",
+    "topic": "SQL Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What type of stage is managed entirely by Snowflake and tied to a specific user or table?",
+    "options": [
+      "External stage",
+      "Internal stage",
+      "Public stage",
+      "Global stage"
+    ],
+    "correctAnswer": "Internal stage",
+    "topic": "Data Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which role is generally recommended for initial account setup and managing all other roles?",
+    "options": [
+      "SYSADMIN",
+      "SECURITYADMIN",
+      "ACCOUNTADMIN",
+      "USERADMIN"
+    ],
+    "correctAnswer": "ACCOUNTADMIN",
+    "topic": "Access Control",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What command is used to remove data from a table while keeping the table structure intact?",
+    "options": [
+      "DROP TABLE",
+      "DELETE FROM",
+      "TRUNCATE TABLE",
+      "CLEAR TABLE"
+    ],
+    "correctAnswer": "TRUNCATE TABLE",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which Snowflake feature enables users to query semi-structured data like JSON directly?",
+    "options": [
+      "VARCHAR type",
+      "VARIANT type",
+      "BLOB type",
+      "OBJECT type"
+    ],
+    "correctAnswer": "VARIANT type",
+    "topic": "Semi-Structured Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the primary purpose of Snowflake's Fail-safe feature?",
+    "options": [
+      "High availability during hardware failure",
+      "Disaster recovery protection managed by Snowflake",
+      "Rollback of user queries",
+      "Automatic query tuning"
+    ],
+    "correctAnswer": "Disaster recovery protection managed by Snowflake",
+    "topic": "Storage Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command is used to create a lightweight copy of an existing table without duplicating the underlying data?",
+    "options": [
+      "CREATE TABLE AS SELECT",
+      "CREATE TABLE CLONE",
+      "CREATE TABLE LIKE",
+      "COPY TABLE"
+    ],
+    "correctAnswer": "CREATE TABLE CLONE",
+    "topic": "Zero-Copy Clone",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How are Snowflake virtual warehouses measured and billed?",
+    "options": [
+      "Per second with a 60-second minimum",
+      "Per hour",
+      "Per gigabyte stored",
+      "Per query executed"
+    ],
+    "correctAnswer": "Per second with a 60-second minimum",
+    "topic": "Compute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the extension of the command-line client provided by Snowflake?",
+    "options": [
+      "sfsql",
+      "snowsql",
+      "snowcli",
+      "sqlcli"
+    ],
+    "correctAnswer": "snowsql",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which SQL command is used to grant privileges to a role in Snowflake?",
+    "options": [
+      "ASSIGN",
+      "GRANT",
+      "ALLOW",
+      "AUTHORIZE"
+    ],
+    "correctAnswer": "GRANT",
+    "topic": "Access Control",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which function is used to parse a JSON string into a VARIANT column in Snowflake?",
+    "options": [
+      "PARSE_JSON()",
+      "TO_JSON()",
+      "CAST_JSON()",
+      "JSON_DECODE()"
+    ],
+    "correctAnswer": "PARSE_JSON()",
+    "topic": "Semi-Structured Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What does DCL stand for in Snowflake SQL?",
+    "options": [
+      "Data Control Language",
+      "Data Compute Layer",
+      "Database Client Library",
+      "Distributed Cataloging Logic"
+    ],
+    "correctAnswer": "Data Control Language",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which component of Snowflake securely connects external cloud storage buckets to Snowflake stages?",
+    "options": [
+      "Storage Integration",
+      "Cloud Connector",
+      "Data Bridge",
+      "Storage Link"
+    ],
+    "correctAnswer": "Storage Integration",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the default size of a newly created virtual warehouse if not specified?",
+    "options": [
+      "X-Small",
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "correctAnswer": "Small",
+    "topic": "Compute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command is used to list files currently present in a named Snowflake stage?",
+    "options": [
+      "LIST @stage_name;",
+      "SHOW FILES IN @stage_name;",
+      "DIR @stage_name;",
+      "SELECT * FROM @stage_name;"
+    ],
+    "correctAnswer": "LIST @stage_name;",
+    "topic": "Data Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the name of Snowflake's web-based user interface for running queries and managing accounts?",
+    "options": [
+      "Snowsight",
+      "SnowAdmin",
+      "SnowConsole",
+      "SnowUI"
+    ],
+    "correctAnswer": "Snowsight",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command displays all warehouses that the current user has privileges to see?",
+    "options": [
+      "SHOW WAREHOUSES;",
+      "LIST WAREHOUSES;",
+      "DESCRIBE WAREHOUSES;",
+      "SELECT * FROM WAREHOUSES;"
+    ],
+    "correctAnswer": "SHOW WAREHOUSES;",
+    "topic": "Compute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Can Snowflake tables be partitioned manually by the user using partition keys like traditional databases?",
+    "options": [
+      "Yes, always required",
+      "No, Snowflake manages micro-partitioning automatically",
+      "Yes, but only for Enterprise Edition",
+      "Yes, using the PARTITION BY clause"
+    ],
+    "correctAnswer": "No, Snowflake manages micro-partitioning automatically",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What database object is used to group related tables and views within a database?",
+    "options": [
+      "Schema",
+      "Catalog",
+      "Cluster",
+      "Folder"
+    ],
+    "correctAnswer": "Schema",
+    "topic": "Database Objects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which function returns the current date and time in the UTC time zone?",
+    "options": [
+      "CURRENT_TIMESTAMP()",
+      "GETDATE()",
+      "NOW()",
+      "SYSDATE()"
+    ],
+    "correctAnswer": "CURRENT_TIMESTAMP()",
+    "topic": "SQL Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which clause is used in a SELECT statement to limit the number of rows returned?",
+    "options": [
+      "TOP",
+      "LIMIT",
+      "ROWNUM",
+      "FETCH FIRST"
+    ],
+    "correctAnswer": "LIMIT",
+    "topic": "SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What type of table in Snowflake persists data for the duration of a session and is visible only to that session?",
+    "options": [
+      "Transient table",
+      "Temporary table",
+      "Permanent table",
+      "Private table"
+    ],
+    "correctAnswer": "Temporary table",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What happens to a multi-cluster warehouse configured in 'AUTO-SCALE' mode when query concurrency increases beyond the current cluster's capacity?",
+    "options": [
+      "Queries fail immediately with an out-of-memory error",
+      "Snowflake automatically spins up additional clusters up to the max limit",
+      "Queries are queued indefinitely until manual intervention",
+      "Existing queries are killed to free up resources"
+    ],
+    "correctAnswer": "Snowflake automatically spins up additional clusters up to the max limit",
+    "topic": "Compute",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How long is the Fail-safe period for all Snowflake table types?",
+    "options": [
+      "1 day",
+      "3 days",
+      "7 days",
+      "14 days"
+    ],
+    "correctAnswer": "7 days",
+    "topic": "Storage Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which of the following describes the behavior of a Transient table in Snowflake?",
+    "options": [
+      "It has no Time Travel and no Fail-safe",
+      "It has a fixed 1-day Time Travel and 7-day Fail-safe",
+      "It supports up to 90 days of Time Travel",
+      "It persists data only for the active session"
+    ],
+    "correctAnswer": "It has a fixed 1-day Time Travel and 7-day Fail-safe",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "When querying semi-structured data, how do you access a specific element named 'customer_id' inside a VARIANT column named 'payload'?",
+    "options": [
+      "payload.customer_id",
+      "payload:customer_id",
+      "GET(payload, 'customer_id')",
+      "payload->customer_id"
+    ],
+    "correctAnswer": "payload:customer_id",
+    "topic": "Semi-Structured Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the purpose of the Snowflake 'RESUME' command for a virtual warehouse?",
+    "options": [
+      "To reset query history",
+      "To restart a suspended warehouse",
+      "To clear the cache",
+      "To scale up the warehouse size"
+    ],
+    "correctAnswer": "To restart a suspended warehouse",
+    "topic": "Compute",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the primary function of Snowflake's Result Cache?",
+    "options": [
+      "To store raw data files loaded from S3",
+      "To hold intermediate query join results",
+      "To return cached results instantly for identical queries within 24 hours without using compute",
+      "To cache user credentials for faster login"
+    ],
+    "correctAnswer": "To return cached results instantly for identical queries within 24 hours without using compute",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which SQL construct is used to handle exceptions and errors inside Snowflake Scripting blocks?",
+    "options": [
+      "TRY...CATCH",
+      "BEGIN...EXCEPTION",
+      "ON ERROR...",
+      "ERROR_HANDLER"
+    ],
+    "correctAnswer": "BEGIN...EXCEPTION",
+    "topic": "Snowflake Scripting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command is used to load streaming data continuously into Snowflake tables using micro-batches?",
+    "options": [
+      "COPY INTO",
+      "Snowpipe",
+      "PUT",
+      "STREAMLOAD"
+    ],
+    "correctAnswer": "Snowpipe",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is a Snowflake Stream used for?",
+    "options": [
+      "Real-time log aggregation",
+      "Tracking DML changes (inserts, updates, deletes) made to a table",
+      "Streaming audio and video files",
+      "Network traffic monitoring"
+    ],
+    "correctAnswer": "Tracking DML changes (inserts, updates, deletes) made to a table",
+    "topic": "Streams and Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is a Snowflake Task used for?",
+    "options": [
+      "Assigning roles to users",
+      "Running SQL statements on a schedule or as part of a DAG",
+      "Monitoring warehouse credits",
+      "Parsing JSON files"
+    ],
+    "correctAnswer": "Running SQL statements on a schedule or as part of a DAG",
+    "topic": "Streams and Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command is used to unload data from a Snowflake table into a stage?",
+    "options": [
+      "EXPORT INTO",
+      "COPY INTO @stage",
+      "UNLOAD FROM",
+      "PUT INTO"
+    ],
+    "correctAnswer": "COPY INTO @stage",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the maximum number of clustering keys that can be defined on a single Snowflake table?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "There is no hard limit, but 1-3 is recommended"
+    ],
+    "correctAnswer": "There is no hard limit, but 1-3 is recommended",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How does Snowflake handle micro-partition metadata?",
+    "options": [
+      "It is stored in flat CSV files in S3",
+      "It is stored automatically in the cloud services layer",
+      "It must be computed manually by running ANALYZE",
+      "It is stored inside the virtual warehouse local SSD"
+    ],
+    "correctAnswer": "It is stored automatically in the cloud services layer",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which Snowflake feature allows sharing data directly with other Snowflake accounts without copying or moving the data?",
+    "options": [
+      "Secure Data Sharing",
+      "Data Exchange",
+      "Direct Link",
+      "Cloud Transfer"
+    ],
+    "correctAnswer": "Secure Data Sharing",
+    "topic": "Data Sharing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is required to execute a child task in a serverless task dependency tree?",
+    "options": [
+      "AFTER parent_task_name",
+      "DEPENDS ON parent_task_name",
+      "LINKED TO parent_task_name",
+      "TRIGGERED BY parent_task_name"
+    ],
+    "correctAnswer": "AFTER parent_task_name",
+    "topic": "Streams and Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which role should own security-related objects like users, roles, and network policies?",
+    "options": [
+      "SYSADMIN",
+      "ACCOUNTADMIN",
+      "SECURITYADMIN",
+      "USERADMIN"
+    ],
+    "correctAnswer": "SECURITYADMIN",
+    "topic": "Access Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What happens when you drop a database in Snowflake?",
+    "options": [
+      "Data is immediately deleted permanently",
+      "Data enters Time Travel and can be restored using UNDROP",
+      "Data is moved to an archive schema",
+      "Data is exported to external storage automatically"
+    ],
+    "correctAnswer": "Data enters Time Travel and can be restored using UNDROP",
+    "topic": "Time Travel",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which function converts a VARIANT array containing scalar elements into a set of rows?",
+    "options": [
+      "FLATTEN",
+      "EXPLODE",
+      "UNNEST",
+      "SPLIT"
+    ],
+    "correctAnswer": "FLATTEN",
+    "topic": "Semi-Structured Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which of the following cache types is stored on the local SSD of the virtual warehouse compute nodes?",
+    "options": [
+      "Result Cache",
+      "Metadata Cache",
+      "Local Disk Cache (Warehouse Cache)",
+      "Cloud Services Cache"
+    ],
+    "correctAnswer": "Local Disk Cache (Warehouse Cache)",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the primary purpose of a Snowflake Masking Policy?",
+    "options": [
+      "To encrypt data at rest",
+      "To dynamically mask sensitive data for unauthorized users at query time",
+      "To hide tables from the catalog",
+      "To anonymize IP addresses in logs"
+    ],
+    "correctAnswer": "To dynamically mask sensitive data for unauthorized users at query time",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How can you prevent a virtual warehouse from running indefinitely if a query hangs?",
+    "options": [
+      "Set STATEMENT_TIMEOUT_IN_SECONDS",
+      "Set MAX_CONCURRENCY_LEVEL",
+      "Configure AUTO_SUSPEND",
+      "Set QUERY_LIMIT"
+    ],
+    "correctAnswer": "Set STATEMENT_TIMEOUT_IN_SECONDS",
+    "topic": "Compute",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command is used to alter a table to add a clustering key?",
+    "options": [
+      "ALTER TABLE t CLUSTER BY (col);",
+      "UPDATE TABLE t ADD CLUSTER (col);",
+      "ALTER TABLE t ADD CLustering KEY (col);",
+      "SET CLUSTER ON t (col);"
+    ],
+    "correctAnswer": "ALTER TABLE t CLUSTER BY (col);",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the maximum number of days a task can be scheduled into the future or suspended?",
+    "options": [
+      "There is no time limit",
+      "30 days",
+      "7 days",
+      "1 day"
+    ],
+    "correctAnswer": "There is no time limit",
+    "topic": "Streams and Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which command allows you to check the execution details and profile of a previously run query?",
+    "options": [
+      "SHOW QUERY_PROFILE",
+      "SELECT * FROM TABLE(GET_QUERY_PROFILE_RESULTS('query_id'))",
+      "EXPLAIN USING PROFILE",
+      "DESCRIBE QUERY"
+    ],
+    "correctAnswer": "SELECT * FROM TABLE(GET_QUERY_PROFILE_RESULTS('query_id'))",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which file format option instructs Snowflake to strip outer array brackets when loading JSON data?",
+    "options": [
+      "STRIP_OUTER_ARRAY = TRUE",
+      "REMOVE_BRACKETS = TRUE",
+      "IGNORE_ARRAY = TRUE",
+      "PARSE_ARRAY = FALSE"
+    ],
+    "correctAnswer": "STRIP_OUTER_ARRAY = TRUE",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is a Snowflake Row Access Policy used for?",
+    "options": [
+      "Limiting the number of rows a user can insert",
+      "Filtering rows returned in query results based on the user's role or attributes",
+      "Granting table select privileges",
+      "Archiving old rows to Fail-safe"
+    ],
+    "correctAnswer": "Filtering rows returned in query results based on the user's role or attributes",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the primary benefit of using Snowflake's COPY command with 'PURGE = TRUE'?",
+    "options": [
+      "Deletes the table after loading",
+      "Automatically deletes files from the external stage after they are successfully loaded",
+      "Purges the result cache",
+      "Deletes old micro-partitions"
+    ],
+    "correctAnswer": "Automatically deletes files from the external stage after they are successfully loaded",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which administrative command shows the total credit consumption across all warehouses for a specific date range?",
+    "options": [
+      "SELECT * FROM TABLE(INFORMATION_SCHEMA.WAREHOUSE_LOAD_HISTORY(...))",
+      "SHOW CREDITS HISTORY",
+      "SELECT * FROM ACCOUNT_USAGE.WAREHOUSE_METERING_HISTORY",
+      "DESCRIBE USAGE"
+    ],
+    "correctAnswer": "SELECT * FROM ACCOUNT_USAGE.WAREHOUSE_METERING_HISTORY",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What type of join is performed when no join condition is specified between two tables in Snowflake?",
+    "options": [
+      "Inner Join",
+      "Left Join",
+      "Cross Join (Cartesian Product)",
+      "Full Outer Join"
+    ],
+    "correctAnswer": "Cross Join (Cartesian Product)",
+    "topic": "SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How does Snowflake handle NULL values when sorting data in an ORDER BY clause?",
+    "options": [
+      "NULLs are always sorted last by default",
+      "NULLs are always sorted first by default",
+      "NULLs are treated as zeros",
+      "NULLs are ignored in sorting"
+    ],
+    "correctAnswer": "NULLs are always sorted last by default",
+    "topic": "SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "In a Snowflake stream, what does the METADATA$ACTION column indicate?",
+    "options": [
+      "Whether the row was INSERTED or DELETED",
+      "The timestamp of the DML operation",
+      "The transaction ID",
+      "The user who executed the query"
+    ],
+    "correctAnswer": "Whether the row was INSERTED or DELETED",
+    "topic": "Streams and Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the primary technical difference between standard streams and append-only streams in Snowflake?",
+    "options": [
+      "Append-only streams support updates and deletes",
+      "Append-only streams track only inserts, making them more performant and cost-effective",
+      "Standard streams cannot be used with tasks",
+      "Append-only streams do not track metadata columns"
+    ],
+    "correctAnswer": "Append-only streams track only inserts, making them more performant and cost-effective",
+    "topic": "Streams and Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "When cloning a database that contains tables with active streams, what happens to the streams in the cloned database?",
+    "options": [
+      "The clones of the streams are active and track changes from the cloned point",
+      "Cloned streams are automatically initialized as stale",
+      "Streams cannot be included in a database clone",
+      "Cloned streams inherit the exact transactional offset of the source streams"
+    ],
+    "correctAnswer": "Cloned streams are automatically initialized as stale",
+    "topic": "Zero-Copy Clone",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How are primary key and foreign key constraints enforced in Snowflake?",
+    "options": [
+      "They are strictly enforced at all times like traditional RDBMS",
+      "They are informational only and not enforced by Snowflake (except for NOT NULL)",
+      "They are enforced only during bulk loads",
+      "They are enforced only if clustering keys are defined"
+    ],
+    "correctAnswer": "They are informational only and not enforced by Snowflake (except for NOT NULL)",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What mechanism does Snowflake use to prune micro-partitions during a query?",
+    "options": [
+      "Min/max statistics stored in metadata for each micro-partition",
+      "Explicit partition keys defined by the user",
+      "B-tree index lookups",
+      "Hash indexing on every column"
+    ],
+    "correctAnswer": "Min/max statistics stored in metadata for each micro-partition",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What occurs when a table's clustering depth becomes excessively high?",
+    "options": [
+      "Queries automatically fail with a depth error",
+      "Micro-partitions overlap significantly, reducing pruning efficiency and requiring a recluster operation",
+      "Snowflake automatically deletes redundant micro-partitions",
+      "Storage costs increase exponentially"
+    ],
+    "correctAnswer": "Micro-partitions overlap significantly, reducing pruning efficiency and requiring a recluster operation",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the exact storage overhead impact when zero-copy cloning a large table and modifying 10% of its rows?",
+    "options": [
+      "100% additional storage for the entire table",
+      "Only the modified micro-partitions consume new storage; unchanged micro-partitions are shared",
+      "No storage overhead at all because clones are virtual",
+      "10% additional storage for the whole table"
+    ],
+    "correctAnswer": "Only the modified micro-partitions consume new storage; unchanged micro-partitions are shared",
+    "topic": "Zero-Copy Clone",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How does Snowflake's SEARCH OPTIMIZATION service improve query performance?",
+    "options": [
+      "By creating traditional B-tree indexes on all columns",
+      "By building and maintaining optimized search structures for equality and substring lookups on large tables",
+      "By caching all query results in local SSD",
+      "By automatically clustering the table daily"
+    ],
+    "correctAnswer": "By building and maintaining optimized search structures for equality and substring lookups on large tables",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What happens to historical Time Travel data of a source table when that table is cloned?",
+    "options": [
+      "The clone inherits the historical Time Travel timeline of the source",
+      "The clone starts a fresh Time Travel timeline; historical data before the clone point is not accessible via the clone",
+      "The source table loses its Time Travel history",
+      "Time Travel data is duplicated into the clone storage"
+    ],
+    "correctAnswer": "The clone starts a fresh Time Travel timeline; historical data before the clone point is not accessible via the clone",
+    "topic": "Time Travel",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "In Snowflake, what is the consequence of querying a view that references a table with Time Travel specified at a timestamp where the table schema was different?",
+    "options": [
+      "Snowflake automatically adapts the query to the historical schema if possible",
+      "The query fails with a schema mismatch error unless columns match the historical definition",
+      "Snowflake ignores the schema change and returns current data",
+      "The query runs using the latest table definition"
+    ],
+    "correctAnswer": "The query fails with a schema mismatch error unless columns match the historical definition",
+    "topic": "Time Travel",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which of the following is true regarding Snowflake's ACCOUNT_USAGE views versus INFORMATION_SCHEMA views?",
+    "options": [
+      "ACCOUNT_USAGE views have near-zero latency, whereas INFORMATION_SCHEMA has a delay of up to 3 hours",
+      "ACCOUNT_USAGE views retain historical data for a longer period (e.g., 365 days), whereas INFORMATION_SCHEMA has limited retention",
+      "INFORMATION_SCHEMA queries consume more compute credits than ACCOUNT_USAGE",
+      "There is no difference; they are synonyms"
+    ],
+    "correctAnswer": "ACCOUNT_USAGE views retain historical data for a longer period (e.g., 365 days), whereas INFORMATION_SCHEMA has limited retention",
+    "topic": "Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the behavior of a multi-cluster warehouse scaling policy set to 'ECONOMY'?",
+    "options": [
+      "It scales up additional clusters immediately to prioritize query performance",
+      "It conserves credits by favoring keeping running clusters active longer before spinning up new ones and scales down more aggressively",
+      "It automatically selects the smallest warehouse size available",
+      "It disables auto-scale entirely"
+    ],
+    "correctAnswer": "It conserves credits by favoring keeping running clusters active longer before spinning up new ones and scales down more aggressively",
+    "topic": "Compute",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How are external tables in Snowflake updated when new files arrive in the external S3 bucket?",
+    "options": [
+      "They update automatically via real-time streaming",
+      "An explicit ALTER EXTERNAL TABLE REFRESH command or an SQS notification event pipe is required",
+      "External tables update every 60 seconds automatically",
+      "They must be dropped and recreated"
+    ],
+    "correctAnswer": "An explicit ALTER EXTERNAL TABLE REFRESH command or an SQS notification event pipe is required",
+    "topic": "External Tables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the impact of defining a masking policy on a column that is part of a clustering key?",
+    "options": [
+      "Clustering is disabled automatically",
+      "Masking policies do not affect the unmasked underlying data stored in micro-partitions used for clustering pruning",
+      "Clustering fails because masked data cannot be ordered",
+      "Queries cannot use micro-partition pruning on that column"
+    ],
+    "correctAnswer": "Masking policies do not affect the unmasked underlying data stored in micro-partitions used for clustering pruning",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "When using Snowflake Materialized Views, what happens if the base table undergoes frequent DML operations?",
+    "options": [
+      "Materialized views are updated synchronously in the same transaction, impacting load times",
+      "A background maintenance service asynchronously updates the materialized view, consuming credits",
+      "Materialized views must be refreshed manually using an ALTER command",
+      "Materialized views are automatically dropped if DML exceeds 20%"
+    ],
+    "correctAnswer": "A background maintenance service asynchronously updates the materialized view, consuming credits",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is a limitation of Snowflake Materialized Views compared to regular views?",
+    "options": [
+      "They cannot be queried concurrently",
+      "They cannot contain joins across multiple tables (limited to single-table views)",
+      "They do not support Time Travel",
+      "They cannot be secured with row access policies"
+    ],
+    "correctAnswer": "They cannot contain joins across multiple tables (limited to single-table views)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the role of the Snowflake 'GLOBAL' parameter in account replication and failover?",
+    "options": [
+      "It defines replication schedules for databases and shares across different regions and cloud providers",
+      "It synchronizes warehouse sizes globally",
+      "It replicates user passwords across all accounts",
+      "It manages global network policies"
+    ],
+    "correctAnswer": "It defines replication schedules for databases and shares across different regions and cloud providers",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "In Snowflake Scripting, how do you reference the SQL state or SQL error message inside an exception handler block?",
+    "options": [
+      "USING SQLSTATE, SQLERRM variables",
+      "GET DIAGNOSTICS exception variables like SQLSTATE and SQLMESSAGE",
+      "ERROR_STATE and ERROR_MSG functions",
+      "SYSTEM$GET_LAST_ERROR()"
+    ],
+    "correctAnswer": "GET DIAGNOSTICS exception variables like SQLSTATE and SQLMESSAGE",
+    "topic": "Snowflake Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What does Snowflake's 'COPY_HISTORY' function in INFORMATION_SCHEMA track?",
+    "options": [
+      "History of table copies and clones",
+      "Load history of files loaded via COPY INTO statements for the past 64 hours",
+      "History of all DML operations on tables",
+      "History of unload operations to external stages"
+    ],
+    "correctAnswer": "Load history of files loaded via COPY INTO statements for the past 64 hours",
+    "topic": "Data Loading",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How does Snowflake achieve isolation between different virtual warehouses querying the same data?",
+    "options": [
+      "By locking micro-partitions during reads",
+      "Each virtual warehouse has its own dedicated compute cluster with no shared memory or CPU, reading from shared storage",
+      "By replicating data tables for each warehouse",
+      "Through hypervisor-level virtual machine isolation"
+    ],
+    "correctAnswer": "Each virtual warehouse has its own dedicated compute cluster with no shared memory or CPU, reading from shared storage",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the behavior of the SYSTEM$CANCEL_QUERY function?",
+    "options": [
+      "It suspends the virtual warehouse executing the query",
+      "It immediately aborts a running query given its query ID",
+      "It rolls back a committed transaction",
+      "It cancels all queued queries in a warehouse"
+    ],
+    "correctAnswer": "It immediately aborts a running query given its query ID",
+    "topic": "Compute",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "When designing a secure data share provider-consumer relationship, can a consumer further share data received from a provider?",
+    "options": [
+      "Yes, if the consumer has ACCOUNTADMIN role",
+      "No, re-sharing of shared data (Snowflake Direct Share) is not supported",
+      "Yes, using Reader Accounts",
+      "Yes, if granted via GRANT SHARE privilege"
+    ],
+    "correctAnswer": "No, re-sharing of shared data (Snowflake Direct Share) is not supported",
+    "topic": "Data Sharing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is a Snowflake Reader Account?",
+    "options": [
+      "A free account created by a provider for a non-Snowflake customer to read shared data, managed and paid for by the provider",
+      "An account with read-only privileges on the provider's primary database",
+      "A public login for community data sharing",
+      "A restricted user profile within the consumer account"
+    ],
+    "correctAnswer": "A free account created by a provider for a non-Snowflake customer to read shared data, managed and paid for by the provider",
+    "topic": "Data Sharing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How does Snowflake handle semi-structured data compression compared to relational data?",
+    "options": [
+      "Semi-structured data is stored uncompressed as raw JSON text",
+      "Snowflake extracts structural paths and compresses repetitive elements within columnar micro-partitions similarly to relational columns",
+      "It uses ZIP compression for each JSON object",
+      "It converts all JSON to flat CSV before compression"
+    ],
+    "correctAnswer": "Snowflake extracts structural paths and compresses repetitive elements within columnar micro-partitions similarly to relational columns",
+    "topic": "Semi-Structured Data",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What happens to a Snowflake stream when the underlying table is truncated?",
+    "options": [
+      "The stream is unaffected and continues tracking changes",
+      "The stream becomes stale because the history of changes is invalidated",
+      "The stream automatically drops",
+      "The stream records all truncated rows as DELETES"
+    ],
+    "correctAnswer": "The stream becomes stale because the history of changes is invalidated",
+    "topic": "Streams and Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "Which of the following describes Snowflake's approach to locking during concurrent DML and query operations?",
+    "options": [
+      "Table-level exclusive locks that block all concurrent reads",
+      "Fine-grained locking on micro-partitions and metadata, allowing high concurrency without blocking reads",
+      "Optimistic concurrency control that fails transactions on any conflict",
+      "Row-level locking similar to traditional OLTP databases"
+    ],
+    "correctAnswer": "Fine-grained locking on micro-partitions and metadata, allowing high concurrency without blocking reads",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is the function of Snowflake's Tri-Secret Secure feature?",
+    "options": [
+      "It implements three-factor authentication for users",
+      "It allows customers to manage their own encryption keys alongside Snowflake-managed keys for ultimate data control",
+      "It splits data across three different cloud regions",
+      "It enforces triple encryption on all internal network traffic"
+    ],
+    "correctAnswer": "It allows customers to manage their own encryption keys alongside Snowflake-managed keys for ultimate data control",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "How does Snowflake's query profiler define 'Local Disk IO' vs 'Remote Disk IO'?",
+    "options": [
+      "Local IO reads from warehouse node SSD cache; Remote IO reads from remote cloud object storage (S3/Blob/GCS)",
+      "Local IO reads from client machine; Remote IO reads from Snowflake cloud",
+      "Local IO reads from database schema; Remote IO reads from external stage",
+      "There is no difference in Snowflake storage"
+    ],
+    "correctAnswer": "Local IO reads from warehouse node SSD cache; Remote IO reads from remote cloud object storage (S3/Blob/GCS)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "What is a Snowflake Tag used for?",
+    "options": [
+      "Tagging virtual warehouses for credit allocation",
+      "Assigning metadata labels to objects for data governance, tracking, and discovery",
+      "Tagging query execution profiles",
+      "Categorizing stages for data loading"
+    ],
+    "correctAnswer": "Assigning metadata labels to objects for data governance, tracking, and discovery",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Snowflake",
+    "question": "In the context of Snowflake tasks, what is the behavior of a serverless task?",
+    "options": [
+      "It runs on the user's default virtual warehouse",
+      "Snowflake manages and scales the compute resources automatically, eliminating the need to provision a virtual warehouse",
+      "It executes entirely within the client application layer",
+      "It is restricted to running only once per day"
+    ],
+    "correctAnswer": "Snowflake manages and scales the compute resources automatically, eliminating the need to provision a virtual warehouse",
+    "topic": "Streams and Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

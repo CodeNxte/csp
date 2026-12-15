@@ -1,0 +1,1234 @@
+[
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the primary component in Unity Cinemachine used to manage camera blending and control virtual cameras?",
+    "options": [
+      "Cinemachine Brain",
+      "Virtual Camera Manager",
+      "Camera Director",
+      "Main Camera Controller"
+    ],
+    "correctAnswer": "Cinemachine Brain",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which component must be attached to the Unity Main Camera for Cinemachine to function?",
+    "options": [
+      "Cinemachine Brain",
+      "Cinemachine Virtual Camera",
+      "Cinemachine Target Group",
+      "Cinemachine Collider"
+    ],
+    "correctAnswer": "Cinemachine Brain",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the standard component name used to create a basic shot in Cinemachine?",
+    "options": [
+      "CinemachineVirtualCamera",
+      "CinemachineCameraObject",
+      "CinemachineShot",
+      "CinemachineView"
+    ],
+    "correctAnswer": "CinemachineVirtualCamera",
+    "topic": "Virtual Camera",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which property on the Virtual Camera determines which Transform the camera will follow?",
+    "options": [
+      "Follow",
+      "Look At",
+      "Target",
+      "Track"
+    ],
+    "correctAnswer": "Follow",
+    "topic": "Targeting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which property on the Virtual Camera determines which Transform the camera will rotate to face?",
+    "options": [
+      "Look At",
+      "Follow",
+      "Aim Target",
+      "Focus Point"
+    ],
+    "correctAnswer": "Look At",
+    "topic": "Targeting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "In a Virtual Camera, which body preset is typically used for a standard third-person follow camera?",
+    "options": [
+      "Transposer",
+      "Do Nothing",
+      "Hard Lock To Target",
+      "Composer"
+    ],
+    "correctAnswer": "Transposer",
+    "topic": "Body",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "In a Virtual Camera, which aim preset keeps the target framed in a specific screen region?",
+    "options": [
+      "Composer",
+      "Transposer",
+      "POV",
+      "Same As Follow Target"
+    ],
+    "correctAnswer": "Composer",
+    "topic": "Aim",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which Cinemachine component allows the camera to respond to first-person mouse look input?",
+    "options": [
+      "POV",
+      "Composer",
+      "Transposer",
+      "Orbital Transposer"
+    ],
+    "correctAnswer": "POV",
+    "topic": "Aim",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How do you adjust the field of view of a Virtual Camera?",
+    "options": [
+      "Lens -> Field Of View",
+      "Camera -> FOV",
+      "Transform -> Scale",
+      "Output -> Zoom"
+    ],
+    "correctAnswer": "Lens -> Field Of View",
+    "topic": "Lens",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the default blending style when switching between two Cinemachine Virtual Cameras?",
+    "options": [
+      "Cut",
+      "EaseInOut",
+      "Hard",
+      "Linear"
+    ],
+    "correctAnswer": "EaseInOut",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which menu path in Unity typically creates a new Cinemachine Virtual Camera?",
+    "options": [
+      "GameObject -> Cinemachine -> Virtual Camera",
+      "Window -> Cinemachine -> Create",
+      "Component -> Camera -> Cinemachine",
+      "Assets -> Create -> Cinemachine"
+    ],
+    "correctAnswer": "GameObject -> Cinemachine -> Virtual Camera",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does the 'Priority' property on a Virtual Camera control?",
+    "options": [
+      "Which camera becomes active based on the highest priority value",
+      "The rendering order of transparent objects",
+      "The resolution of the camera output",
+      "The audio listener priority"
+    ],
+    "correctAnswer": "Which camera becomes active based on the highest priority value",
+    "topic": "Virtual Camera",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which Cinemachine extension can simulate camera shaking effects?",
+    "options": [
+      "CinemachineImpulseSource",
+      "CinemachineShakeExtension",
+      "CinemachineVibrate",
+      "CinemachineNoiseGenerator"
+    ],
+    "correctAnswer": "CinemachineImpulseSource",
+    "topic": "Extensions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Dead Zone' in the Cinemachine Composer aim algorithm?",
+    "options": [
+      "An area on screen where the target can move without causing the camera to rotate",
+      "A region where the camera stops rendering",
+      "The boundary where the camera collides with geometry",
+      "The area where audio is muted"
+    ],
+    "correctAnswer": "An area on screen where the target can move without causing the camera to rotate",
+    "topic": "Aim",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Soft Zone' in the Cinemachine Composer?",
+    "options": [
+      "A region where the camera smoothly catches up to the target if it moves outside the dead zone",
+      "A blurry depth of field area",
+      "An area of low audio volume",
+      "The distance at which the camera fades out"
+    ],
+    "correctAnswer": "A region where the camera smoothly catches up to the target if it moves outside the dead zone",
+    "topic": "Aim",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which Cinemachine component allows a camera to move along a predefined path?",
+    "options": [
+      "CinemachineDollyCart",
+      "CinemachinePath",
+      "CinemachineTrack",
+      "CinemachineRail"
+    ],
+    "correctAnswer": "CinemachineDollyCart",
+    "topic": "Dolly",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which component defines the actual waypoint path used by a Cinemachine Dolly Cart or Virtual Camera?",
+    "options": [
+      "CinemachinePath",
+      "CinemachineTrack",
+      "CinemachineLine",
+      "CinemachineSpline"
+    ],
+    "correctAnswer": "CinemachinePath",
+    "topic": "Dolly",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does the 'Binding Mode' on an Orbital Transposer control?",
+    "options": [
+      "How the camera position relates to the target's rotation and local coordinate space",
+      "How quickly the camera switches targets",
+      "The physics collision layer binding",
+      "The input mapping profile"
+    ],
+    "correctAnswer": "How the camera position relates to the target's rotation and local coordinate space",
+    "topic": "Body",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which Cinemachine component groups multiple targets together so the camera can frame all of them?",
+    "options": [
+      "CinemachineTargetGroup",
+      "CinemachineMultiTarget",
+      "CinemachineCollection",
+      "CinemachineCluster"
+    ],
+    "correctAnswer": "CinemachineTargetGroup",
+    "topic": "Targeting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the function of the 'Look At' target when using a Target Group?",
+    "options": [
+      "The camera will center its view on the weighted centroid of all targets in the group",
+      "It makes the camera look at only the first target",
+      "It disables camera rotation entirely",
+      "It forces the camera to look at the world origin"
+    ],
+    "correctAnswer": "The camera will center its view on the weighted centroid of all targets in the group",
+    "topic": "Targeting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which property in the Cinemachine Brain controls the update method (e.g., LateUpdate, FixedUpdate)?",
+    "options": [
+      "Update Method",
+      "Frame Rate",
+      "Sync Mode",
+      "Tick Rate"
+    ],
+    "correctAnswer": "Update Method",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does a Cinemachine Collider extension do?",
+    "options": [
+      "Prevents the camera from clipping through obstacles by moving it closer to the target",
+      "Pushes the player away from walls",
+      "Causes the camera to bounce off walls",
+      "Triggers game events on collision"
+    ],
+    "correctAnswer": "Prevents the camera from clipping through obstacles by moving it closer to the target",
+    "topic": "Extensions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which Cinemachine component is used for creating 2.5D side-scrolling camera boundaries?",
+    "options": [
+      "CinemachineConfiner",
+      "CinemachineBoundary",
+      "CinemachineLimits",
+      "CinemachineArea"
+    ],
+    "correctAnswer": "CinemachineConfiner",
+    "topic": "Extensions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What shape can a CinemachineConfiner typically use to restrict camera movement?",
+    "options": [
+      "A Collider 2D or a Bounding Volume (Collider)",
+      "Only a Box Collider",
+      "Only a Sphere Collider",
+      "A Mesh Filter"
+    ],
+    "correctAnswer": "A Collider 2D or a Bounding Volume (Collider)",
+    "topic": "Extensions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How do you preview what a Virtual Camera will look like while playing in the Unity Editor?",
+    "options": [
+      "By observing the Game view when the Virtual Camera has the highest priority",
+      "By looking at the Scene view lighting",
+      "By checking the Console window",
+      "By opening the Animator window"
+    ],
+    "correctAnswer": "By observing the Game view when the Virtual Camera has the highest priority",
+    "topic": "Editor",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does the 'M_Lens.Orthographic' checkbox on a Virtual Camera do?",
+    "options": [
+      "Switches the camera projection from perspective to orthographic",
+      "Changes the camera color to black and white",
+      "Locks the camera rotation to 90 degrees",
+      "Enables 2D physics interaction"
+    ],
+    "correctAnswer": "Switches the camera projection from perspective to orthographic",
+    "topic": "Lens",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which window in Unity provides a timeline-based approach for sequencing Cinemachine cameras?",
+    "options": [
+      "Timeline",
+      "Animation",
+      "Animator",
+      "Profiler"
+    ],
+    "correctAnswer": "Timeline",
+    "topic": "Timeline",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What track type is added to a Timeline to control Cinemachine Virtual Cameras?",
+    "options": [
+      "Cinemachine Shot Track",
+      "Camera Animation Track",
+      "Virtual Camera Control Track",
+      "Director Track"
+    ],
+    "correctAnswer": "Cinemachine Shot Track",
+    "topic": "Timeline",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the Noise setting in a Cinemachine Virtual Camera?",
+    "options": [
+      "To add procedural hand-held camera shake or rumble",
+      "To add visual film grain to the render",
+      "To add background audio static",
+      "To distort input mouse movement"
+    ],
+    "correctAnswer": "To add procedural hand-held camera shake or rumble",
+    "topic": "Noise",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which package manager category contains Cinemachine in modern Unity versions?",
+    "options": [
+      "Unity Registry",
+      "Asset Store",
+      "In Project",
+      "Built-in packages"
+    ],
+    "correctAnswer": "Unity Registry",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How can you create a custom blend curve between two specific Virtual Cameras in the Cinemachine Brain?",
+    "options": [
+      "Using Custom Blends asset and adding a new custom blend entry with an AnimationCurve",
+      "By writing a custom shader",
+      "By modifying the camera's Rigidbody settings",
+      "By changing the Timeline clip duration"
+    ],
+    "correctAnswer": "Using Custom Blends asset and adding a new custom blend entry with an AnimationCurve",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the primary difference between Cinemachine Transposer and Cinemachine Orbital Transposer?",
+    "options": [
+      "Orbital Transposer allows the user to rotate the camera around the follow target using input axes.",
+      "Transposer supports splines while Orbital Transposer only supports straight lines.",
+      "Orbital Transposer cannot follow targets.",
+      "Transposer requires a Target Group."
+    ],
+    "correctAnswer": "Orbital Transposer allows the user to rotate the camera around the follow target using input axes.",
+    "topic": "Body",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When using CinemachineConfiner with a PolygonCollider2D, what happens if the camera's damping is too high?",
+    "options": [
+      "The camera might briefly overshoot the confiner boundary before smoothing pulls it back.",
+      "The camera will instantly teleport outside the boundary.",
+      "The physics engine will throw a NullReferenceException.",
+      "The confiner will be disabled automatically."
+    ],
+    "correctAnswer": "The camera might briefly overshoot the confiner boundary before smoothing pulls it back.",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does the 'Damping' parameter control in Cinemachine Body and Aim settings?",
+    "options": [
+      "The lag or inertia applied when the camera tracks target movement or rotation",
+      "The speed at which the camera zooms in and out",
+      "The attenuation of camera shake over distance",
+      "The frequency of camera position updates"
+    ],
+    "correctAnswer": "The lag or inertia applied when the camera tracks target movement or rotation",
+    "topic": "Virtual Camera",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How do you trigger a Cinemachine Impulse from code without referencing a specific Virtual Camera?",
+    "options": [
+      "Using CinemachineImpulseManager.Instance.IgnoreAllPants or simply calling CinemachineImpulseSource.GenerateImpulse()",
+      "By calling Camera.main.Shake()",
+      "By destroying the active Virtual Camera",
+      "By altering the Cinemachine Brain priority"
+    ],
+    "correctAnswer": "Using CinemachineImpulseManager.Instance.IgnoreAllPants or simply calling CinemachineImpulseSource.GenerateImpulse()",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Spline Curvature' settings on a CinemachinePath?",
+    "options": [
+      "To define smooth interpolation between waypoints using tangents",
+      "To color-code the path in the scene view",
+      "To set the maximum speed of a dolly cart",
+      "To determine gravity pull along the path"
+    ],
+    "correctAnswer": "To define smooth interpolation between waypoints using tangents",
+    "topic": "Dolly",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "In a Target Group, what does assigning different 'Weights' to targets accomplish?",
+    "options": [
+      "It adjusts how much influence each target has on the group's center point and bounding box calculation.",
+      "It changes the rendering layer priority of the targets.",
+      "It determines the health multiplier of each target.",
+      "It sets the gravitational pull between targets."
+    ],
+    "correctAnswer": "It adjusts how much influence each target has on the group's center point and bounding box calculation.",
+    "topic": "Targeting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does the Cinemachine State-Driven Camera component do?",
+    "options": [
+      "Switches active virtual cameras based on the current animation state of an Animator component.",
+      "Drives the game state based on camera position.",
+      "Automatically transitions camera states when loading scenes.",
+      "Controls particle systems based on camera speed."
+    ],
+    "correctAnswer": "Switches active virtual cameras based on the current animation state of an Animator component.",
+    "topic": "Advanced Cameras",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How does CinemachineBlendDefinition handle cuts between cameras?",
+    "options": [
+      "By setting the blend style to 'Cut', resulting in a 0-second transition duration",
+      "By setting the duration to 10 seconds",
+      "By disabling the Cinemachine Brain",
+      "By fading the screen to black via canvas"
+    ],
+    "correctAnswer": "By setting the blend style to 'Cut', resulting in a 0-second transition duration",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the function of the 'Channel' mask on Cinemachine Impulse Listener and Impulse Source?",
+    "options": [
+      "It filters which impulses affect which listeners, allowing specific cameras to react only to designated shakes.",
+      "It selects television broadcast channels for rendering.",
+      "It assigns audio mixer channels to camera vibrations.",
+      "It manages multiplayer network channels."
+    ],
+    "correctAnswer": "It filters which impulses affect which listeners, allowing specific cameras to react only to designated shakes.",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What happens when you use Cinemachine Mixing Camera?",
+    "options": [
+      "It blends the output of up to 8 virtual cameras based on weight parameters to create a composite camera view.",
+      "It mixes audio tracks from multiple microphones.",
+      "It combines multiple post-processing profiles.",
+      "It merges two 3D models into one."
+    ],
+    "correctAnswer": "It blends the output of up to 8 virtual cameras based on weight parameters to create a composite camera view.",
+    "topic": "Advanced Cameras",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which property in Cinemachine FreeLook allows you to customize the height and radius of the top, middle, and bottom rigs independently?",
+    "options": [
+      "The Rig settings (Top Rig, Middle Rig, Bottom Rig height and radius)",
+      "The Camera Orbit array",
+      "The Lens Projection matrix",
+      "The Body Transposer offsets"
+    ],
+    "correctAnswer": "The Rig settings (Top Rig, Middle Rig, Bottom Rig height and radius)",
+    "topic": "Advanced Cameras",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How can you make a Cinemachine Virtual Camera automatically look ahead of a moving target?",
+    "options": [
+      "By configuring 'Lookahead Time' and 'Lookahead Smoothing' in the Composer or Transposer settings",
+      "By increasing the Field of View",
+      "By adding a Rigidbody component to the camera",
+      "By setting the update method to FixedUpdate"
+    ],
+    "correctAnswer": "By configuring 'Lookahead Time' and 'Lookahead Smoothing' in the Composer or Transposer settings",
+    "topic": "Aim",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the CinemachineClearShot camera?",
+    "options": [
+      "It evaluates a child list of virtual cameras and chooses the one with the best unobstructed shot of the target.",
+      "It clears all post-processing effects when activated.",
+      "It deletes redundant virtual cameras from memory.",
+      "It takes a high-resolution screenshot."
+    ],
+    "correctAnswer": "It evaluates a child list of virtual cameras and chooses the one with the best unobstructed shot of the target.",
+    "topic": "Advanced Cameras",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When using Cinemachine with Universal Render Pipeline (URP), what component must be present on the Unity Camera for Cinemachine to update post-processing profiles?",
+    "options": [
+      "CinemachineAdditionalCameraData",
+      "PostProcessLayer",
+      "VolumeComponent",
+      "UniversalAdditionalCameraData"
+    ],
+    "correctAnswer": "CinemachineAdditionalCameraData",
+    "topic": "Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the function of the 'Dolly Position' property on a Cinemachine Virtual Camera using TrackedDolly?",
+    "options": [
+      "It specifies the normalized or units-based distance along the assigned path where the camera is positioned.",
+      "It locks the camera to a specific GameObject.",
+      "It sets the camera's shutter speed.",
+      "It defines the rotational offset of the dolly track."
+    ],
+    "correctAnswer": "It specifies the normalized or units-based distance along the assigned path where the camera is positioned.",
+    "topic": "Dolly",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How does Cinemachine handle camera cuts during active physics interpolation?",
+    "options": [
+      "By offering an option in Cinemachine Brain to choose between LateUpdate, FixedUpdate, or SmartUpdate to avoid jitter.",
+      "By disabling physics simulation entirely.",
+      "By forcing the time scale to zero.",
+      "By locking the camera transform to world zero."
+    ],
+    "correctAnswer": "By offering an option in Cinemachine Brain to choose between LateUpdate, FixedUpdate, or SmartUpdate to avoid jitter.",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Screen X' and 'Screen Y' properties in the Cinemachine Composer?",
+    "options": [
+      "To define the normalized screen coordinates where the target is framed within the dead zone.",
+      "To set the physical resolution of the game window.",
+      "To determine mouse sensitivity multipliers.",
+      "To adjust the camera's clipping planes."
+    ],
+    "correctAnswer": "To define the normalized screen coordinates where the target is framed within the dead zone.",
+    "topic": "Aim",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "Which setting in CinemachineCollider prevents the camera from jumping erratically when an obstacle momentarily crosses its path?",
+    "options": [
+      "Damping (or Avoid Obstacles smoothing / Response time)",
+      "Minimum Distance",
+      "Colision Layer Mask",
+      "Radius"
+    ],
+    "correctAnswer": "Damping (or Avoid Obstacles smoothing / Response time)",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the primary function of a Cinemachine Storyboard extension?",
+    "options": [
+      "To overlay a 2D image or cinematic art over the camera view for cutscene planning or artistic effects.",
+      "To generate story scripts automatically.",
+      "To organize camera hierarchies in the inspector.",
+      "To export camera paths to animation files."
+    ],
+    "correctAnswer": "To overlay a 2D image or cinematic art over the camera view for cutscene planning or artistic effects.",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How can you dynamically change a Virtual Camera's Follow target via C# script?",
+    "options": [
+      "virtualCamera.Follow = newTarget;",
+      "virtualCamera.SetFollow(newTarget);",
+      "virtualCamera.Target = newTarget;",
+      "virtualCamera.GetComponent<CinemachineVirtualCamera>().trackingTarget = newTarget;"
+    ],
+    "correctAnswer": "virtualCamera.Follow = newTarget;",
+    "topic": "Scripting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does the 'World Up Override' property on a Virtual Camera do?",
+    "options": [
+      "Allows you to specify a custom transform or vector to define 'up' instead of world space Y-up, useful for gravity-shifting games.",
+      "Forces the camera to point straight down at the floor.",
+      "Flips the camera upside down.",
+      "Locks the camera rotation to the world X-axis."
+    ],
+    "correctAnswer": "Allows you to specify a custom transform or vector to define 'up' instead of world space Y-up, useful for gravity-shifting games.",
+    "topic": "Virtual Camera",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Auto Damping' feature in Cinemachine Transposer?",
+    "options": [
+      "Automatically adjusts damping based on target speed to prevent the camera from lagging too far behind during fast movements.",
+      "Automatically turns off damping when the game is paused.",
+      "Reduces audio echo.",
+      "Lowers shadow quality for performance."
+    ],
+    "correctAnswer": "Automatically adjusts damping based on target speed to prevent the camera from lagging too far behind during fast movements.",
+    "topic": "Body",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When blending between two virtual cameras, how can you intercept or listen to the blend event via script?",
+    "options": [
+      "By subscribing to CinemachineBrain.BrainUpdate or checking CinemachineBrain.IsBlending.",
+      "By using standard Unity UI click events.",
+      "By monitoring MonoBehaviour.OnGUI().",
+      "By overriding the camera's Update method."
+    ],
+    "correctAnswer": "By subscribing to CinemachineBrain.BrainUpdate or checking CinemachineBrain.IsBlending.",
+    "topic": "Scripting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What does the 'Radius' property on CinemachineCollider control?",
+    "options": [
+      "The bounding sphere size used to check for obstacles between the camera and the target.",
+      "The field of view spread.",
+      "The distance at which the camera starts fading.",
+      "The orbit width of a FreeLook camera."
+    ],
+    "correctAnswer": "The bounding sphere size used to check for obstacles between the camera and the target.",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How do you achieve a 2D camera shake using Cinemachine?",
+    "options": [
+      "By adding a CinemachineImpulseSource and configuring a 2D impulse definition or listener.",
+      "By shaking the Unity Editor window.",
+      "By writing a custom UI jitter script.",
+      "By rotating the SpriteRenderer component."
+    ],
+    "correctAnswer": "By adding a CinemachineImpulseSource and configuring a 2D impulse definition or listener.",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the function of the 'Camera Cut Event' on the Cinemachine Brain?",
+    "options": [
+      "A UnityEvent that triggers whenever an instantaneous camera cut occurs without a smooth blend.",
+      "An event called when the game quits.",
+      "A callback for physics triggers.",
+      "An event fired when the camera hits a wall."
+    ],
+    "correctAnswer": "A UnityEvent that triggers whenever an instantaneous camera cut occurs without a smooth blend.",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Preserve Composition' setting in Cinemachine Target Group framing?",
+    "options": [
+      "Ensures the framing maintains the relative screen proportions of the group members even as they move closer or further apart.",
+      "Locks the camera aspect ratio to 16:9.",
+      "Prevents targets from being destroyed.",
+      "Maintains constant lighting on the targets."
+    ],
+    "correctAnswer": "Ensures the framing maintains the relative screen proportions of the group members even as they move closer or further apart.",
+    "topic": "Targeting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How can you implement custom camera behavior that is not covered by built-in Cinemachine modules?",
+    "options": [
+      "By inheriting from CinemachineExtension and overriding PostPipelineStageCallback.",
+      "By modifying Cinemachine's source DLL files directly.",
+      "By attaching a standard Camera script to the Virtual Camera prefab.",
+      "By using the Unity Animator component exclusively."
+    ],
+    "correctAnswer": "By inheriting from CinemachineExtension and overriding PostPipelineStageCallback.",
+    "topic": "Advanced Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "In a custom CinemachineExtension, at which pipeline stage does PostPipelineStageCallback execute to modify camera state after aiming and body calculations?",
+    "options": [
+      "CinemachineCore.Stage.Finalize",
+      "CinemachineCore.Stage.Body",
+      "CinemachineCore.Stage.Aim",
+      "CinemachineCore.Stage.Noise"
+    ],
+    "correctAnswer": "CinemachineCore.Stage.Finalize",
+    "topic": "Advanced Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When writing custom Cinemachine extension code, what is the significance of the 'cameraState' parameter passed into PostPipelineStageCallback?",
+    "options": [
+      "It is a mutable struct representing the position, orientation, lens settings, and POI of the camera at a specific pipeline stage.",
+      "It is a read-only reference to the Unity Main Camera transform.",
+      "It contains the physics collision matrix.",
+      "It holds the scene lighting parameters."
+    ],
+    "correctAnswer": "It is a mutable struct representing the position, orientation, lens settings, and POI of the camera at a specific pipeline stage.",
+    "topic": "Advanced Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How does CinemachineBlendDefinition calculate custom curves when blending between two cameras if an AnimationCurve is provided?",
+    "options": [
+      "It normalizes the blend time from 0 to 1 and evaluates the AnimationCurve to determine the weight distribution between the outgoing and incoming camera states.",
+      "It uses linear interpolation regardless of curve tangents.",
+      "It computes procedural physics forces based on curve slope.",
+      "It steps through discrete frame values without interpolation."
+    ],
+    "correctAnswer": "It normalizes the blend time from 0 to 1 and evaluates the AnimationCurve to determine the weight distribution between the outgoing and incoming camera states.",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What potential issue arises when combining CinemachineCollider with a target moving at high speeds inside a tight corridor, and how is it mitigated?",
+    "options": [
+      "Camera jitter or popping; mitigated by tuning damping, adjusting obstacle avoidance damping, and setting appropriate raycast collision layers.",
+      "Physics crash; mitigated by disabling gravity.",
+      "Infinite recursion; mitigated by reducing target weight.",
+      "Memory leak; mitigated by pooling virtual cameras."
+    ],
+    "correctAnswer": "Camera jitter or popping; mitigated by tuning damping, adjusting obstacle avoidance damping, and setting appropriate raycast collision layers.",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How do you access the active Virtual Camera currently being displayed by a CinemachineBrain via script?",
+    "options": [
+      "CinemachineBrain.ActiveVirtualCamera",
+      "Camera.main.GetComponent<CinemachineVirtualCamera>()",
+      "CinemachineCore.GetActiveBrain(0).ActiveVirtualCamera",
+      "VirtualCamera.CurrentActive"
+    ],
+    "correctAnswer": "CinemachineCore.GetActiveBrain(0).ActiveVirtualCamera",
+    "topic": "Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When utilizing CinemachineFreeLook across multiple platforms with varying input devices, how can you decouple input processing?",
+    "options": [
+      "By assigning a custom delegate to CinemachineCore.GetInputAxis delegate to route inputs from the new Unity Input System.",
+      "By writing separate camera prefabs for each platform.",
+      "By modifying the Update Method on the Brain.",
+      "By using standard Input.GetAxis only."
+    ],
+    "correctAnswer": "By assigning a custom delegate to CinemachineCore.GetInputAxis delegate to route inputs from the new Unity Input System.",
+    "topic": "Input Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the internal mechanism Cinemachine uses to evaluate target tracking when Update Method is set to SmartUpdate?",
+    "options": [
+      "It evaluates virtual cameras in LateUpdate if the target updates in Update, and in FixedUpdate if the target updates in FixedUpdate to eliminate jitter.",
+      "It alternates frames between Update and FixedUpdate randomly.",
+      "It locks camera updates to the physics engine tick rate exclusively.",
+      "It runs calculations on a background worker thread."
+    ],
+    "correctAnswer": "It evaluates virtual cameras in LateUpdate if the target updates in Update, and in FixedUpdate if the target updates in FixedUpdate to eliminate jitter.",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the exact role of the CinemachineImpulseListener's 'Use Gain' and 'Reaction Settings' in complex audio-visual setups?",
+    "options": [
+      "They scale incoming impulse signals and apply frequency-based damping or rotational/positional response multipliers per axis.",
+      "They control microphone gain for voice chat.",
+      "They adjust the master volume of the game.",
+      "They modify post-processing bloom intensity."
+    ],
+    "correctAnswer": "They scale incoming impulse signals and apply frequency-based damping or rotational/positional response multipliers per axis.",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How can you implement a seamless transition from a gameplay Cinemachine Virtual Camera to a Timeline cutscene camera without a noticeable jump?",
+    "options": [
+      "Ensure the Timeline's initial virtual camera matches the position, orientation, and settings of the gameplay camera, or set the CinemachineBrain default blend to cut/blend from live.",
+      "Disable all other virtual cameras in the scene.",
+      "Set the gameplay camera priority to zero before playing the timeline.",
+      "Bake the camera animation into an FBX file."
+    ],
+    "correctAnswer": "Ensure the Timeline's initial virtual camera matches the position, orientation, and settings of the gameplay camera, or set the CinemachineBrain default blend to cut/blend from live.",
+    "topic": "Timeline",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the underlying math used by CinemachineTrackedDolly to calculate camera orientation when 'Path Position' changes?",
+    "options": [
+      "Spline evaluation using distance lookup tables (parametric arc-length parameterization) combined with tangent look-at calculations.",
+      "Simple linear interpolation between transform positions without rotation.",
+      "Raycasting against world geometry.",
+      "Inverse kinematics solver iterations."
+    ],
+    "correctAnswer": "Spline evaluation using distance lookup tables (parametric arc-length parameterization) combined with tangent look-at calculations.",
+    "topic": "Dolly",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When configuring CinemachineConfiner with a collider, what does the 'Damping' property on the confiner do?",
+    "options": [
+      "Smooths out the camera's position adjustment when it hits the boundary limits, preventing abrupt velocity changes.",
+      "Slows down the target object when approaching walls.",
+      "Fades out screen rendering near boundaries.",
+      "Reduces audio reverberation."
+    ],
+    "correctAnswer": "Smooths out the camera's position adjustment when it hits the boundary limits, preventing abrupt velocity changes.",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How does CinemachineVirtualCameraBase handle object pooling or dynamic instantiation in performance-critical scenarios?",
+    "options": [
+      "Virtual cameras must be registered/unregistered with the Cinemachine Core if manually instantiated, or managed via activation flags rather than frequent instantiation.",
+      "They are automatically pooled by Unity's garbage collector.",
+      "Instantiating virtual cameras causes immediate engine crashes.",
+      "They require no special handling compared to standard GameObjects."
+    ],
+    "correctAnswer": "Virtual cameras must be registered/unregistered with the Cinemachine Core if manually instantiated, or managed via activation flags rather than frequent instantiation.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Custom Look At Target' override in advanced Cinemachine setups?",
+    "options": [
+      "Allows decoupling the aiming target from the follow target, enabling the camera to track one object while keeping its eyes fixed on another.",
+      "Forces the camera to look at the UI canvas.",
+      "Disables camera rotation completely.",
+      "Switches the rendering pipeline."
+    ],
+    "correctAnswer": "Allows decoupling the aiming target from the follow target, enabling the camera to track one object while keeping its eyes fixed on another.",
+    "topic": "Targeting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "In Cinemachine State-Driven Camera, how are animation hash codes utilized to trigger camera transitions?",
+    "options": [
+      "By matching the Animator's current state hash or name hash against the configured instruction set in the State-Driven Camera property list.",
+      "By hashing the camera transform matrix.",
+      "By encrypting camera blend assets.",
+      "By parsing shader uniform variables."
+    ],
+    "correctAnswer": "By matching the Animator's current state hash or name hash against the configured instruction set in the State-Driven Camera property list.",
+    "topic": "Advanced Cameras",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How do you programmatically create and configure a CinemachineVirtualCamera entirely through C# code without prefabs?",
+    "options": [
+      "GameObject go = new GameObject(\"VCam\"); CinemachineVirtualCamera vcam = go.AddComponent<CinemachineVirtualCamera>(); vcam.Follow = target; vcam.m_Lens.FieldOfView = 60f;",
+      "Instantiate(Resources.Load(\"CinemachineVirtualCamera\"));",
+      "Camera.main.gameObject.AddComponent<CinemachineVirtualCamera>();",
+      "CinemachinePipeline.CreateCamera();"
+    ],
+    "correctAnswer": "GameObject go = new GameObject(\"VCam\"); CinemachineVirtualCamera vcam = go.AddComponent<CinemachineVirtualCamera>(); vcam.Follow = target; vcam.m_Lens.FieldOfView = 60f;",
+    "topic": "Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the function of the 'Ignore Tag' property in CinemachineCollider?",
+    "options": [
+      "Prevents the camera collision system from reacting to colliders possessing a specific Unity tag (e.g., ignoring the player or trigger volumes).",
+      "Ignores lighting tags during rendering.",
+      "Excludes tagged objects from raycast performance profiling.",
+      "Hides tagged objects from the camera view."
+    ],
+    "correctAnswer": "Prevents the camera collision system from reacting to colliders possessing a specific Unity tag (e.g., ignoring the player or trigger volumes).",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When implementing a multi-camera multiplayer split-screen setup with Cinemachine, what is required for each player viewport?",
+    "options": [
+      "A separate Unity Camera with its own CinemachineBrain, configured with appropriate Viewport Rect values.",
+      "A single CinemachineBrain rendering to all viewports simultaneously.",
+      "Multiple Main Cameras sharing one CinemachineBrain.",
+      "A CinemachineTargetGroup on the canvas."
+    ],
+    "correctAnswer": "A separate Unity Camera with its own CinemachineBrain, configured with appropriate Viewport Rect values.",
+    "topic": "Multiplayer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Channel Mask' and 'Min/Max Radius' on a CinemachineImpulseDefinition?",
+    "options": [
+      "To define the spatial propagation range of an impulse and the channel filter, ensuring only listeners within range and matching channels receive the shake.",
+      "To set the radio broadcast frequency for audio playback.",
+      "To configure network replication bandwidth limits.",
+      "To adjust post-processing vignette radius."
+    ],
+    "correctAnswer": "To define the spatial propagation range of an impulse and the channel filter, ensuring only listeners within range and matching channels receive the shake.",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How does Cinemachine's procedural noise system achieve non-repeating, organic camera shaking?",
+    "options": [
+      "By sampling multi-octave Perlin noise functions with randomized time offsets and frequency/amplitude profiles stored in NoiseSettings assets.",
+      "By playing pre-recorded animation clips on a loop.",
+      "By applying white noise directly to the framebuffer.",
+      "By querying external weather APIs."
+    ],
+    "correctAnswer": "By sampling multi-octave Perlin noise functions with randomized time offsets and frequency/amplitude profiles stored in NoiseSettings assets.",
+    "topic": "Noise",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the architectural significance of the CinemachineVirtualCameraBase abstract class?",
+    "options": [
+      "It serves as the common base class for all camera types (FreeLook, StateDriven, Mixing, VirtualCamera), allowing the CinemachineBrain to treat them uniformly during blending.",
+      "It provides physical collision detection for cameras.",
+      "It manages audio listener components.",
+      "It handles UI canvas rendering."
+    ],
+    "correctAnswer": "It serves as the common base class for all camera types (FreeLook, StateDriven, Mixing, VirtualCamera), allowing the CinemachineBrain to treat them uniformly during blending.",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When a Cinemachine blend is active, how does the CinemachineBrain compute intermediate camera properties?",
+    "options": [
+      "By interpolating position, rotation, and lens FOV between the outgoing camera state and incoming camera state based on the blend curve progress.",
+      "By averaging their transforms every frame.",
+      "By switching instantly at the 50% mark.",
+      "By invoking physics gravity calculations."
+    ],
+    "correctAnswer": "By interpolating position, rotation, and lens FOV between the outgoing camera state and incoming camera state based on the blend curve progress.",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What advanced problem can occur if a CinemachineConfiner's bounding shape is smaller than the camera's framing view, and how is it resolved?",
+    "options": [
+      "Camera locking or violent shaking; resolved by ensuring the bounding volume is sufficiently large or adjusting camera lens settings/target framing.",
+      "The game freezes indefinitely.",
+      "The physics engine deletes the player character.",
+      "Post-processing bloom turns completely black."
+    ],
+    "correctAnswer": "Camera locking or violent shaking; resolved by ensuring the bounding volume is sufficiently large or adjusting camera lens settings/target framing.",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How can you create a custom procedural aim or body algorithm without modifying Cinemachine's core package?",
+    "options": [
+      "By creating a custom component implementing ICinemachineComponent or writing a custom CinemachineExtension that intercepts pipeline stages.",
+      "By editing the Cinemachine package files in the Package Manager cache.",
+      "By attaching a standard MonoBehaviour to the Main Camera.",
+      "By writing a custom HLSL compute shader."
+    ],
+    "correctAnswer": "By creating a custom component implementing ICinemachineComponent or writing a custom CinemachineExtension that intercepts pipeline stages.",
+    "topic": "Advanced Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the purpose of the 'Dutch' parameter in a Cinemachine Virtual Camera lens settings?",
+    "options": [
+      "It applies a Dutch tilt (roll rotation) to the camera lens around its forward axis in degrees.",
+      "It changes the camera aspect ratio to Dutch film standards.",
+      "It translates the camera along the Z-axis.",
+      "It inverts the Y-axis mouse input."
+    ],
+    "correctAnswer": "It applies a Dutch tilt (roll rotation) to the camera lens around its forward axis in degrees.",
+    "topic": "Lens",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "When blending between two Virtual Cameras where one has an orthographic lens and the other has a perspective lens, how does Cinemachine Brain handle the transition?",
+    "options": [
+      "It smoothly interpolates the lens properties, though direct perspective-to-orthographic matrix blending may exhibit visual distortion depending on settings.",
+      "It throws an unhandled exception and crashes.",
+      "It forces an immediate hard cut regardless of blend settings.",
+      "It converts both cameras to 2D sprites."
+    ],
+    "correctAnswer": "It smoothly interpolates the lens properties, though direct perspective-to-orthographic matrix blending may exhibit visual distortion depending on settings.",
+    "topic": "Cinemachine Brain",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the function of the 'Correction Offset' in CinemachineCollider?",
+    "options": [
+      "An offset applied to the final camera position after collision resolution to push the camera away from walls by a safety margin.",
+      "The time delay before collision checks begin.",
+      "The color correction profile applied during collisions.",
+      "The velocity threshold for impulse triggers."
+    ],
+    "correctAnswer": "An offset applied to the final camera position after collision resolution to push the camera away from walls by a safety margin.",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How do you ensure that a Cinemachine Virtual Camera tracks a target that exists inside a parent-child hierarchy with non-uniform scaling?",
+    "options": [
+      "By ensuring proper Binding Mode configuration on the Transposer or using an intermediate tracking anchor object to avoid shear distortion.",
+      "By scaling the Cinemachine Brain up by the same factor.",
+      "Non-uniform scaling is automatically unsupported by all Cinemachine components.",
+      "By disabling the Unity transform component."
+    ],
+    "correctAnswer": "By ensuring proper Binding Mode configuration on the Transposer or using an intermediate tracking anchor object to avoid shear distortion.",
+    "topic": "Targeting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "What is the exact execution order of Cinemachine pipeline stages during a single frame evaluation?",
+    "options": [
+      "Body -> Aim -> Noise -> Finalize",
+      "Aim -> Body -> Noise -> Finalize",
+      "Noise -> Body -> Aim -> Finalize",
+      "Finalize -> Aim -> Body -> Noise"
+    ],
+    "correctAnswer": "Body -> Aim -> Noise -> Finalize",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Cinemachine",
+    "question": "How can you implement camera target switching with custom easing curves entirely via C# without relying on priority changes?",
+    "options": [
+      "By manipulating virtual camera weights in a Mixing Camera or blending manually via custom script interpolation of camera properties.",
+      "By destroying and recreating camera gameobjects.",
+      "By calling Camera.main.ResetToDefault().",
+      "By modifying the Time.timeScale property."
+    ],
+    "correctAnswer": "By manipulating virtual camera weights in a Mixing Camera or blending manually via custom script interpolation of camera properties.",
+    "topic": "Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

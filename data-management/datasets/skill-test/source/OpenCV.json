@@ -1,0 +1,1934 @@
+[
+  {
+    "skillName": "OpenCV",
+    "question": "What is the primary function used to read an image in OpenCV?",
+    "options": [
+      "cv2.imread()",
+      "cv2.readImage()",
+      "cv2.load()",
+      "cv2.openImage()"
+    ],
+    "correctAnswer": "cv2.imread()",
+    "topic": "I/O Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which color space does OpenCV use by default when reading an image?",
+    "options": [
+      "RGB",
+      "BGR",
+      "HSV",
+      "Grayscale"
+    ],
+    "correctAnswer": "BGR",
+    "topic": "Color Spaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to display an image in a window?",
+    "options": [
+      "cv2.show()",
+      "cv2.display()",
+      "cv2.imshow()",
+      "cv2.plot()"
+    ],
+    "correctAnswer": "cv2.imshow()",
+    "topic": "I/O Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function is used to wait for a pressed key in OpenCV?",
+    "options": [
+      "cv2.waitKey()",
+      "cv2.pause()",
+      "cv2.delay()",
+      "cv2.hold()"
+    ],
+    "correctAnswer": "cv2.waitKey()",
+    "topic": "I/O Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "How do you close all OpenCV windows?",
+    "options": [
+      "cv2.closeAllWindows()",
+      "cv2.destroyAllWindows()",
+      "cv2.quitAllWindows()",
+      "cv2.exitAllWindows()"
+    ],
+    "correctAnswer": "cv2.destroyAllWindows()",
+    "topic": "I/O Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to save an image to disk?",
+    "options": [
+      "cv2.saveImage()",
+      "cv2.imwrite()",
+      "cv2.store()",
+      "cv2.output()"
+    ],
+    "correctAnswer": "cv2.imwrite()",
+    "topic": "I/O Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the return type of cv2.imread() when successful?",
+    "options": [
+      "A PIL Image object",
+      "A NumPy ndarray",
+      "A bytes object",
+      "A string path"
+    ],
+    "correctAnswer": "A NumPy ndarray",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which attribute of an image array gives its dimensions (height, width, channels)?",
+    "options": [
+      "image.size",
+      "image.dimensions",
+      "image.shape",
+      "image.channels"
+    ],
+    "correctAnswer": "image.shape",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function converts an image from BGR to Grayscale?",
+    "options": [
+      "cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)",
+      "cv2.toGray(img)",
+      "cv2.grayScale(img)",
+      "cv2.cvtColor(img, cv2.GRAY)"
+    ],
+    "correctAnswer": "cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)",
+    "topic": "Color Spaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function draws a rectangle on an image?",
+    "options": [
+      "cv2.rect()",
+      "cv2.rectangle()",
+      "cv2.drawRectangle()",
+      "cv2.box()"
+    ],
+    "correctAnswer": "cv2.rectangle()",
+    "topic": "Drawing Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function draws a circle on an image?",
+    "options": [
+      "cv2.circle()",
+      "cv2.drawCircle()",
+      "cv2.dot()",
+      "cv2.sphere()"
+    ],
+    "correctAnswer": "cv2.circle()",
+    "topic": "Drawing Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function draws a straight line on an image?",
+    "options": [
+      "cv2.line()",
+      "cv2.drawLine()",
+      "cv2.segment()",
+      "cv2.drawSegment()"
+    ],
+    "correctAnswer": "cv2.line()",
+    "topic": "Drawing Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function puts text onto an image?",
+    "options": [
+      "cv2.writeText()",
+      "cv2.putText()",
+      "cv2.addText()",
+      "cv2.text()"
+    ],
+    "correctAnswer": "cv2.putText()",
+    "topic": "Drawing Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What class is used to capture video from a camera or file?",
+    "options": [
+      "cv2.VideoReader",
+      "cv2.VideoCapture",
+      "cv2.CameraCapture",
+      "cv2.VideoInput"
+    ],
+    "correctAnswer": "cv2.VideoCapture",
+    "topic": "Video Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What method is called on a VideoCapture object to grab and return the next video frame?",
+    "options": [
+      "cap.read()",
+      "cap.next()",
+      "cap.getFrame()",
+      "cap.fetch()"
+    ],
+    "correctAnswer": "cap.read()",
+    "topic": "Video Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What class is used to write or save video files in OpenCV?",
+    "options": [
+      "cv2.VideoWriter",
+      "cv2.VideoOutput",
+      "cv2.VideoSaver",
+      "cv2.MediaWriter"
+    ],
+    "correctAnswer": "cv2.VideoWriter",
+    "topic": "Video Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to resize an image?",
+    "options": [
+      "cv2.scale()",
+      "cv2.resize()",
+      "cv2.changeSize()",
+      "cv2.rescale()"
+    ],
+    "correctAnswer": "cv2.resize()",
+    "topic": "Geometric Transformations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to blur an image using a simple moving average (box filter)?",
+    "options": [
+      "cv2.blur()",
+      "cv2.meanBlur()",
+      "cv2.simpleBlur()",
+      "cv2.boxBlur()"
+    ],
+    "correctAnswer": "cv2.blur()",
+    "topic": "Image Filtering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function applies a Gaussian blur to an image?",
+    "options": [
+      "cv2.blurGaussian()",
+      "cv2.gaussian()",
+      "cv2.GaussianBlur()",
+      "cv2.gBlur()"
+    ],
+    "correctAnswer": "cv2.GaussianBlur()",
+    "topic": "Image Filtering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the median filter for removing noise from an image?",
+    "options": [
+      "cv2.medianBlur()",
+      "cv2.medianFilter()",
+      "cv2.blurMedian()",
+      "cv2.midFilter()"
+    ],
+    "correctAnswer": "cv2.medianBlur()",
+    "topic": "Image Filtering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function performs edge detection using the Canny algorithm?",
+    "options": [
+      "cv2.edgeDetect()",
+      "cv2.canny()",
+      "cv2.Canny()",
+      "cv2.findEdges()"
+    ],
+    "correctAnswer": "cv2.Canny()",
+    "topic": "Edge Detection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function converts an image from BGR to HSV color space?",
+    "options": [
+      "cv2.cvtColor(img, cv2.COLOR_BGR2HSV)",
+      "cv2.toHSV(img)",
+      "cv2.hsvConvert(img)",
+      "cv2.cvtColor(img, cv2.HSV)"
+    ],
+    "correctAnswer": "cv2.cvtColor(img, cv2.COLOR_BGR2HSV)",
+    "topic": "Color Spaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function is used to split a multi-channel array into separate single-channel arrays?",
+    "options": [
+      "cv2.divide()",
+      "cv2.split()",
+      "cv2.breakChannels()",
+      "cv2.unmerge()"
+    ],
+    "correctAnswer": "cv2.split()",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function merges several single-channel arrays into a multi-channel array?",
+    "options": [
+      "cv2.merge()",
+      "cv2.combine()",
+      "cv2.join()",
+      "cv2.concat()"
+    ],
+    "correctAnswer": "cv2.merge()",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function adds two images together with pixel saturation?",
+    "options": [
+      "cv2.add()",
+      "cv2.sum()",
+      "cv2.plus()",
+      "cv2.combineImages()"
+    ],
+    "correctAnswer": "cv2.add()",
+    "topic": "Arithmetic Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates the per-element bitwise conjunction of two images?",
+    "options": [
+      "cv2.bitwise_and()",
+      "cv2.and()",
+      "cv2.bit_and()",
+      "cv2.intersect()"
+    ],
+    "correctAnswer": "cv2.bitwise_and()",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates the per-element bitwise disjunction (OR) of two images?",
+    "options": [
+      "cv2.bitwise_or()",
+      "cv2.or()",
+      "cv2.bit_or()",
+      "cv2.union()"
+    ],
+    "correctAnswer": "cv2.bitwise_or()",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function inverts every bit of an image?",
+    "options": [
+      "cv2.bitwise_not()",
+      "cv2.invert()",
+      "cv2.not()",
+      "cv2.bit_not()"
+    ],
+    "correctAnswer": "cv2.bitwise_not()",
+    "topic": "Bitwise Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function applies global thresholding to an array?",
+    "options": [
+      "cv2.threshold()",
+      "cv2.thresh()",
+      "cv2.applyThreshold()",
+      "cv2.binarize()"
+    ],
+    "correctAnswer": "cv2.threshold()",
+    "topic": "Thresholding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to calculate the histogram of an image?",
+    "options": [
+      "cv2.calcHist()",
+      "cv2.histogram()",
+      "cv2.getHistogram()",
+      "cv2.hist()"
+    ],
+    "correctAnswer": "cv2.calcHist()",
+    "topic": "Histograms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function normalizes the scale or range of an array?",
+    "options": [
+      "cv2.scale()",
+      "cv2.normalize()",
+      "cv2.range()",
+      "cv2.standardize()"
+    ],
+    "correctAnswer": "cv2.normalize()",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function rotates a 2D array in multiples of 90 degrees?",
+    "options": [
+      "cv2.rotate()",
+      "cv2.turn()",
+      "cv2.spin()",
+      "cv2.angleRotate()"
+    ],
+    "correctAnswer": "cv2.rotate()",
+    "topic": "Geometric Transformations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function flips a 2D array around vertical, horizontal, or both axes?",
+    "options": [
+      "cv2.mirror()",
+      "cv2.flip()",
+      "cv2.reverse()",
+      "cv2.invertAxis()"
+    ],
+    "correctAnswer": "cv2.flip()",
+    "topic": "Geometric Transformations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function computes the absolute difference between two arrays?",
+    "options": [
+      "cv2.absdiff()",
+      "cv2.difference()",
+      "cv2.subtract()",
+      "cv2.diff()"
+    ],
+    "correctAnswer": "cv2.absdiff()",
+    "topic": "Arithmetic Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the weighted sum of two arrays (image blending)?",
+    "options": [
+      "cv2.blend()",
+      "cv2.addWeighted()",
+      "cv2.mixImages()",
+      "cv2.weightedSum()"
+    ],
+    "correctAnswer": "cv2.addWeighted()",
+    "topic": "Arithmetic Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to create a structuring element for morphological operations?",
+    "options": [
+      "cv2.getStructuringElement()",
+      "cv2.kernel()",
+      "cv2.morphElement()",
+      "cv2.structElement()"
+    ],
+    "correctAnswer": "cv2.getStructuringElement()",
+    "topic": "Morphological Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function performs erosion on an image?",
+    "options": [
+      "cv2.erode()",
+      "cv2.shrink()",
+      "cv2.thin()",
+      "cv2.reduce()"
+    ],
+    "correctAnswer": "cv2.erode()",
+    "topic": "Morphological Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function performs dilation on an image?",
+    "options": [
+      "cv2.dilate()",
+      "cv2.expand()",
+      "cv2.grow()",
+      "cv2.enlarge()"
+    ],
+    "correctAnswer": "cv2.dilate()",
+    "topic": "Morphological Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function performs advanced morphological transformations (Opening, Closing, Gradient, etc.)?",
+    "options": [
+      "cv2.morphologyEx()",
+      "cv2.advancedMorph()",
+      "cv2.morphTransform()",
+      "cv2.filterMorph()"
+    ],
+    "correctAnswer": "cv2.morphologyEx()",
+    "topic": "Morphological Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function finds contours in a binary image?",
+    "options": [
+      "cv2.findContours()",
+      "cv2.getContours()",
+      "cv2.detectContours()",
+      "cv2.contours()"
+    ],
+    "correctAnswer": "cv2.findContours()",
+    "topic": "Contour Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function draws contours on an image?",
+    "options": [
+      "cv2.drawContours()",
+      "cv2.renderContours()",
+      "cv2.showContours()",
+      "cv2.plotContours()"
+    ],
+    "correctAnswer": "cv2.drawContours()",
+    "topic": "Contour Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates the contour area?",
+    "options": [
+      "cv2.contourArea()",
+      "cv2.getArea()",
+      "cv2.area()",
+      "cv2.calcArea()"
+    ],
+    "correctAnswer": "cv2.contourArea()",
+    "topic": "Contour Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates the perimeter (arc length) of a contour?",
+    "options": [
+      "cv2.arcLength()",
+      "cv2.perimeter()",
+      "cv2.contourPerimeter()",
+      "cv2.length()"
+    ],
+    "correctAnswer": "cv2.arcLength()",
+    "topic": "Contour Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates a bounding rectangle for a contour?",
+    "options": [
+      "cv2.boundingRect()",
+      "cv2.boxRect()",
+      "cv2.minAreaRect()",
+      "cv2.rectBounds()"
+    ],
+    "correctAnswer": "cv2.boundingRect()",
+    "topic": "Contour Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function finds the minimum enclosing circle of a contour?",
+    "options": [
+      "cv2.minEnclosingCircle()",
+      "cv2.boundingCircle()",
+      "cv2.circleFit()",
+      "cv2.smallestCircle()"
+    ],
+    "correctAnswer": "cv2.minEnclosingCircle()",
+    "topic": "Contour Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function initializes a CascadeClassifier for object detection (like Haar cascades)?",
+    "options": [
+      "cv2.CascadeClassifier()",
+      "cv2.HaarCascade()",
+      "cv2.ObjectDetector()",
+      "cv2.Classifier()"
+    ],
+    "correctAnswer": "cv2.CascadeClassifier()",
+    "topic": "Object Detection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function rescales pixel intensities to span a specific range (e.g., 0-255)?",
+    "options": [
+      "cv2.normalize()",
+      "cv2.scaleAdd()",
+      "cv2.convertScaleAbs()",
+      "cv2.intensityScale()"
+    ],
+    "correctAnswer": "cv2.convertScaleAbs()",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function computes the mean and standard deviation of array elements?",
+    "options": [
+      "cv2.meanStdDev()",
+      "cv2.getStats()",
+      "cv2.statistics()",
+      "cv2.avgStd()"
+    ],
+    "correctAnswer": "cv2.meanStdDev()",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function creates a continuous 2D array filled with a specified scalar value?",
+    "options": [
+      "np.full()",
+      "cv2.mat()",
+      "cv2.createMat()",
+      "cv2.zeros()"
+    ],
+    "correctAnswer": "np.full()",
+    "topic": "Core Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which flag in cv2.imread() loads the image in grayscale mode?",
+    "options": [
+      "cv2.IMREAD_GRAYSCALE",
+      "cv2.READ_GRAY",
+      "cv2.LOAD_GRAYSCALE",
+      "cv2.BGR_TO_GRAY"
+    ],
+    "correctAnswer": "cv2.IMREAD_GRAYSCALE",
+    "topic": "I/O Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the primary purpose of cv2.calcHist()?",
+    "options": [
+      "To calculate the image histogram",
+      "To equalize image brightness",
+      "To plot pixel intensities automatically",
+      "To segment foreground from background"
+    ],
+    "correctAnswer": "To calculate the image histogram",
+    "topic": "Histograms",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function is used to perform histogram equalization on a grayscale image?",
+    "options": [
+      "cv2.equalizeHist()",
+      "cv2.histEqualize()",
+      "cv2.balanceHist()",
+      "cv2.normalizeHist()"
+    ],
+    "correctAnswer": "cv2.equalizeHist()",
+    "topic": "Histograms",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What does the 4th parameter of cv2.threshold() typically represent when using Otsu's thresholding?",
+    "options": [
+      "cv2.THRESH_OTSU",
+      "cv2.THRESH_BINARY_INV",
+      "cv2.THRESH_TRUNC",
+      "cv2.THRESH_MASK"
+    ],
+    "correctAnswer": "cv2.THRESH_OTSU",
+    "topic": "Thresholding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function performs adaptive thresholding, useful for images with varying illumination?",
+    "options": [
+      "cv2.adaptiveThreshold()",
+      "cv2.variableThreshold()",
+      "cv2.localThreshold()",
+      "cv2.dynamicThreshold()"
+    ],
+    "correctAnswer": "cv2.adaptiveThreshold()",
+    "topic": "Thresholding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the main advantage of bilateral filtering (cv2.bilateralFilter) over Gaussian blur?",
+    "options": [
+      "It preserves sharp edges while removing noise",
+      "It is significantly faster",
+      "It works on color images without conversion",
+      "It does not require kernel size specification"
+    ],
+    "correctAnswer": "It preserves sharp edges while removing noise",
+    "topic": "Image Filtering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "How do you calculate a 2D convolution with a custom kernel matrix?",
+    "options": [
+      "cv2.filter2D()",
+      "cv2.convolve2D()",
+      "cv2.applyKernel()",
+      "cv2.matrixFilter()"
+    ],
+    "correctAnswer": "cv2.filter2D()",
+    "topic": "Image Filtering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function calculates the first, second, or mixed image derivatives using the Sobel operator?",
+    "options": [
+      "cv2.Sobel()",
+      "cv2.derivative()",
+      "cv2.gradient()",
+      "cv2.Laplacian()"
+    ],
+    "correctAnswer": "cv2.Sobel()",
+    "topic": "Edge Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function calculates the Laplacian of an image?",
+    "options": [
+      "cv2.Laplacian()",
+      "cv2.Laplace()",
+      "cv2.secondDerivative()",
+      "cv2.edgeLaplace()"
+    ],
+    "correctAnswer": "cv2.Laplacian()",
+    "topic": "Edge Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What Hough transform function is used to detect lines in an image?",
+    "options": [
+      "cv2.HoughLines()",
+      "cv2.findLines()",
+      "cv2.detectLines()",
+      "cv2.HoughLineTransform()"
+    ],
+    "correctAnswer": "cv2.HoughLines()",
+    "topic": "Feature Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the purpose of cv2.HoughCircles()?",
+    "options": [
+      "To detect circles in a grayscale image using circular Hough transform",
+      "To draw circles around contours",
+      "To calculate the bounding circle of an object",
+      "To generate synthetic circular patterns"
+    ],
+    "correctAnswer": "To detect circles in a grayscale image using circular Hough transform",
+    "topic": "Feature Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function performs template matching to find regions in an input image matching a template?",
+    "options": [
+      "cv2.matchTemplate()",
+      "cv2.findTemplate()",
+      "cv2.compareImages()",
+      "cv2.templateSearch()"
+    ],
+    "correctAnswer": "cv2.matchTemplate()",
+    "topic": "Template Matching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function finds the global minimum and maximum values and their locations in an array?",
+    "options": [
+      "cv2.minMaxLoc()",
+      "cv2.findMinMax()",
+      "cv2.minMax()",
+      "cv2.locateExtrema()"
+    ],
+    "correctAnswer": "cv2.minMaxLoc()",
+    "topic": "Core Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates an affine transformation matrix from 3 corresponding triangle points?",
+    "options": [
+      "cv2.getAffineTransform()",
+      "cv2.affineMatrix()",
+      "cv2.calcAffine()",
+      "cv2.getPerspectiveTransform()"
+    ],
+    "correctAnswer": "cv2.getAffineTransform()",
+    "topic": "Geometric Transformations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function applies an arbitrary affine transformation to an image?",
+    "options": [
+      "cv2.warpAffine()",
+      "cv2.applyAffine()",
+      "cv2.transformAffine()",
+      "cv2.affineWarp()"
+    ],
+    "correctAnswer": "cv2.warpAffine()",
+    "topic": "Geometric Transformations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates a perspective transformation matrix from 4 point correspondences?",
+    "options": [
+      "cv2.getPerspectiveTransform()",
+      "cv2.perspectiveMatrix()",
+      "cv2.homographyMatrix()",
+      "cv2.getHomography()"
+    ],
+    "correctAnswer": "cv2.getPerspectiveTransform()",
+    "topic": "Geometric Transformations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function applies a perspective transformation to an image?",
+    "options": [
+      "cv2.warpPerspective()",
+      "cv2.applyPerspective()",
+      "cv2.perspectiveWarp()",
+      "cv2.transformPerspective()"
+    ],
+    "correctAnswer": "cv2.warpPerspective()",
+    "topic": "Geometric Transformations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function computes the structural similarity or distance between two histograms?",
+    "options": [
+      "cv2.compareHist()",
+      "cv2.histDist()",
+      "cv2.matchHist()",
+      "cv2.evalHist()"
+    ],
+    "correctAnswer": "cv2.compareHist()",
+    "topic": "Histograms",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What morphological operation is best suited for removing small noise (foreground specs)?",
+    "options": [
+      "Opening",
+      "Closing",
+      "Gradient",
+      "Top Hat"
+    ],
+    "correctAnswer": "Opening",
+    "topic": "Morphological Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What morphological operation is best suited for closing small holes inside foreground objects?",
+    "options": [
+      "Closing",
+      "Opening",
+      "Black Hat",
+      "Dilation"
+    ],
+    "correctAnswer": "Closing",
+    "topic": "Morphological Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "In contour retrieval modes, what does cv2.RETR_EXTERNAL retrieve?",
+    "options": [
+      "Only the extreme outer contours",
+      "All contours in a hierarchical tree",
+      "All contours without establishing hierarchy",
+      "Only contours of holes"
+    ],
+    "correctAnswer": "Only the extreme outer contours",
+    "topic": "Contour Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What contour approximation method compresses horizontal, vertical, and diagonal segments and leaves only their end points?",
+    "options": [
+      "cv2.CHAIN_APPROX_SIMPLE",
+      "cv2.CHAIN_APPROX_NONE",
+      "cv2.CHAIN_APPROX_TC89_L1",
+      "cv2.CHAIN_APPROX_TC89_KCOS"
+    ],
+    "correctAnswer": "cv2.CHAIN_APPROX_SIMPLE",
+    "topic": "Contour Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to approximate polygonal curves with a specified precision (Douglas-Peucker algorithm)?",
+    "options": [
+      "cv2.approxPolyDP()",
+      "cv2.polyApprox()",
+      "cv2.smoothPolygon()",
+      "cv2.simplifyContour()"
+    ],
+    "correctAnswer": "cv2.approxPolyDP()",
+    "topic": "Contour Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates the convex hull of a contour?",
+    "options": [
+      "cv2.convexHull()",
+      "cv2.hull()",
+      "cv2.findHull()",
+      "cv2.calcConvex()"
+    ],
+    "correctAnswer": "cv2.convexHull()",
+    "topic": "Contour Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function tests whether a point is inside, outside, or on the edge of a contour?",
+    "options": [
+      "cv2.pointPolygonTest()",
+      "cv2.testPoint()",
+      "cv2.isInsideContour()",
+      "cv2.checkPoint()"
+    ],
+    "correctAnswer": "cv2.pointPolygonTest()",
+    "topic": "Contour Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes image moments up to the 3rd order?",
+    "options": [
+      "cv2.moments()",
+      "cv2.calcMoments()",
+      "cv2.imageMoments()",
+      "cv2.getMoments()"
+    ],
+    "correctAnswer": "cv2.moments()",
+    "topic": "Contour Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function initializes a Shi-Tomasi corner detector (Good Features to Track)?",
+    "options": [
+      "cv2.goodFeaturesToTrack()",
+      "cv2.shiTomasi()",
+      "cv2.cornerDetector()",
+      "cv2.findCorners()"
+    ],
+    "correctAnswer": "cv2.goodFeaturesToTrack()",
+    "topic": "Feature Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function implements the Harris corner detection algorithm?",
+    "options": [
+      "cv2.cornerHarris()",
+      "cv2.harrisCorners()",
+      "cv2.detectHarris()",
+      "cv2.harris()"
+    ],
+    "correctAnswer": "cv2.cornerHarris()",
+    "topic": "Feature Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What class is used to detect ORB (Oriented FAST and Rotated BRIEF) keypoints and descriptors?",
+    "options": [
+      "cv2.ORB_create()",
+      "cv2.ORBDetector()",
+      "cv2.CreateORB()",
+      "cv2.ORB()"
+    ],
+    "correctAnswer": "cv2.ORB_create()",
+    "topic": "Feature Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which class is used for brute-force descriptor matching?",
+    "options": [
+      "cv2.BFMatcher",
+      "cv2.BruteForceMatcher",
+      "cv2.DescriptorMatcher",
+      "cv2.BFMatch"
+    ],
+    "correctAnswer": "cv2.BFMatcher",
+    "topic": "Feature Matching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function draws detected keypoints onto an image?",
+    "options": [
+      "cv2.drawKeypoints()",
+      "cv2.showKeypoints()",
+      "cv2.plotKeypoints()",
+      "cv2.renderKeypoints()"
+    ],
+    "correctAnswer": "cv2.drawKeypoints()",
+    "topic": "Feature Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function draws matches between two images?",
+    "options": [
+      "cv2.drawMatches()",
+      "cv2.showMatches()",
+      "cv2.plotMatches()",
+      "cv2.connectMatches()"
+    ],
+    "correctAnswer": "cv2.drawMatches()",
+    "topic": "Feature Matching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What algorithm does cv2.findHomography() typically use by default to handle outliers during point matching?",
+    "options": [
+      "RANSAC",
+      "LMedS",
+      "Least Squares",
+      "PROSAC"
+    ],
+    "correctAnswer": "RANSAC",
+    "topic": "Calib3d",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function calculates the optical flow between two images using the Lucas-Kanade method?",
+    "options": [
+      "cv2.calcOpticalFlowPyrLK()",
+      "cv2.lucasKanade()",
+      "cv2.opticalFlowLK()",
+      "cv2.calcOpticalFlow()"
+    ],
+    "correctAnswer": "cv2.calcOpticalFlowPyrLK()",
+    "topic": "Video Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes dense optical flow using the Gunnar Farneback algorithm?",
+    "options": [
+      "cv2.calcOpticalFlowFarneback()",
+      "cv2.denseOpticalFlow()",
+      "cv2.farnebackFlow()",
+      "cv2.calcOpticalFlowDense()"
+    ],
+    "correctAnswer": "cv2.calcOpticalFlowFarneback()",
+    "topic": "Video Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What background subtraction class is based on Gaussian Mixture Models (MOG2)?",
+    "options": [
+      "cv2.createBackgroundSubtractorMOG2()",
+      "cv2.BackgroundSubtractorMOG2()",
+      "cv2.MOG2()",
+      "cv2.createMOG2()"
+    ],
+    "correctAnswer": "cv2.createBackgroundSubtractorMOG2()",
+    "topic": "Video Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which function is used to convert 3D points to 2D projection points given camera intrinsics?",
+    "options": [
+      "cv2.projectPoints()",
+      "cv2.convert3DTo2D()",
+      "cv2.reprojectImageTo3D()",
+      "cv2.cameraProjection()"
+    ],
+    "correctAnswer": "cv2.projectPoints()",
+    "topic": "Calib3d",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to find chessboard corners for camera calibration?",
+    "options": [
+      "cv2.findChessboardCorners()",
+      "cv2.detectChessboard()",
+      "cv2.getChessboardCorners()",
+      "cv2.chessboardFind()"
+    ],
+    "correctAnswer": "cv2.findChessboardCorners()",
+    "topic": "Calib3d",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function refines the corner location of chessboard corners to sub-pixel accuracy?",
+    "options": [
+      "cv2.cornerSubPix()",
+      "cv2.subPixelCorners()",
+      "cv2.refineChessboard()",
+      "cv2.accurateCorners()"
+    ],
+    "correctAnswer": "cv2.cornerSubPix()",
+    "topic": "Calib3d",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to calibrate a camera given multiple 3D-2D point correspondences?",
+    "options": [
+      "cv2.calibrateCamera()",
+      "cv2.cameraCalibration()",
+      "cv2.findCameraMatrix()",
+      "cv2.computeCalibration()"
+    ],
+    "correctAnswer": "cv2.calibrateCamera()",
+    "topic": "Calib3d",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function corrects image distortion caused by camera lenses?",
+    "options": [
+      "cv2.undistort()",
+      "cv2.correctDistortion()",
+      "cv2.removeDistortion()",
+      "cv2.fixLens()"
+    ],
+    "correctAnswer": "cv2.undistort()",
+    "topic": "Calib3d",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to read an image with its original alpha (transparency) channel intact?",
+    "options": [
+      "cv2.imread(path, cv2.IMREAD_UNCHANGED)",
+      "cv2.imread(path, cv2.IMREAD_ALPHA)",
+      "cv2.imread(path, cv2.IMREAD_COLOR)",
+      "cv2.imread(path, cv2.IMREAD_ANYDEPTH)"
+    ],
+    "correctAnswer": "cv2.imread(path, cv2.IMREAD_UNCHANGED)",
+    "topic": "I/O Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "How do you extract a Region of Interest (ROI) from a NumPy image array `img` spanning rows 10 to 50 and columns 20 to 60?",
+    "options": [
+      "img[10:50, 20:60]",
+      "img[20:60, 10:50]",
+      "img.roi(10, 50, 20, 60)",
+      "img.subImage(10, 20, 50, 60)"
+    ],
+    "correctAnswer": "img[10:50, 20:60]",
+    "topic": "Core Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which property of a VideoCapture object is queried using `cap.get(cv2.CAP_PROP_FRAME_COUNT)`?",
+    "options": [
+      "Total number of frames in the video file",
+      "Current frame index",
+      "Frames per second (FPS)",
+      "Video duration in seconds"
+    ],
+    "correctAnswer": "Total number of frames in the video file",
+    "topic": "Video Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the primary purpose of cv2.inRange()?",
+    "options": [
+      "To check which array elements lie between two other specified scalar values (color masking)",
+      "To set a strict threshold range for grayscale contrast",
+      "To clamp image pixel values between 0 and 255",
+      "To scale matrix values dynamically"
+    ],
+    "correctAnswer": "To check which array elements lie between two other specified scalar values (color masking)",
+    "topic": "Core Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the exact mathematical formulation of GrabCut foreground extraction in OpenCV?",
+    "options": [
+      "An iterative graph-cut optimization based on Gaussian Mixture Models (GMM)",
+      "A simple color thresholding combined with morphological opening",
+      "A deep learning segmentation network pretrained on ImageNet",
+      "An active contour (snake) model driven by image gradients"
+    ],
+    "correctAnswer": "An iterative graph-cut optimization based on Gaussian Mixture Models (GMM)",
+    "topic": "Image Segmentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "How does cv2.watershed() handle unmarked background and foreground regions?",
+    "options": [
+      "Markers with value -1 denote boundaries, 0 denotes unknown regions to be determined by watershed, and positive integers denote distinct object basins",
+      "Markers must be absolute binary masks where white is foreground and black is background",
+      "Markers represent probability maps where values range continuously from 0.0 to 1.0",
+      "Markers are ignored unless supplied with a prior distance transform mask"
+    ],
+    "correctAnswer": "Markers with value -1 denote boundaries, 0 denotes unknown regions to be determined by watershed, and positive integers denote distinct object basins",
+    "topic": "Image Segmentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the underlying descriptor vector length of the standard SIFT implementation in OpenCV?",
+    "options": [
+      "128",
+      "64",
+      "256",
+      "512"
+    ],
+    "correctAnswer": "128",
+    "topic": "Feature Detection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "In cv2.BFMatcher, what distance norm is appropriate when matching binary descriptors like BRIEF or ORB?",
+    "options": [
+      "cv2.NORM_HAMMING",
+      "cv2.NORM_L2",
+      "cv2.NORM_L1",
+      "cv2.NORM_INF"
+    ],
+    "correctAnswer": "cv2.NORM_HAMMING",
+    "topic": "Feature Matching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the purpose of FLANN (Fast Library for Approximate Nearest Neighbors) in OpenCV?",
+    "options": [
+      "To perform fast nearest neighbor searches in large high-dimensional descriptor datasets",
+      "To optimize camera calibration matrices using non-linear least squares",
+      "To accelerate 2D image convolutions using the Fast Fourier Transform",
+      "To quickly segment video foreground using adaptive mixture models"
+    ],
+    "correctAnswer": "To perform fast nearest neighbor searches in large high-dimensional descriptor datasets",
+    "topic": "Feature Matching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function loads a pre-trained deep learning network model from disk using OpenCV's DNN module?",
+    "options": [
+      "cv2.dnn.readNet()",
+      "cv2.dnn.loadModel()",
+      "cv2.readNetwork()",
+      "cv2.dnn.importModel()"
+    ],
+    "correctAnswer": "cv2.dnn.readNet()",
+    "topic": "DNN Module",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function creates a 4D blob from an image for input into OpenCV's DNN module networks?",
+    "options": [
+      "cv2.dnn.blobFromImage()",
+      "cv2.dnn.createBlob()",
+      "cv2.blobFromImage()",
+      "cv2.dnn.imageToBlob()"
+    ],
+    "correctAnswer": "cv2.dnn.blobFromImage()",
+    "topic": "DNN Module",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the purpose of cv2.dnn.NMSBoxes()?",
+    "options": [
+      "To perform Non-Maximum Suppression on overlapping bounding boxes and confidence scores",
+      "To normalize neural network input tensors across color channels",
+      "To calculate non-linear minimum squares for stereo triangulation",
+      "To evaluate network performance metrics against ground truth boxes"
+    ],
+    "correctAnswer": "To perform Non-Maximum Suppression on overlapping bounding boxes and confidence scores",
+    "topic": "DNN Module",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "How do you set OpenCV's DNN computation backend to utilize CUDA hardware acceleration?",
+    "options": [
+      "net.setPreferableBackend(cv2.dnn.DNN_BACKEND_CUDA)",
+      "net.setBackend('cuda')",
+      "cv2.dnn.useCUDA(net)",
+      "net.setTarget(cv2.dnn.DNN_TARGET_CUDA)"
+    ],
+    "correctAnswer": "net.setPreferableBackend(cv2.dnn.DNN_BACKEND_CUDA)",
+    "topic": "DNN Module",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the primary function used to reproject a disparity map to a 3D point cloud in stereo vision?",
+    "options": [
+      "cv2.reprojectImageTo3D()",
+      "cv2.depthTo3D()",
+      "cv2.stereoReconstruct()",
+      "cv2.pointCloudFromDisparity()"
+    ],
+    "correctAnswer": "cv2.reprojectImageTo3D()",
+    "topic": "Calib3d",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which class implements Semi-Global Block Matching (SGBM) for stereo correspondence?",
+    "options": [
+      "cv2.StereoBM or cv2.StereoSGBM_create()",
+      "cv2.StereoMatcher_SGBM()",
+      "cv2.BlockMatching_create()",
+      "cv2.SGBM_Matcher()"
+    ],
+    "correctAnswer": "cv2.StereoBM or cv2.StereoSGBM_create()",
+    "topic": "Calib3d",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What does cv2.solvePnP() compute?",
+    "options": [
+      "Camera rotation and translation vectors (pose) from 3D-2D point correspondences",
+      "Fundamental matrix between two uncalibrated stereo cameras",
+      "Essential matrix and relative camera motion between views",
+      "Camera intrinsic matrix and lens distortion coefficients"
+    ],
+    "correctAnswer": "Camera rotation and translation vectors (pose) from 3D-2D point correspondences",
+    "topic": "Calib3d",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the mathematical definition of the Essential Matrix ($E$) in multi-view geometry?",
+    "options": [
+      "$E = K'^T F K$, relating normalized image coordinates across two cameras",
+      "$E = [t]_{\times} R$, relating pixel coordinates directly without calibration",
+      "$E = K K'$, representing pure camera intrinsic scaling",
+      "$E = F^{-1}$, representing the inverse fundamental matrix"
+    ],
+    "correctAnswer": "$E = K'^T F K$, relating normalized image coordinates across two cameras",
+    "topic": "Calib3d",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the Fundamental Matrix ($F$) from corresponding points in stereo images?",
+    "options": [
+      "cv2.findFundamentalMat()",
+      "cv2.computeF()",
+      "cv2.getFundamentalMatrix()",
+      "cv2.findEpipolarMat()"
+    ],
+    "correctAnswer": "cv2.findFundamentalMat()",
+    "topic": "Calib3d",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes rectifying transformations for stereo cameras without explicitly requiring full calibration?",
+    "options": [
+      "cv2.stereoRectifyUncalibrated()",
+      "cv2.uncalibratedRectify()",
+      "cv2.computeStereoRectification()",
+      "cv2.rectifyUncalibrated()"
+    ],
+    "correctAnswer": "cv2.stereoRectifyUncalibrated()",
+    "topic": "Calib3d",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "In OpenCV's legacy or contributed modules (opencv_contrib), which algorithm implements robust text detection and recognition?",
+    "options": [
+      "EAST (Efficient and Accurate Scene Text Detector) and OCR",
+      "Tesseract wrapper via cv2.text",
+      "MSER combined with template matching",
+      "Haar cascade character classifiers"
+    ],
+    "correctAnswer": "EAST (Efficient and Accurate Scene Text Detector) and OCR",
+    "topic": "Text Detection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the integral image, enabling very fast rectangular region sum queries?",
+    "options": [
+      "cv2.integral()",
+      "cv2.integralImage()",
+      "cv2.boxIntegral()",
+      "cv2.sumIntegral()"
+    ],
+    "correctAnswer": "cv2.integral()",
+    "topic": "Core Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function performs distance transformation, calculating the distance to the closest zero pixel for each pixel?",
+    "options": [
+      "cv2.distanceTransform()",
+      "cv2.calcDistance()",
+      "cv2.pixelDistance()",
+      "cv2.distanceMap()"
+    ],
+    "correctAnswer": "cv2.distanceTransform()",
+    "topic": "Image Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What does cv2.watershed() require as input to successfully segment touching objects?",
+    "options": [
+      "A marker image with seed points indicating object and background regions",
+      "A pre-computed distance transform thresholded at 50%",
+      "An edge map generated exclusively by the Canny detector",
+      "A binary mask processed solely with morphological opening"
+    ],
+    "correctAnswer": "A marker image with seed points indicating object and background regions",
+    "topic": "Image Segmentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "How can you ensure thread safety or optimal parallel execution in OpenCV algorithms?",
+    "options": [
+      "Using cv2.setNumThreads() and checking cv2.useOptimized()",
+      "Using Python's global interpreter lock (GIL) bypass decorators",
+      "Wrapping OpenCV calls in asyncio event loops",
+      "Instantiating a separate cv2 context per thread"
+    ],
+    "correctAnswer": "Using cv2.setNumThreads() and checking cv2.useOptimized()",
+    "topic": "Core Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the principle behind the FAST corner detector?",
+    "options": [
+      "It examines a circle of 16 pixels around a candidate point to see if a contiguous set of pixels are significantly brighter or darker than the center",
+      "It computes the eigenvalues of the second-moment matrix (structure tensor) at every pixel",
+      "It builds scale-space extrema using Difference of Gaussians (DoG) pyramids",
+      "It calculates image gradients in orthogonal directions and finds local maxima"
+    ],
+    "correctAnswer": "It examines a circle of 16 pixels around a candidate point to see if a contiguous set of pixels are significantly brighter or darker than the center",
+    "topic": "Feature Detection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What class is used to track arbitrary objects in subsequent video frames using correlation filters (e.g., CSRT or KCF)?",
+    "options": [
+      "cv2.TrackerCSRT_create()",
+      "cv2.ObjectTracker()",
+      "cv2.VideoTracker()",
+      "cv2.TrackerKLT()"
+    ],
+    "correctAnswer": "cv2.TrackerCSRT_create()",
+    "topic": "Video Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function performs phase correlation to calculate the translational offset between two images?",
+    "options": [
+      "cv2.phaseCorrelate()",
+      "cv2.fftMatch()",
+      "cv2.crossCorrelation()",
+      "cv2.imageOffset()"
+    ],
+    "correctAnswer": "cv2.phaseCorrelate()",
+    "topic": "Image Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the Discrete Fourier Transform (DFT) of an array?",
+    "options": [
+      "cv2.dft()",
+      "cv2.fft()",
+      "cv2.fourierTransform()",
+      "cv2.calcDFT()"
+    ],
+    "correctAnswer": "cv2.dft()",
+    "topic": "Image Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the inverse Discrete Fourier Transform (IDFT)?",
+    "options": [
+      "cv2.idft()",
+      "cv2.inverseDFT()",
+      "cv2.ifft()",
+      "cv2.dftInverse()"
+    ],
+    "correctAnswer": "cv2.idft()",
+    "topic": "Image Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to solve a linear least-squares or overdetermined system of equations ($AX = B$)?",
+    "options": [
+      "cv2.solve()",
+      "cv2.leastSquares()",
+      "cv2.matrixSolve()",
+      "cv2.linAlgSolve()"
+    ],
+    "correctAnswer": "cv2.solve()",
+    "topic": "Core Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function performs Singular Value Decomposition (SVD) of a matrix?",
+    "options": [
+      "cv2.SVDecomp()",
+      "cv2.svd()",
+      "cv2.matrixSVD()",
+      "cv2.computeSVD()"
+    ],
+    "correctAnswer": "cv2.SVDecomp()",
+    "topic": "Core Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the purpose of cv2.inpaint()?",
+    "options": [
+      "To reconstruct damaged or missing image areas using neighboring pixels (inpainting)",
+      "To fill enclosed contours with solid colors or gradients",
+      "To seamlessly blend two overlapping panoramic images",
+      "To remove lens flare and chromatic aberration artifacts"
+    ],
+    "correctAnswer": "To reconstruct damaged or missing image areas using neighboring pixels (inpainting)",
+    "topic": "Image Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "Which algorithm is commonly used for stitching multiple photographs into a panoramic mosaic in OpenCV?",
+    "options": [
+      "cv2.Stitcher_create()",
+      "cv2.Panorama()",
+      "cv2.ImageStitcher()",
+      "cv2.createStitcher()"
+    ],
+    "correctAnswer": "cv2.Stitcher_create()",
+    "topic": "Stitching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function evaluates the quality of edge preservation or structural similarity, or can be used for template matching metrics like normalized cross-correlation?",
+    "options": [
+      "cv2.matchTemplate() parameter flags (e.g., cv2.TM_CCOEFF_NORMED)",
+      "cv2.structuralSimilarity()",
+      "cv2.evaluateQuality()",
+      "cv2.compareSSIM()"
+    ],
+    "correctAnswer": "cv2.matchTemplate() parameter flags (e.g., cv2.TM_CCOEFF_NORMED)",
+    "topic": "Template Matching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes connected components labeling for a binary image?",
+    "options": [
+      "cv2.connectedComponents()",
+      "cv2.labelComponents()",
+      "cv2.findComponents()",
+      "cv2.componentAnalysis()"
+    ],
+    "correctAnswer": "cv2.connectedComponents()",
+    "topic": "Image Segmentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What variant of connected components also returns statistics like bounding boxes, areas, and centroids for each label?",
+    "options": [
+      "cv2.connectedComponentsWithStats()",
+      "cv2.connectedComponentsStats()",
+      "cv2.componentStats()",
+      "cv2.labelWithStats()"
+    ],
+    "correctAnswer": "cv2.connectedComponentsWithStats()",
+    "topic": "Image Segmentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What class in OpenCV implements training and predicting using Random Trees / Random Forests?",
+    "options": [
+      "cv2.ml.RTrees_create()",
+      "cv2.RandomForest()",
+      "cv2.ml.RandomTrees()",
+      "cv2.RTrees()"
+    ],
+    "correctAnswer": "cv2.ml.RTrees_create()",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What class implements Support Vector Machines (SVM) in OpenCV's machine learning module?",
+    "options": [
+      "cv2.ml.SVM_create()",
+      "cv2.SVM()",
+      "cv2.ml.SupportVectorMachine()",
+      "cv2.SVM_create()"
+    ],
+    "correctAnswer": "cv2.ml.SVM_create()",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What class implements K-Nearest Neighbors (KNN) classification and regression in OpenCV?",
+    "options": [
+      "cv2.ml.KNearest_create()",
+      "cv2.KNN()",
+      "cv2.ml.KNN_create()",
+      "cv2.KNearest()"
+    ],
+    "correctAnswer": "cv2.ml.KNearest_create()",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function performs K-Means clustering on a set of data points (e.g., pixel colors for quantization)?",
+    "options": [
+      "cv2.kmeans()",
+      "cv2.ml.KMeans()",
+      "cv2.clusterKMeans()",
+      "cv2.cluster()"
+    ],
+    "correctAnswer": "cv2.kmeans()",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the Principal Component Analysis (PCA) subspace for a set of vectors?",
+    "options": [
+      "cv2.PCACompute()",
+      "cv2.pca()",
+      "cv2.computePCA()",
+      "cv2.PCA()"
+    ],
+    "correctAnswer": "cv2.PCACompute()",
+    "topic": "Core Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the primary function used to train and recognize faces using Local Binary Patterns Histograms (LBPH)?",
+    "options": [
+      "cv2.face.LBPHFaceRecognizer_create()",
+      "cv2.LBPH_create()",
+      "cv2.face.createLBPHFaceRecognizer()",
+      "cv2.face.LBPH()"
+    ],
+    "correctAnswer": "cv2.face.LBPHFaceRecognizer_create()",
+    "topic": "Object Detection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "How does cv2.EM (Expectation-Maximization) handle clustering in OpenCV?",
+    "options": [
+      "Estimating parameters of Gaussian mixture models iteratively",
+      "Performing hard K-means assignment followed by mean calculation",
+      "Using hierarchical agglomerative tree clustering",
+      "Fitting polynomial regression curves to data scatter plots"
+    ],
+    "correctAnswer": "Estimating parameters of Gaussian mixture models iteratively",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to calculate the dense optical flow pyramid representations efficiently?",
+    "options": [
+      "cv2.buildOpticalFlowPyramid()",
+      "cv2.createPyramid()",
+      "cv2.opticalFlowPyramid()",
+      "cv2.pyramidScale()"
+    ],
+    "correctAnswer": "cv2.buildOpticalFlowPyramid()",
+    "topic": "Video Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the function of cv2.watershed() when applied after cv2.distanceTransform() on thresholded binary images?",
+    "options": [
+      "To separate touching or overlapping objects (marker-based watershed segmentation)",
+      "To smooth out jagged object boundaries",
+      "To compute skeleton lines of binary shapes",
+      "To fill holes inside segmented blobs"
+    ],
+    "correctAnswer": "To separate touching or overlapping objects (marker-based watershed segmentation)",
+    "topic": "Image Segmentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What is the main advantage of using cv2.cuda module functions?",
+    "options": [
+      "Accelerated image processing execution on NVIDIA graphics processing units",
+      "Automatic conversion of NumPy arrays to PyTorch tensors",
+      "Built-in support for distributed cluster computing over MPI",
+      "Lossless compression of video streams directly in memory"
+    ],
+    "correctAnswer": "Accelerated image processing execution on NVIDIA graphics processing units",
+    "topic": "Core Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function computes the generalized Hough transform or shape context distance?",
+    "options": [
+      "cv2.createShapeContextDistanceExtractor()",
+      "cv2.shapeMatch()",
+      "cv2.generalizedHough()",
+      "cv2.shapeDistance()"
+    ],
+    "correctAnswer": "cv2.createShapeContextDistanceExtractor()",
+    "topic": "Feature Matching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenCV",
+    "question": "What function is used to evaluate the reprojection error during camera calibration?",
+    "options": [
+      "cv2.norm() comparing projected points with detected corner points",
+      "cv2.calibError()",
+      "cv2.evaluateCalibration()",
+      "cv2.reprojectionError()"
+    ],
+    "correctAnswer": "cv2.norm() comparing projected points with detected corner points",
+    "topic": "Calib3d",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

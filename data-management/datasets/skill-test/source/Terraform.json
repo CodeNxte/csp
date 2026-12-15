@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Terraform",
+    "question": "What is the primary file extension used for Terraform configuration files?",
+    "options": [
+      ".tf",
+      ".json",
+      ".yaml",
+      ".ter"
+    ],
+    "correctAnswer": ".tf",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command is used to initialize a new or existing Terraform working directory?",
+    "options": [
+      "terraform start",
+      "terraform init",
+      "terraform setup",
+      "terraform begin"
+    ],
+    "correctAnswer": "terraform init",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command creates an execution plan and shows what actions Terraform will take?",
+    "options": [
+      "terraform run",
+      "terraform check",
+      "terraform plan",
+      "terraform preview"
+    ],
+    "correctAnswer": "terraform plan",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command is used to apply the changes required to reach the desired state of the configuration?",
+    "options": [
+      "terraform execute",
+      "terraform apply",
+      "terraform deploy",
+      "terraform push"
+    ],
+    "correctAnswer": "terraform apply",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What language is used to write Terraform configurations by default?",
+    "options": [
+      "JSON",
+      "YAML",
+      "HCL",
+      "XML"
+    ],
+    "correctAnswer": "HCL",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command destroys the infrastructure managed by your Terraform configuration?",
+    "options": [
+      "terraform delete",
+      "terraform remove",
+      "terraform destroy",
+      "terraform teardown"
+    ],
+    "correctAnswer": "terraform destroy",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the name of the file where Terraform stores state data by default?",
+    "options": [
+      "terraform.tfstate",
+      "state.json",
+      "terraform.state",
+      "config.tfstate"
+    ],
+    "correctAnswer": "terraform.tfstate",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which block type is used to declare a piece of infrastructure, such as a virtual machine or network?",
+    "options": [
+      "module",
+      "resource",
+      "provider",
+      "variable"
+    ],
+    "correctAnswer": "resource",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which block type is used to configure the plugins that Terraform uses to manage infrastructure?",
+    "options": [
+      "plugin",
+      "provider",
+      "source",
+      "backend"
+    ],
+    "correctAnswer": "provider",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which block type is used to define input parameters for a Terraform module or configuration?",
+    "options": [
+      "input",
+      "parameter",
+      "variable",
+      "argument"
+    ],
+    "correctAnswer": "variable",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which block type is used to define values returned by a module that can be used elsewhere?",
+    "options": [
+      "output",
+      "return",
+      "export",
+      "result"
+    ],
+    "correctAnswer": "output",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What company created and maintains Terraform?",
+    "options": [
+      "Amazon",
+      "Microsoft",
+      "HashiCorp",
+      "Google"
+    ],
+    "correctAnswer": "HashiCorp",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command is used to format Terraform configuration files to a canonical standard?",
+    "options": [
+      "terraform format",
+      "terraform style",
+      "terraform fmt",
+      "terraform lint"
+    ],
+    "correctAnswer": "terraform fmt",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command is used to check Terraform configuration files for syntax errors?",
+    "options": [
+      "terraform check",
+      "terraform validate",
+      "terraform test",
+      "terraform verify"
+    ],
+    "correctAnswer": "terraform validate",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the primary registry where publicly available Terraform providers and modules are hosted?",
+    "options": [
+      "GitHub",
+      "Terraform Registry",
+      "HashiHub",
+      "Docker Hub"
+    ],
+    "correctAnswer": "Terraform Registry",
+    "topic": "Registry",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you reference an attribute of a resource named 'aws_instance' with the local name 'web'?",
+    "options": [
+      "aws_instance.web.id",
+      "resource.aws_instance.web.id",
+      "$aws_instance.web.id",
+      "web.aws_instance.id"
+    ],
+    "correctAnswer": "aws_instance.web.id",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the extension of the lock file automatically generated during 'terraform init'?",
+    "options": [
+      ".lock",
+      ".tfstate.lock",
+      ".hcl.lock",
+      ".terraform.lock.hcl"
+    ],
+    "correctAnswer": ".terraform.lock.hcl",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which data type is NOT natively supported in Terraform variables?",
+    "options": [
+      "string",
+      "number",
+      "boolean",
+      "character"
+    ],
+    "correctAnswer": "character",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command displays a human-readable output from a state file?",
+    "options": [
+      "terraform show",
+      "terraform view",
+      "terraform read",
+      "terraform display"
+    ],
+    "correctAnswer": "terraform show",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command lists all resources tracked in the current Terraform state?",
+    "options": [
+      "terraform list",
+      "terraform state list",
+      "terraform resources",
+      "terraform show-state"
+    ],
+    "correctAnswer": "terraform state list",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What does HCL stand for?",
+    "options": [
+      "HashiCorp Configuration Language",
+      "Hypertext Configuration Logic",
+      "High-level Cloud Language",
+      "HashiCorp Cloud Link"
+    ],
+    "correctAnswer": "HashiCorp Configuration Language",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which block type is used to query data from outside the Terraform configuration?",
+    "options": [
+      "source",
+      "query",
+      "data",
+      "external"
+    ],
+    "correctAnswer": "data",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which block type is used to group resources together and reuse configuration code?",
+    "options": [
+      "template",
+      "module",
+      "package",
+      "bundle"
+    ],
+    "correctAnswer": "module",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which built-in function can be used to convert a string to lowercase in Terraform?",
+    "options": [
+      "lower()",
+      "to_lower()",
+      "downcase()",
+      "string_lower()"
+    ],
+    "correctAnswer": "lower()",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the default filename for variable definitions loaded automatically by Terraform?",
+    "options": [
+      "variables.tf",
+      "terraform.tfvars",
+      "config.tfvars",
+      "vars.tf"
+    ],
+    "correctAnswer": "terraform.tfvars",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you write a single-line comment in HCL?",
+    "options": [
+      "// comment",
+      "/* comment */",
+      "# comment",
+      "Both // and #"
+    ],
+    "correctAnswer": "Both // and #",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command removes a resource from the Terraform state without deleting the actual infrastructure?",
+    "options": [
+      "terraform delete",
+      "terraform state rm",
+      "terraform untrack",
+      "terraform forget"
+    ],
+    "correctAnswer": "terraform state rm",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which flag is used with 'terraform apply' to skip the interactive approval prompt?",
+    "options": [
+      "-y",
+      "-f",
+      "--force",
+      "-auto-approve"
+    ],
+    "correctAnswer": "-auto-approve",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What type of tool is Terraform considered to be?",
+    "options": [
+      "Configuration Management",
+      "Container Orchestrator",
+      "Infrastructure as Code (IaC)",
+      "CI/CD Pipeline"
+    ],
+    "correctAnswer": "Infrastructure as Code (IaC)",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which environment variable can be used to pass credentials or configuration values to providers automatically?",
+    "options": [
+      "TF_VAR_",
+      "TERRAFORM_",
+      "TF_CONFIG_",
+      "CLOUD_VAR_"
+    ],
+    "correctAnswer": "TF_VAR_",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the 'terraform refresh' command?",
+    "options": [
+      "Updates the state file with real-world infrastructure metadata",
+      "Downloads new provider plugins",
+      "Recreates all resources from scratch",
+      "Clears the local cache"
+    ],
+    "correctAnswer": "Updates the state file with real-world infrastructure metadata",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How can you prevent a resource from being destroyed when running 'terraform destroy'?",
+    "options": [
+      "lock = true",
+      "lifecycle { prevent_destroy = true }",
+      "protect = true",
+      "prevent_delete = true"
+    ],
+    "correctAnswer": "lifecycle { prevent_destroy = true }",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is a remote backend in Terraform primarily used for?",
+    "options": [
+      "Hosting provider plugins",
+      "Storing state files securely and allowing team collaboration",
+      "Compiling HCL code into JSON",
+      "Managing cloud provider API keys"
+    ],
+    "correctAnswer": "Storing state files securely and allowing team collaboration",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the 'count' meta-argument in Terraform?",
+    "options": [
+      "Limits the maximum number of API requests",
+      "Creates multiple instances of a resource based on a number or condition",
+      "Counts how many lines of code are in a file",
+      "Tracks the number of state backups"
+    ],
+    "correctAnswer": "Creates multiple instances of a resource based on a number or condition",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you access individual elements when using the 'count' meta-argument on a resource named 'aws_instance' with local name 'server'?",
+    "options": [
+      "aws_instance.server[0]",
+      "aws_instance.server.0",
+      "aws_instance.server(0)",
+      "aws_instance.server.index(0)"
+    ],
+    "correctAnswer": "aws_instance.server[0]",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What does the 'for_each' meta-argument accept as input?",
+    "options": [
+      "A boolean value only",
+      "A map or a set of strings",
+      "An integer representing the count",
+      "A function name"
+    ],
+    "correctAnswer": "A map or a set of strings",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which lifecycle meta-argument tells Terraform to create a new replacement resource before destroying the old one?",
+    "options": [
+      "replace_first = true",
+      "create_before_destroy = true",
+      "swap_order = true",
+      "new_before_old = true"
+    ],
+    "correctAnswer": "create_before_destroy = true",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you explicitly declare a dependency between two resources that do not share an implicit reference?",
+    "options": [
+      "depends_on",
+      "link_to",
+      "required_resources",
+      "after"
+    ],
+    "correctAnswer": "depends_on",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the primary function of workspaces in Terraform?",
+    "options": [
+      "To switch between different cloud providers",
+      "To maintain multiple separate instances of state data for the same configuration",
+      "To run Terraform commands in parallel containers",
+      "To store sensitive environment secrets"
+    ],
+    "correctAnswer": "To maintain multiple separate instances of state data for the same configuration",
+    "topic": "Workspaces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command is used to import existing infrastructure into a Terraform state file?",
+    "options": [
+      "terraform adopt",
+      "terraform import",
+      "terraform sync",
+      "terraform attach"
+    ],
+    "correctAnswer": "terraform import",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How can you mark an output value as sensitive so its value is hidden in CLI output?",
+    "options": [
+      "hidden = true",
+      "secure = true",
+      "sensitive = true",
+      "private = true"
+    ],
+    "correctAnswer": "sensitive = true",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the 'terraform taint' command (deprecated in favor of -replace)?",
+    "options": [
+      "Marks a resource to be destroyed and recreated on the next apply",
+      "Deletes a resource immediately",
+      "Encrypts the state file",
+      "Disables provider logging"
+    ],
+    "correctAnswer": "Marks a resource to be destroyed and recreated on the next apply",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which block is used to specify required versions of Terraform and its providers?",
+    "options": [
+      "terraform { required_version ... }",
+      "versions { ... }",
+      "provider_config { ... }",
+      "settings { ... }"
+    ],
+    "correctAnswer": "terraform { required_version ... }",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is a local value in Terraform (`locals`) used for?",
+    "options": [
+      "Storing temporary secrets in plaintext",
+      "Assigning a name to an expression or value to avoid repetition",
+      "Defining persistent state variables",
+      "Connecting to local Docker daemons"
+    ],
+    "correctAnswer": "Assigning a name to an expression or value to avoid repetition",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What does the 'terraform graph' command generate?",
+    "options": [
+      "A visual graph of CPU usage during apply",
+      "A DOT-format representation of the dependency graph of resources",
+      "A chart showing deployment time history",
+      "An architectural diagram of cloud networks"
+    ],
+    "correctAnswer": "A DOT-format representation of the dependency graph of resources",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you reference an output variable from a child module named 'vpc'?",
+    "options": [
+      "module.vpc.output_name",
+      "vpc.output_name",
+      "output.vpc.output_name",
+      "child.vpc.output_name"
+    ],
+    "correctAnswer": "module.vpc.output_name",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the function of the 'dynamic' block in Terraform?",
+    "options": [
+      "To dynamically load provider plugins at runtime",
+      "To generate repeatable nested configuration blocks (like ingress rules) programmatically",
+      "To fetch data from external APIs",
+      "To automatically scale resources up and down"
+    ],
+    "correctAnswer": "To generate repeatable nested configuration blocks (like ingress rules) programmatically",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which expression checks if a specific element exists in a list?",
+    "options": [
+      "contains(list, element)",
+      "exists(list, element)",
+      "has(list, element)",
+      "in_list(list, element)"
+    ],
+    "correctAnswer": "contains(list, element)",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What happens during a Terraform plan phase if a resource attribute is marked as computed (e.g., cloud-assigned IP)?",
+    "options": [
+      "Terraform throws a syntax error",
+      "Terraform marks it as known only after apply",
+      "Terraform sets it to null permanently",
+      "Terraform prompts the user for a value"
+    ],
+    "correctAnswer": "Terraform marks it as known only after apply",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How can you pass a variable definition file with a non-standard name during 'terraform apply'?",
+    "options": [
+      "-file=<filename>",
+      "-var-file=<filename>",
+      "-config=<filename>",
+      "-vars=<filename>"
+    ],
+    "correctAnswer": "-var-file=<filename>",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the 'ignore_changes' lifecycle argument?",
+    "options": [
+      "Prevents Terraform from planning or applying updates to specific resource attributes",
+      "Ignores syntax errors in specific files",
+      "Skips checking provider version updates",
+      "Disables logging for specific resources"
+    ],
+    "correctAnswer": "Prevents Terraform from planning or applying updates to specific resource attributes",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command allows you to output raw state data or specific values from the state without parsing JSON manually?",
+    "options": [
+      "terraform output",
+      "terraform print",
+      "terraform state get",
+      "terraform export"
+    ],
+    "correctAnswer": "terraform output",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is a Terraform provider alias used for?",
+    "options": [
+      "To rename a resource in the state file",
+      "To configure and use multiple instances of the same provider with different settings or credentials",
+      "To create shortcuts for long CLI commands",
+      "To alias modules for reusability"
+    ],
+    "correctAnswer": "To configure and use multiple instances of the same provider with different settings or credentials",
+    "topic": "Providers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which function merges multiple maps together into a single map?",
+    "options": [
+      "combine()",
+      "merge()",
+      "join_maps()",
+      "union()"
+    ],
+    "correctAnswer": "merge()",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the 'terraform state mv' command?",
+    "options": [
+      "Moves the state file to a different S3 bucket",
+      "Renames or moves a resource address within the state without modifying actual infrastructure",
+      "Moves variables between files",
+      "Transfers ownership of a workspace"
+    ],
+    "correctAnswer": "Renames or moves a resource address within the state without modifying actual infrastructure",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you specify validation rules for an input variable?",
+    "options": [
+      "Using a validation block with a condition and error_message",
+      "Using a regex constraint inside the type definition",
+      "Using an assert argument",
+      "Using a check block"
+    ],
+    "correctAnswer": "Using a validation block with a condition and error_message",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the role of a null_resource in Terraform?",
+    "options": [
+      "It acts as a placeholder resource that does nothing, often used for triggering local-exec provisions",
+      "It deletes all orphan resources in the cloud",
+      "It clears the state cache",
+      "It serves as a mock provider for testing"
+    ],
+    "correctAnswer": "It acts as a placeholder resource that does nothing, often used for triggering local-exec provisions",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "Which command runs a plan and saves the execution plan to a file for later application?",
+    "options": [
+      "terraform plan -save=plan.out",
+      "terraform plan -out=tfplan",
+      "terraform save plan.out",
+      "terraform build -output=plan"
+    ],
+    "correctAnswer": "terraform plan -out=tfplan",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What does the 'templatefile' function do?",
+    "options": [
+      "Creates a new Terraform configuration template",
+      "Reads a file and replaces template variables with values passed in an object",
+      "Converts JSON templates to HCL",
+      "Generates documentation from comments"
+    ],
+    "correctAnswer": "Reads a file and replaces template variables with values passed in an object",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How does Terraform handle state locking when using a backend like AWS S3 with DynamoDB?",
+    "options": [
+      "DynamoDB automatically locks the S3 bucket during state modifications to prevent concurrent writes",
+      "S3 locks the state file using native file system locks",
+      "Terraform uses local file locking on the developer's machine",
+      "State locking must be handled manually via CLI flags"
+    ],
+    "correctAnswer": "DynamoDB automatically locks the S3 bucket during state modifications to prevent concurrent writes",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the precise evaluation order of Terraform configuration files in a directory?",
+    "options": [
+      "Alphabetical order of filenames",
+      "Top to bottom within each file, and files are evaluated in arbitrary order as a dependency graph",
+      "Chronological order based on file creation date",
+      "Strictly numerical prefix order"
+    ],
+    "correctAnswer": "Top to bottom within each file, and files are evaluated in arbitrary order as a dependency graph",
+    "topic": "Syntax",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you handle sensitive input variables in child modules so they are not exposed in plaintext logs?",
+    "options": [
+      "Declare them as sensitive = true in the variable block of the child module",
+      "Mark the module block as sensitive",
+      "Use environment variables only",
+      "Terraform automatically encrypts all module variables"
+    ],
+    "correctAnswer": "Declare them as sensitive = true in the variable block of the child module",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the 'moved' block introduced in Terraform 1.1?",
+    "options": [
+      "To refactor resource addresses in configuration and automatically update state during apply",
+      "To move state files between different S3 backends",
+      "To migrate workspaces to a different backend",
+      "To transfer modules between registries"
+    ],
+    "correctAnswer": "To refactor resource addresses in configuration and automatically update state during apply",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the primary difference between `for_each` on a resource with a set vs. a map regarding resource addressing?",
+    "options": [
+      "Sets use string values as keys (e.g., `aws_instance.foo[\"bar\"]`), while maps use map keys",
+      "Sets use integer indices (0, 1, 2), while maps use keys",
+      "There is no difference in addressing",
+      "Sets cannot be used with resources"
+    ],
+    "correctAnswer": "Sets use string values as keys (e.g., `aws_instance.foo[\"bar\"]`), while maps use map keys",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How does Terraform's DAG (Directed Acyclic Graph) builder handle circular dependencies?",
+    "options": [
+      "It resolves them by breaking the cycle randomly",
+      "It throws an error during the graph construction phase because cycles are invalid",
+      "It executes them sequentially",
+      "It ignores one of the dependencies"
+    ],
+    "correctAnswer": "It throws an error during the graph construction phase because cycles are invalid",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the 'precondition' and 'postcondition' blocks in Terraform?",
+    "options": [
+      "To validate custom assumptions about data before or after a resource or output is evaluated",
+      "To run unit tests on Terraform code",
+      "To check if cloud provider APIs are online",
+      "To enforce IAM policies"
+    ],
+    "correctAnswer": "To validate custom assumptions about data before or after a resource or output is evaluated",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "When writing a custom provider or working with complex JSON payloads, which function parses a JSON string into a Terraform structural value?",
+    "options": [
+      "jsondecode()",
+      "parsejson()",
+      "json_to_hcl()",
+      "decode_json()"
+    ],
+    "correctAnswer": "jsondecode()",
+    "topic": "Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the effect of using `-lock=false` with 'terraform apply'?",
+    "options": [
+      "Disables state locking, risking concurrent modifications and state corruption if multiple users run applies simultaneously",
+      "Disables resource locking in the cloud provider",
+      "Locks all modules against updates",
+      "Prevents variables from being modified"
+    ],
+    "correctAnswer": "Disables state locking, risking concurrent modifications and state corruption if multiple users run applies simultaneously",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How can you reference a resource that was created in a completely different Terraform workspace or state file?",
+    "options": [
+      "Using the 'terraform_remote_state' data source",
+      "Using global variables",
+      "Using cross-workspace references directly by name",
+      "It is not possible to reference other states"
+    ],
+    "correctAnswer": "Using the 'terraform_remote_state' data source",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What happens to provisioners (`local-exec`, `remote-exec`) in Terraform's design philosophy?",
+    "options": [
+      "They are encouraged as the primary configuration mechanism",
+      "They are considered a last resort when configuration management tools or provider features are unavailable",
+      "They are deprecated and completely removed",
+      "They run before any resource is planned"
+    ],
+    "correctAnswer": "They are considered a last resort when configuration management tools or provider features are unavailable",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the function of the `epsilon` or provider version constraints operators like `~>`?",
+    "options": [
+      "Allows rightmost version component to increment (e.g., `~> 1.2.0` allows `1.2.8` but not `1.3.0`)",
+      "Exact version match only",
+      "Allows any version greater than or equal",
+      "Allows major version updates"
+    ],
+    "correctAnswer": "Allows rightmost version component to increment (e.g., `~> 1.2.0` allows `1.2.8` but not `1.3.0`)",
+    "topic": "Providers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How does Terraform determine if a resource needs to be replaced rather than updated in-place during a plan?",
+    "options": [
+      "Based on the provider's schema definition indicating that changing a specific attribute forces a new resource",
+      "Whenever any attribute value changes",
+      "Based on user input prompts",
+      "Randomly assigned by the DAG"
+    ],
+    "correctAnswer": "Based on the provider's schema definition indicating that changing a specific attribute forces a new resource",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the `check` block introduced in Terraform 1.5?",
+    "options": [
+      "To define custom assertions that run after every apply to validate ongoing infrastructure health without failing the apply",
+      "To run static code analysis on HCL",
+      "To check provider syntax",
+      "To test network connectivity"
+    ],
+    "correctAnswer": "To define custom assertions that run after every apply to validate ongoing infrastructure health without failing the apply",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the `for` expression in Terraform?",
+    "options": [
+      "To construct complex types (lists, maps, sets) by transforming existing collections",
+      "To create loops for resource creation (superseding count)",
+      "To iterate through CLI commands",
+      "To define conditional statements"
+    ],
+    "correctAnswer": "To construct complex types (lists, maps, sets) by transforming existing collections",
+    "topic": "Syntax",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How does `terraform apply` behave when executing a saved plan file (`terraform apply tfplan`)?",
+    "options": [
+      "It re-runs the refresh phase and may plan new changes",
+      "It applies the exact changes recorded in the plan file without re-running the plan or prompting for confirmation",
+      "It prompts the user to verify each resource",
+      "It validates the plan against a live cloud state first"
+    ],
+    "correctAnswer": "It applies the exact changes recorded in the plan file without re-running the plan or prompting for confirmation",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the primary risk of manually editing a Terraform `.tfstate` JSON file?",
+    "options": [
+      "Syntax errors or broken resource graphs can corrupt the state, causing Terraform to lose track of real infrastructure",
+      "Terraform will automatically overwrite your edits with defaults",
+      "It will cause the cloud provider to delete all resources",
+      "It invalidates the HCL configuration files"
+    ],
+    "correctAnswer": "Syntax errors or broken resource graphs can corrupt the state, causing Terraform to lose track of real infrastructure",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the `experiment` block within `terraform { experiments = [...] }` in older or current versions?",
+    "options": [
+      "To opt-in to experimental language features or behaviors before they become official standards",
+      "To test beta cloud provider APIs",
+      "To run unstable third-party modules",
+      "To enable experimental CLI debugging"
+    ],
+    "correctAnswer": "To opt-in to experimental language features or behaviors before they become official standards",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How can you extract a subset of elements from a map based on a condition using a `for` expression?",
+    "options": [
+      "`{for k, v in var.map : k => v if v > 10}`",
+      "`[for v in var.map if v > 10]`",
+      "`filter(var.map, v => v > 10)`",
+      "`select(var.map, v > 10)`"
+    ],
+    "correctAnswer": "`{for k, v in var.map : k => v if v > 10}`",
+    "topic": "Syntax",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the mechanism behind Terraform provider plugin communication?",
+    "options": [
+      "gRPC protocol over a local-loopback subprocess interface",
+      "Direct C++ function linking",
+      "REST HTTP API calls",
+      "Shared memory pointers"
+    ],
+    "correctAnswer": "gRPC protocol over a local-loopback subprocess interface",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What does `terraform state pull` do?",
+    "options": [
+      "Downloads and outputs the remote state file contents to stdout",
+      "Pulls state from a local backup",
+      "Downloads missing provider plugins",
+      "Pulls changes from git repository"
+    ],
+    "correctAnswer": "Downloads and outputs the remote state file contents to stdout",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How do you manage provider configurations across different modules when using provider aliases?",
+    "options": [
+      "Pass providers explicitly using the `providers` argument within the module block",
+      "Providers automatically inherit aliases across modules",
+      "Set environment variables for each module",
+      "Declare the provider inside every child module"
+    ],
+    "correctAnswer": "Pass providers explicitly using the `providers` argument within the module block",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the `zcl` or base64 and cryptographic functions like `filesha256()`?",
+    "options": [
+      "To compute hashes of local files, often used to trigger updates when script or configuration contents change",
+      "To encrypt state files locally",
+      "To generate secure passwords for cloud instances",
+      "To sign provider binaries"
+    ],
+    "correctAnswer": "To compute hashes of local files, often used to trigger updates when script or configuration contents change",
+    "topic": "Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is a major limitation of using Terraform workspaces for multi-environment management (e.g., dev, prod)?",
+    "options": [
+      "All workspaces share the same backend configuration and code, making it difficult to apply different variable sets or access controls per environment compared to separate directory structures",
+      "Workspaces cannot be deleted once created",
+      "Workspaces do not support state locking",
+      "Workspaces only work with local backends"
+    ],
+    "correctAnswer": "All workspaces share the same backend configuration and code, making it difficult to apply different variable sets or access controls per environment compared to separate directory structures",
+    "topic": "Workspaces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How does Terraform's `element()` function behave if you request an index that is out of bounds?",
+    "options": [
+      "It wraps around using a modulo operation on the list length",
+      "It throws a fatal error and halts execution",
+      "It returns null",
+      "It returns an empty string"
+    ],
+    "correctAnswer": "It wraps around using a modulo operation on the list length",
+    "topic": "Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the function of `terraform apply -replace=\"aws_instance.web\"`?",
+    "options": [
+      "Forces the destruction and recreation of the specified resource during the apply phase",
+      "Replaces the resource in the state file with a different resource ID",
+      "Replaces the provider plugin version",
+      "Replaces the backend configuration"
+    ],
+    "correctAnswer": "Forces the destruction and recreation of the specified resource during the apply phase",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "How can you suppress sensitive output values from being recorded in logs when debugging?",
+    "options": [
+      "Set TF_LOG=TRACE while ensuring outputs are marked sensitive (though trace logs may still redact or expose data depending on provider implementation)",
+      "Set TF_LOG_PATH to null",
+      "Use the -no-log flag",
+      "Sensitive values are never logged under any circumstances"
+    ],
+    "correctAnswer": "Set TF_LOG=TRACE while ensuring outputs are marked sensitive (though trace logs may still redact or expose data depending on provider implementation)",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What is the purpose of the `identity` or provider-level metadata blocks in advanced Terraform configurations?",
+    "options": [
+      "To manage authentication assumptions and provider-specific session parameters",
+      "To define user IAM permissions",
+      "To track team member access",
+      "To store SSH keys"
+    ],
+    "correctAnswer": "To manage authentication assumptions and provider-specific session parameters",
+    "topic": "Providers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "What does the `try()` function do in Terraform?",
+    "options": [
+      "Evaluates all of its expressions in order and returns the value of the first expression that succeeds without producing an error",
+      "Attempts to run a shell command",
+      "Tests network connectivity to a provider",
+      "Retries failed API calls automatically"
+    ],
+    "correctAnswer": "Evaluates all of its expressions in order and returns the value of the first expression that succeeds without producing an error",
+    "topic": "Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Terraform",
+    "question": "When constructing a reusable module, why is it considered a best practice to avoid hardcoding provider blocks inside the module?",
+    "options": [
+      "It prevents the module from being used with multiple provider aliases or different provider configurations in the root module",
+      "It causes syntax errors in Terraform v1.0+",
+      "It prevents the module from downloading dependencies",
+      "It disables state locking"
+    ],
+    "correctAnswer": "It prevents the module from being used with multiple provider aliases or different provider configurations in the root module",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

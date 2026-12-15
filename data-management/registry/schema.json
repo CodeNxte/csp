@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DatasetRegistry",
+  "description": "Schema definition for CareerSphereAI central dataset registry",
+  "type": "object",
+  "required": ["version", "updatedAt", "datasets"],
+  "properties": {
+    "version": { "type": "string" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "category",
+          "sources",
+          "targetModel",
+          "uniqueKeys",
+          "importMode",
+          "enabled",
+          "requiredForProduction",
+          "importerKey"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "sources": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "targetModel": { "type": "string" },
+          "uniqueKeys": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "dedupeStrategy": {
+            "type": "string",
+            "enum": ["unique_field", "composite", "normalized", "relational"]
+          },
+          "importMode": {
+            "type": "string",
+            "enum": ["upsert", "insert_skip", "replace"]
+          },
+          "importerKey": { "type": "string" },
+          "enabled": { "type": "boolean" },
+          "requiredForProduction": { "type": "boolean" },
+          "expectedMinRecords": { "type": "number" },
+          "allowDeletion": { "type": "boolean" },
+          "version": { "type": "string" }
+        }
+      }
+    }
+  }
+}

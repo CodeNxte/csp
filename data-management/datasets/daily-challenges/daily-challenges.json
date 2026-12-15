@@ -1,0 +1,452 @@
+[
+  {
+    "day": 1,
+    "title": "The Cryptic Cipher Trace",
+    "type": "puzzle",
+    "topic": "OSINT & Logic Riddle",
+    "description": "Decode the hidden coordinate logic buried in system logs and find the core flag format.",
+    "instructions": "Analyze the text pattern, search for obfuscated decoding techniques across open documentation, and enter the exact string solution.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "A server log outputs the hex string '436172656572537068657265'. Convert this hexadecimal stream into standard ASCII text string format.",
+      "expectedAnswerPattern": "CareerSphere"
+    },
+    "xpReward": 100,
+    "status": "active"
+  },
+  {
+    "day": 2,
+    "title": "The Deadlock Paradox",
+    "type": "technical_riddle",
+    "topic": "Concurrency & OS",
+    "description": "Four threads compete for three database locks. Find the mathematical probability of a permanent deadlock state.",
+    "instructions": "Research classic operating system synchronization theorems and enter the exact numerical percentage or fraction value.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "In a resource allocation graph with cyclic dependencies involving 4 processes and 3 identical instances of a resource, what is the minimum number of active locks required to guarantee a safe state?",
+      "expectedAnswerPattern": "2"
+    },
+    "xpReward": 120,
+    "status": "active"
+  },
+  {
+    "day": 3,
+    "title": "Lexical Etymology Hunt",
+    "type": "verbal_puzzle",
+    "topic": "Etymology & Linguistics",
+    "description": "Uncover the rare root word origin behind modern software engineering architectural terminology.",
+    "instructions": "Search historical computing and architectural lexicons to identify the Greek root word meaning 'to steer or govern a ship' from which 'cybernetics' and 'cyber' originate.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "What is the ancient Greek root word (transliterated in English lowercase letters) that means 'steersman' or 'pilot'?",
+      "expectedAnswerPattern": "kubernetes"
+    },
+    "xpReward": 90,
+    "status": "active"
+  },
+  {
+    "day": 4,
+    "title": "Algorithmic Time Distortion",
+    "type": "iq_puzzle",
+    "topic": "Data Structures",
+    "description": "A customized sorting algorithm mutates its comparison function dynamically. Deduce the asymptotic complexity.",
+    "instructions": "Analyze the recursive recurrence relation T(n) = 2T(n/2) + n log n using master theorem variants.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "Using Big-O notation format (e.g., O(n log n)), what is the exact time complexity class of the recurrence T(n) = 2T(n/2) + n log n?",
+      "expectedAnswerPattern": "O(n log^2 n)"
+    },
+    "xpReward": 150,
+    "status": "active"
+  },
+  {
+    "day": 5,
+    "title": "The Network Routing Labyrinth",
+    "type": "puzzle",
+    "topic": "Networking & Graph Theory",
+    "description": "Calculate the shortest path vector under constrained gateway cost metrics.",
+    "instructions": "Apply Dijkstra's or Bellman-Ford logical steps to trace the custom weight matrix packet route.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "In a weighted undirected graph where node A connects to B (cost 4) and C (cost 2), and C connects to B (cost 1) and D (cost 5), what is the total minimum cost path weight from A to D?",
+      "expectedAnswerPattern": "8"
+    },
+    "xpReward": 100,
+    "status": "active"
+  },
+  {
+    "day": 6,
+    "title": "Quantum Bit State Matrix",
+    "type": "iq_puzzle",
+    "topic": "Advanced Logic",
+    "description": "Evaluate superposition probability vectors across multi-gate logical matrices.",
+    "instructions": "Investigate quantum computing logic gates and superposition amplitude normalization rules.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "When a Hadamard gate is applied to a basis state |0>, what is the resulting probability amplitude of measuring state |1>?",
+      "expectedAnswerPattern": "0.5"
+    },
+    "xpReward": 140,
+    "status": "active"
+  },
+  {
+    "day": 7,
+    "title": "The Legacy Code Artifact",
+    "type": "technical_riddle",
+    "topic": "Code De-obfuscation",
+    "description": "Interpret an unoptimized bitwise logical bitmask operation.",
+    "instructions": "Examine the bitwise XOR swap logic pattern and state the ultimate output value.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "If variable x = 12 and y = 5, what is the resulting integer value of x ^ y ^ x evaluated sequentially in binary logic?",
+      "expectedAnswerPattern": "5"
+    },
+    "xpReward": 110,
+    "status": "active"
+  },
+  {
+    "day": 8,
+    "title": "Behavioral Game Theory",
+    "type": "puzzle",
+    "topic": "Strategic Economics",
+    "description": "Calculate Nash Equilibrium points in a constrained resource auction model.",
+    "instructions": "Research Nash equilibrium mathematical strategies for non-cooperative symmetric games.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "In a standard Prisoner's Dilemma matrix where mutual cooperation yields (3,3), betrayal yields (5,0) for the defector and (-1,-1) for mutual betrayal, what is the dominant strategy profile tuple for both rational players?",
+      "expectedAnswerPattern": "defect, defect"
+    },
+    "xpReward": 150,
+    "status": "active"
+  },
+  {
+    "day": 9,
+    "title": "Database Isolation Anomaly",
+    "type": "technical_riddle",
+    "topic": "Database Engines",
+    "description": "Identify the transaction isolation anomaly caused by non-repeatable reads.",
+    "instructions": "Examine SQL-92 isolation levels and MVCC transaction concurrency mechanics.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "Which transaction isolation level prevents dirty reads, non-repeatable reads, and phantom reads entirely without locking using serializable snapshot isolation?",
+      "expectedAnswerPattern": "Serializable"
+    },
+    "xpReward": 100,
+    "status": "active"
+  },
+  {
+    "day": 10,
+    "title": "The Prime Meridian Timestamp",
+    "type": "iq_puzzle",
+    "topic": "Systems & Epoch Time",
+    "description": "Calculate chronological epoch offsets across international time distortion constraints.",
+    "instructions": "Compute UTC delta adjustments for unix epoch timestamp offsets.",
+    "difficulty": "Easy",
+    "questionSpec": {
+      "promptText": "How many total seconds are in exactly 1 standard non-leap calendar day (24 hours)?",
+      "expectedAnswerPattern": "86400"
+    },
+    "xpReward": 80,
+    "status": "active"
+  },
+  {
+    "day": 11,
+    "title": "Cryptographic Hash Collision",
+    "type": "technical_riddle",
+    "topic": "Security & Hashing",
+    "description": "Analyze the mathematical bit length security margins of cryptographic hash functions.",
+    "instructions": "Research birthday attack probability formulas for hash digest collision resistance.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "According to the birthday paradox, approximately how many random hashes must be computed to find a collision with a 50% probability for an N-bit hash output function?",
+      "expectedAnswerPattern": "2^(N/2)"
+    },
+    "xpReward": 160,
+    "status": "active"
+  },
+  {
+    "day": 12,
+    "title": "The Distributed Consensus Riddle",
+    "type": "puzzle",
+    "topic": "Distributed Systems",
+    "description": "Determine the maximum fault tolerance threshold in a synchronous network topology.",
+    "instructions": "Study the Byzantine Generals Problem and Paxos/Raft fault tolerance mathematics.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "To tolerate 'f' malicious Byzantine faulty nodes in a distributed state machine cluster, what is the minimum total number of required consensus nodes (N)?",
+      "expectedAnswerPattern": "3f + 1"
+    },
+    "xpReward": 150,
+    "status": "active"
+  },
+  {
+    "day": 13,
+    "title": "Memory Leak Fractal",
+    "type": "technical_riddle",
+    "topic": "Garbage Collection",
+    "description": "Diagnose circular reference retention cycles in managed heap memory.",
+    "instructions": "Inspect reference counting vs mark-and-sweep garbage collection generational boundaries.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "Which standard garbage collection algorithm natively handles cyclic references without requiring explicit weak reference pointers?",
+      "expectedAnswerPattern": "mark and sweep"
+    },
+    "xpReward": 110,
+    "status": "active"
+  },
+  {
+    "day": 14,
+    "title": "Combinatorial Matrix Grid",
+    "type": "iq_puzzle",
+    "topic": "Combinatorics",
+    "description": "Calculate unique lattice paths across restricted grid coordinates.",
+    "instructions": "Apply binomial coefficient path counting formulas for rectangular grids.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "How many unique paths exist from the top-left corner (0,0) to the bottom-right corner (3,3) of a grid moving only Right and Down?",
+      "expectedAnswerPattern": "20"
+    },
+    "xpReward": 100,
+    "status": "active"
+  },
+  {
+    "day": 15,
+    "title": "The Regular Expression Trap",
+    "type": "technical_riddle",
+    "topic": "Regex & Automata",
+    "description": "Evaluate catastrophic backtracking vulnerability triggers in regular expressions.",
+    "instructions": "Analyze nested quantified grouping patterns leading to exponential state explosion.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "What term describes the performance vulnerability where a regular expression engine enters exponential time complexity due to ambiguous nested quantifiers?",
+      "expectedAnswerPattern": "catastrophic backtracking"
+    },
+    "xpReward": 170,
+    "status": "active"
+  },
+  {
+    "day": 16,
+    "title": "Semantic HTML Hierarchy",
+    "type": "puzzle",
+    "topic": "Web Accessibility",
+    "description": "Resolve accessibility document outline compliance issues.",
+    "instructions": "Research WAI-ARIA landmark roles and heading rank hierarchy standards.",
+    "difficulty": "Easy",
+    "questionSpec": {
+      "promptText": "What ARIA landmark role is explicitly equivalent to the native HTML5 <nav> landmark element?",
+      "expectedAnswerPattern": "navigation"
+    },
+    "xpReward": 75,
+    "status": "active"
+  },
+  {
+    "day": 17,
+    "title": "The Floating Point Precision Gap",
+    "type": "technical_riddle",
+    "topic": "IEEE 754 Floating Point",
+    "description": "Examine binary fraction representation errors in computing.",
+    "instructions": "Calculate IEEE 754 double precision representation limits for recurring fractions.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "According to IEEE 754 standard, what is the exact sum of 0.1 + 0.2 rounded to 1 decimal place in standard arithmetic comparisons?",
+      "expectedAnswerPattern": "0.3"
+    },
+    "xpReward": 120,
+    "status": "active"
+  },
+  {
+    "day": 18,
+    "title": "Lexical Scope Closure",
+    "type": "technical_riddle",
+    "topic": "Programming Language Theory",
+    "description": "Trace variable binding lifetimes across asynchronous execution contexts.",
+    "instructions": "Evaluate lexical closure environment retention in asynchronous event loops.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "What design pattern in functional programming binds a function together with an referencing environment context containing bound variables?",
+      "expectedAnswerPattern": "closure"
+    },
+    "xpReward": 110,
+    "status": "active"
+  },
+  {
+    "day": 19,
+    "title": "The Topological Dependency Sort",
+    "type": "iq_puzzle",
+    "topic": "Graph Algorithms",
+    "description": "Determine valid build execution sequences for complex package dependency graphs.",
+    "instructions": "Apply Kahn's algorithm or DFS post-order traversal for Directed Acyclic Graphs.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "What is the primary prerequisite property a directed graph must possess to allow a valid topological sorting ordering?",
+      "expectedAnswerPattern": "acyclic"
+    },
+    "xpReward": 130,
+    "status": "active"
+  },
+  {
+    "day": 20,
+    "title": "Cache Eviction Policy Simulation",
+    "type": "technical_riddle",
+    "topic": "Operating Systems & Caching",
+    "description": "Simulate cache hit/miss ratios under Least Recently Used eviction algorithms.",
+    "instructions": "Track queue reordering states for LRU cache page replacement streams.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "If an LRU cache of capacity 3 processes the reference string 1, 2, 3, 4, 1, 2, how many total cache misses occur?",
+      "expectedAnswerPattern": "5"
+    },
+    "xpReward": 150,
+    "status": "active"
+  },
+  {
+    "day": 21,
+    "title": "The Boolean Logic Reduction",
+    "type": "iq_puzzle",
+    "topic": "Boolean Algebra",
+    "description": "Simplify complex logic gate expressions using Karnaugh map principles.",
+    "instructions": "Apply De Morgan's laws to reduce boolean proposition clauses.",
+    "difficulty": "Easy",
+    "questionSpec": {
+      "promptText": "According to De Morgan's laws, what is the logical equivalent of NOT (A AND B) expressed using OR operators?",
+      "expectedAnswerPattern": "NOT A OR NOT B"
+    },
+    "xpReward": 90,
+    "status": "active"
+  },
+  {
+    "day": 22,
+    "title": "API Gateway Rate Limiting Token Bucket",
+    "type": "technical_riddle",
+    "topic": "System Design",
+    "description": "Calculate token replenishment velocities under sliding window burst limits.",
+    "instructions": "Evaluate token bucket algorithm refill rates and burst capacities.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "If a token bucket algorithm refills at a constant rate of 10 tokens per second and has a maximum capacity of 50 tokens, how many seconds of complete idle time are required to refill from empty to full capacity?",
+      "expectedAnswerPattern": "5"
+    },
+    "xpReward": 130,
+    "status": "active"
+  },
+  {
+    "day": 23,
+    "title": "The Cryptographic Cipher Padding",
+    "type": "technical_riddle",
+    "topic": "Cryptography & Padding",
+    "description": "Determine byte alignment padding lengths for block cipher encryption modes.",
+    "instructions": "Research PKCS#7 byte padding calculation rules for AES block encryption.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "If a plaintext message is exactly 13 bytes long and must be encrypted using a block cipher with a 16-byte block size using PKCS#7 padding, how many padding bytes are added?",
+      "expectedAnswerPattern": "3"
+    },
+    "xpReward": 120,
+    "status": "active"
+  },
+  {
+    "day": 24,
+    "title": "The Distributed Load Balancer Weighted Round Robin",
+    "type": "iq_puzzle",
+    "topic": "System Design",
+    "description": "Calculate traffic distribution weights across heterogeneous backend server nodes.",
+    "instructions": "Analyze weighted round robin distribution algorithms for server farms.",
+    "difficulty": "Easy",
+    "questionSpec": {
+      "promptText": "Server A has weight 3 and Server B has weight 1. Out of 12 sequential incoming requests handled in strict weighted ratio order, how many requests are routed to Server B?",
+      "expectedAnswerPattern": "3"
+    },
+    "xpReward": 90,
+    "status": "active"
+  },
+  {
+    "day": 25,
+    "title": "Asynchronous Event Loop Mechanics",
+    "type": "technical_riddle",
+    "topic": "Event-Driven Architecture",
+    "description": "Analyze microtask queue vs macrotask queue execution interleavings.",
+    "instructions": "Examine JavaScript / Node.js event loop phase execution order for Promises and timers.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "In the JavaScript event loop, which task queue has higher priority and executes immediately after the current call stack clears-Macrotasks (setTimeout) or Microtasks (Promises)?",
+      "expectedAnswerPattern": "Microtasks"
+    },
+    "xpReward": 160,
+    "status": "active"
+  },
+  {
+    "day": 26,
+    "title": "The Recursive Tree Depth",
+    "type": "iq_puzzle",
+    "topic": "Tree Data Structures",
+    "description": "Calculate maximum height constraints in complete binary tree arrays.",
+    "instructions": "Compute mathematical height relationships for binary heap array indices.",
+    "difficulty": "Easy",
+    "questionSpec": {
+      "promptText": "What is the exact maximum depth (height) of a complete binary tree containing exactly 31 nodes?",
+      "expectedAnswerPattern": "4"
+    },
+    "xpReward": 80,
+    "status": "active"
+  },
+  {
+    "day": 27,
+    "title": "Microservice Circuit Breaker State",
+    "type": "technical_riddle",
+    "topic": "Resiliency Patterns",
+    "description": "Evaluate state machine transitions in distributed service circuit breakers.",
+    "instructions": "Study Closed, Open, and Half-Open states in fault-tolerant microservice wrappers.",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "In a circuit breaker pattern, when test probe requests succeed while in the recovery state after a failure timeout, what state does the circuit transition to?",
+      "expectedAnswerPattern": "Closed"
+    },
+    "xpReward": 110,
+    "status": "active"
+  },
+  {
+    "day": 28,
+    "title": "The Combinatorial Password Entropy",
+    "type": "technical_riddle",
+    "topic": "Information Security",
+    "description": "Calculate bit entropy metrics for character set permutations.",
+    "instructions": "Compute Shannon entropy formula: E = L * log2(R).",
+    "difficulty": "Medium",
+    "questionSpec": {
+      "promptText": "What is the approximate password entropy in bits for a 4-character password chosen from a case-insensitive alphabet of 26 letters (log2(26) ≈ 4.7 bits per character)? Round to nearest integer.",
+      "expectedAnswerPattern": "19"
+    },
+    "xpReward": 130,
+    "status": "active"
+  },
+  {
+    "day": 29,
+    "title": "The Network Packet Window",
+    "type": "technical_riddle",
+    "topic": "TCP/IP Protocols",
+    "description": "Analyze TCP sliding window flow control acknowledgment mechanics.",
+    "instructions": "Evaluate sliding window acknowledgments and congestion avoidance thresholds.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "What TCP congestion control phase immediately follows slow start when the congestion window reaches the slow-start threshold (ssthresh)?",
+      "expectedAnswerPattern": "congestion avoidance"
+    },
+    "xpReward": 150,
+    "status": "active"
+  },
+  {
+    "day": 30,
+    "title": "The Grandmaster Final Frontier",
+    "type": "iq_puzzle",
+    "topic": "Comprehensive Logic & Systems",
+    "description": "Synthesize distributed systems theory, cryptography, and logical deduction into a final resolution.",
+    "instructions": "Solve the ultimate multi-disciplinary engineering riddle combining data structures and system architecture.",
+    "difficulty": "Hard",
+    "questionSpec": {
+      "promptText": "What foundational data structure forms the underlying immutable append-only authenticated data backbone of both Git version control and Blockchain distributed ledgers?",
+      "expectedAnswerPattern": "Merkle tree"
+    },
+    "xpReward": 300,
+    "status": "active"
+  }
+]

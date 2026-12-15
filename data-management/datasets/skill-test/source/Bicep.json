@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Bicep",
+    "question": "What is Azure Bicep?",
+    "options": [
+      "A programming language for web apps",
+      "A domain-specific language for deploying Azure resources declaratively",
+      "A command-line tool for managing virtual machines",
+      "A database query language"
+    ],
+    "correctAnswer": "A domain-specific language for deploying Azure resources declaratively",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What file extension is used for Azure Bicep template files?",
+    "options": [
+      ".json",
+      ".yaml",
+      ".bicep",
+      ".azcli"
+    ],
+    "correctAnswer": ".bicep",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "Which tool compiles a Bicep file into an ARM template?",
+    "options": [
+      "Azure CLI",
+      "Bicep CLI",
+      "Azure PowerShell",
+      "Terraform"
+    ],
+    "correctAnswer": "Bicep CLI",
+    "topic": "Compilation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What keyword is used to declare a resource in Bicep?",
+    "options": [
+      "resource",
+      "declare",
+      "create",
+      "managedBy"
+    ],
+    "correctAnswer": "resource",
+    "topic": "Resources",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What keyword is used to define input parameters in a Bicep file?",
+    "options": [
+      "var",
+      "param",
+      "input",
+      "argument"
+    ],
+    "correctAnswer": "param",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What keyword is used to define a local variable in Bicep?",
+    "options": [
+      "local",
+      "param",
+      "var",
+      "const"
+    ],
+    "correctAnswer": "var",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What keyword is used to define output values in Bicep?",
+    "options": [
+      "return",
+      "output",
+      "export",
+      "result"
+    ],
+    "correctAnswer": "output",
+    "topic": "Outputs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "Which Azure CLI command is used to deploy a Bicep file at the resource group level?",
+    "options": [
+      "az deployment group create",
+      "az bicep deploy",
+      "az arm deploy",
+      "az resource create"
+    ],
+    "correctAnswer": "az deployment group create",
+    "topic": "Deployment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you add a single-line comment in a Bicep file?",
+    "options": [
+      "# Comment",
+      "// Comment",
+      "/* Comment */",
+      "-- Comment"
+    ],
+    "correctAnswer": "// Comment",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "Which data type is NOT natively supported in Bicep?",
+    "options": [
+      "string",
+      "int",
+      "float",
+      "bool"
+    ],
+    "correctAnswer": "float",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How can you decompile an existing ARM template JSON file into a Bicep file?",
+    "options": [
+      "az bicep decompile --file template.json",
+      "az bicep convert template.json",
+      "bicep transpile template.json",
+      "az arm to-bicep template.json"
+    ],
+    "correctAnswer": "az bicep decompile --file template.json",
+    "topic": "Decompilation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the primary relationship between Bicep and ARM templates?",
+    "options": [
+      "Bicep replaces ARM templates entirely at the Azure REST API level",
+      "Bicep is a transparent abstraction over ARM templates",
+      "Bicep runs on Terraform core",
+      "ARM templates are compiled into Bicep before deployment"
+    ],
+    "correctAnswer": "Bicep is a transparent abstraction over ARM templates",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "Which command updates the Bicep CLI to the latest version via Azure CLI?",
+    "options": [
+      "az bicep upgrade",
+      "az bicep update",
+      "az upgrade bicep",
+      "az bicep install --version latest"
+    ],
+    "correctAnswer": "az bicep upgrade",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What scope is assumed by default if no target scope is explicitly declared in a Bicep file?",
+    "options": [
+      "subscription",
+      "tenant",
+      "resourceGroup",
+      "managementGroup"
+    ],
+    "correctAnswer": "resourceGroup",
+    "topic": "Scopes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "Which of the following is a valid Bicep decorator for parameters?",
+    "options": [
+      "@secure()",
+      "@private()",
+      "@hidden()",
+      "@readOnly()"
+    ],
+    "correctAnswer": "@secure()",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you reference an existing resource in Bicep without deploying a new one?",
+    "options": [
+      "existing resource resName 'Microsoft.Storage/storageAccounts@2021-02-01' = { ... }",
+      "resource resName 'Microsoft.Storage/storageAccounts@2021-02-01' existing = { ... }",
+      "reference resource resName 'Microsoft.Storage/storageAccounts@2021-02-01'",
+      "fetch resource resName 'Microsoft.Storage/storageAccounts@2021-02-01'"
+    ],
+    "correctAnswer": "resource resName 'Microsoft.Storage/storageAccounts@2021-02-01' existing = { ... }",
+    "topic": "Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the correct syntax for string interpolation in Bicep?",
+    "options": [
+      "$({variableName})",
+      "${variableName}",
+      "%{variableName}",
+      "{{variableName}}"
+    ],
+    "correctAnswer": "${variableName}",
+    "topic": "Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you write a conditional deployment in Bicep?",
+    "options": [
+      "resource res 'Microsoft.Storage/storageAccounts@2021-02-01' = if (deployStorage) { ... }",
+      "if (deployStorage) resource res 'Microsoft.Storage/storageAccounts@2021-02-01' = { ... }",
+      "resource res 'Microsoft.Storage/storageAccounts@2021-02-01' condition: deployStorage = { ... }",
+      "resource res 'Microsoft.Storage/storageAccounts@2021-02-01' = { condition: deployStorage }"
+    ],
+    "correctAnswer": "resource res 'Microsoft.Storage/storageAccounts@2021-02-01' = if (deployStorage) { ... }",
+    "topic": "Conditional Deployment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you deploy a resource multiple times using a loop in Bicep?",
+    "options": [
+      "for i in range(3) { ... }",
+      "resource storageAccounts 'Microsoft.Storage/storageAccounts@2021-02-01' = [for i in range(0, 3): { ... }]",
+      "loop storageAccounts 'Microsoft.Storage/storageAccounts@2021-02-01' count 3 = { ... }",
+      "resource storageAccounts 'Microsoft.Storage/storageAccounts@2021-02-01' = repeat(3) { ... }"
+    ],
+    "correctAnswer": "resource storageAccounts 'Microsoft.Storage/storageAccounts@2021-02-01' = [for i in range(0, 3): { ... }]",
+    "topic": "Loops",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the purpose of a Bicep module?",
+    "options": [
+      "To compile Bicep files to machine code",
+      "To encapsulate and reuse Bicep deployment code",
+      "To connect to external databases",
+      "To manage Azure CLI authentication profiles"
+    ],
+    "correctAnswer": "To encapsulate and reuse Bicep deployment code",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you consume a local Bicep module?",
+    "options": [
+      "module myModule 'modules/storage.bicep' = { ... }",
+      "import myModule from 'modules/storage.bicep'",
+      "use 'modules/storage.bicep' as myModule",
+      "include 'modules/storage.bicep'"
+    ],
+    "correctAnswer": "module myModule 'modules/storage.bicep' = { ... }",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "Which file is typically used to configure Bicep settings, such as analyzers and linting rules?",
+    "options": [
+      "bicep.config.json",
+      "azure.bicep",
+      "parameters.json",
+      "bicep.settings.yaml"
+    ],
+    "correctAnswer": "bicep.config.json",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you set the target scope for a Bicep file that deploys resources at the subscription level?",
+    "options": [
+      "targetScope = 'subscription'",
+      "scope: subscription",
+      "deployScope 'subscription'",
+      "target subscription"
+    ],
+    "correctAnswer": "targetScope = 'subscription'",
+    "topic": "Scopes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the purpose of the 'any()' function in Bicep?",
+    "options": [
+      "To convert any type to a string",
+      "To bypass type checking for advanced or dynamic scenarios",
+      "To accept any number of parameters in a custom function",
+      "To check if any element in an array matches a condition"
+    ],
+    "correctAnswer": "To bypass type checking for advanced or dynamic scenarios",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you define a custom user-defined function in Bicep?",
+    "options": [
+      "func add(a int, b int) int => a + b",
+      "function add(a, b) { return a + b }",
+      "def add(a int, b int) = a + b",
+      "userfn add(a, b) => a + b"
+    ],
+    "correctAnswer": "func add(a int, b int) int => a + b",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the correct syntax for a symbolic name definition of a resource in Bicep?",
+    "options": [
+      "resource storageAccount 'Microsoft.Storage/storageAccounts@2021-02-01' = { ... }",
+      "resource 'Microsoft.Storage/storageAccounts@2021-02-01' storageAccount = { ... }",
+      "storageAccount = resource 'Microsoft.Storage/storageAccounts@2021-02-01' { ... }",
+      "define storageAccount as resource 'Microsoft.Storage/storageAccounts@2021-02-01' { ... }"
+    ],
+    "correctAnswer": "resource storageAccount 'Microsoft.Storage/storageAccounts@2021-02-01' = { ... }",
+    "topic": "Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How can you reference a property of another resource created in the same Bicep file?",
+    "options": [
+      "storageAccount.properties.primaryEndpoints.blob",
+      "reference('storageAccount').primaryEndpoints.blob",
+      "getOutput('storageAccount', 'blobEndpoint')",
+      "storageAccount[0].properties.blobEndpoint"
+    ],
+    "correctAnswer": "storageAccount.properties.primaryEndpoints.blob",
+    "topic": "Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the purpose of the `@allowed()` decorator?",
+    "options": [
+      "Restricts parameter values to a specific set of choices",
+      "Allows resource creation only in specified regions",
+      "Permits specific users to deploy the template",
+      "Enables public network access on a resource"
+    ],
+    "correctAnswer": "Restricts parameter values to a specific set of choices",
+    "topic": "Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "Which command builds a Bicep file into an ARM template JSON file without deploying it?",
+    "options": [
+      "az bicep build --file main.bicep",
+      "az bicep compile main.bicep",
+      "bicep generate main.bicep",
+      "az deployment group validate --file main.bicep"
+    ],
+    "correctAnswer": "az bicep build --file main.bicep",
+    "topic": "Compilation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you specify a dependency between two resources if Bicep's implicit dependency inference is insufficient?",
+    "options": [
+      "dependsOn: [ storageAccount ]",
+      "dependency: storageAccount",
+      "after: [ storageAccount ]",
+      "link: storageAccount"
+    ],
+    "correctAnswer": "dependsOn: [ storageAccount ]",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you publish a Bicep module to an Azure Container Registry (ACR)?",
+    "options": [
+      "az bicep publish --file storage.bicep --target br:myregistry.azurecr.io/bicep/storage:v1",
+      "az acr upload --file storage.bicep --registry myregistry",
+      "bicep push storage.bicep myregistry.azurecr.io",
+      "az bicep push --module storage.bicep --acr myregistry"
+    ],
+    "correctAnswer": "az bicep publish --file storage.bicep --target br:myregistry.azurecr.io/bicep/storage:v1",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the syntax for consuming a Bicep module from an Azure Container Registry (ACR)?",
+    "options": [
+      "module stg 'br:myregistry.azurecr.io/bicep/storage:v1' = { ... }",
+      "module stg 'acr://myregistry.azurecr.io/bicep/storage:v1' = { ... }",
+      "module stg 'registry:myregistry.azurecr.io/bicep/storage:v1' = { ... }",
+      "module stg 'containerregistry://myregistry.azurecr.io/bicep/storage:v1' = { ... }"
+    ],
+    "correctAnswer": "module stg 'br:myregistry.azurecr.io/bicep/storage:v1' = { ... }",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you use a batch decorator to control concurrency when deploying resources in a loop?",
+    "options": [
+      "@batchSize(3)",
+      "@concurrency(3)",
+      "@parallelLimit(3)",
+      "@maxBatch(3)"
+    ],
+    "correctAnswer": "@batchSize(3)",
+    "topic": "Loops",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you perform key-value filtering or transformation on an array using Bicep lambdas?",
+    "options": [
+      "filter(items, i => i.enabled)",
+      "items.filter(i => i.enabled)",
+      "array.where(items, i => i.enabled)",
+      "select(items, i => i.enabled)"
+    ],
+    "correctAnswer": "filter(items, i => i.enabled)",
+    "topic": "Lambdas",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the correct way to handle a resource whose name is dynamic and dependent on a loop index inside a child resource?",
+    "options": [
+      "name: '${parentName}-child-${i}'",
+      "name: concat(parentName, '-child-', i)",
+      "name: '${parent.name}-child-${i}'",
+      "name: parent.childNames[i]"
+    ],
+    "correctAnswer": "name: '${parentName}-child-${i}'",
+    "topic": "Resources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you declare a child resource nested inline within its parent resource in Bicep?",
+    "options": [
+      "resource subnet 'subnets' = { name: 'subnet1' }",
+      "child subnet 'subnets' = { name: 'subnet1' }",
+      "resource subnets 'subnets' = parent { name: 'subnet1' }",
+      "nested subnet 'subnets' = { name: 'subnet1' }"
+    ],
+    "correctAnswer": "resource subnet 'subnets' = { name: 'subnet1' }",
+    "topic": "Resources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you declare a child resource using the parent property when it is NOT nested inline?",
+    "options": [
+      "resource subnet 'Microsoft.Network/virtualNetworks/subnets@2021-02-01' = { parent: vnet, name: 'subnet1' }",
+      "resource subnet 'Microsoft.Network/virtualNetworks/subnets@2021-02-01' = { vnetParent: vnet, name: 'subnet1' }",
+      "resource subnet 'subnets' = { vnet: vnet.id, name: 'subnet1' }",
+      "resource subnet 'Microsoft.Network/virtualNetworks/subnets@2021-02-01' = { scope: vnet, name: 'subnet1' }"
+    ],
+    "correctAnswer": "resource subnet 'Microsoft.Network/virtualNetworks/subnets@2021-02-01' = { parent: vnet, name: 'subnet1' }",
+    "topic": "Resources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What target scope must be declared when deploying an Azure policy assignment at the Management Group level?",
+    "options": [
+      "targetScope = 'managementGroup'",
+      "targetScope = 'tenant'",
+      "targetScope = 'subscription'",
+      "targetScope = 'resourceGroup'"
+    ],
+    "correctAnswer": "targetScope = 'managementGroup'",
+    "topic": "Scopes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How can you pass a reference to a Key Vault secret securely into a module parameter without exposing the secret in deployment history logs?",
+    "options": [
+      "Use a secure parameter and pass the secret URI or object reference retrieved via existing resource / vault reference",
+      "Use standard parameter with @secure() and plain text secret",
+      "Use bicep secret-provider extension",
+      "Store the secret in a local variable first"
+    ],
+    "correctAnswer": "Use a secure parameter and pass the secret URI or object reference retrieved via existing resource / vault reference",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the function of the `items()` function when used with a user-defined object in Bicep?",
+    "options": [
+      "Converts an object into an array of key-value pair objects",
+      "Returns the count of keys in an object",
+      "Filters items in a list",
+      "Flattens nested arrays"
+    ],
+    "correctAnswer": "Converts an object into an array of key-value pair objects",
+    "topic": "Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you write a symbolic name loop that iterates over an object instead of an integer range?",
+    "options": [
+      "[for (key, value) in items(myObject): { ... }]",
+      "[for key in keys(myObject): { ... }]",
+      "[for item in myObject: { ... }]",
+      "[foreach k, v in myObject { ... }]"
+    ],
+    "correctAnswer": "[for (key, value) in items(myObject): { ... }]",
+    "topic": "Loops",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you disable a specific linter rule globally across a Bicep project?",
+    "options": [
+      "Add '#disable-line' or configure `bicep.config.json` with rule severity set to 'Off'",
+      "Add '// linter: disable-all' at top of file",
+      "Set environment variable BICEP_LINTER=false",
+      "Add `@ignoreLint()` decorator on the file root"
+    ],
+    "correctAnswer": "Add '#disable-line' or configure `bicep.config.json` with rule severity set to 'Off'",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How can you leverage Extensible Bicep (Kubernetes provider) to deploy Kubernetes manifests?",
+    "options": [
+      "Using the `provider` keyword to import 'kubernetes' and declare k8s resources natively",
+      "Using standard ARM az deployment command with Kubernetes cluster endpoint",
+      "Using a bash script wrapper inside a deployment script resource",
+      "Using terraform provider bridge in Bicep"
+    ],
+    "correctAnswer": "Using the `provider` keyword to import 'kubernetes' and declare k8s resources natively",
+    "topic": "Extensibility",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "What is the primary role of the `symbolicName` in a Bicep resource declaration?",
+    "options": [
+      "It is an identifier used within the Bicep file to reference the resource locally without needing `reference()` or `concat()`",
+      "It becomes the literal Azure resource name in the Azure portal",
+      "It is used exclusively for generating ARM template outputs",
+      "It acts as a password for deployment authentication"
+    ],
+    "correctAnswer": "It is an identifier used within the Bicep file to reference the resource locally without needing `reference()` or `concat()`",
+    "topic": "Resources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Bicep",
+    "question": "How do you use the `reduce()` function in Bicep?",
+    "options": [
+      "To accumulate a single value from an array using an accumulator lambda expression",
+      "To reduce the size of the compiled ARM template JSON",
+      "To decrease resource provisioning time",
+      "To filter out duplicate elements in an array"
+    ],
+    "correctAnswer": "To accumulate a single value from an array using an accumulator lambda expression",
+    "topic": "Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

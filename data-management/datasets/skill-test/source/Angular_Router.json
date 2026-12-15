@@ -1,0 +1,2102 @@
+[
+  {
+    "skillName": "Angular Router",
+    "question": "What is the primary function of the Angular Router?",
+    "options": [
+      "To manage application state",
+      "To navigate between different views and components",
+      "To handle HTTP requests",
+      "To style components"
+    ],
+    "correctAnswer": "To navigate between different views and components",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which module or provider must be imported to use the Angular Router in an NgModule-based application?",
+    "options": [
+      "HttpClientModule",
+      "RouterModule",
+      "FormsModule",
+      "BrowserModule"
+    ],
+    "correctAnswer": "RouterModule",
+    "topic": "Module Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What directive is used to mark the location in a template where routed components should be displayed?",
+    "options": [
+      "<router-outlet>",
+      "<ng-outlet>",
+      "<router-view>",
+      "<ng-container>"
+    ],
+    "correctAnswer": "<router-outlet>",
+    "topic": "Router Outlet",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which directive is used on anchor tags to trigger route navigation in Angular templates?",
+    "options": [
+      "routerLink",
+      "href",
+      "navigate",
+      "routeTo"
+    ],
+    "correctAnswer": "routerLink",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the correct syntax to define a basic route for the path '/about' loading the AboutComponent?",
+    "options": [
+      "{ path: 'about', component: AboutComponent }",
+      "{ route: 'about', load: AboutComponent }",
+      "{ path: '/about', component: 'AboutComponent' }",
+      "{ url: 'about', view: AboutComponent }"
+    ],
+    "correctAnswer": "{ path: 'about', component: AboutComponent }",
+    "topic": "Route Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which service must be injected to perform programmatic navigation in TypeScript code?",
+    "options": [
+      "Location",
+      "Router",
+      "ActivatedRoute",
+      "NavigationService"
+    ],
+    "correctAnswer": "Router",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What service should you inject to read route parameters, query parameters, and fragments from the current route?",
+    "options": [
+      "Router",
+      "RouteParams",
+      "ActivatedRoute",
+      "UrlSegment"
+    ],
+    "correctAnswer": "ActivatedRoute",
+    "topic": "Route Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you define a wildcard route to catch unmatched URLs (a 404 page)?",
+    "options": [
+      "{ path: '*', component: PageNotFoundComponent }",
+      "{ path: '**', component: PageNotFoundComponent }",
+      "{ path: 'not-found', component: PageNotFoundComponent }",
+      "{ default: PageNotFoundComponent }"
+    ],
+    "correctAnswer": "{ path: '**', component: PageNotFoundComponent }",
+    "topic": "Wildcard Routes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What property in a route configuration is used to redirect one path to another?",
+    "options": [
+      "forwardTo",
+      "redirectTo",
+      "jumpTo",
+      "transitionTo"
+    ],
+    "correctAnswer": "redirectTo",
+    "topic": "Redirection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which match strategy is typically required when using an empty path redirect '{ path: '', redirectTo: '/home', pathMatch: 'full' }'?",
+    "options": [
+      "pathMatch: 'prefix'",
+      "pathMatch: 'full'",
+      "pathMatch: 'exact'",
+      "pathMatch: 'always'"
+    ],
+    "correctAnswer": "pathMatch: 'full'",
+    "topic": "Redirection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which directive adds a CSS class to an HTML element when its associated [routerLink] becomes active?",
+    "options": [
+      "routerActiveClass",
+      "routerLinkActive",
+      "activeLink",
+      "routerActive"
+    ],
+    "correctAnswer": "routerLinkActive",
+    "topic": "Active Links",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the default value for [pathMatch] when defining standard routes?",
+    "options": [
+      "full",
+      "prefix",
+      "exact",
+      "none"
+    ],
+    "correctAnswer": "prefix",
+    "topic": "Route Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you pass query parameters using the routerLink directive?",
+    "options": [
+      "[routerLink]=\"['/path']\" [queryParams]=\"{ page: 1 }\"",
+      "[routerLink]=\"['/path?page=1']\"",
+      "[routerLink]=\"['/path']\" query=\"page=1\"",
+      "routerLink=\"/path?page=1\""
+    ],
+    "correctAnswer": "[routerLink]=\"['/path']\" [queryParams]=\"{ page: 1 }\"",
+    "topic": "Query Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which property of ActivatedRoute provides an Observable of all route parameters?",
+    "options": [
+      "queryParams",
+      "params",
+      "fragment",
+      "url"
+    ],
+    "correctAnswer": "params",
+    "topic": "Route Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which property of ActivatedRoute provides an Observable of all query parameters?",
+    "options": [
+      "params",
+      "fragment",
+      "queryParams",
+      "url"
+    ],
+    "correctAnswer": "queryParams",
+    "topic": "Query Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you navigate programmatically to a path using the Router service?",
+    "options": [
+      "router.go('/path')",
+      "router.navigate(['/path'])",
+      "router.redirect('/path')",
+      "router.load('/path')"
+    ],
+    "correctAnswer": "router.navigate(['/path'])",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What function is used in modern Angular (v15+) standalone applications to provide the router configuration?",
+    "options": [
+      "provideRouter()",
+      "enableRouter()",
+      "importRouter()",
+      "configureRouter()"
+    ],
+    "correctAnswer": "provideRouter()",
+    "topic": "Standalone Router",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the syntax for defining a route parameter in an Angular path?",
+    "options": [
+      "path: 'user/:id'",
+      "path: 'user/{id}'",
+      "path: 'user/<id>'",
+      "path: 'user/$id'"
+    ],
+    "correctAnswer": "path: 'user/:id'",
+    "topic": "Route Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which method is used to navigate using a relative URL string instead of an array of commands?",
+    "options": [
+      "router.navigateByUrl('/path')",
+      "router.navigateString('/path')",
+      "router.goTo('/path')",
+      "router.to('/path')"
+    ],
+    "correctAnswer": "router.navigateByUrl('/path')",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you reference a static fragment (anchor ID) using routerLink?",
+    "options": [
+      "fragment=\"section1\"",
+      "[fragment]=\"'section1'\"",
+      "[routerLink]=\"['/path', {fragment: 'section1'}]\"",
+      "anchor=\"section1\""
+    ],
+    "correctAnswer": "[fragment]=\"'section1'\"",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What property of ActivatedRoute allows you to access the static fragment identifier of the URL?",
+    "options": [
+      "anchor",
+      "hash",
+      "fragment",
+      "segment"
+    ],
+    "correctAnswer": "fragment",
+    "topic": "Route Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which interface represents a single route in the Angular router configuration array?",
+    "options": [
+      "Route",
+      "RouterConfig",
+      "NavigationRoute",
+      "RouteDefinition"
+    ],
+    "correctAnswer": "Route",
+    "topic": "Route Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Can an Angular application have more than one <router-outlet>?",
+    "options": [
+      "Yes, multiple outlets can be named or unnamed",
+      "No, only one router outlet is allowed per application",
+      "Yes, but only if they are in the same component",
+      "No, router outlets cannot be nested"
+    ],
+    "correctAnswer": "Yes, multiple outlets can be named or unnamed",
+    "topic": "Router Outlet",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of the [routerLinkActiveOptions] directive?",
+    "options": [
+      "To configure exact matching for active link CSS classes",
+      "To set alternative CSS classes for active links",
+      "To disable active link styling",
+      "To animate active links"
+    ],
+    "correctAnswer": "To configure exact matching for active link CSS classes",
+    "topic": "Active Links",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you access the current snapshot of route parameters without subscribing to an Observable?",
+    "options": [
+      "activatedRoute.snapshot.params",
+      "activatedRoute.params.value",
+      "activatedRoute.currentParams",
+      "activatedRoute.getParams()"
+    ],
+    "correctAnswer": "activatedRoute.snapshot.params",
+    "topic": "Route Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which router event fires when navigation successfully ends?",
+    "options": [
+      "NavigationStart",
+      "NavigationEnd",
+      "NavigationError",
+      "RouteConfigLoadEnd"
+    ],
+    "correctAnswer": "NavigationEnd",
+    "topic": "Router Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Where are router events typically observed from?",
+    "options": [
+      "The ActivatedRoute service",
+      "The Router service's events property",
+      "The RouterOutlet directive",
+      "The Location service"
+    ],
+    "correctAnswer": "The Router service's events property",
+    "topic": "Router Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What package contains the Angular Router library?",
+    "options": [
+      "@angular/core",
+      "@angular/common",
+      "@angular/router",
+      "@angular/navigation"
+    ],
+    "correctAnswer": "@angular/router",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which property in the Route object allows passing arbitrary static data to a component?",
+    "options": [
+      "metadata",
+      "data",
+      "state",
+      "config"
+    ],
+    "correctAnswer": "data",
+    "topic": "Route Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you retrieve static route data from the ActivatedRoute service?",
+    "options": [
+      "activatedRoute.data",
+      "activatedRoute.staticData",
+      "activatedRoute.snapshot.data",
+      "Both activatedRoute.data and activatedRoute.snapshot.data"
+    ],
+    "correctAnswer": "Both activatedRoute.data and activatedRoute.snapshot.data",
+    "topic": "Route Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the return type of router.navigate()?",
+    "options": [
+      "void",
+      "Promise<boolean>",
+      "Observable<boolean>",
+      "boolean"
+    ],
+    "correctAnswer": "Promise<boolean>",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which Angular service handles browser URL manipulation and history states directly?",
+    "options": [
+      "Router",
+      "HistoryService",
+      "Location",
+      "BrowserPlatform"
+    ],
+    "correctAnswer": "Location",
+    "topic": "Location Service",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you navigate backward in the browser history using the Location service?",
+    "options": [
+      "location.back()",
+      "location.previous()",
+      "location.pop()",
+      "location.history(-1)"
+    ],
+    "correctAnswer": "location.back()",
+    "topic": "Location Service",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which property on routerLink specifies the relative route strategy, such as 'handle' or 'path'?",
+    "options": [
+      "relativeTo",
+      "routeStrategy",
+      "navigationStrategy",
+      "linkType"
+    ],
+    "correctAnswer": "relativeTo",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of routerLinkActive=\"active-class\"?",
+    "options": [
+      "It applies 'active-class' to the element when the route is active",
+      "It activates the link on mouse hover",
+      "It styles the router outlet",
+      "It triggers navigation when clicked"
+    ],
+    "correctAnswer": "It applies 'active-class' to the element when the route is active",
+    "topic": "Active Links",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which router event fires at the very beginning of a navigation lifecycle?",
+    "options": [
+      "NavigationStart",
+      "RouteBegin",
+      "NavigationInitiated",
+      "RouterStart"
+    ],
+    "correctAnswer": "NavigationStart",
+    "topic": "Router Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is a named router outlet used for?",
+    "options": [
+      "Displaying secondary/auxiliary routes simultaneously",
+      "Increasing navigation speed",
+      "Defining default routes",
+      "Passing parameters between components"
+    ],
+    "correctAnswer": "Displaying secondary/auxiliary routes simultaneously",
+    "topic": "Router Outlet",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you define a named router outlet in HTML?",
+    "options": [
+      "<router-outlet name=\"sidebar\"></router-outlet>",
+      "<router-outlet id=\"sidebar\"></router-outlet>",
+      "<router-outlet outlet=\"sidebar\"></router-outlet>",
+      "<ng-outlet name=\"sidebar\"></ng-outlet>"
+    ],
+    "correctAnswer": "<router-outlet name=\"sidebar\"></router-outlet>",
+    "topic": "Router Outlet",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which function allows lazy loading of a component in route definitions (Angular 15+)?",
+    "options": [
+      "loadComponent",
+      "lazyLoad",
+      "importComponent",
+      "asyncComponent"
+    ],
+    "correctAnswer": "loadComponent",
+    "topic": "Lazy Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What does the 'path' property in a route configuration represent?",
+    "options": [
+      "The file path on the server",
+      "The URL segment matched by the router",
+      "The CSS selector of the component",
+      "The absolute path of the assets folder"
+    ],
+    "correctAnswer": "The URL segment matched by the router",
+    "topic": "Route Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you disable tracing of router events during debugging?",
+    "options": [
+      "It is disabled by default unless enableTracing: true is passed in router options",
+      "It cannot be disabled",
+      "By removing RouterModule from imports",
+      "By setting trace: false in app.config.ts"
+    ],
+    "correctAnswer": "It is disabled by default unless enableTracing: true is passed in router options",
+    "topic": "Debugging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which router event indicates that route configuration loading has started?",
+    "options": [
+      "RouteConfigLoadStart",
+      "LazyLoadStart",
+      "ModuleLoadStart",
+      "RouterLoadStart"
+    ],
+    "correctAnswer": "RouteConfigLoadStart",
+    "topic": "Router Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the primary benefit of using routerLink instead of standard href attributes in an Angular SPA?",
+    "options": [
+      "It prevents full page reloads and uses client-side routing",
+      "It automatically styles the link",
+      "It encrypts the URL",
+      "It checks for broken links"
+    ],
+    "correctAnswer": "It prevents full page reloads and uses client-side routing",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you navigate forward using the Location service?",
+    "options": [
+      "location.forward()",
+      "location.next()",
+      "location.push()",
+      "location.history(1)"
+    ],
+    "correctAnswer": "location.forward()",
+    "topic": "Location Service",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which property of ActivatedRoute holds the URL segments of the current route as an array of UrlSegment objects?",
+    "options": [
+      "url",
+      "segments",
+      "pathSegments",
+      "routeUrl"
+    ],
+    "correctAnswer": "url",
+    "topic": "Route Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of the children property in a Route object?",
+    "options": [
+      "To define child routes (nested routing)",
+      "To specify child components to display simultaneously",
+      "To define submodules",
+      "To pass data to child elements"
+    ],
+    "correctAnswer": "To define child routes (nested routing)",
+    "topic": "Nested Routes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which symbol is used when defining an array of route links in routerLink, such as linking to a user profile with an ID?",
+    "options": [
+      "[routerLink]=\"['/user', userId]\"",
+      "[routerLink]=\"'/user/' + userId\"",
+      "[routerLink]=\"'/user', userId\"",
+      "routerLink=\"/user/userId\""
+    ],
+    "correctAnswer": "[routerLink]=\"['/user', userId]\"",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What happens if a user navigates to a URL that matches no defined routes and no wildcard route exists?",
+    "options": [
+      "Nothing happens / blank screen or error depending on setup",
+      "It automatically redirects to home",
+      "It throws a 500 server error",
+      "It reloads the entire application"
+    ],
+    "correctAnswer": "Nothing happens / blank screen or error depending on setup",
+    "topic": "Wildcard Routes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you get the root route from an ActivatedRoute instance?",
+    "options": [
+      "activatedRoute.root",
+      "activatedRoute.parent.root",
+      "router.routerState.root",
+      "activatedRoute.base"
+    ],
+    "correctAnswer": "router.routerState.root",
+    "topic": "ActivatedRoute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which property in routerLink allows you to pass navigation state data (history state)?",
+    "options": [
+      "state",
+      "historyState",
+      "data",
+      "extras"
+    ],
+    "correctAnswer": "state",
+    "topic": "Navigation State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is a route guard in Angular?",
+    "options": [
+      "A function or class that controls navigation execution (permissions, checks)",
+      "A security firewall for HTTP requests",
+      "An encryption service for route parameters",
+      "A directive that hides router outlets"
+    ],
+    "correctAnswer": "A function or class that controls navigation execution (permissions, checks)",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which interface was traditionally used for CanActivate guards in older Angular versions, now largely replaced by functional guards?",
+    "options": [
+      "CanActivate",
+      "RouteGuard",
+      "NavigationGuard",
+      "AuthGuard"
+    ],
+    "correctAnswer": "CanActivate",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you implement a modern functional CanActivate guard in Angular?",
+    "options": [
+      "A function returning boolean, UrlTree, or an Observable/Promise of them",
+      "A class implementing CanActivate interface",
+      "An Angular decorator @CanActivate()",
+      "An interceptor function"
+    ],
+    "correctAnswer": "A function returning boolean, UrlTree, or an Observable/Promise of them",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the return type required for a guard when you want to abort navigation and redirect the user to a login page?",
+    "options": [
+      "boolean (false)",
+      "UrlTree",
+      "string",
+      "Promise<void>"
+    ],
+    "correctAnswer": "UrlTree",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which router method is used inside a guard or application code to create a UrlTree for redirection?",
+    "options": [
+      "router.createUrlTree(['/login'])",
+      "router.parseUrl('/login')",
+      "router.buildUrl('/login')",
+      "router.urlTree(['/login'])"
+    ],
+    "correctAnswer": "router.createUrlTree(['/login'])",
+    "topic": "UrlTree",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What does a CanDeactivate guard allow you to do?",
+    "options": [
+      "Prevent the user from leaving the current route (e.g., unsaved changes)",
+      "Prevent the user from entering a route",
+      "Clear route parameters upon exit",
+      "Destroy the root component"
+    ],
+    "correctAnswer": "Prevent the user from leaving the current route (e.g., unsaved changes)",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of route resolvers in Angular?",
+    "options": [
+      "To fetch required data before rendering the route component",
+      "To resolve URL conflict issues",
+      "To handle lazy loading chunks",
+      "To validate router parameters"
+    ],
+    "correctAnswer": "To fetch required data before rendering the route component",
+    "topic": "Resolvers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How are resolved data items accessed from the ActivatedRoute inside a component?",
+    "options": [
+      "activatedRoute.data or activatedRoute.snapshot.data",
+      "activatedRoute.resolvedData",
+      "activatedRoute.params",
+      "router.getCurrentNavigation().extras.state"
+    ],
+    "correctAnswer": "activatedRoute.data or activatedRoute.snapshot.data",
+    "topic": "Resolvers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is lazy loading in the context of the Angular Router?",
+    "options": [
+      "Loading feature modules or components on demand only when the route is visited",
+      "Delaying HTTP requests until a button is clicked",
+      "Deferring change detection in child components",
+      "Caching route components in memory"
+    ],
+    "correctAnswer": "Loading feature modules or components on demand only when the route is visited",
+    "topic": "Lazy Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which property is used in route configuration to lazy load an entire NgModule?",
+    "options": [
+      "loadChildren",
+      "loadComponent",
+      "lazyModule",
+      "modulePath"
+    ],
+    "correctAnswer": "loadChildren",
+    "topic": "Lazy Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What syntax is typically used with loadChildren to lazy load an NgModule using dynamic import()?",
+    "options": [
+      "loadChildren: () => import('./admin/admin.module').then(m => m.AdminModule)",
+      "loadChildren: './admin/admin.module#AdminModule'",
+      "loadChildren: 'AdminModule'",
+      "loadChildren: import('./admin/admin.module')"
+    ],
+    "correctAnswer": "loadChildren: () => import('./admin/admin.module').then(m => m.AdminModule)",
+    "topic": "Lazy Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is preloading in Angular Router?",
+    "options": [
+      "Loading lazy-loaded route bundles in the background after the initial application loads",
+      "Loading all routes synchronously at startup",
+      "Pre-fetching API data before routing",
+      "Caching rendered views"
+    ],
+    "correctAnswer": "Loading lazy-loaded route bundles in the background after the initial application loads",
+    "topic": "Preloading Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which preloading strategy built into Angular preloads all lazy-loaded modules automatically after app startup?",
+    "options": [
+      "PreloadAllModules",
+      "PreloadLazyModules",
+      "NetworkFirstStrategy",
+      "AutomaticPreloading"
+    ],
+    "correctAnswer": "PreloadAllModules",
+    "topic": "Preloading Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you apply a preloading strategy in provideRouter (Standalone) or RouterModule (NgModule)?",
+    "options": [
+      "Pass it in the router configuration options (e.g., withPreloading(PreloadAllModules))",
+      "Add it as a directive in app.component.html",
+      "Import PreloadingModule",
+      "Register it in app.module providers as PreloadService"
+    ],
+    "correctAnswer": "Pass it in the router configuration options (e.g., withPreloading(PreloadAllModules))",
+    "topic": "Preloading Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you create a custom preloading strategy?",
+    "options": [
+      "Implement the PreloadingStrategy interface with a preload() method",
+      "Extend the Router class",
+      "Create a directive with @Preload",
+      "Implement CanPreload guard"
+    ],
+    "correctAnswer": "Implement the PreloadingStrategy interface with a preload() method",
+    "topic": "Preloading Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of the relativeTo property in NavigationExtras?",
+    "options": [
+      "To resolve relative routerLink or navigate() paths against a specific ActivatedRoute",
+      "To set relative positioning for CSS animations",
+      "To link parent and child components",
+      "To define relative URL prefixes for the server"
+    ],
+    "correctAnswer": "To resolve relative routerLink or navigate() paths against a specific ActivatedRoute",
+    "topic": "Navigation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you pass navigation extras (like queryParamsHandling or skipLocationChange) in programmatic navigation?",
+    "options": [
+      "As the second argument object to router.navigate(['/path'], { queryParamsHandling: 'preserve' })",
+      "As part of the URL string",
+      "Using router.setExtras()",
+      "By injecting NavigationExtras service"
+    ],
+    "correctAnswer": "As the second argument object to router.navigate(['/path'], { queryParamsHandling: 'preserve' })",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What does queryParamsHandling: 'merge' do during navigation?",
+    "options": [
+      "Merges current query parameters with new query parameters",
+      "Deletes all query parameters",
+      "Overwrites current query parameters with new ones",
+      "Encodes query parameters into the path"
+    ],
+    "correctAnswer": "Merges current query parameters with new query parameters",
+    "topic": "Query Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What does queryParamsHandling: 'preserve' do during navigation?",
+    "options": [
+      "Keeps the existing query parameters unchanged for the new route",
+      "Deletes existing query parameters",
+      "Merges old and new parameters",
+      "Moves query parameters to route parameters"
+    ],
+    "correctAnswer": "Keeps the existing query parameters unchanged for the new route",
+    "topic": "Query Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the function of skipLocationChange: true in NavigationExtras?",
+    "options": [
+      "Navigates to the route internally without updating the browser's URL address bar",
+      "Prevents navigation from happening",
+      "Hides browser history back/forward buttons",
+      "Skips route guards"
+    ],
+    "correctAnswer": "Navigates to the route internally without updating the browser's URL address bar",
+    "topic": "Navigation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What does replaceUrl: true do in NavigationExtras?",
+    "options": [
+      "Replaces the current history entry in the browser instead of adding a new one",
+      "Replaces the current component without changing URL",
+      "Refreshes the current page",
+      "Redirects to a fallback URL"
+    ],
+    "correctAnswer": "Replaces the current history entry in the browser instead of adding a new one",
+    "topic": "Navigation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you retrieve history state passed via router.navigate(['/path'], { state: { data: 123 } }) in the destination component?",
+    "options": [
+      "router.getCurrentNavigation()?.extras.state or via history.state",
+      "activatedRoute.snapshot.state",
+      "activatedRoute.state",
+      "Location.getState()"
+    ],
+    "correctAnswer": "router.getCurrentNavigation()?.extras.state or via history.state",
+    "topic": "Navigation State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is a Route Reuse Strategy (RouteReuseStrategy)?",
+    "options": [
+      "An interface that dictates when router components are destroyed or kept in memory (cached)",
+      "A strategy for reusing HTTP cache",
+      "A method to recycle router outlets",
+      "A strategy for reloading modules"
+    ],
+    "correctAnswer": "An interface that dictates when router components are destroyed or kept in memory (cached)",
+    "topic": "Route Reuse Strategy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which method on RouteReuseStrategy determines whether a route should be detached and stored for future reuse?",
+    "options": [
+      "shouldDetach(route: ActivatedRouteSnapshot)",
+      "shouldReuseRoute(future, curr)",
+      "store(route, handle)",
+      "shouldAttach(route)"
+    ],
+    "correctAnswer": "shouldDetach(route: ActivatedRouteSnapshot)",
+    "topic": "Route Reuse Strategy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of the title property in an Angular Route configuration?",
+    "options": [
+      "To automatically set the browser page title when the route is activated",
+      "To display a tooltip on routerLink",
+      "To define an aria-label for accessibility",
+      "To set the component heading header text"
+    ],
+    "correctAnswer": "To automatically set the browser page title when the route is activated",
+    "topic": "Page Title Strategy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you customize how page titles are generated across the entire application?",
+    "options": [
+      "Extend the TitleStrategy class and provide it as ROUTE_TITLE_STRATEGY or titleStrategy",
+      "Configure app.component.ts title property",
+      "Use Title service subscription",
+      "Implement a custom Pipe"
+    ],
+    "correctAnswer": "Extend the TitleStrategy class and provide it as ROUTE_TITLE_STRATEGY or titleStrategy",
+    "topic": "Page Title Strategy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What service does Angular provide to get and set the HTML document title directly?",
+    "options": [
+      "Title from @angular/platform-browser",
+      "DocumentTitleService",
+      "RouterTitle",
+      "Meta"
+    ],
+    "correctAnswer": "Title from @angular/platform-browser",
+    "topic": "Page Title Strategy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you bind route parameters directly to component inputs in modern Angular (v16+)?",
+    "options": [
+      "Enable withComponentInputBinding() feature in provideRouter",
+      "Use @Input() decorator with ActivatedRoute subscription",
+      "Use InputBinding service",
+      "Automatically active in all components"
+    ],
+    "correctAnswer": "Enable withComponentInputBinding() feature in provideRouter",
+    "topic": "Component Input Binding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "When withComponentInputBinding() is enabled, what types of route values are bound to component inputs matching the parameter name?",
+    "options": [
+      "Route parameters, query parameters, and resolved data",
+      "Only route parameters (:id)",
+      "Only query parameters",
+      "Only static route data"
+    ],
+    "correctAnswer": "Route parameters, query parameters, and resolved data",
+    "topic": "Component Input Binding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the role of NavigationCancel router event?",
+    "options": [
+      "Fires when a navigation is canceled, usually because a route guard returned false or a UrlTree",
+      "Fires when the user clicks the browser back button",
+      "Fires when HTTP requests fail",
+      "Fires when the router component is destroyed"
+    ],
+    "correctAnswer": "Fires when a navigation is canceled, usually because a route guard returned false or a UrlTree",
+    "topic": "Router Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What does NavigationError router event indicate?",
+    "options": [
+      "An error occurred during navigation (e.g., lazy loading chunk failed to load)",
+      "A route guard threw an error",
+      "A 404 page was reached",
+      "An invalid routerLink directive was used"
+    ],
+    "correctAnswer": "An error occurred during navigation (e.g., lazy loading chunk failed to load)",
+    "topic": "Router Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you configure HashLocationStrategy (using '#' in URLs) in a standalone Angular application?",
+    "options": [
+      "withHashLocation() in provideRouter()",
+      "RouterModule.forRoot(routes, { useHash: true })",
+      "HashStrategy service provider",
+      "provideHashLocation()"
+    ],
+    "correctAnswer": "withHashLocation() in provideRouter()",
+    "topic": "Location Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the primary reason to use HashLocationStrategy (# in URL)?",
+    "options": [
+      "To support older servers or hosting environments that do not support URL rewriting for HTML5 pushState",
+      "To improve SEO rankings",
+      "To speed up route navigation",
+      "To encrypt route parameters"
+    ],
+    "correctAnswer": "To support older servers or hosting environments that do not support URL rewriting for HTML5 pushState",
+    "topic": "Location Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the default location strategy used by the Angular Router?",
+    "options": [
+      "PathLocationStrategy (HTML5 pushState)",
+      "HashLocationStrategy (#)",
+      "MemoryLocationStrategy",
+      "StateLocationStrategy"
+    ],
+    "correctAnswer": "PathLocationStrategy (HTML5 pushState)",
+    "topic": "Location Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Can multiple guards be applied to a single route in the canActivate array?",
+    "options": [
+      "Yes, all guards in the array are executed and must pass",
+      "No, only one guard is permitted per route",
+      "Yes, but only the first guard runs",
+      "No, guards must be nested in child routes"
+    ],
+    "correctAnswer": "Yes, all guards in the array are executed and must pass",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What order are multiple route guards executed in?",
+    "options": [
+      "In the order they are listed in the canActivate array",
+      "In reverse order",
+      "Asynchronously in random order",
+      "Alphabetically by guard name"
+    ],
+    "correctAnswer": "In the order they are listed in the canActivate array",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you access route parameters from a parent route while in a child component?",
+    "options": [
+      "activatedRoute.parent?.snapshot.params or parent param observables",
+      "activatedRoute.snapshot.params",
+      "router.parentParams",
+      "activatedRoute.root.params"
+    ],
+    "correctAnswer": "activatedRoute.parent?.snapshot.params or parent param observables",
+    "topic": "Route Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of the outlet property in a Route configuration?",
+    "options": [
+      "To specify which named <router-outlet> the component should be rendered into",
+      "To define the output events of the route",
+      "To name the component module",
+      "To link external HTML outlets"
+    ],
+    "correctAnswer": "To specify which named <router-outlet> the component should be rendered into",
+    "topic": "Router Outlet",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you target a named router outlet when navigating programmatically?",
+    "options": [
+      "router.navigate([{ outlets: { sidebar: ['subpath'] } }])",
+      "router.navigate(['/subpath'], { outlet: 'sidebar' })",
+      "Both methods are valid depending on context",
+      "router.navigate('sidebar:subpath')"
+    ],
+    "correctAnswer": "Both methods are valid depending on context",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is a URL tree (UrlTree) in Angular Router?",
+    "options": [
+      "A low-level data structure representing a parsed URL, used for manipulation before navigation",
+      "A visual tree diagram of route components",
+      "A syntax tree for compiling routes",
+      "A map of lazy-loaded modules"
+    ],
+    "correctAnswer": "A low-level data structure representing a parsed URL, used for manipulation before navigation",
+    "topic": "UrlTree",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you serialize a UrlTree back into a string URL?",
+    "options": [
+      "router.serializeUrl(urlTree)",
+      "urlTree.toString()",
+      "router.urlToString(urlTree)",
+      "JSON.stringify(urlTree)"
+    ],
+    "correctAnswer": "router.serializeUrl(urlTree)",
+    "topic": "UrlTree",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What happens to component state when a user navigates away from a route by default?",
+    "options": [
+      "The component is destroyed and its state is lost",
+      "The component state is cached in the router",
+      "The component goes into background hibernation",
+      "The component state is serialized to local storage"
+    ],
+    "correctAnswer": "The component is destroyed and its state is lost",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of the Scroll restoration feature in Angular Router?",
+    "options": [
+      "To restore the window scroll position when navigating back or forward in history",
+      "To enable smooth scrolling on routerLink clicks",
+      "To infinite scroll router outlets",
+      "To scroll to top on every navigation automatically"
+    ],
+    "correctAnswer": "To restore the window scroll position when navigating back or forward in history",
+    "topic": "Scroll Restoration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you enable scroll restoration in a standalone Angular application?",
+    "options": [
+      "withInMemoryScrolling({ scrollPositionRestoration: 'enabled' }) in provideRouter",
+      "enableScrollRestoration()",
+      "ScrollModule.forRoot()",
+      "router.setScrollRestoration('enabled')"
+    ],
+    "correctAnswer": "withInMemoryScrolling({ scrollPositionRestoration: 'enabled' }) in provideRouter",
+    "topic": "Scroll Restoration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What options are available for scrollPositionRestoration in Angular router configuration?",
+    "options": [
+      "'enabled', 'disabled', 'top'",
+      "'auto', 'manual', 'none'",
+      "'smooth', 'instant'",
+      "'history', 'default'"
+    ],
+    "correctAnswer": "'enabled', 'disabled', 'top'",
+    "topic": "Scroll Restoration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you configure anchor scrolling (jumping to fragment IDs like #section) along with scroll restoration?",
+    "options": [
+      "withInMemoryScrolling({ anchorScrolling: 'enabled' })",
+      "withAnchorScrolling()",
+      "[fragment] directive handles it automatically",
+      "anchorScrolling: true in router options"
+    ],
+    "correctAnswer": "withInMemoryScrolling({ anchorScrolling: 'enabled' })",
+    "topic": "Scroll Restoration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of CanMatch guard in Angular Router?",
+    "options": [
+      "To control whether a route can even be matched by the router based on conditions (useful for lazy loading feature toggles)",
+      "To check if passwords match",
+      "To match URL segments against regex",
+      "To match component inputs"
+    ],
+    "correctAnswer": "To control whether a route can even be matched by the router based on conditions (useful for lazy loading feature toggles)",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Which interface or type signature defines a CanMatch guard function?",
+    "options": [
+      "CanMatchFn returning boolean, UrlTree, or Observable/Promise of them",
+      "CanMatch interface with canMatch() method",
+      "RouteMatcher function",
+      "GuardFn"
+    ],
+    "correctAnswer": "CanMatchFn returning boolean, UrlTree, or Observable/Promise of them",
+    "topic": "Route Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is a redirected route loop and how does Angular handle it?",
+    "options": [
+      "When routes infinitely redirect to each other; Angular catches this and throws a MaxRedirectsExceededError",
+      "When a wildcard route points to home",
+      "When lazy loading chunks recurse infinitely",
+      "Angular automatically resolves loop redirection without error"
+    ],
+    "correctAnswer": "When routes infinitely redirect to each other; Angular catches this and throws a MaxRedirectsExceededError",
+    "topic": "Redirection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Can you pass complex JavaScript objects (like class instances or functions) via routerLink state?",
+    "options": [
+      "Yes, history.state supports structured cloneable objects, though functions and class prototypes are lost",
+      "No, only primitive strings and numbers are allowed",
+      "Yes, any JavaScript object including functions",
+      "No, state data must be JSON stringified first"
+    ],
+    "correctAnswer": "Yes, history.state supports structured cloneable objects, though functions and class prototypes are lost",
+    "topic": "Navigation State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you write a custom Matcher function for advanced route matching rules?",
+    "options": [
+      "Using the matcher property on a Route object taking a UrlSegment[] and returning UrlMatchResult or null",
+      "Using custom regex strings in path",
+      "Implementing UrlMatcher interface class",
+      "Using CanMatch guard"
+    ],
+    "correctAnswer": "Using the matcher property on a Route object taking a UrlSegment[] and returning UrlMatchResult or null",
+    "topic": "Route Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "In a custom Route matcher, what does returning a UrlMatchResult object with consumed segments and positional parameters enable?",
+    "options": [
+      "Extracting custom matched URL segments and populating req.params dynamically",
+      "Lazy loading the module instantly",
+      "Redirecting the user automatically",
+      "Caching the matched URL"
+    ],
+    "correctAnswer": "Extracting custom matched URL segments and populating req.params dynamically",
+    "topic": "Route Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you implement a custom RouteReuseStrategy to cache specific components while destroying others?",
+    "options": [
+      "Implement methods: shouldDetach, store, shouldAttach, retrieve, and shouldReuseRoute",
+      "Override router.cacheComponent()",
+      "Use the @Cacheable decorator on components",
+      "Configure caching in provideRouter options"
+    ],
+    "correctAnswer": "Implement methods: shouldDetach, store, shouldAttach, retrieve, and shouldReuseRoute",
+    "topic": "Route Reuse Strategy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "When implementing a custom RouteReuseStrategy, what does the retrieve() method return?",
+    "options": [
+      "The DetachedRouteHandle stored previously for the given route snapshot, or null",
+      "A boolean indicating if route should be retrieved",
+      "The component instance directly",
+      "A UrlTree for redirection"
+    ],
+    "correctAnswer": "The DetachedRouteHandle stored previously for the given route snapshot, or null",
+    "topic": "Route Reuse Strategy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is a potential memory leak pitfall when implementing component caching via RouteReuseStrategy?",
+    "options": [
+      "Detached component instances remain in memory along with their subscriptions and DOM elements if not garbage collected or explicitly cleaned up",
+      "Router outlets duplicate DOM nodes infinitely",
+      "Observable subscriptions automatically multiply",
+      "Event listeners stay attached to the window object"
+    ],
+    "correctAnswer": "Detached component instances remain in memory along with their subscriptions and DOM elements if not garbage collected or explicitly cleaned up",
+    "topic": "Route Reuse Strategy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do functional Resolvers work in modern Angular (v14+)?",
+    "options": [
+      "They are functions (or injectables) returning data, an Observable, or a Promise, executed before route activation",
+      "They are classes implementing Resolve<T>",
+      "They are RxJS operators attached to router events",
+      "They are HTTP interceptors"
+    ],
+    "correctAnswer": "They are functions (or injectables) returning data, an Observable, or a Promise, executed before route activation",
+    "topic": "Resolvers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you pass input parameters (like route params or query params) into a functional resolver?",
+    "options": [
+      "By using inject() inside the resolver function to access ActivatedRouteSnapshot and RouterStateSnapshot",
+      "They are automatically passed as the first argument",
+      "By binding them in route definition resolve property",
+      "Resolvers cannot access route parameters"
+    ],
+    "correctAnswer": "By using inject() inside the resolver function to access ActivatedRouteSnapshot and RouterStateSnapshot",
+    "topic": "Resolvers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What happens if a resolver throws an error or emits an empty/error observable during navigation?",
+    "options": [
+      "Navigation is canceled, and the router triggers a NavigationError (or redirects if handled)",
+      "The route loads with null data",
+      "The app crashes entirely",
+      "The resolver retries indefinitely"
+    ],
+    "correctAnswer": "Navigation is canceled, and the router triggers a NavigationError (or redirects if handled)",
+    "topic": "Resolvers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you implement dependency injection inside a functional route guard or resolver without constructor parameters?",
+    "options": [
+      "Using the Angular inject() function within the function body",
+      "Using @Inject decorator on the function arguments",
+      "By passing services in routerLink",
+      "Dependency injection is not allowed in functional guards"
+    ],
+    "correctAnswer": "Using the Angular inject() function within the function body",
+    "topic": "Route Guards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you configure a custom TitleStrategy to prepend or append an application brand name to every page title?",
+    "options": [
+      "Extend TitleStrategy, override updateTitle(snapshot), use Title service to set title with branding, and provide it as titleStrategy",
+      "Set appTitle in environment.ts",
+      "Use TitleService interceptor",
+      "Configure app.config.ts withBrand()"
+    ],
+    "correctAnswer": "Extend TitleStrategy, override updateTitle(snapshot), use Title service to set title with branding, and provide it as titleStrategy",
+    "topic": "Page Title Strategy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the exact mechanism by which withComponentInputBinding() maps route parameters to component @Input() properties?",
+    "options": [
+      "The router subscribes to paramMap, queryParamMap, and data, and sets the component input values whenever they change",
+      "It uses template binding at compile time",
+      "It uses static reflection on component decorators",
+      "It reads URL segments manually on ngInit"
+    ],
+    "correctAnswer": "The router subscribes to paramMap, queryParamMap, and data, and sets the component input values whenever they change",
+    "topic": "Component Input Binding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What naming conflict can occur when using withComponentInputBinding() with both route parameters and query parameters sharing the same name?",
+    "options": [
+      "Query parameters take precedence or overwrite route parameter values on the component input if names collide",
+      "Angular throws a compilation error",
+      "The application throws a runtime exception",
+      "Both values are combined into an array"
+    ],
+    "correctAnswer": "Query parameters take precedence or overwrite route parameter values on the component input if names collide",
+    "topic": "Component Input Binding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you implement a custom PreloadingStrategy that respects a user's network connection speed (e.g., checking navigator.connection)?",
+    "options": [
+      "Implement PreloadingStrategy, check navigator.connection.effectiveType or saveData in preload(), and return Observable of load or empty",
+      "Use withNetworkPreloading() built-in option",
+      "Configure preloading via HTTP interceptors",
+      "Custom preloading cannot check network status"
+    ],
+    "correctAnswer": "Implement PreloadingStrategy, check navigator.connection.effectiveType or saveData in preload(), and return Observable of load or empty",
+    "topic": "Preloading Strategies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you pass custom data (like preload: true) to a custom preloading strategy via route configuration?",
+    "options": [
+      "Using the data property on the Route object (e.g., data: { preload: true })",
+      "Using a custom preload property on Route",
+      "Using route guards",
+      "Using query parameters"
+    ],
+    "correctAnswer": "Using the data property on the Route object (e.g., data: { preload: true })",
+    "topic": "Preloading Strategies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the structural signature of the preload() method in the PreloadingStrategy interface?",
+    "options": [
+      "preload(route: Route, fn: () => Observable<any>): Observable<any>",
+      "preload(route: ActivatedRouteSnapshot): boolean",
+      "preload(url: string): Promise<void>",
+      "preload(): void"
+    ],
+    "correctAnswer": "preload(route: Route, fn: () => Observable<any>): Observable<any>",
+    "topic": "Preloading Strategies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you handle multiple router outlets nested within lazy-loaded feature modules?",
+    "options": [
+      "Define relative children routes inside the feature module's routing configuration and place <router-outlet> in the feature's root component",
+      "Place all outlets in the root app.component.html",
+      "Use named outlets exclusively",
+      "Nested outlets in lazy modules are not supported"
+    ],
+    "correctAnswer": "Define relative children routes inside the feature module's routing configuration and place <router-outlet> in the feature's root component",
+    "topic": "Nested Routes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the behavior of relative navigation when navigating from a child route without specifying relativeTo?",
+    "options": [
+      "It resolves relative to the root route ('/'), not the current activated route",
+      "It resolves relative to the parent route",
+      "It throws an error",
+      "It resolves relative to the immediate activated route"
+    ],
+    "correctAnswer": "It resolves relative to the root route ('/'), not the current activated route",
+    "topic": "Navigation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you intercept navigation events to implement a global loading spinner in Angular?",
+    "options": [
+      "Subscribe to router.events, check for NavigationStart (show spinner) and NavigationEnd/Cancel/Error (hide spinner)",
+      "Use an HTTP interceptor",
+      "Use a router guard on every route",
+      "Configure withSpinner() in provideRouter"
+    ],
+    "correctAnswer": "Subscribe to router.events, check for NavigationStart (show spinner) and NavigationEnd/Cancel/Error (hide spinner)",
+    "topic": "Router Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What edge case should be handled when showing/hiding a loading spinner based on RouteConfigLoadStart and RouteConfigLoadEnd events?",
+    "options": [
+      "Lazy loading chunks trigger config load events separately from standard navigation events, requiring combined tracking",
+      "Config load events only fire in development mode",
+      "Config load events crash the router if subscribed to",
+      "They are identical to NavigationStart events"
+    ],
+    "correctAnswer": "Lazy loading chunks trigger config load events separately from standard navigation events, requiring combined tracking",
+    "topic": "Router Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you implement a router guard that verifies authentication asynchronously and redirects using a UrlTree?",
+    "options": [
+      "Return an Observable<boolean | UrlTree> or Promise<boolean | UrlTree> from the guard function using switchMap or map",
+      "Return a boolean synchronously after a setTimeout",
+      "Use async/await with a synchronous redirect function",
+      "Async redirects in guards are unsupported"
+    ],
+    "correctAnswer": "Return an Observable<boolean | UrlTree> or Promise<boolean | UrlTree> from the guard function using switchMap or map",
+    "topic": "Route Guards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the difference between paramMap and params on ActivatedRoute?",
+    "options": [
+      "paramMap is an Observable of ParamMap interface providing safe accessor methods like get() and getAll(), whereas params is a plain dictionary object",
+      "paramMap is synchronous while params is asynchronous",
+      "paramMap is deprecated in favor of params",
+      "There is no difference"
+    ],
+    "correctAnswer": "paramMap is an Observable of ParamMap interface providing safe accessor methods like get() and getAll(), whereas params is a plain dictionary object",
+    "topic": "Route Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Why is queryParamMap preferred over queryParams in modern Angular applications?",
+    "options": [
+      "It handles multi-value query parameters safely using getAll() and prevents type ambiguity",
+      "It runs faster",
+      "It caches query parameters automatically",
+      "It automatically encodes parameter values"
+    ],
+    "correctAnswer": "It handles multi-value query parameters safely using getAll() and prevents type ambiguity",
+    "topic": "Query Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you perform tree-shakable router configuration and feature setup in modern Angular standalone bootstrapping?",
+    "options": [
+      "Using feature functions like provideRouter(routes, withComponentInputBinding(), withPreloading(PreloadAllModules))",
+      "By importing massive routing modules",
+      "Using @NgModule decorators",
+      "By configuring app.json"
+    ],
+    "correctAnswer": "Using feature functions like provideRouter(routes, withComponentInputBinding(), withPreloading(PreloadAllModules))",
+    "topic": "Standalone Router",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you implement route-level animations in Angular using the Router?",
+    "options": [
+      "By capturing the active router outlet state and passing it to an animation trigger in the parent component template",
+      "Using CSS transitions directly on the <router-outlet>",
+      "Using browser animation API inside guards",
+      "Route animations are built directly into routerLink"
+    ],
+    "correctAnswer": "By capturing the active router outlet state and passing it to an animation trigger in the parent component template",
+    "topic": "Animations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the role of router.parseUrl(urlStr) in advanced URL manipulation?",
+    "options": [
+      "It parses a string URL into a UrlTree object without triggering navigation, allowing inspection or modification",
+      "It executes navigation immediately",
+      "It validates if a URL string is formatted correctly",
+      "It converts a UrlTree to a string"
+    ],
+    "correctAnswer": "It parses a string URL into a UrlTree object without triggering navigation, allowing inspection or modification",
+    "topic": "UrlTree",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you implement a multi-step wizard / stepper using child routes and parent state sharing?",
+    "options": [
+      "Configure child routes under a parent wizard component, use routerLink for step transitions, and share data via parent component service or route state",
+      "Use separate standalone applications for each step",
+      "Use multiple router outlets in root",
+      "Wizards cannot be built with Angular Router"
+    ],
+    "correctAnswer": "Configure child routes under a parent wizard component, use routerLink for step transitions, and share data via parent component service or route state",
+    "topic": "Nested Routes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of router.navigateByUrl() options like skipLocationChange and state when executing programmatic navigation?",
+    "options": [
+      "They allow fine-grained control over history management and hidden navigation state during URL-based navigation",
+      "They configure server-side rendering headers",
+      "They control lazy loading chunks",
+      "They manage query parameter encoding"
+    ],
+    "correctAnswer": "They allow fine-grained control over history management and hidden navigation state during URL-based navigation",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you handle optional parameters (matrix parameters syntax like /path;id=1) in Angular Router?",
+    "options": [
+      "By passing an object in the navigation array command like ['/path', { id: 1 }] and reading them via paramMap",
+      "Using standard query parameters (?id=1)",
+      "By configuring regex in path",
+      "Optional matrix parameters are deprecated and removed"
+    ],
+    "correctAnswer": "By passing an object in the navigation array command like ['/path', { id: 1 }] and reading them via paramMap",
+    "topic": "Route Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the difference between how path parameters (:id) and matrix parameters (/path;id=1) affect URL structure and matching?",
+    "options": [
+      "Path parameters are part of the hierarchical route definition matching segments, whereas matrix parameters are semicolon-delimited key-value pairs attached to any route segment",
+      "Matrix parameters are stored in session storage",
+      "Path parameters require custom matchers",
+      "There is no difference"
+    ],
+    "correctAnswer": "Path parameters are part of the hierarchical route definition matching segments, whereas matrix parameters are semicolon-delimited key-value pairs attached to any route segment",
+    "topic": "Route Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you extract all path segments from the root down to the current active leaf route?",
+    "options": [
+      "Traversing activatedRoute.pathFromRoot or by subscribing to router.events / inspecting routerState.root",
+      "Using activatedRoute.snapshot.url",
+      "Using router.getCurrentNavigation()",
+      "Using location.path()"
+    ],
+    "correctAnswer": "Traversing activatedRoute.pathFromRoot or by subscribing to router.events / inspecting routerState.root",
+    "topic": "ActivatedRoute",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What happens when you use router.navigate() while a navigation is already ongoing?",
+    "options": [
+      "The router cancels the ongoing navigation and starts the new navigation request",
+      "The new navigation is ignored until the current one finishes",
+      "The router throws a NavigationConflictError",
+      "Both navigations are queued and executed sequentially"
+    ],
+    "correctAnswer": "The router cancels the ongoing navigation and starts the new navigation request",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you implement a custom error boundary or fallback view for failed lazy-loaded route chunks?",
+    "options": [
+      "Listen to NavigationError events in the root component, detect chunk load failures, and display a retry banner or redirect",
+      "Use a try/catch block around routerLink",
+      "Configure errorComponent in route definition",
+      "Lazy loading chunks never fail"
+    ],
+    "correctAnswer": "Listen to NavigationError events in the root component, detect chunk load failures, and display a retry banner or redirect",
+    "topic": "Router Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the function of withDebugTracing() in modern Angular router configuration?",
+    "options": [
+      "Enables verbose logging of all router events to the console for debugging navigation flows",
+      "Opens the Angular DevTools panel automatically",
+      "Traces memory leaks in components",
+      "Logs HTTP requests made during routing"
+    ],
+    "correctAnswer": "Enables verbose logging of all router events to the console for debugging navigation flows",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you write unit tests for a component that injects ActivatedRoute and Router?",
+    "options": [
+      "Provide RouterTestingModule or provideRouter([]) in TestBed, and mock parameter observables or snapshot values using BehaviorSubject",
+      "Mock the browser window object directly",
+      "Inject HttpClientTestingModule",
+      "Unit testing router components requires end-to-end tests like Cypress"
+    ],
+    "correctAnswer": "Provide RouterTestingModule or provideRouter([]) in TestBed, and mock parameter observables or snapshot values using BehaviorSubject",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "In TestBed testing, how do you simulate navigation to a specific route and assert component rendering?",
+    "options": [
+      "router.navigate(['/path']) followed by fixture.whenStable().then(() => { ... })",
+      "router.triggerRoute('/path')",
+      "activatedRoute.navigate('/path')",
+      "fixture.detectChanges() automatically navigates"
+    ],
+    "correctAnswer": "router.navigate(['/path']) followed by fixture.whenStable().then(() => { ... })",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you test a functional CanActivate guard in TestBed?",
+    "options": [
+      "Execute the guard function using TestBed.runInInjectionContext(() => myGuard(route, state))",
+      "Call guard.canActivate() directly as a method",
+      "Mock the router service and check if guard fires",
+      "Guards cannot be unit tested independently"
+    ],
+    "correctAnswer": "Execute the guard function using TestBed.runInInjectionContext(() => myGuard(route, state))",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the purpose of the malformedUriErrorHandler router option?",
+    "options": [
+      "To provide a custom handler function when the router fails to decode a malformed URL percent-encoding sequence",
+      "To handle 404 errors",
+      "To redirect on invalid route parameters",
+      "To sanitize XSS attacks in URLs"
+    ],
+    "correctAnswer": "To provide a custom handler function when the router fails to decode a malformed URL percent-encoding sequence",
+    "topic": "Router Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you configure initialNavigation: 'enabledBlocking' vs 'enabledNonBlocking' in provideRouter?",
+    "options": [
+      "enabledBlocking waits for initial route resolution to complete before rendering the root component (ideal for SSR), whereas enabledNonBlocking renders immediately",
+      "enabledBlocking disables all routes initially",
+      "enabledNonBlocking blocks rendering until lazy chunks load",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "enabledBlocking waits for initial route resolution to complete before rendering the root component (ideal for SSR), whereas enabledNonBlocking renders immediately",
+    "topic": "Server-Side Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "Why is initialNavigation: 'enabledBlocking' crucial for Angular Universal / Server-Side Rendering (SSR)?",
+    "options": [
+      "It ensures the server waits for guards and resolvers to finish before serializing the final HTML response to the client",
+      "It prevents client-side hydration errors",
+      "It speeds up server boot time",
+      "It caches server responses"
+    ],
+    "correctAnswer": "It ensures the server waits for guards and resolvers to finish before serializing the final HTML response to the client",
+    "topic": "Server-Side Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you implement deep linking with query parameters and fragment anchors in SSR applications using Angular Router?",
+    "options": [
+      "Router automatically parses query parameters and fragments during server-side request hydration without extra configuration",
+      "By writing custom Express.js server routes",
+      "Deep linking is not supported in SSR",
+      "Using window.location inside route constructors"
+    ],
+    "correctAnswer": "Router automatically parses query parameters and fragments during server-side request hydration without extra configuration",
+    "topic": "Server-Side Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the role of UrlSerializer service in Angular Router?",
+    "options": [
+      "It parses URL strings into UrlTree objects and serializes UrlTree objects back into URL strings",
+      "It serializes component inputs into route parameters",
+      "It encrypts URL parameters for security",
+      "It serializes route guards"
+    ],
+    "correctAnswer": "It parses URL strings into UrlTree objects and serializes UrlTree objects back into URL strings",
+    "topic": "UrlTree",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How can you customize how special characters (like spaces or parentheses) are encoded in URLs by the Angular Router?",
+    "options": [
+      "Provide a custom implementation of UrlSerializer and register it as UrlSerializer provider",
+      "Configure encodeURI option in provideRouter",
+      "Use custom Pipes",
+      "Customizing URL encoding is not possible"
+    ],
+    "correctAnswer": "Provide a custom implementation of UrlSerializer and register it as UrlSerializer provider",
+    "topic": "UrlTree",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the significance of the NavigationSkipped router event?",
+    "options": [
+      "Fires when navigation is ignored because the requested URL matches the current URL exactly",
+      "Fires when a route guard skips execution",
+      "Fires when a lazy-loaded module is already cached",
+      "Fires when user presses the skip button"
+    ],
+    "correctAnswer": "Fires when navigation is ignored because the requested URL matches the current URL exactly",
+    "topic": "Router Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you access the navigation trigger type (e.g., 'imperative', 'popstate', 'hashchange') programmatically?",
+    "options": [
+      "router.getCurrentNavigation()?.trigger",
+      "activatedRoute.triggerType",
+      "router.lastNavigationType",
+      "history.navigationType"
+    ],
+    "correctAnswer": "router.getCurrentNavigation()?.trigger",
+    "topic": "Programmatic Navigation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the behavior of runGuardsAndResolvers: 'paramsChange' in a route configuration?",
+    "options": [
+      "Guards and resolvers re-run only when route parameters change, not when query parameters change",
+      "Guards and resolvers re-run on every navigation",
+      "Guards and resolvers never re-run",
+      "Guards run on every change, resolvers only once"
+    ],
+    "correctAnswer": "Guards and resolvers re-run only when route parameters change, not when query parameters change",
+    "topic": "Resolvers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What options are available for runGuardsAndResolvers in route configuration?",
+    "options": [
+      "'paramsChange', 'queryParamsChange', 'always', 'pathParamsChange', 'pathParamsOrQueryParamsChange'",
+      "'true', 'false', 'auto'",
+      "'lazy', 'eager'",
+      "'once', 'always'"
+    ],
+    "correctAnswer": "'paramsChange', 'queryParamsChange', 'always', 'pathParamsChange', 'pathParamsOrQueryParamsChange'",
+    "topic": "Resolvers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you implement a custom function for runGuardsAndResolvers to dictate precisely when guards and resolvers re-execute?",
+    "options": [
+      "Provide a predicate function (from: ActivatedRouteSnapshot, to: ActivatedRouteSnapshot) => boolean",
+      "Extend GuardStrategy class",
+      "Use RxJS distinctUntilChanged",
+      "Custom predicates are not supported"
+    ],
+    "correctAnswer": "Provide a predicate function (from: ActivatedRouteSnapshot, to: ActivatedRouteSnapshot) => boolean",
+    "topic": "Resolvers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the impact on performance and state management when using component caching via a custom RouteReuseStrategy?",
+    "options": [
+      "Components retain their local state, DOM, and form inputs across navigations, avoiding re-initialization overhead but requiring manual cleanup of subscriptions",
+      "Performance degrades exponentially with each cached route",
+      "Memory usage drops to zero",
+      "Change detection is permanently disabled"
+    ],
+    "correctAnswer": "Components retain their local state, DOM, and form inputs across navigations, avoiding re-initialization overhead but requiring manual cleanup of subscriptions",
+    "topic": "Route Reuse Strategy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "How do you handle redirects inside lazy-loaded child routes pointing to absolute vs relative paths?",
+    "options": [
+      "Absolute redirects start with '/' from the application root, whereas relative redirects omit '/' and resolve against the current lazy module path",
+      "Absolute and relative redirects behave identically",
+      "Lazy-loaded routes cannot use redirects",
+      "Relative redirects require ../ syntax always"
+    ],
+    "correctAnswer": "Absolute redirects start with '/' from the application root, whereas relative redirects omit '/' and resolve against the current lazy module path",
+    "topic": "Redirection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Angular Router",
+    "question": "What is the exact sequence of events during a successful Angular Router navigation lifecycle?",
+    "options": [
+      "NavigationStart -> RouteConfigLoadStart -> RouteConfigLoadEnd -> RoutesRecognized -> Guards/Resolvers execution -> Activation -> NavigationEnd",
+      "Activation -> NavigationStart -> NavigationEnd",
+      "NavigationEnd -> NavigationStart -> Guards",
+      "Resolvers -> NavigationStart -> NavigationEnd"
+    ],
+    "correctAnswer": "NavigationStart -> RouteConfigLoadStart -> RouteConfigLoadEnd -> RoutesRecognized -> Guards/Resolvers execution -> Activation -> NavigationEnd",
+    "topic": "Router Events",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

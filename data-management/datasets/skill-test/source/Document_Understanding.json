@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the primary purpose of Document Understanding in enterprise automation?",
+    "options": [
+      "To print documents faster",
+      "To extract and process data from unstructured documents automatically",
+      "To convert PDFs to Word documents",
+      "To archive emails"
+    ],
+    "correctAnswer": "To extract and process data from unstructured documents automatically",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which of the following is typically considered a structured document?",
+    "options": [
+      "An invoice with varying layouts",
+      "A handwritten letter",
+      "A tax form with fixed field locations",
+      "A free-form contract"
+    ],
+    "correctAnswer": "A tax form with fixed field locations",
+    "topic": "Document Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What does OCR stand for in the context of document processing?",
+    "options": [
+      "Optical Character Recognition",
+      "Online Content Recovery",
+      "Operational Capture Routine",
+      "Optimized Code Reader"
+    ],
+    "correctAnswer": "Optical Character Recognition",
+    "topic": "OCR",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which file format is most commonly processed by Document Understanding engines?",
+    "options": [
+      "MP3",
+      "PDF",
+      "EXE",
+      "PNG only without text layer"
+    ],
+    "correctAnswer": "PDF",
+    "topic": "File Formats",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the role of a classifier in a Document Understanding framework?",
+    "options": [
+      "To extract line items",
+      "To identify the type or category of the incoming document",
+      "To spell-check the extracted text",
+      "To translate the document to another language"
+    ],
+    "correctAnswer": "To identify the type or category of the incoming document",
+    "topic": "Classification",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which component is responsible for pulling specific data points (like invoice number, total amount) from a document?",
+    "options": [
+      "Classifier",
+      "Extractor",
+      "Digitizer",
+      "Exporter"
+    ],
+    "correctAnswer": "Extractor",
+    "topic": "Extraction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Why is human-in-the-loop validation often included in Document Understanding workflows?",
+    "options": [
+      "To slow down the process",
+      "To verify low-confidence extractions and ensure data accuracy",
+      "To format the hard drive",
+      "To design new document templates"
+    ],
+    "correctAnswer": "To verify low-confidence extractions and ensure data accuracy",
+    "topic": "Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is an unstructured document?",
+    "options": [
+      "A document with no text at all",
+      "A document without a predictable layout or structure, like an email or memo",
+      "A spreadsheet with grid lines",
+      "A pre-printed form"
+    ],
+    "correctAnswer": "A document without a predictable layout or structure, like an email or memo",
+    "topic": "Document Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the first step generally performed on a digital document in an automated workflow?",
+    "options": [
+      "Exporting to database",
+      "Digitization (reading text and layout)",
+      "Human validation",
+      "Sending an email notification"
+    ],
+    "correctAnswer": "Digitization (reading text and layout)",
+    "topic": "Digitization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which of the following is an example of semi-structured data?",
+    "options": [
+      "An invoice where the layout changes depending on the vendor",
+      "A completely blank sheet of paper",
+      "A strictly formatted XML file",
+      "A plain text file with no labels"
+    ],
+    "correctAnswer": "An invoice where the layout changes depending on the vendor",
+    "topic": "Document Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What does a confidence score indicate in Document Understanding?",
+    "options": [
+      "The file size of the document",
+      "How certain the system is about the extracted data or classification",
+      "The speed of the processor",
+      "The number of pages in the PDF"
+    ],
+    "correctAnswer": "How certain the system is about the extracted data or classification",
+    "topic": "Confidence Scores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which tool or framework element is used to convert scanned images into machine-readable text?",
+    "options": [
+      "OCR Engine",
+      "Database Connector",
+      "JSON Parser",
+      "SMTP Mailer"
+    ],
+    "correctAnswer": "OCR Engine",
+    "topic": "OCR",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is a line-item extraction typically used for?",
+    "options": [
+      "Extracting individual products, quantities, and prices from an invoice",
+      "Reading the page count",
+      "Finding the company logo",
+      "Determining the creation date of the PDF"
+    ],
+    "correctAnswer": "Extracting individual products, quantities, and prices from an invoice",
+    "topic": "Extraction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "In document processing, what is a 'template'?",
+    "options": [
+      "A predefined blueprint used to locate specific fields on fixed-layout documents",
+      "A software bug",
+      "A type of printer",
+      "An email template"
+    ],
+    "correctAnswer": "A predefined blueprint used to locate specific fields on fixed-layout documents",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which action should be taken when a document extraction falls below the acceptable confidence threshold?",
+    "options": [
+      "Delete the document permanently",
+      "Route it to human validation",
+      "Ignore the error and proceed",
+      "Reboot the computer"
+    ],
+    "correctAnswer": "Route it to human validation",
+    "topic": "Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How do Machine Learning (ML) extractors differ from Keyword-based extractors?",
+    "options": [
+      "ML extractors require rigid coordinates",
+      "ML extractors learn patterns from training data to find fields regardless of exact location",
+      "ML extractors only work on black and white images",
+      "ML extractors cannot process numbers"
+    ],
+    "correctAnswer": "ML extractors learn patterns from training data to find fields regardless of exact location",
+    "topic": "Extraction",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the primary function of a Keyword Classifier?",
+    "options": [
+      "It classifies documents based on the presence of specific words or phrases",
+      "It translates text into multiple languages",
+      "It corrects grammatical errors",
+      "It generates cryptographic hashes"
+    ],
+    "correctAnswer": "It classifies documents based on the presence of specific words or phrases",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "When training an ML classifier, what is the impact of providing low-quality or mislabeled training documents?",
+    "options": [
+      "It improves processing speed",
+      "It has no effect on the model",
+      "It degrades model accuracy and leads to misclassifications",
+      "It automatically fixes the OCR engine"
+    ],
+    "correctAnswer": "It degrades model accuracy and leads to misclassifications",
+    "topic": "Machine Learning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is 'data normalization' in the context of extracted document fields?",
+    "options": [
+      "Converting extracted values into a standardized format (e.g., converting 'Jan 5, 2022' to '2022-01-05')",
+      "Compressing the PDF file",
+      "Translating text from French to English",
+      "Encrypting sensitive fields"
+    ],
+    "correctAnswer": "Converting extracted values into a standardized format (e.g., converting 'Jan 5, 2022' to '2022-01-05')",
+    "topic": "Data Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which scenario best suits a Rule-Based (Regex) Extractor?",
+    "options": [
+      "Extracting variable descriptions from creative writing",
+      "Extracting standardized formats like Email addresses, Phone numbers, or Tax IDs",
+      "Classifying multi-page contracts",
+      "Detecting handwritten signatures"
+    ],
+    "correctAnswer": "Extracting standardized formats like Email addresses, Phone numbers, or Tax IDs",
+    "topic": "Extraction",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is a key challenge when processing scanned documents with heavy background noise or low DPI?",
+    "options": [
+      "File size becomes too small",
+      "OCR error rates increase significantly, affecting downstream extraction",
+      "The document automatically converts to a spreadsheet",
+      "Classification becomes 100% accurate"
+    ],
+    "correctAnswer": "OCR error rates increase significantly, affecting downstream extraction",
+    "topic": "OCR",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How does split-document processing work when multiple distinct documents are scanned into a single PDF file?",
+    "options": [
+      "The system deletes all pages after the first one",
+      "The classifier/splitter identifies boundary pages and separates them into individual documents",
+      "The OCR engine translates the entire file into plain text",
+      "Human intervention is strictly required with no automation possible"
+    ],
+    "correctAnswer": "The classifier/splitter identifies boundary pages and separates them into individual documents",
+    "topic": "Classification",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the difference between OCR text and Native text in a PDF?",
+    "options": [
+      "Native text is embedded electronically and selectable; OCR text is generated by image recognition software",
+      "Native text can only be read by humans",
+      "OCR text is always 100% accurate, unlike native text",
+      "There is no difference"
+    ],
+    "correctAnswer": "Native text is embedded electronically and selectable; OCR text is generated by image recognition software",
+    "topic": "OCR",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Why is bounding box information important during the extraction phase?",
+    "options": [
+      "It determines the file name of the output",
+      "It maps the extracted text back to its exact visual location on the document page",
+      "It calculates the total printing cost",
+      "It compresses the image resolution"
+    ],
+    "correctAnswer": "It maps the extracted text back to its exact visual location on the document page",
+    "topic": "Extraction",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What does a feedback loop (learning from validation data) achieve in an advanced Document Understanding pipeline?",
+    "options": [
+      "It automatically updates model weights or templates using corrected validation data to improve future accuracy",
+      "It resets the software license",
+      "It deletes old audit logs",
+      "It prints physical copies of corrected documents"
+    ],
+    "correctAnswer": "It automatically updates model weights or templates using corrected validation data to improve future accuracy",
+    "topic": "Machine Learning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "In intelligent document processing, what is 'fuzzy matching' used for?",
+    "options": [
+      "Matching extracted text against a master list (like vendor names) despite minor typos or OCR errors",
+      "Matching document colors",
+      "Determining page orientation",
+      "Sorting files by size"
+    ],
+    "correctAnswer": "Matching extracted text against a master list (like vendor names) despite minor typos or OCR errors",
+    "topic": "Data Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "Which type of document architecture is most difficult to parse using traditional template-based approaches?",
+    "options": [
+      "Standardized government tax forms",
+      "Invoices from hundreds of different global suppliers with unique layouts",
+      "Printed utility bills with fixed utility boxes",
+      "Bank statements with identical monthly structures"
+    ],
+    "correctAnswer": "Invoices from hundreds of different global suppliers with unique layouts",
+    "topic": "Document Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the purpose of image preprocessing (deskewing, binarization) prior to OCR?",
+    "options": [
+      "To enhance image clarity and alignment so the OCR engine can recognize characters more accurately",
+      "To increase the file size for security",
+      "To convert color images to high-resolution wallpapers",
+      "To remove digital signatures"
+    ],
+    "correctAnswer": "To enhance image clarity and alignment so the OCR engine can recognize characters more accurately",
+    "topic": "OCR",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is a Taxonomy in the context of Document Understanding platforms?",
+    "options": [
+      "A hierarchical definition of document types, groups, and the specific fields to be extracted",
+      "A pricing model for cloud OCR",
+      "A database backup script",
+      "A network protocol"
+    ],
+    "correctAnswer": "A hierarchical definition of document types, groups, and the specific fields to be extracted",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How do Generative AI / Large Language Models (LLMs) enhance modern Document Understanding pipelines?",
+    "options": [
+      "By replacing all PDF viewers",
+      "By enabling zero-shot or few-shot extraction and contextual reasoning on complex unstructured text",
+      "By increasing printer speeds",
+      "By rendering OCR completely unnecessary under all circumstances"
+    ],
+    "correctAnswer": "By enabling zero-shot or few-shot extraction and contextual reasoning on complex unstructured text",
+    "topic": "Advanced AI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "When deploying a deep learning-based Intelligent Document Processing (IDP) model, how does anchor-based extraction handle multi-page tables that span across page breaks?",
+    "options": [
+      "It ignores all pages after the first table page",
+      "It uses header detection, continuation markers, and spatial layout continuity algorithms to stitch table rows across page boundaries",
+      "It converts the document into a single continuous vertical image before processing",
+      "It requires manual splitting of every table prior to digitization"
+    ],
+    "correctAnswer": "It uses header detection, continuation markers, and spatial layout continuity algorithms to stitch table rows across page boundaries",
+    "topic": "Extraction",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the primary architectural advantage of multimodal transformer models (like LayoutLM) over traditional OCR-plus-NLP pipelines?",
+    "options": [
+      "They eliminate the need for any computing hardware",
+      "They jointly model text, 2D spatial layout coordinates, and visual image features in a unified attention mechanism",
+      "They only process audio files",
+      "They restrict extraction to fixed-width text columns"
+    ],
+    "correctAnswer": "They jointly model text, 2D spatial layout coordinates, and visual image features in a unified attention mechanism",
+    "topic": "Advanced AI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "In a scenario where an incoming PDF contains scanned raster images layered directly over searchable native text with mismatched coordinates (phantom text), how should the digitization engine be configured?",
+    "options": [
+      "Prioritize native text stream without verification",
+      "Strip the native text layer entirely and force optical character recognition (OCR) on the rasterized image",
+      "Disable digitization and route straight to validation",
+      "Use regular expressions to strip punctuation"
+    ],
+    "correctAnswer": "Strip the native text layer entirely and force optical character recognition (OCR) on the rasterized image",
+    "topic": "OCR",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How does Active Learning optimize the labeling effort in training custom machine learning extractors?",
+    "options": [
+      "It randomly selects 100% of all processed documents for manual review",
+      "It queries the model to identify low-confidence or high-uncertainty predictions, routing only those specific samples for human annotation",
+      "It relies entirely on unsupervised clustering without human input",
+      "It generates synthetic documents using random noise"
+    ],
+    "correctAnswer": "It queries the model to identify low-confidence or high-uncertainty predictions, routing only those specific samples for human annotation",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "When performing entity extraction on highly unstructured legal contracts, what is the role of dependency parsing and semantic role labeling (SRL)?",
+    "options": [
+      "To check spelling errors",
+      "To analyze grammatical structure and determine who did what to whom, resolving ambiguous relationships between clauses and obligations",
+      "To convert the contract into an HTML webpage",
+      "To encrypt the document securely"
+    ],
+    "correctAnswer": "To analyze grammatical structure and determine who did what to whom, resolving ambiguous relationships between clauses and obligations",
+    "topic": "NLP",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What mathematical or algorithmic approach is typically used by machine learning extractors to calculate confidence scores for extracted tokens?",
+    "options": [
+      "Softmax probability distributions derived from token classification output layers",
+      "Simple character count ratios",
+      "Random number generation",
+      "File size checksum evaluation"
+    ],
+    "correctAnswer": "Softmax probability distributions derived from token classification output layers",
+    "topic": "Confidence Scores",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How do cross-document validations (e.g., matching PO number on an invoice against an ERP purchase order database) impact the Document Understanding pipeline architecture?",
+    "options": [
+      "They occur entirely within the isolated OCR engine before extraction",
+      "They represent asynchronous external service calls or API lookups executed post-extraction to perform data enrichment and sanity checks",
+      "They replace the need for classification",
+      "They prevent documents from being digitized"
+    ],
+    "correctAnswer": "They represent asynchronous external service calls or API lookups executed post-extraction to perform data enrichment and sanity checks",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the impact of tokenization granularity (e.g., Byte-Pair Encoding vs. Word-level tokens) on deep learning document models?",
+    "options": [
+      "It has no impact on model performance",
+      "Subword tokenization prevents out-of-vocabulary errors on rare terminology, serial numbers, and specialized SKUs",
+      "Word-level tokens are always superior for handwritten text",
+      "BPE tokenization requires documents to be in landscape orientation"
+    ],
+    "correctAnswer": "Subword tokenization prevents out-of-vocabulary errors on rare terminology, serial numbers, and specialized SKUs",
+    "topic": "Advanced AI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How can concept drift in incoming document layouts affect a production machine learning extractor over time?",
+    "options": [
+      "It accelerates CPU performance",
+      "Vendor layout changes, new fonts, or updated branding can cause a degradation in extraction accuracy, necessitating model retraining",
+      "It automatically updates the taxonomy schema",
+      "It converts all PDFs to images"
+    ],
+    "correctAnswer": "Vendor layout changes, new fonts, or updated branding can cause a degradation in extraction accuracy, necessitating model retraining",
+    "topic": "Machine Learning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is the primary technical hurdle when applying Document Understanding models to handwritten historical manuscripts or cursive records?",
+    "options": [
+      "The files are too small",
+      "Lack of uniform character spacing, high cursive variability, ink bleed-through, and absence of standard digital fonts",
+      "Printers cannot print them",
+      "Databases reject cursive text"
+    ],
+    "correctAnswer": "Lack of uniform character spacing, high cursive variability, ink bleed-through, and absence of standard digital fonts",
+    "topic": "OCR",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "In a microservices-based Document Understanding architecture, how should heavy OCR and deep learning inference loads be managed for peak throughput?",
+    "options": [
+      "Process all documents sequentially on a single local machine",
+      "Utilize containerized worker nodes orchestrated via Kubernetes with GPU acceleration and asynchronous message queues (e.g., RabbitMQ, Kafka)",
+      "Store all files in a single local folder",
+      "Disable logging to save disk space"
+    ],
+    "correctAnswer": "Utilize containerized worker nodes orchestrated via Kubernetes with GPU acceleration and asynchronous message queues (e.g., RabbitMQ, Kafka)",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How do attention mechanisms in layout-aware neural networks handle documents with complex multi-column reading orders (such as academic papers or newspapers)?",
+    "options": [
+      "They read strictly from left to right, top to bottom regardless of columns",
+      "They leverage 2D spatial embeddings to reconstruct the correct logical reading path by predicting adjacency relations between text blocks",
+      "They collapse all columns into a single long sentence",
+      "They invert the page orientation automatically"
+    ],
+    "correctAnswer": "They leverage 2D spatial embeddings to reconstruct the correct logical reading path by predicting adjacency relations between text blocks",
+    "topic": "Advanced AI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "What is zero-shot document extraction using Large Language Models, and what is its primary limitation?",
+    "options": [
+      "Extracting data without any prior training examples on a specific schema, limited by prompt length constraints (context window) and susceptibility to hallucinations",
+      "Extracting data by training for 100 epochs, limited by slow CPU speeds",
+      "Extracting blank documents with zero errors",
+      "Extracting metadata without OCR"
+    ],
+    "correctAnswer": "Extracting data without any prior training examples on a specific schema, limited by prompt length constraints (context window) and susceptibility to hallucinations",
+    "topic": "Advanced AI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "When designing automated redaction of Personally Identifiable Information (PII) within a Document Understanding pipeline, why is combining NER (Named Entity Recognition) with regex insufficient on its own?",
+    "options": [
+      "Regex is too fast",
+      "Contextual ambiguity requires deep semantic understanding (e.g., distinguishing a person's name used as a company title from actual PII), requiring robust transformer classifiers to avoid false positives/negatives",
+      "NER only works on numerical data",
+      "Redaction requires physical black markers"
+    ],
+    "correctAnswer": "Contextual ambiguity requires deep semantic understanding (e.g., distinguishing a person's name used as a company title from actual PII), requiring robust transformer classifiers to avoid false positives/negatives",
+    "topic": "Security & NLP",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Document Understanding",
+    "question": "How are graph neural networks (GNNs) utilized in advanced table extraction tasks?",
+    "options": [
+      "To design user interface buttons",
+      "To model table cells as nodes and their spatial/logical adjacency (rows and columns) as edges, accurately parsing nested or borderless tables",
+      "To convert tables into audio waves",
+      "To measure the physical weight of paper"
+    ],
+    "correctAnswer": "To model table cells as nodes and their spatial/logical adjacency (rows and columns) as edges, accurately parsing nested or borderless tables",
+    "topic": "Extraction",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

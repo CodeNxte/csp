@@ -1,0 +1,758 @@
+[
+  {
+    "skillName": "Ktor",
+    "question": "What is Ktor?",
+    "options": [
+      "A relational database",
+      "An asynchronous framework for building microservices and web applications",
+      "A build tool for Kotlin",
+      "A CSS preprocessor"
+    ],
+    "correctAnswer": "An asynchronous framework for building microservices and web applications",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which company developed Ktor?",
+    "options": [
+      "Google",
+      "JetBrains",
+      "Pivotal",
+      "Apache"
+    ],
+    "correctAnswer": "JetBrains",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What engine is commonly used to run Ktor servers?",
+    "options": [
+      "Netty",
+      "Tomcat",
+      "Grizzly",
+      "GlassFish"
+    ],
+    "correctAnswer": "Netty",
+    "topic": "Server Engines",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which function is typically used as the entry point in an embedded Ktor server setup?",
+    "options": [
+      "main()",
+      "embeddedServer()",
+      "startServer()",
+      "runKtor()"
+    ],
+    "correctAnswer": "embeddedServer()",
+    "topic": "Server Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you define a route in Ktor?",
+    "options": [
+      "Using the route() or HTTP method functions like get() and post()",
+      "Using @RequestMapping annotations",
+      "Using XML configuration files",
+      "Using WebFlux routers exclusively"
+    ],
+    "correctAnswer": "Using the route() or HTTP method functions like get() and post()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What function is used to send text back to the client inside a route handler?",
+    "options": [
+      "call.respondText()",
+      "response.write()",
+      "ctx.send()",
+      "writer.print()"
+    ],
+    "correctAnswer": "call.respondText()",
+    "topic": "Handling Requests",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which Ktor feature is used for handling cross-cutting concerns like authentication or logging?",
+    "options": [
+      "Plugins (formerly Features)",
+      "Interceptors",
+      "Middlewares",
+      "Filters"
+    ],
+    "correctAnswer": "Plugins (formerly Features)",
+    "topic": "Plugins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the primary configuration file format used by Ktor applications?",
+    "options": [
+      "application.conf (HOCON)",
+      "application.json",
+      "application.yaml",
+      "application.properties"
+    ],
+    "correctAnswer": "application.conf (HOCON)",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which plugin is required to serialize and deserialize JSON bodies in Ktor?",
+    "options": [
+      "ContentNegotiation",
+      "JsonParser",
+      "SerializationPlugin",
+      "BodyMapper"
+    ],
+    "correctAnswer": "ContentNegotiation",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the name of the object that represents the current request and response context in Ktor?",
+    "options": [
+      "ApplicationCall",
+      "HttpContext",
+      "ServerExchange",
+      "RequestResponse"
+    ],
+    "correctAnswer": "ApplicationCall",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you install a plugin in Ktor?",
+    "options": [
+      "install(PluginName)",
+      "addPlugin(PluginName)",
+      "register(PluginName)",
+      "use(PluginName)"
+    ],
+    "correctAnswer": "install(PluginName)",
+    "topic": "Plugins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which function is used to handle HTTP GET requests?",
+    "options": [
+      "get()",
+      "fetch()",
+      "retrieve()",
+      "onGet()"
+    ],
+    "correctAnswer": "get()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What dependency is used for making HTTP client requests in Ktor?",
+    "options": [
+      "ktor-client-core",
+      "ktor-server-client",
+      "ktor-http-client",
+      "ktor-net-client"
+    ],
+    "correctAnswer": "ktor-client-core",
+    "topic": "Client",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which engine can be used for the Ktor HTTP client?",
+    "options": [
+      "CIO",
+      "Tomcat",
+      "Jetty Server",
+      "Undertow Server"
+    ],
+    "correctAnswer": "CIO",
+    "topic": "Client",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you extract a query parameter named 'name' from an ApplicationCall?",
+    "options": [
+      "call.request.queryParameters[\"name\"]",
+      "call.parameters[\"name\"]",
+      "call.queries[\"name\"]",
+      "call.request.params[\"name\"]"
+    ],
+    "correctAnswer": "call.request.queryParameters[\"name\"]",
+    "topic": "Handling Requests",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What does CIO stand for in Ktor's engine terminology?",
+    "options": [
+      "Coroutine-based I/O",
+      "Core Input Output",
+      "Client Interface Object",
+      "Compiled IO"
+    ],
+    "correctAnswer": "Coroutine-based I/O",
+    "topic": "Server Engines",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which function is used to respond with status code and body in Ktor?",
+    "options": [
+      "call.respond()",
+      "call.send()",
+      "call.write()",
+      "call.output()"
+    ],
+    "correctAnswer": "call.respond()",
+    "topic": "Handling Requests",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which function retrieves a route parameter value?",
+    "options": [
+      "call.parameters[\"id\"]",
+      "call.request.pathParameters[\"id\"]",
+      "call.routeParameters[\"id\"]",
+      "call.getUrlParam(\"id\")"
+    ],
+    "correctAnswer": "call.parameters[\"id\"]",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the standard Kotlin serialization library often paired with Ktor?",
+    "options": [
+      "kotlinx.serialization",
+      "Gson",
+      "Jackson",
+      "Moshi"
+    ],
+    "correctAnswer": "kotlinx.serialization",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which plugin adds support for handling static files and directories?",
+    "options": [
+      "StaticContent",
+      "FileServer",
+      "AssetManager",
+      "ResourceLoader"
+    ],
+    "correctAnswer": "StaticContent",
+    "topic": "Plugins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you enable CORS (Cross-Origin Resource Sharing) in Ktor?",
+    "options": [
+      "install(CORS)",
+      "install(CrossDomain)",
+      "enableCORS()",
+      "useCORS()"
+    ],
+    "correctAnswer": "install(CORS)",
+    "topic": "Plugins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What object represents the server-side configuration parsed from application.conf?",
+    "options": [
+      "ApplicationEnvironment",
+      "ServerConfig",
+      "HoconConfig",
+      "EnvironmentConfig"
+    ],
+    "correctAnswer": "ApplicationEnvironment",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which function starts a Ktor client instance?",
+    "options": [
+      "HttpClient()",
+      "createClient()",
+      "KtorClient()",
+      "clientBuilder()"
+    ],
+    "correctAnswer": "HttpClient()",
+    "topic": "Client",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you perform a GET request using the Ktor HttpClient?",
+    "options": [
+      "client.get(\"url\")",
+      "client.fetch(\"url\")",
+      "client.request(\"url\", HttpMethod.Get)",
+      "client.executeGet(\"url\")"
+    ],
+    "correctAnswer": "client.get(\"url\")",
+    "topic": "Client",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you set a JSON request body when using the Ktor client?",
+    "options": [
+      "setBody(object)",
+      "body(object)",
+      "data(object)",
+      "json(object)"
+    ],
+    "correctAnswer": "setBody(object)",
+    "topic": "Client",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which Ktor plugin provides logging capabilities for incoming requests?",
+    "options": [
+      "CallLogging",
+      "RequestLogger",
+      "HttpLogging",
+      "AccessLog"
+    ],
+    "correctAnswer": "CallLogging",
+    "topic": "Plugins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the default port Ktor tries to run on if not specified otherwise in embeddedServer?",
+    "options": [
+      "8080",
+      "80",
+      "3000",
+      "5000"
+    ],
+    "correctAnswer": "8080",
+    "topic": "Server Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "Which dependency artifact is needed for Netty server engine?",
+    "options": [
+      "ktor-server-netty",
+      "ktor-netty-server",
+      "ktor-engine-netty",
+      "ktor-server-net"
+    ],
+    "correctAnswer": "ktor-server-netty",
+    "topic": "Server Engines",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you specify the module extension function in application.conf?",
+    "options": [
+      "ktor.application.modules = [ com.example.ApplicationKt.module ]",
+      "server.module = com.example.module",
+      "entrypoint = com.example.main",
+      "ktor.main = com.example.app"
+    ],
+    "correctAnswer": "ktor.application.modules = [ com.example.ApplicationKt.module ]",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the purpose of the `call.receive<T>()` function?",
+    "options": [
+      "To deserialize the incoming request body into an object of type T",
+      "To read query parameters as type T",
+      "To receive incoming WebSocket frames",
+      "To fetch a header value as type T"
+    ],
+    "correctAnswer": "To deserialize the incoming request body into an object of type T",
+    "topic": "Handling Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How can you create a custom Ktor plugin using the modern plugin API?",
+    "options": [
+      "Using `createApplicationPlugin` builder function",
+      "Implementing the `Interceptor` interface",
+      "Extending `ApplicationPlugin` abstract class",
+      "Using `@KtorPlugin` annotation on a class"
+    ],
+    "correctAnswer": "Using `createApplicationPlugin` builder function",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How can you inject dependencies into Ktor routes without an external DI framework?",
+    "options": [
+      "Using Application attributes (`call.application.attributes`) or capturing outer variables",
+      "Using JVM reflection",
+      "Using static singletons exclusively",
+      "Using @Inject annotations"
+    ],
+    "correctAnswer": "Using Application attributes (`call.application.attributes`) or capturing outer variables",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the function of `call.attributes`?",
+    "options": [
+      "To store request-scoped key-value data during the call pipeline",
+      "To store server environment settings",
+      "To store global database connections",
+      "To store client configuration"
+    ],
+    "correctAnswer": "To store request-scoped key-value data during the call pipeline",
+    "topic": "Core Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the purpose of `call.respondBytes()`?",
+    "options": [
+      "To send raw byte arrays or ByteReadChannel back to the client",
+      "To parse incoming bytes",
+      "To convert bytes to JSON",
+      "To read multipart file uploads"
+    ],
+    "correctAnswer": "To send raw byte arrays or ByteReadChannel back to the client",
+    "topic": "Handling Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What does the `call.application.environment.developmentMode` flag indicate?",
+    "options": [
+      "Whether the server is running in development mode (enabling reloading features)",
+      "Whether debug breakpoints are active",
+      "Whether the client is connected",
+      "Whether database logging is on"
+    ],
+    "correctAnswer": "Whether the server is running in development mode (enabling reloading features)",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you add custom headers to an outgoing response?",
+    "options": [
+      "call.response.header(\"Custom-Header\", \"Value\")",
+      "call.headers[\"Custom-Header\"] = \"Value\"",
+      "call.response.headers.append(\"Custom-Header\", \"Value\")",
+      "response.addHeader(\"Custom-Header\", \"Value\")"
+    ],
+    "correctAnswer": "call.response.headers.append(\"Custom-Header\", \"Value\")",
+    "topic": "Handling Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you add query parameters when executing a GET request with the Ktor client?",
+    "options": [
+      "parameter(\"key\", \"value\")",
+      "query(\"key\", \"value\")",
+      "addParam(\"key\", \"value\")",
+      "params.append(\"key\", \"value\")"
+    ],
+    "correctAnswer": "parameter(\"key\", \"value\")",
+    "topic": "Client",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the purpose of the `HOCON` configuration library used by Ktor?",
+    "options": [
+      "To provide a human-readable configuration format supporting hierarchical data, defaults, and environment variable substitution",
+      "To compile Kotlin code to bytecode",
+      "To handle database migrations",
+      "To serialize Kotlin objects to JSON"
+    ],
+    "correctAnswer": "To provide a human-readable configuration format supporting hierarchical data, defaults, and environment variable substitution",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you handle redirects in a Ktor server route?",
+    "options": [
+      "call.respondRedirect(\"/new-path\")",
+      "response.redirect(\"/new-path\")",
+      "call.redirect(\"/new-path\")",
+      "redirect(\"/new-path\")"
+    ],
+    "correctAnswer": "call.respondRedirect(\"/new-path\")",
+    "topic": "Handling Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the difference between `call.respond` and `call.respondText`?",
+    "options": [
+      "`call.respond` uses content negotiation to format objects (like JSON), whereas `call.respondText` directly sends a plain text string.",
+      "`call.respond` is deprecated",
+      "`call.respondText` can only send JSON",
+      "There is no difference"
+    ],
+    "correctAnswer": "`call.respond` uses content negotiation to format objects (like JSON), whereas `call.respondText` directly sends a plain text string.",
+    "topic": "Handling Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What package provides testing utilities for Ktor server applications?",
+    "options": [
+      "ktor-server-test-host",
+      "ktor-server-testing",
+      "ktor-test-core",
+      "ktor-client-mock"
+    ],
+    "correctAnswer": "ktor-server-test-host",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you define a custom Content-Type conversion plugin in Ktor?",
+    "options": [
+      "By implementing `ContentConverter` and registering it in ContentNegotiation",
+      "By extending `HttpMessageConverter`",
+      "By writing a custom Interceptor",
+      "By using `@CustomConverter` annotation"
+    ],
+    "correctAnswer": "By implementing `ContentConverter` and registering it in ContentNegotiation",
+    "topic": "Serialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you implement a custom pipeline interceptor that aborts the pipeline under a certain condition?",
+    "options": [
+      "call.respond(HttpStatusCode.Unauthorized); finish()",
+      "call.abort()",
+      "throw AbortPipelineException()",
+      "return@intercept"
+    ],
+    "correctAnswer": "call.respond(HttpStatusCode.Unauthorized); finish()",
+    "topic": "Pipelines",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "In Ktor's pipeline architecture, what is the correct sequence of standard ApplicationCallPipeline phases?",
+    "options": [
+      "Setup -> Monitoring -> Plugins -> Call -> Fallback",
+      "Plugins -> Setup -> Call -> Monitoring -> Response",
+      "Call -> Setup -> Monitoring -> Plugins",
+      "Monitoring -> Setup -> Call -> Fallback"
+    ],
+    "correctAnswer": "Setup -> Monitoring -> Plugins -> Call -> Fallback",
+    "topic": "Pipelines",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you implement custom phase insertion into an existing Ktor pipeline phase?",
+    "options": [
+      "pipeline.insertPhaseAfter(ApplicationCallPipeline.Monitoring, MyPhase)",
+      "pipeline.addPhase(MyPhase, PhasePosition.AFTER)",
+      "pipeline.registerPhase(MyPhase)",
+      "pipeline.phases.add(MyPhase)"
+    ],
+    "correctAnswer": "pipeline.insertPhaseAfter(ApplicationCallPipeline.Monitoring, MyPhase)",
+    "topic": "Pipelines",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the precise mechanism by which `ContentNegotiation` chooses which converter to use for an incoming request?",
+    "options": [
+      "It inspects the `Content-Type` header of the request and matches it against registered converters.",
+      "It tries parsing with each converter until one succeeds without throwing an exception.",
+      "It checks the URL extension (.json, .xml).",
+      "It reads the configuration file."
+    ],
+    "correctAnswer": "It inspects the `Content-Type` header of the request and matches it against registered converters.",
+    "topic": "Serialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the underlying abstraction used by Ktor for non-blocking I/O and streaming channels?",
+    "options": [
+      "io.ktor.utils.io.ByteReadChannel and ByteWriteChannel",
+      "java.nio.channels.FileChannel",
+      "kotlinx.coroutines.channels.Channel",
+      "java.io.InputStream"
+    ],
+    "correctAnswer": "io.ktor.utils.io.ByteReadChannel and ByteWriteChannel",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you share state or manage database connection pools (like HikariCP) efficiently across requests in a Ktor application?",
+    "options": [
+      "Store the pool instance in `application.attributes` or use a DI container, initializing it in the module function.",
+      "Create a new database connection per request inside route handlers.",
+      "Use static global variables without initialization blocks.",
+      "Rely on Ktor's built-in database connection pool plugin."
+    ],
+    "correctAnswer": "Store the pool instance in `application.attributes` or use a DI container, initializing it in the module function.",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the purpose of `call.receiveChannel()` in Ktor request processing?",
+    "options": [
+      "To get a raw `ByteReadChannel` to read the incoming request body stream chunk by chunk",
+      "To open a WebSocket channel",
+      "To access SSE (Server-Sent Events) channel",
+      "To receive inter-plugin communication messages"
+    ],
+    "correctAnswer": "To get a raw `ByteReadChannel` to read the incoming request body stream chunk by chunk",
+    "topic": "Handling Requests",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you implement Server-Sent Events (SSE) or chunked data transfer in Ktor server?",
+    "options": [
+      "Using `call.respondBytesWriter` with continuous flushing or the official SSE plugin",
+      "Using `webSocket` endpoints exclusively",
+      "Using `call.respondTextSession`",
+      "SSE is not supported in Ktor"
+    ],
+    "correctAnswer": "Using `call.respondBytesWriter` with continuous flushing or the official SSE plugin",
+    "topic": "Handling Requests",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What happens under the hood when `call.receive<T>()` is called multiple times on the same `ApplicationCall`?",
+    "options": [
+      "Ktor caches the parsed body or throws an exception if the stream has already been consumed, depending on the engine and plugins.",
+      "It automatically re-reads the underlying input stream.",
+      "It parses the body again from scratch without any issues.",
+      "It always returns null on the second call."
+    ],
+    "correctAnswer": "Ktor caches the parsed body or throws an exception if the stream has already been consumed, depending on the engine and plugins.",
+    "topic": "Handling Requests",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "How do you implement rate limiting in Ktor server using custom plugins or interceptors?",
+    "options": [
+      "By creating a plugin that tracks IP addresses or tokens in an in-memory concurrent map and aborts requests exceeding the threshold.",
+      "By configuring `application.conf` rateLimit properties",
+      "Using the built-in `RateLimiter` plugin directly",
+      "By overriding Netty thread limits"
+    ],
+    "correctAnswer": "By creating a plugin that tracks IP addresses or tokens in an in-memory concurrent map and aborts requests exceeding the threshold.",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What is the role of `ApplicationEnvironment` during Ktor application startup?",
+    "options": [
+      "It holds configuration, class loader, loggers, and monitoring events used to bootstrap the application.",
+      "It manages database transactions.",
+      "It compiles HOCON files to Kotlin bytecode.",
+      "It handles incoming HTTP socket connections."
+    ],
+    "correctAnswer": "It holds configuration, class loader, loggers, and monitoring events used to bootstrap the application.",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ktor",
+    "question": "What mechanism does Ktor use to execute asynchronous non-blocking operations without blocking OS threads?",
+    "options": [
+      "Kotlin coroutines and suspension points (`suspend` functions)",
+      "Java threads and thread pools",
+      "RxJava Observables exclusively",
+      "Node.js style event loops"
+    ],
+    "correctAnswer": "Kotlin coroutines and suspension points (`suspend` functions)",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Hilt",
+    "question": "What is Hilt in the context of Android development?",
+    "options": [
+      "A dependency injection library built on top of Dagger",
+      "A database management tool for Room",
+      "An asynchronous programming library",
+      "A UI layout rendering engine"
+    ],
+    "correctAnswer": "A dependency injection library built on top of Dagger",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is required on the Application class to use Hilt?",
+    "options": [
+      "@HiltAndroidApp",
+      "@AndroidEntryPoint",
+      "@InjectApp",
+      "@HiltApp"
+    ],
+    "correctAnswer": "@HiltAndroidApp",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to make an Android Activity request dependencies from Hilt?",
+    "options": [
+      "@AndroidEntryPoint",
+      "@HiltActivity",
+      "@InjectActivity",
+      "@ActivityComponent"
+    ],
+    "correctAnswer": "@AndroidEntryPoint",
+    "topic": "Activities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you perform constructor injection in a class using Hilt?",
+    "options": [
+      "By adding @Inject constructor() to the class",
+      "By adding @HiltInject to the class definition",
+      "By declaring the class in a module with @Provide",
+      "By using the @AutoInject annotation"
+    ],
+    "correctAnswer": "By adding @Inject constructor() to the class",
+    "topic": "Injection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to define a Hilt module?",
+    "options": [
+      "@Module",
+      "@HiltModule",
+      "@DIModule",
+      "@ProvideModule"
+    ],
+    "correctAnswer": "@Module",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation tells Hilt how to provide instances of an interface or a class whose constructor cannot be injected?",
+    "options": [
+      "@Provides",
+      "@Binds",
+      "@Inject",
+      "@Named"
+    ],
+    "correctAnswer": "@Provides",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which Android component is NOT natively supported for field injection directly via @AndroidEntryPoint?",
+    "options": [
+      "Plain Java standard class",
+      "Fragment",
+      "View",
+      "Service"
+    ],
+    "correctAnswer": "Plain Java standard class",
+    "topic": "Android Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the primary benefit of using Hilt over vanilla Dagger?",
+    "options": [
+      "Reduced boilerplate and standardizing components and scopes",
+      "Better performance at runtime",
+      "Automatic generation of Room databases",
+      "Native support for Kotlin Coroutines without Flow"
+    ],
+    "correctAnswer": "Reduced boilerplate and standardizing components and scopes",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to inject dependencies into a Android ViewModel with Hilt?",
+    "options": [
+      "@HiltViewModel",
+      "@ViewModelInject",
+      "@InjectViewModel",
+      "@ViewModelScoped"
+    ],
+    "correctAnswer": "@HiltViewModel",
+    "topic": "ViewModel",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which Gradle plugin must be applied in the app module's build.gradle for Hilt?",
+    "options": [
+      "dagger.hilt.android.plugin",
+      "com.google.dagger.hilt",
+      "kotlin-kapt",
+      "android-hilt"
+    ],
+    "correctAnswer": "dagger.hilt.android.plugin",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used inside a @Module to install it into a specific Hilt component?",
+    "options": [
+      "@InstallIn",
+      "@Component",
+      "@AddModule",
+      "@ModuleInstall"
+    ],
+    "correctAnswer": "@InstallIn",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the Hilt component corresponding to the Application lifecycle?",
+    "options": [
+      "SingletonComponent",
+      "ApplicationComponent",
+      "AppSingletonComponent",
+      "RootComponent"
+    ],
+    "correctAnswer": "SingletonComponent",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which Hilt component corresponds to the Activity lifecycle?",
+    "options": [
+      "ActivityComponent",
+      "ActivityScoped",
+      "FragmentActivityComponent",
+      "AppCompatComponent"
+    ],
+    "correctAnswer": "ActivityComponent",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you inject a dependency into a Fragment using Hilt?",
+    "options": [
+      "Annotate the Fragment with @AndroidEntryPoint",
+      "Annotate the Fragment with @HiltFragment",
+      "Use @Inject on the Fragment class constructor",
+      "Fragments cannot use Hilt injection"
+    ],
+    "correctAnswer": "Annotate the Fragment with @AndroidEntryPoint",
+    "topic": "Fragments",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to differentiate between two instances of the same type in Hilt?",
+    "options": [
+      "@Qualifier",
+      "@Named",
+      "@Identifier",
+      "@Tag"
+    ],
+    "correctAnswer": "@Qualifier",
+    "topic": "Qualifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can you use Hilt with Jetpack Compose?",
+    "options": [
+      "Yes, using standard constructor injection and @HiltViewModel for ViewModels",
+      "No, Hilt is strictly for XML-based layouts",
+      "Yes, but only by writing custom Dagger components",
+      "No, Compose requires an entirely different DI framework"
+    ],
+    "correctAnswer": "Yes, using standard constructor injection and @HiltViewModel for ViewModels",
+    "topic": "Compose",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation marks a ViewModel constructor for Hilt injection?",
+    "options": [
+      "@Inject",
+      "@ViewModelInject",
+      "@HiltInject",
+      "@Autowired"
+    ],
+    "correctAnswer": "@Inject",
+    "topic": "ViewModel",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the purpose of the @ActivityRetainedComponent?",
+    "options": [
+      "To retain dependencies across configuration changes like screen rotations",
+      "To keep the activity alive in the background",
+      "To cache network responses in memory",
+      "To retain fragment states during back stack pops"
+    ],
+    "correctAnswer": "To retain dependencies across configuration changes like screen rotations",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to bind an interface implementation in a Hilt module?",
+    "options": [
+      "@Binds",
+      "@Provides",
+      "@Implements",
+      "@Connect"
+    ],
+    "correctAnswer": "@Binds",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What library does Hilt use under the hood for code generation and dependency graph verification?",
+    "options": [
+      "Dagger",
+      "Koin",
+      "Guice",
+      "Toothpick"
+    ],
+    "correctAnswer": "Dagger",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which Hilt component is tied to a View's lifecycle?",
+    "options": [
+      "ViewComponent",
+      "ViewScoped",
+      "LayoutComponent",
+      "WidgetComponent"
+    ],
+    "correctAnswer": "ViewComponent",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation defines a scope that lives as long as the SingletonComponent?",
+    "options": [
+      "@Singleton",
+      "@AppScoped",
+      "@GlobalScope",
+      "@MainScope"
+    ],
+    "correctAnswer": "@Singleton",
+    "topic": "Scoping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Where must @AndroidEntryPoint be placed if used on a Fragment?",
+    "options": [
+      "On the Fragment class and its hosting Activity",
+      "Only on the Fragment class",
+      "Only on the hosting Activity",
+      "On the Application class"
+    ],
+    "correctAnswer": "On the Fragment class and its hosting Activity",
+    "topic": "Fragments",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to provide predefined bindings for Android system services like Context?",
+    "options": [
+      "Hilt provides them automatically via predefined qualifiers/modules",
+      "@SystemService",
+      "@AndroidContext",
+      "@ContextInject"
+    ],
+    "correctAnswer": "Hilt provides them automatically via predefined qualifiers/modules",
+    "topic": "Android Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which component is generated for a Service?",
+    "options": [
+      "ServiceComponent",
+      "BackgroundComponent",
+      "WorkerComponent",
+      "TaskComponent"
+    ],
+    "correctAnswer": "ServiceComponent",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can constructor-injected classes use primitive types directly without explicit provision?",
+    "options": [
+      "No, primitives require a @Provides method or qualifier unless defaulted",
+      "Yes, Hilt automatically provides zero for integers and false for booleans",
+      "Yes, Hilt generates default values for all primitives",
+      "No, primitives are completely unsupported in Hilt"
+    ],
+    "correctAnswer": "No, primitives require a @Provides method or qualifier unless defaulted",
+    "topic": "Injection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is a built-in convenience qualifier provided by Hilt for the Application Context?",
+    "options": [
+      "@ApplicationContext",
+      "@AppContext",
+      "@SingletonContext",
+      "@RootContext"
+    ],
+    "correctAnswer": "@ApplicationContext",
+    "topic": "Qualifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is a built-in convenience qualifier provided by Hilt for an Activity Context?",
+    "options": [
+      "@ActivityContext",
+      "@CurrentContext",
+      "@LocalContext",
+      "@ViewContext"
+    ],
+    "correctAnswer": "@ActivityContext",
+    "topic": "Qualifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What tool replaces kapt when compiling Hilt annotations in modern Kotlin projects for better performance?",
+    "options": [
+      "ksp (Kotlin Symbol Processing)",
+      "javac",
+      "kotlinc",
+      "gradle-compiler"
+    ],
+    "correctAnswer": "ksp (Kotlin Symbol Processing)",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What was the previous name of the SingletonComponent in early versions of Hilt?",
+    "options": [
+      "ApplicationComponent",
+      "RootComponent",
+      "GlobalComponent",
+      "MainComponent"
+    ],
+    "correctAnswer": "ApplicationComponent",
+    "topic": "Components",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the main difference between @Binds and @Provides?",
+    "options": [
+      "@Binds must be abstract and used in an abstract class to map an interface to its implementation, whereas @Provides has a body and creates instances.",
+      "@Binds is used for primitive types while @Provides is used for objects.",
+      "@Binds creates singleton instances automatically while @Provides does not.",
+      "@Binds works only with Kotlin while @Provides works only with Java."
+    ],
+    "correctAnswer": "@Binds must be abstract and used in an abstract class to map an interface to its implementation, whereas @Provides has a body and creates instances.",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you pass runtime parameters (like an ID) to a ViewModel when using @HiltViewModel?",
+    "options": [
+      "Using SavedStateHandle injected into the ViewModel constructor",
+      "By passing them directly into the ViewModel's constructor alongside @Inject",
+      "By using a custom @AssistedInject annotation and AssistedFactory",
+      "Runtime parameters cannot be passed to Hilt ViewModels"
+    ],
+    "correctAnswer": "Using SavedStateHandle injected into the ViewModel constructor",
+    "topic": "ViewModel",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What happens if you try to use field injection on a 'val' (read-only) property in Kotlin with Hilt?",
+    "options": [
+      "Compilation fails because injected fields must be mutable ('var')",
+      "Hilt automatically converts the property to a 'var' during compilation",
+      "It compiles successfully, but the field will remain null at runtime",
+      "A runtime exception is thrown when the class is initialized"
+    ],
+    "correctAnswer": "Compilation fails because injected fields must be mutable ('var')",
+    "topic": "Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which Hilt component hierarchy order is correct from broadest to narrowest lifetime?",
+    "options": [
+      "SingletonComponent -> ActivityRetainedComponent -> ActivityComponent -> FragmentComponent",
+      "ActivityComponent -> SingletonComponent -> FragmentComponent -> ViewComponent",
+      "SingletonComponent -> FragmentComponent -> ActivityComponent -> ViewComponent",
+      "ActivityRetainedComponent -> SingletonComponent -> ActivityComponent -> ServiceComponent"
+    ],
+    "correctAnswer": "SingletonComponent -> ActivityRetainedComponent -> ActivityComponent -> FragmentComponent",
+    "topic": "Components",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the purpose of the @EntryPoint annotation in Hilt?",
+    "options": [
+      "To allow code outside of Hilt's dependency graph (like content providers or legacy code) to access dependencies",
+      "To define the main entry point of an Android application",
+      "To replace @AndroidEntryPoint for non-activity classes",
+      "To specify the starting screen of a Jetpack Navigation graph"
+    ],
+    "correctAnswer": "To allow code outside of Hilt's dependency graph (like content providers or legacy code) to access dependencies",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you obtain an instance from a custom @EntryPoint?",
+    "options": [
+      "EntryPointAccessors.fromApplication(context, MyEntryPoint::class.java)",
+      "Hilt.get(context, MyEntryPoint::class.java)",
+      "EntryPoints.get(context, MyEntryPoint::class.java)",
+      "MyEntryPoint.create(context)"
+    ],
+    "correctAnswer": "EntryPointAccessors.fromApplication(context, MyEntryPoint::class.java)",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Why might you use an 'absent' or multibinding feature in Hilt?",
+    "options": [
+      "To contribute multiple implementations of a common interface into a Set or Map without knowing them all beforehand",
+      "To suppress unused dependency compilation warnings",
+      "To allow optional injection of null values without crashing",
+      "To speed up kapt compilation times by grouping modules"
+    ],
+    "correctAnswer": "To contribute multiple implementations of a common interface into a Set or Map without knowing them all beforehand",
+    "topic": "Multibindings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the role of @IntoSet in Hilt multibindings?",
+    "options": [
+      "It adds the provided instance into a Set multibinding collection",
+      "It injects all elements of a set into a constructor",
+      "It restricts a provider to only be installed in the SingletonComponent",
+      "It converts a list into a set automatically"
+    ],
+    "correctAnswer": "It adds the provided instance into a Set multibinding collection",
+    "topic": "Multibindings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to define a custom qualifier in Hilt?",
+    "options": [
+      "@Qualifier",
+      "@Retention(AnnotationRetention.BINARY)",
+      "@Target(AnnotationTarget.FUNCTION, AnnotationTarget.VALUE_PARAMETER, AnnotationTarget.FIELD)",
+      "All of the above combined with a custom annotation class definition"
+    ],
+    "correctAnswer": "All of the above combined with a custom annotation class definition",
+    "topic": "Qualifiers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What happens if two different modules provide the same type without a qualifier?",
+    "options": [
+      "Hilt throws a duplicate binding compilation error",
+      "Hilt uses the most recently compiled module",
+      "Hilt picks one randomly at runtime",
+      "Hilt automatically creates a multibinding set"
+    ],
+    "correctAnswer": "Hilt throws a duplicate binding compilation error",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How can you inject a dependency that is scoped to an Activity into a Fragment?",
+    "options": [
+      "Fragments automatically have access to their parent Activity's component bindings",
+      "By using @ActivityRetainedScoped instead",
+      "Fragments cannot access Activity-scoped dependencies",
+      "By using the @ParentScoped annotation"
+    ],
+    "correctAnswer": "Fragments automatically have access to their parent Activity's component bindings",
+    "topic": "Fragments",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the purpose of @BindsOptionalOf in Hilt?",
+    "options": [
+      "To allow injection of an Optional wrapper for a dependency that might not be bound",
+      "To make a parameter optional in constructor injection with a null fallback",
+      "To mark a module as optional during testing",
+      "To ignore missing dependencies at compile time"
+    ],
+    "correctAnswer": "To allow injection of an Optional wrapper for a dependency that might not be bound",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can a @Module annotated with @InstallIn(ActivityComponent::class) contain @Singleton bindings?",
+    "options": [
+      "No, a module's scope must match or be broader than the components it is installed in, but Singleton bindings cannot live in ActivityComponent",
+      "Yes, Hilt automatically promotes Singleton bindings to the Application level",
+      "Yes, as long as no other module conflicts with it",
+      "No, unless marked with @ActivityRetainedScoped"
+    ],
+    "correctAnswer": "No, a module's scope must match or be broader than the components it is installed in, but Singleton bindings cannot live in ActivityComponent",
+    "topic": "Scoping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you test a class that uses Hilt constructor injection?",
+    "options": [
+      "You can instantiate it directly in unit tests by passing mock parameters to its constructor without needing Hilt",
+      "You must always use @HiltAndroidTest and launch an emulator",
+      "You need to initialize HiltTestContainer in every unit test function",
+      "Constructor injection cannot be unit tested without Hilt"
+    ],
+    "correctAnswer": "You can instantiate it directly in unit tests by passing mock parameters to its constructor without needing Hilt",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which annotation is used to test Android instrumented tests with Hilt?",
+    "options": [
+      "@HiltAndroidTest",
+      "@AndroidTestHilt",
+      "@HiltTestRunner",
+      "@InjectTest"
+    ],
+    "correctAnswer": "@HiltAndroidTest",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the purpose of @UninstallModules in Hilt testing?",
+    "options": [
+      "To replace production modules with test-specific fake modules during instrumented tests",
+      "To remove unused modules from the final APK to reduce size",
+      "To disable Hilt compilation checks in specific test packages",
+      "To clear the Hilt dependency graph cache between test methods"
+    ],
+    "correctAnswer": "To replace production modules with test-specific fake modules during instrumented tests",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Which test runner is typically configured when running @HiltAndroidTest instrumented tests?",
+    "options": [
+      "androidx.test.runner.AndroidJUnitRunner or a custom runner extending it",
+      "HiltTestRunner",
+      "GoogleTestRunner",
+      "DefaultJUnitRunner"
+    ],
+    "correctAnswer": "androidx.test.runner.AndroidJUnitRunner or a custom runner extending it",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you replace a binding inside a test using Hilt?",
+    "options": [
+      "By using @UninstallModules and providing a test module with @TestInstallIn",
+      "By calling HiltMock.replace() in the test setup",
+      "By overriding the property directly in the test class using mockk",
+      "Bindings cannot be replaced once defined in production code"
+    ],
+    "correctAnswer": "By using @UninstallModules and providing a test module with @TestInstallIn",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What does the @TestInstallIn annotation do?",
+    "options": [
+      "It replaces a production module in specified test components during testing",
+      "It installs a production module specifically for unit tests",
+      "It marks a test class as ready for Hilt injection",
+      "It installs a module into the test runner process"
+    ],
+    "correctAnswer": "It replaces a production module in specified test components during testing",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can you use Hilt for injecting dependencies into BroadcastReceivers?",
+    "options": [
+      "Yes, by annotating the BroadcastReceiver with @AndroidEntryPoint",
+      "No, BroadcastReceivers have a lifecycle that prevents dependency injection",
+      "Yes, but only if they are registered dynamically in an Activity",
+      "No, you must use ServiceComponent instead"
+    ],
+    "correctAnswer": "Yes, by annotating the BroadcastReceiver with @AndroidEntryPoint",
+    "topic": "Android Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the limitation of injecting dependencies into a BroadcastReceiver using @AndroidEntryPoint?",
+    "options": [
+      "It only supports broadcast receivers that are declared in the manifest if they receive broadcasts via app startup, but manifest receivers are instantiated before Hilt initialization in some contexts (though modern Hilt handles dynamically dispatched ones)",
+      "It requires the receiver to be scoped as a Singleton",
+      "It does not support constructor injection",
+      "It only works in API level 30 and above"
+    ],
+    "correctAnswer": "It only supports broadcast receivers that are declared in the manifest if they receive broadcasts via app startup, but manifest receivers are instantiated before Hilt initialization in some contexts (though modern Hilt handles dynamically dispatched ones)",
+    "topic": "Android Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you handle dependencies that require asynchronous initialization in Hilt?",
+    "options": [
+      "By providing them via asynchronous @Provides methods using lazy wrappers or initializing them in the Application class",
+      "By marking the @Provides method with the suspend keyword",
+      "By using the @AsyncInject annotation on the constructor",
+      "Hilt does not allow asynchronous initialization of dependencies"
+    ],
+    "correctAnswer": "By providing them via asynchronous @Provides methods using lazy wrappers or initializing them in the Application class",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the purpose of @IntoMap in Hilt multibindings?",
+    "options": [
+      "It adds a key-value pair into a Map multibinding collection",
+      "It maps a list of dependencies into a HashMap automatically",
+      "It converts an object into a JSON map representation",
+      "It maps Activity intents to Fragment arguments"
+    ],
+    "correctAnswer": "It adds a key-value pair into a Map multibinding collection",
+    "topic": "Multibindings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "When defining a Map multibinding with a custom key, what annotation must be created?",
+    "options": [
+      "An annotation annotated with @MapKey",
+      "@MapQualifier",
+      "@CustomKey",
+      "@KeyBinding"
+    ],
+    "correctAnswer": "An annotation annotated with @MapKey",
+    "topic": "Multibindings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can an Activity annotated with @AndroidEntryPoint have non-injected parent classes that are abstract?",
+    "options": [
+      "Yes, as long as the concrete Activity class itself is annotated with @AndroidEntryPoint",
+      "No, all parent classes in the hierarchy must also be annotated with @AndroidEntryPoint",
+      "No, abstract classes cannot participate in Hilt hierarchies",
+      "Yes, but only if they contain no fields"
+    ],
+    "correctAnswer": "Yes, as long as the concrete Activity class itself is annotated with @AndroidEntryPoint",
+    "topic": "Android Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the purpose of the @CustomScoped annotation feature in Hilt?",
+    "options": [
+      "Hilt does not support custom component creation; you must use Hilt's predefined components and standard scopes",
+      "To create entirely new custom root components separate from the Android lifecycle",
+      "To define a scope that lasts only for the duration of a single function call",
+      "To bind dependencies across multiple separate applications"
+    ],
+    "correctAnswer": "Hilt does not support custom component creation; you must use Hilt's predefined components and standard scopes",
+    "topic": "Components",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How are assisted injections handled when combining Hilt and Dagger?",
+    "options": [
+      "Using @AssistedInject and @AssistedFactory alongside Hilt's standard injection",
+      "Using @AssistedViewModel instead of @HiltViewModel",
+      "Assisted injection is natively prohibited when Hilt is enabled",
+      "By passing parameters through the Application context"
+    ],
+    "correctAnswer": "Using @AssistedInject and @AssistedFactory alongside Hilt's standard injection",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What happens if a scoped component tries to depend on an unscoped or narrower-scoped dependency incorrectly?",
+    "options": [
+      "Compilation error due to scope mismatch (e.g., a Singleton cannot depend on an ActivityScoped dependency directly without a provider/lazy)",
+      "Runtime crash when the narrower scope is destroyed",
+      "The dependency is automatically promoted to Singleton scope",
+      "The dependency returns null when accessed"
+    ],
+    "correctAnswer": "Compilation error due to scope mismatch (e.g., a Singleton cannot depend on an ActivityScoped dependency directly without a provider/lazy)",
+    "topic": "Scoping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How can a Singleton component depend on an ActivityScoped instance safely?",
+    "options": [
+      "By wrapping the dependency in Provider<T> or Lazy<T>",
+      "By using the @AllowNarrowScope annotation",
+      "It is fundamentally impossible under any circumstance",
+      "By making the ActivityScoped instance volatile"
+    ],
+    "correctAnswer": "By wrapping the dependency in Provider<T> or Lazy<T>",
+    "topic": "Scoping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How does Hilt ensure thread safety for Singleton instances?",
+    "options": [
+      "Generated Dagger components use double-checked locking mechanisms for singleton providers",
+      "Hilt relies on Kotlin's synchronized keyword on all injected properties",
+      "Android's Main Looper enforces thread safety on all injections",
+      "Thread safety is not guaranteed; developers must manually synchronize singletons"
+    ],
+    "correctAnswer": "Generated Dagger components use double-checked locking mechanisms for singleton providers",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Explain how Hilt's AggregatedModules mechanism works during compilation.",
+    "options": [
+      "It uses annotation processors to collect all @Module and @InstallIn classes across dependencies into aggregated metadata classes to avoid manual component wiring.",
+      "It merges all Kotlin bytecode files into a single dex file at compile time.",
+      "It dynamically scans the device classpath at app startup to find modules.",
+      "It generates XML configuration files that are parsed by the Android runtime."
+    ],
+    "correctAnswer": "It uses annotation processors to collect all @Module and @InstallIn classes across dependencies into aggregated metadata classes to avoid manual component wiring.",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the exact generated component name for a custom component defined via @DefineComponent(parent = SingletonComponent::class)",
+    "options": [
+      "Hilt produces a generated component builder and interface, but the component is instantiated internally via generated subcomponent builders associated with the parent component.",
+      "SingletonSubcomponent",
+      "CustomComponentImpl",
+      "Hilt_CustomComponent"
+    ],
+    "correctAnswer": "Hilt produces a generated component builder and interface, but the component is instantiated internally via generated subcomponent builders associated with the parent component.",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How does Hilt handle qualifier propagation when using @Binds with generic types?",
+    "options": [
+      "Qualifiers must be applied identically to both the return type of the abstract function and the parameter type in a @Binds method.",
+      "Qualifiers are automatically inherited from the implementation class.",
+      "Generics cannot be used with @Binds in Hilt under any circumstances.",
+      "Qualifiers must be placed on the module class instead of the method parameters."
+    ],
+    "correctAnswer": "Qualifiers must be applied identically to both the return type of the abstract function and the parameter type in a @Binds method.",
+    "topic": "Qualifiers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What compilation error occurs if a scoped type is requested from an unscoped component or entry point without proper provision?",
+    "options": [
+      "A scoping mismatch error stating that a scoped binding cannot be requested from an unscoped component.",
+      "A NullPointerException at runtime.",
+      "An infinite loop dependency resolution error.",
+      "A Gradle build failure indicating missing kapt dependencies."
+    ],
+    "correctAnswer": "A scoping mismatch error stating that a scoped binding cannot be requested from an unscoped component.",
+    "topic": "Scoping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How can you inject a generic class (e.g., Resource<T>) using Hilt constructor injection?",
+    "options": [
+      "By using @Inject constructor on the generic class, provided that type parameters can be resolved or bounded via assisted injection or explicit @Provides methods for specific type arguments.",
+      "Generic classes cannot be injected with Hilt.",
+      "By annotating every type parameter with @Inject.",
+      "By using type erasure suppression annotations."
+    ],
+    "correctAnswer": "By using @Inject constructor on the generic class, provided that type parameters can be resolved or bounded via assisted injection or explicit @Provides methods for specific type arguments.",
+    "topic": "Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the role of the @OriginatingElement annotation in Hilt's internal processing?",
+    "options": [
+      "It links generated code back to the user-written source element for better error reporting and incremental compilation tracking.",
+      "It marks the starting point of the dependency graph traversal.",
+      "It identifies the main activity in a multi-module navigation graph.",
+      "It specifies the original class before bytecode manipulation."
+    ],
+    "correctAnswer": "It links generated code back to the user-written source element for better error reporting and incremental compilation tracking.",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Why might a multi-module project encounter cyclic dependency errors in Hilt, and how is it resolved?",
+    "options": [
+      "When module A depends on module B and module B's provider requests something from module A; resolved by introducing a Provider<T> or Lazy<T> wrapper to break the direct instantiation cycle.",
+      "When two modules use the same package name; resolved by renaming packages.",
+      "When KSP processes modules out of order; resolved by disabling parallel execution.",
+      "Cyclic dependencies are automatically resolved by Hilt at runtime."
+    ],
+    "correctAnswer": "When module A depends on module B and module B's provider requests something from module A; resolved by introducing a Provider<T> or Lazy<T> wrapper to break the direct instantiation cycle.",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How does Hilt integrate with Jetpack WorkManager for injecting Worker classes?",
+    "options": [
+      "By using @HiltWorker on the Worker class and @AssistedInject constructor with @Assisted WorkerParameters and Context, along with custom WorkManager configuration.",
+      "By simply annotating the Worker with @AndroidEntryPoint.",
+      "Workers cannot be injected with Hilt; they must use global singletons.",
+      "By using @WorkerScoped on a standard @Inject constructor."
+    ],
+    "correctAnswer": "By using @HiltWorker on the Worker class and @AssistedInject constructor with @Assisted WorkerParameters and Context, along with custom WorkManager configuration.",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the function of the @WithFragmentGetters annotation in Hilt?",
+    "options": [
+      "It is deprecated/internal, but historically used to generate fragment getters on activities when needed for legacy Dagger interoperability.",
+      "It enables automatic ViewModel retrieval inside fragments.",
+      "It allows fragments to fetch view bindings without null checks.",
+      "It scopes dependencies to the fragment's view lifecycle."
+    ],
+    "correctAnswer": "It is deprecated/internal, but historically used to generate fragment getters on activities when needed for legacy Dagger interoperability.",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "In a custom component defined with @DefineComponent, what role does @DefineComponent.Builder play?",
+    "options": [
+      "It defines the builder interface required to instantiate the custom component, allowing parent components to create child component instances.",
+      "It builds the Android layout XML files at compile time.",
+      "It constructs the Retrofit API client instances.",
+      "It manages the database migration builder for Room."
+    ],
+    "correctAnswer": "It defines the builder interface required to instantiate the custom component, allowing parent components to create child component instances.",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How does Hilt's strict validation mode affect dagger compilation checks?",
+    "options": [
+      "It enables Dagger's strict lifecycle and scope validation rules globally across all components, failing compilation on any potential leak or misuse.",
+      "It strictly prohibits the use of Kotlin coroutines in dependency graphs.",
+      "It forces all modules to be abstract classes.",
+      "It disables warning logs and turns them into fatal errors."
+    ],
+    "correctAnswer": "It enables Dagger's strict lifecycle and scope validation rules globally across all components, failing compilation on any potential leak or misuse.",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can you inject parameters into a Hilt-managed ContentProvider? If so, how?",
+    "options": [
+      "ContentProviders are instantiated by the OS before Application creation, so they cannot use @AndroidEntryPoint directly; instead, they must use @EntryPoint to fetch dependencies.",
+      "Yes, by annotating the ContentProvider with @AndroidEntryPoint.",
+      "Yes, using standard constructor injection since API 28.",
+      "No, ContentProviders are entirely blocked from interacting with Hilt."
+    ],
+    "correctAnswer": "ContentProviders are instantiated by the OS before Application creation, so they cannot use @AndroidEntryPoint directly; instead, they must use @EntryPoint to fetch dependencies.",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the internal relationship between ActivityRetainedComponent and ActivityComponent?",
+    "options": [
+      "ActivityRetainedComponent survives configuration changes and acts as the parent to ActivityComponent, holding objects that should persist across rotations.",
+      "ActivityComponent is the parent of ActivityRetainedComponent.",
+      "They are independent sibling components operating on separate threads.",
+      "ActivityRetainedComponent is a subcomponent of FragmentComponent."
+    ],
+    "correctAnswer": "ActivityRetainedComponent survives configuration changes and acts as the parent to ActivityComponent, holding objects that should persist across rotations.",
+    "topic": "Components",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How does Hilt handle multibinding maps when keys are of primitive or enum types?",
+    "options": [
+      "Enums and primitive types can be used directly as MapKeys using @MapKey(unwrapValue = true) annotations.",
+      "They must be wrapped in custom class wrappers because primitives are forbidden as keys.",
+      "Hilt automatically converts all keys to Strings.",
+      "Enum keys are unsupported; only String keys work in Hilt maps."
+    ],
+    "correctAnswer": "Enums and primitive types can be used directly as MapKeys using @MapKey(unwrapValue = true) annotations.",
+    "topic": "Multibindings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the consequence of marking a @Provides method with @Reusable instead of @Singleton?",
+    "options": [
+      "The instance is cached if possible within the component hierarchy where it is requested, but re-use across different components or threads is not strictly guaranteed to be a single shared instance.",
+      "It creates a new instance every time it is requested without exception.",
+      "It restricts the binding strictly to the Application component.",
+      "It makes the method thread-unsafe."
+    ],
+    "correctAnswer": "The instance is cached if possible within the component hierarchy where it is requested, but re-use across different components or threads is not strictly guaranteed to be a single shared instance.",
+    "topic": "Scoping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you provide a dynamic dependency (e.g., a Retrofit service created from a dynamic URL) using Hilt?",
+    "options": [
+      "By passing parameters into a factory or using assisted injection / custom scoped factories that take runtime arguments.",
+      "By storing the URL in a static variable and reading it inside a @Singleton @Provides method.",
+      "By annotating the Retrofit instance with @DynamicInject.",
+      "Dynamic URLs are prohibited in Hilt dependency graphs."
+    ],
+    "correctAnswer": "By passing parameters into a factory or using assisted injection / custom scoped factories that take runtime arguments.",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What does the Hilt Gradle plugin's disableAggregatedModules option do?",
+    "options": [
+      "It disables the aggregation of modules across dependencies, which can be useful in extremely large multi-module builds to tweak incremental compilation performance at the cost of manual module listing.",
+      "It completely disables Hilt compilation across the project.",
+      "It removes all test modules from production builds.",
+      "It forces all modules to be compiled with Java 8 bytecode."
+    ],
+    "correctAnswer": "It disables the aggregation of modules across dependencies, which can be useful in extremely large multi-module builds to tweak incremental compilation performance at the cost of manual module listing.",
+    "topic": "Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Explain how Hilt's bytecode transformation (via Gradle plugin) assists Android components.",
+    "options": [
+      "It rewrites bytecode of classes annotated with @AndroidEntryPoint to automatically insert base class injection logic and handle lifecycle attachment hooks.",
+      "It compresses DEX files to reduce APK size.",
+      "It generates Room database SQL queries at build time.",
+      "It translates Kotlin coroutine builders into Java executor threads."
+    ],
+    "correctAnswer": "It rewrites bytecode of classes annotated with @AndroidEntryPoint to automatically insert base class injection logic and handle lifecycle attachment hooks.",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What happens if an abstract class containing @Binds methods is NOT marked with @Module?",
+    "options": [
+      "Compilation fails because Hilt requires abstract classes with @Binds to be annotated with @Module and installed via @InstallIn.",
+      "Hilt treats it as a standard Java class and ignores the binding.",
+      "It compiles successfully but throws a ClassCastException at runtime.",
+      "The compiler automatically adds the @Module annotation for you."
+    ],
+    "correctAnswer": "Compilation fails because Hilt requires abstract classes with @Binds to be annotated with @Module and installed via @InstallIn.",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How does Hilt interact with multi-dex configurations in legacy Android apps?",
+    "options": [
+      "Hilt generates multiple component classes distributed across DEX files automatically, though multidex setup must be enabled in Gradle.",
+      "Hilt is incompatible with multidex applications.",
+      "All Hilt generated code must be forced into the primary DEX file.",
+      "Multidex requires manual wiring of Dagger components instead of Hilt."
+    ],
+    "correctAnswer": "Hilt generates multiple component classes distributed across DEX files automatically, though multidex setup must be enabled in Gradle.",
+    "topic": "Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can you have multiple @HiltAndroidApp annotations in a single Android application project?",
+    "options": [
+      "No, an application can have only one entry point annotated with @HiltAndroidApp across all merged manifests and modules.",
+      "Yes, one for each feature module.",
+      "Yes, as long as they belong to different packages.",
+      "No, but you can have multiple SingletonComponents."
+    ],
+    "correctAnswer": "No, an application can have only one entry point annotated with @HiltAndroidApp across all merged manifests and modules.",
+    "topic": "Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you write a custom test rule using Hilt to initialize component state before every test method?",
+    "options": [
+      "By using @get:Rule val hiltRule = HiltAndroidRule(this) inside the test class annotated with @HiltAndroidTest.",
+      "By extending HiltTestRunner and overriding setUp().",
+      "By calling Hilt.initializeTestContext() in a @BeforeClass method.",
+      "Custom rules are not supported in Hilt testing."
+    ],
+    "correctAnswer": "By using @get:Rule val hiltRule = HiltAndroidRule(this) inside the test class annotated with @HiltAndroidTest.",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the technical reason why constructor injection cannot be used on Android View classes directly without custom setup?",
+    "options": [
+      "Android Views are typically inflated from XML via layout inflators using constructors that take Context and AttributeSet, which Hilt cannot automatically intercept unless assisted injection or factory patterns are used.",
+      "Views do not have lifecycles.",
+      "Views are restricted to the main thread.",
+      "Constructor injection is fully supported on all Views without any limitations."
+    ],
+    "correctAnswer": "Android Views are typically inflated from XML via layout inflators using constructors that take Context and AttributeSet, which Hilt cannot automatically intercept unless assisted injection or factory patterns are used.",
+    "topic": "Android Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How does Hilt's processing handle qualifiers when multiple parameters of the same type exist in a constructor?",
+    "options": [
+      "Each parameter must be explicitly decorated with its respective unique @Qualifier annotation; otherwise, compilation fails due to ambiguity.",
+      "Hilt automatically assigns qualifiers based on parameter names.",
+      "Hilt passes null to ambiguous parameters.",
+      "Ambiguous parameters cause runtime crashes."
+    ],
+    "correctAnswer": "Each parameter must be explicitly decorated with its respective unique @Qualifier annotation; otherwise, compilation fails due to ambiguity.",
+    "topic": "Qualifiers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the exact mechanism by which @ViewModelScoped manages its lifecycle duration?",
+    "options": [
+      "It ties the instance to the ViewModel's lifecycle, meaning it survives configuration changes and is cleared when the ViewModel is cleared.",
+      "It ties the instance strictly to the Fragment lifecycle.",
+      "It persists the instance across application restarts using disk caching.",
+      "It scopes the instance to the duration of an Activity's onResume state."
+    ],
+    "correctAnswer": "It ties the instance to the ViewModel's lifecycle, meaning it survives configuration changes and is cleared when the ViewModel is cleared.",
+    "topic": "ViewModel",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "Can you use Hilt with multi-module feature module navigation where feature modules do not depend directly on each other?",
+    "options": [
+      "Yes, feature modules can depend on common core modules containing Hilt modules, and Hilt aggregates them via the app module.",
+      "No, feature modules cannot share dependency graphs.",
+      "Yes, but every feature module must define its own separate @HiltAndroidApp.",
+      "No, navigation graphs break Hilt component hierarchies."
+    ],
+    "correctAnswer": "Yes, feature modules can depend on common core modules containing Hilt modules, and Hilt aggregates them via the app module.",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What happens during annotation processing if a @Provides method returns null without being marked with a nullable annotation (like @Nullable)?",
+    "options": [
+      "Hilt (via Dagger) generates strict null checks and may fail compilation or throw a NullPointerException at runtime when the provider is invoked.",
+      "Hilt automatically substitutes an empty default instance.",
+      "Null returns are silently ignored.",
+      "The compiler converts the return type to an Optional."
+    ],
+    "correctAnswer": "Hilt (via Dagger) generates strict null checks and may fail compilation or throw a NullPointerException at runtime when the provider is invoked.",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "How do you inject dependencies into a Jetpack Navigation graph destination (e.g., NavGraph scoped ViewModel)?",
+    "options": [
+      "By using @HiltViewModel on the ViewModel and scoping it using the navGraphViewModel() delegate or Hilt's integration with Navigation.",
+      "By annotating the NavGraph with @AndroidEntryPoint.",
+      "By using NavGraphComponent.",
+      "Navigation graphs do not support Hilt injection."
+    ],
+    "correctAnswer": "By using @HiltViewModel on the ViewModel and scoping it using the navGraphViewModel() delegate or Hilt's integration with Navigation.",
+    "topic": "ViewModel",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hilt",
+    "question": "What is the underlying reason for using @Binds instead of @Provides when possible?",
+    "options": [
+      "@Binds generates less bytecode because Dagger can directly wire the implementation without executing a provider method body.",
+      "@Binds executes faster at runtime.",
+      "@Binds supports primitive types while @Provides does not.",
+      "@Binds allows asynchronous instantiation."
+    ],
+    "correctAnswer": "@Binds generates less bytecode because Dagger can directly wire the implementation without executing a provider method body.",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

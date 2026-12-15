@@ -1,0 +1,283 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-10-25T11:30:00.000Z",
+  "datasets": [
+    {
+      "id": "examly-vocabularies",
+      "name": "Examly Vocabulary Pool",
+      "category": "vocabulary",
+      "description": "Comprehensive vocabulary definitions, pronunciations, Tamil meanings, synonyms, antonyms, and contextual examples for verbal prep.",
+      "sources": [
+        "data-management/datasets/examly-vocabularies/source/vocabulary.json"
+      ],
+      "targetModel": "VocabularyWord",
+      "uniqueKeys": [
+        "word",
+        "meaning"
+      ],
+      "dedupeStrategy": "composite",
+      "importMode": "upsert",
+      "importerKey": "vocabulary",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 2,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "skill-test-questions",
+      "name": "Adaptive Skill Test Questions",
+      "category": "skill-test",
+      "description": "Topic-categorized technical multiple-choice questions with options, explanations, and difficulty ratings.",
+      "sources": [
+        "data-management/datasets/skill-test/source/*.json"
+      ],
+      "targetModel": "SkillQuestion",
+      "uniqueKeys": [
+        "skillName",
+        "question"
+      ],
+      "dedupeStrategy": "composite",
+      "importMode": "upsert",
+      "importerKey": "skillQuestions",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 2,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "skill-topics",
+      "name": "Skill Definitions and Topics",
+      "category": "skill-topics",
+      "description": "Core technical skill categories, canonical names, and evaluation topics.",
+      "sources": [
+        "data-management/datasets/skill-topics/source/skills.json",
+        "data-management/datasets/skill-topics/source/topics.json"
+      ],
+      "targetModel": "AptitudeTopic",
+      "uniqueKeys": [
+        "name"
+      ],
+      "dedupeStrategy": "relational",
+      "importMode": "upsert",
+      "importerKey": "topics",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 3,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "aptitude-preparation",
+      "name": "Aptitude Questions Question Bank",
+      "category": "aptitude",
+      "description": "Quantitative, Logical, and Verbal reasoning practice questions with answer keys and mathematical derivations.",
+      "sources": [
+        "data-management/datasets/aptitude-topics/source/AptitudeMCQ/*.json"
+      ],
+      "targetModel": "AptitudeQuestion",
+      "uniqueKeys": [
+        "question",
+        "category"
+      ],
+      "dedupeStrategy": "composite",
+      "importMode": "upsert",
+      "importerKey": "aptitude",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 2,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "aptitude-topics-structure",
+      "name": "Aptitude Categorical Hierarchies",
+      "category": "aptitude-topics",
+      "description": "Multi-tier topic levels, categories, and subtopic taxonomies for aptitude curriculum progression.",
+      "sources": [
+        "data-management/datasets/aptitude-topics/source/Aptitude_topics.json"
+      ],
+      "targetModel": "AptitudeTopicCategory",
+      "uniqueKeys": [
+        "name"
+      ],
+      "dedupeStrategy": "relational",
+      "importMode": "upsert",
+      "importerKey": "aptitudeTopics",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 2,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "daily-challenges",
+      "name": "Daily Career Challenges",
+      "category": "daily-challenge",
+      "description": "Daily 30-day coding, verbal, and reasoning prompts mapped to calendar sequence with XP incentives.",
+      "sources": [
+        "data-management/datasets/daily-challenges/daily-challenges.json"
+      ],
+      "targetModel": "DailyChallenge",
+      "uniqueKeys": [
+        "day"
+      ],
+      "dedupeStrategy": "unique_field",
+      "importMode": "upsert",
+      "importerKey": "challenges",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 2,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "interview-bank",
+      "name": "Interview Studio Question Bank",
+      "category": "interview-questions",
+      "description": "Technical and behavioral questions across domains with structured tips, sample responses, and evaluation rubric.",
+      "sources": [
+        "data-management/datasets/interview-questions/source/interviewBank.json"
+      ],
+      "targetModel": "InterviewQuestion",
+      "uniqueKeys": [
+        "questionNorm"
+      ],
+      "dedupeStrategy": "normalized",
+      "importMode": "upsert",
+      "importerKey": "interviewBank",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 2,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "interview-starter-sessions",
+      "name": "Interview Starter Session Starters",
+      "category": "interview-questions",
+      "description": "Icebreakers and initial behavioral staging prompts for simulated mock and resume interviews.",
+      "sources": [
+        "data-management/datasets/interview-questions/source/interviewSession.json"
+      ],
+      "targetModel": "InterviewQuestion",
+      "uniqueKeys": [
+        "questionNorm"
+      ],
+      "dedupeStrategy": "normalized",
+      "importMode": "upsert",
+      "importerKey": "interviewSession",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 3,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "roles-and-skills-catalog",
+      "name": "Roles and Skills Competency Catalog",
+      "category": "roles-and-skills",
+      "description": "Standardized industry engineering job roles, essential/advanced skill mappings, and recommended tool stacks.",
+      "sources": [
+        "data-management/datasets/roles-and-skills/source/IT_Roles.json"
+      ],
+      "targetModel": "RoleCatalog",
+      "uniqueKeys": [
+        "title"
+      ],
+      "dedupeStrategy": "unique_field",
+      "importMode": "upsert",
+      "importerKey": "roles",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 3,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "speed-drills",
+      "name": "Voice Speed Drills Library",
+      "category": "speech-and-voice",
+      "description": "Timed articulation phrases, focus phonetic clusters, and pronunciation target thresholds.",
+      "sources": [
+        "data-management/datasets/speech-and-voice/source/SpeedDrill/Speed_drill.json"
+      ],
+      "targetModel": "SpeedDrill",
+      "uniqueKeys": [
+        "phrase"
+      ],
+      "dedupeStrategy": "composite",
+      "importMode": "upsert",
+      "importerKey": "speedDrills",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 3,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "speaking-scenarios",
+      "name": "Live Speaking Situational Scenarios",
+      "category": "speech-and-voice",
+      "description": "Interactive conversation roleplay scenarios with objectives, situational guidelines, and duration targets.",
+      "sources": [
+        "data-management/datasets/speech-and-voice/source/SpeakingScenarios/Speaking_Mock.json"
+      ],
+      "targetModel": "SpeakingScenario",
+      "uniqueKeys": [
+        "scenarioNo"
+      ],
+      "dedupeStrategy": "unique_field",
+      "importMode": "upsert",
+      "importerKey": "speakingScenarios",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 2,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "system-achievements",
+      "name": "Gamification Badges and Achievements",
+      "category": "achievements",
+      "description": "Core platform milestone badges, tier definitions, unlock conditions, and XP reward allocations.",
+      "sources": [
+        "data-management/datasets/achievements/source/achievements.json"
+      ],
+      "targetModel": "Achievement",
+      "uniqueKeys": [
+        "badgeId"
+      ],
+      "dedupeStrategy": "unique_field",
+      "importMode": "upsert",
+      "importerKey": "achievements",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 4,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "email-templates",
+      "name": "Standard Email Templates",
+      "category": "operations",
+      "description": "Standard transactional and security email templates for OTP verification, password reset, and access restrictions.",
+      "sources": [
+        "data-management/datasets/email-templates/source/email-templates.json"
+      ],
+      "targetModel": "EmailTemplate",
+      "uniqueKeys": [
+        "key"
+      ],
+      "dedupeStrategy": "unique_field",
+      "importMode": "upsert",
+      "importerKey": "emailTemplates",
+      "enabled": true,
+      "requiredForProduction": true,
+      "expectedMinRecords": 3,
+      "allowDeletion": false,
+      "version": "1.0.0"
+    }
+  ]
+}

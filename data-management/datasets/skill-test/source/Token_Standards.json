@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Token Standards",
+    "question": "What is the primary function of the ERC-20 standard on Ethereum?",
+    "options": [
+      "Creating non-fungible tokens",
+      "Implementing fungible tokens",
+      "Managing decentralized storage",
+      "Executing layer-2 rollups"
+    ],
+    "correctAnswer": "Implementing fungible tokens",
+    "topic": "ERC-20",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which Ethereum token standard is best known for representing Non-Fungible Tokens (NFTs)?",
+    "options": [
+      "ERC-20",
+      "ERC-721",
+      "ERC-1155",
+      "ERC-4626"
+    ],
+    "correctAnswer": "ERC-721",
+    "topic": "ERC-721",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What does 'fungible' mean in the context of tokens like ERC-20?",
+    "options": [
+      "Each token is unique and irreplaceable",
+      "Tokens can be divided into microscopic fractions indefinitely",
+      "Each token is interchangeable and of identical value",
+      "Tokens can only be traded on centralized exchanges"
+    ],
+    "correctAnswer": "Each token is interchangeable and of identical value",
+    "topic": "Fungibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which function in ERC-20 is used to check a user's token balance?",
+    "options": [
+      "balanceOf(address)",
+      "checkBalance(address)",
+      "totalSupply()",
+      "ownerOf(uint256)"
+    ],
+    "correctAnswer": "balanceOf(address)",
+    "topic": "ERC-20",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the standard function used in ERC-721 to find the owner of a specific token ID?",
+    "options": [
+      "balanceOf(address)",
+      "getOwner(uint256)",
+      "ownerOf(uint256)",
+      "findOwner(uint256)"
+    ],
+    "correctAnswer": "ownerOf(uint256)",
+    "topic": "ERC-721",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which ERC standard introduces a multi-token interface that can support both fungible and non-fungible tokens in a single contract?",
+    "options": [
+      "ERC-20",
+      "ERC-721",
+      "ERC-1155",
+      "ERC-223"
+    ],
+    "correctAnswer": "ERC-1155",
+    "topic": "ERC-1155",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the name of the total number of tokens in existence for an ERC-20 contract?",
+    "options": [
+      "maxSupply()",
+      "totalSupply()",
+      "sumSupply()",
+      "globalSupply()"
+    ],
+    "correctAnswer": "totalSupply()",
+    "topic": "ERC-20",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which function allows an ERC-20 token owner to approve another address to spend tokens on their behalf?",
+    "options": [
+      "allow(address, uint256)",
+      "approve(address, uint256)",
+      "permit(address, uint256)",
+      "delegate(address, uint256)"
+    ],
+    "correctAnswer": "approve(address, uint256)",
+    "topic": "ERC-20",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the primary purpose of the ERC-4626 standard?",
+    "options": [
+      "Tokenized Vaults",
+      "Gasless transactions",
+      "Governance voting",
+      "Cross-chain bridging"
+    ],
+    "correctAnswer": "Tokenized Vaults",
+    "topic": "ERC-4626",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which keyword typically precedes token metadata functions like `name()` and `symbol()` in modern token implementations?",
+    "options": [
+      "private",
+      "external",
+      "view",
+      "pure"
+    ],
+    "correctAnswer": "view",
+    "topic": "Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "In ERC-721, what represents the individual unique item?",
+    "options": [
+      "Account nonce",
+      "Token ID",
+      "Gas limit",
+      "Block number"
+    ],
+    "correctAnswer": "Token ID",
+    "topic": "ERC-721",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What event must an ERC-20 token contract emit when tokens are transferred between addresses?",
+    "options": [
+      "Send",
+      "Transfer",
+      "Mint",
+      "Move"
+    ],
+    "correctAnswer": "Transfer",
+    "topic": "ERC-20",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which function is used in ERC-721 to safely transfer a token and check if the receiver contract can handle NFTs?",
+    "options": [
+      "transferFrom",
+      "safeTransferFrom",
+      "moveToken",
+      "secureTransfer"
+    ],
+    "correctAnswer": "safeTransferFrom",
+    "topic": "ERC-721",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the typical decimal value used for ERC-20 tokens to mimic fiat currencies like USD?",
+    "options": [
+      "0",
+      "6",
+      "8",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "topic": "ERC-20",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which organization manages and formalizes Ethereum Improvement Proposals (EIPs) that become standards?",
+    "options": [
+      "Ethereum Foundation",
+      "W3C",
+      "IETF",
+      "IEEE"
+    ],
+    "correctAnswer": "Ethereum Foundation",
+    "topic": "Governance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is a major security vulnerability associated with the standard ERC-20 `approve` and `transferFrom` workflow?",
+    "options": [
+      "Reentrancy attack",
+      "Front-running allowance modifications",
+      "Integer underflow on balance",
+      "Timestamp dependence"
+    ],
+    "correctAnswer": "Front-running allowance modifications",
+    "topic": "ERC-20",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which EIP introduced gasless token approvals via digital signatures, mitigating the need for a separate approve transaction?",
+    "options": [
+      "EIP-20",
+      "EIP-721",
+      "EIP-2612",
+      "EIP-1155"
+    ],
+    "correctAnswer": "EIP-2612",
+    "topic": "ERC-20",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "In ERC-1155, how does batch transfer differ from ERC-721 transfers?",
+    "options": [
+      "It allows transferring multiple token IDs and amounts in a single transaction",
+      "It allows transferring tokens across different blockchains without bridges",
+      "It automatically burns tokens after transfer",
+      "It converts NFTs into fungible tokens on the fly"
+    ],
+    "correctAnswer": "It allows transferring multiple token IDs and amounts in a single transaction",
+    "topic": "ERC-1155",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What interface must a smart contract implement to successfully receive ERC-721 tokens via `safeTransferFrom`?",
+    "options": [
+      "IERC20Receiver",
+      "IERC721Receiver",
+      "IERC1155TokenReceiver",
+      "IERC4626Receiver"
+    ],
+    "correctAnswer": "IERC721Receiver",
+    "topic": "ERC-721",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the primary purpose of ERC-4626's `convertToShares` function?",
+    "options": [
+      "Calculates the amount of vault shares received for a given amount of assets",
+      "Converts governance tokens into voting shares",
+      "Splits an NFT into fractional shares",
+      "Computes the user's profit and loss"
+    ],
+    "correctAnswer": "Calculates the amount of vault shares received for a given amount of assets",
+    "topic": "ERC-4626",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What standard extends ERC-20 to include snapshot capabilities for governance voting weights at a specific block height?",
+    "options": [
+      "ERC-777",
+      "ERC-1400",
+      "ERC-20Votes (part of OpenZeppelin)",
+      "ERC-3643"
+    ],
+    "correctAnswer": "ERC-20Votes (part of OpenZeppelin)",
+    "topic": "Governance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Why was ERC-777 deprecated or avoided in many modern applications despite offering advanced features like operator hooks?",
+    "options": [
+      "It was too slow for layer-2 networks",
+      "It introduced complex reentrancy vectors via send hooks",
+      "It lacked compatibility with standard wallets",
+      "It did not support metadata"
+    ],
+    "correctAnswer": "It introduced complex reentrancy vectors via send hooks",
+    "topic": "ERC-777",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the return type of the ERC-165 `supportsInterface(bytes4 interfaceId)` function?",
+    "options": [
+      "bytes4",
+      "address",
+      "bool",
+      "uint256"
+    ],
+    "correctAnswer": "bool",
+    "topic": "ERC-165",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "In ERC-1155, what is the function signature for `safeBatchTransferFrom`?",
+    "options": [
+      "safeBatchTransferFrom(address,address,uint256[],uint256[],bytes)",
+      "batchTransfer(address,address,uint256,uint256)",
+      "transferBatch(address[],address[],uint256[])",
+      "safeTransfer(address,address,uint256[],bytes)"
+    ],
+    "correctAnswer": "safeBatchTransferFrom(address,address,uint256[],uint256[],bytes)",
+    "topic": "ERC-1155",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "How does ERC-3525 differ from standard ERC-721 tokens?",
+    "options": [
+      "It introduces semi-fungible tokens with value slots and the ability to merge/split values",
+      "It completely eliminates the need for gas fees",
+      "It encrypts transaction amounts on-chain",
+      "It enforces regulatory compliance at the protocol layer"
+    ],
+    "correctAnswer": "It introduces semi-fungible tokens with value slots and the ability to merge/split values",
+    "topic": "ERC-3525",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What problem does the ERC-6551 standard solve for NFTs?",
+    "options": [
+      "Enables NFTs to own other assets and interact with smart contracts as Token Bound Accounts",
+      "Allows infinite minting of non-fungible tokens without gas",
+      "Provides compression algorithms for NFT metadata",
+      "Creates cross-chain bridges for ERC-721 tokens"
+    ],
+    "correctAnswer": "Enables NFTs to own other assets and interact with smart contracts as Token Bound Accounts",
+    "topic": "ERC-6551",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "In the context of ERC-4626, what does the `maxDeposit(address receiver)` function return?",
+    "options": [
+      "The maximum amount of assets that can be deposited into the vault for the receiver",
+      "The maximum number of shares allowed in total supply",
+      "The maximum gas limit allowed for a deposit transaction",
+      "The maximum fee the vault can charge"
+    ],
+    "correctAnswer": "The maximum amount of assets that can be deposited into the vault for the receiver",
+    "topic": "ERC-4626",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the primary function of the `tokenURI(uint256 tokenId)` function in ERC-721?",
+    "options": [
+      "Returns the web address of the smart contract deployment",
+      "Returns a JSON metadata file URL containing token attributes and image links",
+      "Returns the IP address of the node hosting the token",
+      "Returns the transaction hash of the mint event"
+    ],
+    "correctAnswer": "Returns a JSON metadata file URL containing token attributes and image links",
+    "topic": "ERC-721",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Which mechanism do upgradeable token contracts commonly use to separate storage and logic?",
+    "options": [
+      "Proxy patterns (e.g., Transparent or UUPS proxies)",
+      "Direct bytecode replacement",
+      "Hardcoded factory contracts",
+      "Multi-sig burning"
+    ],
+    "correctAnswer": "Proxy patterns (e.g., Transparent or UUPS proxies)",
+    "topic": "Upgradeable Tokens",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the purpose of the ERC-20 `allowance(address owner, address spender)` view function?",
+    "options": [
+      "Returns the remaining number of tokens that spender is allowed to spend on behalf of owner",
+      "Returns whether the owner has approved the spender completely",
+      "Returns the total fees accumulated by the spender",
+      "Returns the amount of ETH staked by the owner"
+    ],
+    "correctAnswer": "Returns the remaining number of tokens that spender is allowed to spend on behalf of owner",
+    "topic": "ERC-20",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "How does ERC-1155 prevent accidental transfers of tokens to smart contracts that do not support the standard?",
+    "options": [
+      "By requiring the receiver contract to implement `onERC1155Received` or `onERC1155BatchReceived` and return a specific magic value",
+      "By blocking all smart contract addresses from receiving tokens",
+      "By verifying the receiver's balance before sending",
+      "By using zero-knowledge proofs for destination verification"
+    ],
+    "correctAnswer": "By requiring the receiver contract to implement `onERC1155Received` or `onERC1155BatchReceived` and return a specific magic value",
+    "topic": "ERC-1155",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What exact bytes4 value is returned by an ERC-721 compliant receiver contract's `onERC721Received` function upon success?",
+    "options": [
+      "0x150b7a02",
+      "0x01ffc9a7",
+      "0x4e2312e0",
+      "0xbc197c81"
+    ],
+    "correctAnswer": "0x150b7a02",
+    "topic": "ERC-721",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "Under EIP-2612 (Permit), what cryptographic signature parameters are required to execute a permit function?",
+    "options": [
+      "v, r, s",
+      "nonce, gasPrice, gasLimit",
+      "publicKey, privateKey, salt",
+      "hash, index, proof"
+    ],
+    "correctAnswer": "v, r, s",
+    "topic": "ERC-20",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the primary security flaw addressed by OpenZeppelin's implementation of `safeIncreaseAllowance` and `safeDecreaseAllowance` for ERC-20 tokens?",
+    "options": [
+      "Race conditions in allowance modification (front-running)",
+      "Uninitialized storage pointers in proxies",
+      "Integer overflow in early Solidity versions",
+      "Denial of service via infinite loops"
+    ],
+    "correctAnswer": "Race conditions in allowance modification (front-running)",
+    "topic": "ERC-20",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "In ERC-4626 tokenized vaults, what economic attack vector occurs when a malicious actor donates underlying assets directly to the vault to manipulate share exchange rates, commonly known as inflation attacks?",
+    "options": [
+      "First-depositor / Inflation attack",
+      "Read-only reentrancy attack",
+      "Sandwich attack",
+      "Sybil attack"
+    ],
+    "correctAnswer": "First-depositor / Inflation attack",
+    "topic": "ERC-4626",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What interface ID is returned by ERC-165 for the ERC-721 standard itself?",
+    "options": [
+      "0x80ac58cd",
+      "0x36372b07",
+      "0xd9b67a26",
+      "0x01ffc9a7"
+    ],
+    "correctAnswer": "0x80ac58cd",
+    "topic": "ERC-165",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "How does ERC-6551 utilize the ERC-165 interface detection mechanism regarding Token Bound Accounts?",
+    "options": [
+      "It implements a registry contract that deploys deterministic proxy accounts via CREATE2, verifiable through interface checks",
+      "It requires NFTs to mint their own proxy contracts inside the constructor",
+      "It uses signature-based account abstraction without bytecode deployment",
+      "It replaces ERC-721 metadata entirely"
+    ],
+    "correctAnswer": "It implements a registry contract that deploys deterministic proxy accounts via CREATE2, verifiable through interface checks",
+    "topic": "ERC-6551",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "In ERC-3643 (T-REX standard for compliant tokens), how is regulatory compliance enforced during token transfers?",
+    "options": [
+      "Through a centralized identity registry (OnchainID) that checks investor claims before transfer execution",
+      "By restricting transfers only to the deployer address",
+      "By hardcoding country-code blacklists directly into the token bytecode",
+      "By requiring a manual judicial review for every transaction"
+    ],
+    "correctAnswer": "Through a centralized identity registry (OnchainID) that checks investor claims before transfer execution",
+    "topic": "ERC-3643",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is the architectural difference between a UUPS (Universal Upgradeable Standard) proxy and a Transparent Proxy?",
+    "options": [
+      "UUPS places the upgrade logic inside the implementation contract, whereas Transparent Proxy places it inside the proxy contract",
+      "UUPS proxies cannot be upgraded after deployment",
+      "Transparent proxies store state variables in the implementation contract",
+      "There is no functional difference in storage layout"
+    ],
+    "correctAnswer": "UUPS places the upgrade logic inside the implementation contract, whereas Transparent Proxy places it inside the proxy contract",
+    "topic": "Upgradeable Tokens",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What is 'Read-Only Reentrancy' in the context of ERC-4626 vault integrations?",
+    "options": [
+      "A state where external protocols read stale or manipulated vault exchange rates during a multi-call transaction before the vault state fully updates",
+      "An attacker stealing underlying assets by calling withdraw twice",
+      "Modifying vault storage variables during a static call",
+      "Bypassing access control modifiers on view functions"
+    ],
+    "correctAnswer": "A state where external protocols read stale or manipulated vault exchange rates during a multi-call transaction before the vault state fully updates",
+    "topic": "ERC-4626",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What interface ID corresponds to ERC-1155 according to ERC-165?",
+    "options": [
+      "0xd9b67a26",
+      "0x80ac58cd",
+      "0x36372b07",
+      "0x4e2312e0"
+    ],
+    "correctAnswer": "0xd9b67a26",
+    "topic": "ERC-1155",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "When implementing EIP-2612 permit, what role does the `DOMAIN_SEPARATOR` play in preventing replay attacks?",
+    "options": [
+      "It binds the signature to a specific chain ID, contract address, and name, ensuring it cannot be replayed on other forks or contracts",
+      "It separates token balances into restricted and unrestricted mappings",
+      "It computes the gas fee refund for the signer",
+      "It hashes the recipient's private key"
+    ],
+    "correctAnswer": "It binds the signature to a specific chain ID, contract address, and name, ensuring it cannot be replayed on other forks or contracts",
+    "topic": "ERC-20",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "In the ERC-721Enumerable extension, what potential gas optimization and Denial of Service (DoS) risk is introduced?",
+    "options": [
+      "Iterating over large on-chain arrays of token IDs during minting and burning operations can cause transactions to exceed block gas limits",
+      "Storing all metadata on-chain increases storage rent",
+      "Using mappings instead of arrays breaks enumeration entirely",
+      "Enforcing strict access controls on metadata URIs"
+    ],
+    "correctAnswer": "Iterating over large on-chain arrays of token IDs during minting and burning operations can cause transactions to exceed block gas limits",
+    "topic": "ERC-721",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "How does ERC-6900 modular smart contract accounts relate to token standards?",
+    "options": [
+      "It provides a standardized plugin architecture for account abstraction wallets that manage various token standards securely",
+      "It replaces ERC-20 with a modular fungible token system",
+      "It standardizes cross-chain token bridging without message passing",
+      "It introduces a new NFT format with dynamic attributes"
+    ],
+    "correctAnswer": "It provides a standardized plugin architecture for account abstraction wallets that manage various token standards securely",
+    "topic": "Account Abstraction",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Token Standards",
+    "question": "What specific challenge does ERC-4626 aim to solve regarding yield-bearing tokens across DeFi protocols?",
+    "options": [
+      "Lack of a standardized implementation interface leading to integration fragmentation and calculation errors",
+      "High gas costs associated with ERC-20 transfers",
+      "Inability to transfer vault shares across layer-2 networks",
+      "Incompatibility with traditional hardware wallets"
+    ],
+    "correctAnswer": "Lack of a standardized implementation interface leading to integration fragmentation and calculation errors",
+    "topic": "ERC-4626",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

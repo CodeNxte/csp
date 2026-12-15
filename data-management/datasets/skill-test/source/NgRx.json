@@ -1,0 +1,604 @@
+[
+  {
+    "skillName": "NgRx",
+    "question": "What is the primary library in NgRx used for reactive state management inspired by Redux?",
+    "options": [
+      "NgRx ComponentStore",
+      "NgRx Store",
+      "NgRx Router Store",
+      "NgRx Effects"
+    ],
+    "correctAnswer": "NgRx Store",
+    "topic": "Store",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which function is typically used to create an action in NgRx?",
+    "options": [
+      "createReducer",
+      "createAction",
+      "createEffect",
+      "createSelector"
+    ],
+    "correctAnswer": "createAction",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What function is used to handle state transitions in response to actions in NgRx?",
+    "options": [
+      "createReducer",
+      "createAction",
+      "createStore",
+      "combineReducers"
+    ],
+    "correctAnswer": "createReducer",
+    "topic": "Reducers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which RxJS operator is commonly used with NgRx selectors to slice state?",
+    "options": [
+      "switchMap",
+      "createSelector",
+      "map",
+      "filter"
+    ],
+    "correctAnswer": "createSelector",
+    "topic": "Selectors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which NgRx package is used to handle side effects such as data fetching?",
+    "options": [
+      "@ngrx/store",
+      "@ngrx/effects",
+      "@ngrx/router-store",
+      "@ngrx/entity"
+    ],
+    "correctAnswer": "@ngrx/effects",
+    "topic": "Effects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the purpose of @ngrx/entity?",
+    "options": [
+      "To manage routing state",
+      "To provide helper methods for CRUD operations on collections",
+      "To handle HTTP requests automatically",
+      "To persist state to LocalStorage"
+    ],
+    "correctAnswer": "To provide helper methods for CRUD operations on collections",
+    "topic": "Entity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How do you provide the root NgRx store in an Angular application using modern standalone APIs?",
+    "options": [
+      "provideStore()",
+      "StoreModule.forRoot()",
+      "forRootStore()",
+      "initializeStore()"
+    ],
+    "correctAnswer": "provideStore()",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which interface represents an action in NgRx?",
+    "options": [
+      "State",
+      "Reducer",
+      "Action",
+      "Effect"
+    ],
+    "correctAnswer": "Action",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the main function used to define an Effect in @ngrx/effects?",
+    "options": [
+      "createEffect",
+      "createAction",
+      "createReducer",
+      "createSelector"
+    ],
+    "correctAnswer": "createEffect",
+    "topic": "Effects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which pipeable operator from RxJS is frequently used inside NgRx Effects to dispatch actions?",
+    "options": [
+      "tap",
+      "map",
+      "switchMap",
+      "mergeMap"
+    ],
+    "correctAnswer": "map",
+    "topic": "Effects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How do you dispatch an action from an Angular component in NgRx?",
+    "options": [
+      "store.dispatch()",
+      "store.send()",
+      "store.emit()",
+      "store.trigger()"
+    ],
+    "correctAnswer": "store.dispatch()",
+    "topic": "Store",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the return type of the Store.select() method?",
+    "options": [
+      "Promise",
+      "Observable",
+      "BehaviorSubject",
+      "Signal"
+    ],
+    "correctAnswer": "Observable",
+    "topic": "Selectors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which function is used to register root effects when using standalone components?",
+    "options": [
+      "provideEffects()",
+      "EffectsModule.forRoot()",
+      "registerEffects()",
+      "setupEffects()"
+    ],
+    "correctAnswer": "provideEffects()",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which tool is commonly used for debugging NgRx applications in the browser?",
+    "options": [
+      "Redux DevTools",
+      "Angular DevTools",
+      "NgRx Inspector",
+      "RxJS DevTools"
+    ],
+    "correctAnswer": "Redux DevTools",
+    "topic": "DevTools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What does 'on' stand for in the context of `createReducer(initialState, on(...))`?",
+    "options": [
+      "Event listener mapping function",
+      "Action handler builder function",
+      "Subscription trigger",
+      "State selector"
+    ],
+    "correctAnswer": "Action handler builder function",
+    "topic": "Reducers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How can you pass props/payload when defining a typed action using `createAction`?",
+    "options": [
+      "props<{ data: string }>()",
+      "payload<{ data: string }>()",
+      "withData<{ data: string }>()",
+      "args<{ data: string }>()"
+    ],
+    "correctAnswer": "props<{ data: string }>()",
+    "topic": "Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the purpose of the `createEntityAdapter` function?",
+    "options": [
+      "To connect to external APIs",
+      "To generate pre-built reducers and selectors for entity collections",
+      "To normalize router state",
+      "To cache selector outputs"
+    ],
+    "correctAnswer": "To generate pre-built reducers and selectors for entity collections",
+    "topic": "Entity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which configuration option in `createEffect` tells an effect NOT to dispatch an action back to the store?",
+    "options": [
+      "{ dispatch: false }",
+      "{ autoDispatch: false }",
+      "{ returnAction: false }",
+      "{ sync: false }"
+    ],
+    "correctAnswer": "{ dispatch: false }",
+    "topic": "Effects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How do you memoize a selector that takes parameters in NgRx?",
+    "options": [
+      "By returning a factory function from the selector creator",
+      "By using the memoize() decorator",
+      "By passing parameters directly to select()",
+      "Selectors cannot take parameters"
+    ],
+    "correctAnswer": "By returning a factory function from the selector creator",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What does `@ngrx/router-store` connect the Angular Router to?",
+    "options": [
+      "The HttpClient",
+      "The NgRx Store",
+      "RxJS Subjects",
+      "Angular Component Inputs"
+    ],
+    "correctAnswer": "The NgRx Store",
+    "topic": "Router Store",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which function is used to combine multiple feature state reducers into a root dictionary reducer configuration?",
+    "options": [
+      "combineReducers",
+      "createReducer",
+      "mergeReducers",
+      "composeReducers"
+    ],
+    "correctAnswer": "combineReducers",
+    "topic": "Reducers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the primary benefit of using `createSelector` instead of raw `store.select(state => state.feature.items)`?",
+    "options": [
+      "Automatic memoization",
+      "Automatic unsubscription",
+      "Better type safety",
+      "Server-side rendering compatibility"
+    ],
+    "correctAnswer": "Automatic memoization",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "In NgRx Entity, which adapter method replaces all existing entities in the collection?",
+    "options": [
+      "setAll",
+      "addAll",
+      "upsertMany",
+      "updateMany"
+    ],
+    "correctAnswer": "setAll",
+    "topic": "Entity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How do you register feature state when using standalone setup in NgRx?",
+    "options": [
+      "provideState(featureKey, featureReducer)",
+      "FeatureStoreModule.forFeature()",
+      "addFeature(featureKey, reducer)",
+      "registerState()"
+    ],
+    "correctAnswer": "provideState(featureKey, featureReducer)",
+    "topic": "Setup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the behavior of an effect if an unhandled error occurs inside its stream?",
+    "options": [
+      "The effect stream dies and stops listening to subsequent actions",
+      "The store catches it and rolls back state",
+      "Angular crashes",
+      "The error is automatically ignored"
+    ],
+    "correctAnswer": "The effect stream dies and stops listening to subsequent actions",
+    "topic": "Effects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "Which operator should be used to catch errors inside an Effect to prevent the effect stream from completing prematurely?",
+    "options": [
+      "catchError",
+      "onError",
+      "handleError",
+      "retryOnError"
+    ],
+    "correctAnswer": "catchError",
+    "topic": "Effects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How can you ensure state immutability is enforced during development in NgRx?",
+    "options": [
+      "By using storeFreeze or runtimeChecks configuration",
+      "By setting TypeScript strict mode",
+      "It is enforced natively without configuration",
+      "By using Object.freeze manually in components"
+    ],
+    "correctAnswer": "By using storeFreeze or runtimeChecks configuration",
+    "topic": "Store",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How do you define a selector that depends on multiple other selectors?",
+    "options": [
+      "Pass the input selectors as preceding arguments to `createSelector`",
+      "Use `combineLatest` inside `createSelector`",
+      "Nest `store.select` calls",
+      "Use `mergeSelectors`"
+    ],
+    "correctAnswer": "Pass the input selectors as preceding arguments to `createSelector`",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What does the `emptyAction` or `Creator` pattern help avoid in NgRx effects?",
+    "options": [
+      "Infinite action loops and unhandled effect termination",
+      "Memory leaks in components",
+      "Duplicate HTTP requests",
+      "Reducer mutation errors"
+    ],
+    "correctAnswer": "Infinite action loops and unhandled effect termination",
+    "topic": "Effects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How does NgRx handle actions dispatched from an effect when using `concatLatestFrom`?",
+    "options": [
+      "It allows combining the current action with values from selectors in the store",
+      "It merges multiple effect streams sequentially",
+      "It cancels ongoing HTTP requests",
+      "It delays action dispatching by a specified timeout"
+    ],
+    "correctAnswer": "It allows combining the current action with values from selectors in the store",
+    "topic": "Effects",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the primary purpose of the `RouterStateSerializer` interface in `@ngrx/router-store`?",
+    "options": [
+      "To customize and extract only necessary parts of the router state into the store",
+      "To serialize router state into JSON for local storage",
+      "To encrypt URL parameters",
+      "To lazy load route modules"
+    ],
+    "correctAnswer": "To customize and extract only necessary parts of the router state into the store",
+    "topic": "Router Store",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "When implementing custom Meta-Reducers in NgRx, what design pattern are they heavily modeled after?",
+    "options": [
+      "Middleware pattern (like Redux middleware)",
+      "Observer pattern",
+      "Strategy pattern",
+      "Factory pattern"
+    ],
+    "correctAnswer": "Middleware pattern (like Redux middleware)",
+    "topic": "Reducers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How do you implement action sanitization or state sanitization when configuring Redux DevTools in NgRx?",
+    "options": [
+      "Using `actionsSanitizer` and `stateSanitizer` properties in store configuration",
+      "By writing custom meta-reducers that intercept DevTools messages",
+      "Using RxJS operators on the store instance",
+      "It is handled automatically by the browser extension"
+    ],
+    "correctAnswer": "Using `actionsSanitizer` and `stateSanitizer` properties in store configuration",
+    "topic": "DevTools",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What happens if `runtimeChecks` has `strictStateImmutability: true` and a reducer modifies state directly?",
+    "options": [
+      "An error is thrown at runtime",
+      "A warning is logged in the console",
+      "Angular automatically deep-clones the state",
+      "Nothing happens in production"
+    ],
+    "correctAnswer": "An error is thrown at runtime",
+    "topic": "Store",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "In `@ngrx/data`, how do you customize the URL or HTTP methods used by an EntityCollectionService?",
+    "options": [
+      "By extending EntityCollectionServiceBase or overriding EntityDefinitionService/EntityMetadataMap",
+      "By writing custom reducers",
+      "By modifying the global HttpClient interceptor",
+      "By dispatching custom HTTP actions"
+    ],
+    "correctAnswer": "By extending EntityCollectionServiceBase or overriding EntityDefinitionService/EntityMetadataMap",
+    "topic": "NgRx Data",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How can you properly test an NgRx Effect that uses asynchronous operations and timers without waiting for real time?",
+    "options": [
+      "Using `TestScheduler` from rxjs/testing",
+      "Using Jasmine/Jest `setTimeout` mocks",
+      "By mocking the global Date object",
+      "Effects cannot be tested with virtual time"
+    ],
+    "correctAnswer": "Using `TestScheduler` from rxjs/testing",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the recommended way to handle feature state lazy loading in NgRx with standalone APIs?",
+    "options": [
+      "Using `provideState` inside lazy-loaded route providers",
+      "Using `StoreModule.forFeature` in lazy-loaded NgModule",
+      "Registering all feature states in the root bootstrap application",
+      "Using dynamic import statements inside reducers"
+    ],
+    "correctAnswer": "Using `provideState` inside lazy-loaded route providers",
+    "topic": "Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How does `createActionGroup` differ from individual `createAction` calls?",
+    "options": [
+      "It groups multiple related actions under a single source namespace with automatic type generation",
+      "It combines multiple reducers into one",
+      "It automatically creates effects for the actions",
+      "It memoizes action creation"
+    ],
+    "correctAnswer": "It groups multiple related actions under a single source namespace with automatic type generation",
+    "topic": "Actions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the signature of a Meta-Reducer function in NgRx?",
+    "options": [
+      "(reducer: ActionReducer<T, V>) => ActionReducer<T, V>",
+      "(state: T, action: V) => T",
+      "(action: V) => Observable<T>",
+      "() => void"
+    ],
+    "correctAnswer": "(reducer: ActionReducer<T, V>) => ActionReducer<T, V>",
+    "topic": "Reducers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "When testing selectors that use projector functions or multiple input selectors, how do you execute the selector directly in unit tests?",
+    "options": [
+      "Call the selector function with mock state inputs or use project() on custom selectors",
+      "Subscribe to `store.select()` with a real store instance",
+      "Use TestBed.inject(Selector)",
+      "Call `selector.resultFunc()` directly with mocked inputs"
+    ],
+    "correctAnswer": "Call the selector function with mock state inputs or use project() on custom selectors",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the purpose of `assertActionWithinNgZone` runtime check in NgRx?",
+    "options": [
+      "To verify that actions are dispatched inside the Angular Zone",
+      "To prevent actions from running outside browser threads",
+      "To ensure effects execute in Web Workers",
+      "To check if components are within the change detection tree"
+    ],
+    "correctAnswer": "To verify that actions are dispatched inside the Angular Zone",
+    "topic": "Store",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "What is the purpose of `@ngrx/signals` (NgRx Signals)?",
+    "options": [
+      "To provide a lightweight, signal-based reactive state management solution alongside RxJS-based stores",
+      "To replace all RxJS Observables in Angular with Signals",
+      "To compile NgRx stores into WebAssembly",
+      "To manage server-side signals"
+    ],
+    "correctAnswer": "To provide a lightweight, signal-based reactive state management solution alongside RxJS-based stores",
+    "topic": "Signals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NgRx",
+    "question": "How do you implement optimistic updates in NgRx Effects?",
+    "options": [
+      "Dispatch success action immediately before API call, and dispatch failure/rollback action inside `catchError`",
+      "Wait for the API response before updating the store state",
+      "Use `exhaustMap` to block user interactions",
+      "Disable runtime immutability checks during the request"
+    ],
+    "correctAnswer": "Dispatch success action immediately before API call, and dispatch failure/rollback action inside `catchError`",
+    "topic": "Effects",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

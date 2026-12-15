@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the primary file format used to define AWS CloudFormation templates?",
+    "options": [
+      "XML and CSV",
+      "JSON and YAML",
+      "HTML and Markdown",
+      "INI and Properties"
+    ],
+    "correctAnswer": "JSON and YAML",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which section of a CloudFormation template is mandatory?",
+    "options": [
+      "Parameters",
+      "Outputs",
+      "Resources",
+      "Mappings"
+    ],
+    "correctAnswer": "Resources",
+    "topic": "Template Anatomy",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What AWS service manages CloudFormation templates and stack execution?",
+    "options": [
+      "AWS Elastic Beanstalk",
+      "AWS OpsWorks",
+      "AWS CloudFormation",
+      "AWS Systems Manager"
+    ],
+    "correctAnswer": "AWS CloudFormation",
+    "topic": "Service Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which intrinsic function is used to reference the value of a parameter or resource attribute?",
+    "options": [
+      "Fn::GetAZs",
+      "Ref",
+      "Fn::Join",
+      "Fn::Select"
+    ],
+    "correctAnswer": "Ref",
+    "topic": "Intrinsic Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What happens to a CloudFormation stack by default if resource creation fails during stack creation?",
+    "options": [
+      "The stack remains in CREATE_FAILED and keeps all created resources.",
+      "The stack automatically rolls back and deletes all created resources.",
+      "The stack pauses until a user manually fixes the error.",
+      "The stack pauses and waits for an SSH connection."
+    ],
+    "correctAnswer": "The stack automatically rolls back and deletes all created resources.",
+    "topic": "Stack Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which section in a template allows you to pass custom values into your stack when it is created or updated?",
+    "options": [
+      "Parameters",
+      "Metadata",
+      "Outputs",
+      "Conditions"
+    ],
+    "correctAnswer": "Parameters",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which intrinsic function would you use to append multiple values into a single string with a specified delimiter?",
+    "options": [
+      "Fn::Split",
+      "Fn::Join",
+      "Fn::Sub",
+      "Fn::Base64"
+    ],
+    "correctAnswer": "Fn::Join",
+    "topic": "Intrinsic Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is a CloudFormation Change Set used for?",
+    "options": [
+      "To permanently delete a stack",
+      "To preview how proposed changes to a stack might impact your resources",
+      "To convert JSON templates to YAML",
+      "To rollback a failed deployment"
+    ],
+    "correctAnswer": "To preview how proposed changes to a stack might impact your resources",
+    "topic": "Change Sets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which section of a template describes the custom values that are returned when you view your stack's properties?",
+    "options": [
+      "Outputs",
+      "Resources",
+      "Mappings",
+      "Parameters"
+    ],
+    "correctAnswer": "Outputs",
+    "topic": "Outputs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the term for a collection of AWS resources that you can manage as a single unit using CloudFormation?",
+    "options": [
+      "A Cluster",
+      "A Stack",
+      "A Group",
+      "A Template"
+    ],
+    "correctAnswer": "A Stack",
+    "topic": "Stacks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which intrinsic function returns a list of availability zones for a given region?",
+    "options": [
+      "Fn::GetAZs",
+      "Fn::Select",
+      "Ref",
+      "Fn::FindInMap"
+    ],
+    "correctAnswer": "Fn::GetAZs",
+    "topic": "Intrinsic Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "How can you prevent a critical production stack from being accidentally deleted?",
+    "options": [
+      "Stack Policies",
+      "IAM Roles",
+      "Parameters",
+      "Metadata"
+    ],
+    "correctAnswer": "Stack Policies",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which section allows you to define conditional statements that control whether resources are created during stack creation?",
+    "options": [
+      "Mappings",
+      "Conditions",
+      "Parameters",
+      "Rules"
+    ],
+    "correctAnswer": "Conditions",
+    "topic": "Conditions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What tool does AWS provide to validate and inspect CloudFormation templates visually?",
+    "options": [
+      "AWS CloudTrail",
+      "AWS Designer",
+      "AWS CloudWatch",
+      "AWS Config"
+    ],
+    "correctAnswer": "AWS Designer",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which pseudo parameter returns the AWS Region in which the stack is being created?",
+    "options": [
+      "AWS::AccountId",
+      "AWS::Region",
+      "AWS::StackId",
+      "AWS::Partition"
+    ],
+    "correctAnswer": "AWS::Region",
+    "topic": "Pseudo Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which property can be added to a resource to specify that creation of another resource must complete before this resource is created?",
+    "options": [
+      "DependsOn",
+      "Metadata",
+      "UpdatePolicy",
+      "DeletionPolicy"
+    ],
+    "correctAnswer": "DependsOn",
+    "topic": "Resource Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the purpose of the `DeletionPolicy` attribute in a CloudFormation resource?",
+    "options": [
+      "To dictate whether the stack rolls back on failure",
+      "To specify whether AWS preserves or deletes a resource when its stack is deleted",
+      "To automatically delete old versions of templates",
+      "To restrict who can delete the stack via IAM"
+    ],
+    "correctAnswer": "To specify whether AWS preserves or deletes a resource when its stack is deleted",
+    "topic": "Resource Attributes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which feature enables you to share data between different CloudFormation stacks by exporting and importing output values?",
+    "options": [
+      "Cross-Stack References",
+      "Nested Stacks",
+      "Stack Sets",
+      "Mapping Tables"
+    ],
+    "correctAnswer": "Cross-Stack References",
+    "topic": "Stack Sharing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is a Nested Stack?",
+    "options": [
+      "A stack that is deployed in multiple regions simultaneously",
+      "A stack created as part of other stacks, managed via the AWS::CloudFormation::Stack resource type",
+      "A stack that contains only parameters and no resources",
+      "A stack that automatically updates every hour"
+    ],
+    "correctAnswer": "A stack created as part of other stacks, managed via the AWS::CloudFormation::Stack resource type",
+    "topic": "Nested Stacks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which feature allows you to deploy a single CloudFormation template across multiple AWS accounts and regions from a single administrator account?",
+    "options": [
+      "AWS Organizations",
+      "AWS CloudFormation StackSets",
+      "AWS Resource Access Manager",
+      "AWS Cross-Account Roles"
+    ],
+    "correctAnswer": "AWS CloudFormation StackSets",
+    "topic": "StackSets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What intrinsic function would you use to substitute variables in an input string with corresponding values?",
+    "options": [
+      "Fn::Join",
+      "Fn::Select",
+      "Fn::Sub",
+      "Fn::Transform"
+    ],
+    "correctAnswer": "Fn::Sub",
+    "topic": "Intrinsic Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "How can you specify that an update to an Auto Scaling Group should perform a rolling update or replacing update?",
+    "options": [
+      "Using the DependsOn attribute",
+      "Using the UpdatePolicy attribute",
+      "Using the DeletionPolicy attribute",
+      "Using the CreationPolicy attribute"
+    ],
+    "correctAnswer": "Using the UpdatePolicy attribute",
+    "topic": "Resource Attributes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the purpose of the `Metadata` section in a CloudFormation template?",
+    "options": [
+      "To store structured information that can be used by tools like cfn-init to configure resources",
+      "To define variables that change depending on the AWS region",
+      "To output stack attributes to other stacks",
+      "To enforce strict IAM permissions on resource creation"
+    ],
+    "correctAnswer": "To store structured information that can be used by tools like cfn-init to configure resources",
+    "topic": "Template Anatomy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the primary role of `cfn-init` on an EC2 instance launched via CloudFormation?",
+    "options": [
+      "To terminate the instance when the stack is deleted",
+      "To retrieve and interpret metadata from the template to install software and start services",
+      "To automatically back up instance data to S3",
+      "To monitor CPU utilization and trigger alarms"
+    ],
+    "correctAnswer": "To retrieve and interpret metadata from the template to install software and start services",
+    "topic": "Configuration Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which intrinsic function evaluates a set of conditions and returns a value corresponding to the first condition that evaluates to true?",
+    "options": [
+      "Fn::If",
+      "Fn::Equals",
+      "Fn::And",
+      "Fn::Or"
+    ],
+    "correctAnswer": "Fn::If",
+    "topic": "Intrinsic Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What happens when you use an export name in a CloudFormation stack and another stack attempts to delete the exported resource?",
+    "options": [
+      "The resource is deleted immediately and the importing stack fails silently.",
+      "CloudFormation prevents the deletion until the importing stack removes its import reference.",
+      "The importing stack is automatically updated to remove the reference.",
+      "AWS Support intervenes to resolve the conflict."
+    ],
+    "correctAnswer": "CloudFormation prevents the deletion until the importing stack removes its import reference.",
+    "topic": "Cross-Stack References",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which pseudo parameter can be used to reference the current stack's name?",
+    "options": [
+      "AWS::StackName",
+      "AWS::StackId",
+      "AWS::AccountId",
+      "AWS::Region"
+    ],
+    "correctAnswer": "AWS::StackName",
+    "topic": "Pseudo Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the purpose of the `CreationPolicy` attribute on a resource like an EC2 instance?",
+    "options": [
+      "To ensure CloudFormation waits for a specified number of signal notifications before considering the resource creation complete",
+      "To specify IAM permissions required to create the resource",
+      "To define the backup creation schedule for the resource",
+      "To automatically retry resource creation if an internal error occurs"
+    ],
+    "correctAnswer": "To ensure CloudFormation waits for a specified number of signal notifications before considering the resource creation complete",
+    "topic": "Resource Attributes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "How do you reference a specific key-value pair within a Mappings section?",
+    "options": [
+      "Using the Ref function",
+      "Using the Fn::FindInMap function",
+      "Using the Fn::Select function",
+      "Using the Fn::GetAtt function"
+    ],
+    "correctAnswer": "Using the Fn::FindInMap function",
+    "topic": "Mappings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the purpose of the `Transform` section in a CloudFormation template?",
+    "options": [
+      "To specify macros or AWS Serverless Application Model (SAM) templates for processing",
+      "To convert YAML templates into JSON format automatically",
+      "To encrypt sensitive parameter values at rest",
+      "To translate AWS resource names into custom user-defined aliases"
+    ],
+    "correctAnswer": "To specify macros or AWS Serverless Application Model (SAM) templates for processing",
+    "topic": "Transforms and Macros",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "When designing CloudFormation templates, what is a primary limitation of `Fn::ImportValue` when referencing resources across stacks?",
+    "options": [
+      "You cannot import values from a stack in a different region or export values with the same name within the same region.",
+      "Imported values can only be strings up to 64 characters long.",
+      "Cross-stack references do not support VPC resources.",
+      "Imported values expire after 30 days."
+    ],
+    "correctAnswer": "You cannot import values from a stack in a different region or export values with the same name within the same region.",
+    "topic": "Cross-Stack References",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "Which combination of attributes should be used to safely perform a blue/green or rolling update on a custom resource without causing downtime?",
+    "options": [
+      "UpdatePolicy with AutoScalingRollingUpdate and CreationPolicy with Timeout",
+      "DeletionPolicy set to Retain and DependsOn explicitly declared",
+      "Fn::Transform with AWS::Include and Fn::Base64",
+      "Metadata with cfn-signal and StackPolicy with Deny action"
+    ],
+    "correctAnswer": "UpdatePolicy with AutoScalingRollingUpdate and CreationPolicy with Timeout",
+    "topic": "Advanced Updates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "How does CloudFormation handle circular dependencies between resources within the same template?",
+    "options": [
+      "It automatically resolves them by creating resources in alphabetical order.",
+      "It detects the circular dependency during template validation and returns a failure error.",
+      "It pauses stack creation and prompts the user to break the cycle manually.",
+      "It creates the resources in a random asynchronous sequence."
+    ],
+    "correctAnswer": "It detects the circular dependency during template validation and returns a failure error.",
+    "topic": "Resource Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the exact behavior of `DeletionPolicy: Retain` when applied to an Amazon S3 bucket containing objects during stack deletion?",
+    "options": [
+      "The stack deletion fails because the bucket is not empty.",
+      "The S3 bucket is retained, but all objects inside it are deleted.",
+      "The S3 bucket is retained along with all its contents, leaving the bucket managed outside CloudFormation.",
+      "CloudFormation automatically forces deletion of both the bucket and its contents."
+    ],
+    "correctAnswer": "The S3 bucket is retained along with all its contents, leaving the bucket managed outside CloudFormation.",
+    "topic": "DeletionPolicy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "When creating a Custom Resource backed by an AWS Lambda function, what must the Lambda function explicitly do to signal success or failure back to CloudFormation?",
+    "options": [
+      "Write a log entry to Amazon CloudWatch Logs",
+      "Send an HTTP POST request to the presigned S3 URL provided in the CloudFormation request event",
+      "Invoke the CloudFormation API directly using an IAM execution role",
+      "Return a JSON object with a 'Status' key via standard output"
+    ],
+    "correctAnswer": "Send an HTTP POST request to the presigned S3 URL provided in the CloudFormation request event",
+    "topic": "Custom Resources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the behavior of the `Fn::Cidr` intrinsic function in a CloudFormation template?",
+    "options": [
+      "It validates whether an IP address falls within a given CIDR block.",
+      "It returns an array of CIDR address blocks based on a provider CIDR block, number of subnets, and number of bits.",
+      "It automatically provisions an internet gateway for the specified CIDR block.",
+      "It translates IPv4 addresses into IPv6 blocks."
+    ],
+    "correctAnswer": "It returns an array of CIDR address blocks based on a provider CIDR block, number of subnets, and number of bits.",
+    "topic": "Intrinsic Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "In a StackSets deployment across multiple accounts, what is the purpose of the `ServiceManaged` permission model versus the `SelfManaged` model?",
+    "options": [
+      "ServiceManaged uses AWS Organizations integration to automatically manage target accounts, whereas SelfManaged requires manually creating IAM roles in each target account.",
+      "ServiceManaged only works for serverless applications, while SelfManaged works for EC2.",
+      "ServiceManaged allows template edits during deployment, whereas SelfManaged templates are read-only.",
+      "There is no functional difference; they are just different naming conventions."
+    ],
+    "correctAnswer": "ServiceManaged uses AWS Organizations integration to automatically manage target accounts, whereas SelfManaged requires manually creating IAM roles in each target account.",
+    "topic": "StackSets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "How can you enforce that a specific IAM role is used for all stack operations (creation, update, deletion) to prevent users from executing operations with elevated privileges?",
+    "options": [
+      "By attaching a Stack Policy that restricts IAM actions",
+      "By specifying an IAM Service Role (Execution Role) when creating or updating the stack",
+      "By defining a Metadata section with strict access control lists",
+      "By enabling AWS CloudTrail logging on the template"
+    ],
+    "correctAnswer": "By specifying an IAM Service Role (Execution Role) when creating or updating the stack",
+    "topic": "Security and IAM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What occurs when you update a stack and modify a resource property that forces replacement (e.g., changing the DBInstanceIdentifier of an RDS instance without a snapshot ID change)",
+    "options": [
+      "CloudFormation updates the resource in place without downtime.",
+      "CloudFormation creates the new replacement resource first, updates references, and then deletes the old resource (depending on rollback triggers and creation policies).",
+      "CloudFormation immediately deletes the old resource, causing an outage before attempting to create the new one.",
+      "The update fails validation before any changes are applied."
+    ],
+    "correctAnswer": "CloudFormation creates the new replacement resource first, updates references, and then deletes the old resource (depending on rollback triggers and creation policies).",
+    "topic": "Stack Updates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the function of the `Fn::Transform` macro `AWS::Include`?",
+    "options": [
+      "It imports functions from external AWS Lambda layers.",
+      "It merges external snippets of template code stored in an S3 bucket into your CloudFormation template at processing time.",
+      "It translates legacy JSON templates into modern YAML syntax.",
+      "It includes third-party Terraform modules directly into CloudFormation."
+    ],
+    "correctAnswer": "It merges external snippets of template code stored in an S3 bucket into your CloudFormation template at processing time.",
+    "topic": "Transforms and Macros",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "When utilizing CloudFormation Guard or cfn-lint for template validation, what is the primary distinction between the two tools?",
+    "options": [
+      "cfn-lint validates AWS resource properties and syntax, whereas CloudFormation Guard allows you to write custom general purpose rules and policies to evaluate JSON/YAML data structures.",
+      "cfn-lint only supports JSON, while Guard only supports YAML.",
+      "Guard executes directly inside the AWS CloudFormation service backend, whereas cfn-lint is strictly an offline local tool.",
+      "There is no difference; they are aliases for the same underlying linter."
+    ],
+    "correctAnswer": "cfn-lint validates AWS resource properties and syntax, whereas CloudFormation Guard allows you to write custom general purpose rules and policies to evaluate JSON/YAML data structures.",
+    "topic": "Validation and Linting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the main limitation regarding parameters when using Nested Stacks?",
+    "options": [
+      "Nested stacks cannot accept parameters from a parent stack.",
+      "A parent stack can pass parameters to a nested stack, but a nested stack cannot pass output values back to the parent stack directly without using Export/Import.",
+      "Nested stacks are limited to a maximum depth of 1 level.",
+      "Nested stack parameters must always be hardcoded strings and cannot reference dynamic parameters."
+    ],
+    "correctAnswer": "A parent stack can pass parameters to a nested stack, but a nested stack cannot pass output values back to the parent stack directly without using Export/Import.",
+    "topic": "Nested Stacks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "How does the `Fn::Split` intrinsic function behave when processing input?",
+    "options": [
+      "It splits a string into a list of strings based on a specified delimiter character and returns the resulting list.",
+      "It divides a single resource into two identical resources in different regions.",
+      "It separates template parameters into secure and non-secure strings.",
+      "It splits an integer parameter into a range of numbers."
+    ],
+    "correctAnswer": "It splits a string into a list of strings based on a specified delimiter character and returns the resulting list.",
+    "topic": "Intrinsic Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the correct way to reference an attribute of a resource that is created conditionally using an `Fn::If` statement?",
+    "options": [
+      "You can reference it directly using Ref without checking conditions.",
+      "You must use an `Fn::If` expression to determine whether to reference the resource attribute or an alternative value (such as a blank string or null) depending on if the condition is true.",
+      "Conditional resources automatically evaluate to null when their condition is false, requiring no special handling.",
+      "You must wrap the entire resource definition inside an Outputs block."
+    ],
+    "correctAnswer": "You must use an `Fn::If` expression to determine whether to reference the resource attribute or an alternative value (such as a blank string or null) depending on if the condition is true.",
+    "topic": "Conditions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CloudFormation",
+    "question": "What is the effect of setting `AutoDeployment` enabled in a CloudFormation StackSet targeting an AWS Organization unit?",
+    "options": [
+      "Any new account added to the target organizational unit automatically has the StackSet instances deployed to it or removed when deleted from the OU.",
+      "It automatically updates the CloudFormation template code from a GitHub repository every night.",
+      "It automatically restarts failed EC2 instances within the stack.",
+      "It upgrades the CloudFormation service version automatically."
+    ],
+    "correctAnswer": "Any new account added to the target organizational unit automatically has the StackSet instances deployed to it or removed when deleted from the OU.",
+    "topic": "StackSets",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

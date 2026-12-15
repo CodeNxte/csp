@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "SLO/SLI",
+    "question": "What does SLI stand for in site reliability engineering?",
+    "options": [
+      "Service Level Indicator",
+      "Service Level Incident",
+      "System Limit Indicator",
+      "Server Load Index"
+    ],
+    "correctAnswer": "Service Level Indicator",
+    "topic": "Definitions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What does SLO stand for?",
+    "options": [
+      "Service Level Objective",
+      "System Liability Outcome",
+      "Service Limit Option",
+      "Standard Level Output"
+    ],
+    "correctAnswer": "Service Level Objective",
+    "topic": "Definitions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What does SLA stand for?",
+    "options": [
+      "Service Level Agreement",
+      "System Log Analysis",
+      "Service Limit Action",
+      "Standardized Level Assignment"
+    ],
+    "correctAnswer": "Service Level Agreement",
+    "topic": "Definitions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Which of the following best describes an SLI?",
+    "options": [
+      "A carefully defined quantitative measure of service quality",
+      "A legal contract with a customer",
+      "The maximum number of servers allowed",
+      "A penalty fee for downtime"
+    ],
+    "correctAnswer": "A carefully defined quantitative measure of service quality",
+    "topic": "SLI Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Which of the following is an example of an SLI for a web service?",
+    "options": [
+      "HTTP request latency",
+      "Number of employees in the engineering team",
+      "Office coffee consumption",
+      "Cost of cloud infrastructure"
+    ],
+    "correctAnswer": "HTTP request latency",
+    "topic": "SLI Examples",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Which of the following represents an SLO?",
+    "options": [
+      "99% of requests should be served in under 200ms",
+      "The server must never crash",
+      "All bugs must be fixed immediately",
+      "The database must use SSDs"
+    ],
+    "correctAnswer": "99% of requests should be served in under 200ms",
+    "topic": "SLO Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is the primary difference between an SLO and an SLA?",
+    "options": [
+      "SLAs carry business consequences if breached, while SLOs are internal goals",
+      "SLOs are legal contracts, SLAs are internal",
+      "SLOs apply to hardware, SLAs apply to software",
+      "There is no difference"
+    ],
+    "correctAnswer": "SLAs carry business consequences if breached, while SLOs are internal goals",
+    "topic": "SLA vs SLO",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is an error budget?",
+    "options": [
+      "The allowable amount of unreliability a service can have over a time period",
+      "The financial cost of downtime",
+      "The budget allocated for fixing bugs",
+      "The number of errors permitted per developer"
+    ],
+    "correctAnswer": "The allowable amount of unreliability a service can have over a time period",
+    "topic": "Error Budgets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "If an SLO is set to 99.9% availability, what is the corresponding error budget over a month?",
+    "options": [
+      "0.1%",
+      "1.0%",
+      "9.9%",
+      "99.9%"
+    ],
+    "correctAnswer": "0.1%",
+    "topic": "Error Budgets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Why should you avoid setting an SLO of 100% availability?",
+    "options": [
+      "It is practically unattainable and economically inefficient",
+      "It is illegal in most countries",
+      "It requires using only one server",
+      "It prevents you from writing code"
+    ],
+    "correctAnswer": "It is practically unattainable and economically inefficient",
+    "topic": "SLO Design",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Which component is usually measured as a ratio of successful events to total events?",
+    "options": [
+      "Availability SLI",
+      "Latency SLI",
+      "Throughput SLI",
+      "Storage SLI"
+    ],
+    "correctAnswer": "Availability SLI",
+    "topic": "SLI Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Who should be primarily involved in defining SLOs for a service?",
+    "options": [
+      "Product owners, developers, and SREs",
+      "Only the marketing department",
+      "Only external customers",
+      "The legal team exclusively"
+    ],
+    "correctAnswer": "Product owners, developers, and SREs",
+    "topic": "SLO Culture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What happens when an error budget is completely exhausted?",
+    "options": [
+      "Fewer risky changes (like feature releases) should be made until the budget recovers",
+      "The company must issue refunds to all users",
+      "All servers must be shut down immediately",
+      "The development team is fired"
+    ],
+    "correctAnswer": "Fewer risky changes (like feature releases) should be made until the budget recovers",
+    "topic": "Error Budgets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Which of the following is a good characteristic of an SLI?",
+    "options": [
+      "Relevant to user experience",
+      "Extremely complex to calculate",
+      "Dependent on internal CPU temperature only",
+      "Unchanging over the lifetime of the service"
+    ],
+    "correctAnswer": "Relevant to user experience",
+    "topic": "SLI Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "In monitoring, what does a dashboard tracking SLOs typically show?",
+    "options": [
+      "Remaining error budget over time",
+      "Only the CPU utilization of database nodes",
+      "The number of git commits per day",
+      "Employee attendance records"
+    ],
+    "correctAnswer": "Remaining error budget over time",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "When defining latency SLIs, why is using a simple average (mean) often discouraged?",
+    "options": [
+      "Outliers can skew the average, masking poor experiences for a subset of users",
+      "Averages are too difficult to compute",
+      "Means cannot be represented in milliseconds",
+      "Averages violate HTTP specifications"
+    ],
+    "correctAnswer": "Outliers can skew the average, masking poor experiences for a subset of users",
+    "topic": "SLI Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "How can percentiles (e.g., p99, p95) improve latency SLIs?",
+    "options": [
+      "They capture the tail-end distribution of latency experienced by users",
+      "They reduce the total number of requests",
+      "They guarantee 100% uptime",
+      "They eliminate network jitter"
+    ],
+    "correctAnswer": "They capture the tail-end distribution of latency experienced by users",
+    "topic": "SLI Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is a 'good events over total events' formulation used for?",
+    "options": [
+      "Calculating availability or success rate SLIs",
+      "Measuring server rack temperature",
+      "Calculating disk space growth rate",
+      "Determining employee turnover"
+    ],
+    "correctAnswer": "Calculating availability or success rate SLIs",
+    "topic": "SLI Metrics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is the primary danger of tying SLAs too closely to internal SLOs?",
+    "options": [
+      "An internal SLO breach could accidentally trigger costly external contractual penalties",
+      "It makes the code run slower",
+      "It eliminates the need for unit tests",
+      "It prevents deployment automation"
+    ],
+    "correctAnswer": "An internal SLO breach could accidentally trigger costly external contractual penalties",
+    "topic": "SLA vs SLO",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is a multi-window, multi-burn-rate alerting strategy designed to catch?",
+    "options": [
+      "Fast-burning outages and slow-burning degradation without excessive false alarms",
+      "Only hardware failures in the storage layer",
+      "Exact timestamps of future security breaches",
+      "Memory leaks in legacy code"
+    ],
+    "correctAnswer": "Fast-burning outages and slow-burning degradation without excessive false alarms",
+    "topic": "Alerting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "If an error budget burn rate is 10, what does that mean?",
+    "options": [
+      "The error budget is being consumed 10 times faster than the allowable rate",
+      "The service is operating at 10% capacity",
+      "The service has 10 errors total",
+      "10 users are currently experiencing errors"
+    ],
+    "correctAnswer": "The error budget is being consumed 10 times faster than the allowable rate",
+    "topic": "Error Budgets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Why should SLIs be based on server-side logs rather than client-side metrics in some cases?",
+    "options": [
+      "Client-side metrics can be unreliable due to ad-blockers, network disconnects, or lack of telemetry",
+      "Server-side metrics are always 100% accurate without exception",
+      "Client-side metrics cannot measure latency",
+      "Clients do not generate HTTP requests"
+    ],
+    "correctAnswer": "Client-side metrics can be unreliable due to ad-blockers, network disconnects, or lack of telemetry",
+    "topic": "SLI Collection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is 'windowed error budget' tracking?",
+    "options": [
+      "Measuring error budget consumption over rolling time windows rather than fixed calendar months",
+      "Resetting the error budget every hour",
+      "Only measuring errors during business hours",
+      "Looking at errors through a virtual machine window"
+    ],
+    "correctAnswer": "Measuring error budget consumption over rolling time windows rather than fixed calendar months",
+    "topic": "Error Budgets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "How do dependency failures affect a downstream service's SLO?",
+    "options": [
+      "Failures in dependencies can exhaust the downstream service's error budget if not handled gracefully",
+      "Dependencies have no impact on SLOs",
+      "Downstream services inherit upstream error budgets automatically",
+      "Dependencies automatically pause the SLO clock"
+    ],
+    "correctAnswer": "Failures in dependencies can exhaust the downstream service's error budget if not handled gracefully",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is the recommended approach when an SLO is consistently met without any error budget burn?",
+    "options": [
+      "Consider tightening the SLO or increasing feature velocity because the service is over-engineered",
+      "Shut down half the infrastructure",
+      "Lower the SLO to save money immediately",
+      "Ignore it and make no changes"
+    ],
+    "correctAnswer": "Consider tightening the SLO or increasing feature velocity because the service is over-engineered",
+    "topic": "SLO Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Which of the following is a classic anti-pattern when implementing SLOs?",
+    "options": [
+      "Setting SLOs based on current performance rather than user expectations",
+      "Involving product managers in reliability discussions",
+      "Using error budgets to govern release velocity",
+      "Tracking p99 latency"
+    ],
+    "correctAnswer": "Setting SLOs based on current performance rather than user expectations",
+    "topic": "SLO Anti-patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is a 'compliance period' in the context of SLOs and SLAs?",
+    "options": [
+      "The agreed-upon timeframe over which the SLI is aggregated and evaluated",
+      "The time it takes to onboard a new developer",
+      "The duration of a post-mortem meeting",
+      "The legal review window for a contract"
+    ],
+    "correctAnswer": "The agreed-upon timeframe over which the SLI is aggregated and evaluated",
+    "topic": "Compliance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "When should maintenance or scheduled downtime be factored into an SLO?",
+    "options": [
+      "It depends on whether the user perceives the downtime; usually, it should be excluded only if agreed upon and handled properly",
+      "It must always be completely ignored",
+      "It must always count against the error budget",
+      "It should double the error budget"
+    ],
+    "correctAnswer": "It depends on whether the user perceives the downtime; usually, it should be excluded only if agreed upon and handled properly",
+    "topic": "Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Why is aggregation over a large population (like all global users combined) sometimes problematic for SLIs?",
+    "options": [
+      "It can hide localized regional outages where a subset of users has 100% failure rates",
+      "It uses too much database storage",
+      "It violates encryption standards",
+      "It makes latency calculations faster"
+    ],
+    "correctAnswer": "It can hide localized regional outages where a subset of users has 100% failure rates",
+    "topic": "SLI Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is the primary purpose of setting alert thresholds based on error budget burn rate?",
+    "options": [
+      "To alert engineers only when action is genuinely required to prevent budget exhaustion",
+      "To wake up engineers for every single failed request",
+      "To ensure alerts fire at least once an hour",
+      "To measure code coverage"
+    ],
+    "correctAnswer": "To alert engineers only when action is genuinely required to prevent budget exhaustion",
+    "topic": "Alerting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "In a distributed tracing system, how can you construct an accurate end-to-end latency SLI for a composite operation?",
+    "options": [
+      "By tracking the root span duration across all contributing microservices and filtering out asynchronous background tasks",
+      "By averaging the CPU usage of all containers in the cluster",
+      "By counting total DNS lookup errors",
+      "By multiplying database query counts by network hops"
+    ],
+    "correctAnswer": "By tracking the root span duration across all contributing microservices and filtering out asynchronous background tasks",
+    "topic": "Advanced SLIs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "When designing an error budget policy for a multi-tenant platform, what is a key challenge regarding noisy neighbors?",
+    "options": [
+      "A single abusive tenant can consume the aggregate error budget, impacting SLAs for entirely unrelated tenants",
+      "Noisy neighbors only affect CPU cache, not application-level SLIs",
+      "Tenant isolation guarantees 100% error budget preservation",
+      "Tenants share a unified global error budget pool by definition"
+    ],
+    "correctAnswer": "A single abusive tenant can consume the aggregate error budget, impacting SLAs for entirely unrelated tenants",
+    "topic": "Multi-tenancy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "How do you mathematically formulate a multi-window, multi-burn-rate alert for a 99.9% SLO over a 30-day window to detect a 2% burn rate exhaustion in 1 hour?",
+    "options": [
+      "By monitoring if the short window (e.g., 5m) and long window (e.g., 1h) both exceed a specific cumulative consumption threshold of the total error budget",
+      "By firing an alert every time a single HTTP 500 error occurs",
+      "By dividing total requests by server uptime squared",
+      "By checking if CPU utilization exceeds 90% for 10 minutes"
+    ],
+    "correctAnswer": "By monitoring if the short window (e.g., 5m) and long window (e.g., 1h) both exceed a specific cumulative consumption threshold of the total error budget",
+    "topic": "Alerting Math",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is a major statistical pitfall when using high-resolution histograms (like HDRHistogram or Prometheus histograms) for latency SLIs?",
+    "options": [
+      "Unbounded memory consumption and inaccurate quantile estimation over rolling aggregations without proper merge semantics",
+      "Histograms cannot represent numbers greater than 100",
+      "Histograms automatically delete outliers",
+      "Histograms require client-side JavaScript execution"
+    ],
+    "correctAnswer": "Unbounded memory consumption and inaccurate quantile estimation over rolling aggregations without proper merge semantics",
+    "topic": "Metrics & Statistics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "How should you handle downstream dependencies that return partial or degraded responses when defining a success-rate SLI?",
+    "options": [
+      "Define explicit semantic criteria for what constitutes a 'degraded success' vs. a 'hard failure' within the application layer before feeding the metric into the SLI",
+      "Treat all degraded responses as 100% successful automatically",
+      "Exclude all downstream calls from metrics",
+      "Count degraded responses as double failures"
+    ],
+    "correctAnswer": "Define explicit semantic criteria for what constitutes a 'degraded success' vs. a 'hard failure' within the application layer before feeding the metric into the SLI",
+    "topic": "Complex SLIs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is the primary risk of adopting a rolling 30-day error budget window instead of a fixed calendar-month window?",
+    "options": [
+      "It can introduce alert hysteresis and make historical post-mortem correlation with specific deployments harder",
+      "Rolling windows do not track errors",
+      "Calendar months are legally binding while rolling windows are not",
+      "Rolling windows require twice as much compute power"
+    ],
+    "correctAnswer": "It can introduce alert hysteresis and make historical post-mortem correlation with specific deployments harder",
+    "topic": "Error Budgets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "In a system with asynchronous job queues, how do you correctly formulate an SLI for job processing freshness?",
+    "options": [
+      "Measure the time delta between job enqueuing and successful worker completion, taking into account dropped or dead-lettered jobs",
+      "Count the number of active worker threads every second",
+      "Measure the total disk space consumed by the queue",
+      "Track the number of pushes to the git repository"
+    ],
+    "correctAnswer": "Measure the time delta between job enqueuing and successful worker completion, taking into account dropped or dead-lettered jobs",
+    "topic": "Async SLIs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "How do cascading failures across microservice boundaries distort naive SLI calculations?",
+    "options": [
+      "A single root failure can artificially inflate the failure count across multiple dependent upstream and downstream SLIs, creating false alarm storms",
+      "Cascading failures actually improve SLI accuracy",
+      "Upstream services completely isolate downstream errors",
+      "SLIs automatically ignore cascading failures"
+    ],
+    "correctAnswer": "A single root failure can artificially inflate the failure count across multiple dependent upstream and downstream SLIs, creating false alarm storms",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is a burn rate safety factor when designing alerting rules for a 99.99% SLO?",
+    "options": [
+      "A multiplier to balance time-to-detect (TTD) against false-positive rate (FPR) for rare, high-consequence budget burn events",
+      "The percentage of engineers on call",
+      "The cost multiplier for cloud redundancy",
+      "The ratio of tests to production code"
+    ],
+    "correctAnswer": "A multiplier to balance time-to-detect (TTD) against false-positive rate (FPR) for rare, high-consequence budget burn events",
+    "topic": "Alerting Design",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "Why can client-side retry storms invalidate simple server-side availability SLIs?",
+    "options": [
+      "Retries amplify total request volume, masking the underlying failure rate by inflating the denominator of total events",
+      "Retries permanently shut down database clusters",
+      "Clients do not send retry headers",
+      "Server-side metrics ignore HTTP status codes during retries"
+    ],
+    "correctAnswer": "Retries amplify total request volume, masking the underlying failure rate by inflating the denominator of total events",
+    "topic": "SLI Failure Modes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "When defining composite SLOs for a user journey spanning multiple services ($SLO_1 \\times SLO_2$), how does error budget allocation change?",
+    "options": [
+      "The total allowable downtime is constrained by the weakest link, requiring tighter individual budgets or fault-tolerant fallbacks",
+      "Error budgets simply add together linearly",
+      "Composite journeys require zero error budget",
+      "Downstream services absorb all errors without consequence"
+    ],
+    "correctAnswer": "The total allowable downtime is constrained by the weakest link, requiring tighter individual budgets or fault-tolerant fallbacks",
+    "topic": "Composite SLOs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is the mathematical consequence of averaging latency percentiles (e.g., averaging p99 across 10 instances)?",
+    "options": [
+      "The resulting number is statistically invalid and does not represent the true global p99 of the aggregated traffic",
+      "It yields the exact global median",
+      "It doubles the p99 accuracy",
+      "It converts latency into throughput"
+    ],
+    "correctAnswer": "The resulting number is statistically invalid and does not represent the true global p99 of the aggregated traffic",
+    "topic": "Statistics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "How do feature flags and canary deployments interact with error budget policies?",
+    "options": [
+      "Canary failures should consume only the canary tier's allocated budget slice, protecting the global production error budget",
+      "Canaries completely bypass error budget tracking",
+      "Canaries consume double the production error budget",
+      "Feature flags disable all metrics collection"
+    ],
+    "correctAnswer": "Canary failures should consume only the canary tier's allocated budget slice, protecting the global production error budget",
+    "topic": "Deployments",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "What is the primary limitation of using a simple threshold-based SLI (e.g., requests taking > 500ms) in highly variable network conditions?",
+    "options": [
+      "It conflates client-side or network transport latency with server-side processing performance",
+      "It cannot be measured in Prometheus",
+      "It requires 100% CPU utilization",
+      "It breaks HTTP encryption"
+    ],
+    "correctAnswer": "It conflates client-side or network transport latency with server-side processing performance",
+    "topic": "SLI Limitations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SLO/SLI",
+    "question": "In serverless architectures, how does cold-start latency skew traditional latency SLO measurements, and how should it be handled?",
+    "options": [
+      "Cold starts introduce extreme tail latency outliers that should either be measured as a distinct sub-SLI or factored into capacity planning models",
+      "Cold starts have zero impact on latency metrics",
+      "Cold starts are automatically filtered out by cloud providers",
+      "Cold starts eliminate the need for error budgets"
+    ],
+    "correctAnswer": "Cold starts introduce extreme tail latency outliers that should either be measured as a distinct sub-SLI or factored into capacity planning models",
+    "topic": "Serverless SLIs",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

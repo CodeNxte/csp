@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Docker",
+    "question": "What is the primary purpose of Docker?",
+    "options": [
+      "Virtualization of hardware",
+      "Containerization of applications",
+      "Cloud infrastructure management",
+      "Network routing"
+    ],
+    "correctAnswer": "Containerization of applications",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command is used to list all running Docker containers?",
+    "options": [
+      "docker list",
+      "docker ps",
+      "docker show",
+      "docker containers"
+    ],
+    "correctAnswer": "docker ps",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What file is used to define a Docker container's build instructions?",
+    "options": [
+      "Docker-config",
+      "Containerfile.txt",
+      "Dockerfile",
+      "Docker.json"
+    ],
+    "correctAnswer": "Dockerfile",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command downloads a Docker image from a registry?",
+    "options": [
+      "docker get",
+      "docker fetch",
+      "docker pull",
+      "docker download"
+    ],
+    "correctAnswer": "docker pull",
+    "topic": "Registry",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How do you stop a running Docker container with ID 'abc123xyz'?",
+    "options": [
+      "docker kill abc123xyz",
+      "docker stop abc123xyz",
+      "docker halt abc123xyz",
+      "docker end abc123xyz"
+    ],
+    "correctAnswer": "docker stop abc123xyz",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the default public registry for Docker images?",
+    "options": [
+      "Docker Hub",
+      "Docker Store",
+      "Docker Registry",
+      "GitHub Packages"
+    ],
+    "correctAnswer": "Docker Hub",
+    "topic": "Registry",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command builds a Docker image from a Dockerfile in the current directory?",
+    "options": [
+      "docker make .",
+      "docker build .",
+      "docker create .",
+      "docker compile ."
+    ],
+    "correctAnswer": "docker build .",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which flag with 'docker run' executes the container in the background?",
+    "options": [
+      "-b",
+      "-d",
+      "-bg",
+      "--background"
+    ],
+    "correctAnswer": "-d",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How can you view the logs of a container named 'my-web-app'?",
+    "options": [
+      "docker logs my-web-app",
+      "docker view my-web-app",
+      "docker output my-web-app",
+      "docker trace my-web-app"
+    ],
+    "correctAnswer": "docker logs my-web-app",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command is used to remove a stopped container?",
+    "options": [
+      "docker delete",
+      "docker rm",
+      "docker remove",
+      "docker clear"
+    ],
+    "correctAnswer": "docker rm",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which flag maps a port from the host to a container?",
+    "options": [
+      "-m",
+      "-p",
+      "--port",
+      "-map"
+    ],
+    "correctAnswer": "-p",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command lists all Docker images stored locally?",
+    "options": [
+      "docker images",
+      "docker list-images",
+      "docker show images",
+      "docker ps -i"
+    ],
+    "correctAnswer": "docker images",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the name of the lightweight Linux distribution often used as a base Docker image?",
+    "options": [
+      "Ubuntu",
+      "Alpine",
+      "CentOS",
+      "Debian"
+    ],
+    "correctAnswer": "Alpine",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How do you run an interactive bash shell inside a new container?",
+    "options": [
+      "docker run -it <image> bash",
+      "docker run -shell <image>",
+      "docker exec -it <image>",
+      "docker start -i <image>"
+    ],
+    "correctAnswer": "docker run -it <image> bash",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command deletes a local Docker image?",
+    "options": [
+      "docker delete image",
+      "docker rmi",
+      "docker rm",
+      "docker image-clear"
+    ],
+    "correctAnswer": "docker rmi",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the primary difference between COPY and ADD instructions in a Dockerfile?",
+    "options": [
+      "ADD can extract tar archives and download remote URLs",
+      "COPY is faster than ADD",
+      "ADD is deprecated",
+      "COPY supports remote URLs while ADD does not"
+    ],
+    "correctAnswer": "ADD can extract tar archives and download remote URLs",
+    "topic": "Dockerfile",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How do you pass an environment variable named 'PORT' with value '8080' to a container at runtime?",
+    "options": [
+      "-e PORT=8080",
+      "--env-file PORT=8080",
+      "-v PORT=8080",
+      "--variable PORT=8080"
+    ],
+    "correctAnswer": "-e PORT=8080",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the purpose of a multi-stage Docker build?",
+    "options": [
+      "To run multiple containers simultaneously",
+      "To reduce final image size by leaving build artifacts behind",
+      "To build images for multiple CPU architectures at once",
+      "To speed up local network caching"
+    ],
+    "correctAnswer": "To reduce final image size by leaving build artifacts behind",
+    "topic": "Dockerfile",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command removes unused data, including stopped containers, dangling images, and unused networks?",
+    "options": [
+      "docker clean --all",
+      "docker system prune",
+      "docker purge",
+      "docker garbage-collect"
+    ],
+    "correctAnswer": "docker system prune",
+    "topic": "Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the default networking driver used by Docker when a new container is created?",
+    "options": [
+      "host",
+      "bridge",
+      "overlay",
+      "macvlan"
+    ],
+    "correctAnswer": "bridge",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the main difference between CMD and ENTRYPOINT in a Dockerfile?",
+    "options": [
+      "ENTRYPOINT defines default arguments that can be easily overridden, while CMD is static",
+      "CMD provides default arguments that can be easily overridden by command line arguments, while ENTRYPOINT defines the executable",
+      "There is no difference",
+      "CMD runs at build time, ENTRYPOINT runs at runtime"
+    ],
+    "correctAnswer": "CMD provides default arguments that can be easily overridden by command line arguments, while ENTRYPOINT defines the executable",
+    "topic": "Dockerfile",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How do you inspect low-level configuration and metadata of a Docker container?",
+    "options": [
+      "docker info",
+      "docker details",
+      "docker inspect",
+      "docker show-config"
+    ],
+    "correctAnswer": "docker inspect",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What command is used to manage multi-container Docker applications?",
+    "options": [
+      "docker-compose",
+      "docker-cluster",
+      "docker-swarm-cli",
+      "docker-multi"
+    ],
+    "correctAnswer": "docker-compose",
+    "topic": "Compose",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is a Docker volume primarily used for?",
+    "options": [
+      "Speeding up container boot time",
+      "Persisting data generated by and used by containers",
+      "Encrypting container network traffic",
+      "Compressing image layers"
+    ],
+    "correctAnswer": "Persisting data generated by and used by containers",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which instruction sets the working directory for any instructions that follow it in a Dockerfile?",
+    "options": [
+      "DIR",
+      "WORKDIR",
+      "CD",
+      "PATH"
+    ],
+    "correctAnswer": "WORKDIR",
+    "topic": "Dockerfile",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How do you execute a command in a running container?",
+    "options": [
+      "docker run",
+      "docker exec",
+      "docker attach",
+      "docker invoke"
+    ],
+    "correctAnswer": "docker exec",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What does a .dockerignore file do?",
+    "options": [
+      "Prevents specific containers from running",
+      "Excludes files and directories from the build context",
+      "Ignores security vulnerabilities in base images",
+      "Disables network access for specific layers"
+    ],
+    "correctAnswer": "Excludes files and directories from the build context",
+    "topic": "Images",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which command creates a new Docker network?",
+    "options": [
+      "docker network create",
+      "docker create network",
+      "docker net-add",
+      "docker subnet new"
+    ],
+    "correctAnswer": "docker network create",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is a 'dangling' image in Docker?",
+    "options": [
+      "An image that has expired credentials",
+      "An untagged image that is no longer associated with any tagged image",
+      "An image that is currently running",
+      "An image built on a corrupted filesystem"
+    ],
+    "correctAnswer": "An untagged image that is no longer associated with any tagged image",
+    "topic": "Images",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How can you view resource usage statistics (CPU, memory) for running containers?",
+    "options": [
+      "docker top",
+      "docker stats",
+      "docker monitor",
+      "docker cpu"
+    ],
+    "correctAnswer": "docker stats",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How does Docker leverage Linux namespaces under the hood?",
+    "options": [
+      "To provide isolated views of system resources such as process IDs, network interfaces, and mount points",
+      "To allocate physical RAM partitions dynamically",
+      "To manage container storage drivers",
+      "To compile container code for the host architecture"
+    ],
+    "correctAnswer": "To provide isolated views of system resources such as process IDs, network interfaces, and mount points",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "Which Linux kernel feature does Docker use to limit and isolate resource usage (CPU, memory, I/O)?",
+    "options": [
+      "Namespaces",
+      "cgroups (Control Groups)",
+      "Seccomp",
+      "AppArmor"
+    ],
+    "correctAnswer": "cgroups (Control Groups)",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the function of the overlay2 storage driver in Docker?",
+    "options": [
+      "It manages network overlay routing for swarm services",
+      "It implements copy-on-write layering for container filesystem efficiency",
+      "It handles encrypted volume mounts across nodes",
+      "It caches container build layers in remote object storage"
+    ],
+    "correctAnswer": "It implements copy-on-write layering for container filesystem efficiency",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How do Docker Swarm and Kubernetes differ in their native orchestration approach?",
+    "options": [
+      "Docker Swarm is built directly into Docker and uses a simpler node architecture, while Kubernetes is a more feature-rich, complex, decoupled container orchestration system",
+      "Docker Swarm requires external plugins for all networking, whereas Kubernetes has native networking",
+      "Kubernetes cannot run Docker containers",
+      "Docker Swarm only supports Windows nodes"
+    ],
+    "correctAnswer": "Docker Swarm is built directly into Docker and uses a simpler node architecture, while Kubernetes is a more feature-rich, complex, decoupled container orchestration system",
+    "topic": "Orchestration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is a Seccomp profile used for in Docker security?",
+    "options": [
+      "To restrict system calls a container can make to the Linux kernel",
+      "To scan image layers for known CVEs",
+      "To enforce Role-Based Access Control on Docker daemon",
+      "To encrypt container environment variables at rest"
+    ],
+    "correctAnswer": "To restrict system calls a container can make to the Linux kernel",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What happens during a container build when the Docker daemon encounters a cache miss on a specific Dockerfile instruction?",
+    "options": [
+      "The build process terminates with an error",
+      "It invalidates the cache for all subsequent instructions in the Dockerfile",
+      "Only that instruction and all subsequent instructions are executed without using cache",
+      "It prompts the user to manually resolve the conflict"
+    ],
+    "correctAnswer": "Only that instruction and all subsequent instructions are executed without using cache",
+    "topic": "Dockerfile",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the purpose of the Docker Content Trust (DCT) feature?",
+    "options": [
+      "To verify the digital signatures of Docker images to ensure integrity and publisher authenticity",
+      "To encrypt container volumes using KMS",
+      "To sign runtime logs for audit compliance",
+      "To automatically renew TLS certificates for Swarm nodes"
+    ],
+    "correctAnswer": "To verify the digital signatures of Docker images to ensure integrity and publisher authenticity",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How does an overlay network in Docker Swarm achieve multi-host container communication?",
+    "options": [
+      "By using VXLAN (Virtual Extensible LAN) encapsulation to tunnel traffic across hosts",
+      "By bridging all physical host network cards directly into a single subnet",
+      "Using BGP routing protocols between containers",
+      "By relying exclusively on cloud provider VPC peering"
+    ],
+    "correctAnswer": "By using VXLAN (Virtual Extensible LAN) encapsulation to tunnel traffic across hosts",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is a 'scratch' image in Docker?",
+    "options": [
+      "A temporary cache image used during multi-stage builds",
+      "An empty, zero-byte image used as an ultra-minimal base for statically compiled binaries",
+      "A debugging image containing diagnostic tools",
+      "An image generated automatically when a build fails"
+    ],
+    "correctAnswer": "An empty, zero-byte image used as an ultra-minimal base for statically compiled binaries",
+    "topic": "Images",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the role of containerd within the modern Docker architecture stack?",
+    "options": [
+      "It is the CLI parser that translates user terminal inputs",
+      "It is the high-level daemon responsible for image management, execution, and supervision interacting with runc",
+      "It manages the Docker Hub API endpoints",
+      "It provides the graphical user interface for Docker Desktop"
+    ],
+    "correctAnswer": "It is the high-level daemon responsible for image management, execution, and supervision interacting with runc",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the function of the runc tool in the container ecosystem?",
+    "options": [
+      "It is a CLI tool for compiling Dockerfiles",
+      "It is a lightweight, portable container runtime conforming to the OCI (Open Container Initiative) specification",
+      "It orchestrates multi-host container scaling",
+      "It monitors container memory leaks"
+    ],
+    "correctAnswer": "It is a lightweight, portable container runtime conforming to the OCI (Open Container Initiative) specification",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How can you securely build a Docker image without leaving sensitive API keys or credentials in the final image layers?",
+    "options": [
+      "Using Docker build secrets (`--secret` flag and `RUN --mount=type=secret`)",
+      "By deleting the credentials file in the next RUN command",
+      "Using standard environment variables in the Dockerfile",
+      "Storing credentials in `.dockerignore`"
+    ],
+    "correctAnswer": "Using Docker build secrets (`--secret` flag and `RUN --mount=type=secret`)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "What is the purpose of setting user namespaces (`--userns-remap`) in Docker?",
+    "options": [
+      "To map container root user to a non-root user on the host system for enhanced security",
+      "To allow multiple users to share a single container terminal",
+      "To synchronize user permissions across cluster nodes",
+      "To integrate containers with LDAP authentication"
+    ],
+    "correctAnswer": "To map container root user to a non-root user on the host system for enhanced security",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "In a Docker Compose file, what is the effect of setting `init: true` for a service?",
+    "options": [
+      "It initializes a Swarm manager node on startup",
+      "It inserts a lightweight init process (like tini) inside the container as PID 1 to handle signal forwarding and reaping zombie processes",
+      "It automatically mounts host root directories",
+      "It runs health checks before starting dependent services"
+    ],
+    "correctAnswer": "It inserts a lightweight init process (like tini) inside the container as PID 1 to handle signal forwarding and reaping zombie processes",
+    "topic": "Compose",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Docker",
+    "question": "How does Docker's BuildKit builder backend improve upon the legacy builder?",
+    "options": [
+      "It supports concurrent parallel stage building, better caching mechanisms, and secret management",
+      "It only supports Alpine-based images",
+      "It completely eliminates the need for Dockerfiles",
+      "It runs entirely on client machines without requiring a Docker daemon"
+    ],
+    "correctAnswer": "It supports concurrent parallel stage building, better caching mechanisms, and secret management",
+    "topic": "Dockerfile",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

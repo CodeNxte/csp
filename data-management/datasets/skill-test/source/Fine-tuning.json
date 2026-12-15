@@ -1,0 +1,604 @@
+[
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the primary goal of fine-tuning a pre-trained language model?",
+    "options": [
+      "To train a model completely from scratch",
+      "To adapt a pre-trained model to a specific task or domain",
+      "To increase the parameter size of the model",
+      "To eliminate the need for any training data"
+    ],
+    "correctAnswer": "To adapt a pre-trained model to a specific task or domain",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "Which term describes freezing most layers of a model and only training the newly added classification head?",
+    "options": [
+      "Full fine-tuning",
+      "Feature extraction",
+      "Data augmentation",
+      "Quantization"
+    ],
+    "correctAnswer": "Feature extraction",
+    "topic": "Approaches",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "Why is the learning rate typically set much smaller during fine-tuning compared to pre-training?",
+    "options": [
+      "To speed up the training time significantly",
+      "To prevent catastrophic forgetting of pre-trained knowledge",
+      "To increase the model size during training",
+      "To ensure the loss function becomes zero immediately"
+    ],
+    "correctAnswer": "To prevent catastrophic forgetting of pre-trained knowledge",
+    "topic": "Hyperparameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is 'catastrophic forgetting' in the context of neural networks?",
+    "options": [
+      "When a model forgets its password",
+      "When a model loses its ability to perform new tasks while learning them",
+      "When a newly fine-tuned model forgets previously learned general patterns",
+      "When the hardware crashes due to memory overflow"
+    ],
+    "correctAnswer": "When a newly fine-tuned model forgets previously learned general patterns",
+    "topic": "Challenges",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "In supervised fine-tuning (SFT) for LLMs, what type of dataset is typically used?",
+    "options": [
+      "Unlabeled raw text documents",
+      "Prompt-response pairs",
+      "Random noise vectors",
+      "Image-only datasets"
+    ],
+    "correctAnswer": "Prompt-response pairs",
+    "topic": "Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What does PEFT stand for in machine learning?",
+    "options": [
+      "Pre-trained Efficient Fine-Tuning",
+      "Parameter-Efficient Fine-Tuning",
+      "Probabilistic Evaluation Framework for Training",
+      "Parallel Execution of Fine-Tuning"
+    ],
+    "correctAnswer": "Parameter-Efficient Fine-Tuning",
+    "topic": "PEFT",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "Which of the following is a parameter-efficient fine-tuning method?",
+    "options": [
+      "Full parameter training",
+      "LoRA (Low-Rank Adaptation)",
+      "Training from scratch",
+      "Layer deletion"
+    ],
+    "correctAnswer": "LoRA (Low-Rank Adaptation)",
+    "topic": "PEFT",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is an epoch in fine-tuning?",
+    "options": [
+      "One batch of data processed by the model",
+      "One complete pass through the entire training dataset",
+      "The time it takes to download a pre-trained model",
+      "The final evaluation phase"
+    ],
+    "correctAnswer": "One complete pass through the entire training dataset",
+    "topic": "Training Process",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "Which hardware resource is typically most constrained when fine-tuning large models locally?",
+    "options": [
+      "Keyboard response time",
+      "GPU VRAM (Video RAM)",
+      "Monitor resolution",
+      "Ethernet cable length"
+    ],
+    "correctAnswer": "GPU VRAM (Video RAM)",
+    "topic": "Hardware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the purpose of a validation dataset during fine-tuning?",
+    "options": [
+      "To update the model's weights directly",
+      "To tune hyperparameters and monitor for overfitting",
+      "To replace the pre-trained weights entirely",
+      "To act as the final test set for deployment"
+    ],
+    "correctAnswer": "To tune hyperparameters and monitor for overfitting",
+    "topic": "Evaluation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What does a tokenizer do before data is passed into a model for fine-tuning?",
+    "options": [
+      "Translates text into audio waveforms",
+      "Converts text into numerical token IDs",
+      "Compresses the file size of the model",
+      "Deletes harmful words from the dataset"
+    ],
+    "correctAnswer": "Converts text into numerical token IDs",
+    "topic": "Data Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is 'overfitting' in fine-tuning?",
+    "options": [
+      "When the model performs well on training data but poorly on unseen data",
+      "When the model is too large to fit into memory",
+      "When the training takes too many days to complete",
+      "When the dataset is too small to download"
+    ],
+    "correctAnswer": "When the model performs well on training data but poorly on unseen data",
+    "topic": "Evaluation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "Which library by Hugging Face is most commonly used for fine-tuning transformer models?",
+    "options": [
+      "Pandas",
+      "Transformers",
+      "NumPy",
+      "Matplotlib"
+    ],
+    "correctAnswer": "Transformers",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is a checkpoint in the context of model training?",
+    "options": [
+      "A security vulnerability test",
+      "A saved state of model weights at a specific point in training",
+      "A metric used to measure inference speed",
+      "A validation split error rate"
+    ],
+    "correctAnswer": "A saved state of model weights at a specific point in training",
+    "topic": "Training Process",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "Why might someone choose fine-tuning over prompt engineering?",
+    "options": [
+      "Fine-tuning is always free and instant",
+      "To handle complex, domain-specific tasks that exceed context window or prompt limits",
+      "Prompt engineering requires massive GPU clusters",
+      "Fine-tuning requires zero data"
+    ],
+    "correctAnswer": "To handle complex, domain-specific tasks that exceed context window or prompt limits",
+    "topic": "Strategy",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the primary benefit of QLoRA compared to standard LoRA?",
+    "options": [
+      "It increases model accuracy by 50%",
+      "It quantizes the base model to 4-bit precision to dramatically reduce memory usage",
+      "It eliminates the need for any backpropagation",
+      "It trains all original parameters simultaneously"
+    ],
+    "correctAnswer": "It quantizes the base model to 4-bit precision to dramatically reduce memory usage",
+    "topic": "PEFT",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is 'weight decay' used for during the fine-tuning optimization process?",
+    "options": [
+      "To gradually reduce the learning rate to zero",
+      "To act as an L2 regularization penalty preventing large weights",
+      "To delete unnecessary parameters from the network",
+      "To speed up gradient computation in distributed training"
+    ],
+    "correctAnswer": "To act as an L2 regularization penalty preventing large weights",
+    "topic": "Hyperparameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "During causal language modeling fine-tuning, how is the loss typically computed?",
+    "options": [
+      "Mean Squared Error across all tokens",
+      "Cross-entropy loss shifted by one token to predict the next token",
+      "Contrastive loss between positive and negative pairs",
+      "Cosine similarity between embeddings"
+    ],
+    "correctAnswer": "Cross-entropy loss shifted by one token to predict the next token",
+    "topic": "Loss Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is gradient accumulation used for in fine-tuning?",
+    "options": [
+      "To accumulate gradients over multiple mini-batches before updating weights, simulating a larger batch size",
+      "To increase the learning rate dynamically",
+      "To prevent vanishing gradients in deep networks",
+      "To store gradients permanently on the CPU disk"
+    ],
+    "correctAnswer": "To accumulate gradients over multiple mini-batches before updating weights, simulating a larger batch size",
+    "topic": "Training Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the purpose of a warmup scheduler in the learning rate schedule?",
+    "options": [
+      "To heat up the GPU hardware before intensive training",
+      "To gradually increase the learning rate from 0 to the peak value, preventing early training instability",
+      "To keep the learning rate constant for the first few epochs",
+      "To quickly reduce the learning rate when validation loss increases"
+    ],
+    "correctAnswer": "To gradually increase the learning rate from 0 to the peak value, preventing early training instability",
+    "topic": "Hyperparameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the difference between full fine-tuning and parameter-efficient fine-tuning (PEFT)?",
+    "options": [
+      "PEFT updates all model weights, while full fine-tuning updates only a subset",
+      "Full fine-tuning updates all model weights, while PEFT updates only a small subset or added adapters",
+      "PEFT requires 10x more GPU memory than full fine-tuning",
+      "Full fine-tuning can only be done on CPUs"
+    ],
+    "correctAnswer": "Full fine-tuning updates all model weights, while PEFT updates only a small subset or added adapters",
+    "topic": "PEFT",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "Why is padding and truncation handled carefully when preparing datasets for transformer fine-tuning?",
+    "options": [
+      "To ensure all sequences in a batch have identical lengths and respect the model's maximum context length",
+      "To make sure the dataset file size is under 1 megabyte",
+      "To convert all text into lowercase letters",
+      "To eliminate duplicate samples from the dataset"
+    ],
+    "correctAnswer": "To ensure all sequences in a batch have identical lengths and respect the model's maximum context length",
+    "topic": "Data Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What does RLHF stand for in the context of aligning and fine-tuning language models?",
+    "options": [
+      "Regularized Layer High-Frequencying",
+      "Reinforcement Learning from Human Feedback",
+      "Recursive Learning with Hyperparameter Filtering",
+      "Randomized Loss and Hyperparameter Function"
+    ],
+    "correctAnswer": "Reinforcement Learning from Human Feedback",
+    "topic": "Alignment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "In the context of PEFT, what does Prefix Tuning do?",
+    "options": [
+      "Adds trainable continuous vectors (prefix tokens) to the attention keys and values at every layer",
+      "Prepends a static keyword to every user prompt",
+      "Removes the first few layers of the neural network",
+      "Trains a separate prefix classification model"
+    ],
+    "correctAnswer": "Adds trainable continuous vectors (prefix tokens) to the attention keys and values at every layer",
+    "topic": "PEFT",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is mixed-precision training (e.g., FP16 or BF16) and why is it used in fine-tuning?",
+    "options": [
+      "Training models using both CPU and GPU simultaneously",
+      "Using 16-bit floating-point representations alongside 32-bit to reduce memory and accelerate computation",
+      "Training on both English and non-English datasets",
+      "Switching between supervised and unsupervised loss functions"
+    ],
+    "correctAnswer": "Using 16-bit floating-point representations alongside 32-bit to reduce memory and accelerate computation",
+    "topic": "Training Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "How does DPO (Direct Preference Optimization) differ from traditional RLHF?",
+    "options": [
+      "DPO requires training a separate reward model and using PPO",
+      "DPO optimizes the language model directly on preference data without a separate reward model or reinforcement learning loop",
+      "DPO can only be used on convolutional neural networks",
+      "DPO does not require any dataset of human preferences"
+    ],
+    "correctAnswer": "DPO optimizes the language model directly on preference data without a separate reward model or reinforcement learning loop",
+    "topic": "Alignment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the primary risk of setting the LoRA rank ($r$) too high?",
+    "options": [
+      "The model will fail to compile",
+      "It defeats the parameter-efficiency goal, increasing memory and computational overhead towards full fine-tuning",
+      "The model will only output numbers",
+      "Gradient descent will instantly diverge to infinity"
+    ],
+    "correctAnswer": "It defeats the parameter-efficiency goal, increasing memory and computational overhead towards full fine-tuning",
+    "topic": "PEFT",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is catastrophic forgetting mitigation technique 'Elastic Weight Consolidation (EWC)' based on?",
+    "options": [
+      "Randomly deleting weights that change too fast",
+      "Penalizing changes to weights that are important for previously learned tasks, based on the Fisher Information Matrix",
+      "Stretching the neural network architecture dynamically",
+      "Increasing the batch size infinitely"
+    ],
+    "correctAnswer": "Penalizing changes to weights that are important for previously learned tasks, based on the Fisher Information Matrix",
+    "topic": "Challenges",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "When fine-tuning models on multi-turn conversational data, what is the purpose of masking loss on the prompt tokens?",
+    "options": [
+      "To hide offensive words from the training logs",
+      "To ensure the model only calculates loss and learns to predict the assistant's responses rather than user prompts",
+      "To speed up tokenization by ignoring user input",
+      "To reduce the dataset file size by 50%"
+    ],
+    "correctAnswer": "To ensure the model only calculates loss and learns to predict the assistant's responses rather than user prompts",
+    "topic": "Data Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "In QLoRA, what is the purpose of NF4 (NormalFloat 4) data type?",
+    "options": [
+      "An information-theoretically optimal quantile quantization data type for normally distributed weights",
+      "A floating-point format designed for 4-bit integer addition",
+      "A specialized compression algorithm for image datasets",
+      "A custom activation function for transformer FFN layers"
+    ],
+    "correctAnswer": "An information-theoretically optimal quantile quantization data type for normally distributed weights",
+    "topic": "PEFT",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "How does ZeRO (Zero Redundancy Optimizer) stage 3 partition memory across data-parallel GPUs?",
+    "options": [
+      "It partitions optimizer states, gradients, and model parameters across data-parallel processes",
+      "It only shards the dataset across different nodes",
+      "It compresses gradients using 2-bit quantization",
+      "It offloads all computations to CPU RAM"
+    ],
+    "correctAnswer": "It partitions optimizer states, gradients, and model parameters across data-parallel processes",
+    "topic": "Distributed Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What role does the scaling hyperparameter $\\alpha$ play in LoRA?",
+    "options": [
+      "It acts as a constant multiplier for the LoRA update, remaining constant while the rank $r$ can be scaled",
+      "It controls the learning rate decay schedule",
+      "It determines the exact number of transformer layers to apply adapters to",
+      "It sets the dropout probability inside the low-rank matrices"
+    ],
+    "correctAnswer": "It acts as a constant multiplier for the LoRA update, remaining constant while the rank $r$ can be scaled",
+    "topic": "PEFT",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is 'Double Quantization' as introduced in the QLoRA paper?",
+    "options": [
+      "Quantizing both the inputs and outputs of the transformer attention heads",
+      "Quantizing the quantization constants (scaling factors) themselves to save additional memory",
+      "Applying 8-bit quantization twice sequentially",
+      "Quantizing both weights and gradients to FP4"
+    ],
+    "correctAnswer": "Quantizing the quantization constants (scaling factors) themselves to save additional memory",
+    "topic": "PEFT",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "In PagedOptimers (used in QLoRA), how is CUDA memory fragmentation managed during spikes?",
+    "options": [
+      "By migrating optimizer states to CPU RAM via CUDA unified memory paging when GPU VRAM allocation spikes",
+      "By automatically resizing batch sizes on the fly",
+      "By restarting the training loop every 100 steps",
+      "By flushing the GPU cache and deleting gradients"
+    ],
+    "correctAnswer": "By migrating optimizer states to CPU RAM via CUDA unified memory paging when GPU VRAM allocation spikes",
+    "topic": "Hardware Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the primary theoretical challenge addressed by DoRA (Weight-Decomposed Low-Rank Adaptation)?",
+    "options": [
+      "DoRA decouples magnitude and direction of weight updates, showing that LoRA struggles to learn magnitude variations at the same capacity as full fine-tuning",
+      "DoRA eliminates the need for backpropagation entirely",
+      "DoRA prevents catastrophic forgetting by using reinforcement learning",
+      "DoRA allows training models without any GPU memory"
+    ],
+    "correctAnswer": "DoRA decouples magnitude and direction of weight updates, showing that LoRA struggles to learn magnitude variations at the same capacity as full fine-tuning",
+    "topic": "PEFT",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "How does ORPO (Odds Ratio Preference Optimization) streamline alignment compared to DPO?",
+    "options": [
+      "ORPO combines supervised fine-tuning and preference alignment into a single loss function using an odds ratio penalty, eliminating the reference model",
+      "ORPO uses four separate reward models simultaneously",
+      "ORPO relies on genetic algorithms instead of gradient descent",
+      "ORPO completely replaces cross-entropy loss with mean squared error"
+    ],
+    "correctAnswer": "ORPO combines supervised fine-tuning and preference alignment into a single loss function using an odds ratio penalty, eliminating the reference model",
+    "topic": "Alignment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is FlashAttention and how does it accelerate transformer fine-tuning?",
+    "options": [
+      "It uses hardware-aware tiling to reduce memory reads/writes in the softmax bottleneck of self-attention, avoiding high-bandwidth memory access overhead",
+      "It reduces the model parameter count by 90%",
+      "It uses quantization to convert all matrix multiplications to integer operations",
+      "It replaces the self-attention mechanism with standard convolutions"
+    ],
+    "correctAnswer": "It uses hardware-aware tiling to reduce memory reads/writes in the softmax bottleneck of self-attention, avoiding high-bandwidth memory access overhead",
+    "topic": "Training Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the key mechanism behind BitFit (Bias-Term Fine-Tuning)?",
+    "options": [
+      "Freezing all model weights and updating only the bias vectors of the neural network",
+      "Fine-tuning only the embedding layer and keeping all transformer blocks frozen",
+      "Iteratively removing biased data points from the training set",
+      "Adapting the model by tuning the layer normalization parameters only"
+    ],
+    "correctAnswer": "Freezing all model weights and updating only the bias vectors of the neural network",
+    "topic": "PEFT",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "In the context of gradient checkpointing (activation checkpointing), what is the trade-off?",
+    "options": [
+      "Saves memory by discarding intermediate activations during the forward pass and recomputing them during the backward pass, increasing compute time",
+      "Saves compute time by doubling the memory footprint",
+      "Eliminates gradient calculations entirely",
+      "Increases model accuracy at the cost of training instability"
+    ],
+    "correctAnswer": "Saves memory by discarding intermediate activations during the forward pass and recomputing them during the backward pass, increasing compute time",
+    "topic": "Training Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is LoRA-FA (LoRA-Freezing Adaptation) optimization?",
+    "options": [
+      "Freezing projection matrix $A$ and only updating matrix $B$ during training to further reduce memory footprint",
+      "Freezing all LoRA weights and training the base model instead",
+      "Applying LoRA only to feed-forward network layers",
+      "Initializing LoRA matrices with orthogonal random noise"
+    ],
+    "correctAnswer": "Freezing projection matrix $A$ and only updating matrix $B$ during training to further reduce memory footprint",
+    "topic": "PEFT",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "How does SimPO (Simple Preference Optimization) differ from DPO by removing the reference model?",
+    "options": [
+      "SimPO uses a length-normalized reward formulation directly on the target sequence likelihood without needing a reference model KL-divergence constraint",
+      "SimPO uses unsupervised clustering to rank responses",
+      "SimPO requires a secondary critic network to evaluate generation length",
+      "SimPO maximizes cosine similarity between prompt and response embeddings"
+    ],
+    "correctAnswer": "SimPO uses a length-normalized reward formulation directly on the target sequence likelihood without needing a reference model KL-divergence constraint",
+    "topic": "Alignment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the primary function of the Fisher Information Matrix in optimal brain damage and parameter importance estimation for fine-tuning?",
+    "options": [
+      "It approximates the curvature of the loss landscape, measuring how sensitive the loss is to perturbations in each model parameter",
+      "It computes the exact gradient descent step size for AdamW",
+      "It measures the perplexity of the validation dataset",
+      "It determines the optimal batch size for distributed training"
+    ],
+    "correctAnswer": "It approximates the curvature of the loss landscape, measuring how sensitive the loss is to perturbations in each model parameter",
+    "topic": "Theoretical Foundations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Fine-tuning",
+    "question": "What is the primary architectural difference between Adapters (Houlsby style) and LoRA?",
+    "options": [
+      "Houlsby adapters insert bottleneck feed-forward sub-layers sequentially inside transformer blocks, whereas LoRA adds parallel low-rank matrix paths to weight matrices",
+      "Adapters are applied only to the output layer, while LoRA modifies input embeddings",
+      "Adapters require more GPU memory than full fine-tuning, unlike LoRA",
+      "LoRA modifies layer normalization while adapters modify attention weights"
+    ],
+    "correctAnswer": "Houlsby adapters insert bottleneck feed-forward sub-layers sequentially inside transformer blocks, whereas LoRA adds parallel low-rank matrix paths to weight matrices",
+    "topic": "PEFT",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

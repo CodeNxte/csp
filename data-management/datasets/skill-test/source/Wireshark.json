@@ -1,0 +1,1220 @@
+[
+  {
+    "skillName": "Wireshark",
+    "question": "What is the primary function of Wireshark?",
+    "options": [
+      "Network packet analyzer",
+      "Packet filter firewall",
+      "Intrusion prevention system",
+      "Network routing daemon"
+    ],
+    "correctAnswer": "Network packet analyzer",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which capture file format does Wireshark use as its default?",
+    "options": [
+      "pcapng",
+      "log",
+      "cap",
+      "pcap"
+    ],
+    "correctAnswer": "pcapng",
+    "topic": "File Formats",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which color-coding scheme in Wireshark typically indicates a TCP error or malformed packet?",
+    "options": [
+      "Black",
+      "Red",
+      "Green",
+      "Yellow"
+    ],
+    "correctAnswer": "Black",
+    "topic": "UI and Display",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What keyboard shortcut is used to start a packet capture in Wireshark?",
+    "options": [
+      "Ctrl+E",
+      "Ctrl+K",
+      "Ctrl+N",
+      "Ctrl+S"
+    ],
+    "correctAnswer": "Ctrl+E",
+    "topic": "Keyboard Shortcuts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter is used to show only HTTP traffic?",
+    "options": [
+      "http",
+      "tcp.port == 80",
+      "ip.protocol == http",
+      "port 80"
+    ],
+    "correctAnswer": "http",
+    "topic": "Display Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the name of the command-line packet capture tool that comes bundled with Wireshark?",
+    "options": [
+      "TShark",
+      "Tcpdump",
+      "Nmap",
+      "Netcat"
+    ],
+    "correctAnswer": "TShark",
+    "topic": "Command Line",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which pane in the Wireshark GUI displays the raw hexadecimal and ASCII representation of a selected packet?",
+    "options": [
+      "Packet Bytes pane",
+      "Packet Details pane",
+      "Packet List pane",
+      "Capture Interfaces pane"
+    ],
+    "correctAnswer": "Packet Bytes pane",
+    "topic": "UI and Display",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter correctly filters for traffic to or from IP address 192.168.1.1?",
+    "options": [
+      "ip.addr == 192.168.1.1",
+      "ip.host == 192.168.1.1",
+      "host 192.168.1.1",
+      "ip == 192.168.1.1"
+    ],
+    "correctAnswer": "ip.addr == 192.168.1.1",
+    "topic": "Display Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the function of the 'Follow TCP Stream' feature?",
+    "options": [
+      "Reassembles and displays the conversation between two TCP endpoints",
+      "Traces the physical path of a TCP packet",
+      "Drops all subsequent TCP packets",
+      "Calculates the exact jitter of a TCP stream"
+    ],
+    "correctAnswer": "Reassembles and displays the conversation between two TCP endpoints",
+    "topic": "Stream Analysis",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which pane in Wireshark shows a summary list of all captured packets?",
+    "options": [
+      "Packet List pane",
+      "Packet Details pane",
+      "Packet Bytes pane",
+      "Status Bar"
+    ],
+    "correctAnswer": "Packet List pane",
+    "topic": "UI and Display",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which capture filter would you use to capture only traffic on port 53 (DNS)?",
+    "options": [
+      "port 53",
+      "udp.port == 53",
+      "dns",
+      "tcp.port == 53"
+    ],
+    "correctAnswer": "port 53",
+    "topic": "Capture Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does a green background color in the Wireshark packet list typically indicate by default?",
+    "options": [
+      "TCP traffic",
+      "HTTP traffic",
+      "DNS traffic",
+      "ICMP traffic"
+    ],
+    "correctAnswer": "TCP traffic",
+    "topic": "UI and Display",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which menu in Wireshark allows you to manage profile settings?",
+    "options": [
+      "Edit",
+      "View",
+      "Capture",
+      "Analyze"
+    ],
+    "correctAnswer": "Edit",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How do you stop an active packet capture in Wireshark using the mouse?",
+    "options": [
+      "Click the red square stop button",
+      "Click the blue fin button",
+      "Click File > Exit",
+      "Click Capture > Restart"
+    ],
+    "correctAnswer": "Click the red square stop button",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter will show only ICMP packets?",
+    "options": [
+      "icmp",
+      "ip.proto == 1",
+      "protocol == icmp",
+      "ping"
+    ],
+    "correctAnswer": "icmp",
+    "topic": "Display Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the keyboard shortcut to open a capture file in Wireshark?",
+    "options": [
+      "Ctrl+O",
+      "Ctrl+F",
+      "Ctrl+S",
+      "Ctrl+W"
+    ],
+    "correctAnswer": "Ctrl+O",
+    "topic": "Keyboard Shortcuts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which protocol analyzer feature lets you view statistical graphs of packet length and I/O rates?",
+    "options": [
+      "I/O Graphs",
+      "Flow Graph",
+      "Endpoints",
+      "Conversations"
+    ],
+    "correctAnswer": "I/O Graphs",
+    "topic": "Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter syntax is used for logical 'AND'?",
+    "options": [
+      "and (or &&)",
+      "or (or ||)",
+      "not (or !)",
+      "andnot"
+    ],
+    "correctAnswer": "and (or &&)",
+    "topic": "Display Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What kind of filter is applied *before* packets are captured and stored in memory?",
+    "options": [
+      "Capture filter",
+      "Display filter",
+      "Post-filter",
+      "Resolution filter"
+    ],
+    "correctAnswer": "Capture filter",
+    "topic": "Capture Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does a DNS response packet typically contain in Wireshark?",
+    "options": [
+      "Answer section with resolved IP addresses",
+      "SYN-ACK flags",
+      "HTTP 200 OK status",
+      "ARP request data"
+    ],
+    "correctAnswer": "Answer section with resolved IP addresses",
+    "topic": "Protocol Analysis",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter is used to search for a specific string inside any protocol field?",
+    "options": [
+      "frame contains \"string\"",
+      "string.search == \"string\"",
+      "text == \"string\"",
+      "packet.contains(\"string\")"
+    ],
+    "correctAnswer": "frame contains \"string\"",
+    "topic": "Display Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which menu option allows you to export specific packets from a capture file?",
+    "options": [
+      "File > Export Specified Packets",
+      "Edit > Export Packets",
+      "Capture > Save As",
+      "Analyze > Export"
+    ],
+    "correctAnswer": "File > Export Specified Packets",
+    "topic": "File Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does the 'Time' column in the Packet List pane display by default?",
+    "options": [
+      "Time elapsed since the first packet was captured",
+      "Current system time of day",
+      "Packet transmission duration",
+      "Time-to-live countdown"
+    ],
+    "correctAnswer": "Time elapsed since the first packet was captured",
+    "topic": "UI and Display",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which of the following is a valid display filter for viewing ARP packets?",
+    "options": [
+      "arp",
+      "ether.type == 0x0806",
+      "protocol == arp",
+      "arp.packet"
+    ],
+    "correctAnswer": "arp",
+    "topic": "Display Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you quickly find a specific packet number in Wireshark?",
+    "options": [
+      "Press Ctrl+G",
+      "Press Ctrl+F",
+      "Press Ctrl+H",
+      "Press Ctrl+P"
+    ],
+    "correctAnswer": "Press Ctrl+G",
+    "topic": "Keyboard Shortcuts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the primary purpose of the 'Endpoints' window in Wireshark?",
+    "options": [
+      "Lists unique MAC, IP, or port addresses and traffic volume statistics",
+      "Terminates hanging TCP connections",
+      "Blocks malicious endpoint IPs",
+      "Configures local network interfaces"
+    ],
+    "correctAnswer": "Lists unique MAC, IP, or port addresses and traffic volume statistics",
+    "topic": "Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which library does Wireshark use for packet capturing on Linux systems?",
+    "options": [
+      "libpcap",
+      "WinPcap",
+      "Npcap",
+      "RawSocket"
+    ],
+    "correctAnswer": "libpcap",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which option under the View menu allows you to colorize packets based on custom rules?",
+    "options": [
+      "Coloring Rules",
+      "Packet Colorizer",
+      "Display Colors",
+      "Theme Settings"
+    ],
+    "correctAnswer": "Coloring Rules",
+    "topic": "UI and Display",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the shortcut key to close the current capture file without quitting Wireshark?",
+    "options": [
+      "Ctrl+W",
+      "Ctrl+Q",
+      "Ctrl+F4",
+      "Ctrl+C"
+    ],
+    "correctAnswer": "Ctrl+W",
+    "topic": "Keyboard Shortcuts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which protocol field does the display filter `tcp.flags.syn == 1` inspect?",
+    "options": [
+      "TCP SYN flag",
+      "TCP ACK flag",
+      "TCP FIN flag",
+      "TCP RST flag"
+    ],
+    "correctAnswer": "TCP SYN flag",
+    "topic": "Display Filters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How does Wireshark identify protocols if traffic is running on a non-standard port (e.g., HTTP on port 8080)?",
+    "options": [
+      "Using heuristic analysis (payload dissection)",
+      "It defaults to raw TCP data and ignores the protocol",
+      "It automatically changes the port back to standard",
+      "It prompts the user to guess the protocol"
+    ],
+    "correctAnswer": "Using heuristic analysis (payload dissection)",
+    "topic": "Protocol Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter correctly matches HTTP requests where the method is POST?",
+    "options": [
+      "http.request.method == \"POST\"",
+      "http.method == POST",
+      "http.request == \"POST\"",
+      "http.post"
+    ],
+    "correctAnswer": "http.request.method == \"POST\"",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the purpose of enabling 'Resolve MAC Addresses' in Wireshark settings?",
+    "options": [
+      "Translates the first 3 bytes of a MAC address to identify the manufacturer/OUI",
+      "Resolves MAC addresses to fully qualified domain names",
+      "Assigns static IP addresses to captured MACs",
+      "Decrypts MACsec encrypted frames"
+    ],
+    "correctAnswer": "Translates the first 3 bytes of a MAC address to identify the manufacturer/OUI",
+    "topic": "Name Resolution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which feature in Wireshark allows you to decrypt TLS traffic given the server's private RSA key or pre-master secret log?",
+    "options": [
+      "TLS decryption preferences (Pre-Master-Secret log filename)",
+      "SSL/TLS Decrypt Plugin",
+      "Security > Decrypt TLS",
+      "Follow TLS Stream password cracking"
+    ],
+    "correctAnswer": "TLS decryption preferences (Pre-Master-Secret log filename)",
+    "topic": "Security and Encryption",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which Wireshark tool visualizes the packet exchange sequence between hosts in a diagram format?",
+    "options": [
+      "Flow Graph",
+      "I/O Graph",
+      "TCP Stream Graph",
+      "Endpoint Graph"
+    ],
+    "correctAnswer": "Flow Graph",
+    "topic": "Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does a TCP Zero Window condition indicate when observed in Wireshark?",
+    "options": [
+      "The receiver's buffer is full and it cannot accept more data",
+      "The connection has been gracefully terminated",
+      "The sender's congestion window has expired",
+      "Packet loss has reached 100%"
+    ],
+    "correctAnswer": "The receiver's buffer is full and it cannot accept more data",
+    "topic": "Protocol Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you filter for packets that contain a specific TCP Retransmission expert info?",
+    "options": [
+      "tcp.analysis.retransmission",
+      "tcp.retrans == true",
+      "tcp.flags.retrans",
+      "expert.tcp.retransmit"
+    ],
+    "correctAnswer": "tcp.analysis.retransmission",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the primary function of Editcap?",
+    "options": [
+      "To manipulate capture files (e.g., cutting, splitting, merging pcap files)",
+      "To edit packet payloads directly in hex",
+      "To change Wireshark GUI themes",
+      "To edit display filter macros"
+    ],
+    "correctAnswer": "To manipulate capture files (e.g., cutting, splitting, merging pcap files)",
+    "topic": "Command Line Tools",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter expression filters for IP packets with a Time-To-Live (TTL) less than 10?",
+    "options": [
+      "ip.ttl < 10",
+      "ip.ttl.less == 10",
+      "ipv4.ttl < 10",
+      "frame.ttl < 10"
+    ],
+    "correctAnswer": "ip.ttl < 10",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does the 'TCP Stream Graph > Round Trip Time' feature display?",
+    "options": [
+      "The time elapsed between sending a segment and receiving its acknowledgment",
+      "The total handshake duration",
+      "Network latency calculated via ICMP ping",
+      "Server processing delay"
+    ],
+    "correctAnswer": "The time elapsed between sending a segment and receiving its acknowledgment",
+    "topic": "Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter finds all DNS queries for 'example.com'?",
+    "options": [
+      "dns.qry.name == \"example.com\"",
+      "dns.query == \"example.com\"",
+      "dns.name contains \"example.com\"",
+      "dns.site == \"example.com\""
+    ],
+    "correctAnswer": "dns.qry.name == \"example.com\"",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the purpose of the 'Conversations' window in Wireshark?",
+    "options": [
+      "Summarizes traffic statistics between specific pairs of endpoints (Ethernet, IP, or TCP/UDP)",
+      "Records audio conversations over VoIP protocols",
+      "Lists active IRC chat sessions",
+      "Shows HTTP session cookies"
+    ],
+    "correctAnswer": "Summarizes traffic statistics between specific pairs of endpoints (Ethernet, IP, or TCP/UDP)",
+    "topic": "Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does the capture filter syntax `host 10.0.0.1 and not port 22` mean?",
+    "options": [
+      "Capture traffic to/from 10.0.0.1, excluding SSH traffic",
+      "Capture traffic from 10.0.0.1 only on port 22",
+      "Capture all traffic except SSH traffic on 10.0.0.1",
+      "Capture traffic if either 10.0.0.1 or port 22 is active"
+    ],
+    "correctAnswer": "Capture traffic to/from 10.0.0.1, excluding SSH traffic",
+    "topic": "Capture Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you merge two separate pcapng files into a single file from the command line?",
+    "options": [
+      "Mergecap",
+      "Capinfos",
+      "TShark -m",
+      "Pcapmerge"
+    ],
+    "correctAnswer": "Mergecap",
+    "topic": "Command Line Tools",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter shows packets that are part of a TCP Three-Way Handshake (SYN, SYN-ACK, ACK)?",
+    "options": [
+      "tcp.flags.syn == 1",
+      "tcp.connection.handshake",
+      "tcp.handshake",
+      "tcp.session.setup"
+    ],
+    "correctAnswer": "tcp.flags.syn == 1",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What information does the `Capinfos` command-line utility provide?",
+    "options": [
+      "Statistical information about capture files (duration, packet count, average bit rate)",
+      "Live CPU and memory usage of Wireshark",
+      "Active interface packet drop rates",
+      "Dissector version numbers"
+    ],
+    "correctAnswer": "Statistical information about capture files (duration, packet count, average bit rate)",
+    "topic": "Command Line Tools",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter isolates DHCP (Dynamic Host Configuration Protocol) traffic?",
+    "options": [
+      "bootp",
+      "dhcp",
+      "ip.port == 67",
+      "udp.dhcp"
+    ],
+    "correctAnswer": "bootp",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does a TCP Out-of-Order packet indication in Wireshark typically suggest?",
+    "options": [
+      "Packets arrived out of sequence due to network routing variations",
+      "Packets were intentionally encrypted by an attacker",
+      "The sender's network interface card is failing",
+      "Wireshark's capture buffer overflowed"
+    ],
+    "correctAnswer": "Packets arrived out of sequence due to network routing variations",
+    "topic": "Protocol Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which feature allows you to extract files transferred over HTTP from a PCAP file?",
+    "options": [
+      "File > Export Objects > HTTP",
+      "File > Save Objects > Web",
+      "Analyze > Extract HTTP",
+      "Tools > File Carver"
+    ],
+    "correctAnswer": "File > Export Objects > HTTP",
+    "topic": "Object Export",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the function of the display filter `frame.time_delta`?",
+    "options": [
+      "Shows the time difference between the current packet and the previous packet",
+      "Shows the total capture duration",
+      "Filters packets based on exact time of day",
+      "Shows network propagation delay"
+    ],
+    "correctAnswer": "Shows the time difference between the current packet and the previous packet",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which setting should you enable in Wireshark to prevent filling up RAM when capturing large volumes of traffic?",
+    "options": [
+      "Ring buffer / Automatic file rotation",
+      "RAM compression mode",
+      "Packet truncation to 64 bytes",
+      "Disable all protocol dissectors"
+    ],
+    "correctAnswer": "Ring buffer / Automatic file rotation",
+    "topic": "Capture Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does the display filter `udp contains \"admin\"` accomplish?",
+    "options": [
+      "Finds UDP packets where the payload contains the ASCII string \"admin\"",
+      "Finds UDP packets destined for port admin",
+      "Finds UDP packets with admin flags set",
+      "Invalid filter (contains is only for TCP)"
+    ],
+    "correctAnswer": "Finds UDP packets where the payload contains the ASCII string \"admin\"",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you view the expert info summary dialog in Wireshark?",
+    "options": [
+      "Analyze > Expert Information",
+      "View > Protocol Warnings",
+      "Tools > Error Log",
+      "Edit > Packet Analysis"
+    ],
+    "correctAnswer": "Analyze > Expert Information",
+    "topic": "UI and Display",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which tool would you use to anonymize or remove sensitive IP addresses from a pcap file before sharing it?",
+    "options": [
+      "Rancid",
+      "TraceWrangler",
+      "PcapSanitize",
+      "AnonPcap"
+    ],
+    "correctAnswer": "TraceWrangler",
+    "topic": "Security and Privacy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does a TCP Window Full message indicate in Wireshark expert info?",
+    "options": [
+      "The sender has filled the receiver's advertised window and must wait for an ACK",
+      "The local disk is full",
+      "The TCP connection is fully closed",
+      "The max segment size has been exceeded"
+    ],
+    "correctAnswer": "The sender has filled the receiver's advertised window and must wait for an ACK",
+    "topic": "Protocol Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which filter operator is used for regular expression matching in display filters?",
+    "options": [
+      "matches (or ~)",
+      "regex",
+      "like",
+      "isin"
+    ],
+    "correctAnswer": "matches (or ~)",
+    "topic": "Display Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the purpose of the 'Protocol Hierarchy Statistics' window?",
+    "options": [
+      "Displays a breakdown of all protocols captured as a percentage of total traffic and bytes",
+      "Shows the routing hierarchy of enterprise routers",
+      "Lists active firewall rule hierarchies",
+      "Displays OSI model compliance scores"
+    ],
+    "correctAnswer": "Displays a breakdown of all protocols captured as a percentage of total traffic and bytes",
+    "topic": "Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you configure Wireshark to resolve port numbers to service names (e.g., port 80 to 'http')?",
+    "options": [
+      "Enable 'Resolve Transport Addresses' in Preferences",
+      "Enable 'Resolve MAC Addresses' in Preferences",
+      "Edit the /etc/hosts file",
+      "Use the command tshark -R"
+    ],
+    "correctAnswer": "Enable 'Resolve Transport Addresses' in Preferences",
+    "topic": "Name Resolution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which command-line option for TShark allows you to specify a display filter instead of a capture filter?",
+    "options": [
+      "-Y",
+      "-f",
+      "-F",
+      "-d"
+    ],
+    "correctAnswer": "-Y",
+    "topic": "Command Line",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How does Wireshark handle TCP segment reassembly when application data is split across multiple packets?",
+    "options": [
+      "It uses protocol dissectors to reassemble higher-layer PDUs automatically in the Packet Details pane",
+      "It requires external plugins to view payload fragments",
+      "It concatenates all raw hex bytes into a single binary file",
+      "It flags every fragmented segment as an error"
+    ],
+    "correctAnswer": "It uses protocol dissectors to reassemble higher-layer PDUs automatically in the Packet Details pane",
+    "topic": "Advanced Protocol Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which Lua API function is used in Wireshark to register a new protocol dissector?",
+    "options": [
+      "Proto.new()",
+      "Dissector.create()",
+      "Wireshark.register()",
+      "Packet.protocol()"
+    ],
+    "correctAnswer": "Proto.new()",
+    "topic": "Lua Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does the TCP Fast Retransmit mechanism identify in Wireshark analysis?",
+    "options": [
+      "Receipt of three duplicate ACKs triggering an immediate retransmission without waiting for a retransmission timer",
+      "A retransmission sent after a 3-second timeout",
+      "A connection reset initiated by the receiving host",
+      "An explicit congestion notification (ECN) trigger"
+    ],
+    "correctAnswer": "Receipt of three duplicate ACKs triggering an immediate retransmission without waiting for a retransmission timer",
+    "topic": "TCP Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "When debugging TLS decryption issues, what is the significance of the `SSL_CERT_FILE` or `SSLKEYLOGFILE` environment variables?",
+    "options": [
+      "They instruct Wireshark/NSS to log or read symmetric session keys for decryption",
+      "They point Wireshark to the root certificate authority store",
+      "They specify where to store temporary decryption cache",
+      "They enable hardware cryptographic acceleration"
+    ],
+    "correctAnswer": "They instruct Wireshark/NSS to log or read symmetric session keys for decryption",
+    "topic": "Security and Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter syntax is used to extract HTTP response codes greater than or equal to 500?",
+    "options": [
+      "http.response.code >= 500",
+      "http.code >= 500",
+      "http.status.code >= 500",
+      "http.response >= 500"
+    ],
+    "correctAnswer": "http.response.code >= 500",
+    "topic": "Display Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What underlying mechanism does Wireshark use to decode proprietary or custom UDP-based protocols?",
+    "options": [
+      "'Decode As' feature mapping ports/payloads to existing dissectors",
+      "Static compilation of C++ plugins",
+      "Automatic deep learning binary classification",
+      "Built-in reverse engineering bytecode engine"
+    ],
+    "correctAnswer": "'Decode As' feature mapping ports/payloads to existing dissectors",
+    "topic": "Advanced Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "In a TCP Sequence Graph (Time/Sequence), what does a horizontal line extending to the right represent?",
+    "options": [
+      "A retransmitted packet or duplicate acknowledgment",
+      "A network idle period",
+      "A TCP window scaling update",
+      "A packet drop event"
+    ],
+    "correctAnswer": "A retransmitted packet or duplicate acknowledgment",
+    "topic": "Advanced Statistics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you write a TShark command to extract only the source IP addresses and HTTP URIs from a capture file into a CSV format?",
+    "options": [
+      "tshark -r file.pcap -T fields -e ip.src -e http.request.uri -E separator=,",
+      "tshark -r file.pcap -F csv -fields ip,uri",
+      "tshark -r file.pcap --export-csv ip,http",
+      "tshark -r file.pcap -O http -csv"
+    ],
+    "correctAnswer": "tshark -r file.pcap -T fields -e ip.src -e http.request.uri -E separator=,",
+    "topic": "Command Line Automation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does a 'TCP Spurious Retransmission' expert info flag signify?",
+    "options": [
+      "A packet was retransmitted, but an ACK for the original packet had already been received in flight",
+      "The packet was corrupted by the network interface card",
+      "The retransmission timeout was set too high",
+      "The receiver explicitly requested the packet twice"
+    ],
+    "correctAnswer": "A packet was retransmitted, but an ACK for the original packet had already been received in flight",
+    "topic": "TCP Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the function of the `frame.number` field in display filters?",
+    "options": [
+      "Refers to the sequential capture order index number assigned by Wireshark",
+      "Refers to the IEEE 802.3 frame sequence ID",
+      "Refers to the IP fragment offset number",
+      "Refers to the TCP sequence number"
+    ],
+    "correctAnswer": "Refers to the sequential capture order index number assigned by Wireshark",
+    "topic": "Display Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which Lua function enables adding a custom field to the Packet Details pane from a custom dissector?",
+    "options": [
+      "ProtoField",
+      "Field.new",
+      "TreeItem.add",
+      "PacketField.create"
+    ],
+    "correctAnswer": "ProtoField",
+    "topic": "Lua Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How does Wireshark calculate jitter for VoIP (RTP) streams?",
+    "options": [
+      "By measuring the statistical variance of packet spacing arrival times compared to RTP timestamps (RFC 3550)",
+      "By calculating the total round-trip time of ICMP echo requests",
+      "By measuring packet loss percentages over a sliding window",
+      "By subtracting maximum bandwidth from average bandwidth"
+    ],
+    "correctAnswer": "By measuring the statistical variance of packet spacing arrival times compared to RTP timestamps (RFC 3550)",
+    "topic": "VoIP Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the exact display filter to find IPv4 fragments?",
+    "options": [
+      "ip.flags.mf == 1 or ip.frag_offset > 0",
+      "ip.fragment == true",
+      "ip.is_fragment == 1",
+      "ipv4.reassembled"
+    ],
+    "correctAnswer": "ip.flags.mf == 1 or ip.frag_offset > 0",
+    "topic": "Display Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the purpose of the `max-frame-size` or snaplen parameter in capture settings?",
+    "options": [
+      "Limits the maximum number of bytes captured per packet (e.g., capturing only headers)",
+      "Sets the maximum size of the capture file buffer in RAM",
+      "Defines the maximum MTU size for outbound injected packets",
+      "Filters out jumbo frames automatically"
+    ],
+    "correctAnswer": "Limits the maximum number of bytes captured per packet (e.g., capturing only headers)",
+    "topic": "Capture Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "When analyzing SMB file transfers, what does an SMB2 'STATUS_MORE_PROCESSING_REQUIRED' error or status indicate?",
+    "options": [
+      "Authentication handshake (such as NTLM or Kerberos) requires additional negotiation rounds",
+      "The file is too large and must be fragmented",
+      "The server storage drive is full",
+      "The SMB protocol version is mismatched"
+    ],
+    "correctAnswer": "Authentication handshake (such as NTLM or Kerberos) requires additional negotiation rounds",
+    "topic": "Advanced Protocol Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which command-line switch would you pass to TShark to read live packet capture data from a standard input pipe?",
+    "options": [
+      "-i -",
+      "-r stdin",
+      "-p pipe",
+      "-z capture_pipe"
+    ],
+    "correctAnswer": "-i -",
+    "topic": "Command Line",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does a TCP Keep-Alive segment look like in Wireshark?",
+    "options": [
+      "A segment with 0 payload bytes and a sequence number set to one byte prior to the next expected sequence",
+      "A TCP SYN packet sent every 60 seconds",
+      "An empty HTTP GET request",
+      "A segment with the RST flag enabled"
+    ],
+    "correctAnswer": "A segment with 0 payload bytes and a sequence number set to one byte prior to the next expected sequence",
+    "topic": "TCP Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you filter for packets that belong to a specific Multipath TCP (MPTCP) subflow?",
+    "options": [
+      "mptcp",
+      "tcp.mptcp",
+      "mp.subflow",
+      "tcp.options.mptcp"
+    ],
+    "correctAnswer": "mptcp",
+    "topic": "Display Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the function of the `tshark -z` parameter?",
+    "options": [
+      "To generate various protocol statistics and summary reports",
+      "To compress the output capture file using gzip",
+      "To set the capture buffer size in megabytes",
+      "To enable zero-copy capture mode"
+    ],
+    "correctAnswer": "To generate various protocol statistics and summary reports",
+    "topic": "Command Line",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "In Wireshark's TCP analysis, what triggers a 'TCP Previous Segment Not Captured' expert advisory?",
+    "options": [
+      "A packet arrives with a sequence number higher than expected, indicating a gap in the byte stream",
+      "A packet arrives out of order",
+      "A packet has an invalid TCP checksum",
+      "An ACK was received before the SYN-ACK"
+    ],
+    "correctAnswer": "A packet arrives with a sequence number higher than expected, indicating a gap in the byte stream",
+    "topic": "TCP Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which Wireshark feature allows post-processing dissection where you can apply a custom script to modify packet fields on the fly?",
+    "options": [
+      "Lua Postdissector scripts",
+      "Python wrapper modules",
+      "C++ plugin interceptors",
+      "Bpf filter modifiers"
+    ],
+    "correctAnswer": "Lua Postdissector scripts",
+    "topic": "Lua Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is indicated when Wireshark reports '[TCP Checksum Status: Bad]' in the Packet Details pane?",
+    "options": [
+      "Either the packet was corrupted in transit or hardware checksum offloading interfered with the capture",
+      "The TCP sequence numbers are corrupt",
+      "The checksum algorithm used was MD5 instead of SHA-256",
+      "The TCP window size is invalid"
+    ],
+    "correctAnswer": "Either the packet was corrupted in transit or hardware checksum offloading interfered with the capture",
+    "topic": "TCP Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How does Wireshark handle IP defragmentation by default?",
+    "options": [
+      "It attempts to automatically reassemble fragmented IP datagrams if 'Reassemble fragments' is enabled in preferences",
+      "It discards all fragmented packets as malicious",
+      "It treats every fragment as an independent standalone packet",
+      "It prompts the user to manually stitch fragment offsets"
+    ],
+    "correctAnswer": "It attempts to automatically reassemble fragmented IP datagrams if 'Reassemble fragments' is enabled in preferences",
+    "topic": "Advanced Protocol Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "Which display filter syntax matches IPv6 extension headers such as Routing or Hop-by-Hop?",
+    "options": [
+      "ipv6.nxt",
+      "ipv6.extension",
+      "ipv6.hdr",
+      "ipv6.nexthdr"
+    ],
+    "correctAnswer": "ipv6.nxt",
+    "topic": "Display Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What does the expression `tcp.analysis.window_update` isolate in Wireshark?",
+    "options": [
+      "TCP window update packets sent by a receiver to advertise more receive buffer space",
+      "Packets where the TCP window size has dropped to zero",
+      "TCP window scaling factor negotiation packets during the handshake",
+      "Packets affected by window scaling overflow bugs"
+    ],
+    "correctAnswer": "TCP window update packets sent by a receiver to advertise more receive buffer space",
+    "topic": "Display Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What role does the `dumpcap` utility play in the Wireshark software suite?",
+    "options": [
+      "It is a lightweight, dedicated process running with elevated privileges solely responsible for capturing packets to disk",
+      "It acts as a CLI packet viewer for terminal environments",
+      "It converts legacy pcap files into pcapng format",
+      "It dumps system RAM contents to a network socket"
+    ],
+    "correctAnswer": "It is a lightweight, dedicated process running with elevated privileges solely responsible for capturing packets to disk",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "How can you filter for BGP (Border Gateway Protocol) UPDATE messages using Wireshark display filters?",
+    "options": [
+      "bgp.type == 2",
+      "bgp.message == update",
+      "bgp.update == true",
+      "bgp.msg_type == 3"
+    ],
+    "correctAnswer": "bgp.type == 2",
+    "topic": "Display Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Wireshark",
+    "question": "What is the significance of the `frame.cap_len` versus `frame.len` fields in Wireshark?",
+    "options": [
+      "`frame.cap_len` is the number of bytes actually captured (limited by snaplen), while `frame.len` is the actual wire size of the packet",
+      "`frame.cap_len` includes Ethernet framing overhead, while `frame.len` does not",
+      "`frame.cap_len` represents payload size, while `frame.len` represents header size",
+      "`frame.cap_len` is the compressed size, while `frame.len` is the uncompressed size"
+    ],
+    "correctAnswer": "`frame.cap_len` is the number of bytes actually captured (limited by snaplen), while `frame.len` is the actual wire size of the packet",
+    "topic": "Advanced Packet Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

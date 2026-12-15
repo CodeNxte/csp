@@ -1,0 +1,2046 @@
+[
+  {
+    "skillName": "Django ORM",
+    "question": "What is the primary purpose of the Django ORM?",
+    "options": [
+      "To write raw SQL queries",
+      "To interact with databases using Python objects",
+      "To design frontend templates",
+      "To manage URL routing"
+    ],
+    "correctAnswer": "To interact with databases using Python objects",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method is used to retrieve all objects from a Django model?",
+    "options": [
+      "Model.objects.all()",
+      "Model.objects.get()",
+      "Model.objects.filter()",
+      "Model.objects.fetch()"
+    ],
+    "correctAnswer": "Model.objects.all()",
+    "topic": "Retrieving Objects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method is used to save a model instance to the database?",
+    "options": [
+      "commit()",
+      "save()",
+      "insert()",
+      "update()"
+    ],
+    "correctAnswer": "save()",
+    "topic": "Saving Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does the `filter()` method return when no matching records are found?",
+    "options": [
+      "An empty QuerySet",
+      "None",
+      "An ObjectDoesNotExist exception",
+      "False"
+    ],
+    "correctAnswer": "An empty QuerySet",
+    "topic": "QuerySets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method should be used when you expect a single object to be returned from a query?",
+    "options": [
+      "filter()",
+      "all()",
+      "get()",
+      "fetch()"
+    ],
+    "correctAnswer": "get()",
+    "topic": "Retrieving Objects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What exception is raised by `get()` if multiple objects match the query?",
+    "options": [
+      "DoesNotExist",
+      "MultipleObjectsReturned",
+      "ObjectDoesNotExist",
+      "IntegrityError"
+    ],
+    "correctAnswer": "MultipleObjectsReturned",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What exception is raised by `get()` if no objects match the query?",
+    "options": [
+      "EmptyQuerySet",
+      "DoesNotExist",
+      "ModelNotFoundError",
+      "KeyError"
+    ],
+    "correctAnswer": "DoesNotExist",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field type is used to store text of unrestricted length in Django models?",
+    "options": [
+      "CharField",
+      "TextField",
+      "SlugField",
+      "LongTextField"
+    ],
+    "correctAnswer": "TextField",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field type is best suited for storing email addresses with built-in validation?",
+    "options": [
+      "CharField",
+      "EmailField",
+      "URLField",
+      "TextField"
+    ],
+    "correctAnswer": "EmailField",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you define a one-to-many relationship in a Django model?",
+    "options": [
+      "OneToOneField",
+      "ForeignKey",
+      "ManyToManyField",
+      "RelationField"
+    ],
+    "correctAnswer": "ForeignKey",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field type represents a many-to-many relationship?",
+    "options": [
+      "ForeignKey",
+      "OneToOneField",
+      "ManyToManyField",
+      "ListField"
+    ],
+    "correctAnswer": "ManyToManyField",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field parameter is used to allow a database field to contain null values?",
+    "options": [
+      "blank=True",
+      "null=True",
+      "empty=True",
+      "optional=True"
+    ],
+    "correctAnswer": "null=True",
+    "topic": "Field Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field parameter is used to allow form validation to accept empty values?",
+    "options": [
+      "null=True",
+      "blank=True",
+      "optional=True",
+      "validate=False"
+    ],
+    "correctAnswer": "blank=True",
+    "topic": "Field Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What parameter is used to specify a custom column name in the database table?",
+    "options": [
+      "column_name",
+      "db_column",
+      "name",
+      "sql_name"
+    ],
+    "correctAnswer": "db_column",
+    "topic": "Field Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method deletes a model instance from the database?",
+    "options": [
+      "remove()",
+      "delete()",
+      "drop()",
+      "clear()"
+    ],
+    "correctAnswer": "delete()",
+    "topic": "Deleting Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the manager attribute commonly used to access model queries?",
+    "options": [
+      "queries",
+      "db",
+      "objects",
+      "manager"
+    ],
+    "correctAnswer": "objects",
+    "topic": "Managers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method counts the number of objects in a QuerySet without fetching them all into memory?",
+    "options": [
+      "size()",
+      "length()",
+      "count()",
+      "total()"
+    ],
+    "correctAnswer": "count()",
+    "topic": "QuerySet Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which lookup suffix is used for case-insensitive exact matching?",
+    "options": [
+      "__exact",
+      "__iexact",
+      "__icontains",
+      "__match"
+    ],
+    "correctAnswer": "__iexact",
+    "topic": "Field Lookups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which lookup suffix checks if a value is contained within a string case-insensitively?",
+    "options": [
+      "__contains",
+      "__icontains",
+      "__in",
+      "__search"
+    ],
+    "correctAnswer": "__icontains",
+    "topic": "General",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which lookup checks if a field's value is present in a given list?",
+    "options": [
+      "__contains",
+      "__list",
+      "__in",
+      "__member"
+    ],
+    "correctAnswer": "__in",
+    "topic": "Field Lookups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which lookup suffix represents a greater-than comparison?",
+    "options": [
+      "__gt",
+      "__gte",
+      "__larger",
+      "__above"
+    ],
+    "correctAnswer": "__gt",
+    "topic": "Field Lookups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which lookup suffix represents a less-than-or-equal-to comparison?",
+    "options": [
+      "__lt",
+      "__lte",
+      "__le",
+      "__under"
+    ],
+    "correctAnswer": "__lte",
+    "topic": "Field Lookups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method is used to order QuerySet results in ascending order by default?",
+    "options": [
+      "sort()",
+      "order_by()",
+      "arrange()",
+      "filter()"
+    ],
+    "correctAnswer": "order_by()",
+    "topic": "QuerySet Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you specify a descending order in `order_by()`?",
+    "options": [
+      "desc=True",
+      "using a minus sign prefix (-)",
+      "reverse=True",
+      "order_by('-field')"
+    ],
+    "correctAnswer": "using a minus sign prefix (-)",
+    "topic": "QuerySet Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method limits a QuerySet to a specific number of results (like SQL LIMIT)?",
+    "options": [
+      "limit()",
+      "slice()",
+      "[:n] python slicing",
+      "take()"
+    ],
+    "correctAnswer": "[:n] python slicing",
+    "topic": "QuerySet Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method reverses the sort order of a QuerySet?",
+    "options": [
+      "invert()",
+      "reverse()",
+      "flip()",
+      "backward()"
+    ],
+    "correctAnswer": "reverse()",
+    "topic": "QuerySet Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field type is used to store boolean (True/False) values?",
+    "options": [
+      "BoolField",
+      "BooleanField",
+      "BinaryField",
+      "LogicalField"
+    ],
+    "correctAnswer": "BooleanField",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field type automatically sets itself to `now` when the object is first created?",
+    "options": [
+      "auto_now",
+      "auto_now_add",
+      "default_now",
+      "timestamp"
+    ],
+    "correctAnswer": "auto_now_add",
+    "topic": "Field Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field parameter updates a DateTimeField to `now` every time the object is saved?",
+    "options": [
+      "auto_now=True",
+      "auto_now_add=True",
+      "update_on_save=True",
+      "refresh_time=True"
+    ],
+    "correctAnswer": "auto_now=True",
+    "topic": "Field Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the default primary key type added to Django models automatically if none is specified?",
+    "options": [
+      "UUIDField",
+      "AutoField (orBigAutoField)",
+      "IntegerField",
+      "CharField"
+    ],
+    "correctAnswer": "AutoField (orBigAutoField)",
+    "topic": "Primary Keys",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method creates and saves a model instance in a single operation?",
+    "options": [
+      "make()",
+      "create()",
+      "insert()",
+      "build()"
+    ],
+    "correctAnswer": "create()",
+    "topic": "Creating Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does a Django QuerySet represent?",
+    "options": [
+      "A single database row",
+      "A collection of database queries/results",
+      "A raw SQL string",
+      "A database connection pool"
+    ],
+    "correctAnswer": "A collection of database queries/results",
+    "topic": "QuerySets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Are Django QuerySets evaluated immediately when they are constructed?",
+    "options": [
+      "Yes",
+      "No, they are lazy",
+      "Only in debug mode",
+      "Only when chained"
+    ],
+    "correctAnswer": "No, they are lazy",
+    "topic": "QuerySets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which management command applies migrations to the database?",
+    "options": [
+      "makemigrations",
+      "migrate",
+      "syncdb",
+      "applymigrations"
+    ],
+    "correctAnswer": "migrate",
+    "topic": "Migrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which management command generates new migration files based on model changes?",
+    "options": [
+      "migrate",
+      "makemigrations",
+      "sqlmigrate",
+      "generate_migrations"
+    ],
+    "correctAnswer": "makemigrations",
+    "topic": "Migrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which model method is commonly overridden to provide a human-readable string representation of an object?",
+    "options": [
+      "__repr__",
+      "__str__",
+      "__unicode__",
+      "display()"
+    ],
+    "correctAnswer": "__str__",
+    "topic": "Model Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field type is ideal for storing monetary values with fixed precision?",
+    "options": [
+      "FloatField",
+      "DecimalField",
+      "IntegerField",
+      "CurrencyField"
+    ],
+    "correctAnswer": "DecimalField",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which parameter is mandatory for a `DecimalField` to define total digits and decimal places?",
+    "options": [
+      "precision and scale",
+      "max_digits and decimal_places",
+      "digits and decimals",
+      "size and length"
+    ],
+    "correctAnswer": "max_digits and decimal_places",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which lookup checks if a field starts with a specific string?",
+    "options": [
+      "__startswith",
+      "__begins",
+      "__istartswith",
+      "__first"
+    ],
+    "correctAnswer": "__startswith",
+    "topic": "Field Lookups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which lookup checks if a field ends with a specific string case-insensitively?",
+    "options": [
+      "__iendswith",
+      "__endswith",
+      "__ends",
+      "__last"
+    ],
+    "correctAnswer": "__iendswith",
+    "topic": "Field Lookups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does the `exclude()` method do on a QuerySet?",
+    "options": [
+      "Deletes matching objects",
+      "Filters out objects matching the given criteria",
+      "Removes fields from output",
+      "Raises an error for matching objects"
+    ],
+    "correctAnswer": "Filters out objects matching the given criteria",
+    "topic": "QuerySet Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method returns a boolean indicating whether any objects match the QuerySet?",
+    "options": [
+      "has_results()",
+      "exists()",
+      "any()",
+      "contains()"
+    ],
+    "correctAnswer": "exists()",
+    "topic": "QuerySet Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which field type is used to store file uploads?",
+    "options": [
+      "UploadField",
+      "FileField",
+      "MediaField",
+      "BinaryField"
+    ],
+    "correctAnswer": "FileField",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which specialized field inherits from `FileField` and validates that the uploaded file is a valid image?",
+    "options": [
+      "PictureField",
+      "ImageField",
+      "PhotoField",
+      "GraphicField"
+    ],
+    "correctAnswer": "ImageField",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What parameter is required on `CharField` to specify the maximum length?",
+    "options": [
+      "size",
+      "length",
+      "max_length",
+      "limit"
+    ],
+    "correctAnswer": "max_length",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which parameter ensures values in a model field must be unique across the database table?",
+    "options": [
+      "primary_key=True",
+      "unique=True",
+      "distinct=True",
+      "index=True"
+    ],
+    "correctAnswer": "unique=True",
+    "topic": "Field Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which parameter creates a database index on a specific field for faster lookups?",
+    "options": [
+      "indexed=True",
+      "db_index=True",
+      "searchable=True",
+      "key=True"
+    ],
+    "correctAnswer": "db_index=True",
+    "topic": "Field Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which class should all Django models inherit from?",
+    "options": [
+      "django.db.Model",
+      "django.db.models.Model",
+      "django.models.BaseModel",
+      "django.core.Model"
+    ],
+    "correctAnswer": "django.db.models.Model",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method is used to clear all items from a ManyToManyField relationship without deleting the related objects?",
+    "options": [
+      "remove()",
+      "clear()",
+      "delete()",
+      "reset()"
+    ],
+    "correctAnswer": "clear()",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you access related objects from the 'one' side of a ForeignKey relationship (reverse relationship) by default?",
+    "options": [
+      "model_set",
+      "related_objects",
+      "children",
+      "foreign_keys"
+    ],
+    "correctAnswer": "model_set",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `select_related()` in Django ORM?",
+    "options": [
+      "To perform an SQL JOIN and fetch ForeignKey relationships in a single query",
+      "To select distinct records",
+      "To cache query results",
+      "To filter related fields using subqueries"
+    ],
+    "correctAnswer": "To perform an SQL JOIN and fetch ForeignKey relationships in a single query",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "When should you use `prefetch_related()` instead of `select_related()`?",
+    "options": [
+      "For OneToOneFields",
+      "For ManyToManyFields and reverse ForeignKey relationships",
+      "For simple CharFields",
+      "To speed up write operations"
+    ],
+    "correctAnswer": "For ManyToManyFields and reverse ForeignKey relationships",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How does `prefetch_related()` execute queries behind the scenes?",
+    "options": [
+      "Using a single massive SQL JOIN",
+      "Using separate queries for each relationship and combining them in Python",
+      "Using raw database cursors",
+      "Using database triggers"
+    ],
+    "correctAnswer": "Using separate queries for each relationship and combining them in Python",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does `values()` return when chained to a QuerySet?",
+    "options": [
+      "A QuerySet of model instances",
+      "A QuerySet evaluating to dictionaries instead of model instances",
+      "A tuple of model values",
+      "A list of primitive values"
+    ],
+    "correctAnswer": "A QuerySet evaluating to dictionaries instead of model instances",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the difference between `values()` and `values_list()`?",
+    "options": [
+      "`values()` returns dictionaries, `values_list()` returns tuples",
+      "`values()` returns tuples, `values_list()` returns dictionaries",
+      "`values()` evaluates eagerly, `values_list()` is lazy",
+      "There is no difference"
+    ],
+    "correctAnswer": "`values()` returns dictionaries, `values_list()` returns tuples",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How can you flatten the output of `values_list()` when querying a single field?",
+    "options": [
+      "flat=True",
+      "single=True",
+      "unroll=True",
+      "collapse=True"
+    ],
+    "correctAnswer": "flat=True",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which Django model inner class is used to configure model-level metadata such as table names and ordering?",
+    "options": [
+      "Config",
+      "Settings",
+      "Meta",
+      "Options"
+    ],
+    "correctAnswer": "Meta",
+    "topic": "Model Meta",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you define a composite unique constraint across multiple fields in the `Meta` class?",
+    "options": [
+      "unique_together = [...]",
+      "composite_key = [...]",
+      "multiple_unique = [...]",
+      "unique_fields = [...]"
+    ],
+    "correctAnswer": "unique_together = [...]",
+    "topic": "Model Meta",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `F()` expressions in Django ORM?",
+    "options": [
+      "To filter by foreign keys",
+      "To reference model field values directly in the database without pulling them into Python",
+      "To format floating-point numbers",
+      "To enforce strict typing"
+    ],
+    "correctAnswer": "To reference model field values directly in the database without pulling them into Python",
+    "topic": "Expressions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `Q()` objects in Django ORM?",
+    "options": [
+      "To execute raw SQL queries",
+      "To encapsulate collections of keyword arguments allowing complex OR/NOT database queries",
+      "To cache database queries",
+      "To create database indexes"
+    ],
+    "correctAnswer": "To encapsulate collections of keyword arguments allowing complex OR/NOT database queries",
+    "topic": "Expressions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you perform a logical OR operation using `Q` objects?",
+    "options": [
+      "Q(cond1) & Q(cond2)",
+      "Q(cond1) | Q(cond2)",
+      "Q(cond1) + Q(cond2)",
+      "Q(cond1).or(Q(cond2))"
+    ],
+    "correctAnswer": "Q(cond1) | Q(cond2)",
+    "topic": "Expressions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which aggregation function calculates the average of a numeric field?",
+    "options": [
+      "Mean",
+      "Average",
+      "Avg",
+      "SumAvg"
+    ],
+    "correctAnswer": "Avg",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which QuerySet method is used to perform database-level aggregations?",
+    "options": [
+      "aggregate()",
+      "annotate()",
+      "summarize()",
+      "calculate()"
+    ],
+    "correctAnswer": "aggregate()",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which QuerySet method is used to add calculated summary data to each object in a QuerySet (e.g., grouping or adding counts per item)?",
+    "options": [
+      "aggregate()",
+      "annotate()",
+      "extend()",
+      "augment()"
+    ],
+    "correctAnswer": "annotate()",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does `defer()` do on a QuerySet?",
+    "options": [
+      "Delays query execution",
+      "Temporarily disables database writes",
+      "Loads the model without specified large fields, loading them on-demand",
+      "Defers migration application"
+    ],
+    "correctAnswer": "Loads the model without specified large fields, loading them on-demand",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the inverse of `defer()`?",
+    "options": [
+      "include()",
+      "only()",
+      "fetch()",
+      "load()"
+    ],
+    "correctAnswer": "only()",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does `bulk_create()` do?",
+    "options": [
+      "Creates a database backup",
+      "Inserts a list of model instances into the database in a single efficient query",
+      "Creates multiple models via user input",
+      "Generates multiple migration files"
+    ],
+    "correctAnswer": "Inserts a list of model instances into the database in a single efficient query",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does `bulk_update()` do?",
+    "options": [
+      "Updates all records in the database to a default value",
+      "Updates specific fields across a list of model instances in a single query",
+      "Updates the database schema",
+      "Refreshes all QuerySet caches"
+    ],
+    "correctAnswer": "Updates specific fields across a list of model instances in a single query",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you prevent a ForeignKey deletion from cascading to related objects?",
+    "options": [
+      "on_delete=models.CASCADE",
+      "on_delete=models.PROTECT",
+      "on_delete=models.IGNORE",
+      "on_delete=models.STRICT"
+    ],
+    "correctAnswer": "on_delete=models.PROTECT",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What happens when a ForeignKey uses `on_delete=models.SET_NULL` and the referenced object is deleted?",
+    "options": [
+      "The referencing object is also deleted",
+      "The referencing object's foreign key field is set to NULL (requires null=True)",
+      "An IntegrityError is raised",
+      "The foreign key field is set to its default value"
+    ],
+    "correctAnswer": "The referencing object's foreign key field is set to NULL (requires null=True)",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `get_or_create()`?",
+    "options": [
+      "Looks up an object with given kwargs; if not found, creates and saves a new one",
+      "Creates an object or raises an error if it exists",
+      "Updates an object if it exists or returns None",
+      "Validates model fields before creation"
+    ],
+    "correctAnswer": "Looks up an object with given kwargs; if not found, creates and saves a new one",
+    "topic": "Query Helpers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does `update_or_create()` return?",
+    "options": [
+      "A single model instance",
+      "A tuple of (object, created_boolean)",
+      "A QuerySet and a status code",
+      "A boolean indicating success"
+    ],
+    "correctAnswer": "A tuple of (object, created_boolean)",
+    "topic": "Query Helpers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you execute raw SQL queries that return model instances in Django?",
+    "options": [
+      "connection.cursor()",
+      "Model.objects.raw()",
+      "Model.objects.execute()",
+      "db.query()"
+    ],
+    "correctAnswer": "Model.objects.raw()",
+    "topic": "Raw SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How can you execute arbitrary SQL that doesn't necessarily map to models (e.g., custom updates or complex reports)?",
+    "options": [
+      "Model.objects.sql()",
+      "django.db.connection.cursor()",
+      "django.db.execute()",
+      "RawQuerySet"
+    ],
+    "correctAnswer": "django.db.connection.cursor()",
+    "topic": "Raw SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of the `distinct()` method on a QuerySet?",
+    "options": [
+      "Filters out duplicate rows from the SQL result set",
+      "Removes duplicate Python objects from memory",
+      "Ensures primary keys are unique",
+      "Sorts the QuerySet uniquely"
+    ],
+    "correctAnswer": "Filters out duplicate rows from the SQL result set",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method allows combining two compatible QuerySets using a logical UNION operation?",
+    "options": [
+      "combine()",
+      "merge()",
+      "union()",
+      "join()"
+    ],
+    "correctAnswer": "union()",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does the `iterator()` method do on a QuerySet?",
+    "options": [
+      "Caches all results in memory",
+      "Fetches results in chunks using a database cursor to save memory for large result sets",
+      "Iterates over model fields instead of rows",
+      "Converts the QuerySet into a Python list"
+    ],
+    "correctAnswer": "Fetches results in chunks using a database cursor to save memory for large result sets",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you customize the reverse relation name for a ForeignKey?",
+    "options": [
+      "reverse_name",
+      "related_name",
+      "back_reference",
+      "inverse_field"
+    ],
+    "correctAnswer": "related_name",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is a proxy model in Django?",
+    "options": [
+      "A model that points to a table in an external database",
+      "A subclass of an existing model that changes Python behavior (like methods or default ordering) without changing the database schema",
+      "An abstract base class for shared fields",
+      "A read-only mirror of a table"
+    ],
+    "correctAnswer": "A subclass of an existing model that changes Python behavior (like methods or default ordering) without changing the database schema",
+    "topic": "Advanced Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is an abstract base class in Django models (`abstract = True` in Meta)?",
+    "options": [
+      "A model that cannot be instantiated directly and exists solely to provide common fields to child models without creating its own database table",
+      "A model without any fields",
+      "A model mapped to a NoSQL database view",
+      "A model whose tables are created lazily"
+    ],
+    "correctAnswer": "A model that cannot be instantiated directly and exists solely to provide common fields to child models without creating its own database table",
+    "topic": "Advanced Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is multi-table inheritance in Django?",
+    "options": [
+      "Inheriting from multiple databases at once",
+      "Creating a parent model with its own table and a child model with its own table linked by an implicit OneToOneField",
+      "Inheriting fields from multiple abstract models",
+      "Creating composite primary keys across tables"
+    ],
+    "correctAnswer": "Creating a parent model with its own table and a child model with its own table linked by an implicit OneToOneField",
+    "topic": "Advanced Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you perform a database transaction in Django using a context manager?",
+    "options": [
+      "with db.transaction():",
+      "with transaction.atomic():",
+      "with models.atomic():",
+      "with django.atomic():"
+    ],
+    "correctAnswer": "with transaction.atomic():",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What happens when an exception is raised inside a `transaction.atomic()` block?",
+    "options": [
+      "The transaction is committed anyway",
+      "The transaction is rolled back",
+      "An email is sent to admins",
+      "The exception is ignored"
+    ],
+    "correctAnswer": "The transaction is rolled back",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you execute code only after a database transaction has successfully committed?",
+    "options": [
+      "transaction.on_commit()",
+      "transaction.after_commit()",
+      "db.connection.commit_callback()",
+      "signals.post_commit()"
+    ],
+    "correctAnswer": "transaction.on_commit()",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which database constraint ensures that a field value satisfies a specific boolean expression in SQL?",
+    "options": [
+      "UniqueConstraint",
+      "CheckConstraint",
+      "ValidationConstraint",
+      "ExpressionConstraint"
+    ],
+    "correctAnswer": "CheckConstraint",
+    "topic": "Constraints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Where are database constraints like `CheckConstraint` and `UniqueConstraint` defined?",
+    "options": [
+      "In the model's `Meta` class under `constraints`",
+      "As field parameters (e.g., `check=...`)",
+      "In settings.py",
+      "In model manager methods"
+    ],
+    "correctAnswer": "In the model's `Meta` class under `constraints`",
+    "topic": "Constraints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you perform a database-level field update without loading the model instance into Python memory first?",
+    "options": [
+      "Model.objects.filter(...).save(field=val)",
+      "Model.objects.filter(...).update(field=val)",
+      "Model.objects.modify(field=val)",
+      "Model.update_all(field=val)"
+    ],
+    "correctAnswer": "Model.objects.filter(...).update(field=val)",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Do QuerySet `update()` and `delete()` methods trigger model `save()` or `delete()` methods and signals by default?",
+    "options": [
+      "Yes, always",
+      "No, they operate directly at the SQL level",
+      "Only if specified with `signals=True`",
+      "Only for delete()"
+    ],
+    "correctAnswer": "No, they operate directly at the SQL level",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of the `subquery()` expression in Django ORM?",
+    "options": [
+      "To run subqueries within Annotations or Filters",
+      "To speed up table joins",
+      "To create sub-models dynamically",
+      "To manage database migrations"
+    ],
+    "correctAnswer": "To run subqueries within Annotations or Filters",
+    "topic": "Expressions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How can you write a custom model manager in Django?",
+    "options": [
+      "Subclass `models.Manager` and attach it to the model via an attribute",
+      "Override the `__init__` method of the model",
+      "Add methods inside the `Meta` class",
+      "Use a decorator on the model class"
+    ],
+    "correctAnswer": "Subclass `models.Manager` and attach it to the model via an attribute",
+    "topic": "Managers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the difference between a custom Manager and a custom QuerySet in Django?",
+    "options": [
+      "Managers methods return QuerySets, whereas QuerySet methods return filtered/manipulated QuerySets and can be chained",
+      "Managers are for writes, QuerySets are for reads",
+      "QuerySets cannot have custom methods",
+      "There is no difference"
+    ],
+    "correctAnswer": "Managers methods return QuerySets, whereas QuerySet methods return filtered/manipulated QuerySets and can be chained",
+    "topic": "Managers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you make QuerySet methods directly chainable via the model manager?",
+    "options": [
+      "By using `models.Manager.from_queryset()`",
+      "By inheriting the manager from QuerySet",
+      "By calling `.as_manager()` on a custom QuerySet",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Managers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which signal is sent right before a model's `save()` method is called?",
+    "options": [
+      "post_save",
+      "pre_save",
+      "pre_init",
+      "post_init"
+    ],
+    "correctAnswer": "pre_save",
+    "topic": "Signals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which argument passed to signal receivers indicates whether a model instance is being created for the first time?",
+    "options": [
+      "is_new",
+      "created",
+      "initial",
+      "insert"
+    ],
+    "correctAnswer": "created",
+    "topic": "Signals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you prevent signal receivers from firing multiple times if connected multiple times?",
+    "options": [
+      "dispatch_uid parameter",
+      "unique=True on receiver",
+      "once=True decorator",
+      "signal.disconnect()"
+    ],
+    "correctAnswer": "dispatch_uid parameter",
+    "topic": "Signals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you inspect the SQL query generated by a Django QuerySet?",
+    "options": [
+      "print(queryset.to_sql())",
+      "print(queryset.query)",
+      "print(str(queryset.query))",
+      "queryset.explain_sql()"
+    ],
+    "correctAnswer": "print(str(queryset.query))",
+    "topic": "Debugging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `Prefetch` objects in `prefetch_related()`?",
+    "options": [
+      "To filter or customize the queryset used when fetching related objects",
+      "To pre-load database schema definitions",
+      "To force immediate evaluation of related queries",
+      "To add database indexes on the fly"
+    ],
+    "correctAnswer": "To filter or customize the queryset used when fetching related objects",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you perform a conditional aggregation in Django ORM (equivalent to SQL CASE WHEN)?",
+    "options": [
+      "Using `Case()` and `When()` expressions inside an aggregation function",
+      "Using `If()` and `Else()` filters",
+      "Using `Q()` objects inside `filter()`",
+      "Using conditional model methods"
+    ],
+    "correctAnswer": "Using `Case()` and `When()` expressions inside an aggregation function",
+    "topic": "Advanced Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the N+1 query problem and how does Django ORM contribute to it?",
+    "options": [
+      "Executing 1 query for a list of parent objects and N queries to fetch a related field for each parent when accessed lazily without `select_related` or `prefetch_related`",
+      "Executing N migrations for 1 model",
+      "Running 1 query that takes N seconds",
+      "Locking N database rows simultaneously"
+    ],
+    "correctAnswer": "Executing 1 query for a list of parent objects and N queries to fetch a related field for each parent when accessed lazily without `select_related` or `prefetch_related`",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How can you detect N+1 query problems automatically during development?",
+    "options": [
+      "Using django-debug-toolbar or setting `DEBUG = True` with connection query logging",
+      "Using unit tests with `assertNumQueries()`",
+      "Both A and B",
+      "Django does it automatically via warnings"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is a database index race condition (`IntegrityError`) during concurrent creates, and how can Django's `get_or_create()` handle it?",
+    "options": [
+      "`get_or_create()` catches `IntegrityError` and retries the select query to handle concurrent insertions safely",
+      "It locks the entire table",
+      "It raises a fatal database crash",
+      "It uses optimistic locking via version numbers"
+    ],
+    "correctAnswer": "`get_or_create()` catches `IntegrityError` and retries the select query to handle concurrent insertions safely",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the difference between `select_for_update()` and a standard query?",
+    "options": [
+      "`select_for_update()` locks selected rows in the database until the transaction commits, preventing concurrent modifications",
+      "It updates records immediately",
+      "It selects records from a backup table",
+      "It performs an outer join"
+    ],
+    "correctAnswer": "`select_for_update()` locks selected rows in the database until the transaction commits, preventing concurrent modifications",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What parameter can be passed to `select_for_update()` in PostgreSQL to skip locked rows instead of blocking?",
+    "options": [
+      "skip_locked=True",
+      "nowait=True",
+      "no_block=True",
+      "lock=False"
+    ],
+    "correctAnswer": "skip_locked=True",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you write a custom database function expression in Django ORM when it's not built-in?",
+    "options": [
+      "Subclass `django.db.models.Func` and define `function` and `template` attributes",
+      "Write raw SQL strings inside `filter()`",
+      "Use `RawSQL()` expression wrapper",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Advanced Expressions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `Subquery` with `OuterRef` in Django ORM?",
+    "options": [
+      "To reference fields from the outer query inside a subquery expression (correlated subquery)",
+      "To join outer tables externally",
+      "To bypass model managers",
+      "To reference parent tables in inheritance"
+    ],
+    "correctAnswer": "To reference fields from the outer query inside a subquery expression (correlated subquery)",
+    "topic": "Advanced Expressions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you implement polymorphic models (storing different subclasses in a single table or related tables with correct subclass instantiation) in Django ORM?",
+    "options": [
+      "Using third-party packages like `django-polymorphic` since Django ORM does not support polymorphic querying natively",
+      "Using abstract base classes",
+      "Using multi-table inheritance with default casting",
+      "Using proxy models"
+    ],
+    "correctAnswer": "Using third-party packages like `django-polymorphic` since Django ORM does not support polymorphic querying natively",
+    "topic": "Advanced Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What happens when you execute `.iterator()` on a QuerySet that contains prefetched relationships?",
+    "options": [
+      "It raises a ValueError because prefetching loads all related objects into memory, conflicting with streaming iterator behavior",
+      "It works efficiently without issues",
+      "It ignores the prefetch",
+      "It streams prefetched objects individually"
+    ],
+    "correctAnswer": "It raises a ValueError because prefetching loads all related objects into memory, conflicting with streaming iterator behavior",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you perform a window function query (e.g., `ROW_NUMBER()`, `RANK()`) in Django ORM?",
+    "options": [
+      "Using the `Window` expression combined with partition and order-by clauses",
+      "Using raw SQL only",
+      "Using `annotate()` with `F()` expressions",
+      "Window functions are not supported"
+    ],
+    "correctAnswer": "Using the `Window` expression combined with partition and order-by clauses",
+    "topic": "Advanced Expressions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `Exists` expression in Django ORM?",
+    "options": [
+      "To construct an SQL `EXISTS` subquery condition efficiently",
+      "To check if a model instance is saved in the database",
+      "To verify table existence",
+      "To test QuerySet evaluation"
+    ],
+    "correctAnswer": "To construct an SQL `EXISTS` subquery condition efficiently",
+    "topic": "Advanced Expressions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How can you optimize a heavy write operation where you want to ignore unique constraint violations (upsert/do nothing)?",
+    "options": [
+      "Using `bulk_create(..., ignore_conflicts=True)`",
+      "Using `save(force_insert=True)`",
+      "Using `update_or_create()`",
+      "Using `transaction.atomic()` with try/except"
+    ],
+    "correctAnswer": "Using `bulk_create(..., ignore_conflicts=True)`",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the difference between database-level cascades and Python-level cascades when deleting model instances?",
+    "options": [
+      "Database cascades (`on_delete=CASCADE` translated to SQL FK CASCADE) execute in the DB without loading models; Python cascades happen when instances are loaded into memory and deleted individually, triggering signals and model delete logic",
+      "There is no difference",
+      "Database cascades trigger model signals, Python cascades do not",
+      "Python cascades are faster for large datasets"
+    ],
+    "correctAnswer": "Database cascades (`on_delete=CASCADE` translated to SQL FK CASCADE) execute in the DB without loading models; Python cascades happen when instances are loaded into memory and deleted individually, triggering signals and model delete logic",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you handle custom database indexes that involve functional expressions (e.g., lowercasing a CharField for indexing)?",
+    "options": [
+      "Using `Index(Lower('field'), name='idx_lower_field')` in the model's `Meta.indexes`",
+      "Using `db_index=True` with a custom lookup",
+      "Using database triggers",
+      "Functional indexes are not supported in Django"
+    ],
+    "correctAnswer": "Using `Index(Lower('field'), name='idx_lower_field')` in the model's `Meta.indexes`",
+    "topic": "Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is a database view model in Django and how is it typically implemented?",
+    "options": [
+      "A model mapped to a database view using `managed = False` and custom SQL migrations",
+      "A model that renders HTML templates",
+      "A model backed by an in-memory cache",
+      "A virtual model defined in settings.py"
+    ],
+    "correctAnswer": "A model mapped to a database view using `managed = False` and custom SQL migrations",
+    "topic": "Advanced Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does `managed = False` in a model's `Meta` class do?",
+    "options": [
+      "Tells Django not to create, alter, or drop that model's database table during migrations",
+      "Makes the model read-only in Python code",
+      "Disables caching for the model",
+      "Prevents database writes"
+    ],
+    "correctAnswer": "Tells Django not to create, alter, or drop that model's database table during migrations",
+    "topic": "Migrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you write a custom migration operation that executes arbitrary Python code or raw SQL?",
+    "options": [
+      "Using `migrations.RunPython()` or `migrations.RunSQL()`",
+      "Writing direct SQL in `models.py`",
+      "Using custom management commands during migration",
+      "Modifying `settings.py`"
+    ],
+    "correctAnswer": "Using `migrations.RunPython()` or `migrations.RunSQL()`",
+    "topic": "Migrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Why might you need `atomic=False` in a custom migration `RunPython` operation?",
+    "options": [
+      "When performing operations like creating indexes concurrently (`CONCURRENTLY` in PostgreSQL) which cannot run inside a transaction block",
+      "To speed up migration execution",
+      "To allow raw SQL execution",
+      "To disable foreign key checks"
+    ],
+    "correctAnswer": "When performing operations like creating indexes concurrently (`CONCURRENTLY` in PostgreSQL) which cannot run inside a transaction block",
+    "topic": "Migrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How does Django ORM handle database connection persistence across requests in web servers like Gunicorn or uWSGI?",
+    "options": [
+      "It opens a connection per request and closes it at the end of the request (or uses connection pooling middleware/proxies like PgBouncer)",
+      "It keeps a single permanent connection shared across all threads indefinitely",
+      "It creates a new connection for every single database query",
+      "It closes connections after every model save"
+    ],
+    "correctAnswer": "It opens a connection per request and closes it at the end of the request (or uses connection pooling middleware/proxies like PgBouncer)",
+    "topic": "Database Connections",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `connection.ensure_connection()` and `connection.close()` when managing manual database threads?",
+    "options": [
+      "To explicitly manage connection lifecycles in multi-threaded or background task environments (like Celery) to prevent connection leaks or stale connections",
+      "To force immediate query execution",
+      "To clear QuerySet caches",
+      "To reset database migrations"
+    ],
+    "correctAnswer": "To explicitly manage connection lifecycles in multi-threaded or background task environments (like Celery) to prevent connection leaks or stale connections",
+    "topic": "Database Connections",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you implement table partitioning or routing across multiple databases in Django?",
+    "options": [
+      "Using Django's database router mechanism (`DATABASE_ROUTERS`) to direct read/write queries to specific databases",
+      "Using model inheritance",
+      "Using custom QuerySet methods",
+      "Database routing is not supported"
+    ],
+    "correctAnswer": "Using Django's database router mechanism (`DATABASE_ROUTERS`) to direct read/write queries to specific databases",
+    "topic": "Multi-db",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "When using multiple databases, how do you specify which database to query for a specific QuerySet?",
+    "options": [
+      "Using `.using('replica_db')`",
+      "Using `.database('replica_db')`",
+      "Using `.on_db('replica_db')`",
+      "Using `connection.set_db()`"
+    ],
+    "correctAnswer": "Using `.using('replica_db')`",
+    "topic": "Multi-db",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you save a model instance to a specific database when using multiple databases?",
+    "options": [
+      "instance.save(using='replica_db')",
+      "instance.save_to('replica_db')",
+      "replica_db.save(instance)",
+      "instance.database = 'replica_db'"
+    ],
+    "correctAnswer": "instance.save(using='replica_db')",
+    "topic": "Multi-db",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is a common pitfall when querying related objects across different databases in Django multi-db setups?",
+    "options": [
+      "Cross-database joins are not supported natively by SQL/Django ORM and will raise errors if attempted",
+      "Foreign keys automatically sync across databases",
+      "Query performance doubles",
+      "Database routers handle it transparently"
+    ],
+    "correctAnswer": "Cross-database joins are not supported natively by SQL/Django ORM and will raise errors if attempted",
+    "topic": "Multi-db",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the internal mechanism Django uses to cache attribute lookups on model instances (like ForeignKey relations once fetched)?",
+    "options": [
+      "Python's `__dict__` and descriptor caching (e.g., `_my_field_cache`)",
+      "Redis cache backend",
+      "Database query cache",
+      "QuerySet evaluation cache"
+    ],
+    "correctAnswer": "Python's `__dict__` and descriptor caching (e.g., `_my_field_cache`)",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How can you clear the internal caches on a model instance to force re-fetching of related objects from the database?",
+    "options": [
+      "Using `instance._state.fields_cache.clear()`",
+      "Calling `instance.refresh_from_db()`",
+      "Both A and B",
+      "Calling `instance.clear_cache()`"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does `refresh_from_db()` do on a model instance?",
+    "options": [
+      "Reloads field values and foreign keys from the database for that specific instance",
+      "Saves current instance changes to the database",
+      "Runs migrations",
+      "Clears all model managers"
+    ],
+    "correctAnswer": "Reloads field values and foreign keys from the database for that specific instance",
+    "topic": "Instances",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you implement optimistic locking in Django ORM to prevent concurrent update overwrites?",
+    "options": [
+      "By tracking a version/timestamp field, incrementing it on save, and checking `filter(id=id, version=v).update(version=v+1, ...)` to ensure 1 row was updated",
+      "Using `select_for_update()`",
+      "Using database triggers",
+      "Optimistic locking is built into model save()"
+    ],
+    "correctAnswer": "By tracking a version/timestamp field, incrementing it on save, and checking `filter(id=id, version=v).update(version=v+1, ...)` to ensure 1 row was updated",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `BulkCreateManager` or batching large `bulk_create` operations?",
+    "options": [
+      "To avoid exceeding database parameter limits (e.g., SQLite/PostgreSQL variable limits) and memory exhaustion by inserting records in controlled chunks",
+      "To run inserts asynchronously in background threads",
+      "To automatically handle unique constraint conflicts",
+      "To generate primary keys faster"
+    ],
+    "correctAnswer": "To avoid exceeding database parameter limits (e.g., SQLite/PostgreSQL variable limits) and memory exhaustion by inserting records in controlled chunks",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you write a custom constraint that validates across multiple models or conditional relationships?",
+    "options": [
+      "Using `CheckConstraint` with complex `Q` objects or database-specific check expressions",
+      "Using Python model `clean()` methods combined with database unique constraints",
+      "Both A and B",
+      "Custom cross-model constraints are impossible"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Constraints",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the difference between `model.clean()` and database constraints?",
+    "options": [
+      "`model.clean()` runs in Python during form/model validation before saving (and is not automatically called on `.save()` or `.update()`), whereas database constraints are enforced directly by the database engine at the SQL level",
+      "There is no difference",
+      "Database constraints run in Python, `clean()` runs in the DB",
+      "`clean()` runs on every database query"
+    ],
+    "correctAnswer": "`model.clean()` runs in Python during form/model validation before saving (and is not automatically called on `.save()` or `.update()`), whereas database constraints are enforced directly by the database engine at the SQL level",
+    "topic": "Validation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you inspect all executed SQL queries during a test or block of code in Django?",
+    "options": [
+      "Using `django.db.connection.queries` list",
+      "Using `print(sql_log)`",
+      "Using `settings.LOGGING` output",
+      "Using `queryset.query`"
+    ],
+    "correctAnswer": "Using `django.db.connection.queries` list",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `assertNumQueries` in Django test cases?",
+    "options": [
+      "To assert that a specific block of code executes an exact expected number of database queries, preventing regressions like N+1 issues",
+      "To count the number of database tables",
+      "To verify migration count",
+      "To test transaction rollback counts"
+    ],
+    "correctAnswer": "To assert that a specific block of code executes an exact expected number of database queries, preventing regressions like N+1 issues",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you handle JSON fields (`JSONField`) querying for nested keys in PostgreSQL via Django ORM?",
+    "options": [
+      "Using key-transform syntax like `Model.objects.filter(data__nested_key='value')`",
+      "Using raw SQL only",
+      "Using JSON serializers",
+      "Nested keys cannot be queried"
+    ],
+    "correctAnswer": "Using key-transform syntax like `Model.objects.filter(data__nested_key='value')`",
+    "topic": "Advanced Fields",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you perform containment queries on a `JSONField` (e.g., checking if a JSON object contains a specific sub-dictionary)?",
+    "options": [
+      "Using the `__contains` lookup (e.g., `filter(data__contains={'key': 'val'})`)",
+      "Using `__in` lookup",
+      "Using `__has_key` lookup",
+      "Using `__exact` lookup"
+    ],
+    "correctAnswer": "Using the `__contains` lookup (e.g., `filter(data__contains={'key': 'val'})`)",
+    "topic": "Advanced Fields",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method is used to retrieve random model instances from a QuerySet efficiently in Django?",
+    "options": [
+      "order_by('?')",
+      "shuffle()",
+      "random()",
+      "sample()"
+    ],
+    "correctAnswer": "order_by('?')",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Why is `order_by('?')` discouraged for large tables?",
+    "options": [
+      "It forces the database to randomize the entire result set, which is extremely slow and resource-intensive",
+      "It causes syntax errors in PostgreSQL",
+      "It returns duplicate records",
+      "It bypasses the QuerySet cache"
+    ],
+    "correctAnswer": "It forces the database to randomize the entire result set, which is extremely slow and resource-intensive",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What does the `latest()` method require to function properly?",
+    "options": [
+      "A date or datetime field specified either as a model `get_latest_by` Meta option or passed as an argument",
+      "An AutoField primary key",
+      "An active QuerySet cache",
+      "An ordered index"
+    ],
+    "correctAnswer": "A date or datetime field specified either as a model `get_latest_by` Meta option or passed as an argument",
+    "topic": "QuerySet Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Which method creates a copy of a model instance in Python memory with its primary key set to None so it can be saved as a new record?",
+    "options": [
+      "clone()",
+      "copy()",
+      "Setting pk=None and pk assignment",
+      "duplicate()"
+    ],
+    "correctAnswer": "Setting pk=None and pk assignment",
+    "topic": "Instances",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "When a ManyToManyField uses a custom `through` model, which standard relationship methods (`add`, `remove`, `create`) are disabled?",
+    "options": [
+      "`add()`, `remove()`, and `create()` are disabled because direct manipulation of intermediate table records is required",
+      "All methods remain fully functional",
+      "Only `remove()` is disabled",
+      "Only `add()` is disabled"
+    ],
+    "correctAnswer": "`add()`, `remove()`, and `create()` are disabled because direct manipulation of intermediate table records is required",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you create a partial (conditional) index in Django ORM (e.g., indexing only rows where `is_active=True`)?",
+    "options": [
+      "Using `Index(..., condition=Q(is_active=True))` in `Meta.indexes`",
+      "Using `db_index=True` with filter parameters",
+      "Partial indexes are not supported",
+      "Using database triggers"
+    ],
+    "correctAnswer": "Using `Index(..., condition=Q(is_active=True))` in `Meta.indexes`",
+    "topic": "Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `prefetch_related_objects()` function?",
+    "options": [
+      "To prefetch relationships on a list of already-evaluated model instances outside of a QuerySet",
+      "To prefetch related objects during model creation",
+      "To clear prefetch caches",
+      "To execute raw prefetch SQL"
+    ],
+    "correctAnswer": "To prefetch relationships on a list of already-evaluated model instances outside of a QuerySet",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you rollback a transaction manually inside an atomic block when an exception is not raised?",
+    "options": [
+      "Using `transaction.set_rollback(True)`",
+      "Using `transaction.rollback()`",
+      "Raising a custom exception",
+      "Using `connection.rollback()`"
+    ],
+    "correctAnswer": "Using `transaction.set_rollback(True)`",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "Why can accessing multiple deferred fields in a loop lead to a performance penalty (N+1 query problem on fields)?",
+    "options": [
+      "Because accessing each deferred field triggers a separate individual database query for that instance",
+      "Because it locks the database",
+      "Because it clears the QuerySet cache",
+      "Because it raises memory exceptions"
+    ],
+    "correctAnswer": "Because accessing each deferred field triggers a separate individual database query for that instance",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you specify a custom database table prefix or app-level database routing for all models in an app?",
+    "options": [
+      "By implementing a database router (`DatabaseRouter`) and configuring `DATABASE_ROUTERS` in settings",
+      "By setting `table_prefix` in `settings.py`",
+      "By overriding model `__init__`",
+      "By using abstract models"
+    ],
+    "correctAnswer": "By implementing a database router (`DatabaseRouter`) and configuring `DATABASE_ROUTERS` in settings",
+    "topic": "Multi-db",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the purpose of `db_constraint=False` on a ForeignKey field?",
+    "options": [
+      "It tells Django not to create a physical foreign key constraint in the database schema while still allowing ORM relationship lookups",
+      "It disables database lookups entirely",
+      "It makes the foreign key nullable",
+      "It forces cascade deletion"
+    ],
+    "correctAnswer": "It tells Django not to create a physical foreign key constraint in the database schema while still allowing ORM relationship lookups",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "How do you retrieve model instances including soft-deleted records if a custom manager filters them out by default?",
+    "options": [
+      "Using the default manager via `Model._default_manager.all()` or defining an unrestricted manager like `all_objects = models.Manager()`",
+      "Using `filter(deleted=True)`",
+      "Using `objects.with_deleted()` automatically",
+      "Soft deletes are built into Django ORM"
+    ],
+    "correctAnswer": "Using the default manager via `Model._default_manager.all()` or defining an unrestricted manager like `all_objects = models.Manager()`",
+    "topic": "Managers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Django ORM",
+    "question": "What is the primary difference between `_default_manager` and `_base_manager` in Django models?",
+    "options": [
+      "`_default_manager` is the first defined manager (or default `objects`) used by related fields and forms, whereas `_base_manager` includes all models without filtering and is used by foreign key relations pointing to the model to ensure data integrity",
+      "`_base_manager` is for writes, `_default_manager` is for reads",
+      "They are identical",
+      "`_base_manager` respects custom filtering, `_default_manager` does not"
+    ],
+    "correctAnswer": "`_default_manager` is the first defined manager (or default `objects`) used by related fields and forms, whereas `_base_manager` includes all models without filtering and is used by foreign key relations pointing to the model to ensure data integrity",
+    "topic": "Managers",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Splunk",
+    "question": "What is the primary component in Splunk responsible for parsing and indexing incoming data?",
+    "options": [
+      "Forwarder",
+      "Indexer",
+      "Search Head",
+      "Deployment Server"
+    ],
+    "correctAnswer": "Indexer",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which Splunk component is primarily responsible for collecting data from remote sources and forwarding it to an indexer?",
+    "options": [
+      "Universal Forwarder",
+      "Heavy Forwarder",
+      "Indexer",
+      "Search Head"
+    ],
+    "correctAnswer": "Universal Forwarder",
+    "topic": "Forwarders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the name of the default search language used in Splunk?",
+    "options": [
+      "SQL",
+      "Splunk Search Processing Language (SPL)",
+      "Kusto",
+      "LogQL"
+    ],
+    "correctAnswer": "Splunk Search Processing Language (SPL)",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command is used to count the number of events in a search?",
+    "options": [
+      "stats count",
+      "eval count",
+      "table count",
+      "chart count"
+    ],
+    "correctAnswer": "stats count",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which time modifier restricts a search to the last 24 hours?",
+    "options": [
+      "earliest=-24h",
+      "start=-1d",
+      "time=last24h",
+      "from=-24hours"
+    ],
+    "correctAnswer": "earliest=-24h",
+    "topic": "Time Modifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the default port used by Splunk Web?",
+    "options": [
+      "8000",
+      "8088",
+      "9997",
+      "8089"
+    ],
+    "correctAnswer": "8000",
+    "topic": "Administration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which configuration file defines data inputs, such as files and directories to monitor?",
+    "options": [
+      "inputs.conf",
+      "props.conf",
+      "transforms.conf",
+      "outputs.conf"
+    ],
+    "correctAnswer": "inputs.conf",
+    "topic": "Configuration Files",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which Splunk command is used to rename fields in search results?",
+    "options": [
+      "rename",
+      "change",
+      "alias",
+      "modify"
+    ],
+    "correctAnswer": "rename",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What does CIM stand for in the context of Splunk?",
+    "options": [
+      "Common Information Model",
+      "Core Indexing Mechanism",
+      "Centralized Incident Management",
+      "Client Interaction Module"
+    ],
+    "correctAnswer": "Common Information Model",
+    "topic": "CIM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command is used to keep only specified fields in your search results?",
+    "options": [
+      "fields",
+      "keep",
+      "select",
+      "include"
+    ],
+    "correctAnswer": "fields",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is a group of Splunk instances that share configuration and user data in an enterprise environment called?",
+    "options": [
+      "Search Head Cluster",
+      "Deployment Server",
+      "Index Cluster",
+      "Distributed Deployment"
+    ],
+    "correctAnswer": "Search Head Cluster",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command is used to sort search results?",
+    "options": [
+      "sort",
+      "order",
+      "arrange",
+      "rank"
+    ],
+    "correctAnswer": "sort",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which Splunk role has full administrative access by default?",
+    "options": [
+      "admin",
+      "power",
+      "user",
+      "root"
+    ],
+    "correctAnswer": "admin",
+    "topic": "Access Control",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the primary function of the `eval` command?",
+    "options": [
+      "To create or modify fields using mathematical or string expressions",
+      "To evaluate search performance",
+      "To filter events based on regex",
+      "To aggregate data into statistical tables"
+    ],
+    "correctAnswer": "To create or modify fields using mathematical or string expressions",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command removes duplicate results from a search?",
+    "options": [
+      "dedup",
+      "distinct",
+      "unique",
+      "rmdup"
+    ],
+    "correctAnswer": "dedup",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Where are user-created dashboards and reports typically saved?",
+    "options": [
+      "Knowledge Objects",
+      "Index buckets",
+      "Lookups",
+      "Forwarders"
+    ],
+    "correctAnswer": "Knowledge Objects",
+    "topic": "Knowledge Objects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What configuration file is used to define field extractions during search time?",
+    "options": [
+      "props.conf",
+      "inputs.conf",
+      "outputs.conf",
+      "indexes.conf"
+    ],
+    "correctAnswer": "props.conf",
+    "topic": "Configuration Files",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command is used to display search results in a tabular format?",
+    "options": [
+      "table",
+      "list",
+      "display",
+      "grid"
+    ],
+    "correctAnswer": "table",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the default index name where Splunk stores internal operational logs?",
+    "options": [
+      "_internal",
+      "main",
+      "history",
+      "splunk_logs"
+    ],
+    "correctAnswer": "_internal",
+    "topic": "Administration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which operator performs a case-insensitive string match in Splunk searches?",
+    "options": [
+      "=",
+      "LIKE",
+      "MATCH",
+      "ILIKE"
+    ],
+    "correctAnswer": "=",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the purpose of the `head` command in a search?",
+    "options": [
+      "Returns the first N results of a search",
+      "Returns the last N results of a search",
+      "Renames the first field in a table",
+      "Displays the header of a dashboard"
+    ],
+    "correctAnswer": "Returns the first N results of a search",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which Splunk feature allows users to receive automated alerts based on search criteria?",
+    "options": [
+      "Alerts",
+      "Triggers",
+      "Notifiers",
+      "Monitors"
+    ],
+    "correctAnswer": "Alerts",
+    "topic": "Alerting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What file format is commonly used to import reference data via Splunk lookups?",
+    "options": [
+      "CSV",
+      "XML",
+      "PDF",
+      "DOCX"
+    ],
+    "correctAnswer": "CSV",
+    "topic": "Lookups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which component manages configurations across a fleet of Universal Forwarders?",
+    "options": [
+      "Deployment Server",
+      "Search Head",
+      "Indexer Cluster Master",
+      "License Master"
+    ],
+    "correctAnswer": "Deployment Server",
+    "topic": "Forwarders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What does the `stats` command require to calculate metrics across groups of data?",
+    "options": [
+      "A `by` clause",
+      "A `table` command",
+      "An `eval` function",
+      "A `sort` modifier"
+    ],
+    "correctAnswer": "A `by` clause",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command limits search results to a specified range (e.g., rows 10 through 20)?",
+    "options": [
+      "punt",
+      "slice",
+      "range",
+      "limit"
+    ],
+    "correctAnswer": "punt",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which search command creates visual charts directly in Splunk Web?",
+    "options": [
+      "chart / timechart",
+      "graph / visualize",
+      "plot / diagram",
+      "draw / map"
+    ],
+    "correctAnswer": "chart / timechart",
+    "topic": "Visualizations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the default port used by the Universal Forwarder to communicate with indexers (receiver port)?",
+    "options": [
+      "9997",
+      "8000",
+      "8089",
+      "8088"
+    ],
+    "correctAnswer": "9997",
+    "topic": "Forwarders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command is used to append results from a subsearch or another dataset?",
+    "options": [
+      "append",
+      "join",
+      "add",
+      "merge"
+    ],
+    "correctAnswer": "append",
+    "topic": "SPL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the primary function of the Splunk License Master?",
+    "options": [
+      "Monitors and enforces data volume limits across instances",
+      "Manages user authentication credentials",
+      "Compiles search results across indexers",
+      "Distributes apps to universal forwarders"
+    ],
+    "correctAnswer": "Monitors and enforces data volume limits across instances",
+    "topic": "Licensing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "In Splunk clustering, what is the term for a complete copy of an index bucket stored on a peer node?",
+    "options": [
+      "Bucket replica",
+      "Data clone",
+      "Index backup",
+      "Peer mirror"
+    ],
+    "correctAnswer": "Bucket replica",
+    "topic": "Clustering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which configuration stanza in `props.conf` is used to define timestamp parsing rules like `TIME_FORMAT` and `TIME_PREFIX`?",
+    "options": [
+      "[sourcetype_name]",
+      "[index_name]",
+      "[default]",
+      "[input_stanza]"
+    ],
+    "correctAnswer": "[sourcetype_name]",
+    "topic": "Timestamp Recognition",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the difference between `stats` and `chart` commands?",
+    "options": [
+      "`chart` produces tabular data structured for two-dimensional visualization, while `stats` produces generic statistical tables.",
+      "`chart` only works with time-series data.",
+      "`stats` requires visualization configurations.",
+      "`chart` does not support statistical functions."
+    ],
+    "correctAnswer": "`chart` produces tabular data structured for two-dimensional visualization, while `stats` produces generic statistical tables.",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How do you reference the previous event's field value in a running stream of events?",
+    "options": [
+      "Using the `streamstats` command with window=2 or lag parameters",
+      "Using the `eval` function `previous()`",
+      "Using the `autoregress` command or `streamstats`",
+      "Using `delta` command"
+    ],
+    "correctAnswer": "Using the `streamstats` command with window=2 or lag parameters",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the purpose of the Splunk KV Store?",
+    "options": [
+      "To provide a MongoDB-backed scalable NoSQL database for apps to store state and collections",
+      "To cache search results for faster dashboard loading",
+      "To store raw log files before indexing",
+      "To manage user session tokens"
+    ],
+    "correctAnswer": "To provide a MongoDB-backed scalable NoSQL database for apps to store state and collections",
+    "topic": "KV Store",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command is used to perform a SQL-like inner or outer join on two datasets?",
+    "options": [
+      "join",
+      "merge",
+      "lookup",
+      "appendcols"
+    ],
+    "correctAnswer": "join",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the function of `transforms.conf` when paired with `props.conf`?",
+    "options": [
+      "To handle advanced parsing, routing, anonymization, and regex-based field extractions",
+      "To define network input ports",
+      "To configure user role-based access control",
+      "To schedule saved searches"
+    ],
+    "correctAnswer": "To handle advanced parsing, routing, anonymization, and regex-based field extractions",
+    "topic": "Configuration Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What does the `transaction` command do?",
+    "options": [
+      "Groups events that share common characteristics and occur within a specified time window into a single logical event",
+      "Executes database transactions across linked inputs",
+      "Tracks financial transactions in Splunk Enterprise Security",
+      "Validates license consumption"
+    ],
+    "correctAnswer": "Groups events that share common characteristics and occur within a specified time window into a single logical event",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which feature allows you to define a virtual dataset using SQL-like syntax or data models in Splunk?",
+    "options": [
+      "Datasets / Data Models",
+      "Virtual Indexes",
+      "Lookups",
+      "Summary Indexing"
+    ],
+    "correctAnswer": "Datasets / Data Models",
+    "topic": "Data Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is a Heavy Forwarder typically used for instead of a Universal Forwarder?",
+    "options": [
+      "Parsing, filtering, and routing data before indexing (e.g., heavy regex parsing or data masking)",
+      "Collecting raw logs without any CPU overhead",
+      "Indexing data locally on a massive scale",
+      "Serving as a dedicated search head cluster member"
+    ],
+    "correctAnswer": "Parsing, filtering, and routing data before indexing (e.g., heavy regex parsing or data masking)",
+    "topic": "Forwarders",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which search command populates fields from an external CSV lookup file automatically during search time?",
+    "options": [
+      "inputlookup",
+      "outputlookup",
+      "lookup",
+      "loadjob"
+    ],
+    "correctAnswer": "lookup",
+    "topic": "Lookups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the function of the `mstats` command?",
+    "options": [
+      "Calculates statistics on metric data indexes",
+      "Measures search performance metrics",
+      "Generates memory statistics for Splunk processes",
+      "Multiplies statistics across multiple fields"
+    ],
+    "correctAnswer": "Calculates statistics on metric data indexes",
+    "topic": "Metrics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How does Splunk handle data aging through its index lifecycle?",
+    "options": [
+      "Hot -> Warm -> Cold -> Frozen -> Thawed",
+      "Active -> Inactive -> Archived -> Deleted",
+      "Raw -> Parsed -> Indexed -> Summarized",
+      "Memory -> Disk -> Tape -> Purged"
+    ],
+    "correctAnswer": "Hot -> Warm -> Cold -> Frozen -> Thawed",
+    "topic": "Index Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which SPL command allows you to write custom Python scripts to process search results inline?",
+    "options": [
+      "script",
+      "python",
+      "run",
+      "exec"
+    ],
+    "correctAnswer": "script",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the role of the Cluster Master (or Peer Node Coordinator in newer versions) in an Indexer Cluster?",
+    "options": [
+      "Coordinates bucket replication, fixups, and peer node health across the cluster",
+      "Distributes user queries across search heads",
+      "Manages license usage pools",
+      "Monitors universal forwarder health"
+    ],
+    "correctAnswer": "Coordinates bucket replication, fixups, and peer node health across the cluster",
+    "topic": "Clustering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command is used to write search results back into a lookup file or KV store collection?",
+    "options": [
+      "outputlookup",
+      "savelookup",
+      "writelookup",
+      "exportlookup"
+    ],
+    "correctAnswer": "outputlookup",
+    "topic": "Lookups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the purpose of Splunk's REST API endpoint `/services/search/jobs`?",
+    "options": [
+      "To create, manage, and inspect search jobs programmatically",
+      "To restart the Splunk daemon",
+      "To monitor disk space utilization",
+      "To update user passwords"
+    ],
+    "correctAnswer": "To create, manage, and inspect search jobs programmatically",
+    "topic": "REST API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which command enables calculated fields to be computed sequentially across rows in the order of events?",
+    "options": [
+      "streamstats",
+      "eventstats",
+      "accum",
+      "runningstats"
+    ],
+    "correctAnswer": "streamstats",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the primary difference between `eventstats` and `stats`?",
+    "options": [
+      "`eventstats` computes statistical aggregates and adds them as new fields to every original event, whereas `stats` collapses events into summary rows.",
+      "`eventstats` is faster because it does not use memory.",
+      "`stats` runs on the search head only.",
+      "`eventstats` only works with timecharts."
+    ],
+    "correctAnswer": "`eventstats` computes statistical aggregates and adds them as new fields to every original event, whereas `stats` collapses events into summary rows.",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which configuration file controls bucket retention policies, such as max warm/cold bucket size and freezing age?",
+    "options": [
+      "indexes.conf",
+      "props.conf",
+      "server.conf",
+      "limits.conf"
+    ],
+    "correctAnswer": "indexes.conf",
+    "topic": "Configuration Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How can you optimize a Splunk search that starts with a wild card (e.g., `*error*`)?",
+    "options": [
+      "Avoid leading wildcards as they prevent index-time term matching and force a full bucket scan",
+      "Use `rex` instead of wildcards",
+      "Wrap the wildcard in double quotes",
+      "Use `eval` to strip wildcards"
+    ],
+    "correctAnswer": "Avoid leading wildcards as they prevent index-time term matching and force a full bucket scan",
+    "topic": "Search Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the purpose of Splunk's `collect` command?",
+    "options": [
+      "To write search results into a summary index for accelerated reporting",
+      "To gather logs from remote machines",
+      "To collect user feedback on dashboards",
+      "To aggregate license usage metrics"
+    ],
+    "correctAnswer": "To write search results into a summary index for accelerated reporting",
+    "topic": "Summary Indexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What does a Splunk deployment using 'Deployment Apps' rely on for pushing updates to forwarders?",
+    "options": [
+      "deploymentapps directory managed by the Deployment Server",
+      "Search Head Cluster deployer",
+      "Master node bucket replication",
+      "KV store synchronization"
+    ],
+    "correctAnswer": "deploymentapps directory managed by the Deployment Server",
+    "topic": "Forwarders",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the function of the `rex` command in Splunk?",
+    "options": [
+      "Extracts fields using regular expression named capture groups or replaces text",
+      "Removes events matching a regular expression",
+      "Renames fields using regex patterns",
+      "Restricts searches to specific regex indexes"
+    ],
+    "correctAnswer": "Extracts fields using regular expression named capture groups or replaces text",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which Splunk tool allows administrators to inspect search performance, disk usage, and component health?",
+    "options": [
+      "Monitoring Console",
+      "Search Inspector",
+      "Splunk Web Admin",
+      "License Manager"
+    ],
+    "correctAnswer": "Monitoring Console",
+    "topic": "Administration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What does the `tstats` command query?",
+    "options": [
+      "Indexed metadata and data model acceleration summaries for lightning-fast statistics",
+      "Transformer configurations",
+      "Transaction execution time",
+      "Table schemas"
+    ],
+    "correctAnswer": "Indexed metadata and data model acceleration summaries for lightning-fast statistics",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which configuration file sets system-wide search concurrency limits, memory limits, and subsearch restrictions?",
+    "options": [
+      "limits.conf",
+      "server.conf",
+      "props.conf",
+      "authorize.conf"
+    ],
+    "correctAnswer": "limits.conf",
+    "topic": "Configuration Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How are Splunk apps structured on the filesystem?",
+    "options": [
+      "As directories containing subdirectories like default, local, metadata, and lookups",
+      "As single compiled binary files",
+      "As SQL databases",
+      "As compressed zip archives stored in the index directory"
+    ],
+    "correctAnswer": "As directories containing subdirectories like default, local, metadata, and lookups",
+    "topic": "App Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which search command is used to transpose rows into columns in a results table?",
+    "options": [
+      "transpose",
+      "pivot",
+      "chart",
+      "fliptable"
+    ],
+    "correctAnswer": "transpose",
+    "topic": "SPL Intermediate",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "In a Search Head Cluster, what is the role of the 'Deployer' instance?",
+    "options": [
+      "To distribute configuration bundles (apps, dashboards, macros) to all cluster members",
+      "To execute high-priority search jobs",
+      "To manage indexer peer nodes",
+      "To handle license pooling"
+    ],
+    "correctAnswer": "To distribute configuration bundles (apps, dashboards, macros) to all cluster members",
+    "topic": "Search Head Clustering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What happens to search performance and disk I/O when index-time field extractions are heavily utilized in `transforms.conf` instead of search-time extractions?",
+    "options": [
+      "Index-time extractions increase disk space usage (due to larger .tor and .tsidx files) and CPU overhead during ingestion, but speed up initial retrieval of those fields.",
+      "They completely eliminate the need for indexers.",
+      "They slow down search performance significantly.",
+      "They have zero impact on disk space or ingestion."
+    ],
+    "correctAnswer": "Index-time extractions increase disk space usage (due to larger .tor and .tsidx files) and CPU overhead during ingestion, but speed up initial retrieval of those fields.",
+    "topic": "Indexing Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How does Splunk's bucket generation work when incoming events do not have recognizable timestamps?",
+    "options": [
+      "Splunk assigns the ingestion time (current system time of the indexer) as the event timestamp and buckets accordingly.",
+      "Events are dropped into a special 'unrecognized' bucket.",
+      "Splunk halts ingestion until a timestamp is provided.",
+      "Events are indexed without any time association."
+    ],
+    "correctAnswer": "Splunk assigns the ingestion time (current system time of the indexer) as the event timestamp and buckets accordingly.",
+    "topic": "Timestamp Recognition",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the internal file format used by Splunk indexers to store indexed term data and posting lists?",
+    "options": [
+      "TSIDX (Time Series Index files)",
+      "CSV",
+      "Parquet",
+      "JSON"
+    ],
+    "correctAnswer": "TSIDX (Time Series Index files)",
+    "topic": "Storage Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "When configuring mutual TLS (mTLS) between Universal Forwarders and Indexers, which configuration file holds the `sslPassword`, `requireClientCert`, and certificate paths?",
+    "options": [
+      "outputs.conf on the forwarder and inputs.conf on the indexer",
+      "server.conf on both",
+      "props.conf on the indexer",
+      "limits.conf on the forwarder"
+    ],
+    "correctAnswer": "outputs.conf on the forwarder and inputs.conf on the indexer",
+    "topic": "Security / TLS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the precise function of `SEDCMD` in `props.conf`?",
+    "options": [
+      "To apply sed-like regular expression substitution strings to raw event data during ingestion before parsing/indexing",
+      "To format search results into SED-compliant tables",
+      "To edit dashboard XML files automatically",
+      "To encrypt log files on disk"
+    ],
+    "correctAnswer": "To apply sed-like regular expression substitution strings to raw event data during ingestion before parsing/indexing",
+    "topic": "Data Masking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "In a clustered environment, what is the 'Captain' responsible for in a Search Head Cluster?",
+    "options": [
+      "Electing members, coordinating baseline configurations, managing KV store replication, and orchestrating ad-hoc scheduled searches",
+      "Distributing licenses",
+      "Routing raw syslog streams",
+      "Balancing indexer replication factors"
+    ],
+    "correctAnswer": "Electing members, coordinating baseline configurations, managing KV store replication, and orchestrating ad-hoc scheduled searches",
+    "topic": "Search Head Clustering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the difference between data model acceleration and summary indexing?",
+    "options": [
+      "Data model acceleration builds hierarchical TSIDX summaries automatically for pivot and tstats, while summary indexing involves explicitly writing search results (via collect or sendalert) to a summary index.",
+      "Summary indexing is always faster than data models.",
+      "Data models cannot be scheduled.",
+      "Summary indexing only works on metric data."
+    ],
+    "correctAnswer": "Data model acceleration builds hierarchical TSIDX summaries automatically for pivot and tstats, while summary indexing involves explicitly writing search results (via collect or sendalert) to a summary index.",
+    "topic": "Acceleration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How does Splunk handle license violations (exceeding the daily quota) across multiple stacking pools?",
+    "options": [
+      "If the aggregate daily volume exceeds the total licensed quota 5 times within a rolling 30-day window, search is locked for non-admin users.",
+      "Splunk instantly shuts down all forwarders.",
+      "License violations incur a financial penalty automatically.",
+      "Search is permanently locked until a license file upgrade is purchased."
+    ],
+    "correctAnswer": "If the aggregate daily volume exceeds the total licensed quota 5 times within a rolling 30-day window, search is locked for non-admin users.",
+    "topic": "Licensing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the purpose of the `noop` (no-op) command in SPL optimization?",
+    "options": [
+      "Acts as a placeholder or breaks search pipelining optimization when streaming commands need to be forced to execute on the search head",
+      "Stops a runaway search immediately",
+      "Clears the cache of the search head",
+      "Forces all indexers to drop current jobs"
+    ],
+    "correctAnswer": "Acts as a placeholder or breaks search pipelining optimization when streaming commands need to be forced to execute on the search head",
+    "topic": "SPL Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What mechanism does Splunk use to replicate KV Store collections across Search Head Cluster members?",
+    "options": [
+      "MongoDB oplog replication managed internally by Splunk's KV store process (`mongod`)",
+      "Rsync over SSH",
+      "Bucket replication controlled by the Cluster Master",
+      "HTTP REST API polling"
+    ],
+    "correctAnswer": "MongoDB oplog replication managed internally by Splunk's KV store process (`mongod`)",
+    "topic": "KV Store Clustering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which configuration setting in `server.conf` dictates the GUID of a Splunk instance, and why is duplicating it dangerous?",
+    "options": [
+      "`serverName` and `guid`; duplicating it breaks Deployment Server communication and forwarder ACKs because instances are uniquely identified by GUID.",
+      "`passAuth`; duplicating it compromises encryption keys.",
+      "`ht_port`; duplicating it causes port collisions.",
+      "`clusterMasterIp`; duplicating it splits the cluster."
+    ],
+    "correctAnswer": "`serverName` and `guid`; duplicating it breaks Deployment Server communication and forwarder ACKs because instances are uniquely identified by GUID.",
+    "topic": "Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the function of the `bucketdir` command or splunkd tool `splunk cmd oacs` / `locktest`?",
+    "options": [
+      "Used for low-level index maintenance, bucket repair, and validating index integrity",
+      "Used for performance benchmarking of disk read/write speeds",
+      "Used for cracking encrypted user passwords",
+      "Used for parsing syslog network packets"
+    ],
+    "correctAnswer": "Used for low-level index maintenance, bucket repair, and validating index integrity",
+    "topic": "Storage Maintenance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How can you bypass the 50,000-event export limit in Splunk Web without modifying `limits.conf`?",
+    "options": [
+      "Use the Splunk REST API or CLI with pagination (`output_mode=csv` and offset/count parameters) or stream the search results",
+      "Run the search with `head 100000`",
+      "Use the `export` command in SPL",
+      "Save the search as a dashboard panel"
+    ],
+    "correctAnswer": "Use the Splunk REST API or CLI with pagination (`output_mode=csv` and offset/count parameters) or stream the search results",
+    "topic": "REST API / Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What does a search pipeline containing `loadjob` accomplish?",
+    "options": [
+      "Loads the search results of a previously saved or concurrent search job by its SID (Search ID) for further processing",
+      "Loads data from a local CSV file into memory",
+      "Triggers a background batch job on the deployment server",
+      "Loads configuration files into active memory"
+    ],
+    "correctAnswer": "Loads the search results of a previously saved or concurrent search job by its SID (Search ID) for further processing",
+    "topic": "SPL Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "In `transforms.conf`, what does the `DEST_KEY` setting `_raw` allow you to do?",
+    "options": [
+      "Modify the entire raw text of the event during the parsing phase before it is indexed",
+      "Target the destination index for the event",
+      "Specify the destination host field",
+      "Route events to a specific file output"
+    ],
+    "correctAnswer": "Modify the entire raw text of the event during the parsing phase before it is indexed",
+    "topic": "Parsing Rules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the exact purpose of the `search_type` or dispatch arguments when executing searches via the REST API endpoint `/services/search/jobs`?",
+    "options": [
+      "Determines the search mode (`normal`, `realtime`, `smart`, or `verbose`) which affects event sampling and field discovery",
+      "Specifies whether the search is an alert or a report",
+      "Defines the target indexer pool",
+      "Controls user authentication token generation"
+    ],
+    "correctAnswer": "Determines the search mode (`normal`, `realtime`, `smart`, or `verbose`) which affects event sampling and field discovery",
+    "topic": "REST API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How do search-time field extractions defined in user/app contexts interact with system-wide extractions in Splunk's precedence model?",
+    "options": [
+      "Splunk evaluates configuration files based on directory precedence (System -> App -> User contexts) and merges or overrides extractions according to stanza definitions.",
+      "User extractions completely overwrite system extractions without merging.",
+      "System extractions always take precedence over app extractions.",
+      "All extractions are executed in parallel with no precedence order."
+    ],
+    "correctAnswer": "Splunk evaluates configuration files based on directory precedence (System -> App -> User contexts) and merges or overrides extractions according to stanza definitions.",
+    "topic": "Configuration Precedence",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the impact of setting `maxConcurrentJobs` in `limits.conf` on a Search Head?",
+    "options": [
+      "Limits the maximum number of concurrent search jobs a single user or the entire instance can execute, preventing resource exhaustion",
+      "Limits the number of indexers that can connect to the search head",
+      "Restricts the number of active alerts that can fire simultaneously",
+      "Caps the number of universal forwarders reporting to the deployment server"
+    ],
+    "correctAnswer": "Limits the maximum number of concurrent search jobs a single user or the entire instance can execute, preventing resource exhaustion",
+    "topic": "Resource Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the function of the `autoregress` command in SPL?",
+    "options": [
+      "Generates past or future field values based on historical sequential data points within an event stream",
+      "Performs linear regression statistical modeling",
+      "Rolls back indexer cluster transactions",
+      "Reverts configuration files to their previous git commit"
+    ],
+    "correctAnswer": "Generates past or future field values based on historical sequential data points within an event stream",
+    "topic": "SPL Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "When configuring Indexer Clustering, what is the role of the Search Factor (SF) versus the Replication Factor (RF)?",
+    "options": [
+      "RF defines the total number of raw data copies maintained across indexers, while SF defines the number of searchable copies maintained for fast query retrieval.",
+      "RF defines search speed, while SF defines storage capacity.",
+      "SF is for forwarders, RF is for search heads.",
+      "They are interchangeable synonyms in `indexes.conf`."
+    ],
+    "correctAnswer": "RF defines the total number of raw data copies maintained across indexers, while SF defines the number of searchable copies maintained for fast query retrieval.",
+    "topic": "Clustering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the primary role of the Splunk HTTP Event Collector (HEC)?",
+    "options": [
+      "A secure, token-based REST endpoint designed for applications to send JSON-formatted data directly to Splunk over HTTP/HTTPS",
+      "A tool for scraping web pages into Splunk",
+      "A web interface for managing Splunk licenses",
+      "An input method for reading local CSV files"
+    ],
+    "correctAnswer": "A secure, token-based REST endpoint designed for applications to send JSON-formatted data directly to Splunk over HTTP/HTTPS",
+    "topic": "HEC",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How does the `gentimes` command function in SPL?",
+    "options": [
+      "Generates a series of time-based events starting from a specified start time and interval, useful for testing and filling gaps in time series data",
+      "Generates the current system time",
+      "Generates reports for license utilization",
+      "Extracts timestamps from raw logs"
+    ],
+    "correctAnswer": "Generates a series of time-based events starting from a specified start time and interval, useful for testing and filling gaps in time series data",
+    "topic": "SPL Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the underlying mechanism of Splunk's Role-Based Access Control (RBAC) regarding index restriction?",
+    "options": [
+      "Roles are assigned 'Searches, filters, and indexes' capabilities that inject search constraints (like `index=foo`) into every query executed by the user.",
+      "Roles encrypt data so unauthorized users cannot see it.",
+      "Roles physically separate indexes onto different hard drives.",
+      "Roles prevent users from logging into Splunk Web."
+    ],
+    "correctAnswer": "Roles are assigned 'Searches, filters, and indexes' capabilities that inject search constraints (like `index=foo`) into every query executed by the user.",
+    "topic": "RBAC",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What happens during the 'Cold to Frozen' transition in the Splunk index lifecycle?",
+    "options": [
+      "Cold buckets are either archived to cheaper long-term storage or deleted entirely based on the `coldPath` and `maxDataSize` / frozen settings",
+      "Buckets are brought back into active search memory",
+      "Buckets are compressed into ZIP format and emailed to the admin",
+      "Data is indexed a second time for redundancy"
+    ],
+    "correctAnswer": "Cold buckets are either archived to cheaper long-term storage or deleted entirely based on the `coldPath` and `maxDataSize` / frozen settings",
+    "topic": "Index Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "Which SPL command allows you to execute external shell commands or scripts on the search head during a search pipeline?",
+    "options": [
+      "script",
+      "runshell",
+      "exec",
+      "external"
+    ],
+    "correctAnswer": "script",
+    "topic": "SPL Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the function of the `regex` command in SPL versus filtering with `WHERE` or regular expression matching in `rex`?",
+    "options": [
+      "The `regex` command filters out events that do not match a specified regular expression pattern applied to the entire raw event or field.",
+      "`regex` only works on numbers.",
+      "`regex` creates new fields instead of filtering.",
+      "`regex` can only be used at the very end of a search."
+    ],
+    "correctAnswer": "The `regex` command filters out events that do not match a specified regular expression pattern applied to the entire raw event or field.",
+    "topic": "SPL Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "In distributed search, what is the role of the 'Dispatch Directory' (`$SPLUNK_HOME/var/run/splunk/dispatch`) on a Search Head?",
+    "options": [
+      "Stores temporary search results, artifacts, CSV lookups generated by search jobs, and search execution state for active and recent jobs",
+      "Stores permanent index buckets",
+      "Caches dashboard XML files",
+      "Stores universal forwarder configuration bundles"
+    ],
+    "correctAnswer": "Stores temporary search results, artifacts, CSV lookups generated by search jobs, and search execution state for active and recent jobs",
+    "topic": "Distributed Search",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "How does Splunk's Common Information Model (CIM) addon standardize data?",
+    "options": [
+      "By mapping disparate vendor event fields into uniform data model 'datamodels' and 'tags' (e.g., mapping authentication logs from Windows and Linux to a standard `Authentication` data model)",
+      "By converting all logs into CSV format",
+      "By deleting unmapped fields",
+      "By enforcing mandatory JSON schemas at ingestion"
+    ],
+    "correctAnswer": "By mapping disparate vendor event fields into uniform data model 'datamodels' and 'tags' (e.g., mapping authentication logs from Windows and Linux to a standard `Authentication` data model)",
+    "topic": "CIM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Splunk",
+    "question": "What is the purpose of the `iquant` or `from` command when optimizing complex SPL queries?",
+    "options": [
+      "Used in advanced pipeline debugging and streaming optimization to analyze command execution costs and data flow",
+      "Calculates quantum statistics",
+      "Converts integer values to floating points",
+      "Imports data from external databases"
+    ],
+    "correctAnswer": "Used in advanced pipeline debugging and streaming optimization to analyze command execution costs and data flow",
+    "topic": "SPL Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

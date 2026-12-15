@@ -1,0 +1,2018 @@
+[
+  {
+    "skillName": "Pointers",
+    "question": "What is a pointer in C?",
+    "options": [
+      "A variable that stores the memory address of another variable",
+      "A keyword used to define a constant",
+      "A special type of array",
+      "A function that returns an integer"
+    ],
+    "correctAnswer": "A variable that stores the memory address of another variable",
+    "topic": "Basic Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which operator is used to get the memory address of a variable?",
+    "options": [
+      "*",
+      "&",
+      "->",
+      "%"
+    ],
+    "correctAnswer": "&",
+    "topic": "Address-of Operator",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which operator is used to access the value stored at the memory address contained in a pointer?",
+    "options": [
+      "&",
+      "*",
+      "->",
+      "#"
+    ],
+    "correctAnswer": "*",
+    "topic": "Dereference Operator",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output format specifier typically used to print a pointer address with printf in C?",
+    "options": [
+      "%d",
+      "%f",
+      "%p",
+      "%c"
+    ],
+    "correctAnswer": "%p",
+    "topic": "Printing Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does a NULL pointer typically represent?",
+    "options": [
+      "An uninitialized pointer",
+      "A pointer that points to nothing or a valid zero address",
+      "A pointer to the maximum memory limit",
+      "A pointer to a boolean value"
+    ],
+    "correctAnswer": "A pointer that points to nothing or a valid zero address",
+    "topic": "NULL Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "If int x = 10; and int *p = &x;, what does *p evaluate to?",
+    "options": [
+      "The address of x",
+      "10",
+      "The address of p",
+      "Garbage value"
+    ],
+    "correctAnswer": "10",
+    "topic": "Dereferencing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the size of a pointer variable on a standard 64-bit architecture?",
+    "options": [
+      "2 bytes",
+      "4 bytes",
+      "8 bytes",
+      "Depends entirely on the data type it points to"
+    ],
+    "correctAnswer": "8 bytes",
+    "topic": "Pointer Size",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you declare a pointer to an integer named 'ptr'?",
+    "options": [
+      "int ptr;",
+      "int *ptr;",
+      "pointer int ptr;",
+      "*int ptr;"
+    ],
+    "correctAnswer": "int *ptr;",
+    "topic": "Pointer Declaration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following correctly assigns the address of an integer variable 'num' to a pointer 'p'?",
+    "options": [
+      "p = num;",
+      "p = *num;",
+      "p = &num;",
+      "&p = num;"
+    ],
+    "correctAnswer": "p = &num;",
+    "topic": "Assignment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What happens when you dereference a NULL pointer?",
+    "options": [
+      "It returns 0",
+      "It returns a random value",
+      "It causes undefined behavior / segmentation fault",
+      "It allocates memory automatically"
+    ],
+    "correctAnswer": "It causes undefined behavior / segmentation fault",
+    "topic": "NULL Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "In C, the name of an array acts as:",
+    "options": [
+      "A constant pointer to the first element of the array",
+      "A variable pointer that can be reassigned",
+      "A reference to the entire array structure",
+      "A function pointer"
+    ],
+    "correctAnswer": "A constant pointer to the first element of the array",
+    "topic": "Arrays and Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "If arr is an array, how is arr[i] commonly represented using pointer arithmetic?",
+    "options": [
+      "*(arr + i)",
+      "*arr + i",
+      "arr * i",
+      "&arr + i"
+    ],
+    "correctAnswer": "*(arr + i)",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a generic pointer in C?",
+    "options": [
+      "int *",
+      "void *",
+      "char *",
+      "float *"
+    ],
+    "correctAnswer": "void *",
+    "topic": "Void Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Can a void pointer be directly dereferenced without casting?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in C++",
+      "Only if it points to an integer"
+    ],
+    "correctAnswer": "No",
+    "topic": "Void Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does incrementing a pointer (e.g., ptr++) depend upon?",
+    "options": [
+      "Always 1 byte",
+      "Always 4 bytes",
+      "The size of the data type the pointer points to",
+      "The current architecture's word size only"
+    ],
+    "correctAnswer": "The size of the data type the pointer points to",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which symbol is used to access members of a structure using a pointer to that structure?",
+    "options": [
+      ".",
+      "->",
+      "::",
+      "&"
+    ],
+    "correctAnswer": "->",
+    "topic": "Structures and Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a pointer to a pointer?",
+    "options": [
+      "A pointer that stores the address of another pointer",
+      "A pointer that points to two variables at once",
+      "An array of pointers",
+      "An invalid construct in C"
+    ],
+    "correctAnswer": "A pointer that stores the address of another pointer",
+    "topic": "Multiple Indirection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you declare a pointer to a pointer to an integer?",
+    "options": [
+      "int ptr;",
+      "int *ptr;",
+      "int **ptr;",
+      "int &ptr;"
+    ],
+    "correctAnswer": "int **ptr;",
+    "topic": "Multiple Indirection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the primary purpose of passing arguments by reference using pointers in functions?",
+    "options": [
+      "To make code run slower",
+      "To allow the function to modify the original variable's value",
+      "To avoid using variables",
+      "To automatically free memory"
+    ],
+    "correctAnswer": "To allow the function to modify the original variable's value",
+    "topic": "Pointers and Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which header file is required for dynamic memory allocation functions like malloc() and free()?",
+    "options": [
+      "<stdio.h>",
+      "<stdlib.h>",
+      "<string.h>",
+      "<math.h>"
+    ],
+    "correctAnswer": "<stdlib.h>",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which function is used to allocate memory dynamically and initializes all bytes to zero?",
+    "options": [
+      "malloc()",
+      "calloc()",
+      "realloc()",
+      "alloc()"
+    ],
+    "correctAnswer": "calloc()",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which function is used to free previously allocated dynamic memory?",
+    "options": [
+      "delete()",
+      "dealloc()",
+      "free()",
+      "clear()"
+    ],
+    "correctAnswer": "free()",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does malloc() return if memory allocation fails?",
+    "options": [
+      "A pointer to the end of memory",
+      "NULL",
+      "A segmentation fault",
+      "0"
+    ],
+    "correctAnswer": "NULL",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a dangling pointer?",
+    "options": [
+      "A pointer that is uninitialized",
+      "A pointer that points to memory that has already been freed or deallocated",
+      "A pointer that points to a NULL address",
+      "A pointer with a negative value"
+    ],
+    "correctAnswer": "A pointer that points to memory that has already been freed or deallocated",
+    "topic": "Dangling Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a memory leak?",
+    "options": [
+      "Water spilling on the RAM",
+      "Allocating dynamic memory and failing to free it when no longer needed",
+      "Using a NULL pointer",
+      "Accessing an array out of bounds"
+    ],
+    "correctAnswer": "Allocating dynamic memory and failing to free it when no longer needed",
+    "topic": "Memory Leaks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a wild pointer?",
+    "options": [
+      "A pointer that points to an animal",
+      "An uninitialized pointer that points to a random memory location",
+      "A pointer that points to a constant",
+      "A pointer with a NULL value"
+    ],
+    "correctAnswer": "An uninitialized pointer that points to a random memory location",
+    "topic": "Wild Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you change the size of previously allocated memory?",
+    "options": [
+      "malloc()",
+      "calloc()",
+      "realloc()",
+      "resize()"
+    ],
+    "correctAnswer": "realloc()",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the expression sizeof(ptr) return if ptr is a pointer to an int on a 64-bit system?",
+    "options": [
+      "4",
+      "8",
+      "Depends on how many integers are allocated",
+      "Depends on the compiler version"
+    ],
+    "correctAnswer": "8",
+    "topic": "Pointer Size",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following is a correct way to declare a constant pointer to an integer (the pointer cannot change, but the value can)?",
+    "options": [
+      "const int *ptr;",
+      "int * const ptr;",
+      "const int * const ptr;",
+      "int const * const ptr;"
+    ],
+    "correctAnswer": "int * const ptr;",
+    "topic": "Const Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following declares a pointer to a constant integer (the value cannot be changed through the pointer)?",
+    "options": [
+      "int * const ptr;",
+      "const int *ptr;",
+      "int const * const ptr;",
+      "Pointer to const is invalid"
+    ],
+    "correctAnswer": "const int *ptr;",
+    "topic": "Const Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Can you perform pointer subtraction between two pointers pointing to different arrays?",
+    "options": [
+      "Yes, it returns the exact byte distance",
+      "No, it results in undefined behavior",
+      "Yes, it always returns 0",
+      "Only if they are of type void*"
+    ],
+    "correctAnswer": "No, it results in undefined behavior",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does subtracting two pointers of the same type pointing to elements in the same array give you?",
+    "options": [
+      "The difference in their memory addresses in bytes",
+      "The number of elements between them",
+      "The sum of their indices",
+      "An error at compile time"
+    ],
+    "correctAnswer": "The number of elements between them",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a function pointer?",
+    "options": [
+      "A pointer that points to code (a function) instead of data",
+      "A function that returns a pointer",
+      "A pointer stored inside a function",
+      "A pointer used exclusively for callbacks in hardware"
+    ],
+    "correctAnswer": "A pointer that points to code (a function) instead of data",
+    "topic": "Function Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you declare a pointer to a function that takes an int and returns void?",
+    "options": [
+      "void (*ptr)(int);",
+      "void *ptr(int);",
+      "int (*ptr)(void);",
+      "void ptr(int*);"
+    ],
+    "correctAnswer": "void (*ptr)(int);",
+    "topic": "Function Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is an array of pointers?",
+    "options": [
+      "An array where each element is a pointer",
+      "A pointer that points to an entire array",
+      "An array allocated dynamically",
+      "An array of constant values"
+    ],
+    "correctAnswer": "An array where each element is a pointer",
+    "topic": "Array of Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a pointer to an array?",
+    "options": [
+      "A pointer that stores the address of an entire array",
+      "An array of pointer variables",
+      "The same thing as a pointer to the first element",
+      "An invalid C construct"
+    ],
+    "correctAnswer": "A pointer that stores the address of an entire array",
+    "topic": "Pointer to an Array",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How is a pointer to an array of 5 integers declared?",
+    "options": [
+      "int *ptr[5];",
+      "int (*ptr)[5];",
+      "int ptr[5];",
+      "int *(*ptr)[5];"
+    ],
+    "correctAnswer": "int (*ptr)[5];",
+    "topic": "Pointer to an Array",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the expression *(&x) evaluate to, assuming x is an integer?",
+    "options": [
+      "The address of x",
+      "The value of x",
+      "An error",
+      "Garbage value"
+    ],
+    "correctAnswer": "The value of x",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following is true regarding pointer comparison?",
+    "options": [
+      "Pointers can be compared using relational operators like <, >, == if they point to elements of the same array",
+      "Pointers can never be compared",
+      "Pointers can only be compared for equality",
+      "Pointers from different memory segments can be compared freely"
+    ],
+    "correctAnswer": "Pointers can be compared using relational operators like <, >, == if they point to elements of the same array",
+    "topic": "Pointer Comparison",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the return type of malloc()?",
+    "options": [
+      "int*",
+      "void*",
+      "char*",
+      "Depends on the cast"
+    ],
+    "correctAnswer": "void*",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Why is good practice to set a pointer to NULL after freeing it?",
+    "options": [
+      "To free up more RAM",
+      "To prevent it from becoming a dangling pointer",
+      "To make the compiler run faster",
+      "It is required by the C standard"
+    ],
+    "correctAnswer": "To prevent it from becoming a dangling pointer",
+    "topic": "Dangling Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a string literal in C typically represented as?",
+    "options": [
+      "A char array",
+      "A pointer to const char",
+      "An int pointer",
+      "A void pointer"
+    ],
+    "correctAnswer": "A pointer to const char",
+    "topic": "Strings and Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following operations is NOT valid on pointers?",
+    "options": [
+      "Adding an integer to a pointer",
+      "Subtracting two pointers of the same type",
+      "Multiplying two pointers",
+      "Comparing two pointers"
+    ],
+    "correctAnswer": "Multiplying two pointers",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the expression ptr-- do to a pointer?",
+    "options": [
+      "Decrements the pointer's address by 1 byte",
+      "Decrements the pointer's address by the size of the data type it points to",
+      "Decrements the value stored at the pointer location",
+      "Causes a compilation error"
+    ],
+    "correctAnswer": "Decrements the pointer's address by the size of the data type it points to",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following is correct syntax to pass a 1D array to a function?",
+    "options": [
+      "void func(int *arr, int size);",
+      "void func(int arr[], int size);",
+      "Both are correct",
+      "Neither is correct"
+    ],
+    "correctAnswer": "Both are correct",
+    "topic": "Pointers and Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What happens when you pass an array to a function in C?",
+    "options": [
+      "The entire array is copied by value",
+      "A pointer to the first element is passed (pass by reference)",
+      "Only the first element is passed",
+      "The function receives a copy of the array size"
+    ],
+    "correctAnswer": "A pointer to the first element is passed (pass by reference)",
+    "topic": "Pointers and Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which keyword is used to declare that a pointer's value cannot be modified?",
+    "options": [
+      "static",
+      "const",
+      "volatile",
+      "register"
+    ],
+    "correctAnswer": "const",
+    "topic": "Const Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of sizeof(char *) on a 32-bit system?",
+    "options": [
+      "1 byte",
+      "2 bytes",
+      "4 bytes",
+      "8 bytes"
+    ],
+    "correctAnswer": "4 bytes",
+    "topic": "Pointer Size",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a constant pointer to a constant integer?",
+    "options": [
+      "Neither the pointer nor the data it points to can be changed",
+      "Only the pointer can be changed",
+      "Only the data can be changed",
+      "An invalid concept"
+    ],
+    "correctAnswer": "Neither the pointer nor the data it points to can be changed",
+    "topic": "Const Pointers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you access the value of a variable 'x' using a pointer 'p' pointing to 'x'?",
+    "options": [
+      "&p",
+      "*p",
+      "p->x",
+      "x->p"
+    ],
+    "correctAnswer": "*p",
+    "topic": "Dereference Operator",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of the following code snippet? int a = 5; int *p = &a; *p = 10; printf(\"%d\", a);",
+    "options": [
+      "5",
+      "10",
+      "Address of a",
+      "Compilation error"
+    ],
+    "correctAnswer": "10",
+    "topic": "Dereferencing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Consider int arr[] = {10, 20, 30, 40}; What does *(arr + 2) evaluate to?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "correctAnswer": "30",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What will be the output of: int arr[3] = {1, 2, 3}; int *p = arr; printf(\"%d\", *(p++));",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Undefined behavior"
+    ],
+    "correctAnswer": "1",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the value of p after: int arr[3] = {1, 2, 3}; int *p = arr; p++;",
+    "options": [
+      "Points to arr[0]",
+      "Points to arr[1]",
+      "Points to arr[2]",
+      "Points to NULL"
+    ],
+    "correctAnswer": "Points to arr[1]",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Consider: int x = 10; int *p1 = &x; int **p2 = &p1; What does **p2 evaluate to?",
+    "options": [
+      "Address of x",
+      "Address of p1",
+      "10",
+      "Garbage value"
+    ],
+    "correctAnswer": "10",
+    "topic": "Multiple Indirection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the result of pointer subtraction (ptr2 - ptr1) where ptr1 and ptr2 point to elements in an integer array with ptr2 being 3 positions ahead of ptr1?",
+    "options": [
+      "3 * sizeof(int)",
+      "3",
+      "Depends on byte addresses",
+      "Compile error"
+    ],
+    "correctAnswer": "3",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which declaration represents an array of 10 pointers to characters?",
+    "options": [
+      "char *arr[10];",
+      "char (*arr)[10];",
+      "char arr*[10];",
+      "char *arr(10);"
+    ],
+    "correctAnswer": "char *arr[10];",
+    "topic": "Array of Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does 'const int *p' mean?",
+    "options": [
+      "The pointer itself cannot be changed",
+      "The integer value pointed to by p cannot be changed through p",
+      "Neither the pointer nor the value can be changed",
+      "p is a constant pointer"
+    ],
+    "correctAnswer": "The integer value pointed to by p cannot be changed through p",
+    "topic": "Const Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does 'int * const p' mean?",
+    "options": [
+      "The pointer p cannot be modified to point to another address",
+      "The value pointed to by p cannot be modified",
+      "Neither the pointer nor the value can be modified",
+      "p is a pointer to a constant function"
+    ],
+    "correctAnswer": "The pointer p cannot be modified to point to another address",
+    "topic": "Const Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: char *s = \"Hello\"; printf(\"%c\", *(s + 1));",
+    "options": [
+      "H",
+      "e",
+      "l",
+      "o"
+    ],
+    "correctAnswer": "e",
+    "topic": "Strings and Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "If you pass a pointer by value to a function, can the function change where the original pointer points in the calling function?",
+    "options": [
+      "Yes, always",
+      "No, because the pointer is copied by value",
+      "Yes, if it uses the & operator",
+      "Only if the pointer is global"
+    ],
+    "correctAnswer": "No, because the pointer is copied by value",
+    "topic": "Pointers and Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How can a function modify where a pointer points in the calling function?",
+    "options": [
+      "Pass the pointer by value",
+      "Pass a pointer to the pointer (double pointer)",
+      "Return the pointer value",
+      "Both B and C"
+    ],
+    "correctAnswer": "Both B and C",
+    "topic": "Pointers and Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int a[] = {1, 2, 3}; int *p = a; printf(\"%d\", *++p);",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Address of a[1]"
+    ],
+    "correctAnswer": "2",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int a[] = {1, 2, 3}; int *p = a; printf(\"%d\", ++*p);",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Compilation error"
+    ],
+    "correctAnswer": "2",
+    "topic": "Operator Precedence",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does realloc do if the new size is smaller than the original size?",
+    "options": [
+      "It frees the entire memory block",
+      "It truncates the buffer and may return the same or a new pointer with the reduced size",
+      "It causes a compilation error",
+      "It does nothing"
+    ],
+    "correctAnswer": "It truncates the buffer and may return the same or a new pointer with the reduced size",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What happens if realloc() fails to allocate the requested memory?",
+    "options": [
+      "It returns NULL without freeing the original memory",
+      "It frees the original memory and returns NULL",
+      "It terminates the program immediately",
+      "It allocates half of the requested size"
+    ],
+    "correctAnswer": "It returns NULL without freeing the original memory",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following expressions is equivalent to arr[i][j] for a 2D array arr?",
+    "options": [
+      "*(*(arr + i) + j)",
+      "*(arr + i + j)",
+      "*(arr[i] + j)",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Multidimensional Arrays and Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you declare a function pointer that takes two integers and returns an integer?",
+    "options": [
+      "int *func(int, int);",
+      "int (*func)(int, int);",
+      "int func(int *, int *);",
+      "(*int)func(int, int);"
+    ],
+    "correctAnswer": "int (*func)(int, int);",
+    "topic": "Function Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Given int (*f)(int, int); and int add(int a, int b); how do you correctly assign 'add' to 'f'?",
+    "options": [
+      "f = add;",
+      "f = &add;",
+      "Both are valid in C",
+      "f = *add;"
+    ],
+    "correctAnswer": "Both are valid in C",
+    "topic": "Function Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you invoke a function using a function pointer 'f' that takes an integer?",
+    "options": [
+      "f(5);",
+      "(*f)(5);",
+      "Both A and B are valid",
+      "&f(5);"
+    ],
+    "correctAnswer": "Both A and B are valid",
+    "topic": "Function Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 5; int *p = &x; int **pp = &p; printf(\"%d\", **pp);",
+    "options": [
+      "Address of x",
+      "Address of p",
+      "5",
+      "Compilation error"
+    ],
+    "correctAnswer": "5",
+    "topic": "Multiple Indirection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the primary difference between a pointer to a constant and a constant pointer?",
+    "options": [
+      "Pointer to a constant prevents changing the data; constant pointer prevents changing the address",
+      "There is no difference",
+      "Constant pointer prevents changing the data; pointer to a constant prevents changing the address",
+      "A constant pointer can point to anything"
+    ],
+    "correctAnswer": "Pointer to a constant prevents changing the data; constant pointer prevents changing the address",
+    "topic": "Const Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is printed? int arr[] = {10, 20, 30}; int *p = arr; printf(\"%d \", *p++); printf(\"%d\", *p);",
+    "options": [
+      "10 10",
+      "10 20",
+      "20 20",
+      "20 30"
+    ],
+    "correctAnswer": "10 20",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is printed? int arr[] = {10, 20, 30}; int *p = arr; printf(\"%d \", ++*p); printf(\"%d\", *p);",
+    "options": [
+      "10 10",
+      "11 11",
+      "11 20",
+      "10 11"
+    ],
+    "correctAnswer": "11 11",
+    "topic": "Operator Precedence",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Why does calling free(ptr) not set ptr to NULL automatically?",
+    "options": [
+      "Because parameters in C are passed by value, so free() receives a copy of the pointer",
+      "Because the C standard dictates that pointers must remain active",
+      "Because free() only marks memory as available in the OS",
+      "It actually does set it to NULL in modern compilers"
+    ],
+    "correctAnswer": "Because parameters in C are passed by value, so free() receives a copy of the pointer",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does a typecast of a void pointer (e.g., (int *)ptr) achieve?",
+    "options": [
+      "It changes the memory address value",
+      "It informs the compiler about the data type size and interpretation for subsequent dereferencing or arithmetic",
+      "It dynamically allocates new memory",
+      "It frees the pointer"
+    ],
+    "correctAnswer": "It informs the compiler about the data type size and interpretation for subsequent dereferencing or arithmetic",
+    "topic": "Void Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: void *p; int x = 10; p = &x; printf(\"%d\", *(int *)p);",
+    "options": [
+      "Compilation error",
+      "10",
+      "Garbage value",
+      "Address of x"
+    ],
+    "correctAnswer": "10",
+    "topic": "Void Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the expression &arr evaluate to when arr is an array of 5 integers?",
+    "options": [
+      "A pointer to the first element (int *)",
+      "A pointer to the entire array (int (*)[5])",
+      "An integer value representing the array size",
+      "A double pointer"
+    ],
+    "correctAnswer": "A pointer to the entire array (int (*)[5])",
+    "topic": "Arrays and Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the difference between arr and &arr in terms of pointer arithmetic?",
+    "options": [
+      "arr + 1 increments by sizeof(int), whereas &arr + 1 increments by sizeof(entire array)",
+      "They are completely identical",
+      "&arr + 1 is invalid",
+      "arr + 1 increments by sizeof(entire array)"
+    ],
+    "correctAnswer": "arr + 1 increments by sizeof(int), whereas &arr + 1 increments by sizeof(entire array)",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following correctly describes a flexible array member in a struct?",
+    "options": [
+      "An array of pointers inside a struct",
+      "An array with no fixed size specified as the last member of a struct, used with dynamic allocation",
+      "An array whose type can change at runtime",
+      "An array allocated on the stack"
+    ],
+    "correctAnswer": "An array with no fixed size specified as the last member of a struct, used with dynamic allocation",
+    "topic": "Advanced Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 10; void *p = &x; p++; printf(\"%p\", p);",
+    "options": [
+      "Address of x incremented by sizeof(int)",
+      "Address of x incremented by 1 byte",
+      "Compilation error because you cannot increment a void pointer in standard C",
+      "Segmentation fault"
+    ],
+    "correctAnswer": "Compilation error because you cannot increment a void pointer in standard C",
+    "topic": "Void Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you correctly declare an array of 3 function pointers, where each function takes an int and returns void?",
+    "options": [
+      "void (*arr[3])(int);",
+      "void *arr[3](int);",
+      "void arr[3](int);",
+      "int (*arr[3])(void);"
+    ],
+    "correctAnswer": "void (*arr[3])(int);",
+    "topic": "Function Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: char *p = \"ABC\"; p[0] = 'X'; printf(\"%s\", p);",
+    "options": [
+      "XBC",
+      "ABC",
+      "Undefined behavior / Segmentation fault (modifying read-only memory)",
+      "Compilation error"
+    ],
+    "correctAnswer": "Undefined behavior / Segmentation fault (modifying read-only memory)",
+    "topic": "Strings and Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the difference between char arr[] = \"Hello\"; and char *ptr = \"Hello\";?",
+    "options": [
+      "arr allocates a modifiable array on the stack; ptr points to a string literal in read-only memory",
+      "They are identical in every way",
+      "ptr allocates a modifiable array on the stack",
+      "arr is read-only and ptr is modifiable"
+    ],
+    "correctAnswer": "arr allocates a modifiable array on the stack; ptr points to a string literal in read-only memory",
+    "topic": "Strings and Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does a pointer variable store?",
+    "options": [
+      "The value of the variable it points to",
+      "The memory address of another variable",
+      "The data type of the variable",
+      "The size of the variable in bytes"
+    ],
+    "correctAnswer": "The memory address of another variable",
+    "topic": "Basic Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following statements about pointer aliasing is true?",
+    "options": [
+      "Pointer aliasing occurs when two or more pointers point to the same memory location",
+      "Pointer aliasing is illegal in C",
+      "Pointer aliasing only happens with void pointers",
+      "Pointer aliasing prevents compiler optimizations completely"
+    ],
+    "correctAnswer": "Pointer aliasing occurs when two or more pointers point to the same memory location",
+    "topic": "Pointer Aliasing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int i = 3; int *ptr = &i; int sum = *ptr + *ptr; printf(\"%d\", sum);",
+    "options": [
+      "3",
+      "6",
+      "Address sum",
+      "Compilation error"
+    ],
+    "correctAnswer": "6",
+    "topic": "Dereferencing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a restrict pointer (introduced in C99)?",
+    "options": [
+      "A pointer that cannot be dereferenced",
+      "A pointer that restricts memory access to read-only",
+      "A pointer qualifier indicating that for the lifetime of the pointer, only it (or a value based on it) is used to access the object it points to",
+      "A pointer that can only point to local variables"
+    ],
+    "correctAnswer": "A pointer qualifier indicating that for the lifetime of the pointer, only it (or a value based on it) is used to access the object it points to",
+    "topic": "Restrict Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the expression sizeof(int *) vs sizeof(int) return on a 64-bit machine?",
+    "options": [
+      "Both return 4",
+      "Both return 8",
+      "sizeof(int *) is 8, sizeof(int) is 4",
+      "sizeof(int *) is 4, sizeof(int) is 8"
+    ],
+    "correctAnswer": "sizeof(int *) is 8, sizeof(int) is 4",
+    "topic": "Pointer Size",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "If you have a 2D array declared as int a[2][3]; what does a represent?",
+    "options": [
+      "A pointer to an int",
+      "A pointer to an array of 3 integers (int (*)[3])",
+      "A double pointer (int **)",
+      "A pointer to a pointer to an array"
+    ],
+    "correctAnswer": "A pointer to an array of 3 integers (int (*)[3])",
+    "topic": "Multidimensional Arrays and Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int arr[2][2] = {{1, 2}, {3, 4}}; int *p = (int *)arr; printf(\"%d\", *(p + 2));",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "topic": "Multidimensional Arrays and Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following is true regarding pointer arithmetic with void pointers in GNU C (extension)?",
+    "options": [
+      "GNU C treats void size as 1 byte, allowing pointer arithmetic",
+      "GNU C prohibits pointer arithmetic on void pointers just like standard C",
+      "GNU C treats void size as 4 bytes",
+      "Void pointers cannot be used in GNU C"
+    ],
+    "correctAnswer": "GNU C treats void size as 1 byte, allowing pointer arithmetic",
+    "topic": "Void Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of the following code? int x = 10; int *p = &x; *p = *p + 5; printf(\"%d\", x);",
+    "options": [
+      "10",
+      "5",
+      "15",
+      "Compilation error"
+    ],
+    "correctAnswer": "15",
+    "topic": "Dereferencing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the primary danger of returning a pointer to a local (automatic) variable from a function?",
+    "options": [
+      "Memory leak",
+      "The local variable is destroyed when the function returns, making the pointer dangling",
+      "It causes a compilation error",
+      "It creates a double pointer"
+    ],
+    "correctAnswer": "The local variable is destroyed when the function returns, making the pointer dangling",
+    "topic": "Dangling Pointers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Analyze the following code: void get_memory(int *p) { p = (int *)malloc(sizeof(int)); } int main() { int *ptr = NULL; get_memory(ptr); } What is the result?",
+    "options": [
+      "ptr successfully points to allocated memory",
+      "ptr remains NULL because p was passed by value",
+      "Memory leak because malloc result is lost",
+      "Both B and C"
+    ],
+    "correctAnswer": "Both B and C",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int a = 5; int *p = &a; printf(\"%d %d\", sizeof(a), sizeof(p)); assuming 64-bit system?",
+    "options": [
+      "4 4",
+      "4 8",
+      "8 8",
+      "8 4"
+    ],
+    "correctAnswer": "4 8",
+    "topic": "Pointer Size",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Consider: int a[5] = {1, 2, 3, 4, 5}; int *ptr = (int *)(&a + 1); printf(\"%d\", *(ptr - 1)); What does this print?",
+    "options": [
+      "1",
+      "4",
+      "5",
+      "Undefined behavior"
+    ],
+    "correctAnswer": "5",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the declaration int (*(*f)(int))[5]; represent?",
+    "options": [
+      "An array of 5 function pointers",
+      "A function taking an int and returning a pointer to an array of 5 integers",
+      "A pointer to a function taking an int and returning an int array",
+      "A pointer to an array of 5 function pointers"
+    ],
+    "correctAnswer": "A function taking an int and returning a pointer to an array of 5 integers",
+    "topic": "Complex Declarations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 0x12345678; char *p = (char *)&x; printf(\"%x\", *p); on a little-endian machine?",
+    "options": [
+      "12",
+      "78",
+      "34",
+      "56"
+    ],
+    "correctAnswer": "78",
+    "topic": "Endianness and Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 0x12345678; char *p = (char *)&x; printf(\"%x\", *p); on a big-endian machine?",
+    "options": [
+      "12",
+      "78",
+      "56",
+      "34"
+    ],
+    "correctAnswer": "12",
+    "topic": "Endianness and Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following type punning techniques violates strict aliasing rules in C and leads to undefined behavior?",
+    "options": [
+      "Using a union to access the same memory via different types",
+      "Using a char * pointer to examine object byte representations",
+      "Casting an int * pointer to a float * pointer and dereferencing it",
+      "Using memcpy to copy data between different types"
+    ],
+    "correctAnswer": "Casting an int * pointer to a float * pointer and dereferencing it",
+    "topic": "Strict Aliasing Rule",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: void *ptr = (void *)0; ptr++; printf(\"%p\", ptr); (assuming standard ISO C compliance)",
+    "options": [
+      "0x1",
+      "0x0",
+      "Compilation error or arithmetic on void pointer depending on compiler strictness",
+      "Segmentation fault"
+    ],
+    "correctAnswer": "Compilation error or arithmetic on void pointer depending on compiler strictness",
+    "topic": "Void Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Consider: int arr[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}; What does *(*(arr + 1) + 2) evaluate to?",
+    "options": [
+      "2",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "topic": "Multidimensional Arrays and Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the declaration int *const *ptr; mean?",
+    "options": [
+      "ptr is a pointer to a constant pointer to an integer",
+      "ptr is a constant pointer to a pointer to an integer",
+      "ptr is a pointer to a pointer to a constant integer",
+      "Invalid declaration"
+    ],
+    "correctAnswer": "ptr is a pointer to a constant pointer to an integer",
+    "topic": "Complex Declarations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int a = 10; int *p = &a; *p += 5; printf(\"%d\", *p + (*p)++);",
+    "options": [
+      "30",
+      "Undefined behavior due to multiple unsequenced modifications of *p in the same expression",
+      "25",
+      "31"
+    ],
+    "correctAnswer": "Undefined behavior due to multiple unsequenced modifications of *p in the same expression",
+    "topic": "Undefined Behavior",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How do you correctly allocate a 2D array of dimensions ROWS x COLS dynamically using a single contiguous memory block?",
+    "options": [
+      "int **arr = malloc(ROWS * sizeof(int *)); for(int i=0; i<ROWS; i++) arr[i] = malloc(COLS * sizeof(int));",
+      "int *arr = malloc(ROWS * COLS * sizeof(int));",
+      "int arr = malloc(ROWS * COLS * sizeof(int));",
+      "int **arr = malloc(ROWS * COLS * sizeof(int));"
+    ],
+    "correctAnswer": "int *arr = malloc(ROWS * COLS * sizeof(int));",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a major advantage of allocating a 2D array as a single contiguous block of memory compared to an array of pointers to independently allocated rows?",
+    "options": [
+      "Easier cache locality and simpler deallocation (single free call)",
+      "It allows different row sizes",
+      "It uses less total memory",
+      "It avoids pointers entirely"
+    ],
+    "correctAnswer": "Easier cache locality and simpler deallocation (single free call)",
+    "topic": "Dynamic Memory Allocation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the declaration char *(*fp)(int, float); represent?",
+    "options": [
+      "A pointer to a function taking int and float, returning a char pointer",
+      "An array of function pointers",
+      "A function returning a pointer to a char array",
+      "A pointer to a char variable"
+    ],
+    "correctAnswer": "A pointer to a function taking int and float, returning a char pointer",
+    "topic": "Function Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int arr[] = {10, 20, 30, 40, 50}; int *p = arr; ++*p; p += 2; printf(\"%d %d\", *arr, *p);",
+    "options": [
+      "10 30",
+      "11 30",
+      "11 50",
+      "10 50"
+    ],
+    "correctAnswer": "11 30",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the result of pointer arithmetic when subtracting two pointers that point to different objects not within the same array?",
+    "options": [
+      "Zero",
+      "The exact byte difference",
+      "Undefined behavior",
+      "A compilation error"
+    ],
+    "correctAnswer": "Undefined behavior",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Consider: struct Node { int data; struct Node *next; }; struct Node *head = NULL; How do you allocate a new node dynamically and assign its data to 10?",
+    "options": [
+      "struct Node *n = malloc(sizeof(struct Node)); n->data = 10; n->next = NULL;",
+      "struct Node n; n.data = 10;",
+      "struct Node *n = malloc(sizeof(int));",
+      "struct Node *n = alloc(struct Node);"
+    ],
+    "correctAnswer": "struct Node *n = malloc(sizeof(struct Node)); n->data = 10; n->next = NULL;",
+    "topic": "Linked Lists and Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the purpose of the offsetof macro in <stddef.h>, which heavily relies on pointer arithmetic tricks?",
+    "options": [
+      "To find the byte offset of a member within a structure type",
+      "To find the memory address of the struct start",
+      "To calculate the total size of a structure including padding",
+      "To allocate memory for structure pointers"
+    ],
+    "correctAnswer": "To find the byte offset of a member within a structure type",
+    "topic": "Advanced Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How is the offsetof macro typically implemented using pointers in C standard libraries?",
+    "options": [
+      "((size_t) &(((struct_type *)0)->member))",
+      "sizeof(struct_type) - sizeof(member)",
+      "(size_t)(&member - (struct_type *)0)",
+      "(&member) - (void *)0"
+    ],
+    "correctAnswer": "((size_t) &(((struct_type *)0)->member))",
+    "topic": "Advanced Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the container_of macro widely used in the Linux kernel?",
+    "options": [
+      "A macro that casts a pointer to a struct member back to a pointer to the containing structure",
+      "A macro that frees container memory",
+      "A macro that checks for memory leaks",
+      "A macro that counts elements in an array"
+    ],
+    "correctAnswer": "A macro that casts a pointer to a struct member back to a pointer to the containing structure",
+    "topic": "Linux Kernel Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 10; int *const p = &x; int y = 20; p = &y;",
+    "options": [
+      "p successfully points to y",
+      "Compilation error because p is a constant pointer",
+      "Runtime segmentation fault",
+      "y replaces x in memory"
+    ],
+    "correctAnswer": "Compilation error because p is a constant pointer",
+    "topic": "Const Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: const int x = 10; int *p = (int *)&x; *p = 20; printf(\"%d\", x); (assuming x is not marked volatile)",
+    "options": [
+      "10 (or 20 depending on compiler optimizations and stack layout, undefined behavior)",
+      "20 guaranteed",
+      "Compilation error",
+      "Segmentation fault"
+    ],
+    "correctAnswer": "10 (or 20 depending on compiler optimizations and stack layout, undefined behavior)",
+    "topic": "Undefined Behavior",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a 'pointer to a member' in C++ (conceptually related to advanced pointer usage)?",
+    "options": [
+      "A pointer that stores the offset of a non-static data member or function within a class",
+      "A normal pointer to a global variable",
+      "A pointer to a void function",
+      "An invalid concept in all languages"
+    ],
+    "correctAnswer": "A pointer that stores the offset of a non-static data member or function within a class",
+    "topic": "Advanced Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the declaration void (*signal(int, void (*)(int)))(int); represent?",
+    "options": [
+      "A function signal that takes an int and a function pointer, and returns a function pointer",
+      "A syntax error",
+      "A pointer to an array of functions",
+      "A recursive pointer declaration"
+    ],
+    "correctAnswer": "A function signal that takes an int and a function pointer, and returns a function pointer",
+    "topic": "Complex Declarations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the primary risk of using uninitialized pointers (wild pointers)?",
+    "options": [
+      "Memory leak",
+      "Accidental overwriting of critical memory or segmentation faults upon dereferencing",
+      "Slower CPU performance",
+      "Compilation failure"
+    ],
+    "correctAnswer": "Accidental overwriting of critical memory or segmentation faults upon dereferencing",
+    "topic": "Wild Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int arr[3] = {10, 20, 30}; int *p = arr; printf(\"%d\", 1[p]);",
+    "options": [
+      "Compilation error",
+      "10",
+      "20",
+      "30"
+    ],
+    "correctAnswer": "20",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Why does 1[p] work in C?",
+    "options": [
+      "Because array subscripting arr[i] is defined as *(arr + i), which is commutative: *(i + arr)",
+      "It is a special compiler hack only for pointers",
+      "It is invalid C and will fail to compile",
+      "It adds 1 to the pointer value permanently"
+    ],
+    "correctAnswer": "Because array subscripting arr[i] is defined as *(arr + i), which is commutative: *(i + arr)",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 5; int *p = &x; void *vp = p; int *p2 = vp; printf(\"%d\", *p2);",
+    "options": [
+      "5",
+      "Compilation error because void* cannot be assigned to int* without explicit cast in C++ (though valid in C)",
+      "Segmentation fault",
+      "Garbage value"
+    ],
+    "correctAnswer": "5",
+    "topic": "Void Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a 'smart pointer' concept in languages like C++?",
+    "options": [
+      "A pointer that knows how to compile code",
+      "An abstract data type that simulates a pointer while handling automatic resource management (like deletion)",
+      "A pointer that points to artificial intelligence models",
+      "A pointer that cannot be dereferenced incorrectly"
+    ],
+    "correctAnswer": "An abstract data type that simulates a pointer while handling automatic resource management (like deletion)",
+    "topic": "Smart Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does a double free bug refer to?",
+    "options": [
+      "Freeing a memory block twice using free(), which corrupts the memory allocator's metadata",
+      "Allocating memory twice",
+      "Using two pointers for the same variable",
+      "Dereferencing a NULL pointer twice"
+    ],
+    "correctAnswer": "Freeing a memory block twice using free(), which corrupts the memory allocator's metadata",
+    "topic": "Memory Management Bugs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is heap corruption usually caused by?",
+    "options": [
+      "Writing past the bounds of dynamically allocated memory (buffer overflow)",
+      "Using NULL pointers",
+      "Declaring too many local variables",
+      "Reading from const pointers"
+    ],
+    "correctAnswer": "Writing past the bounds of dynamically allocated memory (buffer overflow)",
+    "topic": "Memory Management Bugs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: char *p = \"Hello\"; char *q = p + 1; printf(\"%ld\", q - p);",
+    "options": [
+      "1",
+      "4",
+      "8",
+      "Depends on string length"
+    ],
+    "correctAnswer": "1",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int a[3] = {10, 20, 30}; int (*p)[3] = &a; printf(\"%d\", *(*p + 1));",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "Address of a[1]"
+    ],
+    "correctAnswer": "20",
+    "topic": "Pointer to an Array",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the 'restrict' keyword allow the compiler to do?",
+    "options": [
+      "Perform aggressive optimizations assuming no pointer aliasing exists for that pointer",
+      "Prevent the pointer from being freed",
+      "Automatically initialize the pointer to NULL",
+      "Enforce thread safety"
+    ],
+    "correctAnswer": "Perform aggressive optimizations assuming no pointer aliasing exists for that pointer",
+    "topic": "Restrict Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What happens if you perform pointer arithmetic outside the bounds of an array (excluding 1 position past the end)?",
+    "options": [
+      "It automatically wraps around",
+      "It results in undefined behavior",
+      "It safely returns NULL",
+      "It allocates new memory"
+    ],
+    "correctAnswer": "It results in undefined behavior",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Can you take the address of a register variable in C (&var)?",
+    "options": [
+      "Yes, always",
+      "No, because register variables may be stored in CPU registers and thus may not have a memory address",
+      "Only in C99 and later",
+      "Yes, but it returns 0"
+    ],
+    "correctAnswer": "No, because register variables may be stored in CPU registers and thus may not have a memory address",
+    "topic": "Storage Class Specifiers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 10; int *p = &x; int **pp = &p; ***pp = 20; (Assuming ***pp is valid syntax for this example)",
+    "options": [
+      "Compilation error due to excessive indirection",
+      "20",
+      "10",
+      "Segmentation fault"
+    ],
+    "correctAnswer": "Compilation error due to excessive indirection",
+    "topic": "Multiple Indirection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 10; int *p = &x; int **pp = &p; **pp = 20; printf(\"%d\", x);",
+    "options": [
+      "10",
+      "20",
+      "Address of x",
+      "Compilation error"
+    ],
+    "correctAnswer": "20",
+    "topic": "Multiple Indirection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does a function returning a pointer to a local static variable guarantee?",
+    "options": [
+      "The pointer will be dangling",
+      "The pointer remains valid because static variables persist throughout the program's lifetime",
+      "The memory will be automatically freed",
+      "It will cause a stack overflow"
+    ],
+    "correctAnswer": "The pointer remains valid because static variables persist throughout the program's lifetime",
+    "topic": "Storage Class Specifiers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Which of the following describes the behavior of subtracting two pointers pointing to different members of the same struct?",
+    "options": [
+      "It yields the exact number of bytes between them",
+      "It yields the number of struct members between them",
+      "It results in undefined behavior (they must point to elements of the same array)",
+      "It is guaranteed to return 0"
+    ],
+    "correctAnswer": "It results in undefined behavior (they must point to elements of the same array)",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int arr[3] = {1, 2, 3}; int *p = arr; printf(\"%p\", p + 5);",
+    "options": [
+      "Address 5 integers past arr (valid to compute, but dereferencing is undefined behavior)",
+      "Segmentation fault immediately upon calculation",
+      "Compilation error",
+      "NULL"
+    ],
+    "correctAnswer": "Address 5 integers past arr (valid to compute, but dereferencing is undefined behavior)",
+    "topic": "Pointer Arithmetic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the purpose of casting a pointer to (uintptr_t) in C?",
+    "options": [
+      "To convert a pointer to an integer type of sufficient size to hold a pointer, useful for bitwise manipulation or debugging addresses",
+      "To allocate memory on the heap",
+      "To convert a float to an int pointer",
+      "To free memory safely"
+    ],
+    "correctAnswer": "To convert a pointer to an integer type of sufficient size to hold a pointer, useful for bitwise manipulation or debugging addresses",
+    "topic": "Advanced Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the primary risk of using uninitialized function pointers?",
+    "options": [
+      "Memory leak",
+      "Jumping to a random memory address upon invocation, leading to an immediate crash or security exploit",
+      "Infinite recursion",
+      "Data corruption on the heap"
+    ],
+    "correctAnswer": "Jumping to a random memory address upon invocation, leading to an immediate crash or security exploit",
+    "topic": "Function Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Consider: int x = 10; int *p = &x; What is the value of expression sizeof(*p)?",
+    "options": [
+      "Size of pointer (4 or 8 bytes)",
+      "Size of int (4 bytes)",
+      "Size of x's value (10 bytes)",
+      "Compilation error"
+    ],
+    "correctAnswer": "Size of int (4 bytes)",
+    "topic": "Sizeof Operator",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "Why does sizeof(*p) not evaluate the expression inside *p at runtime?",
+    "options": [
+      "Because sizeof is a compile-time operator evaluated based on the static type of the expression",
+      "Because pointers cannot be evaluated at runtime",
+      "Because *p is always evaluated to 0 at compile time",
+      "It actually does evaluate at runtime in modern C"
+    ],
+    "correctAnswer": "Because sizeof is a compile-time operator evaluated based on the static type of the expression",
+    "topic": "Sizeof Operator",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int x = 10; int *p = NULL; int *q = &x; printf(\"%d\", p ? *p : *q);",
+    "options": [
+      "10",
+      "0",
+      "NULL",
+      "Segmentation fault"
+    ],
+    "correctAnswer": "10",
+    "topic": "NULL Pointers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is a 'pointer escape' in compiler optimization terminology?",
+    "options": [
+      "When a pointer's address is stored globally or passed to an unknown function, preventing the compiler from optimizing its storage to a register",
+      "When a pointer is freed",
+      "When a pointer equals NULL",
+      "When pointer arithmetic overflows"
+    ],
+    "correctAnswer": "When a pointer's address is stored globally or passed to an unknown function, preventing the compiler from optimizing its storage to a register",
+    "topic": "Compiler Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What does the expression *ptr++ evaluate to in terms of operator precedence and associativity?",
+    "options": [
+      "It dereferences the original pointer, then increments the pointer itself",
+      "It increments the pointer first, then dereferences",
+      "It increments the value pointed to",
+      "It causes a compilation error"
+    ],
+    "correctAnswer": "It dereferences the original pointer, then increments the pointer itself",
+    "topic": "Operator Precedence",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "How does member alignment and padding affect pointers inside structures?",
+    "options": [
+      "Pointers may be placed at specific byte boundaries (e.g., 4 or 8-byte aligned), creating padding bytes in the struct",
+      "Padding has no effect on pointers",
+      "Pointers are always stored at offset 0",
+      "Padding eliminates pointers entirely"
+    ],
+    "correctAnswer": "Pointers may be placed at specific byte boundaries (e.g., 4 or 8-byte aligned), creating padding bytes in the struct",
+    "topic": "Struct Alignment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pointers",
+    "question": "What is the output of: int a = 5; int *p = &a; int **pp = &p; printf(\"%p %p\", p, *pp);",
+    "options": [
+      "Two different memory addresses",
+      "The exact same memory address (address of a)",
+      "Compilation error",
+      "Garbage values"
+    ],
+    "correctAnswer": "The exact same memory address (address of a)",
+    "topic": "Multiple Indirection",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

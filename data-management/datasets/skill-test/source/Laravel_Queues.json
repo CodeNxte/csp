@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which configuration file is used to set up queue connections in Laravel?",
+    "options": [
+      "queue.php",
+      "database.php",
+      "services.php",
+      "app.php"
+    ],
+    "correctAnswer": "queue.php",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which Artisan command is used to start processing queued jobs?",
+    "options": [
+      "php artisan queue:start",
+      "php artisan queue:work",
+      "php artisan queue:run",
+      "php artisan job:work"
+    ],
+    "correctAnswer": "php artisan queue:work",
+    "topic": "Workers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What interface must a class implement to be dispatchable as a queued job in Laravel?",
+    "options": [
+      "ShouldQueue",
+      "IsQueued",
+      "Queueable",
+      "RunOnQueue"
+    ],
+    "correctAnswer": "ShouldQueue",
+    "topic": "Jobs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which helper function can be used to dispatch a job to the queue?",
+    "options": [
+      "dispatch()",
+      "queue()",
+      "push()",
+      "send()"
+    ],
+    "correctAnswer": "dispatch()",
+    "topic": "Dispatching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which driver is set by default for queues in a fresh Laravel installation?",
+    "options": [
+      "database",
+      "redis",
+      "sync",
+      "sqs"
+    ],
+    "correctAnswer": "sync",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What Artisan command is used to create a new job class?",
+    "options": [
+      "php artisan make:job",
+      "php artisan make:queue",
+      "php artisan queue:make",
+      "php artisan job:create"
+    ],
+    "correctAnswer": "php artisan make:job",
+    "topic": "Jobs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method is automatically called when a job is processed by the queue worker?",
+    "options": [
+      "handle()",
+      "process()",
+      "run()",
+      "execute()"
+    ],
+    "correctAnswer": "handle()",
+    "topic": "Jobs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How can you push a closure directly onto the queue?",
+    "options": [
+      "Queue::closure()",
+      "Queue::push()",
+      "Queue::create()",
+      "dispatch(function () { ... })"
+    ],
+    "correctAnswer": "dispatch(function () { ... })",
+    "topic": "Dispatching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which Artisan command deletes all jobs from the specified queue?",
+    "options": [
+      "php artisan queue:clear",
+      "php artisan queue:flush",
+      "php artisan queue:purge",
+      "php artisan queue:forget"
+    ],
+    "correctAnswer": "php artisan queue:clear",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which trait is commonly included in queued jobs to provide easy access to constructor property promotion and queue features?",
+    "options": [
+      "Dispatchable",
+      "Queueable",
+      "InteractsWithQueue",
+      "SerializesModels"
+    ],
+    "correctAnswer": "Dispatchable",
+    "topic": "Jobs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What Artisan command displays a table of all failed queue jobs?",
+    "options": [
+      "php artisan queue:failed",
+      "php artisan queue:errors",
+      "php artisan job:failed",
+      "php artisan queue:show-failed"
+    ],
+    "correctAnswer": "php artisan queue:failed",
+    "topic": "Failed Jobs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method on a dispatched job allows you to specify a delay before it is processed?",
+    "options": [
+      "later()",
+      "delay()",
+      "wait()",
+      "postpone()"
+    ],
+    "correctAnswer": "delay()",
+    "topic": "Dispatching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which configuration option in queue.php defines the default queue name?",
+    "options": [
+      "queue",
+      "default",
+      "name",
+      "pipeline"
+    ],
+    "correctAnswer": "queue",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How do you retry a specific failed job using its ID?",
+    "options": [
+      "php artisan queue:retry {id}",
+      "php artisan queue:restart {id}",
+      "php artisan queue:redo {id}",
+      "php artisan job:retry {id}"
+    ],
+    "correctAnswer": "php artisan queue:retry {id}",
+    "topic": "Failed Jobs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which Artisan command tells all queue workers to restart after their current job finishes?",
+    "options": [
+      "php artisan queue:restart",
+      "php artisan queue:reboot",
+      "php artisan queue:refresh",
+      "php artisan queue:reload"
+    ],
+    "correctAnswer": "php artisan queue:restart",
+    "topic": "Workers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which trait allows Eloquent models passed to a job constructor to be automatically re-retrieved from the database when the job runs?",
+    "options": [
+      "SerializesModels",
+      "Queueable",
+      "InteractsWithQueue",
+      "DatabaseModel"
+    ],
+    "correctAnswer": "SerializesModels",
+    "topic": "Jobs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What is the purpose of the 'tries' property on a queued job class?",
+    "options": [
+      "Defines maximum number of times a job may be attempted",
+      "Defines timeout in seconds",
+      "Defines priority level",
+      "Defines number of workers"
+    ],
+    "correctAnswer": "Defines maximum number of times a job may be attempted",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method can be defined on a job to specify backoff delays between retry attempts?",
+    "options": [
+      "backoff()",
+      "retryAfter()",
+      "delaySchedule()",
+      "waitInterval()"
+    ],
+    "correctAnswer": "backoff()",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How do you specify that a job should only be processed by one worker at a time across the entire application using Redis?",
+    "options": [
+      "ShouldUnique",
+      "WithoutOverlapping",
+      "UniqueFor",
+      "ShouldBeUnique"
+    ],
+    "correctAnswer": "ShouldBeUnique",
+    "topic": "Unique Jobs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which Artisan command creates the migration file for Laravel's database queue tables?",
+    "options": [
+      "php artisan queue:table",
+      "php artisan make:queue-table",
+      "php artisan queue:migration",
+      "php artisan database:queue"
+    ],
+    "correctAnswer": "php artisan queue:table",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What method can you call on the Queue facade to execute a job immediately without queuing it, regardless of the ShouldQueue interface?",
+    "options": [
+      "Queue::marshal()",
+      "Queue::now()",
+      "Queue::dispatchSync()",
+      "Queue::pushSync()"
+    ],
+    "correctAnswer": "Queue::dispatchSync()",
+    "topic": "Dispatching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method is available via the InteractsWithQueue trait to manually release a job back onto the queue?",
+    "options": [
+      "$this->release()",
+      "$this->retry()",
+      "$this->pushBack()",
+      "$this->return()"
+    ],
+    "correctAnswer": "$this->release()",
+    "topic": "Job Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How can you specify the number of seconds a job can run before the worker timing it out?",
+    "options": [
+      "Public $timeout property",
+      "Public $maxTime property",
+      "Public $duration property",
+      "Public $runLimit property"
+    ],
+    "correctAnswer": "Public $timeout property",
+    "topic": "Workers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method should be implemented in a job to handle cleanup or failure procedures when all retry attempts have been exhausted?",
+    "options": [
+      "failed()",
+      "catch()",
+      "error()",
+      "handleFailure()"
+    ],
+    "correctAnswer": "failed()",
+    "topic": "Failed Jobs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How do you chain multiple jobs together so that subsequent jobs only run if the previous job succeeds?",
+    "options": [
+      "Bus::chain([...])",
+      "Queue::chain([...])",
+      "Job::chain([...])",
+      "Chain::dispatch([...])"
+    ],
+    "correctAnswer": "Bus::chain([...])",
+    "topic": "Job Chaining",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What method on the queue worker allows it to process a single job and then exit?",
+    "options": [
+      "php artisan queue:work --once",
+      "php artisan queue:listen --once",
+      "php artisan queue:single",
+      "php artisan queue:work --stop"
+    ],
+    "correctAnswer": "php artisan queue:work --once",
+    "topic": "Workers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which Artisan command creates the migration file for Laravel's failed job table?",
+    "options": [
+      "php artisan queue:failed-table",
+      "php artisan failed:table",
+      "php artisan make:failed-job",
+      "php artisan queue:failed-migration"
+    ],
+    "correctAnswer": "php artisan queue:failed-table",
+    "topic": "Failed Jobs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How can you restrict a queue worker to only process jobs from a specific queue name?",
+    "options": [
+      "php artisan queue:work --queue=name",
+      "php artisan queue:work --name=queue",
+      "php artisan queue:work --only=name",
+      "php artisan queue:work --filter=name"
+    ],
+    "correctAnswer": "php artisan queue:work --queue=name",
+    "topic": "Workers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What is the primary difference between `queue:work` and `queue:listen`?",
+    "options": [
+      "queue:work reboots the framework on every job, while queue:listen stays alive in memory for better performance.",
+      "queue:work stays alive in memory and reuses the loaded framework, while queue:listen spawns a new PHP process for every job.",
+      "queue:listen only works with Redis, while queue:work works with database.",
+      "There is no functional difference."
+    ],
+    "correctAnswer": "queue:work stays alive in memory and reuses the loaded framework, while queue:listen spawns a new PHP process for every job.",
+    "topic": "Workers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How do you dispatch a batch of jobs simultaneously and track their progress in Laravel?",
+    "options": [
+      "Bus::batch([...])",
+      "Queue::batch([...])",
+      "Batch::dispatch([...])",
+      "Job::batch([...])"
+    ],
+    "correctAnswer": "Bus::batch([...])",
+    "topic": "Batching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How can you configure a custom unique lock release time for a job implementing `ShouldBeUnique`?",
+    "options": [
+      "public $uniqueFor = 3600;",
+      "public $lockExpires = 3600;",
+      "public $uniqueTimeout = 3600;",
+      "public $cacheLock = 3600;"
+    ],
+    "correctAnswer": "public $uniqueFor = 3600;",
+    "topic": "Unique Jobs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method allows you to define a custom cache driver specifically for unique jobs implementing `ShouldBeUnique`?",
+    "options": [
+      "uniqueVia()",
+      "cacheDriver()",
+      "viaCache()",
+      "uniqueCache()"
+    ],
+    "correctAnswer": "uniqueVia()",
+    "topic": "Unique Jobs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "When building custom queue batch repositories, what interface must the batch repository implement?",
+    "options": [
+      "BatchRepositoryInterface",
+      "DatabaseBatchRepository",
+      "BatchStoreInterface",
+      "BatchRepository"
+    ],
+    "correctAnswer": "BatchRepositoryInterface",
+    "topic": "Batching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How do you catch exceptions that occur during a specific batch processing workflow within the batch definition?",
+    "options": [
+      "$batch->catch(function ($batch, $e) { ... })",
+      "Batch::catch(function ($e) { ... })",
+      "public function catch($e)",
+      "$batch->onFailure(function ($e) { ... })"
+    ],
+    "correctAnswer": "$batch->catch(function ($batch, $e) { ... })",
+    "topic": "Batching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method can be used inside a job to determine the number of times the current job has been attempted?",
+    "options": [
+      "$this->attempts()",
+      "Queue::attempts()",
+      "$this->job->attempts()",
+      "$this->retryCount()"
+    ],
+    "correctAnswer": "$this->attempts()",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How can you prevent a queue worker from consuming all available RAM by setting a memory limit of 512 megabytes?",
+    "options": [
+      "php artisan queue:work --memory=512",
+      "php artisan queue:work --ram=512",
+      "php artisan queue:work --max-memory=512",
+      "php artisan queue:work --limit=512"
+    ],
+    "correctAnswer": "php artisan queue:work --memory=512",
+    "topic": "Workers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which method allows you to specify custom middleware that should wrap job execution?",
+    "options": [
+      "middleware()",
+      "through()",
+      "pipes()",
+      "intercept()"
+    ],
+    "correctAnswer": "middleware()",
+    "topic": "Job Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How do you rate limit job execution using the built-in Redis rate limiting middleware?",
+    "options": [
+      "new RateLimited('key')",
+      "Redis::throttle('key')->allow(10)->every(60)",
+      "ThrottleRequests::using('key')",
+      "new ThrottlesExceptions()"
+    ],
+    "correctAnswer": "Redis::throttle('key')->allow(10)->every(60)",
+    "topic": "Job Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What happens to a queued job when the worker executing it encounters a fatal PHP error (like running out of memory)?",
+    "options": [
+      "The job automatically fails and moves to the failed jobs table immediately.",
+      "The job remains marked as reserved indefinitely unless a timeout occurs and it is manually retried.",
+      "The job is automatically retried by the same worker process.",
+      "The job is silently dropped from the queue."
+    ],
+    "correctAnswer": "The job remains marked as reserved indefinitely unless a timeout occurs and it is manually retried.",
+    "topic": "Workers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How can you register a custom queue connector via a service provider?",
+    "options": [
+      "Queue::extend('driver', function () { ... })",
+      "Queue::addConnector('driver', function () { ... })",
+      "Queue::register('driver', function () { ... })",
+      "Queue::resolver('driver', function () { ... })"
+    ],
+    "correctAnswer": "Queue::extend('driver', function () { ... })",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which configuration key in queue.php defines the connection to use when a job fails?",
+    "options": [
+      "fail.connection",
+      "failed.database",
+      "failed.connection",
+      "queue.failed.connection"
+    ],
+    "correctAnswer": "failed.connection",
+    "topic": "Failed Jobs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How do you configure a job to use a specific queue connection dynamically when dispatching?",
+    "options": [
+      "$job->onConnection('redis')",
+      "Queue::connection('redis')->push($job)",
+      "Both options are correct",
+      "Neither option is correct"
+    ],
+    "correctAnswer": "Both options are correct",
+    "topic": "Dispatching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "What method must a custom job middleware class implement to intercept job execution?",
+    "options": [
+      "handle($job, $next)",
+      "process($job, $next)",
+      "invoke($job, $next)",
+      "run($job, $next)"
+    ],
+    "correctAnswer": "handle($job, $next)",
+    "topic": "Job Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "How can you prevent a batch from continuing execution if one of its member jobs fails?",
+    "options": [
+      "$batch->allowFailures(false)",
+      "$batch->stopOnFailure()",
+      "$batch->cancelOnFailure()",
+      "$batch->abortOnFailure()"
+    ],
+    "correctAnswer": "$batch->allowFailures(false)",
+    "topic": "Batching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Laravel Queues",
+    "question": "Which interface must custom failed job loggers implement to store failed jobs in a custom storage backend?",
+    "options": [
+      "FailedJobProviderInterface",
+      "FailedJobLoggerInterface",
+      "JobFailureHandlerInterface",
+      "QueueFailureInterface"
+    ],
+    "correctAnswer": "FailedJobProviderInterface",
+    "topic": "Failed Jobs",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

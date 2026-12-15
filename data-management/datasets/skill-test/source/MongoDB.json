@@ -1,0 +1,2032 @@
+[
+  {
+    "skillName": "MongoDB",
+    "question": "What is MongoDB primarily classified as?",
+    "options": [
+      "Relational Database Management System",
+      "Document-oriented Database",
+      "Key-Value Store",
+      "Graph Database"
+    ],
+    "correctAnswer": "Document-oriented Database",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "In MongoDB, data is stored in what format?",
+    "options": [
+      "XML",
+      "BSON",
+      "CSV",
+      "YAML"
+    ],
+    "correctAnswer": "BSON",
+    "topic": "Data Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does BSON stand for?",
+    "options": [
+      "Binary JavaScript Object Notation",
+      "Basic Serialized Object Notation",
+      "Binary JSON",
+      "Better Structured Object Notation"
+    ],
+    "correctAnswer": "Binary JSON",
+    "topic": "Data Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which of the following is equivalent to a table in a relational database?",
+    "options": [
+      "Document",
+      "Collection",
+      "Database",
+      "Field"
+    ],
+    "correctAnswer": "Collection",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which of the following is equivalent to a row in a relational database?",
+    "options": [
+      "Collection",
+      "Document",
+      "Key",
+      "Index"
+    ],
+    "correctAnswer": "Document",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which of the following is equivalent to a column in a relational database?",
+    "options": [
+      "Field",
+      "Document",
+      "Collection",
+      "Database"
+    ],
+    "correctAnswer": "Field",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the default port number for MongoDB?",
+    "options": [
+      "8080",
+      "3306",
+      "27017",
+      "5432"
+    ],
+    "correctAnswer": "27017",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which command is used to switch to a database or create a new one if it doesn't exist?",
+    "options": [
+      "use <database>",
+      "switch <database>",
+      "database <database>",
+      "connect <database>"
+    ],
+    "correctAnswer": "use <database>",
+    "topic": "Shell Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method is used to insert a single document into a collection?",
+    "options": [
+      "insertOne()",
+      "addOne()",
+      "saveOne()",
+      "insertDocument()"
+    ],
+    "correctAnswer": "insertOne()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method is used to retrieve all documents from a collection?",
+    "options": [
+      "db.collection.getAll()",
+      "db.collection.find()",
+      "db.collection.select()",
+      "db.collection.query()"
+    ],
+    "correctAnswer": "db.collection.find()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the default data type for the unique identifier field (_id) in MongoDB?",
+    "options": [
+      "String",
+      "Integer",
+      "ObjectId",
+      "UUID"
+    ],
+    "correctAnswer": "ObjectId",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which command lists all the databases in the MongoDB server?",
+    "options": [
+      "show dbs",
+      "list databases",
+      "show databases",
+      "db.listDatabases()"
+    ],
+    "correctAnswer": "show dbs",
+    "topic": "Shell Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which command lists all collections in the current database?",
+    "options": [
+      "show tables",
+      "show collections",
+      "list collections",
+      "db.getCollections()"
+    ],
+    "correctAnswer": "show collections",
+    "topic": "Shell Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method is used to delete a collection in MongoDB?",
+    "options": [
+      "db.collection.remove()",
+      "db.collection.drop()",
+      "db.collection.delete()",
+      "db.collection.clear()"
+    ],
+    "correctAnswer": "db.collection.drop()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How do you limit the number of documents returned in a query?",
+    "options": [
+      "limit()",
+      "setMax()",
+      "take()",
+      "size()"
+    ],
+    "correctAnswer": "limit()",
+    "topic": "Query Modifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How do you skip a specific number of documents in a query result?",
+    "options": [
+      "offset()",
+      "skip()",
+      "jump()",
+      "ignore()"
+    ],
+    "correctAnswer": "skip()",
+    "topic": "Query Modifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method is used to sort the results of a query?",
+    "options": [
+      "orderBy()",
+      "sort()",
+      "order()",
+      "arrange()"
+    ],
+    "correctAnswer": "sort()",
+    "topic": "Query Modifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What command is used to count the number of documents in a collection?",
+    "options": [
+      "db.collection.countDocuments()",
+      "db.collection.size()",
+      "db.collection.length()",
+      "db.collection.total()"
+    ],
+    "correctAnswer": "db.collection.countDocuments()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method updates a single document matching a specified filter?",
+    "options": [
+      "updateMany()",
+      "updateOne()",
+      "modifyOne()",
+      "changeOne()"
+    ],
+    "correctAnswer": "updateOne()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which update operator is used to set the value of a field?",
+    "options": [
+      "$change",
+      "$set",
+      "$update",
+      "$modify"
+    ],
+    "correctAnswer": "$set",
+    "topic": "Update Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which update operator is used to remove a field from a document?",
+    "options": [
+      "$remove",
+      "$delete",
+      "$unset",
+      "$clear"
+    ],
+    "correctAnswer": "$unset",
+    "topic": "Update Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator is used to match values greater than a specified value?",
+    "options": [
+      "$gt",
+      "$gte",
+      "$greater",
+      "$high"
+    ],
+    "correctAnswer": "$gt",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator is used to match values less than a specified value?",
+    "options": [
+      "$lt",
+      "$lte",
+      "$lower",
+      "$under"
+    ],
+    "correctAnswer": "$lt",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator specifies an logical OR operation on an array of expressions?",
+    "options": [
+      "$and",
+      "$or",
+      "$nor",
+      "$not"
+    ],
+    "correctAnswer": "$or",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator specifies a logical AND operation on an array of expressions?",
+    "options": [
+      "$and",
+      "$or",
+      "$both",
+      "$all"
+    ],
+    "correctAnswer": "$and",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the maximum size of a BSON document in MongoDB?",
+    "options": [
+      "4 MB",
+      "8 MB",
+      "16 MB",
+      "32 MB"
+    ],
+    "correctAnswer": "16 MB",
+    "topic": "Limitations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method is used to delete a single document?",
+    "options": [
+      "deleteOne()",
+      "removeOne()",
+      "dropOne()",
+      "clearOne()"
+    ],
+    "correctAnswer": "deleteOne()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which tool provides a graphical user interface (GUI) for MongoDB?",
+    "options": [
+      "MongoDB Compass",
+      "MongoTerminal",
+      "RoboGUI",
+      "MongoVisual"
+    ],
+    "correctAnswer": "MongoDB Compass",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What command-line tool is used to import data into MongoDB?",
+    "options": [
+      "mongoimport",
+      "mongoload",
+      "mongopush",
+      "mongo-in"
+    ],
+    "correctAnswer": "mongoimport",
+    "topic": "Backup and Restore",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What command-line tool is used to export data from MongoDB?",
+    "options": [
+      "mongoexport",
+      "mongodump",
+      "mongoget",
+      "mongoout"
+    ],
+    "correctAnswer": "mongoexport",
+    "topic": "Backup and Restore",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What tool is used to create a binary backup of a MongoDB database?",
+    "options": [
+      "mongobackup",
+      "mongodump",
+      "mongosave",
+      "mongostore"
+    ],
+    "correctAnswer": "mongodump",
+    "topic": "Backup and Restore",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What tool is used to restore a binary backup created by mongodump?",
+    "options": [
+      "mongorestore",
+      "mongoload",
+      "mongorecover",
+      "mongoimport"
+    ],
+    "correctAnswer": "mongorestore",
+    "topic": "Backup and Restore",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method is used to create an index on a collection?",
+    "options": [
+      "db.collection.addIndex()",
+      "db.collection.createIndex()",
+      "db.collection.makeIndex()",
+      "db.collection.index()"
+    ],
+    "correctAnswer": "db.collection.createIndex()",
+    "topic": "Indexing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method displays all indexes existing on a collection?",
+    "options": [
+      "db.collection.getIndexes()",
+      "db.collection.listIndexes()",
+      "db.collection.showIndexes()",
+      "db.collection.findIndexes()"
+    ],
+    "correctAnswer": "db.collection.getIndexes()",
+    "topic": "Indexing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the name of the background daemon process for MongoDB?",
+    "options": [
+      "mongod",
+      "mongos",
+      "mongoconfig",
+      "mongoadm"
+    ],
+    "correctAnswer": "mongod",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the name of the routing and coordination service daemon for sharded clusters?",
+    "options": [
+      "mongod",
+      "mongos",
+      "mongorouter",
+      "mongoshard"
+    ],
+    "correctAnswer": "mongos",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator matches any of the values specified in an array?",
+    "options": [
+      "$in",
+      "$any",
+      "$matches",
+      "$contains"
+    ],
+    "correctAnswer": "$in",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator matches values that do not exist in the specified array?",
+    "options": [
+      "$notIn",
+      "$nin",
+      "$except",
+      "$exclude"
+    ],
+    "correctAnswer": "$nin",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator is used to check if a field exists?",
+    "options": [
+      "$exist",
+      "$hasField",
+      "$exists",
+      "$present"
+    ],
+    "correctAnswer": "$exists",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator evaluates the data type of a field?",
+    "options": [
+      "$type",
+      "$kind",
+      "$checkType",
+      "$typeof"
+    ],
+    "correctAnswer": "$type",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How do you write a comment in the MongoDB shell?",
+    "options": [
+      "// or /* ... */",
+      "#",
+      "--",
+      "rem"
+    ],
+    "correctAnswer": "// or /* ... */",
+    "topic": "Shell",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method prints the current database name in the shell?",
+    "options": [
+      "db",
+      "printDb()",
+      "getCurrentDb()",
+      "show current"
+    ],
+    "correctAnswer": "db",
+    "topic": "Shell Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method is used to insert multiple documents at once?",
+    "options": [
+      "insertMany()",
+      "insertBatch()",
+      "addMany()",
+      "saveMany()"
+    ],
+    "correctAnswer": "insertMany()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method updates multiple documents matching a filter?",
+    "options": [
+      "updateAll()",
+      "updateMany()",
+      "modifyMany()",
+      "changeMany()"
+    ],
+    "correctAnswer": "updateMany()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method deletes multiple documents matching a filter?",
+    "options": [
+      "deleteAll()",
+      "deleteMany()",
+      "removeMany()",
+      "dropMany()"
+    ],
+    "correctAnswer": "deleteMany()",
+    "topic": "CRUD Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the primary official modern shell for MongoDB?",
+    "options": [
+      "mongo",
+      "mongosh",
+      "mongoshell",
+      "node-mongo"
+    ],
+    "correctAnswer": "mongosh",
+    "topic": "Shell",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator performs a logical NOT operation on a query expression?",
+    "options": [
+      "$not",
+      "$negate",
+      "$inverse",
+      "$bad"
+    ],
+    "correctAnswer": "$not",
+    "topic": "Query Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method helps inspect the performance of a query by returning query execution statistics?",
+    "options": [
+      "stats()",
+      "explain()",
+      "analyze()",
+      "inspect()"
+    ],
+    "correctAnswer": "explain()",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What command provides statistics about a database?",
+    "options": [
+      "db.stats()",
+      "db.info()",
+      "show stats",
+      "db.status()"
+    ],
+    "correctAnswer": "db.stats()",
+    "topic": "Administration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which method provides statistics for a specific collection?",
+    "options": [
+      "db.collection.stats()",
+      "db.collection.info()",
+      "db.collection.status()",
+      "show collectionStats"
+    ],
+    "correctAnswer": "db.collection.stats()",
+    "topic": "Administration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a replica set in MongoDB?",
+    "options": [
+      "A backup mechanism using snapshots",
+      "A group of mongod processes that maintain the same data set",
+      "A collection of read-only databases distributed globally",
+      "A pool of database connection strings"
+    ],
+    "correctAnswer": "A group of mongod processes that maintain the same data set",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the minimum number of nodes required for a basic functional replica set to achieve automatic failover?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What role does an arbiter node play in a replica set?",
+    "options": [
+      "It holds a full secondary copy of data and serves read requests.",
+      "It participates in elections to break ties but does not hold data.",
+      "It acts as a primary when the main primary fails.",
+      "It acts as a router for sharded collections."
+    ],
+    "correctAnswer": "It participates in elections to break ties but does not hold data.",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is sharding in MongoDB?",
+    "options": [
+      "Splitting collections across multiple databases on the same server",
+      "Distributing data across multiple machines",
+      "Replicating data across multiple zones for backup",
+      "Compressing documents to fit within the 16MB limit"
+    ],
+    "correctAnswer": "Distributing data across multiple machines",
+    "topic": "Sharding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What are the two main strategies for choosing a shard key in MongoDB?",
+    "options": [
+      "Hashed and Ranged",
+      "Hashed and Indexed",
+      "Static and Dynamic",
+      "Primary and Secondary"
+    ],
+    "correctAnswer": "Hashed and Ranged",
+    "topic": "Sharding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the aggregation framework in MongoDB?",
+    "options": [
+      "To enforce relational foreign key constraints",
+      "To process data records and return computed results",
+      "To automatically index all fields in a collection",
+      "To backup data in real-time"
+    ],
+    "correctAnswer": "To process data records and return computed results",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "In an aggregation pipeline, which stage filters documents to pass only the documents that match the specified condition(s) to the next stage?",
+    "options": [
+      "$project",
+      "$match",
+      "$filter",
+      "$group"
+    ],
+    "correctAnswer": "$match",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "In an aggregation pipeline, which stage is used to reshape documents, add new fields, or remove existing fields?",
+    "options": [
+      "$match",
+      "$group",
+      "$project",
+      "$transform"
+    ],
+    "correctAnswer": "$project",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "In an aggregation pipeline, which stage groups documents by a specified expression and outputs a document for each distinct grouping?",
+    "options": [
+      "$aggregate",
+      "$collect",
+      "$group",
+      "$bucket"
+    ],
+    "correctAnswer": "$group",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which aggregation stage performs a left outer join to an unsharded collection in the same database?",
+    "options": [
+      "$join",
+      "$lookup",
+      "$connect",
+      "$merge"
+    ],
+    "correctAnswer": "$lookup",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does the $unwind stage do in an aggregation pipeline?",
+    "options": [
+      "Flattens an array field from the input documents to output a document for each element",
+      "Combines multiple documents into a single nested array",
+      "Sorts array elements in reverse order",
+      "Removes duplicate documents from the pipeline"
+    ],
+    "correctAnswer": "Flattens an array field from the input documents to output a document for each element",
+    "topic": "Aggregation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a covered query in MongoDB?",
+    "options": [
+      "A query that is protected by authentication roles",
+      "A query where all fields requested are part of an index, and the index satisfies the entire query without fetching documents from disk",
+      "A query wrapped in a try-catch block",
+      "A query that uses $regex across multiple collections"
+    ],
+    "correctAnswer": "A query where all fields requested are part of an index, and the index satisfies the entire query without fetching documents from disk",
+    "topic": "Indexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a compound index?",
+    "options": [
+      "An index created on a single field with multiple options",
+      "An index combining multiple fields of a document",
+      "An index that automatically shards data",
+      "An index formed by merging two collections"
+    ],
+    "correctAnswer": "An index combining multiple fields of a document",
+    "topic": "Indexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a TTL (Time-To-Live) index used for?",
+    "options": [
+      "Limiting query execution time",
+      "Automatically removing documents from a collection after a certain amount of time",
+      "Caching query results for faster retrieval",
+      "Measuring network latency between replica set nodes"
+    ],
+    "correctAnswer": "Automatically removing documents from a collection after a certain amount of time",
+    "topic": "Indexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does a wildcard index do?",
+    "options": [
+      "Indexes all fields in a collection automatically, including unknown or arbitrary fields",
+      "Allows searching using regular expressions exclusively",
+      "Speeds up $or queries across multiple databases",
+      "Allows wildcard characters in collection names"
+    ],
+    "correctAnswer": "Indexes all fields in a collection automatically, including unknown or arbitrary fields",
+    "topic": "Indexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a partial index?",
+    "options": [
+      "An index that only stores half of the collection data",
+      "An index that only indexes documents that meet a specified filter expression",
+      "An index built on a sub-document field instead of root fields",
+      "An index that is temporarily disabled during writes"
+    ],
+    "correctAnswer": "An index that only indexes documents that meet a specified filter expression",
+    "topic": "Indexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How do you specify a text index for full-text search?",
+    "options": [
+      "db.collection.createIndex({ field: 'search' })",
+      "db.collection.createIndex({ field: 'text' })",
+      "db.collection.createTextIndex('field')",
+      "db.collection.enableTextSearch('field')"
+    ],
+    "correctAnswer": "db.collection.createIndex({ field: 'text' })",
+    "topic": "Full-Text Search",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which operator is used to perform full-text searches in a query?",
+    "options": [
+      "$search",
+      "$text",
+      "$queryText",
+      "$findText"
+    ],
+    "correctAnswer": "$text",
+    "topic": "Full-Text Search",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How can you sort text search results by relevance score?",
+    "options": [
+      "Using .sort({ score: 1 })",
+      "Using .sort({ score: { $meta: 'textScore' } })",
+      "Using .sort({ relevance: -1 })",
+      "Text searches automatically sort by relevance without any modifier"
+    ],
+    "correctAnswer": "Using .sort({ score: { $meta: 'textScore' } })",
+    "topic": "Full-Text Search",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the $push update operator?",
+    "options": [
+      "Appends a specified value to an array",
+      "Pushes a new document to a separate collection",
+      "Increments a numeric field value",
+      "Replaces the entire array with a new array"
+    ],
+    "correctAnswer": "Appends a specified value to an array",
+    "topic": "Update Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does the $addToSet update operator do?",
+    "options": [
+      "Adds elements to an array only if they do not already exist, preventing duplicates",
+      "Adds a new index to a collection dynamically",
+      "Creates a new set-based collection",
+      "Appends elements to an array regardless of duplicates"
+    ],
+    "correctAnswer": "Adds elements to an array only if they do not already exist, preventing duplicates",
+    "topic": "Update Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which update operator removes all instances of a value from an existing array?",
+    "options": [
+      "$pop",
+      "$pull",
+      "$remove",
+      "$slice"
+    ],
+    "correctAnswer": "$pull",
+    "topic": "Update Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does the $pop update operator do?",
+    "options": [
+      "Removes the first or last item of an array",
+      "Removes a field from the document",
+      "Deletes the collection",
+      "Extracts a sub-document"
+    ],
+    "correctAnswer": "Removes the first or last item of an array",
+    "topic": "Update Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the upsert option in update operations?",
+    "options": [
+      "To update multiple documents concurrently",
+      "To update an existing document or insert a new one if no matching document exists",
+      "To rollback an update if validation fails",
+      "To encrypt sensitive fields during an update"
+    ],
+    "correctAnswer": "To update an existing document or insert a new one if no matching document exists",
+    "topic": "CRUD Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is change streams functionality used for?",
+    "options": [
+      "Streaming log files to disk",
+      "Allowing applications to access real-time data changes without complex tailing of oplogs",
+      "Converting relational streams into BSON streams",
+      "Transforming schema versions on the fly"
+    ],
+    "correctAnswer": "Allowing applications to access real-time data changes without complex tailing of oplogs",
+    "topic": "Change Streams",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the primary role of the WiredTiger storage engine?",
+    "options": [
+      "Managing network connections and load balancing",
+      "Providing concurrency control, compression, and data persistence on disk",
+      "Handling user authentication and role-based access control",
+      "Executing map-reduce jobs across distributed clusters"
+    ],
+    "correctAnswer": "Providing concurrency control, compression, and data persistence on disk",
+    "topic": "Storage Engines",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What default concurrency control mechanism does WiredTiger use at the document level?",
+    "options": [
+      "Table locks",
+      "Database locks",
+      "Multi-Version Concurrency Control (MVCC) and optimistic concurrency control",
+      "Exclusive pessimistic locking"
+    ],
+    "correctAnswer": "Multi-Version Concurrency Control (MVCC) and optimistic concurrency control",
+    "topic": "Storage Engines",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the role of JSON Schema validation in MongoDB?",
+    "options": [
+      "To validate JSON payloads sent over HTTP requests",
+      "To enforce structure and data type rules on documents in a collection during inserts and updates",
+      "To convert BSON documents back into standard JSON files",
+      "To automatically generate frontend form validation code"
+    ],
+    "correctAnswer": "To enforce structure and data type rules on documents in a collection during inserts and updates",
+    "topic": "Schema Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How do you apply validation rules to an existing collection?",
+    "options": [
+      "db.runCommand({ collMod: 'collectionName', validator: { ... } })",
+      "db.collection.validate({ ... })",
+      "db.setValidator('collectionName', { ... })",
+      "db.collection.setSchema({ ... })"
+    ],
+    "correctAnswer": "db.runCommand({ collMod: 'collectionName', validator: { ... } })",
+    "topic": "Schema Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of read preference in a replica set?",
+    "options": [
+      "It determines which nodes in a replica set client read operations are routed to",
+      "It specifies whether reads should be compressed over the wire",
+      "It sets the timeout limit for read queries",
+      "It prioritizes indexes for read performance"
+    ],
+    "correctAnswer": "It determines which nodes in a replica set client read operations are routed to",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which read preference mode directs reads exclusively to the primary node?",
+    "options": [
+      "primaryPreferred",
+      "primary",
+      "secondary",
+      "nearest"
+    ],
+    "correctAnswer": "primary",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does the 'secondaryPreferred' read preference do?",
+    "options": [
+      "Reads exclusively from secondaries, failing if none are available",
+      "Prefers reading from secondaries, but reads from the primary if no secondaries are available",
+      "Reads only from nodes with the lowest ping",
+      "Distributes reads randomly between primary and secondaries"
+    ],
+    "correctAnswer": "Prefers reading from secondaries, but reads from the primary if no secondaries are available",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is write concern in MongoDB?",
+    "options": [
+      "The level of encryption applied to write operations",
+      "The description of the acknowledgment requested from MongoDB for write operations",
+      "The maximum number of concurrent writes allowed",
+      "The priority given to write transactions over reads"
+    ],
+    "correctAnswer": "The description of the acknowledgment requested from MongoDB for write operations",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does a write concern of `{ w: 0 }` mean?",
+    "options": [
+      "The client receives acknowledgement once the data is written to disk on the primary.",
+      "The client does not receive any acknowledgment of the write operation.",
+      "The write is acknowledged only after all replica set members confirm.",
+      "The write operation is rejected."
+    ],
+    "correctAnswer": "The client does not receive any acknowledgment of the write operation.",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `j: true` option in write concern?",
+    "options": [
+      "Ensures the write operation is committed to the on-disk journal",
+      "Enforces JSON strict mode validation",
+      "Joins multiple write batches into a single transaction",
+      "Logs the write query to a JavaScript file"
+    ],
+    "correctAnswer": "Ensures the write operation is committed to the on-disk journal",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Since which version has MongoDB supported multi-document ACID transactions across replica sets?",
+    "options": [
+      "Version 3.2",
+      "Version 4.0",
+      "Version 4.2",
+      "Version 5.0"
+    ],
+    "correctAnswer": "Version 4.0",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the maximum execution time limit for a single multi-document transaction by default?",
+    "options": [
+      "10 seconds",
+      "30 seconds",
+      "60 seconds",
+      "No time limit"
+    ],
+    "correctAnswer": "60 seconds",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How do you start a session in MongoDB driver code to perform a transaction?",
+    "options": [
+      "db.startSession()",
+      "client.startSession()",
+      "mongod.beginTransaction()",
+      "session.begin()"
+    ],
+    "correctAnswer": "client.startSession()",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `db.collection.getPlanCache()` method?",
+    "options": [
+      "To view cached query execution plans used by the query optimizer",
+      "To clear all indexes and rebuild them",
+      "To cache aggregation pipeline output",
+      "To store user passwords securely"
+    ],
+    "correctAnswer": "To view cached query execution plans used by the query optimizer",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a capped collection?",
+    "options": [
+      "A collection with a strict limit on the number of documents it can hold",
+      "A fixed-size collection that automatically overwrites its oldest data when it reaches its maximum size",
+      "A collection where document names are capped to 50 characters",
+      "A collection that requires administrator privileges to write into"
+    ],
+    "correctAnswer": "A fixed-size collection that automatically overwrites its oldest data when it reaches its maximum size",
+    "topic": "Collections",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Which of the following use cases is ideal for a capped collection?",
+    "options": [
+      "Storing user profile information",
+      "Storing high-volume log or audit data where insertion order matters",
+      "Storing relational foreign key references",
+      "Storing product catalogs with complex nested categories"
+    ],
+    "correctAnswer": "Storing high-volume log or audit data where insertion order matters",
+    "topic": "Collections",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the function of the `db.collection.watch()` method?",
+    "options": [
+      "It opens a change stream to monitor changes to a collection in real time",
+      "It monitors query performance and logs slow queries",
+      "It validates document schemas continuously",
+      "It alerts administrators when disk space is low"
+    ],
+    "correctAnswer": "It opens a change stream to monitor changes to a collection in real time",
+    "topic": "Change Streams",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How can you project only specific elements of an array in a query result?",
+    "options": [
+      "Using the $ slice projection operator or $ positional operator ($)",
+      "Using the $project array function exclusively",
+      "Using the $filter query operator",
+      "Array element projection is not supported"
+    ],
+    "correctAnswer": "Using the $ slice projection operator or $ positional operator ($)",
+    "topic": "Projections",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `$elemMatch` operator in queries?",
+    "options": [
+      "Matches documents that contain an array field with at least one element that satisfies all the specified query criteria",
+      "Matches any document where the array length equals a specific number",
+      "Searches for matching strings inside text indexes",
+      "Joins two arrays together in an aggregation pipeline"
+    ],
+    "correctAnswer": "Matches documents that contain an array field with at least one element that satisfies all the specified query criteria",
+    "topic": "Query Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does the `$size` operator do in a query context?",
+    "options": [
+      "Matches documents where the size of an array field equals a specified number",
+      "Returns the size of a document in bytes",
+      "Limits the number of returned documents",
+      "Checks the memory allocation of a collection"
+    ],
+    "correctAnswer": "Matches documents where the size of an array field equals a specified number",
+    "topic": "Query Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `$expr` operator?",
+    "options": [
+      "Allows the use of aggregation expressions within the query language",
+      "Evaluates regular expression patterns for text matching",
+      "Executes raw JavaScript expressions inside the shell",
+      "Encrypts query parameters"
+    ],
+    "correctAnswer": "Allows the use of aggregation expressions within the query language",
+    "topic": "Query Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How does MongoDB handle schema design compared to relational databases?",
+    "options": [
+      "MongoDB strictly enforces third normal form across all collections.",
+      "MongoDB encourages denormalization and embedding related data into single documents where appropriate.",
+      "MongoDB does not permit nested objects or arrays.",
+      "MongoDB requires explicit JOIN definitions before querying."
+    ],
+    "correctAnswer": "MongoDB encourages denormalization and embedding related data into single documents where appropriate.",
+    "topic": "Schema Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the 'Subset Pattern' in MongoDB schema design?",
+    "options": [
+      "Splitting a collection into smaller databases",
+      "Keeping the most frequently accessed or recent child documents embedded inside the parent document, while storing older or less used ones in a separate collection",
+      "Using partial indexes for querying subsets of data",
+      "Compressing document subsets to reduce disk usage"
+    ],
+    "correctAnswer": "Keeping the most frequently accessed or recent child documents embedded inside the parent document, while storing older or less used ones in a separate collection",
+    "topic": "Schema Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the 'Computed Pattern' in MongoDB schema design?",
+    "options": [
+      "Computing aggregation pipelines on the fly for every read request",
+      "Pre-calculating and storing values (like totals or averages) during write operations to avoid expensive real-time aggregation queries",
+      "Using JavaScript functions inside document fields",
+      "Calculating query plan execution metrics automatically"
+    ],
+    "correctAnswer": "Pre-calculating and storing values (like totals or averages) during write operations to avoid expensive real-time aggregation queries",
+    "topic": "Schema Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `db.repairDatabase()` or equivalent storage compaction commands?",
+    "options": [
+      "To recover space and repair corruption in database files",
+      "To rebuild missing indexes across all collections",
+      "To re-elect a primary node in a replica set",
+      "To fix syntax errors in stored JavaScript functions"
+    ],
+    "correctAnswer": "To recover space and repair corruption in database files",
+    "topic": "Administration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a clustered collection introduced in MongoDB 5.0?",
+    "options": [
+      "A collection whose documents are stored ordered by the `_id` or a specific clustered index key",
+      "A collection distributed across multiple shards automatically",
+      "A collection compressed using advanced clustering algorithms",
+      "A collection that groups multiple replica sets together"
+    ],
+    "correctAnswer": "A collection whose documents are stored ordered by the `_id` or a specific clustered index key",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the primary benefit of using Queryable Encryption in MongoDB?",
+    "options": [
+      "It encrypts database network traffic between client and server.",
+      "It allows client-side field-level encryption while still supporting equality queries on encrypted fields without decrypting on the server.",
+      "It automatically hashes passwords using bcrypt.",
+      "It compresses encrypted backups to save disk space."
+    ],
+    "correctAnswer": "It allows client-side field-level encryption while still supporting equality queries on encrypted fields without decrypting on the server.",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How does MongoDB implement the Raft-like consensus algorithm for replica set elections?",
+    "options": [
+      "Through the Virtual Synchronous Replication protocol",
+      "Through the replication protocol using oplogs and election terms where a candidate must win a majority of votes",
+      "Through Master-Slave heartbeat signaling managed by an external ZooKeeper service",
+      "Through a round-robin leader rotation mechanism every 24 hours"
+    ],
+    "correctAnswer": "Through the replication protocol using oplogs and election terms where a candidate must win a majority of votes",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the oplog (operations log) in MongoDB?",
+    "options": [
+      "A text file logging all user authentication attempts",
+      "A special capped collection that keeps a rolling record of all operations that modify the data stored in your databases",
+      "A diagnostic log tracking slow query execution times",
+      "An index structure used exclusively for full-text search"
+    ],
+    "correctAnswer": "A special capped collection that keeps a rolling record of all operations that modify the data stored in your databases",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What happens if a secondary node falls too far behind the primary's oplog window (oplog exhaustion)?",
+    "options": [
+      "The secondary automatically increases its disk allocation to catch up.",
+      "The secondary enters the 'RECOVERING' state and requires a resync or initial sync from scratch.",
+      "The primary slows down its write rate to match the secondary.",
+      "MongoDB automatically terminates the primary node."
+    ],
+    "correctAnswer": "The secondary enters the 'RECOVERING' state and requires a resync or initial sync from scratch.",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "Explain the concept of 'Distributed Transactions' two-phase commit protocol in MongoDB across sharded clusters.",
+    "options": [
+      "It uses an external transaction coordinator like Two-Phase Commit with coordinator documents stored in the `config` database to ensure atomicity across shards.",
+      "It relies entirely on network broadcast messages without any persistent state.",
+      "It uses pessimistic table locking across all shard nodes simultaneously.",
+      "Sharded clusters do not support multi-document transactions."
+    ],
+    "correctAnswer": "It uses an external transaction coordinator like Two-Phase Commit with coordinator documents stored in the `config` database to ensure atomicity across shards.",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the function of the Config Servers in a sharded MongoDB cluster?",
+    "options": [
+      "They store metadata and the routing table mapping chunks of data to specific shards.",
+      "They act as read-only replicas for user application queries.",
+      "They store user credentials and Access Control Lists (ACLs).",
+      "They perform garbage collection on dropped collections."
+    ],
+    "correctAnswer": "They store metadata and the routing table mapping chunks of data to specific shards.",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a 'chunk' in MongoDB sharding?",
+    "options": [
+      "A single document exceeding the 16MB BSON limit",
+      "A contiguous range of shard key values assigned to a specific shard",
+      "A temporary backup file generated by mongodump",
+      "A batch of operations stored in the oplog"
+    ],
+    "correctAnswer": "A contiguous range of shard key values assigned to a specific shard",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the default size of a chunk in a sharded MongoDB cluster?",
+    "options": [
+      "16 MB",
+      "64 MB",
+      "128 MB",
+      "512 MB"
+    ],
+    "correctAnswer": "64 MB",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What process occurs when a chunk exceeds its maximum size limit in a sharded cluster?",
+    "options": [
+      "The chunk is split into two smaller chunks by the mongos router or balancer.",
+      "The database rejects further write operations to that shard.",
+      "The chunk is automatically migrated to the config server.",
+      "Older documents in the chunk are purged."
+    ],
+    "correctAnswer": "The chunk is split into two smaller chunks by the mongos router or balancer.",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the role of the Balancer process in a sharded cluster?",
+    "options": [
+      "It distributes network traffic evenly among mongos query routers.",
+      "It migrates chunks across shards to ensure an even distribution of data when an imbalance occurs.",
+      "It balances read preferences between primary and secondary nodes.",
+      "It manages CPU utilization across background threads."
+    ],
+    "correctAnswer": "It migrates chunks across shards to ensure an even distribution of data when an imbalance occurs.",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a 'Jumbo Chunk' in MongoDB sharding and why does it present challenges?",
+    "options": [
+      "A chunk that is locked by an active transaction and cannot be accessed.",
+      "A chunk that exceeds the maximum chunk size and cannot be split because all its documents share the same shard key value, making balancing impossible.",
+      "A chunk containing encrypted documents that require higher memory overhead.",
+      "A chunk stored across multiple physical disks on the same machine."
+    ],
+    "correctAnswer": "A chunk that exceeds the maximum chunk size and cannot be split because all its documents share the same shard key value, making balancing impossible.",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `$facet` aggregation stage?",
+    "options": [
+      "To split documents into multiple shards during aggregation",
+      "To process multiple aggregation pipelines within a single stage on the same set of input documents",
+      "To create indexes dynamically during an aggregation query",
+      "To filter documents using multi-faceted search criteria"
+    ],
+    "correctAnswer": "To process multiple aggregation pipelines within a single stage on the same set of input documents",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What does the `$graphLookup` aggregation stage do?",
+    "options": [
+      "Performs a recursive search on a collection to solve tree or graph structures (e.g., organizational hierarchies)",
+      "Generates visual charts directly within the MongoDB shell",
+      "Looks up documents across different graph database engines",
+      "Finds shortest paths between sharded nodes"
+    ],
+    "correctAnswer": "Performs a recursive search on a collection to solve tree or graph structures (e.g., organizational hierarchies)",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `$bucket` and `$bucketAuto` aggregation stages?",
+    "options": [
+      "To backup database collections into cloud storage buckets like AWS S3",
+      "To categorize incoming documents into groups (buckets) based on a specified expression and boundary conditions",
+      "To manage memory allocation buckets in the WiredTiger cache",
+      "To distribute write operations across multiple disk buckets"
+    ],
+    "correctAnswer": "To categorize incoming documents into groups (buckets) based on a specified expression and boundary conditions",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is memory pressure management in WiredTiger regarding the cache?",
+    "options": [
+      "WiredTiger evicts pages from its internal cache to disk when cache usage reaches specific thresholds, potentially causing eviction worker threads to throttle incoming writes.",
+      "MongoDB crashes when RAM usage exceeds 80%.",
+      "The operating system terminates mongod when swap space is exhausted.",
+      "WiredTiger compresses all cached pages into zero-byte files."
+    ],
+    "correctAnswer": "WiredTiger evicts pages from its internal cache to disk when cache usage reaches specific thresholds, potentially causing eviction worker threads to throttle incoming writes.",
+    "topic": "Storage Engines",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How does WiredTiger handle checkpointing?",
+    "options": [
+      "It flushes all dirty cache data to disk periodically (default every 60 seconds or 2GB of data) to create a consistent point-in-time snapshot.",
+      "It writes every single insert to disk immediately, bypassing cache entirely.",
+      "It saves snapshots only when explicitly commanded by db.fsyncLock().",
+      "It creates binary backups of the entire server directory hourly."
+    ],
+    "correctAnswer": "It flushes all dirty cache data to disk periodically (default every 60 seconds or 2GB of data) to create a consistent point-in-time snapshot.",
+    "topic": "Storage Engines",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `db.fsyncLock()` command?",
+    "options": [
+      "To permanently lock a database against all modifications",
+      "To force the storage engine to flush all data to disk and lock the database to create a consistent backup snapshot",
+      "To synchronize replica set secondary nodes with the primary",
+      "To lock collection schemas preventing further updates"
+    ],
+    "correctAnswer": "To force the storage engine to flush all data to disk and lock the database to create a consistent backup snapshot",
+    "topic": "Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the function of the `$merge` aggregation stage compared to `$out`?",
+    "options": [
+      "$merge can write results to an existing collection with options to insert, merge, or replace documents, whereas $out replaces or creates a collection entirely.",
+      "$merge is deprecated; $out is its modern replacement.",
+      "$merge only works on sharded collections, whereas $out works locally.",
+      "$merge runs asynchronously, whereas $out runs synchronously."
+    ],
+    "correctAnswer": "$merge can write results to an existing collection with options to insert, merge, or replace documents, whereas $out replaces or creates a collection entirely.",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a wildcard compound index in MongoDB?",
+    "options": [
+      "An index combining a standard prefix field with a wildcard field path (e.g., `{ 'metadata.$**': 1 }`)",
+      "An index that combines all fields across all collections",
+      "An index using regular expression wildcards in the key definition",
+      "An index that indexes all array elements automatically"
+    ],
+    "correctAnswer": "An index combining a standard prefix field with a wildcard field path (e.g., `{ 'metadata.$**': 1 }`)",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How does the query optimizer handle index intersection?",
+    "options": [
+      "It cannot use more than one index per query under any circumstance.",
+      "It can combine multiple separate indexes to fulfill a single query using an internal intersection execution plan when advantageous.",
+      "It automatically merges multiple indexes into a single compound index on the fly.",
+      "Index intersection is only available in MongoDB Enterprise edition."
+    ],
+    "correctAnswer": "It can combine multiple separate indexes to fulfill a single query using an internal intersection execution plan when advantageous.",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `hint()` method in queries?",
+    "options": [
+      "To provide hints to developers about slow query patterns",
+      "To explicitly force the query optimizer to use a specific index for a query",
+      "To suggest alternative field names during projections",
+      "To provide auto-complete suggestions in the shell"
+    ],
+    "correctAnswer": "To explicitly force the query optimizer to use a specific index for a query",
+    "topic": "Query Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the significance of the `maxTimeMS()` method on queries?",
+    "options": [
+      "It sets the maximum time limit (in milliseconds) for processing an operation on the server before MongoDB kills it.",
+      "It measures the network round-trip latency in milliseconds.",
+      "It delays query execution by a specified millisecond duration.",
+      "It sets the client-side connection timeout."
+    ],
+    "correctAnswer": "It sets the maximum time limit (in milliseconds) for processing an operation on the server before MongoDB kills it.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is causal consistency in MongoDB replica sets?",
+    "options": [
+      "A guarantee that replica set nodes process writes in strict chronological order regardless of network partitions.",
+      "A guarantee that read operations reflecting the effects of a preceding write operation (within the same session) are ordered correctly across secondary nodes.",
+      "A setting that prevents concurrent writes from causing validation errors.",
+      "An automatic relationship mapper between parent and child documents."
+    ],
+    "correctAnswer": "A guarantee that read operations reflecting the effects of a preceding write operation (within the same session) are ordered correctly across secondary nodes.",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What are client session operation times (`afterClusterTime` and `clusterTime`) used for?",
+    "options": [
+      "Tracking user login expiration times",
+      "Enforcing causal consistency by ensuring read operations wait until secondaries have caught up to a specific cluster time",
+      "Synchronizing server clocks with NTP servers",
+      "Measuring exact query execution duration"
+    ],
+    "correctAnswer": "Enforcing causal consistency by ensuring read operations wait until secondaries have caught up to a specific cluster time",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `db.adminCommand({ setParameter: 1, ... })` command?",
+    "options": [
+      "To configure dynamic server parameters at runtime without restarting the mongod instance",
+      "To modify user permissions and roles",
+      "To update collection schema validators",
+      "To change the replica set configuration topology"
+    ],
+    "correctAnswer": "To configure dynamic server parameters at runtime without restarting the mongod instance",
+    "topic": "Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the function of the `compact` database command?",
+    "options": [
+      "To rewrite collection and index data files to reduce fragmentation and reclaim unused disk space",
+      "To compress BSON documents into smaller binary streams for network transmission",
+      "To merge multiple small collections into a single master collection",
+      "To purge old documents based on TTL index rules"
+    ],
+    "correctAnswer": "To rewrite collection and index data files to reduce fragmentation and reclaim unused disk space",
+    "topic": "Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the role of the `local` database in MongoDB?",
+    "options": [
+      "It stores temporary query cache results for fast retrieval.",
+      "It stores replica set internal data (such as the oplog) and is never replicated.",
+      "It holds local user session tokens.",
+      "It acts as a staging area for mongorestore operations."
+    ],
+    "correctAnswer": "It stores replica set internal data (such as the oplog) and is never replicated.",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `rs.reconfig()` command in a replica set?",
+    "options": [
+      "To restart all secondary nodes simultaneously",
+      "To apply changes to the replica set configuration document (such as adding or removing nodes or modifying priorities)",
+      "To re-elect a new primary when the current primary is unresponsive",
+      "To re-sync oplog files after network failure"
+    ],
+    "correctAnswer": "To apply changes to the replica set configuration document (such as adding or removing nodes or modifying priorities)",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a hidden node in a MongoDB replica set?",
+    "options": [
+      "A node running without network logging enabled",
+      "A replica set member that maintains a copy of the data but is invisible to client read preference routing (ideal for dedicated backups or analytics)",
+      "An arbiter node that does not store data",
+      "A secondary node experiencing network packet loss"
+    ],
+    "correctAnswer": "A replica set member that maintains a copy of the data but is invisible to client read preference routing (ideal for dedicated backups or analytics)",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is a delayed member in a MongoDB replica set?",
+    "options": [
+      "A secondary node whose replication is intentionally delayed by a specified time period to protect against human error (like accidental drops)",
+      "A node suffering from severe network latency",
+      "A primary node that takes longer than 60 seconds to commit transactions",
+      "A standby node used exclusively for failover testing"
+    ],
+    "correctAnswer": "A secondary node whose replication is intentionally delayed by a specified time period to protect against human error (like accidental drops)",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How does MongoDB manage internal profiling and slow query logging?",
+    "options": [
+      "Using the Database Profiler (`db.setProfilingLevel()`), which records slow operations into the `system.profile` collection based on a millisecond threshold.",
+      "By writing all queries to the operating system syslog automatically.",
+      "Through the MongoDB Compass monitoring dashboard only.",
+      "By throwing warnings in the client application console."
+    ],
+    "correctAnswer": "Using the Database Profiler (`db.setProfilingLevel()`), which records slow operations into the `system.profile` collection based on a millisecond threshold.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `$redact` aggregation stage?",
+    "options": [
+      "To obscure sensitive fields in query output based on document-level security rules evaluated during the pipeline execution",
+      "To delete documents matching sensitive regex patterns",
+      "To encrypt data fields using public-private key pairs",
+      "To remove error logs from aggregation output"
+    ],
+    "correctAnswer": "To obscure sensitive fields in query output based on document-level security rules evaluated during the pipeline execution",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `disableIdGeneration` option in `insertMany` or `insertOne`?",
+    "options": [
+      "It is not a valid MongoDB option; `_id` is always generated unless explicitly provided.",
+      "It prevents MongoDB from adding an automatic `_id` field if missing.",
+      "It disables unique index enforcement on the `_id` field.",
+      "It speeds up writes by omitting ObjectId generation."
+    ],
+    "correctAnswer": "It is not a valid MongoDB option; `_id` is always generated unless explicitly provided.",
+    "topic": "CRUD Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the impact of creating an index with `{ background: true }` in older MongoDB versions (prior to its deprecation as default behavior)?",
+    "options": [
+      "The index build runs in the background, allowing concurrent read and write operations on the collection during building.",
+      "The index is built only on secondary nodes first.",
+      "The index is stored in RAM instead of disk.",
+      "The index is invisible to queries until explicitly enabled."
+    ],
+    "correctAnswer": "The index build runs in the background, allowing concurrent read and write operations on the collection during building.",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How does MongoDB handle concurrent index building in modern versions (MongoDB 4.2+)?",
+    "options": [
+      "Index builds always block all reads and writes across the database.",
+      "Index builds use a multithreaded replica-aware build process that interleaves yields to allow concurrent operations without requiring the legacy background flag.",
+      "Indexes are built exclusively by secondary nodes and replicated to the primary.",
+      "Index builds require the database to be taken offline."
+    ],
+    "correctAnswer": "Index builds use a multithreaded replica-aware build process that interleaves yields to allow concurrent operations without requiring the legacy background flag.",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `db.collection.watch()` resume token?",
+    "options": [
+      "To restart a failed change stream cursor from the exact point of interruption without missing events",
+      "To resume a paused aggregation pipeline after a memory limit exception",
+      "To restart replica set member synchronization",
+      "To resume a failed multi-document transaction"
+    ],
+    "correctAnswer": "To restart a failed change stream cursor from the exact point of interruption without missing events",
+    "topic": "Change Streams",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `allowDiskUse: true` option in aggregation queries?",
+    "options": [
+      "It permits aggregation stages to write temporary files to disk if memory consumption exceeds the 100MB limit per pipeline stage.",
+      "It allows aggregation pipelines to read data directly from disk files bypassing RAM cache.",
+      "It enables persistent storage of aggregation output collections.",
+      "It allows queries to access external hard drives attached to the server."
+    ],
+    "correctAnswer": "It permits aggregation stages to write temporary files to disk if memory consumption exceeds the 100MB limit per pipeline stage.",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What happens when an aggregation pipeline stage exceeds the 100MB RAM limit without `allowDiskUse: true`?",
+    "options": [
+      "MongoDB automatically spills over to disk anyway with a performance warning.",
+      "MongoDB returns an error indicating that the pipeline exceeded the memory limit.",
+      "MongoDB truncates the result set to fit within RAM.",
+      "MongoDB restarts the mongod daemon."
+    ],
+    "correctAnswer": "MongoDB returns an error indicating that the pipeline exceeded the memory limit.",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `db.adminCommand({ resync: 1 })` or equivalent initial sync process?",
+    "options": [
+      "To rebuild indexes on a primary node",
+      "To force a secondary node to drop its data and perform a complete re-clone from an active member of the replica set",
+      "To resynchronize cluster clocks",
+      "To clear the config server routing table"
+    ],
+    "correctAnswer": "To force a secondary node to drop its data and perform a complete re-clone from an active member of the replica set",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the function of the `$sample` aggregation stage?",
+    "options": [
+      "To select a random set of documents from the input pipeline",
+      "To sample field data types for schema validation",
+      "To test query performance with sample metrics",
+      "To extract a subset of array elements"
+    ],
+    "correctAnswer": "To select a random set of documents from the input pipeline",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `$bucketAuto` aggregation stage?",
+    "options": [
+      "Automatically determines the number of buckets and boundary values to evenly distribute documents across a specified expression",
+      "Automatically allocates disk space for aggregation output",
+      "Automatically indexes grouped fields",
+      "Automatically retries failed aggregation queries"
+    ],
+    "correctAnswer": "Automatically determines the number of buckets and boundary values to evenly distribute documents across a specified expression",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the role of the `storageEngine.wiredTiger.engineConfig.cacheSizeGB` parameter?",
+    "options": [
+      "It sets the maximum size of the WiredTiger internal cache, governing how much RAM mongod will utilize for caching data and indexes.",
+      "It limits the maximum file size of individual collection documents.",
+      "It sets the disk space quota allocated for database logs.",
+      "It defines the maximum memory allowed for query sorting."
+    ],
+    "correctAnswer": "It sets the maximum size of the WiredTiger internal cache, governing how much RAM mongod will utilize for caching data and indexes.",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "What is the purpose of the `$accumulator` aggregation operator introduced in MongoDB 4.4?",
+    "options": [
+      "Allows users to define custom accumulator functions using JavaScript to perform complex aggregations beyond standard operators",
+      "Accumulates disk space metrics during index builds",
+      "Queues write operations when the primary is busy",
+      "Accumulates change stream events in memory"
+    ],
+    "correctAnswer": "Allows users to define custom accumulator functions using JavaScript to perform complex aggregations beyond standard operators",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MongoDB",
+    "question": "How does MongoDB handle dirty reads or transaction isolation levels?",
+    "options": [
+      "MongoDB supports snapshot isolation for multi-document transactions, preventing dirty reads and ensuring repeatable reads.",
+      "MongoDB uses read uncommitted by default for maximum write throughput.",
+      "MongoDB does not support transaction isolation; all reads are immediate.",
+      "Isolation levels can only be configured at the cluster level, not per transaction."
+    ],
+    "correctAnswer": "MongoDB supports snapshot isolation for multi-document transactions, preventing dirty reads and ensuring repeatable reads.",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

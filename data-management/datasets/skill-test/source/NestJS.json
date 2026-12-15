@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "NestJS",
+    "question": "What is the primary underlying HTTP server framework used by default in NestJS?",
+    "options": [
+      "Express",
+      "Fastify",
+      "Koa",
+      "Hapi"
+    ],
+    "correctAnswer": "Express",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which decorator is used to define a controller in NestJS?",
+    "options": [
+      "@Injectable()",
+      "@Controller()",
+      "@Module()",
+      "@Component()"
+    ],
+    "correctAnswer": "@Controller()",
+    "topic": "Controllers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How do you generate a new controller using the Nest CLI?",
+    "options": [
+      "nest g c",
+      "nest new controller",
+      "nest generate module",
+      "nest add controller"
+    ],
+    "correctAnswer": "nest g c",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which decorator is used to mark a class as a provider that can be injected into other classes?",
+    "options": [
+      "@Controller()",
+      "@Injectable()",
+      "@Module()",
+      "@Service()"
+    ],
+    "correctAnswer": "@Injectable()",
+    "topic": "Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the file extension typically used for NestJS source files written in TypeScript?",
+    "options": [
+      ".js",
+      ".ts",
+      ".njs",
+      ".tsx"
+    ],
+    "correctAnswer": ".ts",
+    "topic": "TypeScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which decorator is used to define a NestJS module?",
+    "options": [
+      "@Module()",
+      "@NgModule()",
+      "@Root()",
+      "@Config()"
+    ],
+    "correctAnswer": "@Module()",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which method is commonly used in the main.ts file to start the NestJS application?",
+    "options": [
+      "NestFactory.create()",
+      "Application.run()",
+      "Nest.start()",
+      "Express.listen()"
+    ],
+    "correctAnswer": "NestFactory.create()",
+    "topic": "Application Bootstrap",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which decorator is used to extract a route parameter from an HTTP request?",
+    "options": [
+      "@Query()",
+      "@Body()",
+      "@Param()",
+      "@Header()"
+    ],
+    "correctAnswer": "@Param()",
+    "topic": "Controllers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which CLI command creates a brand new NestJS project workspace?",
+    "options": [
+      "nest new",
+      "nest create",
+      "nest init",
+      "nest start"
+    ],
+    "correctAnswer": "nest new",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which decorator extracts the entire request body in a controller method?",
+    "options": [
+      "@Body()",
+      "@Payload()",
+      "@Data()",
+      "@Query()"
+    ],
+    "correctAnswer": "@Body()",
+    "topic": "Controllers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the default port that a NestJS application listens on if not specified?",
+    "options": [
+      "3000",
+      "8080",
+      "5000",
+      "4200"
+    ],
+    "correctAnswer": "3000",
+    "topic": "Application Bootstrap",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which decorator is used to handle HTTP GET requests?",
+    "options": [
+      "@Post()",
+      "@Get()",
+      "@Put()",
+      "@Delete()"
+    ],
+    "correctAnswer": "@Get()",
+    "topic": "Controllers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which package provides utility functions for validating incoming data using decorators in NestJS?",
+    "options": [
+      "class-validator",
+      "joi",
+      "express-validator",
+      "ajv"
+    ],
+    "correctAnswer": "class-validator",
+    "topic": "Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which tool is officially recommended for building and bundling NestJS applications for production?",
+    "options": [
+      "Webpack",
+      "Parcel",
+      "Gulp",
+      "Grunt"
+    ],
+    "correctAnswer": "Webpack",
+    "topic": "Compilation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which decorator extracts query parameters from an incoming HTTP request?",
+    "options": [
+      "@Param()",
+      "@Query()",
+      "@Body()",
+      "@Req()"
+    ],
+    "correctAnswer": "@Query()",
+    "topic": "Controllers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How can you switch the underlying HTTP platform from Express to Fastify?",
+    "options": [
+      "Pass FastifyAdapter to NestFactory.create()",
+      "Modify tsconfig.json",
+      "Install express-fastify package",
+      "Use @Fastify() decorator"
+    ],
+    "correctAnswer": "Pass FastifyAdapter to NestFactory.create()",
+    "topic": "Platform Agnostic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the purpose of a custom Pipe in NestJS?",
+    "options": [
+      "To transform input data or perform data validation",
+      "To handle routing logic",
+      "To manage database connections",
+      "To catch unhandled exceptions globally"
+    ],
+    "correctAnswer": "To transform input data or perform data validation",
+    "topic": "Pipes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which interface must a class implement to create a custom Exception Filter in NestJS?",
+    "options": [
+      "ExceptionFilter",
+      "CatchFilter",
+      "HttpFilter",
+      "ErrorFilter"
+    ],
+    "correctAnswer": "ExceptionFilter",
+    "topic": "Exception Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the purpose of the @UseGuards() decorator?",
+    "options": [
+      "To bind authentication and authorization guards to routes or controllers",
+      "To validate incoming request body schemas",
+      "To catch and format application errors",
+      "To log incoming HTTP requests"
+    ],
+    "correctAnswer": "To bind authentication and authorization guards to routes or controllers",
+    "topic": "Guards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How do you inject a custom value or non-class provider into a NestJS module?",
+    "options": [
+      "Using the { provide: 'TOKEN', useValue: value } syntax",
+      "Using the @InjectValue() decorator",
+      "Using environment variables exclusively",
+      "Using the @Value() decorator"
+    ],
+    "correctAnswer": "Using the { provide: 'TOKEN', useValue: value } syntax",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is a Dynamic Module in NestJS?",
+    "options": [
+      "A module that can be configured dynamically at runtime by passing parameters",
+      "A module loaded lazily via dynamic imports",
+      "A module that reloads automatically on file changes",
+      "A module without any controller dependencies"
+    ],
+    "correctAnswer": "A module that can be configured dynamically at runtime by passing parameters",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which interface must a class implement to create a NestJS middleware?",
+    "options": [
+      "NestMiddleware",
+      "HttpMiddleware",
+      "MiddlewareInterface",
+      "RequestMiddleware"
+    ],
+    "correctAnswer": "NestMiddleware",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the primary role of an Interceptor in NestJS?",
+    "options": [
+      "To bind extra logic before/after method execution, transform responses, or handle streams",
+      "To validate request payloads against a schema",
+      "To handle HTTP error status codes",
+      "To authorize user roles"
+    ],
+    "correctAnswer": "To bind extra logic before/after method execution, transform responses, or handle streams",
+    "topic": "Interceptors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How do you enable global validation using ValidationPipe in NestJS?",
+    "options": [
+      "app.useGlobalPipes(new ValidationPipe())",
+      "app.enableValidation()",
+      "@Global(ValidationPipe)",
+      "app.use(ValidationPipe)"
+    ],
+    "correctAnswer": "app.useGlobalPipes(new ValidationPipe())",
+    "topic": "Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the purpose of the @Global() decorator on a module?",
+    "options": [
+      "To make the module's providers available everywhere across the entire application without re-importing",
+      "To expose the module over a global public API",
+      "To make all controllers globally accessible via wildcard routes",
+      "To load the module asynchronously at startup"
+    ],
+    "correctAnswer": "To make the module's providers available everywhere across the entire application without re-importing",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "Which configuration package is officially recommended by NestJS for managing environment variables?",
+    "options": [
+      "@nestjs/config",
+      "dotenv",
+      "config-node",
+      "env-nest"
+    ],
+    "correctAnswer": "@nestjs/config",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How do you specify a custom injection token when injecting a provider that is not a class?",
+    "options": [
+      "Using the @Inject('TOKEN_NAME') decorator",
+      "Using the @Token('TOKEN_NAME') decorator",
+      "Using the @Named('TOKEN_NAME') decorator",
+      "Using the @Custom() decorator"
+    ],
+    "correctAnswer": "Using the @Inject('TOKEN_NAME') decorator",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the correct method signature to implement the `use` function in a NestMiddleware class?",
+    "options": [
+      "use(req: Request, res: Response, next: NextFunction)",
+      "handle(req, res)",
+      "intercept(context, next)",
+      "filter(exception, host)"
+    ],
+    "correctAnswer": "use(req: Request, res: Response, next: NextFunction)",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How can you apply middleware to specific routes in a module rather than globally?",
+    "options": [
+      "By implementing `configure(consumer: MiddlewareConsumer)` in the module class",
+      "By using the @Middleware() decorator on controller methods",
+      "By passing route paths directly in the main.ts file",
+      "By using the @RouteMiddleware() decorator"
+    ],
+    "correctAnswer": "By implementing `configure(consumer: MiddlewareConsumer)` in the module class",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the function of the `ExecutionContext` argument passed to guards and interceptors?",
+    "options": [
+      "It extends ArgumentsHost to provide details about the current execution process and request type",
+      "It provides direct access to the database connection pool",
+      "It stores application environment configuration variables",
+      "It holds the list of all registered modules"
+    ],
+    "correctAnswer": "It extends ArgumentsHost to provide details about the current execution process and request type",
+    "topic": "Execution Context",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How do you create a custom request-scoped provider in NestJS?",
+    "options": [
+      "{ provide: 'SERVICE', useClass: MyService, scope: Scope.REQUEST }",
+      "{ provide: 'SERVICE', useClass: MyService, transient: true }",
+      "@Injectable({ scope: Scope.REQUEST })",
+      "Both using scope property in module providers and @Injectable({ scope: Scope.REQUEST })"
+    ],
+    "correctAnswer": "Both using scope property in module providers and @Injectable({ scope: Scope.REQUEST })",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What happens to the dependency injection container performance when request-scoped providers are widely used?",
+    "options": [
+      "It can negatively impact overall application throughput because a new instance must be created for every incoming request",
+      "It improves performance through aggressive caching",
+      "It has zero impact since NestJS optimizes request scopes automatically at compile time",
+      "It causes memory leaks due to circular dependencies"
+    ],
+    "correctAnswer": "It can negatively impact overall application throughput because a new instance must be created for every incoming request",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How can you implement a custom decorator that retrieves the current user from the request object?",
+    "options": [
+      "Using createParamDecorator((data: unknown, ctx: ExecutionContext) => { ... })",
+      "Using @CustomParam() with an interceptor",
+      "Using @InjectUser() decorator directly without parameters",
+      "Using a custom middleware that attaches user to the global scope"
+    ],
+    "correctAnswer": "Using createParamDecorator((data: unknown, ctx: ExecutionContext) => { ... })",
+    "topic": "Custom Decorators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "In microservice architectures, how does NestJS handle communication over TCP by default?",
+    "options": [
+      "It uses Node.js native `net` module wrapped with JSON message serialization over a custom framing protocol",
+      "It relies on Express HTTP routing under the hood",
+      "It uses WebSockets for bidirectional TCP streams",
+      "It implements gRPC protocol buffers natively"
+    ],
+    "correctAnswer": "It uses Node.js native `net` module wrapped with JSON message serialization over a custom framing protocol",
+    "topic": "Microservices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the execution order of NestJS request-response life-cycle components?",
+    "options": [
+      "Middleware -> Guards -> Interceptors (pre-controller) -> Pipes -> Controller -> Interceptors (post-request) -> Exception Filters",
+      "Guards -> Middleware -> Pipes -> Interceptors -> Controller -> Filters",
+      "Interceptors -> Middleware -> Guards -> Pipes -> Controller -> Filters",
+      "Pipes -> Guards -> Middleware -> Interceptors -> Controller -> Filters"
+    ],
+    "correctAnswer": "Middleware -> Guards -> Interceptors (pre-controller) -> Pipes -> Controller -> Interceptors (post-request) -> Exception Filters",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How does NestJS handle circular dependencies between providers?",
+    "options": [
+      "Using the forwardRef(() => Provider) function in both constructor injection and module imports",
+      "By declaring them in the same file",
+      "By enabling strict TypeScript compilation flags",
+      "Circular dependencies are strictly forbidden and throw a fatal compilation error"
+    ],
+    "correctAnswer": "Using the forwardRef(() => Provider) function in both constructor injection and module imports",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the primary purpose of the `@nestjs/cqrs` package?",
+    "options": [
+      "To provide a lightweight Command and Query Responsibility Segregation implementation with event bus and sagas",
+      "To handle database migrations and connection pooling",
+      "To manage high-concurrency WebSocket connections",
+      "To integrate GraphQL subscriptions with database triggers"
+    ],
+    "correctAnswer": "To provide a lightweight Command and Query Responsibility Segregation implementation with event bus and sagas",
+    "topic": "CQRS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How can you implement lazy loading of modules in NestJS?",
+    "options": [
+      "Using moduleRef.lazyImport(() => import('./path/to/module').then(m => m.MyModule))",
+      "Using the @Lazy() decorator on module imports",
+      "By configuring lazy: true in nest-cli.json",
+      "Using dynamic import() inside constructor"
+    ],
+    "correctAnswer": "Using moduleRef.lazyImport(() => import('./path/to/module').then(m => m.MyModule))",
+    "topic": "Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How do you implement a custom Logger service that overrides the default NestJS Logger across the entire app?",
+    "options": [
+      "Pass an instance of your custom logger to `app.useLogger(app.get(CustomLogger))` in main.ts",
+      "Register it in AppModule providers without any extra configuration",
+      "Set it in tsconfig.json under compilerOptions",
+      "Use the @GlobalLogger() decorator on the module"
+    ],
+    "correctAnswer": "Pass an instance of your custom logger to `app.useLogger(app.get(CustomLogger))` in main.ts",
+    "topic": "Logger",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the role of `BaseExceptionFilter` when creating a custom global exception filter?",
+    "options": [
+      "It provides the default exception handling behavior which can be extended to delegate unhandled exceptions",
+      "It completely disables default error logging",
+      "It converts all database errors into HTTP 500 responses automatically",
+      "It catches only validation errors and ignores HTTP exceptions"
+    ],
+    "correctAnswer": "It provides the default exception handling behavior which can be extended to delegate unhandled exceptions",
+    "topic": "Exception Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How can you test a NestJS controller or service in isolation using `Test.createTestingModule()`?",
+    "options": [
+      "By compiling a testing module with mocked dependencies and calling module.get<T>(T)",
+      "By importing the main AppModule directly in every unit test file",
+      "By mocking the Express HTTP server instance directly",
+      "By using Jest's `jest.mock()` on the file system"
+    ],
+    "correctAnswer": "By compiling a testing module with mocked dependencies and calling module.get<T>(T)",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the purpose of the `@nestjs/websockets` adapter interface `WsAdapter`?",
+    "options": [
+      "To allow integration with different WebSocket libraries like Socket.io or native ws",
+      "To parse incoming WebSocket messages using custom JSON parsers",
+      "To manage WebSocket connection pooling across microservices",
+      "To handle HTTP upgrade headers before establishing a TCP socket"
+    ],
+    "correctAnswer": "To allow integration with different WebSocket libraries like Socket.io or native ws",
+    "topic": "WebSockets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How do you implement asynchronous factory providers (`useFactory`) that depend on other services?",
+    "options": [
+      "Specify the dependencies in the `inject` array property alongside `useFactory`",
+      "Await the services directly inside the factory function without injection",
+      "Use the @InjectAsync() decorator inside the factory callback",
+      "Pass the service instances as global variables"
+    ],
+    "correctAnswer": "Specify the dependencies in the `inject` array property alongside `useFactory`",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "What is the difference between `@MessagePattern()` and `@EventPattern()` in NestJS microservices?",
+    "options": [
+      "MessagePattern expects a response (RPC style request-reply), while EventPattern is fire-and-forget (pub-sub)",
+      "MessagePattern handles HTTP requests, while EventPattern handles WebSockets",
+      "MessagePattern is asynchronous, while EventPattern is strictly synchronous",
+      "There is no functional difference; they are aliases for each other"
+    ],
+    "correctAnswer": "MessagePattern expects a response (RPC style request-reply), while EventPattern is fire-and-forget (pub-sub)",
+    "topic": "Microservices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "NestJS",
+    "question": "How does NestJS handle graceful shutdown of applications and dependency cleanup?",
+    "options": [
+      "By calling `app.enableShutdownHooks()` and implementing `OnApplicationShutdown` in providers",
+      "It automatically shuts down on SIGINT without any configuration",
+      "By listening to process.on('exit') inside main.ts",
+      "Through automatic garbage collection in the V8 engine"
+    ],
+    "correctAnswer": "By calling `app.enableShutdownHooks()` and implementing `OnApplicationShutdown` in providers",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1234 @@
+[
+  {
+    "skillName": "dbt",
+    "question": "What does dbt stand for?",
+    "options": [
+      "Data Build Tool",
+      "Database Transformation Tool",
+      "Data Business Technology",
+      "Dynamic Build Technique"
+    ],
+    "correctAnswer": "Data Build Tool",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which file type is primarily used to write dbt models?",
+    "options": [
+      ".sql",
+      ".py",
+      ".json",
+      ".yaml"
+    ],
+    "correctAnswer": ".sql",
+    "topic": "Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which command is used to run your dbt models?",
+    "options": [
+      "dbt run",
+      "dbt execute",
+      "dbt build",
+      "dbt compile"
+    ],
+    "correctAnswer": "dbt run",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which command tests your data against defined constraints and tests?",
+    "options": [
+      "dbt test",
+      "dbt check",
+      "dbt validate",
+      "dbt verify"
+    ],
+    "correctAnswer": "dbt test",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the name of the main configuration file in a dbt project?",
+    "options": [
+      "dbt_project.yml",
+      "config.yml",
+      "profiles.yml",
+      "project.json"
+    ],
+    "correctAnswer": "dbt_project.yml",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Where are database connection profiles typically stored for local development?",
+    "options": [
+      "~/.dbt/profiles.yml",
+      "dbt_project.yml",
+      "profiles.json",
+      ".env"
+    ],
+    "correctAnswer": "~/.dbt/profiles.yml",
+    "topic": "Connections",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which function is used in a dbt model to reference another model?",
+    "options": [
+      "ref()",
+      "source()",
+      "model()",
+      "link()"
+    ],
+    "correctAnswer": "ref()",
+    "topic": "Jinja",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which function is used in dbt to reference raw tables outside of dbt management?",
+    "options": [
+      "source()",
+      "ref()",
+      "raw()",
+      "table()"
+    ],
+    "correctAnswer": "source()",
+    "topic": "Sources",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What command generates documentation for your dbt project?",
+    "options": [
+      "dbt docs generate",
+      "dbt generate docs",
+      "dbt mkdocs",
+      "dbt docify"
+    ],
+    "correctAnswer": "dbt docs generate",
+    "topic": "Documentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What command serves the generated dbt documentation locally?",
+    "options": [
+      "dbt docs serve",
+      "dbt view docs",
+      "dbt run docs",
+      "dbt host docs"
+    ],
+    "correctAnswer": "dbt docs serve",
+    "topic": "Documentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which command compiles dbt models into raw SQL without executing them against the database?",
+    "options": [
+      "dbt compile",
+      "dbt build",
+      "dbt parse",
+      "dbt transform"
+    ],
+    "correctAnswer": "dbt compile",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which command deletes all compiled and run artifacts from the target directory?",
+    "options": [
+      "dbt clean",
+      "dbt purge",
+      "dbt reset",
+      "dbt wipe"
+    ],
+    "correctAnswer": "dbt clean",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which of the following is a built-in generic test in dbt?",
+    "options": [
+      "unique",
+      "regex_match",
+      "date_check",
+      "value_range"
+    ],
+    "correctAnswer": "unique",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which of the following is NOT a built-in generic test in dbt?",
+    "options": [
+      "is_prime",
+      "not_null",
+      "unique",
+      "accepted_values"
+    ],
+    "correctAnswer": "is_prime",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What template engine does dbt use to power dynamic SQL?",
+    "options": [
+      "Jinja",
+      "Liquid",
+      "Mustache",
+      "Jinja2"
+    ],
+    "correctAnswer": "Jinja",
+    "topic": "Jinja",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "In which file type are schema definitions, column descriptions, and tests usually written?",
+    "options": [
+      ".yml",
+      ".sql",
+      ".csv",
+      ".json"
+    ],
+    "correctAnswer": ".yml",
+    "topic": "Schema",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the default materialization for a dbt model if none is specified?",
+    "options": [
+      "view",
+      "table",
+      "incremental",
+      "ephemeral"
+    ],
+    "correctAnswer": "view",
+    "topic": "Materializations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which materialization compiles the model as a Common Table Expression (CTE) and injects it into dependent models?",
+    "options": [
+      "ephemeral",
+      "view",
+      "table",
+      "incremental"
+    ],
+    "correctAnswer": "ephemeral",
+    "topic": "Materializations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which materialization rebuilds the entire target table on every run?",
+    "options": [
+      "table",
+      "view",
+      "ephemeral",
+      "incremental"
+    ],
+    "correctAnswer": "table",
+    "topic": "Materializations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What command initializes a new dbt project structure?",
+    "options": [
+      "dbt init",
+      "dbt new",
+      "dbt create",
+      "dbt start"
+    ],
+    "correctAnswer": "dbt init",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which folder typically contains the source SQL model files?",
+    "options": [
+      "models",
+      "sql",
+      "queries",
+      "transforms"
+    ],
+    "correctAnswer": "models",
+    "topic": "Project Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which folder typically contains macros in a dbt project?",
+    "options": [
+      "macros",
+      "functions",
+      "procedures",
+      "utils"
+    ],
+    "correctAnswer": "macros",
+    "topic": "Project Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What command runs both dbt run and dbt test sequentially?",
+    "options": [
+      "dbt build",
+      "dbt execute_all",
+      "dbt run_all",
+      "dbt pipeline"
+    ],
+    "correctAnswer": "dbt build",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is a singular test in dbt?",
+    "options": [
+      "A custom SQL query that returns failing rows",
+      "A built-in YAML test definition",
+      "A test for a single column",
+      "A test run only on development"
+    ],
+    "correctAnswer": "A custom SQL query that returns failing rows",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Where are singular tests usually stored?",
+    "options": [
+      "tests/",
+      "models/tests/",
+      "macros/tests/",
+      "schema/tests/"
+    ],
+    "correctAnswer": "tests/",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which built-in test checks that every value in a column exists in a parent column of another table?",
+    "options": [
+      "relationships",
+      "foreign_key",
+      "reference_check",
+      "parent_exists"
+    ],
+    "correctAnswer": "relationships",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What syntax is used to pass configuration settings inside a dbt model file?",
+    "options": [
+      "{{ config(...) }}",
+      "{% set_config(...) %}",
+      "{{ set_config(...) }}",
+      "{% config(...) %}"
+    ],
+    "correctAnswer": "{{ config(...) }}",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which command checks your dbt project files for syntax and parsing errors without executing anything?",
+    "options": [
+      "dbt parse",
+      "dbt check",
+      "dbt validate",
+      "dbt lint"
+    ],
+    "correctAnswer": "dbt parse",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the file extension for dbt package definition files?",
+    "options": [
+      ".yml",
+      ".json",
+      ".pkg",
+      ".yaml"
+    ],
+    "correctAnswer": ".yml",
+    "topic": "Packages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which command installs dependencies specified in packages.yml?",
+    "options": [
+      "dbt deps",
+      "dbt install",
+      "dbt get_packages",
+      "dbt fetch"
+    ],
+    "correctAnswer": "dbt deps",
+    "topic": "Packages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you specify a custom schema for a single model in its config block?",
+    "options": [
+      "schema='my_schema'",
+      "target_schema='my_schema'",
+      "database_schema='my_schema'",
+      "custom_schema='my_schema'"
+    ],
+    "correctAnswer": "schema='my_schema'",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which materialization allows appending new rows to an existing table without rebuilding it entirely?",
+    "options": [
+      "incremental",
+      "table",
+      "view",
+      "append"
+    ],
+    "correctAnswer": "incremental",
+    "topic": "Materializations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of the `is_incremental()` macro?",
+    "options": [
+      "To check if the model run is incremental and filter rows accordingly",
+      "To increment the version number of a model",
+      "To check if the database supports incremental loads",
+      "To automatically count new rows"
+    ],
+    "correctAnswer": "To check if the model run is incremental and filter rows accordingly",
+    "topic": "Incremental Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you seed CSV files into your data warehouse using dbt?",
+    "options": [
+      "dbt seed",
+      "dbt load_csv",
+      "dbt import",
+      "dbt csv"
+    ],
+    "correctAnswer": "dbt seed",
+    "topic": "Seeds",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Where are CSV files placed for the `dbt seed` command to find them?",
+    "options": [
+      "seeds/",
+      "data/",
+      "csv/",
+      "inputs/"
+    ],
+    "correctAnswer": "seeds/",
+    "topic": "Seeds",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of a snapshot in dbt?",
+    "options": [
+      "To implement Type 2 Slowly Changing Dimensions (SCD)",
+      "To back up the database",
+      "To take a picture of the DAG",
+      "To cache query results"
+    ],
+    "correctAnswer": "To implement Type 2 Slowly Changing Dimensions (SCD)",
+    "topic": "Snapshots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which configuration parameter is mandatory inside a dbt snapshot block?",
+    "options": [
+      "target_schema and unique_key",
+      "table_name and date",
+      "strategy and check_cols",
+      "primary_key and interval"
+    ],
+    "correctAnswer": "target_schema and unique_key",
+    "topic": "Snapshots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What are the two valid snapshot strategies in dbt?",
+    "options": [
+      "timestamp and check",
+      "delta and full",
+      "snapshot and append",
+      "timestamp and SCD2"
+    ],
+    "correctAnswer": "timestamp and check",
+    "topic": "Snapshots",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you select a model and all of its downstream dependencies in the CLI?",
+    "options": [
+      "+model_name",
+      "model_name+",
+      "@model_name",
+      "model_name*"
+    ],
+    "correctAnswer": "model_name+",
+    "topic": "Model Selection Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you select a model and all of its upstream dependencies in the CLI?",
+    "options": [
+      "+model_name",
+      "model_name+",
+      "@model_name",
+      "model_name*"
+    ],
+    "correctAnswer": "+model_name",
+    "topic": "Model Selection Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What does the selector syntax `tag:finance` achieve when running `dbt run`?",
+    "options": [
+      "Runs all models tagged with 'finance'",
+      "Excludes models tagged with 'finance'",
+      "Creates a new tag named finance",
+      "Runs only models inside the finance folder"
+    ],
+    "correctAnswer": "Runs all models tagged with 'finance'",
+    "topic": "Model Selection Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the function of an exposure in dbt?",
+    "options": [
+      "To define and document downstream consumers of dbt data like dashboards or ML models",
+      "To make private models public",
+      "To expose database credentials",
+      "To publish documentation to the web"
+    ],
+    "correctAnswer": "To define and document downstream consumers of dbt data like dashboards or ML models",
+    "topic": "Exposures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which object type allows you to define custom reusable SQL logic similar to functions?",
+    "options": [
+      "Macros",
+      "Modules",
+      "Templates",
+      "Snippets"
+    ],
+    "correctAnswer": "Macros",
+    "topic": "Macros",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you execute a macro from the command line without running a model?",
+    "options": [
+      "dbt run-operation",
+      "dbt exec-macro",
+      "dbt call",
+      "dbt macro-run"
+    ],
+    "correctAnswer": "dbt run-operation",
+    "topic": "Macros",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What does the `adapter` object in dbt Jinja context allow you to do?",
+    "options": [
+      "Interact with adapter-specific database metadata and features",
+      "Connect to external APIs",
+      "Manage dbt project dependencies",
+      "Configure user permissions"
+    ],
+    "correctAnswer": "Interact with adapter-specific database metadata and features",
+    "topic": "Advanced Jinja",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of the `dbt-utils` package?",
+    "options": [
+      "Provides cross-database SQL macros and helper functions",
+      "Optimizes query performance automatically",
+      "Handles dbt package version upgrades",
+      "Generates unit tests for dbt models"
+    ],
+    "correctAnswer": "Provides cross-database SQL macros and helper functions",
+    "topic": "Packages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How can you pass variables from the command line to a dbt run?",
+    "options": [
+      "--vars",
+      "--variables",
+      "--parameter",
+      "-v"
+    ],
+    "correctAnswer": "--vars",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Where are project-level variables defined if you want them available to all models?",
+    "options": [
+      "dbt_project.yml under 'vars:'",
+      "profiles.yml",
+      "packages.yml",
+      "vars.yml"
+    ],
+    "correctAnswer": "dbt_project.yml under 'vars:'",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you access a variable named `my_var` inside a dbt model?",
+    "options": [
+      "{{ var('my_var') }}",
+      "{{ my_var }}",
+      "{% var 'my_var' %}",
+      "{{ config.my_var }}"
+    ],
+    "correctAnswer": "{{ var('my_var') }}",
+    "topic": "Jinja",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the main benefit of using `ephemeral` materialization?",
+    "options": [
+      "It avoids cluttering the database with physical views or tables while keeping code modular",
+      "It caches data in memory for faster queries",
+      "It automatically runs incrementally",
+      "It encrypts sensitive column data"
+    ],
+    "correctAnswer": "It avoids cluttering the database with physical views or tables while keeping code modular",
+    "topic": "Materializations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is a dbt hook (e.g., `pre-hook`, `post-hook`) used for?",
+    "options": [
+      "To execute SQL statements before or after a model, seed, or snapshot runs",
+      "To catch runtime errors and send alerts",
+      "To trigger external webhooks in CI/CD",
+      "To connect dbt to version control"
+    ],
+    "correctAnswer": "To execute SQL statements before or after a model, seed, or snapshot runs",
+    "topic": "Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which configuration allows you to specify a primary key test directly inside a YAML schema file?",
+    "options": [
+      "- not_null\n  - unique",
+      "- primary_key",
+      "- unique_not_null",
+      "- constraint: primary_key"
+    ],
+    "correctAnswer": "- not_null\n  - unique",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you run tests only for modified models in a pull request workflow?",
+    "options": [
+      "dbt test --select state:modified+",
+      "dbt test --modified",
+      "dbt test --diff",
+      "dbt test --ci"
+    ],
+    "correctAnswer": "dbt test --select state:modified+",
+    "topic": "State / CI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What file does dbt use to compare current state against previous state for deferral and CI selection?",
+    "options": [
+      "manifest.json",
+      "run_results.json",
+      "catalog.json",
+      "semantic_manifest.json"
+    ],
+    "correctAnswer": "manifest.json",
+    "topic": "Artifacts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What does the `--defer` flag do in dbt?",
+    "options": [
+      "Allows development models to reference production models for unbuilt upstream dependencies",
+      "Delays execution of failing tests",
+      "Postpones model runs until off-peak hours",
+      "Queues multiple CLI commands"
+    ],
+    "correctAnswer": "Allows development models to reference production models for unbuilt upstream dependencies",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you define metadata descriptions for columns in YAML files?",
+    "options": [
+      "columns:\n  - name: col_name\n    description: 'Desc'",
+      "metadata:\n  col_name: 'Desc'",
+      "fields:\n  - col_name: 'Desc'",
+      "schema:\n  columns:\n    col_name: 'Desc'"
+    ],
+    "correctAnswer": "columns:\n  - name: col_name\n    description: 'Desc'",
+    "topic": "Documentation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of the `dbt source freshness` command?",
+    "options": [
+      "To check the age of data in source tables against defined freshness thresholds",
+      "To reload all source CSV files",
+      "To clear stale cache from the data warehouse",
+      "To update documentation descriptions"
+    ],
+    "correctAnswer": "To check the age of data in source tables against defined freshness thresholds",
+    "topic": "Sources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "Which configuration enables full refresh behavior for a specific model run via CLI?",
+    "options": [
+      "--full-refresh",
+      "--rebuild",
+      "--reset-table",
+      "--refresh"
+    ],
+    "correctAnswer": "--full-refresh",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How can you apply configurations (like tags or schemas) to multiple models at once?",
+    "options": [
+      "Using 'dispatch' or 'models' config blocks in dbt_project.yml",
+      "Using global environment variables",
+      "Using macro inheritance",
+      "Using SQL comments in models"
+    ],
+    "correctAnswer": "Using 'dispatch' or 'models' config blocks in dbt_project.yml",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of the `log_version` configuration in dbt?",
+    "options": [
+      "There is no such configuration; dbt logs follow internal logging standards",
+      "To specify JSON logging format",
+      "To restrict log file sizes",
+      "To set the minimum log severity level"
+    ],
+    "correctAnswer": "There is no such configuration; dbt logs follow internal logging standards",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you implement a custom materialization in dbt?",
+    "options": [
+      "By creating a macro named `materialization_<name>_<adapter>` and using `run_hooks` and `adapter` calls",
+      "By modifying dbt core python source code",
+      "By writing a custom Jinja template in the models folder",
+      "By registering a plugin in profiles.yml"
+    ],
+    "correctAnswer": "By creating a macro named `materialization_<name>_<adapter>` and using `run_hooks` and `adapter` calls",
+    "topic": "Advanced Materializations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the precise execution order of operations during a standard dbt model materialization lifecycle?",
+    "options": [
+      "pre-hooks -> create table/view -> grant statements -> post-hooks",
+      "grant statements -> pre-hooks -> create table/view -> post-hooks",
+      "create table/view -> pre-hooks -> post-hooks -> grant statements",
+      "pre-hooks -> post-hooks -> create table/view -> grant statements"
+    ],
+    "correctAnswer": "pre-hooks -> create table/view -> grant statements -> post-hooks",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "In an incremental model, how can you optimize performance on Snowflake by clustering keys?",
+    "options": [
+      "Using the `cluster_by` config parameter",
+      "Using `partition_by` config",
+      "Setting `sort_keys` in config",
+      "Using `indexes` in config"
+    ],
+    "correctAnswer": "Using the `cluster_by` config parameter",
+    "topic": "Incremental Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the function of the `gateway` or `dispatch` configuration in dbt macros?",
+    "options": [
+      "To resolve adapter-specific macro implementations based on the connected data warehouse",
+      "To route dbt queries through a proxy server",
+      "To distribute model runs across multiple threads",
+      "To load balance API connections"
+    ],
+    "correctAnswer": "To resolve adapter-specific macro implementations based on the connected data warehouse",
+    "topic": "Macros",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you programmatically query the dbt graph object in Jinja to find all parent models of a given node?",
+    "options": [
+      "graph.nodes[model.unique_id].depends_on.nodes",
+      "graph.parents[model.name]",
+      "adapter.get_graph_parents(model)",
+      "graph.get_ancestors(model)"
+    ],
+    "correctAnswer": "graph.nodes[model.unique_id].depends_on.nodes",
+    "topic": "Advanced Jinja",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of `dbt-osmosis` or similar contract enforcement tools in advanced dbt architectures?",
+    "options": [
+      "To sync column descriptions and types between upstream source systems and dbt models automatically",
+      "To encrypt column values at rest",
+      "To optimize warehouse compute spend",
+      "To migrate dbt projects to alternative databases"
+    ],
+    "correctAnswer": "To sync column descriptions and types between upstream source systems and dbt models automatically",
+    "topic": "Governance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How does dbt handle transaction management during a table materialization?",
+    "options": [
+      "It issues BEGIN, creates a temporary table/view, drops/renames objects, and issues COMMIT",
+      "It performs an in-place atomic ALTER TABLE",
+      "It streams inserts row by row inside a single transaction",
+      "It relies entirely on database auto-commit without explicit transaction blocks"
+    ],
+    "correctAnswer": "It issues BEGIN, creates a temporary table/view, drops/renames objects, and issues COMMIT",
+    "topic": "Adapter Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the primary utility of `store_failures: true` in generic test configurations?",
+    "options": [
+      "It writes the failing rows of a test into a physical database table for debugging",
+      "It prevents dbt from exiting with an error code",
+      "It stores test execution logs in S3",
+      "It caches test results to speed up subsequent runs"
+    ],
+    "correctAnswer": "It writes the failing rows of a test into a physical database table for debugging",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "In dbt Semantic Layer, what object defines metrics over entity dimensions?",
+    "options": [
+      "Semantic models and metrics YAML definitions",
+      "Cube configuration blocks",
+      "Aggregation views",
+      "MetricFlow SQL models"
+    ],
+    "correctAnswer": "Semantic models and metrics YAML definitions",
+    "topic": "Semantic Layer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you write a custom generic test that accepts arguments in dbt?",
+    "options": [
+      "Create a macro starting with `test_<name>(model, column_name, ...)` and call it from YAML",
+      "Define a Python function in a tests/plugin file",
+      "Write a SQL file with parameterized variables in the models folder",
+      "Use the `custom_test` macro decorator"
+    ],
+    "correctAnswer": "Create a macro starting with `test_<name>(model, column_name, ...)` and call it from YAML",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the difference between `dbt build` and running `dbt run` followed by `dbt test`?",
+    "options": [
+      "dbt build builds and tests resources in topological order (DAG-aware), whereas run then test runs all models then all tests",
+      "dbt build is strictly for incremental models",
+      "There is no difference; they execute identical logic",
+      "dbt build executes models in parallel while run is single-threaded"
+    ],
+    "correctAnswer": "dbt build builds and tests resources in topological order (DAG-aware), whereas run then test runs all models then all tests",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What does the `agate` library represent within the context of dbt?",
+    "options": [
+      "A Python data analysis library used by dbt to process tabular query results in macros",
+      "A database adapter for PostgreSQL",
+      "A YAML parser for dbt project configs",
+      "A visualization engine for dbt docs"
+    ],
+    "correctAnswer": "A Python data analysis library used by dbt to process tabular query results in macros",
+    "topic": "Advanced Jinja",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you iterate over rows of an agate table inside a dbt macro?",
+    "options": [
+      "{% for row in agate_table %}",
+      "{% for row in run_query(...) %}",
+      "{% iterate row in table %}",
+      "{% for row in adapter.fetch_rows(...) %}"
+    ],
+    "correctAnswer": "{% for row in agate_table %}",
+    "topic": "Advanced Jinja",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of the `dbt-constraints` package or native model contracts in dbt 1.5+?",
+    "options": [
+      "To enforce data types and constraints (like primary and foreign keys) on database tables during creation",
+      "To limit database storage costs",
+      "To restrict user access to specific models",
+      "To validate git commit messages"
+    ],
+    "correctAnswer": "To enforce data types and constraints (like primary and foreign keys) on database tables during creation",
+    "topic": "Governance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How do you reference a macro defined in an installed external dbt package?",
+    "options": [
+      "{{ package_name.macro_name(...) }}",
+      "{{ macro_name(...) }}",
+      "{{ external.package_name.macro_name(...) }}",
+      "{{ call('package_name.macro_name') }}"
+    ],
+    "correctAnswer": "{{ package_name.macro_name(...) }}",
+    "topic": "Packages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the effect of setting `enabled: false` on a model in a YAML configuration file?",
+    "options": [
+      "dbt completely ignores the model during parsing, compilation, and execution",
+      "The model is compiled but not executed",
+      "The model is skipped only during tests",
+      "The model is dropped from the database"
+    ],
+    "correctAnswer": "dbt completely ignores the model during parsing, compilation, and execution",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How does state comparison work when using `state:modified` in CI pipelines?",
+    "options": [
+      "It compares the current project manifest.json against a baseline artifact manifest.json from a previous run",
+      "It compares git commit diffs line by line",
+      "It compares database table checksums",
+      "It compares compiled SQL string hashes"
+    ],
+    "correctAnswer": "It compares the current project manifest.json against a baseline artifact manifest.json from a previous run",
+    "topic": "State / CI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of the `on-run-start` and `on-run-end` hooks in `dbt_project.yml`?",
+    "options": [
+      "To execute SQL statements or macros at the very beginning and end of a dbt invocation (e.g., dbt run)",
+      "To start and stop database compute clusters",
+      "To initialize and teardown individual model transactions",
+      "To send Slack notifications on test failures"
+    ],
+    "correctAnswer": "To execute SQL statements or macros at the very beginning and end of a dbt invocation (e.g., dbt run)",
+    "topic": "Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How can you write unit tests for dbt models (introduced in dbt 1.8)?",
+    "options": [
+      "Using unit test definitions in YAML files with mock input data and expected outputs",
+      "By writing Python unit test scripts using pytest",
+      "By running dbt test with mock flags",
+      "By creating temporary test seeds"
+    ],
+    "correctAnswer": "Using unit test definitions in YAML files with mock input data and expected outputs",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the role of `dbt-core` versus `dbt-adapter` plugins?",
+    "options": [
+      "dbt-core handles compilation, DAG parsing, and CLI logic, while adapters handle database-specific SQL execution and metadata",
+      "dbt-core is for production and adapters are for local development",
+      "Adapters compile SQL while dbt-core executes tests",
+      "There is no architectural separation; all code is monolithic"
+    ],
+    "correctAnswer": "dbt-core handles compilation, DAG parsing, and CLI logic, while adapters handle database-specific SQL execution and metadata",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What does the `snapshot_get_time` macro or expression evaluate in snapshot configurations?",
+    "options": [
+      "It is not a standard built-in function; snapshot strategies rely on warehouse timestamp evaluation or check columns",
+      "The current system UTC time",
+      "The maximum timestamp of source records",
+      "The execution timestamp of the dbt run"
+    ],
+    "correctAnswer": "It is not a standard built-in function; snapshot strategies rely on warehouse timestamp evaluation or check columns",
+    "topic": "Snapshots",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How can you implement a custom incremental strategy (like `merge` vs `delete+insert`) in dbt?",
+    "options": [
+      "By overriding the `get_incremental_default_sql` macro or implementing a custom incremental materialization",
+      "By setting `strategy_type` in model config",
+      "By writing custom Python scripts in the macros folder",
+      "By modifying profiles.yml connection settings"
+    ],
+    "correctAnswer": "By overriding the `get_incremental_default_sql` macro or implementing a custom incremental materialization",
+    "topic": "Incremental Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the function of the `generate_schema_name` macro in dbt?",
+    "options": [
+      "It determines how custom schemas combine with the target default schema name",
+      "It generates random schema names for testing",
+      "It creates new schemas in the database automatically",
+      "It validates schema YAML syntax"
+    ],
+    "correctAnswer": "It determines how custom schemas combine with the target default schema name",
+    "topic": "Macros",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "When building multi-project dbt meshes, how do cross-project references work?",
+    "options": [
+      "Using the `ref()` function with the package/project name namespace or exported public models",
+      "Using raw database schema dot notation only",
+      "Using `source()` pointing to external databases",
+      "Using `dbt-mesh` CLI sync commands"
+    ],
+    "correctAnswer": "Using the `ref()` function with the package/project name namespace or exported public models",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the purpose of model access levels (`public`, `protected`, `private`) in dbt?",
+    "options": [
+      "To govern cross-project and cross-group model visibility and encapsulation within a dbt mesh",
+      "To manage database user roles and grants",
+      "To control access to dbt Cloud web UI",
+      "To encrypt model data in the warehouse"
+    ],
+    "correctAnswer": "To govern cross-project and cross-group model visibility and encapsulation within a dbt mesh",
+    "topic": "Governance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the internal execution role of `run_query` inside a dbt macro?",
+    "options": [
+      "It executes a SQL query against the database at compile/run time and returns an agate table of results",
+      "It schedules an async query job in the data warehouse",
+      "It validates SQL syntax without running it",
+      "It generates documentation for queries"
+    ],
+    "correctAnswer": "It executes a SQL query against the database at compile/run time and returns an agate table of results",
+    "topic": "Advanced Jinja",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "How can you conditionally execute SQL blocks based on the target database type (e.g., Snowflake vs Postgres)?",
+    "options": [
+      "Using `{% if target.type == 'snowflake' %}`",
+      "Using `{% if adapter.name() == 'snowflake' %}`",
+      "Using `{% if database == 'snowflake' %}`",
+      "Using warehouse-specific macro files only"
+    ],
+    "correctAnswer": "Using `{% if target.type == 'snowflake' %}`",
+    "topic": "Advanced Jinja",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "dbt",
+    "question": "What is the significance of the `exceptions.raise_compiler_error()` function in macros?",
+    "options": [
+      "It halts dbt compilation and outputs a custom error message when validation logic fails",
+      "It catches runtime SQL errors and retries the query",
+      "It logs a warning message without stopping execution",
+      "It rolls back active database transactions"
+    ],
+    "correctAnswer": "It halts dbt compilation and outputs a custom error message when validation logic fails",
+    "topic": "Advanced Jinja",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

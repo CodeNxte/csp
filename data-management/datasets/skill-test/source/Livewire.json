@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Livewire",
+    "question": "What is Laravel Livewire primarily used for?",
+    "options": [
+      "Building dynamic UIs with Laravel and Blade",
+      "Writing raw SQL queries",
+      "Managing database migrations",
+      "Compiling assets with Vite"
+    ],
+    "correctAnswer": "Building dynamic UIs with Laravel and Blade",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which Artisan command is used to generate a new Livewire component?",
+    "options": [
+      "php artisan make:livewire",
+      "php artisan livewire:make",
+      "php artisan create:component",
+      "php artisan make:component-livewire"
+    ],
+    "correctAnswer": "php artisan make:livewire",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Where are Livewire component view files typically stored?",
+    "options": [
+      "resources/views/livewire",
+      "resources/js/components",
+      "app/Http/Livewire",
+      "routes/livewire"
+    ],
+    "correctAnswer": "resources/views/livewire",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you include a Livewire component in a Blade view?",
+    "options": [
+      "@livewire('component-name')",
+      "@includeLivewire('component-name')",
+      "<livewire:component-name />",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which directive is used to include Livewire frontend scripts in your layout?",
+    "options": [
+      "@livewireStyles",
+      "@livewireScripts",
+      "@livewireAssets",
+      "@livewireJs"
+    ],
+    "correctAnswer": "@livewireScripts",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which directive is used to include Livewire styles in your layout?",
+    "options": [
+      "@livewireStyles",
+      "@livewireCss",
+      "@livewireHeader",
+      "@livewireAssets"
+    ],
+    "correctAnswer": "@livewireStyles",
+    "topic": "Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you bind an input field to a Livewire component property?",
+    "options": [
+      "wire:model",
+      "wire:bind",
+      "v-model",
+      "ng-model"
+    ],
+    "correctAnswer": "wire:model",
+    "topic": "Data Binding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you listen for a click event on a button in Livewire?",
+    "options": [
+      "wire:click",
+      "on:click",
+      "v-on:click",
+      "click:action"
+    ],
+    "correctAnswer": "wire:click",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the default naming convention for Livewire component classes?",
+    "options": [
+      "PascalCase",
+      "camelCase",
+      "snake_case",
+      "kebab-case"
+    ],
+    "correctAnswer": "PascalCase",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the default naming convention for Livewire view files generated via CLI?",
+    "options": [
+      "kebab-case",
+      "PascalCase",
+      "camelCase",
+      "SCREAMING_SNAKE_CASE"
+    ],
+    "correctAnswer": "kebab-case",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which lifecycle hook is called when a Livewire component is instantiated?",
+    "options": [
+      "mount",
+      "hydrate",
+      "boot",
+      "init"
+    ],
+    "correctAnswer": "mount",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you pass parameters to a Livewire component when rendering it in Blade?",
+    "options": [
+      "<livewire:user-profile :user=\"$user\" />",
+      "wire:params=\"$user\"",
+      "pass=\"$user\"",
+      "<livewire:user-profile user=\"$user\" />"
+    ],
+    "correctAnswer": "<livewire:user-profile :user=\"$user\" />",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which method is used to redirect to another URL within a Livewire component?",
+    "options": [
+      "$this->redirect()",
+      "return redirect()",
+      "Both A and B",
+      "Livewire::redirect()"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Navigation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which modifier prevents the default browser action on an event in Livewire?",
+    "options": [
+      ".prevent",
+      ".stop",
+      ".self",
+      ".debounce"
+    ],
+    "correctAnswer": ".prevent",
+    "topic": "Event Modifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which modifier stops event propagation in Livewire?",
+    "options": [
+      ".stop",
+      ".prevent",
+      ".debounce",
+      ".window"
+    ],
+    "correctAnswer": ".stop",
+    "topic": "Event Modifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you dispatch a browser event from a Livewire component in Livewire v3?",
+    "options": [
+      "$this->dispatch('event-name')",
+      "$this->emit('event-name')",
+      "$this->fire('event-name')",
+      "$this->trigger('event-name')"
+    ],
+    "correctAnswer": "$this->dispatch('event-name')",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which attribute listens for dispatched events in a Livewire v3 component template?",
+    "options": [
+      "#[On('event-name')]",
+      "wire:listen",
+      "@on('event-name')",
+      "wire:on"
+    ],
+    "correctAnswer": "#[On('event-name')]",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you display validation errors in a Livewire view?",
+    "options": [
+      "@error('field') <span class=\"error\">{{ $message }}</span> @enderror",
+      "<span wire:error=\"field\"></span>",
+      "{{ $errors->first('field') }}",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which method validates component data against defined rules?",
+    "options": [
+      "$this->validate()",
+      "$this->check()",
+      "$this->verify()",
+      "$this->validation()"
+    ],
+    "correctAnswer": "$this->validate()",
+    "topic": "Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you reset component properties to their default values in Livewire?",
+    "options": [
+      "$this->reset()",
+      "$this->clear()",
+      "$this->refresh()",
+      "$this->default()"
+    ],
+    "correctAnswer": "$this->reset()",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you reset only specific properties in Livewire?",
+    "options": [
+      "$this->reset('property')",
+      "$this->clear('property')",
+      "$this->resetOnly(['property'])",
+      "$this->refresh('property')"
+    ],
+    "correctAnswer": "$this->reset('property')",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which property or trait provides pagination support in Livewire?",
+    "options": [
+      "WithPagination",
+      "HasPagination",
+      "PaginationTrait",
+      "$pagination"
+    ],
+    "correctAnswer": "WithPagination",
+    "topic": "Pagination",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you handle file uploads in Livewire?",
+    "options": [
+      "WithFileUploads trait and wire:model on file input",
+      "Using standard $_FILES",
+      "wire:upload directive",
+      "UploadController"
+    ],
+    "correctAnswer": "WithFileUploads trait and wire:model on file input",
+    "topic": "File Uploads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What does the wire:loading directive do?",
+    "options": [
+      "Shows an element while a network request is underway",
+      "Preloads component assets",
+      "Displays a progress bar for file uploads",
+      "Triggers lazy loading of the component"
+    ],
+    "correctAnswer": "Shows an element while a network request is underway",
+    "topic": "Loading States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you make wire:loading only apply to a specific action?",
+    "options": [
+      "wire:loading.target=\"save\"",
+      "wire:loading:action=\"save\"",
+      "wire:target=\"save\"",
+      "wire:loading.for=\"save\""
+    ],
+    "correctAnswer": "wire:loading.target=\"save\"",
+    "topic": "Loading States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which Livewire modifier delays network requests while typing in an input?",
+    "options": [
+      ".debounce",
+      ".delay",
+      ".lazy",
+      ".throttle"
+    ],
+    "correctAnswer": ".debounce",
+    "topic": "Data Binding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "By default, when does wire:model sync input data to the Livewire component server-side?",
+    "options": [
+      "On input change / round trip network request",
+      "Only on form submit",
+      "Every keystroke",
+      "When the input loses focus"
+    ],
+    "correctAnswer": "On input change / round trip network request",
+    "topic": "Data Binding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "Which wire:model modifier defers syncing input data until an action is triggered?",
+    "options": [
+      ".defer",
+      ".lazy",
+      ".blur",
+      ".submit"
+    ],
+    "correctAnswer": ".defer",
+    "topic": "Data Binding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you add a flash message to session storage in Livewire?",
+    "options": [
+      "session()->flash('status', 'Saved!');",
+      "$this->flash('status', 'Saved!');",
+      "Livewire::flash('status', 'Saved!');",
+      "$this->notify('Saved!');"
+    ],
+    "correctAnswer": "session()->flash('status', 'Saved!');",
+    "topic": "Flash Messages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What underlying JavaScript framework does Laravel Livewire heavily integrate with for DOM diffing?",
+    "options": [
+      "Alpine.js",
+      "Vue.js",
+      "React",
+      "Svelte"
+    ],
+    "correctAnswer": "Alpine.js",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you tell Livewire to persist a component's property in the query string of the URL?",
+    "options": [
+      "#[Url] attribute on the property",
+      "$queryString = ['search'];",
+      "Both A and B depending on Livewire version",
+      "wire:query"
+    ],
+    "correctAnswer": "Both A and B depending on Livewire version",
+    "topic": "URL Query String",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the purpose of the dehydrate lifecycle hook in Livewire?",
+    "options": [
+      "Executed before sending component state back to the browser",
+      "Executed when the component is destroyed",
+      "Executed before mounting the component",
+      "Clears cache"
+    ],
+    "correctAnswer": "Executed before sending component state back to the browser",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you prevent a Livewire component from polling too frequently when using wire:poll?",
+    "options": [
+      "Specify an interval like wire:poll.5s",
+      "Use .debounce on poll",
+      "Set wire:poll.throttle",
+      "Polling cannot be configured"
+    ],
+    "correctAnswer": "Specify an interval like wire:poll.5s",
+    "topic": "Polling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How can you lock a property so it cannot be modified by the client-side JavaScript / browser developer tools?",
+    "options": [
+      "#[Locked] attribute",
+      "Protected property visibility ($protected)",
+      "Adding it to the $locked array",
+      "Livewire locks all properties automatically"
+    ],
+    "correctAnswer": "#[Locked] attribute",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "In Livewire v3, how do you scope a computed property cache?",
+    "options": [
+      "Computed properties are automatically cached for the lifecycle of the request",
+      "Using #[Computed(cache: true)]",
+      "Using cache()->remember() inside the property",
+      "Computed properties are never cached"
+    ],
+    "correctAnswer": "Computed properties are automatically cached for the lifecycle of the request",
+    "topic": "Computed Properties",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you pass data from a parent Livewire component to a child Livewire component?",
+    "options": [
+      "Passing data through Blade attributes",
+      "Using global state",
+      "Using public properties on the child component directly from parent PHP",
+      "Children cannot receive data from parents"
+    ],
+    "correctAnswer": "Passing data through Blade attributes",
+    "topic": "Components",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What happens when you use the wire:key directive in a loop of Livewire components or elements?",
+    "options": [
+      "It helps Livewire track elements correctly during DOM morphing",
+      "It acts as a primary key for database inserts",
+      "It encrypts the element ID",
+      "It optimizes network transfer speed"
+    ],
+    "correctAnswer": "It helps Livewire track elements correctly during DOM morphing",
+    "topic": "DOM Diffing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you execute custom JavaScript from within a Livewire PHP method in v3?",
+    "options": [
+      "$this->js('alert(\"Hello\")')",
+      "$this->dispatchBrowserEvent()",
+      "echo '<script>...</script>'",
+      "Livewire::script()"
+    ],
+    "correctAnswer": "$this->js('alert(\"Hello\")')",
+    "topic": "JavaScript Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the purpose of the #[Rule] attribute in Livewire v3?",
+    "options": [
+      "To define validation rules directly above the component property",
+      "To set firewall rules",
+      "To define routing rules",
+      "To set CSS rules"
+    ],
+    "correctAnswer": "To define validation rules directly above the component property",
+    "topic": "Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you make a full-page Livewire component use a specific layout layout file?",
+    "options": [
+      "#[Layout('layouts.app')] attribute on the component class",
+      "Returning view()->layout()",
+      "Both A and B",
+      "By naming the layout file layout.blade.php"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Full-page Components",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you handle form object abstraction in Livewire v3?",
+    "options": [
+      "By creating a class that extends Livewire\\Form",
+      "Using FormRequest classes",
+      "Using Laravel Eloquent models directly",
+      "Form objects are not supported"
+    ],
+    "correctAnswer": "By creating a class that extends Livewire\\Form",
+    "topic": "Forms",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you listen to browser events dispatched from JavaScript in a Livewire component?",
+    "options": [
+      "Using the #[On] attribute or listeners property",
+      "wire:listen",
+      "wire:browser-event",
+      "Livewire.on() inside PHP"
+    ],
+    "correctAnswer": "Using the #[On] attribute or listeners property",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the purpose of the hydrate lifecycle hook?",
+    "options": [
+      "Re-instantiates the component state from the payload on each subsequent request",
+      "Connects to the database",
+      "Loads images lazily",
+      "Hydrates JS bundles"
+    ],
+    "correctAnswer": "Re-instantiates the component state from the payload on each subsequent request",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How can you stream data/responses from a Livewire action (like for AI text generation)?",
+    "options": [
+      "Using the stream() method on the component",
+      "Using Laravel chunking",
+      "wire:stream directive",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you test a Livewire component in Pest or PHPUnit?",
+    "options": [
+      "Livewire::test(Counter::class)->assertSet('count', 0)->call('increment')->assertSet('count', 1);",
+      "$this->get('/counter')->assertSee('0');",
+      "$this->livewire(Counter::class)...",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What does the wire:confirm directive do?",
+    "options": [
+      "Displays a native browser confirm dialog before executing the action",
+      "Confirms password input",
+      "Validates email confirmation fields",
+      "Confirms database transactions"
+    ],
+    "correctAnswer": "Displays a native browser confirm dialog before executing the action",
+    "topic": "Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you upload multiple files and store them temporarily in Livewire?",
+    "options": [
+      "Declare a public array property and use wire:model with multiple on the file input",
+      "Use UploadController",
+      "Loop through $_FILES manually",
+      "Multiple file uploads are unsupported"
+    ],
+    "correctAnswer": "Declare a public array property and use wire:model with multiple on the file input",
+    "topic": "File Uploads",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the effect of using wire:model.live?",
+    "options": [
+      "Syncs the input value to the server on every input event (keystroke/change) instantly",
+      "Only syncs on blur",
+      "Caches the model locally",
+      "Enables real-time WebSockets"
+    ],
+    "correctAnswer": "Syncs the input value to the server on every input event (keystroke/change) instantly",
+    "topic": "Data Binding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the effect of using wire:model.blur?",
+    "options": [
+      "Syncs the input value to the server when the input loses focus",
+      "Blurs the input on click",
+      "Applies a CSS blur filter",
+      "Delays syncing by 500ms"
+    ],
+    "correctAnswer": "Syncs the input value to the server when the input loses focus",
+    "topic": "Data Binding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you lazy-load a Livewire component so it only renders when scrolled into the viewport?",
+    "options": [
+      "<livewire:heavy-component lazy />",
+      "wire:lazy on the component tag",
+      "Both A and B depending on syntax",
+      "$this->lazy()"
+    ],
+    "correctAnswer": "Both A and B depending on syntax",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you intercept validation failures inside a Livewire component action?",
+    "options": [
+      "ValidationException is thrown automatically, but you can catch it or use rules directly",
+      "Using try/catch on $this->validate()",
+      "Both A and B",
+      "Validation errors cannot be caught in PHP"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you disable Livewire's automatic dirty checking/loading state styling for a specific element?",
+    "options": [
+      "wire:loading.remove or specifying exact targets",
+      "It cannot be disabled",
+      "Using wire:ignore",
+      "Using wire:static"
+    ],
+    "correctAnswer": "wire:loading.remove or specifying exact targets",
+    "topic": "Loading States",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the purpose of the wire:ignore directive?",
+    "options": [
+      "Tells Livewire's DOM morphing engine to leave the element and its children untouched during updates",
+      "Ignores user input",
+      "Disables component validation",
+      "Ignores console errors"
+    ],
+    "correctAnswer": "Tells Livewire's DOM morphing engine to leave the element and its children untouched during updates",
+    "topic": "DOM Diffing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you define a custom endpoint or route for a full-page Livewire component?",
+    "options": [
+      "Route::get('/path', MyComponent::class);",
+      "Livewire::route('/path', MyComponent::class);",
+      "Route::livewire('/path', MyComponent::class);",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How can you share data across multiple independent Livewire components on the same page?",
+    "options": [
+      "Using Livewire event dispatching / listening or Laravel session/cache",
+      "Using public static properties",
+      "Global Livewire store",
+      "Components cannot share data"
+    ],
+    "correctAnswer": "Using Livewire event dispatching / listening or Laravel session/cache",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What happens when a Livewire component property holds an Eloquent model?",
+    "options": [
+      "Only the model's ID and keys are serialized to the client, and it is re-queried on subsequent requests",
+      "The entire model object is serialized to JSON in the DOM",
+      "Serialization fails with an exception",
+      "The model is converted to an array"
+    ],
+    "correctAnswer": "Only the model's ID and keys are serialized to the client, and it is re-queried on subsequent requests",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you customize the error bag key when validating nested or form object properties?",
+    "options": [
+      "Using custom validator messages or form property naming",
+      "Validation cannot be customized",
+      "Using $errorBag->add()",
+      "Using wire:error.bag"
+    ],
+    "correctAnswer": "Using custom validator messages or form property naming",
+    "topic": "Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you write a custom Livewire directive?",
+    "options": [
+      "Livewire directives are processed internally; you typically extend Alpine.js directives for frontend enhancements",
+      "Using php artisan make:directive",
+      "Extending the Livewire Blade compiler",
+      "Directives cannot be customized"
+    ],
+    "correctAnswer": "Livewire directives are processed internally; you typically extend Alpine.js directives for frontend enhancements",
+    "topic": "Extensibility",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How does Livewire v3 handle asset bundling compared to v2?",
+    "options": [
+      "It automatically injects its own scripts/styles without requiring vendor publishing in most setups",
+      "Requires manual webpack configuration",
+      "Uses Vite exclusively",
+      "Relies on CDN only"
+    ],
+    "correctAnswer": "It automatically injects its own scripts/styles without requiring vendor publishing in most setups",
+    "topic": "Setup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you dispatch an event to a specific component instance from another component?",
+    "options": [
+      "$this->dispatch('event')->to(ChildComponent::class)",
+      "$this->emitTo('component', 'event')",
+      "Both A and B depending on version",
+      "Targeting components is not possible"
+    ],
+    "correctAnswer": "Both A and B depending on version",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you intercept and modify outgoing network requests or incoming responses on the client side in Livewire?",
+    "options": [
+      "Using Livewire.hook('commit', ({ component, succeed, fail, respond }) => { ... })",
+      "Using axios interceptors",
+      "Using window.livewire.intercept()",
+      "Requests cannot be intercepted"
+    ],
+    "correctAnswer": "Using Livewire.hook('commit', ({ component, succeed, fail, respond }) => { ... })",
+    "topic": "JavaScript Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the exact mechanism Livewire uses to preserve component state integrity against tampering when rendered in the browser?",
+    "options": [
+      "Cryptographic checksum signature computed from the component state and app key",
+      "JSON Web Tokens (JWT)",
+      "Session ID matching",
+      "Client-side encryption using Alpine.js"
+    ],
+    "correctAnswer": "Cryptographic checksum signature computed from the component state and app key",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "When building a custom Livewire dehydrate/hydrate interceptor via a custom Macro or Service Provider, which method registers a custom dehydrate handler in v3?",
+    "options": [
+      "Livewire.listen() or component lifecycle traits with dehydrating() methods",
+      "App::bindLivewire()",
+      "Response::macro()",
+      "Livewire::registerDehydrate()"
+    ],
+    "correctAnswer": "Livewire.listen() or component lifecycle traits with dehydrating() methods",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you handle file upload validation rules for temporary uploads before they are permanently stored?",
+    "options": [
+      "Using 'image|max:1024' directly in validation rules on the wire:model property holding the temporary file",
+      "Validating $_FILES manually in PHP controller",
+      "Using external virus scanners",
+      "Temporary files cannot be validated"
+    ],
+    "correctAnswer": "Using 'image|max:1024' directly in validation rules on the wire:model property holding the temporary file",
+    "topic": "File Uploads",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "In Livewire v3, how do you persist Alpine.js reactive data state across Livewire DOM morphing updates without losing user input?",
+    "options": [
+      "Using the x-model or Alpine's $wire magic property combined with wire:key or x-ignore",
+      "Using wire:model exclusively",
+      "Alpine state is automatically wiped on every morph",
+      "Using localStorage"
+    ],
+    "correctAnswer": "Using the x-model or Alpine's $wire magic property combined with wire:key or x-ignore",
+    "topic": "Alpine.js Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the consequence of modifying a #[Locked] property via browser developer tools and submitting a Livewire request?",
+    "options": [
+      "Livewire detects a checksum mismatch or validation failure because the checksum incorporates locked properties",
+      "The property value is updated anyway",
+      "The request is silently ignored",
+      "An automatic database rollback occurs"
+    ],
+    "correctAnswer": "Livewire detects a checksum mismatch or validation failure because the checksum incorporates locked properties",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you implement real-time server-sent events or reactive polling with custom backoff strategies in Livewire?",
+    "options": [
+      "Using wire:poll with dynamic intervals or combining Livewire with Laravel Reverb / WebSockets via $this->dispatch()",
+      "Using infinite PHP loops",
+      "Setting wire:poll.backoff",
+      "Livewire does not support polling strategies"
+    ],
+    "correctAnswer": "Using wire:poll with dynamic intervals or combining Livewire with Laravel Reverb / WebSockets via $this->dispatch()",
+    "topic": "Real-time",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How does Livewire v3 manage file upload chunking for large files?",
+    "options": [
+      "Temporary uploads are handled via signed temporary URLs pointing to Livewire's internal upload controller, uploading in chunks if configured",
+      "Files are uploaded entirely in base64 via JSON payload",
+      "Through FTP integration",
+      "Chunking is not supported"
+    ],
+    "correctAnswer": "Temporary uploads are handled via signed temporary URLs pointing to Livewire's internal upload controller, uploading in chunks if configured",
+    "topic": "File Uploads",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "When testing component state hydration and dehydrate cycles, how can you inspect the exact payload sent over the wire in Pest/PHPUnit?",
+    "options": [
+      "Using assertions like assertPayloadSet() or inspecting component snapshots in test assertions",
+      "Using dd() inside the test",
+      "Examining Laravel logs",
+      "Payloads cannot be inspected in tests"
+    ],
+    "correctAnswer": "Using assertions like assertPayloadSet() or inspecting component snapshots in test assertions",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you prevent race conditions when multiple rapid asynchronous Livewire requests update the same database record simultaneously?",
+    "options": [
+      "Using database transactions, locking mechanisms (e.g., lockForUpdate()), or queueing requests",
+      "Livewire handles database locking automatically",
+      "Using wire:model.lock",
+      "Race conditions are impossible in Livewire"
+    ],
+    "correctAnswer": "Using database transactions, locking mechanisms (e.g., lockForUpdate()), or queueing requests",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you access a parent component's property or method from inside a child component in Livewire v3?",
+    "options": [
+      "Using $this->parent->property or dispatching events up to the parent",
+      "Parents are completely isolated and inaccessible",
+      "Using wire:parent",
+      "Using global scope"
+    ],
+    "correctAnswer": "Using $this->parent->property or dispatching events up to the parent",
+    "topic": "Components",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What happens when you return a Laravel streamed response or binary file download from a Livewire action method?",
+    "options": [
+      "Livewire intercepts the response headers and triggers a browser download or stream via JavaScript evaluation",
+      "It throws a serialization exception",
+      "The file content is rendered raw into the DOM",
+      "Downloads are not allowed in Livewire actions"
+    ],
+    "correctAnswer": "Livewire intercepts the response headers and triggers a browser download or stream via JavaScript evaluation",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you customize Livewire's internal update route middleware or prefix in configuration?",
+    "options": [
+      "Publish livewire.php config file and modify the 'middleware' and 'path' keys",
+      "Modify app/Http/Kernel.php directly",
+      "Routes cannot be customized",
+      "Using RouteServiceProvider macros"
+    ],
+    "correctAnswer": "Publish livewire.php config file and modify the 'middleware' and 'path' keys",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you implement multi-file upload validation with custom error messages per file index in a Livewire Form object?",
+    "options": [
+      "Using dot notation in validation rules (e.g., 'files.*' => 'required|mimes:pdf') and custom messages array",
+      "Multi-file validation messages cannot be customized per index",
+      "Using Validator::make() manually inside action",
+      "Using form property arrays without rules"
+    ],
+    "correctAnswer": "Using dot notation in validation rules (e.g., 'files.*' => 'required|mimes:pdf') and custom messages array",
+    "topic": "Validation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the precise role of Morphdom in Livewire's rendering pipeline?",
+    "options": [
+      "It patches the actual DOM tree with the server-rendered HTML diff efficiently without destroying DOM state like focus and cursor position",
+      "It converts PHP code to JavaScript",
+      "It compiles Blade templates",
+      "It manages CSS transitions"
+    ],
+    "correctAnswer": "It patches the actual DOM tree with the server-rendered HTML diff efficiently without destroying DOM state like focus and cursor position",
+    "topic": "DOM Diffing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you handle database pagination state persistence when sorting and filtering a data table in Livewire?",
+    "options": [
+      "Resetting the page number to 1 whenever filters or sorting parameters change ($this->resetPage())",
+      "Pagination state resets automatically without intervention",
+      "Using session storage for page numbers",
+      "Pagination cannot be combined with filters"
+    ],
+    "correctAnswer": "Resetting the page number to 1 whenever filters or sorting parameters change ($this->resetPage())",
+    "topic": "Pagination",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you invoke a Livewire component method directly from external vanilla JavaScript on the page?",
+    "options": [
+      "Using Alpine's $wire magic (e.g., $wire.myMethod()) or Livewire.find(id).myMethod()",
+      "Calling Livewire.call('myMethod')",
+      "Using jQuery AJAX requests",
+      "External JS cannot call Livewire methods"
+    ],
+    "correctAnswer": "Using Alpine's $wire magic (e.g., $wire.myMethod()) or Livewire.find(id).myMethod()",
+    "topic": "JavaScript Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you manage database model collections with Livewire component properties while avoiding performance bottlenecks?",
+    "options": [
+      "Store model keys/IDs or collections of IDs rather than full hydration of massive unpaginated Eloquent relationships",
+      "Hydrate entire database tables into public properties",
+      "Serialize collections as XML",
+      "Collections cannot be used in Livewire"
+    ],
+    "correctAnswer": "Store model keys/IDs or collections of IDs rather than full hydration of massive unpaginated Eloquent relationships",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the function of the boot lifecycle hook in Livewire components?",
+    "options": [
+      "Executed on every single request on the server before any other lifecycle method or action handler, ideal for dependency injection setup",
+      "Executed only once when the component is created",
+      "Executed after rendering",
+      "Boots the entire Laravel framework"
+    ],
+    "correctAnswer": "Executed on every single request on the server before any other lifecycle method or action handler, ideal for dependency injection setup",
+    "topic": "Lifecycle Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you write a custom Livewire property dehydrate/hydrate transformer for unsupported complex PHP objects (like Carbon intervals or custom value objects)?",
+    "options": [
+      "By implementing Livewire's Synthesizer interface and registering it in a service provider",
+      "By casting the property to string",
+      "Custom objects cannot be synthesized",
+      "Using Laravel API resources"
+    ],
+    "correctAnswer": "By implementing Livewire's Synthesizer interface and registering it in a service provider",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you ensure that sensitive data inside a computed property is not accidentally leaked to the browser payload?",
+    "options": [
+      "Computed properties are evaluated purely on the server during the request and are not stored in the component snapshot payload unless explicitly returned to a view variable",
+      "Marking computed properties as private",
+      "Using encryption wrappers",
+      "Computed properties are always sent to the client"
+    ],
+    "correctAnswer": "Computed properties are evaluated purely on the server during the request and are not stored in the component snapshot payload unless explicitly returned to a view variable",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you handle multi-step wizard forms across multiple Livewire component states securely?",
+    "options": [
+      "By storing step state in a parent component, database, or utilizing Livewire's Form objects with session persistence",
+      "Using standard HTML form actions across different URLs",
+      "Client-side localStorage only",
+      "Wizards are natively unsupported"
+    ],
+    "correctAnswer": "By storing step state in a parent component, database, or utilizing Livewire's Form objects with session persistence",
+    "topic": "Forms",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What is the purpose of the wire:transition directive in Livewire v3?",
+    "options": [
+      "To easily apply CSS transitions (powered by Alpine.js transition plugin) when elements are added or removed from the DOM",
+      "To transition between different Livewire components",
+      "To handle page route transitions",
+      "To animate AJAX request spinners"
+    ],
+    "correctAnswer": "To easily apply CSS transitions (powered by Alpine.js transition plugin) when elements are added or removed from the DOM",
+    "topic": "Animations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you optimize Livewire component re-renders when dealing with deeply nested child components?",
+    "options": [
+      "By using wire:key correctly, making children stateless where possible, or extracting static markup",
+      "By disabling child rendering",
+      "Using wire:ignore on all children",
+      "Optimization happens automatically without keys"
+    ],
+    "correctAnswer": "By using wire:key correctly, making children stateless where possible, or extracting static markup",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How can you intercept and cancel a Livewire action request from client-side JavaScript before it departs for the server?",
+    "options": [
+      "Using Livewire.hook('commit', ({ component, commit, succeed, fail, cancel }) => { if (condition) cancel(); })",
+      "Calling event.preventDefault() on wire:click",
+      "Returning false from a JS listener",
+      "Requests cannot be cancelled client-side"
+    ],
+    "correctAnswer": "Using Livewire.hook('commit', ({ component, commit, succeed, fail, cancel }) => { if (condition) cancel(); })",
+    "topic": "JavaScript Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you implement custom query string serialization and deserialization (e.g., encoding complex filters) for Livewire properties in v3?",
+    "options": [
+      "Using the #[Url(as: 'q', history: true, keep: true)] attribute parameters or custom getter/setter bindings",
+      "Using Laravel transformers",
+      "Query strings cannot be customized",
+      "Using middleware"
+    ],
+    "correctAnswer": "Using the #[Url(as: 'q', history: true, keep: true)] attribute parameters or custom getter/setter bindings",
+    "topic": "URL Query String",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "What security vulnerability could arise if you do not validate or lock public properties that are bound to database queries?",
+    "options": [
+      "Mass assignment or parameter tampering vulnerabilities where malicious users modify property values to query unauthorized records",
+      "SQL injection directly through Livewire compiler",
+      "Cross-Site Scripting (XSS)",
+      "CSRF token leakage"
+    ],
+    "correctAnswer": "Mass assignment or parameter tampering vulnerabilities where malicious users modify property values to query unauthorized records",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you unit test a Livewire component method that dispatches events and interacts with the Laravel event dispatcher?",
+    "options": [
+      "Event::fake(); followed by Livewire::test(...)->call('action')->assertDispatched('event-name');",
+      "Using standard PHPUnit mocks exclusively",
+      "Events cannot be tested in Livewire",
+      "Using Event::assertDispatched without faking"
+    ],
+    "correctAnswer": "Event::fake(); followed by Livewire::test(...)->call('action')->assertDispatched('event-name');",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Livewire",
+    "question": "How do you configure Livewire to use a custom asset URL or CDN domain for its JavaScript file?",
+    "options": [
+      "Using Livewire::setScriptRoute() or configuring the asset_url in livewire.php config file",
+      "By modifying package.json",
+      "Changing Vite config only",
+      "Assets cannot be served via CDN"
+    ],
+    "correctAnswer": "Using Livewire::setScriptRoute() or configuring the asset_url in livewire.php config file",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

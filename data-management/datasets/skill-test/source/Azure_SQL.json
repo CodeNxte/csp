@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Azure SQL",
+    "question": "What is Azure SQL Database?",
+    "options": [
+      "A fully managed relational cloud database service",
+      "A non-relational document database",
+      "A virtual machine running SQL Server",
+      "An open-source MySQL hosting service"
+    ],
+    "correctAnswer": "A fully managed relational cloud database service",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which deployment option for Azure SQL provides a fully managed SQL Server instance with 100% feature parity with on-premises SQL Server?",
+    "options": [
+      "Azure SQL Database",
+      "Azure SQL Managed Instance",
+      "SQL Server on Azure VMs",
+      "Azure Database for PostgreSQL"
+    ],
+    "correctAnswer": "Azure SQL Managed Instance",
+    "topic": "Deployment Options",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What does DTU stand for in the context of Azure SQL Database pricing models?",
+    "options": [
+      "Database Transaction Unit",
+      "Data Transfer Utility",
+      "Dynamic Table Utilization",
+      "Data Throughput Unit"
+    ],
+    "correctAnswer": "Database Transaction Unit",
+    "topic": "Pricing Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which pricing model allows you to provision compute and storage independently in Azure SQL Database?",
+    "options": [
+      "DTU-based purchasing model",
+      "vCore-based purchasing model",
+      "Per-core legacy model",
+      "Consumable storage model"
+    ],
+    "correctAnswer": "vCore-based purchasing model",
+    "topic": "Pricing Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which portal can be used to manage Azure SQL resources through a web interface?",
+    "options": [
+      "Azure Portal",
+      "AWS Management Console",
+      "Google Cloud Console",
+      "cPanel"
+    ],
+    "correctAnswer": "Azure Portal",
+    "topic": "Management Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which tool is commonly used by developers to write and execute queries against Azure SQL Database?",
+    "options": [
+      "SQL Server Management Studio (SSMS)",
+      "Visual Studio Code with Python extension",
+      "Notepad++",
+      "PuTTY"
+    ],
+    "correctAnswer": "SQL Server Management Studio (SSMS)",
+    "topic": "Management Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the logical construct that acts as a administrative container for multiple databases in Azure SQL Database?",
+    "options": [
+      "Azure SQL Server (logical server)",
+      "Database Cluster",
+      "Resource Group",
+      "Instance Group"
+    ],
+    "correctAnswer": "Azure SQL Server (logical server)",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which feature provides automatic tuning and performance recommendations for Azure SQL Database?",
+    "options": [
+      "Automatic Tuning",
+      "Intelligent Query Advisor",
+      "Auto-Optimize",
+      "Query Optimizer Pro"
+    ],
+    "correctAnswer": "Automatic Tuning",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the primary protocol used to connect securely to Azure SQL Database?",
+    "options": [
+      "TDS (Tabular Data Stream) over TCP/IP",
+      "HTTP",
+      "FTP",
+      "SSH"
+    ],
+    "correctAnswer": "TDS (Tabular Data Stream) over TCP/IP",
+    "topic": "Connectivity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which firewall rule type is configured at the logical server level to allow traffic from specific public IP addresses?",
+    "options": [
+      "Server-level IP firewall rules",
+      "Database-level firewall rules",
+      "Virtual Network rules",
+      "NSG rules"
+    ],
+    "correctAnswer": "Server-level IP firewall rules",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How does Azure SQL Database handle high availability by default?",
+    "options": [
+      "Using built-in Always On availability groups architecture behind the scenes",
+      "Requires manual failover configuration",
+      "Only available if you provision a secondary VM",
+      "High availability is not included"
+    ],
+    "correctAnswer": "Using built-in Always On availability groups architecture behind the scenes",
+    "topic": "High Availability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What type of backup is taken automatically every week in Azure SQL Database?",
+    "options": [
+      "Full backup",
+      "Differential backup",
+      "Transaction log backup",
+      "Incremental backup"
+    ],
+    "correctAnswer": "Full backup",
+    "topic": "Backup & Restore",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How often are transaction log backups taken automatically for Azure SQL Database?",
+    "options": [
+      "Every 5 to 10 minutes",
+      "Every hour",
+      "Once a day",
+      "Only when requested"
+    ],
+    "correctAnswer": "Every 5 to 10 minutes",
+    "topic": "Backup & Restore",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What feature allows you to restore an Azure SQL database to a specific point in time?",
+    "options": [
+      "Point-in-time restore (PITR)",
+      "Time Machine Backup",
+      "Snapshot Recovery",
+      "Rollback DB"
+    ],
+    "correctAnswer": "Point-in-time restore (PITR)",
+    "topic": "Backup & Restore",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which authentication method uses Azure Active Directory (Microsoft Entra ID) with Azure SQL?",
+    "options": [
+      "Microsoft Entra authentication",
+      "SQL Server authentication only",
+      "Active Directory Federation Services v1",
+      "Local Windows authentication"
+    ],
+    "correctAnswer": "Microsoft Entra authentication",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the default port number used to connect to Azure SQL Database?",
+    "options": [
+      "1433",
+      "3306",
+      "5432",
+      "1521"
+    ],
+    "correctAnswer": "1433",
+    "topic": "Connectivity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which Azure SQL Database service tier is optimized for transactional workloads with high IOPS performance needs?",
+    "options": [
+      "Premium / Business Critical",
+      "Basic",
+      "Standard",
+      "Cold storage tier"
+    ],
+    "correctAnswer": "Premium / Business Critical",
+    "topic": "Service Tiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which service tier in Azure SQL Database is designed for general-purpose workloads using remote Azure Storage?",
+    "options": [
+      "General Purpose",
+      "Business Critical",
+      "Hyperscale",
+      "Ultra-performance"
+    ],
+    "correctAnswer": "General Purpose",
+    "topic": "Service Tiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the primary advantage of Azure SQL Database Serverless compute tier?",
+    "options": [
+      "Automatically pauses compute during inactive periods and auto-resumes when activity returns",
+      "Provides infinite storage scaling automatically",
+      "Eliminates all backup costs",
+      "Removes the need for authentication"
+    ],
+    "correctAnswer": "Automatically pauses compute during inactive periods and auto-resumes when activity returns",
+    "topic": "Serverless",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which feature encrypts sensitive data at rest in Azure SQL Database using keys managed by Azure or the customer?",
+    "options": [
+      "Transparent Data Encryption (TDE)",
+      "BitLocker",
+      "SQL Cipher",
+      "Column Level Hashing"
+    ],
+    "correctAnswer": "Transparent Data Encryption (TDE)",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is Azure SQL Database Hyperscale designed to support?",
+    "options": [
+      "Very large databases up to 100 TB",
+      "Small databases under 2 GB only",
+      "In-memory OLTP workloads exclusively",
+      "NoSQL document storage"
+    ],
+    "correctAnswer": "Very large databases up to 100 TB",
+    "topic": "Hyperscale",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which command-line tool can be used to manage Azure resources including Azure SQL?",
+    "options": [
+      "Azure CLI",
+      "AWS CLI",
+      "kubectl",
+      "gcloud"
+    ],
+    "correctAnswer": "Azure CLI",
+    "topic": "Management Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which PowerShell module is used to manage Azure SQL databases?",
+    "options": [
+      "Az.Sql",
+      "SqlServerPowerShell",
+      "AzureRM.Database",
+      "SqlCmdModule"
+    ],
+    "correctAnswer": "Az.Sql",
+    "topic": "Management Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the name of the built-in data classification and discovery feature in Azure SQL for compliance?",
+    "options": [
+      "SQL Data Discovery and Classification",
+      "Data Masking Wizard",
+      "GDPR Compliance Tool",
+      "Privacy Scanner"
+    ],
+    "correctAnswer": "SQL Data Discovery and Classification",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What feature allows you to mask sensitive data in query results without changing the underlying data?",
+    "options": [
+      "Dynamic Data Masking (DDM)",
+      "Data Obfuscation",
+      "Column Encryption",
+      "Row-Level Security"
+    ],
+    "correctAnswer": "Dynamic Data Masking (DDM)",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the purpose of an Elastic Pool in Azure SQL Database?",
+    "options": [
+      "To manage and share resources (DTUs or vCores) across a group of databases cost-effectively",
+      "To pool storage accounts for virtual machines",
+      "To load balance web application traffic",
+      "To run distributed machine learning jobs"
+    ],
+    "correctAnswer": "To manage and share resources (DTUs or vCores) across a group of databases cost-effectively",
+    "topic": "Elastic Pools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Can you scale compute and storage resources of an Azure SQL Database with zero downtime?",
+    "options": [
+      "Yes, scaling is supported dynamically online",
+      "No, the database must be stopped and restarted",
+      "No, scaling requires a full backup and restore",
+      "Only storage can be scaled online"
+    ],
+    "correctAnswer": "Yes, scaling is supported dynamically online",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which feature tracks security events and writes them to an audit log in an Azure Storage account?",
+    "options": [
+      "SQL Database Auditing",
+      "Event Tracing for Windows",
+      "Query Store",
+      "Activity Log"
+    ],
+    "correctAnswer": "SQL Database Auditing",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is Geo-Replication in Azure SQL Database?",
+    "options": [
+      "Creating readable secondary databases in different Azure regions for disaster recovery",
+      "Copying database backups to local storage",
+      "Syncing data between SQL Server and MySQL",
+      "Distributing tables across local data centers"
+    ],
+    "correctAnswer": "Creating readable secondary databases in different Azure regions for disaster recovery",
+    "topic": "High Availability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which service helps detect anomalous database activities indicating potential security threats?",
+    "options": [
+      "Microsoft Defender for SQL",
+      "Azure Firewall",
+      "Azure DDoS Protection",
+      "Network Security Groups"
+    ],
+    "correctAnswer": "Microsoft Defender for SQL",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the primary architectural difference between Azure SQL Database and SQL Server on Azure VMs?",
+    "options": [
+      "Azure SQL Database is PaaS (fully managed), while SQL Server on Azure VMs is IaaS (OS and SQL management required)",
+      "Azure SQL Database runs on Linux only",
+      "SQL Server on VMs cannot use T-SQL",
+      "There is no difference"
+    ],
+    "correctAnswer": "Azure SQL Database is PaaS (fully managed), while SQL Server on Azure VMs is IaaS (OS and SQL management required)",
+    "topic": "Deployment Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which feature captures historical query performance, plans, and runtime statistics in Azure SQL Database?",
+    "options": [
+      "Query Store",
+      "Performance Insights",
+      "Extended Events",
+      "DMV Analyzer"
+    ],
+    "correctAnswer": "Query Store",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "In the General Purpose tier of Azure SQL Database, where are data files stored?",
+    "options": [
+      "Azure Blob Storage (remote storage)",
+      "Local high-performance SSDs attached to the node",
+      "Azure Files share",
+      "In-memory volatile RAM"
+    ],
+    "correctAnswer": "Azure Blob Storage (remote storage)",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How does the Business Critical tier achieve high availability and low latency storage?",
+    "options": [
+      "Using locally attached high-speed SSD storage and Always On availability group replicas",
+      "Using Azure Blob Storage with replication",
+      "Using geo-replicated backup storage",
+      "Using Network Attached Storage (NAS)"
+    ],
+    "correctAnswer": "Using locally attached high-speed SSD storage and Always On availability group replicas",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the purpose of Auto-failover groups in Azure SQL Database?",
+    "options": [
+      "To manage replication and transparent failover of a group of databases to a secondary region",
+      "To automatically restart crashed SQL processes locally",
+      "To balance read traffic across multiple local replicas",
+      "To pool transactions across database instances"
+    ],
+    "correctAnswer": "To manage replication and transparent failover of a group of databases to a secondary region",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What network feature allows you to connect securely from an Azure Virtual Network to an Azure SQL logical server without public IPs?",
+    "options": [
+      "Private Endpoint (Azure Private Link)",
+      "Public IP whitelist",
+      "ExpressRoute Global Reach",
+      "VPN Gateway VNet-to-VNet"
+    ],
+    "correctAnswer": "Private Endpoint (Azure Private Link)",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the maximum long-term retention (LTR) period for backups in Azure SQL Database?",
+    "options": [
+      "10 years",
+      "35 days",
+      "1 year",
+      "Indefinitely without limit"
+    ],
+    "correctAnswer": "10 years",
+    "topic": "Backup & Restore",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which database feature restricts row visibility for users based on security policies or user context?",
+    "options": [
+      "Row-Level Security (RLS)",
+      "Dynamic Data Masking",
+      "Column Encryption",
+      "Object Level Permissions"
+    ],
+    "correctAnswer": "Row-Level Security (RLS)",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which Azure SQL Database tier introduces a decoupled compute and storage architecture with page servers?",
+    "options": [
+      "Hyperscale",
+      "General Purpose",
+      "Business Critical",
+      "Basic"
+    ],
+    "correctAnswer": "Hyperscale",
+    "topic": "Hyperscale",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the purpose of setting 'Allow Azure services and resources to access this server' in the firewall settings?",
+    "options": [
+      "Allows any Azure IP address (including other customers' apps) to connect; requires valid database credentials",
+      "Only allows resources within your specific subscription",
+      "Enables VNet peering automatically",
+      "Bypasses authentication entirely for Azure services"
+    ],
+    "correctAnswer": "Allows any Azure IP address (including other customers' apps) to connect; requires valid database credentials",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How do you migrate an on-premises SQL Server database with minimal downtime to Azure SQL Database?",
+    "options": [
+      "Using Azure Database Migration Service (DMS) with online migration",
+      "Using a standard SQL backup restore file (.bak)",
+      "Using Excel CSV export",
+      "Using SSMS generate scripts wizard"
+    ],
+    "correctAnswer": "Using Azure Database Migration Service (DMS) with online migration",
+    "topic": "Migration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the function of Azure SQL Managed Instance link feature?",
+    "options": [
+      "Enables near-zero downtime hybrid migration and disaster recovery between on-premises SQL Server and Azure SQL Managed Instance",
+      "Links two different Azure SQL databases in the same region",
+      "Connects Azure SQL to Azure Blob Storage",
+      "Links a SQL database to a Power BI workspace"
+    ],
+    "correctAnswer": "Enables near-zero downtime hybrid migration and disaster recovery between on-premises SQL Server and Azure SQL Managed Instance",
+    "topic": "Migration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which system view in Azure SQL Database provides historical CPU, I/O, and storage consumption metrics for a database?",
+    "options": [
+      "sys.resource_stats",
+      "sys.dm_os_wait_stats",
+      "sys.dm_db_index_usage_stats",
+      "sys.databases"
+    ],
+    "correctAnswer": "sys.resource_stats",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is a key difference in querying capabilities between Azure SQL Database and Azure SQL Managed Instance?",
+    "options": [
+      "Azure SQL Database supports cross-database queries using elastic query, whereas Azure SQL Managed Instance supports distributed transactions and cross-database queries natively",
+      "Azure SQL Database does not support any T-SQL, while Managed Instance does",
+      "Azure SQL Managed Instance only supports single databases",
+      "There are no differences in T-SQL capabilities"
+    ],
+    "correctAnswer": "Azure SQL Database supports cross-database queries using elastic query, whereas Azure SQL Managed Instance supports distributed transactions and cross-database queries natively",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What does Always Encrypted protect against in Azure SQL Database?",
+    "options": [
+      "Malicious insiders, compromised cloud admins, and malware by encrypting data in-use and at-rest",
+      "Only network sniffing attacks",
+      "Unauthorized web server access via firewall rules",
+      "Accidental deletion of tables"
+    ],
+    "correctAnswer": "Malicious insiders, compromised cloud admins, and malware by encrypting data in-use and at-rest",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which tool assesses an on-premises SQL Server database for readiness and compatibility with Azure SQL Database or Managed Instance?",
+    "options": [
+      "Data Migration Assistant (DMA)",
+      "Database Engine Tuning Advisor",
+      "SQL Server Profiler",
+      "Azure Advisor"
+    ],
+    "correctAnswer": "Data Migration Assistant (DMA)",
+    "topic": "Migration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the purpose of the Azure SQL Database Edge deployment option?",
+    "options": [
+      "Optimized for IoT and edge computing workloads with streaming capabilities",
+      "For high-scale enterprise data warehousing",
+      "For web application backend storage only",
+      "For running legacy FoxPro databases"
+    ],
+    "correctAnswer": "Optimized for IoT and edge computing workloads with streaming capabilities",
+    "topic": "Deployment Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How are database backups stored by default in Azure SQL Database?",
+    "options": [
+      "Geo-redundant storage (GRS) or Read-access geo-redundant storage (RA-GRS)",
+      "Locally redundant storage only",
+      "On ephemeral local disk storage",
+      "Backups are not stored in Azure"
+    ],
+    "correctAnswer": "Geo-redundant storage (GRS) or Read-access geo-redundant storage (RA-GRS)",
+    "topic": "Backup & Restore",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the primary mechanism for scaling out read-only workloads in Azure SQL Database Business Critical tier?",
+    "options": [
+      "Connecting to the built-in readable secondary replica using ApplicationIntent=ReadOnly",
+      "Using distributed partitioned views",
+      "Adding read-only database triggers",
+      "Using linked servers"
+    ],
+    "correctAnswer": "Connecting to the built-in readable secondary replica using ApplicationIntent=ReadOnly",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is Azure SQL Database Free Offer limits typically associated with?",
+    "options": [
+      "A limited-time or spec-capped general purpose database instance provided free for evaluation",
+      "Unlimited vCore databases for 12 months",
+      "Free enterprise data warehouse storage",
+      "Free data migration bandwidth"
+    ],
+    "correctAnswer": "A limited-time or spec-capped general purpose database instance provided free for evaluation",
+    "topic": "Pricing Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which Azure feature helps identify underutilized or oversized Azure SQL databases and suggests optimal sizing?",
+    "options": [
+      "Azure Advisor",
+      "Azure Monitor",
+      "Log Analytics",
+      "Resource Health"
+    ],
+    "correctAnswer": "Azure Advisor",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What role does a Microsoft Entra administrator play on an Azure SQL logical server?",
+    "options": [
+      "Enables management of Microsoft Entra users and authentication as the server-level principal",
+      "Manages Azure subscription billing",
+      "Restets SQL Server local admin password",
+      "Manages virtual network subnets"
+    ],
+    "correctAnswer": "Enables management of Microsoft Entra users and authentication as the server-level principal",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "When configuring an Azure SQL Managed Instance, what networking requirement is mandatory?",
+    "options": [
+      "It must be deployed inside a dedicated Azure Virtual Network subnet",
+      "It must use a public IP address",
+      "It can only be accessed via ExpressRoute",
+      "It requires no subnet delegation"
+    ],
+    "correctAnswer": "It must be deployed inside a dedicated Azure Virtual Network subnet",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is a readable secondary replica in Azure SQL Database Geo-Replication used for?",
+    "options": [
+      "Offloading read-only workloads and serving as a disaster recovery target",
+      "Writing transactions concurrently with the primary",
+      "Storing regular backups",
+      "Running data warehouse ETL jobs only"
+    ],
+    "correctAnswer": "Offloading read-only workloads and serving as a disaster recovery target",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which automatic tuning option automatically creates necessary indexes to improve query performance?",
+    "options": [
+      "CREATE",
+      "DROP",
+      "FORCE LAST GOOD PLAN",
+      "INDEX MERGE"
+    ],
+    "correctAnswer": "CREATE",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the purpose of setting 'ApplicationIntent=ReadOnly' in a connection string for Azure SQL Database?",
+    "options": [
+      "Routes the connection to a read-only secondary replica when available",
+      "Prevents any queries from being executed",
+      "Forces the query to run in read-uncommitted isolation level",
+      "Disables transaction logging"
+    ],
+    "correctAnswer": "Routes the connection to a read-only secondary replica when available",
+    "topic": "Connectivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which Azure SQL Database feature allows syncing data bi-directionally across multiple cloud and on-premises databases?",
+    "options": [
+      "SQL Data Sync",
+      "Always On Availability Groups",
+      "Transactional Replication",
+      "Geo-Replication"
+    ],
+    "correctAnswer": "SQL Data Sync",
+    "topic": "Data Sync",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What happens to active connections when an Azure SQL Database undergoes automatic scaling or maintenance failover?",
+    "options": [
+      "Connections may be dropped, and client applications should implement retry logic (Transient Fault Handling)",
+      "Transactions are automatically paused and resumed without error",
+      "The client machine is rebooted",
+      "Nothing happens; connections remain completely unaffected"
+    ],
+    "correctAnswer": "Connections may be dropped, and client applications should implement retry logic (Transient Fault Handling)",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the function of the `sys.dm_db_xtp_memory_stats` dynamic management view in Azure SQL?",
+    "options": [
+      "Monitors memory consumption for In-Memory OLTP tables",
+      "Tracks query CPU usage",
+      "Shows disk storage utilization",
+      "Reports backup progress"
+    ],
+    "correctAnswer": "Monitors memory consumption for In-Memory OLTP tables",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which Azure SQL capability enables running queries across multiple disparate Azure SQL databases as if they were a single database?",
+    "options": [
+      "Elastic Database Query",
+      "Distributed Transaction Coordinator (DTC)",
+      "PolyBase",
+      "Linked Server Direct"
+    ],
+    "correctAnswer": "Elastic Database Query",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "In an Azure SQL Hyperscale database, what is the role of the Compute Nodes?",
+    "options": [
+      "They host the buffer pool and columnstore cache but delegate storage operations and page management to remote stateless page servers",
+      "They store all data files directly on local NVMe drives",
+      "They act strictly as backup controllers",
+      "They handle only authentication and security policies"
+    ],
+    "correctAnswer": "They host the buffer pool and columnstore cache but delegate storage operations and page management to remote stateless page servers",
+    "topic": "Hyperscale",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "When configuring Always Encrypted with secure enclaves in Azure SQL Database, what is the main benefit of the enclave?",
+    "options": [
+      "It enables computations (such as wildcard searches and range comparisons) on cipher-text inside a protected memory region",
+      "It stores database master keys unencrypted",
+      "It speeds up network data transfer speeds",
+      "It replaces the need for TDE"
+    ],
+    "correctAnswer": "It enables computations (such as wildcard searches and range comparisons) on cipher-text inside a protected memory region",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What architecture does Azure SQL Database Business Critical tier use for its storage subsystem to achieve sub-millisecond IO latency and high availability?",
+    "options": [
+      "Local NVMe / SSD storage replicated synchronously using a quorum-based storage engine across availability replicas",
+      "Azure Blob Storage with geo-redundancy",
+      "Network File System (NFS) over ExpressRoute",
+      "Distributed HDFS cluster"
+    ],
+    "correctAnswer": "Local NVMe / SSD storage replicated synchronously using a quorum-based storage engine across availability replicas",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How does Azure SQL Database handle TempDB sizing and placement in the General Purpose tier?",
+    "options": [
+      "TempDB is placed on local SSD storage (SSD scratch space) independent of remote storage, with managed sizing limits based on service tier",
+      "TempDB is stored on Azure Blob Storage alongside data files",
+      "TempDB size is unlimited and uses the same storage as the primary data file",
+      "TempDB cannot be used in General Purpose"
+    ],
+    "correctAnswer": "TempDB is placed on local SSD storage (SSD scratch space) independent of remote storage, with managed sizing limits based on service tier",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which Extended Events session target is recommended when capturing telemetry for analysis in Azure Monitor / Log Analytics?",
+    "options": [
+      "event_file with blob storage or azure_log_analytics target",
+      "ring_buffer target",
+      "etw_classic target",
+      "file_target"
+    ],
+    "correctAnswer": "event_file with blob storage or azure_log_analytics target",
+    "topic": "Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the primary technical limitation when attempting cross-database transactions within Azure SQL Database (single databases)?",
+    "options": [
+      "Cross-database transactions across multiple independent logical servers or single databases are not supported because they lack a distributed transaction coordinator (MS DTC)",
+      "Cross-database transactions are fully supported with zero limitations",
+      "They are only supported if using DTU purchasing model",
+      "They require Always On availability groups configured manually"
+    ],
+    "correctAnswer": "Cross-database transactions across multiple independent logical servers or single databases are not supported because they lack a distributed transaction coordinator (MS DTC)",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What mechanism does Azure SQL Managed Instance use to support cross-database queries and distributed transactions across multiple databases within the same instance?",
+    "options": [
+      "Instance-scoped metadata and a built-in transaction coordinator running within the managed instance scope",
+      "External Linked Servers",
+      "Azure Data Factory pipelines",
+      "Distributed partitioned views only"
+    ],
+    "correctAnswer": "Instance-scoped metadata and a built-in transaction coordinator running within the managed instance scope",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "When designing high-throughput applications for Azure SQL Database, how should transient errors (e.g., Error 40613, Error 40197) be handled?",
+    "options": [
+      "Implement transient fault handling with exponential backoff and retry logic in application code",
+      "Increase the vCore count immediately",
+      "Restart the client application every hour",
+      "Disable firewall rules"
+    ],
+    "correctAnswer": "Implement transient fault handling with exponential backoff and retry logic in application code",
+    "topic": "Development",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the function of the Log Service in Azure SQL Database Hyperscale architecture?",
+    "options": [
+      "It offloads transaction log generation and persistence to a dedicated scale-out log tier, broadcasting log records to page servers",
+      "It stores daily database full backups",
+      "It acts as a caching layer for read-only queries",
+      "It manages user authentication logs"
+    ],
+    "correctAnswer": "It offloads transaction log generation and persistence to a dedicated scale-out log tier, broadcasting log records to page servers",
+    "topic": "Hyperscale",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How are customer-managed keys (CMK) configured for Transparent Data Encryption (TDE) in Azure SQL Database?",
+    "options": [
+      "By referencing a key stored in Azure Key Vault using an AKV Key Identifier",
+      "By uploading a private .pfx certificate via SSMS",
+      "By storing the key in local database tables",
+      "By using SQL Server Authentication passwords"
+    ],
+    "correctAnswer": "By referencing a key stored in Azure Key Vault using an AKV Key Identifier",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the impact of enabling 'Accelerated Database Recovery' (ADR) in Azure SQL Database?",
+    "options": [
+      "Reduces rollback times significantly after large transactions or crashes by using a version-based persistent log stream (PFS)",
+      "Increases database size by 50%",
+      "Disables automatic backups",
+      "Eliminates the need for transaction logs"
+    ],
+    "correctAnswer": "Reduces rollback times significantly after large transactions or crashes by using a version-based persistent log stream (PFS)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the underlying network technology that powers Azure Private Link for Azure SQL Database?",
+    "options": [
+      "Microsoft's Software Defined Networking (SDN) translating private IPs in a VNet to public frontend IPs of the SQL gateway",
+      "IPsec VPN tunnels",
+      "Border Gateway Protocol (BGP) route injection",
+      "Public NAT gateways"
+    ],
+    "correctAnswer": "Microsoft's Software Defined Networking (SDN) translating private IPs in a VNet to public frontend IPs of the SQL gateway",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which dynamic management view (DMV) can you query to inspect active connections and their associated client endpoints and application names in Azure SQL?",
+    "options": [
+      "sys.dm_exec_sessions joined with sys.dm_exec_connections",
+      "sys.resource_stats",
+      "sys.database_files",
+      "sys.dm_os_memory_clerks"
+    ],
+    "correctAnswer": "sys.dm_exec_sessions joined with sys.dm_exec_connections",
+    "topic": "Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "In Azure SQL Database Serverless, what happens to the database cache (buffer pool) when the database pauses due to inactivity?",
+    "options": [
+      "The cache is cleared, meaning the first queries after resume may experience cold-cache latency",
+      "The cache is persisted to Azure Blob storage for instant warm restart",
+      "The cache is transferred to a standby replica",
+      "Cache contents are unaffected"
+    ],
+    "correctAnswer": "The cache is cleared, meaning the first queries after resume may experience cold-cache latency",
+    "topic": "Serverless",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the primary consideration when migrating a database with CLR (Common Language Runtime) stored procedures to Azure SQL Database (single/elastic pool)?",
+    "options": [
+      "CLR assemblies are not supported in Azure SQL Database single/elastic pools and must be refactored or migrated to Managed Instance",
+      "CLR assemblies run natively with no changes required",
+      "CLR is automatically converted to T-SQL upon migration",
+      "CLR requires enabling an extended property flag"
+    ],
+    "correctAnswer": "CLR assemblies are not supported in Azure SQL Database single/elastic pools and must be refactored or migrated to Managed Instance",
+    "topic": "Migration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How does Azure SQL Database implement tenant isolation in the General Purpose compute tier?",
+    "options": [
+      "Virtualization using Hyper-V boundaries where compute nodes are isolated per tenant or shared securely with secure storage abstraction",
+      "Using physical dedicated servers per customer",
+      "Using container namespaces without hypervisor isolation",
+      "Tenant isolation is not enforced"
+    ],
+    "correctAnswer": "Virtualization using Hyper-V boundaries where compute nodes are isolated per tenant or shared securely with secure storage abstraction",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What syntax is used in T-SQL to query data across multiple Azure SQL databases using Elastic Database Query?",
+    "options": [
+      "EXEC sp_execute_remote N'external_datasource_name', N'SELECT ...'",
+      "SELECT * FROM LinkedServer.DB.Schema.Table",
+      "SELECT * FROM OPENQUERY(RemoteDB, 'SELECT ...')",
+      "SELECT * FROM RemoteDB.Schema.Table"
+    ],
+    "correctAnswer": "EXEC sp_execute_remote N'external_datasource_name', N'SELECT ...'",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the function of the `sys.query_store_runtime_stats` view in Azure SQL?",
+    "options": [
+      "Provides runtime execution statistics (CPU, duration, memory) for query plans captured by Query Store",
+      "Tracks real-time thread waits",
+      "Reports database storage usage growth",
+      "Logs user sign-in failures"
+    ],
+    "correctAnswer": "Provides runtime execution statistics (CPU, duration, memory) for query plans captured by Query Store",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which security feature in Azure SQL Database evaluates database configurations and helps identify vulnerabilities such as unencrypted columns and permission misconfigurations?",
+    "options": [
+      "Vulnerability Assessment",
+      "Defender Advanced Threat Protection",
+      "SQL Firewall Audit",
+      "Compliance Manager"
+    ],
+    "correctAnswer": "Vulnerability Assessment",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the underlying storage structure used by Azure SQL Hyperscale to allow near-instantaneous database snapshotting and scaling?",
+    "options": [
+      "A scale-out architecture of distributed page servers caching 1MB data pages referenced by a b-tree of storage broker nodes",
+      "A single monolithic MDF file on Azure Premium SSD",
+      "A Hadoop Distributed File System (HDFS)",
+      "An in-memory columnar store only"
+    ],
+    "correctAnswer": "A scale-out architecture of distributed page servers caching 1MB data pages referenced by a b-tree of storage broker nodes",
+    "topic": "Hyperscale",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How does Azure SQL Managed Instance connect back to on-premises resources (such as Active Directory domain controllers or file shares)?",
+    "options": [
+      "Using Azure ExpressRoute or Site-to-Site VPN connected to the Managed Instance's VNet",
+      "Using public IP tunneling",
+      "Using SQL Server Service Broker over HTTP",
+      "On-premises connectivity is not supported"
+    ],
+    "correctAnswer": "Using Azure ExpressRoute or Site-to-Site VPN connected to the Managed Instance's VNet",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the purpose of the `DATABASE_DECRYPTION_KEY` state when rotating TDE Customer Managed Keys in Azure Key Vault?",
+    "options": [
+      "Re-encrypting the database data encryption key with the new protector key version without decrypting the entire database",
+      "Dropping all existing database users",
+      "Forcing a full database backup",
+      "Pausing active transactions"
+    ],
+    "correctAnswer": "Re-encrypting the database data encryption key with the new protector key version without decrypting the entire database",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "When configuring geo-restore for an Azure SQL Database, what is the recovery point objective (RPO) guaranteed by the automated geo-redundant backups?",
+    "options": [
+      "Up to 1 hour (typically within 5-15 minutes based on async backup geo-replication)",
+      "Zero RPO (synchronous replication)",
+      "Exactly 24 hours",
+      "Up to 7 days"
+    ],
+    "correctAnswer": "Up to 1 hour (typically within 5-15 minutes based on async backup geo-replication)",
+    "topic": "Backup & Restore",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "Which DMVs should be analyzed to troubleshoot high CPU utilization caused by inefficient queries in Azure SQL Database?",
+    "options": [
+      "sys.dm_exec_query_stats and sys.dm_exec_sql_text",
+      "sys.dm_os_sys_info",
+      "sys.database_automatic_tuning_options",
+      "sys.dm_tran_locks"
+    ],
+    "correctAnswer": "sys.dm_exec_query_stats and sys.dm_exec_sql_text",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the function of the Service Broker feature in Azure SQL Managed Instance versus Azure SQL Database?",
+    "options": [
+      "Service Broker is fully supported within Managed Instance for asynchronous messaging, but not supported between single databases in Azure SQL Database",
+      "Service Broker is fully supported in both identically",
+      "Service Broker is deprecated in all Azure SQL options",
+      "Service Broker only works with Azure Service Bus"
+    ],
+    "correctAnswer": "Service Broker is fully supported within Managed Instance for asynchronous messaging, but not supported between single databases in Azure SQL Database",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the significance of the `ALTER DATABASE [DBName] SET HADR AVAILABILITY GROUP = OFF` or equivalent commands in Hyperscale architecture?",
+    "options": [
+      "Hyperscale manages its own internal compute-to-storage replication topology and does not expose standard user-managed Availability Groups",
+      "It forces a manual failover to a secondary region",
+      "It converts Hyperscale into General Purpose tier",
+      "It disables automated backups"
+    ],
+    "correctAnswer": "Hyperscale manages its own internal compute-to-storage replication topology and does not expose standard user-managed Availability Groups",
+    "topic": "Hyperscale",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "How does Azure SQL Database implement resource governance to enforce DTU or vCore resource limits?",
+    "options": [
+      "Using the Resource Governor feature embedded in the SQL Server engine coupled with cloud hypervisor resource caps",
+      "Using external OS scripts running every minute",
+      "By terminating database connections immediately upon threshold breach",
+      "Resource limits are advisory and not strictly enforced"
+    ],
+    "correctAnswer": "Using the Resource Governor feature embedded in the SQL Server engine coupled with cloud hypervisor resource caps",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the primary reason to use an Elastic Database Job agent in Azure SQL Database?",
+    "options": [
+      "To run T-SQL scripts across a group of databases concurrently for administrative tasks and schema deployments",
+      "To schedule ETL jobs using Azure Data Factory",
+      "To automate database backup rotations",
+      "To execute machine learning models in Python"
+    ],
+    "correctAnswer": "To run T-SQL scripts across a group of databases concurrently for administrative tasks and schema deployments",
+    "topic": "Management Tools",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Azure SQL",
+    "question": "What is the behavior of tempdb in Azure SQL Database Business Critical tier regarding storage persistence and failover?",
+    "options": [
+      "Tempdb is stored on local high-performance SSD storage on the active node and is recreated upon failover",
+      "Tempdb is stored on geo-replicated backup storage",
+      "Tempdb is persisted across failovers with zero data loss",
+      "Tempdb storage is limited to 10 MB"
+    ],
+    "correctAnswer": "Tempdb is stored on local high-performance SSD storage on the active node and is recreated upon failover",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the primary purpose of a semantic model in business intelligence?",
+    "options": [
+      "To store raw transaction data",
+      "To provide a business-friendly abstraction layer over complex data sources",
+      "To design physical database tables",
+      "To write SQL queries for database administrators"
+    ],
+    "correctAnswer": "To provide a business-friendly abstraction layer over complex data sources",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "Which component is commonly found in a semantic model to represent calculated values like total sales?",
+    "options": [
+      "Measure",
+      "Foreign Key",
+      "Index",
+      "Partition"
+    ],
+    "correctAnswer": "Measure",
+    "topic": "Calculations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "In a relational semantic model, what type of table typically contains quantitative values and foreign keys?",
+    "options": [
+      "Dimension table",
+      "Fact table",
+      "Lookup table",
+      "System table"
+    ],
+    "correctAnswer": "Fact table",
+    "topic": "Data Modeling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What type of table in a semantic model provides descriptive attributes about business entities, such as customer name or product color?",
+    "options": [
+      "Fact table",
+      "Dimension table",
+      "Staging table",
+      "Transaction table"
+    ],
+    "correctAnswer": "Dimension table",
+    "topic": "Data Modeling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What does a relationship between two tables in a semantic model typically connect?",
+    "options": [
+      "A primary key and a foreign key",
+      "Two calculated columns",
+      "An index and a view",
+      "Two fact tables directly"
+    ],
+    "correctAnswer": "A primary key and a foreign key",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "Which formula language is primarily used for defining measures and calculated columns in Power BI semantic models?",
+    "options": [
+      "SQL",
+      "DAX",
+      "MDX",
+      "Python"
+    ],
+    "correctAnswer": "DAX",
+    "topic": "DAX",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the term for a column that is added to an existing table using a formula, calculating a value for every row?",
+    "options": [
+      "Calculated column",
+      "Measure",
+      "Parameter",
+      "Hierarchy"
+    ],
+    "correctAnswer": "Calculated column",
+    "topic": "Calculations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "Which of the following describes a star schema design?",
+    "options": [
+      "A central fact table surrounded by denormalized dimension tables",
+      "A series of interconnected fact tables without dimensions",
+      "A highly normalized database with multiple snowflake branches",
+      "A flat single-table spreadsheet model"
+    ],
+    "correctAnswer": "A central fact table surrounded by denormalized dimension tables",
+    "topic": "Schema Design",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the purpose of organizing attributes into a hierarchy within a semantic model?",
+    "options": [
+      "To improve database indexing speed",
+      "To enable drill-down and drill-up reporting capabilities for users",
+      "To encrypt sensitive user data",
+      "To automatically generate foreign keys"
+    ],
+    "correctAnswer": "To enable drill-down and drill-up reporting capabilities for users",
+    "topic": "Hierarchies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "In the context of semantic models, what does 'synonym' mapping help achieve?",
+    "options": [
+      "Faster data refresh times",
+      "Natural language query capabilities by allowing users to use different terms for the same field",
+      "Automatic data cleansing",
+      "Database storage reduction"
+    ],
+    "correctAnswer": "Natural language query capabilities by allowing users to use different terms for the same field",
+    "topic": "Natural Language",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is row-level security (RLS) used for in a semantic model?",
+    "options": [
+      "Restricting data access for specific users based on security roles",
+      "Encrypting passwords at rest",
+      "Preventing unauthorized table creation",
+      "Limiting the number of rows a database can store"
+    ],
+    "correctAnswer": "Restricting data access for specific users based on security roles",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "Which storage mode loads a copy of the data directly into the semantic model's in-memory engine?",
+    "options": [
+      "DirectQuery",
+      "Import",
+      "Dual",
+      "DirectLake"
+    ],
+    "correctAnswer": "Import",
+    "topic": "Storage Modes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the primary function of a display folder in a semantic model?",
+    "options": [
+      "To organize measures and columns into logical groups for report creators",
+      "To store physical files on the hard drive",
+      "To archive old historical data partitions",
+      "To back up the semantic model metadata"
+    ],
+    "correctAnswer": "To organize measures and columns into logical groups for report creators",
+    "topic": "Organization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "Which of the following is an example of an implicit measure?",
+    "options": [
+      "A sum of Sales Amount generated automatically by dragging a numeric column into a visual",
+      "A DAX formula calculating Year-to-Date profit",
+      "A custom SQL view in the database",
+      "A hardcoded text string in a dimension table"
+    ],
+    "correctAnswer": "A sum of Sales Amount generated automatically by dragging a numeric column into a visual",
+    "topic": "Measures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is a perspective in a semantic model used for?",
+    "options": [
+      "To define a subset of model items to simplify complex views for specific audiences",
+      "To change the visual color theme of reports",
+      "To adjust camera angles in 3D data visualizations",
+      "To switch between database servers"
+    ],
+    "correctAnswer": "To define a subset of model items to simplify complex views for specific audiences",
+    "topic": "Perspectives",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the main characteristic of a snowflake schema compared to a star schema?",
+    "options": [
+      "Dimension tables are normalized into multiple related tables",
+      "Fact tables are split into smaller tables",
+      "There are no relationships allowed",
+      "Data is stored strictly in plain text files"
+    ],
+    "correctAnswer": "Dimension tables are normalized into multiple related tables",
+    "topic": "Schema Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "How does a bi-directional cross-filter direction affect performance and model design?",
+    "options": [
+      "It can cause ambiguity and degrade query performance, requiring careful management",
+      "It automatically doubles the compression ratio of the model",
+      "It has no impact on performance and is always recommended",
+      "It disables all relationships involving fact tables"
+    ],
+    "correctAnswer": "It can cause ambiguity and degrade query performance, requiring careful management",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "In DAX, what is the primary difference between a calculated column and a measure?",
+    "options": [
+      "Calculated columns compute values per row and consume storage, while measures compute dynamically based on filter context and do not store row-level values",
+      "Calculated columns are faster than measures in all scenarios",
+      "Measures can only be used in calculated tables",
+      "Calculated columns use row context only while measures use database triggers"
+    ],
+    "correctAnswer": "Calculated columns compute values per row and consume storage, while measures compute dynamically based on filter context and do not store row-level values",
+    "topic": "DAX",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What does the VertiPaq engine use to achieve high data compression in import-mode semantic models?",
+    "options": [
+      "Value encoding, hash encoding, and run-length encoding (RLE)",
+      "ZIP file compression algorithms applied to CSV files",
+      "Database indexes and B-Trees",
+      "Raw binary streaming"
+    ],
+    "correctAnswer": "Value encoding, hash encoding, and run-length encoding (RLE)",
+    "topic": "Storage Engine",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "When is a DirectQuery storage mode typically chosen over Import mode?",
+    "options": [
+      "When data volume is massive, real-time data is required, or data governance policies prohibit data replication",
+      "When maximum report rendering speed is the only goal",
+      "When the data source is a local Excel spreadsheet",
+      "When no relationships are needed in the model"
+    ],
+    "correctAnswer": "When data volume is massive, real-time data is required, or data governance policies prohibit data replication",
+    "topic": "Storage Modes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is an active versus inactive relationship in a semantic model?",
+    "options": [
+      "Only active relationships propagate filters by default; inactive relationships must be explicitly activated using functions like USERELATIONSHIP",
+      "Inactive relationships are deleted automatically after 30 days",
+      "Active relationships only work in DirectQuery mode",
+      "Inactive relationships are used exclusively for calculated tables"
+    ],
+    "correctAnswer": "Only active relationships propagate filters by default; inactive relationships must be explicitly activated using functions like USERELATIONSHIP",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the function of the CALCULATE function in DAX?",
+    "options": [
+      "It evaluates an expression in a modified filter context",
+      "It creates a new physical table in the database",
+      "It multiplies two columns together row by row",
+      "It exports model data to a CSV file"
+    ],
+    "correctAnswer": "It evaluates an expression in a modified filter context",
+    "topic": "DAX",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "Why is it generally recommended to use integer surrogate keys rather than natural multi-column business keys for relationships?",
+    "options": [
+      "Integer keys consume less memory, improve compression, and simplify relationship definitions",
+      "Business keys are illegal in modern databases",
+      "Integer keys automatically translate currencies",
+      "Natural keys slow down DAX evaluation by disabling the formula engine"
+    ],
+    "correctAnswer": "Integer keys consume less memory, improve compression, and simplify relationship definitions",
+    "topic": "Data Modeling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is a 'conformed dimension' in enterprise data modeling?",
+    "options": [
+      "A dimension table that is shared identically across multiple fact tables or business areas",
+      "A dimension that has been checked for spelling errors",
+      "A table containing only aggregated metrics",
+      "A temporary staging table used during ETL"
+    ],
+    "correctAnswer": "A dimension table that is shared identically across multiple fact tables or business areas",
+    "topic": "Enterprise Modeling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "How does row-level security (RLS) performance generally behave in large import models?",
+    "options": [
+      "It is generally efficient if security tables are properly related and filtered on low-cardinality attributes",
+      "It causes all model relationships to become inactive",
+      "It requires converting the model to DirectQuery mode",
+      "It significantly increases memory consumption for every user session"
+    ],
+    "correctAnswer": "It is generally efficient if security tables are properly related and filtered on low-cardinality attributes",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the primary role of a bridge table (or junction table) in a semantic model?",
+    "options": [
+      "To resolve many-to-many relationships between two tables",
+      "To act as a backup database server",
+      "To connect two unrelated DirectQuery data sources",
+      "To store user login credentials"
+    ],
+    "correctAnswer": "To resolve many-to-many relationships between two tables",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is cardinality in the context of semantic model relationships?",
+    "options": [
+      "The uniqueness and direction of data values between related columns (e.g., One-to-Many)",
+      "The total file size of the table in megabytes",
+      "The number of measures defined in a table",
+      "The encryption level of the column"
+    ],
+    "correctAnswer": "The uniqueness and direction of data values between related columns (e.g., One-to-Many)",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What does a ragged hierarchy refer to in a semantic model?",
+    "options": [
+      "A hierarchy where some parent nodes have children that skip levels, resulting in uneven branch depths",
+      "A hierarchy with corrupted database indexes",
+      "A model where table names contain special characters",
+      "A time-intelligence calculation that includes leap years"
+    ],
+    "correctAnswer": "A hierarchy where some parent nodes have children that skip levels, resulting in uneven branch depths",
+    "topic": "Hierarchies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the purpose of marking a table as a 'Date Table' in a semantic model?",
+    "options": [
+      "To enable built-in time intelligence functions like TOTALYTD without manual calendar joins",
+      "To prevent users from viewing dates in the future",
+      "To automatically delete old transactions after a year",
+      "To convert all timestamps to UTC format"
+    ],
+    "correctAnswer": "To enable built-in time intelligence functions like TOTALYTD without manual calendar joins",
+    "topic": "Time Intelligence",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is a composite model in semantic modeling?",
+    "options": [
+      "A model that combines multiple data sources and storage modes, such as Import and DirectQuery",
+      "A model that only contains calculated tables",
+      "A database created using only XML files",
+      "A reporting layer without any relationships"
+    ],
+    "correctAnswer": "A model that combines multiple data sources and storage modes, such as Import and DirectQuery",
+    "topic": "Storage Modes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "How does context transition operate in DAX?",
+    "options": [
+      "It transforms a row context into an equivalent filter context inside a CALCULATE function",
+      "It transitions a measure into a calculated column automatically",
+      "It moves data from an Import model to a DirectQuery source",
+      "It converts text data types into numeric data types"
+    ],
+    "correctAnswer": "It transforms a row context into an equivalent filter context inside a CALCULATE function",
+    "topic": "DAX",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the difference between EARLIER and variables (VAR) in complex DAX calculations?",
+    "options": [
+      "Variables improve readability, performance, and avoid the confusion of nested EARLIER functions in row contexts",
+      "EARLIER is faster than variables in all VertiPaq engine queries",
+      "Variables can only be used in measures, while EARLIER is only for calculated columns",
+      "There is no functional difference; EARLIER is just a newer syntax for variables"
+    ],
+    "correctAnswer": "Variables improve readability, performance, and avoid the confusion of nested EARLIER functions in row contexts",
+    "topic": "DAX",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "In VertiPaq architecture, what is 'segmentation' and why is it important?",
+    "options": [
+      "Tables are vertically split into segments of up to 8 million rows to enable parallel processing and efficient memory management",
+      "Data is partitioned across different network servers based on geographic region",
+      "Columns are deleted if they exceed 1GB in size",
+      "Rows are divided into security groups for RLS"
+    ],
+    "correctAnswer": "Tables are vertically split into segments of up to 8 million rows to enable parallel processing and efficient memory management",
+    "topic": "Storage Engine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What happens during a filter propagation when dealing with a weak relationship in a composite model?",
+    "options": [
+      "Filters do not automatically propagate from the dimension to the fact table unless explicit DAX functions like RELATEDTABLE are used",
+      "The relationship is treated as bi-directional by default",
+      "The database engine throws a circular dependency error",
+      "The model automatically converts to an import storage mode"
+    ],
+    "correctAnswer": "Filters do not automatically propagate from the dimension to the fact table unless explicit DAX functions like RELATEDTABLE are used",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "How do circular dependencies occur in a semantic model, and how can they be resolved?",
+    "options": [
+      "They occur when calculated columns or calculated tables reference each other in an unbroken loop; they are resolved by redesigning logic or using measures instead",
+      "They happen when two fact tables have the same primary key; resolved by renaming columns",
+      "They are caused by bi-directional relationships and resolved by deleting all dimension tables",
+      "They occur when RLS roles overlap; resolved by clearing user permissions"
+    ],
+    "correctAnswer": "They occur when calculated columns or calculated tables reference each other in an unbroken loop; they are resolved by redesigning logic or using measures instead",
+    "topic": "Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the behavior of iterator functions (like SUMX) when evaluating expressions?",
+    "options": [
+      "They iterate over a table row by row, evaluating an expression for each row and aggregating the result",
+      "They calculate the sum of a column without scanning the underlying table",
+      "They convert Import tables into DirectQuery tables dynamically",
+      "They bypass filter context entirely and return global totals"
+    ],
+    "correctAnswer": "They iterate over a table row by row, evaluating an expression for each row and aggregating the result",
+    "topic": "DAX",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the primary architectural benefit of DirectLake mode in modern semantic models?",
+    "options": [
+      "It reads Delta Parquet files directly from cloud storage into memory without requiring an import refresh or a DirectQuery translation layer",
+      "It caches all SQL queries in local database storage",
+      "It automatically normalizes snowflake schemas into star schemas",
+      "It compresses data using lossy compression to save storage space"
+    ],
+    "correctAnswer": "It reads Delta Parquet files directly from cloud storage into memory without requiring an import refresh or a DirectQuery translation layer",
+    "topic": "Storage Modes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "Why can high cardinality columns with unique values (like GUIDs or timestamps) severely impact VertiPaq memory consumption?",
+    "options": [
+      "Hash encoding fails to achieve compression when every value is unique, causing the dictionary size to balloon",
+      "They force the model to switch from Import to DirectQuery automatically",
+      "They create circular dependencies in relationship paths",
+      "They disable row-level security enforcement"
+    ],
+    "correctAnswer": "Hash encoding fails to achieve compression when every value is unique, causing the dictionary size to balloon",
+    "topic": "Performance Tuning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "How does the KEEPFILTERS function alter standard CALCULATE filter behavior?",
+    "options": [
+      "It performs an intersection (inner join) with the existing filter context rather than overwriting existing filters for the specified column",
+      "It removes all active filters from the entire model except for the specified table",
+      "It forces the formula engine to use DirectQuery instead of the VertiPaq cache",
+      "It converts measures into calculated columns"
+    ],
+    "correctAnswer": "It performs an intersection (inner join) with the existing filter context rather than overwriting existing filters for the specified column",
+    "topic": "DAX",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is a 'parent-child hierarchy' in a semantic model, and what challenge does it present?",
+    "options": [
+      "A structure containing a self-referencing column (e.g., Employee and Manager ID) that requires PATH and PATHITEM functions for DAX traversal due to unpredictable depth",
+      "A hierarchy with two fact tables and no dimension tables",
+      "A model where parent tables cannot have child relationships",
+      "A security configuration for parent-child company accounts"
+    ],
+    "correctAnswer": "A structure containing a self-referencing column (e.g., Employee and Manager ID) that requires PATH and PATHITEM functions for DAX traversal due to unpredictable depth",
+    "topic": "Hierarchies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the distinction between 'All-Rows' and 'Filter-Modified' context functions like ALLEXCEPT versus ALL?",
+    "options": [
+      "ALL removes all filters from the specified table or columns, whereas ALLEXCEPT removes all filters from the table except for specified columns",
+      "ALL is used exclusively in calculated columns, while ALLEXCEPT is only for measures",
+      "ALLEXCEPT forces bi-directional filtering, while ALL enforces single direction",
+      "There is no functional difference; they are aliases for the same operation"
+    ],
+    "correctAnswer": "ALL removes all filters from the specified table or columns, whereas ALLEXCEPT removes all filters from the table except for specified columns",
+    "topic": "DAX",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "How does XMLA endpoint access enable enterprise lifecycle management for semantic models?",
+    "options": [
+      "It allows developers to connect external tools (like Tabular Editor or SSMS) for ALM, partition management, deployment, and programmatic metadata updates",
+      "It converts semantic models into traditional relational SQL databases",
+      "It provides a web-based UI for end-users to create reports",
+      "It automatically generates data refresh schedules in Excel"
+    ],
+    "correctAnswer": "It allows developers to connect external tools (like Tabular Editor or SSMS) for ALM, partition management, deployment, and programmatic metadata updates",
+    "topic": "Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is the primary risk of implementing security filters using Dynamic RLS with USERPRINCIPALNAME() when dealing with large organizational graphs?",
+    "options": [
+      "DAX security filter evaluation overhead can degrade query performance if security tables have complex many-to-many paths or high cardinality",
+      "It permanently deletes unauthorized rows from the physical database source",
+      "It prevents scheduled data refreshes from executing",
+      "It restricts access to the model metadata but leaves data fully exposed"
+    ],
+    "correctAnswer": "DAX security filter evaluation overhead can degrade query performance if security tables have complex many-to-many paths or high cardinality",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "What is an incremental refresh policy in a semantic model designed to accomplish?",
+    "options": [
+      "To partition historical data and only refresh recent data partitions, minimizing load times and resource consumption during refreshes",
+      "To update the semantic model schema every time a user opens a report",
+      "To increase the data compression ratio by re-encoding all tables hourly",
+      "To switch storage modes from Import to DirectQuery automatically at night"
+    ],
+    "correctAnswer": "To partition historical data and only refresh recent data partitions, minimizing load times and resource consumption during refreshes",
+    "topic": "Performance Tuning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semantic Models",
+    "question": "When evaluating a measure that uses CALCULATE with conflicting filters, how does the evaluation engine resolve the precedence?",
+    "options": [
+      "Explicit filters passed inside CALCULATE override existing filters coming from the outer filter context or report slicers",
+      "Outer filter context always overrides filters defined inside CALCULATE",
+      "The engine returns a blank value due to filter ambiguity",
+      "Filters are averaged together mathematically"
+    ],
+    "correctAnswer": "Explicit filters passed inside CALCULATE override existing filters coming from the outer filter context or report slicers",
+    "topic": "DAX",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "FastAPI",
+    "question": "What is FastAPI primarily built on top of?",
+    "options": [
+      "Flask and Werkzeug",
+      "Django and Gunicorn",
+      "Starlette and Pydantic",
+      "Sanic and Marshmallow"
+    ],
+    "correctAnswer": "Starlette and Pydantic",
+    "topic": "Core Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which Python keyword is used to define an asynchronous path operation function in FastAPI?",
+    "options": [
+      "async def",
+      "def async",
+      "routine def",
+      "future def"
+    ],
+    "correctAnswer": "async def",
+    "topic": "Async Support",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which command is commonly used to run a FastAPI application using Uvicorn?",
+    "options": [
+      "python -m fastapi run",
+      "uvicorn main:app --reload",
+      "fastapi start app",
+      "flask run main:app"
+    ],
+    "correctAnswer": "uvicorn main:app --reload",
+    "topic": "Server Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the default interactive documentation URL provided by FastAPI?",
+    "options": [
+      "/doc",
+      "/docs",
+      "/swagger",
+      "/api"
+    ],
+    "correctAnswer": "/docs",
+    "topic": "Documentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What alternative interactive documentation UI does FastAPI automatically provide at `/redoc`?",
+    "options": [
+      "Swagger UI",
+      "ReDoc",
+      "Postman UI",
+      "Rapidoc"
+    ],
+    "correctAnswer": "ReDoc",
+    "topic": "Documentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you declare a request body parameter in FastAPI?",
+    "options": [
+      "By using standard global variables",
+      "By inheriting from Pydantic's BaseModel",
+      "By using Python's built-in dict type directly without validation",
+      "By using a decorator @app.body"
+    ],
+    "correctAnswer": "By inheriting from Pydantic's BaseModel",
+    "topic": "Request Body",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What happens if a client sends a request with missing required query parameters to a FastAPI endpoint?",
+    "options": [
+      "FastAPI ignores the missing parameters",
+      "FastAPI returns a 422 Unprocessable Entity error",
+      "FastAPI crashes with a 500 Internal Server Error",
+      "FastAPI sets them to None automatically"
+    ],
+    "correctAnswer": "FastAPI returns a 422 Unprocessable Entity error",
+    "topic": "Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which class is imported from `fastapi` to define path parameters and query parameters metadata?",
+    "options": [
+      "Field",
+      "Param",
+      "Query",
+      "Check"
+    ],
+    "correctAnswer": "Query",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you define a path parameter in a FastAPI route decorator?",
+    "options": [
+      "@app.get('/users/{user_id}')",
+      "@app.get('/users/:user_id')",
+      "@app.get('/users/<user_id>')",
+      "@app.get('/users?user_id')"
+    ],
+    "correctAnswer": "@app.get('/users/{user_id}')",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which Python library does FastAPI use for data validation and settings management?",
+    "options": [
+      "Marshmallow",
+      "Pydantic",
+      "Cerberus",
+      "Colander"
+    ],
+    "correctAnswer": "Pydantic",
+    "topic": "Data Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the standard instance name typically created for a FastAPI application?",
+    "options": [
+      "server",
+      "api",
+      "app",
+      "application"
+    ],
+    "correctAnswer": "app",
+    "topic": "Core",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which HTTP method decorator is used in FastAPI to create a resource creation endpoint?",
+    "options": [
+      "@app.get()",
+      "@app.post()",
+      "@app.put()",
+      "@app.delete()"
+    ],
+    "correctAnswer": "@app.post()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you specify a default value for a query parameter in a FastAPI endpoint?",
+    "options": [
+      "param: str = 'default'",
+      "param: str = Required",
+      "param: str = Default('default')",
+      "param: str = None()"
+    ],
+    "correctAnswer": "param: str = 'default'",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which module should you import to raise standard HTTP exceptions with status codes in FastAPI?",
+    "options": [
+      "from fastapi import HTTPException",
+      "from fastapi.exceptions import ErrorResponse",
+      "from starlette.status import HTTPError",
+      "from fastapi import status_code"
+    ],
+    "correctAnswer": "from fastapi import HTTPException",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the return type of a FastAPI path operation if no explicit type hint is provided?",
+    "options": [
+      "Any JSON serializable object",
+      "Only strings",
+      "Only dictionaries",
+      "Only Pydantic models"
+    ],
+    "correctAnswer": "Any JSON serializable object",
+    "topic": "Response",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you define optional query parameters in FastAPI?",
+    "options": [
+      "By typing them as Optional[type] = None",
+      "By omitting them entirely from the function signature",
+      "By using the @optional decorator",
+      "By setting them to False"
+    ],
+    "correctAnswer": "By typing them as Optional[type] = None",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which parameter in the `@app.get()` decorator allows you to set the title of the route in the documentation?",
+    "options": [
+      "name",
+      "summary",
+      "title",
+      "description"
+    ],
+    "correctAnswer": "summary",
+    "topic": "Documentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What does Uvicorn stand for or implement?",
+    "options": [
+      "An ASGI web server implementation",
+      "A WSGI database connector",
+      "An ORM mapping tool",
+      "A frontend template engine"
+    ],
+    "correctAnswer": "An ASGI web server implementation",
+    "topic": "Server Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you add multiple tags to a path operation for grouping in the docs?",
+    "options": [
+      "tags=[\"users\", \"admin\"]",
+      "group=[\"users\"]",
+      "categories=\"users\"",
+      "labels=[\"users\"]"
+    ],
+    "correctAnswer": "tags=[\"users\", \"admin\"]",
+    "topic": "Documentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which built-in class is used to return custom headers or status codes alongside content?",
+    "options": [
+      "Response",
+      "JSONResponse",
+      "FastAPIResponse",
+      "HttpContent"
+    ],
+    "correctAnswer": "Response",
+    "topic": "Responses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you mark a path operation as deprecated in FastAPI?",
+    "options": [
+      "deprecated=True in the decorator",
+      "@app.deprecated()",
+      "status=\"deprecated\"",
+      "expired=True"
+    ],
+    "correctAnswer": "deprecated=True in the decorator",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Where do path parameters get extracted from?",
+    "options": [
+      "The URL path itself",
+      "The request query string",
+      "The HTTP headers",
+      "The request body json"
+    ],
+    "correctAnswer": "The URL path itself",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which type hint can be used for a request body that is a list of items?",
+    "options": [
+      "List[ItemModel]",
+      "Dict[str, ItemModel]",
+      "ItemModel[]",
+      "Collection[ItemModel]"
+    ],
+    "correctAnswer": "List[ItemModel]",
+    "topic": "Request Body",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of the `status_code` parameter in path operation decorators like `@app.post(..., status_code=201)`?",
+    "options": [
+      "To set the default HTTP response status code",
+      "To validate the incoming request status",
+      "To check if the client supports the status code",
+      "To log errors to the console"
+    ],
+    "correctAnswer": "To set the default HTTP response status code",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which package is required to handle form data (like file uploads or form fields) in FastAPI?",
+    "options": [
+      "python-multipart",
+      "form-data",
+      "requests",
+      "werkzeug"
+    ],
+    "correctAnswer": "python-multipart",
+    "topic": "Form Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you define a cookie parameter in a FastAPI endpoint function?",
+    "options": [
+      "cookie: str = Cookie(...)O",
+      "cookie: str = Cookie()",
+      "cookie: str = Header()",
+      "cookie: str = Query()"
+    ],
+    "correctAnswer": "cookie: str = Cookie()",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you access incoming HTTP headers in a FastAPI path operation?",
+    "options": [
+      "user_agent: str = Header()",
+      "user_agent: str = Query()",
+      "user_agent: str = Cookie()",
+      "user_agent: str = Path()"
+    ],
+    "correctAnswer": "user_agent: str = Header()",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which method is used to include a `APIRouter` instance into the main FastAPI application?",
+    "options": [
+      "app.include_router(router)",
+      "app.add_router(router)",
+      "app.register(router)",
+      "app.mount_router(router)"
+    ],
+    "correctAnswer": "app.include_router(router)",
+    "topic": "Modular Applications",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the primary benefit of FastAPI's dependency injection system?",
+    "options": [
+      "Reusability of code and separation of concerns",
+      "Automatic database indexing",
+      "Faster JSON serialization speed",
+      "Built-in HTML template compilation"
+    ],
+    "correctAnswer": "Reusability of code and separation of concerns",
+    "topic": "Dependency Injection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "Which keyword is used to declare a dependency in a path operation function parameter?",
+    "options": [
+      "Depends()",
+      "Inject()",
+      "Require()",
+      "Use()"
+    ],
+    "correctAnswer": "Depends()",
+    "topic": "Dependency Injection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you handle background tasks in FastAPI after returning a response to the client?",
+    "options": [
+      "Using BackgroundTasks parameter in the path operation",
+      "Using Python's threading module inside async functions",
+      "Using Celery exclusively",
+      "Using time.sleep()"
+    ],
+    "correctAnswer": "Using BackgroundTasks parameter in the path operation",
+    "topic": "Background Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of the `response_model` parameter in a FastAPI path operation decorator?",
+    "options": [
+      "To filter, validate, and serialize the output data returned to the client",
+      "To define the incoming database schema",
+      "To generate frontend TypeScript types automatically",
+      "To specify the database model for ORM queries"
+    ],
+    "correctAnswer": "To filter, validate, and serialize the output data returned to the client",
+    "topic": "Response Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you configure Cross-Origin Resource Sharing (CORS) in a FastAPI application?",
+    "options": [
+      "app.add_middleware(CORSMiddleware, ...)",
+      "@app.cors() decorator",
+      "app.config['CORS'] = True",
+      "Using Starlette's CORSPolicy object directly in routes"
+    ],
+    "correctAnswer": "app.add_middleware(CORSMiddleware, ...)",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the difference between `def` and `async def` when defining path operations in FastAPI?",
+    "options": [
+      "`async def` runs in an event loop directly, while `def` runs in an external thread pool to avoid blocking",
+      "`def` is asynchronous, while `async def` is synchronous",
+      "`async def` is required for database access",
+      "`def` cannot accept Pydantic models"
+    ],
+    "correctAnswer": "`async def` runs in an event loop directly, while `def` runs in an external thread pool to avoid blocking",
+    "topic": "Concurreny",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you validate and restrict string length inside a Pydantic model field in FastAPI?",
+    "options": [
+      "Field(min_length=2, max_length=50)",
+      "String(min=2, max=50)",
+      "validate(length=(2, 50))",
+      "Check(str, min=2)"
+    ],
+    "correctAnswer": "Field(min_length=2, max_length=50)",
+    "topic": "Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you perform OAuth2 password flow with JWT tokens authentication in FastAPI natively?",
+    "options": [
+      "Using OAuth2PasswordBearer and OAuth2PasswordRequestForm",
+      "Using Passport.js integration",
+      "Using Flask-Login wrappers",
+      "Writing custom token decoders from scratch"
+    ],
+    "correctAnswer": "Using OAuth2PasswordBearer and OAuth2PasswordRequestForm",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of `yield` in FastAPI dependencies (yield dependencies)?",
+    "options": [
+      "To allow cleanup code (like closing database sessions) to run after the response is sent",
+      "To stream large data chunks to the client continuously",
+      "To pause execution until a database query finishes",
+      "To implement generators for pagination"
+    ],
+    "correctAnswer": "To allow cleanup code (like closing database sessions) to run after the response is sent",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you handle custom exception handling globally in FastAPI?",
+    "options": [
+      "@app.exception_handler(CustomException)",
+      "app.add_exception_handler() method",
+      "Both @app.exception_handler and app.add_exception_handler work",
+      "Using try-except blocks inside every middleware"
+    ],
+    "correctAnswer": "Both @app.exception_handler and app.add_exception_handler work",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What does the `response_model_exclude_unset=True` parameter do in a path operation decorator?",
+    "options": [
+      "Excludes fields that were not explicitly set/provided during model instantiation",
+      "Excludes fields that have null values",
+      "Excludes fields marked as private",
+      "Excludes optional query parameters from response"
+    ],
+    "correctAnswer": "Excludes fields that were not explicitly set/provided during model instantiation",
+    "topic": "Response Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you mount a WSGI application (like Flask or Dash) inside a FastAPI application?",
+    "options": [
+      "app.mount('/wsgi', WSGIMiddleware(wsgi_app))",
+      "app.include_wsgi(wsgi_app)",
+      "app.add_wsgi(wsgi_app)",
+      "FastAPI does not support WSGI"
+    ],
+    "correctAnswer": "app.mount('/wsgi', WSGIMiddleware(wsgi_app))",
+    "topic": "Sub-applications & Mounting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of Pydantic's `@field_validator` (or `@validator` in older versions)?",
+    "options": [
+      "To validate or transform specific fields of a Pydantic model",
+      "To validate database foreign keys",
+      "To validate HTTP header tokens",
+      "To check if a route exists"
+    ],
+    "correctAnswer": "To validate or transform specific fields of a Pydantic model",
+    "topic": "Data Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you implement request rate limiting in FastAPI?",
+    "options": [
+      "Using third-party libraries like slowapi or custom middleware",
+      "By setting rate_limit=10 in the app initialization",
+      "FastAPI includes built-in IP rate limiting decorators",
+      "Using Uvicorn workers configuration"
+    ],
+    "correctAnswer": "Using third-party libraries like slowapi or custom middleware",
+    "topic": "Middleware & Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the role of `APIRouter` in structuring large FastAPI projects?",
+    "options": [
+      "To group routes and group dependencies across multiple modular files",
+      "To route traffic between multiple Uvicorn instances",
+      "To balance load across database replicas",
+      "To manage WebSocket connections"
+    ],
+    "correctAnswer": "To group routes and group dependencies across multiple modular files",
+    "topic": "Modular Applications",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you return a custom status code along with your response when using a standard dictionary return value?",
+    "options": [
+      "Assign `response.status_code = status.HTTP_201_CREATED` inside the function",
+      "Return a tuple `({'msg': 'ok'}, 201)`",
+      "Use `status_code=201` as a local function variable",
+      "It is impossible without returning a Response object"
+    ],
+    "correctAnswer": "Assign `response.status_code = status.HTTP_201_CREATED` inside the function",
+    "topic": "Responses",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the function of `UploadFile` compared to `bytes` when handling file uploads in FastAPI?",
+    "options": [
+      "`UploadFile` uses a spool-to-disk file-like object suitable for large files, while `bytes` loads the entire file into memory",
+      "`UploadFile` only supports image files",
+      "`bytes` is asynchronous while `UploadFile` is synchronous",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "`UploadFile` uses a spool-to-disk file-like object suitable for large files, while `bytes` loads the entire file into memory",
+    "topic": "File Uploads",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you add custom middleware to a FastAPI app using the decorator approach?",
+    "options": [
+      "@app.middleware(\"http\")",
+      "@app.use_middleware()",
+      "@app.add_middleware()",
+      "@app.filter()"
+    ],
+    "correctAnswer": "@app.middleware(\"http\")",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What does Pydantic's `RootModel` (or root-level list/dict validation in v2) allow you to do?",
+    "options": [
+      "Validate a root-level list or custom type instead of an object dictionary",
+      "Define root database permissions",
+      "Bypass all validation checks",
+      "Access root directory files"
+    ],
+    "correctAnswer": "Validate a root-level list or custom type instead of an object dictionary",
+    "topic": "Data Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you configure FastAPI to disable the default interactive documentation endpoints (`/docs` and `/redoc`)?",
+    "options": [
+      "Pass `docs_url=None, redoc_url=None` when instantiating `FastAPI()`",
+      "Set `DISABLE_DOCS=True` in environment variables",
+      "Delete the doc routes using `app.routes.pop()`",
+      "It is not possible to disable them"
+    ],
+    "correctAnswer": "Pass `docs_url=None, redoc_url=None` when instantiating `FastAPI()`",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of `Annotated` in modern FastAPI (Python 3.9+)?",
+    "options": [
+      "To combine Python type hints with Pydantic metadata like `Query()` or `Depends()` cleanly",
+      "To add type annotations for linters only",
+      "To write inline docstrings",
+      "To speed up JSON parsing"
+    ],
+    "correctAnswer": "To combine Python type hints with Pydantic metadata like `Query()` or `Depends()` cleanly",
+    "topic": "Dependencies & Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you handle WebSockets in FastAPI?",
+    "options": [
+      "Using `@app.websocket(\"/ws\")` and `websocket.accept()`",
+      "Using standard `@app.get()` with socket headers",
+      "Using Flask-SocketIO",
+      "Using Starlette WebSockets is prohibited"
+    ],
+    "correctAnswer": "Using `@app.websocket(\"/ws\")` and `websocket.accept()`",
+    "topic": "WebSockets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you pass metadata or configuration to a dependency function?",
+    "options": [
+      "By creating a class with `__init__` taking arguments and instantiating it inside `Depends()`, or using closures",
+      "By passing kwargs directly to `Depends(func, kwarg=val)`",
+      "FastAPI dependencies cannot accept parameters",
+      "By using global variables"
+    ],
+    "correctAnswer": "By creating a class with `__init__` taking arguments and instantiating it inside `Depends()`, or using closures",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of `response_model_include` in a path operation decorator?",
+    "options": [
+      "To specify only a subset of fields from the response model to be included in the output",
+      "To include extra headers in the response",
+      "To include nested sub-routers",
+      "To include auxiliary documentation"
+    ],
+    "correctAnswer": "To specify only a subset of fields from the response model to be included in the output",
+    "topic": "Response Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you implement HTTP Basic Authentication in FastAPI?",
+    "options": [
+      "Using `HTTPBasic` and `HTTPBasicCredentials` from `fastapi.security`",
+      "Using `@app.basic_auth()` decorator",
+      "Using standard python base64 encoding manually in every route",
+      "Using Flask-BasicAuth"
+    ],
+    "correctAnswer": "Using `HTTPBasic` and `HTTPBasicCredentials` from `fastapi.security`",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of `model_dump()` (or `.dict()` in older Pydantic versions) on a Pydantic model instance?",
+    "options": [
+      "To convert the model instance into a standard Python dictionary",
+      "To dump the model schema to JSON string",
+      "To serialize the model directly to database rows",
+      "To log the model content to file"
+    ],
+    "correctAnswer": "To convert the model instance into a standard Python dictionary",
+    "topic": "Pydantic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you run startup and shutdown event handlers in FastAPI?",
+    "options": [
+      "Using `@app.on_event(\"startup\")` or lifespan context managers",
+      "Using `@app.startup()` decorator",
+      "Using Python's `__init__.py` file",
+      "Using Uvicorn configuration files only"
+    ],
+    "correctAnswer": "Using `@app.on_event(\"startup\")` or lifespan context managers",
+    "topic": "Lifespan Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What happens when you return a Pydantic model instance from a path operation where a `response_model` is defined?",
+    "options": [
+      "FastAPI validates, filters, and serializes the data according to the response model before sending",
+      "FastAPI returns the raw object without validation",
+      "FastAPI raises a serialization error",
+      "FastAPI converts it to XML"
+    ],
+    "correctAnswer": "FastAPI validates, filters, and serializes the data according to the response model before sending",
+    "topic": "Response Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you define multiple response statuses and models for a single path operation in FastAPI?",
+    "options": [
+      "Using the `responses` parameter in the path operation decorator with status codes as keys",
+      "By writing multiple functions with the same path",
+      "Using `@app.multi_response()`",
+      "It is not possible in FastAPI"
+    ],
+    "correctAnswer": "Using the `responses` parameter in the path operation decorator with status codes as keys",
+    "topic": "Responses",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the effect of setting `use_enum_values=True` inside a Pydantic model Config or Field?",
+    "options": [
+      "Pydantic serializes Enums to their actual primitive values (e.g., strings/ints) rather than Enum objects",
+      "Enums are converted to boolean values",
+      "Enums are ignored during validation",
+      "Enums become case-insensitive"
+    ],
+    "correctAnswer": "Pydantic serializes Enums to their actual primitive values (e.g., strings/ints) rather than Enum objects",
+    "topic": "Pydantic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you implement dependency injection at the `APIRouter` or entire `FastAPI` application level for all routes?",
+    "options": [
+      "By passing a list of dependencies to the `dependencies` parameter of `APIRouter()` or `FastAPI()`",
+      "By using a global middleware function",
+      "By monkey-patching the routing table",
+      "By setting global variables"
+    ],
+    "correctAnswer": "By passing a list of dependencies to the `dependencies` parameter of `APIRouter()` or `FastAPI()`",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you write custom lifespan event handlers using the modern context manager approach in FastAPI?",
+    "options": [
+      "@asynccontextmanager async def lifespan(app: FastAPI): yield",
+      "def lifespan(app): yield",
+      "async def lifespan(app): app.on_startup()",
+      "class LifespanManager:"
+    ],
+    "correctAnswer": "@asynccontextmanager async def lifespan(app: FastAPI): yield",
+    "topic": "Lifespan Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the internal mechanism FastAPI uses to resolve dependency injection trees containing sub-dependencies?",
+    "options": [
+      "A recursive topological sort / dependency resolution graph algorithm executed per request",
+      "A breadth-first search initialized at app startup",
+      "A random execution order handled by thread locks",
+      "Dependencies cannot have sub-dependencies in FastAPI"
+    ],
+    "correctAnswer": "A recursive topological sort / dependency resolution graph algorithm executed per request",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How does FastAPI handle thread pool execution when a standard `def` path operation (blocking IO) is called inside an async ASGI server?",
+    "options": [
+      "Starlette runs the sync `def` function in an external thread pool (`anyio.to_thread.run_sync`) to prevent blocking the event loop",
+      "It blocks the entire event loop until execution finishes",
+      "It automatically converts the function into an async coroutine",
+      "It spawns a new OS process for each request"
+    ],
+    "correctAnswer": "Starlette runs the sync `def` function in an external thread pool (`anyio.to_thread.run_sync`) to prevent blocking the event loop",
+    "topic": "Concurrency & Starlette",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you implement a custom OpenAPI schema generation modification (e.g., adding security schemes or custom extensions) in FastAPI?",
+    "options": [
+      "By overriding `app.openapi` method with a custom function that caches and modifies the schema dict",
+      "By editing the generated `openapi.json` file on disk during runtime",
+      "By using the `@app.schema_modifier` decorator",
+      "OpenAPI schema generation cannot be customized"
+    ],
+    "correctAnswer": "By overriding `app.openapi` method with a custom function that caches and modifies the schema dict",
+    "topic": "OpenAPI / Swagger",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "When utilizing `yield` in a FastAPI dependency for resource cleanup, what happens if an exception occurs inside the path operation function?",
+    "options": [
+      "The exception propagates into the dependency generator at the `yield` statement, allowing `try...except` blocks in the dependency to catch it",
+      "The dependency cleanup code is skipped entirely",
+      "The app crashes with a Segmentation Fault",
+      "The exception is suppressed and converted to 200 OK"
+    ],
+    "correctAnswer": "The exception propagates into the dependency generator at the `yield` statement, allowing `try...except` blocks in the dependency to catch it",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you perform dependency override in FastAPI for comprehensive unit and integration testing?",
+    "options": [
+      "app.dependency_overrides[original_dep] = override_dep",
+      "app.overrides[original_dep] = override_dep",
+      "Using mock.patch on the dependency function directly",
+      "FastAPI does not support dependency overrides"
+    ],
+    "correctAnswer": "app.dependency_overrides[original_dep] = override_dep",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the exact behavior of `response_model_by_alias=False` in a FastAPI path operation decorator?",
+    "options": [
+      "It forces Pydantic to use the field attribute names rather than their defined aliases when serializing the response model",
+      "It disables all Pydantic aliases in requests and responses",
+      "It renames fields to snake_case automatically",
+      "It ignores validation errors on aliases"
+    ],
+    "correctAnswer": "It forces Pydantic to use the field attribute names rather than their defined aliases when serializing the response model",
+    "topic": "Response Model",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you stream responses (e.g., Server-Sent Events or large file streaming) asynchronously in FastAPI?",
+    "options": [
+      "Using Starlette's `StreamingResponse` or `EventSourceResponse` with an async generator",
+      "Using standard `return` with a large byte string",
+      "Using `BackgroundTasks` to write to disk",
+      "Streaming is not supported in FastAPI"
+    ],
+    "correctAnswer": "Using Starlette's `StreamingResponse` or `EventSourceResponse` with an async generator",
+    "topic": "Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the underlying concurrency library used by Starlette and FastAPI for managing async tasks and thread pools?",
+    "options": [
+      "AnyIO",
+      "Trio",
+      "Curio",
+      "Asyncio exclusively without abstraction"
+    ],
+    "correctAnswer": "AnyIO",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you implement custom validation errors that return specific JSON structures instead of FastAPI's default `RequestValidationError` format?",
+    "options": [
+      "Register a custom exception handler for `RequestValidationError` or `ValidationError` using `@app.exception_handler`",
+      "Raise HTTPException with a custom string",
+      "Modify Pydantic global settings",
+      "It is restricted by FastAPI internals"
+    ],
+    "correctAnswer": "Register a custom exception handler for `RequestValidationError` or `ValidationError` using `@app.exception_handler`",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of `Pydantic's model_validator(mode='wrap')` in FastAPI applications?",
+    "options": [
+      "To intercept model validation completely, allowing custom pre- and post-processing around the validator execution",
+      "To wrap models in HTML tags",
+      "To encrypt model fields before validation",
+      "To convert Pydantic models into database migrations"
+    ],
+    "correctAnswer": "To intercept model validation completely, allowing custom pre- and post-processing around the validator execution",
+    "topic": "Pydantic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you securely handle sensitive cookies (like HttpOnly, Secure, SameSite='lax') in FastAPI responses?",
+    "options": [
+      "Using `response.set_cookie(key, value, httponly=True, secure=True, samesite='lax')`",
+      "Setting them in global app config",
+      "Using headers dictionary only",
+      "Cookies cannot be secured in FastAPI"
+    ],
+    "correctAnswer": "Using `response.set_cookie(key, value, httponly=True, secure=True, samesite='lax')`",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "When writing custom middleware using `@app.middleware(\"http\")`, what is the signature of the middleware function?",
+    "options": [
+      "async def middleware(request: Request, call_next): ...",
+      "def middleware(request, response): ...",
+      "async def middleware(app): ...",
+      "def middleware(call_next): ..."
+    ],
+    "correctAnswer": "async def middleware(request: Request, call_next): ...",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How does FastAPI handle circular dependencies between Pydantic models (e.g., a User has Posts, a Post has an Author User)?",
+    "options": [
+      "By using `model.update_forward_refs()` or `Model.model_rebuild()` after defining all models",
+      "Circular dependencies cause an immediate Python RecursionError on import and are forbidden",
+      "By using `ForwardRef` without rebuilding",
+      "Pydantic automatically resolves them without any action"
+    ],
+    "correctAnswer": "By using `model.update_forward_refs()` or `Model.model_rebuild()` after defining all models",
+    "topic": "Pydantic",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the precise role of `TestClient` imported from `fastapi.testclient`?",
+    "options": [
+      "It is built on top of Requests to allow testing FastAPI apps synchronously without running a live server",
+      "It spins up an asynchronous Uvicorn server in a background thread for testing",
+      "It mocks database connections during tests",
+      "It is a frontend testing framework"
+    ],
+    "correctAnswer": "It is built on top of Requests to allow testing FastAPI apps synchronously without running a live server",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you inject request-scoped state (e.g., request ID, timing metrics) across multiple dependencies without passing parameters explicitly?",
+    "options": [
+      "Using `request.state` object accessible via `Request` parameter injection",
+      "Using global thread-local variables",
+      "Using Python's global scope dictionaries",
+      "It is impossible in FastAPI"
+    ],
+    "correctAnswer": "Using `request.state` object accessible via `Request` parameter injection",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What happens during FastAPI dependency injection if a dependency is marked as `use_cache=False` (or `use_cache=False` parameter in `Depends`)?",
+    "options": [
+      "The dependency function is executed multiple times per request if required by multiple sub-dependencies",
+      "The dependency is never cached across requests",
+      "Caching is disabled application-wide",
+      "It raises a syntax error"
+    ],
+    "correctAnswer": "The dependency function is executed multiple times per request if required by multiple sub-dependencies",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you implement custom OpenAPI security schemes (like OAuth2, API Key in Header/Query) that appear in the Swagger UI Authorize button?",
+    "options": [
+      "By using security classes from `fastapi.security` and passing them as dependencies to path operations",
+      "By editing the HTML template of Swagger UI",
+      "By setting environment variables in Uvicorn",
+      "By writing custom JavaScript in the app root"
+    ],
+    "correctAnswer": "By using security classes from `fastapi.security` and passing them as dependencies to path operations",
+    "topic": "Security & OpenAPI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the exact purpose of `jsonable_encoder` in FastAPI?",
+    "options": [
+      "To convert non-JSON-serializable objects (like datetime, Pydantic models, UUIDs) into JSON-compatible data structures (dicts, lists, strings)",
+      "To minify JSON payloads before response transmission",
+      "To parse incoming raw JSON strings into Python dicts",
+      "To validate JSON schemas against JSON hyper-schema specs"
+    ],
+    "correctAnswer": "To convert non-JSON-serializable objects (like datetime, Pydantic models, UUIDs) into JSON-compatible data structures (dicts, lists, strings)",
+    "topic": "Serialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you handle database connection pooling efficiently in an asynchronous FastAPI application using SQLAlchemy 2.0+?",
+    "options": [
+      "Using `create_async_engine` and an async sessionmaker with an async dependency generator using `yield`",
+      "Using synchronous engines with standard threads",
+      "Opening a new database connection inside every single path operation manually",
+      "Connection pooling is handled entirely by Uvicorn"
+    ],
+    "correctAnswer": "Using `create_async_engine` and an async sessionmaker with an async dependency generator using `yield`",
+    "topic": "Database Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the purpose of `include_in_schema=False` in FastAPI route decorators or parameters?",
+    "options": [
+      "To hide the specific path operation or parameter from the generated OpenAPI schema and documentation",
+      "To exclude the route from being tested by TestClient",
+      "To prevent the route from being called externally",
+      "To encrypt the route schema"
+    ],
+    "correctAnswer": "To hide the specific path operation or parameter from the generated OpenAPI schema and documentation",
+    "topic": "OpenAPI / Documentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you implement background tasks with custom exception logging or external worker queuing instead of FastAPI's built-in `BackgroundTasks`?",
+    "options": [
+      "By integrating task queues like Celery, Dramatiq, or ARQ triggered from path operations",
+      "BackgroundTasks is the only supported task mechanism in FastAPI",
+      "By spawning infinite loops inside `def` functions",
+      "By using asyncio.create_task without any caveats"
+    ],
+    "correctAnswer": "By integrating task queues like Celery, Dramatiq, or ARQ triggered from path operations",
+    "topic": "Background Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the behavior of FastAPI when a path operation raises an unhandled exception that is not caught by any custom exception handler?",
+    "options": [
+      "It returns a 500 Internal Server Error response to the client and logs the traceback on the server",
+      "It crashes the entire Uvicorn worker process instantly",
+      "It redirects the client to the `/docs` page",
+      "It returns a 422 Unprocessable Entity error"
+    ],
+    "correctAnswer": "It returns a 500 Internal Server Error response to the client and logs the traceback on the server",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you define strict field validation rules across multiple fields (cross-field validation) in a Pydantic v2 model used in FastAPI?",
+    "options": [
+      "Using the `@model_validator(mode='after')` decorator",
+      "Using field validators with multiple arguments",
+      "Cross-field validation is not supported in Pydantic",
+      "Using database constraints exclusively"
+    ],
+    "correctAnswer": "Using the `@model_validator(mode='after')` decorator",
+    "topic": "Pydantic & Validation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you configure TrustedHostMiddleware in FastAPI to protect against Host header injection attacks?",
+    "options": [
+      "app.add_middleware(TrustedHostMiddleware, allowed_hosts=[\"example.com\", \"*.example.com\"])",
+      "app.config['TRUSTED_HOSTS'] = [...]",
+      "Using Uvicorn's host flag exclusively",
+      "TrustedHostMiddleware must be written from scratch"
+    ],
+    "correctAnswer": "app.add_middleware(TrustedHostMiddleware, allowed_hosts=[\"example.com\", \"*.example.com\"])",
+    "topic": "Security & Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What happens when a path operation returns a response object directly (e.g., `JSONResponse` or `Response`) while a `response_model` is declared on the decorator?",
+    "options": [
+      "FastAPI bypasses the `response_model` validation and serialization and returns the custom Response object directly",
+      "FastAPI validates the custom Response object against the response_model",
+      "FastAPI raises a configuration error on startup",
+      "FastAPI merges the response_model with the Response content"
+    ],
+    "correctAnswer": "FastAPI bypasses the `response_model` validation and serialization and returns the custom Response object directly",
+    "topic": "Responses",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How do you implement custom OpenAPI parameter descriptions, examples, and deprecation flags using `Field`, `Query`, or `Path`?",
+    "options": [
+      "By passing metadata arguments like `description`, `example`, `deprecated` directly into `Query()`, `Path()`, or `Field()`",
+      "By writing comments above the function parameters",
+      "By editing the openapi.json file manually",
+      "FastAPI does not support parameter metadata"
+    ],
+    "correctAnswer": "By passing metadata arguments like `description`, `example`, `deprecated` directly into `Query()`, `Path()`, or `Field()`",
+    "topic": "OpenAPI Documentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the role of `GZipMiddleware` in FastAPI, and when should it be added?",
+    "options": [
+      "It compresses responses for clients that support gzip encoding, reducing payload size for large responses",
+      "It compresses incoming request bodies before validation",
+      "It encrypts responses using Gzip keys",
+      "It accelerates database queries"
+    ],
+    "correctAnswer": "It compresses responses for clients that support gzip encoding, reducing payload size for large responses",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "How can you implement asynchronous file chunk streaming during a file download in FastAPI?",
+    "options": [
+      "Using `StreamingResponse` with an async generator that yields file chunks incrementally",
+      "Using `FileResponse` with chunk size parameters",
+      "Reading the entire file into memory with `bytes`",
+      "File streaming is not possible asynchronously"
+    ],
+    "correctAnswer": "Using `StreamingResponse` with an async generator that yields file chunks incrementally",
+    "topic": "Streaming & File I/O",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FastAPI",
+    "question": "What is the exact execution lifecycle order when a request hits a FastAPI app containing middleware, dependency injection, and path operations?",
+    "options": [
+      "Middleware -> Dependency Injection tree resolution -> Path Operation execution -> Dependency cleanup (`yield`) -> Middleware post-processing",
+      "Path Operation -> Middleware -> Dependency Injection",
+      "Dependency Injection -> Middleware -> Path Operation",
+      "Middleware -> Path Operation -> Dependency Injection"
+    ],
+    "correctAnswer": "Middleware -> Dependency Injection tree resolution -> Path Operation execution -> Dependency cleanup (`yield`) -> Middleware post-processing",
+    "topic": "Lifecycle & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

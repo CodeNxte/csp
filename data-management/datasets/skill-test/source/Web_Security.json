@@ -1,0 +1,1934 @@
+[
+  {
+    "skillName": "Web Security",
+    "question": "What does HTTPS stand for?",
+    "options": [
+      "HyperText Transfer Protocol Secure",
+      "HyperText Transfer Process Secure",
+      "HyperText Transmission Protocol Security",
+      "HyperText Transfer Protocol Security"
+    ],
+    "correctAnswer": "HyperText Transfer Protocol Secure",
+    "topic": "Transport Layer Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which HTTP header is used to prevent clickjacking by disallowing a page from being framed?",
+    "options": [
+      "X-Frame-Options",
+      "X-XSS-Protection",
+      "Content-Security-Policy",
+      "Strict-Transport-Security"
+    ],
+    "correctAnswer": "X-Frame-Options",
+    "topic": "HTTP Headers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the primary vulnerability targeted by using parameterized queries?",
+    "options": [
+      "SQL Injection",
+      "Cross-Site Scripting",
+      "Cross-Site Request Forgery",
+      "Remote Code Execution"
+    ],
+    "correctAnswer": "SQL Injection",
+    "topic": "Injection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which of the following is a common symptom of a Cross-Site Scripting (XSS) vulnerability?",
+    "options": [
+      "Arbitrary JavaScript execution in the victim's browser",
+      "Database credentials leaked via error logs",
+      "Denial of service via memory exhaustion",
+      "Unauthorized file deletion on the server"
+    ],
+    "correctAnswer": "Arbitrary JavaScript execution in the victim's browser",
+    "topic": "XSS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does the 'HttpOnly' flag on a cookie protect against?",
+    "options": [
+      "Accessing cookies via client-side scripts (XSS)",
+      "Intercepting cookies over unencrypted networks",
+      "CSRF attacks",
+      "SQL Injection"
+    ],
+    "correctAnswer": "Accessing cookies via client-side scripts (XSS)",
+    "topic": "Cookies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does the 'Secure' flag on a cookie ensure?",
+    "options": [
+      "It is only transmitted over HTTPS",
+      "It cannot be modified by JavaScript",
+      "It expires after the session ends",
+      "It is encrypted in the browser database"
+    ],
+    "correctAnswer": "It is only transmitted over HTTPS",
+    "topic": "Cookies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which mechanism is designed to protect web applications from various injection attacks and XSS by restricting resource loading?",
+    "options": [
+      "Content Security Policy (CSP)",
+      "Access Control List (ACL)",
+      "JSON Web Token (JWT)",
+      "Transport Layer Security (TLS)"
+    ],
+    "correctAnswer": "Content Security Policy (CSP)",
+    "topic": "HTTP Headers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does OWASP stand for?",
+    "options": [
+      "Open Web Application Security Project",
+      "Online Web Application Security Protocol",
+      "Open World Application Security Protection",
+      "Organization for Web Application Security Policies"
+    ],
+    "correctAnswer": "Open Web Application Security Project",
+    "topic": "General Web Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which status code indicates unauthorized access requiring authentication?",
+    "options": [
+      "401 Unauthorized",
+      "403 Forbidden",
+      "404 Not Found",
+      "500 Internal Server Error"
+    ],
+    "correctAnswer": "401 Unauthorized",
+    "topic": "HTTP Status Codes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the main goal of a Denial of Service (DoS) attack?",
+    "options": [
+      "To make a service or resource unavailable to legitimate users",
+      "To steal sensitive database records",
+      "To execute malicious code on the server",
+      "To bypass authentication mechanisms"
+    ],
+    "correctAnswer": "To make a service or resource unavailable to legitimate users",
+    "topic": "DoS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which protocol replaces HTTP with encryption using TLS?",
+    "options": [
+      "HTTPS",
+      "SFTP",
+      "SSH",
+      "FTPS"
+    ],
+    "correctAnswer": "HTTPS",
+    "topic": "Transport Layer Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which type of XSS involves malicious script stored in a database and served to users later?",
+    "options": [
+      "Stored (Persistent) XSS",
+      "Reflected (Non-Persistent) XSS",
+      "DOM-based XSS",
+      "Blind XSS"
+    ],
+    "correctAnswer": "Stored (Persistent) XSS",
+    "topic": "XSS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which type of XSS occurs entirely within the client-side script via the Document Object Model?",
+    "options": [
+      "DOM-based XSS",
+      "Stored XSS",
+      "Reflected XSS",
+      "Server-side XSS"
+    ],
+    "correctAnswer": "DOM-based XSS",
+    "topic": "XSS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is password hashing used for?",
+    "options": [
+      "To store passwords securely without keeping plaintext versions",
+      "To encrypt passwords so they can be decrypted later for verification",
+      "To compress password strings for faster transmission",
+      "To generate random tokens for sessions"
+    ],
+    "correctAnswer": "To store passwords securely without keeping plaintext versions",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which of the following is considered a best practice for password storage?",
+    "options": [
+      "Using a strong, salted hashing algorithm like Argon2 or bcrypt",
+      "Encrypting passwords with AES-256 and storing the key nearby",
+      "Storing passwords in plaintext for easy retrieval",
+      "Using simple MD5 hashing without salt"
+    ],
+    "correctAnswer": "Using a strong, salted hashing algorithm like Argon2 or bcrypt",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does CSRF stand for?",
+    "options": [
+      "Cross-Site Request Forgery",
+      "Client-Side Request Filtering",
+      "Cascading Style Risk Framework",
+      "Cross-Server Routing Fault"
+    ],
+    "correctAnswer": "Cross-Site Request Forgery",
+    "topic": "CSRF",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the primary defense against CSRF attacks?",
+    "options": [
+      "Anti-CSRF tokens (Synchronizer Token Pattern)",
+      "Input sanitization",
+      "SQL parameterization",
+      "Enabling HTTPS"
+    ],
+    "correctAnswer": "Anti-CSRF tokens (Synchronizer Token Pattern)",
+    "topic": "CSRF",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which HTTP response header tells the browser to enforce HTTPS for all future requests?",
+    "options": [
+      "Strict-Transport-Security (HSTS)",
+      "Content-Security-Policy",
+      "X-Content-Type-Options",
+      "Access-Control-Allow-Origin"
+    ],
+    "correctAnswer": "Strict-Transport-Security (HSTS)",
+    "topic": "HTTP Headers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does the 'SameSite' attribute on a cookie help mitigate?",
+    "options": [
+      "Cross-Site Request Forgery (CSRF)",
+      "Cross-Site Scripting (XSS)",
+      "SQL Injection",
+      "Buffer Overflow"
+    ],
+    "correctAnswer": "Cross-Site Request Forgery (CSRF)",
+    "topic": "Cookies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which tool is commonly used by security professionals to intercept, inspect, and modify HTTP/HTTPS traffic?",
+    "options": [
+      "OWASP ZAP / Burp Suite",
+      "Wireshark",
+      "Nmap",
+      "Netcat"
+    ],
+    "correctAnswer": "OWASP ZAP / Burp Suite",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is directory traversal (or path traversal)?",
+    "options": [
+      "An attack aiming to access files and directories stored outside the root folder",
+      "A method to map network routers",
+      "An automated script scanning open ports",
+      "A technique to brute-force web directories"
+    ],
+    "correctAnswer": "An attack aiming to access files and directories stored outside the root folder",
+    "topic": "Access Control",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does CORS stand for?",
+    "options": [
+      "Cross-Origin Resource Sharing",
+      "Cascading Object Request Security",
+      "Client Origin Resource Substitution",
+      "Cross-Operation Routing Service"
+    ],
+    "correctAnswer": "Cross-Origin Resource Sharing",
+    "topic": "CORS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does a wildcard value like 'Access-Control-Allow-Origin: *' mean?",
+    "options": [
+      "Any origin can access the resource via cross-origin requests",
+      "Only authenticated users can access the resource",
+      "No cross-origin requests are allowed",
+      "Only local requests are allowed"
+    ],
+    "correctAnswer": "Any origin can access the resource via cross-origin requests",
+    "topic": "CORS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which HTTP status code represents 'Forbidden', meaning the server understood the request but refuses to authorize it?",
+    "options": [
+      "403 Forbidden",
+      "401 Unauthorized",
+      "404 Not Found",
+      "500 Server Error"
+    ],
+    "correctAnswer": "403 Forbidden",
+    "topic": "HTTP Status Codes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the purpose of input validation in web applications?",
+    "options": [
+      "To ensure user-supplied data conforms to expected formats before processing",
+      "To speed up database queries",
+      "To encrypt data traveling over the network",
+      "To generate session identifiers"
+    ],
+    "correctAnswer": "To ensure user-supplied data conforms to expected formats before processing",
+    "topic": "Input Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is 'Security through Obscurity'?",
+    "options": [
+      "Depending on the secrecy of the design or implementation for security",
+      "Using strong encryption algorithms",
+      "Implementing multi-factor authentication",
+      "Hiding passwords using hashing"
+    ],
+    "correctAnswer": "Depending on the secrecy of the design or implementation for security",
+    "topic": "General Web Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which attack involves sending malicious input to an interpreter as part of a command or query?",
+    "options": [
+      "Injection",
+      "XSS",
+      "CSRF",
+      "Clickjacking"
+    ],
+    "correctAnswer": "Injection",
+    "topic": "Injection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the primary role of a Web Application Firewall (WAF)?",
+    "options": [
+      "To filter, monitor, and block HTTP/HTTPS traffic to and from a web application",
+      "To route packets at the network layer",
+      "To scan source code for syntax errors",
+      "To manage user database backups"
+    ],
+    "correctAnswer": "To filter, monitor, and block HTTP/HTTPS traffic to and from a web application",
+    "topic": "Defenses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the risk of using default credentials in web applications or components?",
+    "options": [
+      "Attackers can easily log in with known administrative defaults",
+      "It causes database performance degradation",
+      "It disables HTTPS encryption",
+      "It triggers automatic system updates"
+    ],
+    "correctAnswer": "Attackers can easily log in with known administrative defaults",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which of the following is an example of sensitive data that should always be encrypted in transit?",
+    "options": [
+      "User passwords and session tokens",
+      "Public static images",
+      "CSS stylesheets",
+      "Unauthenticated public blog posts"
+    ],
+    "correctAnswer": "User passwords and session tokens",
+    "topic": "Cryptography",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does a Content-Type header of 'text/html' indicate?",
+    "options": [
+      "The response body should be interpreted as HTML content",
+      "The response is plain text only",
+      "The response is a JSON object",
+      "The response is a binary image file"
+    ],
+    "correctAnswer": "The response body should be interpreted as HTML content",
+    "topic": "HTTP Headers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Why is storing session IDs in URL parameters discouraged?",
+    "options": [
+      "They can be leaked via server logs, browser history, and referrer headers",
+      "They cause SQL injection vulnerabilities",
+      "They prevent HTTPS from working",
+      "They automatically expire within seconds"
+    ],
+    "correctAnswer": "They can be leaked via server logs, browser history, and referrer headers",
+    "topic": "Session Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is session fixation?",
+    "options": [
+      "An attack where an attacker forces a user's session ID to a specific known value",
+      "A bug where sessions never expire",
+      "A method to encrypt session cookies",
+      "A technique to share sessions across multiple domains"
+    ],
+    "correctAnswer": "An attack where an attacker forces a user's session ID to a specific known value",
+    "topic": "Session Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What should happen to a session ID upon successful user authentication (login)?",
+    "options": [
+      "It should be regenerated to prevent session fixation",
+      "It should remain the same for consistency",
+      "It should be deleted permanently",
+      "It should be sent in plaintext via email"
+    ],
+    "correctAnswer": "It should be regenerated to prevent session fixation",
+    "topic": "Session Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which term describes testing a web application for vulnerabilities by exploiting them legally?",
+    "options": [
+      "Penetration Testing",
+      "Code Compiling",
+      "Load Testing",
+      "Stress Testing"
+    ],
+    "correctAnswer": "Penetration Testing",
+    "topic": "General Web Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the purpose of a salt in password hashing?",
+    "options": [
+      "To protect against rainbow table attacks by adding random data to the password",
+      "To make the password shorter",
+      "To encrypt the database connection",
+      "To speed up the hashing process"
+    ],
+    "correctAnswer": "To protect against rainbow table attacks by adding random data to the password",
+    "topic": "Cryptography",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a brute-force attack?",
+    "options": [
+      "Systematically trying all possible combinations of passwords or keys until finding the correct one",
+      "Exploiting a buffer overflow vulnerability",
+      "Ininjecting malicious SQL commands",
+      "Intercepting traffic via man-in-the-middle"
+    ],
+    "correctAnswer": "Systematically trying all possible combinations of passwords or keys until finding the correct one",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is credential stuffing?",
+    "options": [
+      "Automated injection of breached username/password pairs across multiple sites",
+      "Hashing passwords with weak algorithms",
+      "Stuffin extra fields into a login form",
+      "Sending spam emails to users"
+    ],
+    "correctAnswer": "Automated injection of breached username/password pairs across multiple sites",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Multi-Factor Authentication (MFA)?",
+    "options": [
+      "Requiring two or more verification factors to gain access",
+      "Using multiple passwords for the same account",
+      "Logging in from multiple devices simultaneously",
+      "Having multiple database administrators"
+    ],
+    "correctAnswer": "Requiring two or more verification factors to gain access",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which HTTP header instructs the browser not to sniff the MIME type?",
+    "options": [
+      "X-Content-Type-Options: nosniff",
+      "X-XSS-Protection: 1",
+      "X-Frame-Options: DENY",
+      "Cache-Control: no-store"
+    ],
+    "correctAnswer": "X-Content-Type-Options: nosniff",
+    "topic": "HTTP Headers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the main security risk of leaving detailed stack traces enabled in production error pages?",
+    "options": [
+      "Revealing sensitive internal system details and code structure to attackers",
+      "Causing the server CPU usage to spike to 100%",
+      "Disabling user login functionality",
+      "Creating automatic SQL injection holes"
+    ],
+    "correctAnswer": "Revealing sensitive internal system details and code structure to attackers",
+    "topic": "Information Disclosure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What does a robots.txt file do regarding web security?",
+    "options": [
+      "It gives hints to search engine crawlers about which pages not to index, but provides no real security access control",
+      "It blocks all malicious hackers from accessing the server",
+      "It encrypts web traffic",
+      "It sets up CORS policies"
+    ],
+    "correctAnswer": "It gives hints to search engine crawlers about which pages not to index, but provides no real security access control",
+    "topic": "Access Control",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a phishing attack?",
+    "options": [
+      "Deceiving individuals into revealing sensitive information by impersonating a trusted entity",
+      "Flooding a server with ping requests",
+      "Injecting scripts into input fields",
+      "Intercepting Wi-Fi packets"
+    ],
+    "correctAnswer": "Deceiving individuals into revealing sensitive information by impersonating a trusted entity",
+    "topic": "Social Engineering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the primary function of a TLS certificate?",
+    "options": [
+      "To verify the identity of a website and establish an encrypted connection",
+      "To speed up website loading times",
+      "To block SQL injection attacks",
+      "To store user passwords safely"
+    ],
+    "correctAnswer": "To verify the identity of a website and establish an encrypted connection",
+    "topic": "Transport Layer Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is output encoding?",
+    "options": [
+      "Translating untrusted input into a safe format where it is rendered as data, not executable code",
+      "Encrypting database backups",
+      "Converting images to base64",
+      "Compressing HTTP responses"
+    ],
+    "correctAnswer": "Translating untrusted input into a safe format where it is rendered as data, not executable code",
+    "topic": "XSS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which of the following is a symptom of broken access control?",
+    "options": [
+      "A regular user accessing administrative URLs or other users' data by changing ID parameters",
+      "A slow database response time",
+      "An invalid SSL certificate warning",
+      "A syntax error in JavaScript"
+    ],
+    "correctAnswer": "A regular user accessing administrative URLs or other users' data by changing ID parameters",
+    "topic": "Access Control",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the purpose of an API rate limiter?",
+    "options": [
+      "To restrict the number of requests a user or IP can make in a given timeframe",
+      "To speed up slow API endpoints",
+      "To encrypt API payloads",
+      "To format API responses in JSON"
+    ],
+    "correctAnswer": "To restrict the number of requests a user or IP can make in a given timeframe",
+    "topic": "API Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a zero-day vulnerability?",
+    "options": [
+      "A software vulnerability known to vendors/public that has zero patches available yet",
+      "A bug that was fixed zero days ago",
+      "A vulnerability that only affects systems for 24 hours",
+      "An attack that requires zero lines of code"
+    ],
+    "correctAnswer": "A software vulnerability known to vendors/public that has zero patches available yet",
+    "topic": "General Web Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Why should sensitive data not be stored in browser LocalStorage?",
+    "options": [
+      "It is accessible by any JavaScript running on the page, making it vulnerable to XSS",
+      "It is automatically transmitted to the server with every HTTP request",
+      "It is deleted when the browser tab closes",
+      "It is publicly visible in search engine results"
+    ],
+    "correctAnswer": "It is accessible by any JavaScript running on the page, making it vulnerable to XSS",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is the main purpose of security code reviews?",
+    "options": [
+      "To identify security flaws and vulnerabilities in source code before deployment",
+      "To ensure code adheres to stylistic formatting rules",
+      "To measure execution speed and memory usage",
+      "To generate automatic unit tests"
+    ],
+    "correctAnswer": "To identify security flaws and vulnerabilities in source code before deployment",
+    "topic": "Secure Coding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Blind SQL Injection?",
+    "options": [
+      "An SQL injection where the application does not return data or error messages in the HTTP response, requiring True/False inferencing",
+      "An SQL injection that only works when the database is offline",
+      "An automated script that blinds the database administrator",
+      "An injection attack that targets non-SQL databases"
+    ],
+    "correctAnswer": "An SQL injection where the application does not return data or error messages in the HTTP response, requiring True/False inferencing",
+    "topic": "Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "How does Server-Side Request Forgery (SSRF) typically manifest?",
+    "options": [
+      "An attacker forces the vulnerable web server to make outgoing requests to internal or unintended external systems",
+      "An attacker executes system commands on the client browser",
+      "The server responds with forged cookies",
+      "A third-party server intercepts database traffic"
+    ],
+    "correctAnswer": "An attacker forces the vulnerable web server to make outgoing requests to internal or unintended external systems",
+    "topic": "SSRF",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Insecure Deserialization?",
+    "options": [
+      "When untrusted user data is deserialized by an application, potentially leading to remote code execution",
+      "When sessions expire too quickly",
+      "When data is transmitted without TLS encryption",
+      "When cookies lack the HttpOnly flag"
+    ],
+    "correctAnswer": "When untrusted user data is deserialized by an application, potentially leading to remote code execution",
+    "topic": "Deserialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is XML External Entity (XXE) injection?",
+    "options": [
+      "An attack against an application that parses XML input, allowing attackers to view files or conduct SSRF via external entity definitions",
+      "An attack that modifies JSON payloads in transit",
+      "A method to inject SQL queries into XML documents",
+      "A vulnerability in browser XML rendering engines"
+    ],
+    "correctAnswer": "An attack against an application that parses XML input, allowing attackers to view files or conduct SSRF via external entity definitions",
+    "topic": "XXE",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is HTTP Request Smuggling?",
+    "options": [
+      "A technique where an attacker exploits discrepancies in how front-end and back-end servers parse HTTP request boundaries",
+      "Encrypted tunneling of traffic over port 80",
+      "Stealing HTTP cookies via XSS",
+      "Modifying HTTP status codes in transit"
+    ],
+    "correctAnswer": "A technique where an attacker exploits discrepancies in how front-end and back-end servers parse HTTP request boundaries",
+    "topic": "HTTP Request Smuggling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "Which JWT component contains the claims (such as user ID and roles)?",
+    "options": [
+      "Payload",
+      "Header",
+      "Signature",
+      "Secret"
+    ],
+    "correctAnswer": "Payload",
+    "topic": "JWT",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What vulnerability arises when a JWT uses the 'none' algorithm for signature verification?",
+    "options": [
+      "Anyone can forge valid tokens by setting the algorithm header to 'none' and omitting the signature",
+      "Tokens expire immediately upon creation",
+      "Tokens can be decrypted without the private key",
+      "Tokens become vulnerable to SQL injection"
+    ],
+    "correctAnswer": "Anyone can forge valid tokens by setting the algorithm header to 'none' and omitting the signature",
+    "topic": "JWT",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Remote Code Execution (RCE)?",
+    "options": [
+      "A vulnerability allowing an attacker to execute arbitrary code on a remote server or machine",
+      "Running JavaScript in a user's browser via XSS",
+      "Executing database queries remotely",
+      "A network routing protocol error"
+    ],
+    "correctAnswer": "A vulnerability allowing an attacker to execute arbitrary code on a remote server or machine",
+    "topic": "RCE",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Mass Assignment vulnerability in web frameworks?",
+    "options": [
+      "When an application automatically binds client request parameters to internal object properties without proper filtering, allowing privilege escalation",
+      "When a database assigns multiple primary keys simultaneously",
+      "When an API handles thousands of requests at once",
+      "When session tokens are duplicated across users"
+    ],
+    "correctAnswer": "When an application automatically binds client request parameters to internal object properties without proper filtering, allowing privilege escalation",
+    "topic": "API Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Prototype Pollution in JavaScript?",
+    "options": [
+      "An attack where an application permits addition or modification of attributes of Object.prototype, impacting all objects in the runtime",
+      "When global variables are overwritten by local functions",
+      "When memory leaks occur in Node.js",
+      "When prototype methods are deprecated"
+    ],
+    "correctAnswer": "An attack where an application permits addition or modification of attributes of Object.prototype, impacting all objects in the runtime",
+    "topic": "JavaScript Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Server-Side Template Injection (SSTI)?",
+    "options": [
+      "When user input is embedded unsafely into a server-side template engine, enabling execution of template directives or code",
+      "When HTML templates are rendered in the client browser",
+      "When CSS stylesheets are injected into server responses",
+      "When database templates fail to load"
+    ],
+    "correctAnswer": "When user input is embedded unsafely into a server-side template engine, enabling execution of template directives or code",
+    "topic": "Template Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is CORS misconfiguration?",
+    "options": [
+      "Overly permissive Access-Control-Allow-Origin headers combined with credentials, allowing malicious sites to read private data",
+      "Blocking all cross-origin traffic unnecessarily",
+      "Using HTTPS instead of HTTP for CORS requests",
+      "Failing to set Content-Type headers"
+    ],
+    "correctAnswer": "Overly permissive Access-Control-Allow-Origin headers combined with credentials, allowing malicious sites to read private data",
+    "topic": "CORS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Clickjacking (UI Redressing)?",
+    "options": [
+      "Tricking a user into clicking on a transparent or hidden web page element by framing it inside another site",
+      "Hijacking mouse clicks via malicious browser extensions",
+      "Stealing session tokens through click events",
+      "Forcing a user to download malware on click"
+    ],
+    "correctAnswer": "Tricking a user into clicking on a transparent or hidden web page element by framing it inside another site",
+    "topic": "Clickjacking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Rate Limiting bypass technique using IP rotation?",
+    "options": [
+      "Using proxies or VPNs to cycle through multiple IP addresses to evade request frequency limits",
+      "Modifying the User-Agent header",
+      "Changing the cookie expiration time",
+      "Sending requests via WebSockets instead of HTTP"
+    ],
+    "correctAnswer": "Using proxies or VPNs to cycle through multiple IP addresses to evade request frequency limits",
+    "topic": "API Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Parameter Pollution (HTTP Parameter Pollution - HPP)?",
+    "options": [
+      "Injecting duplicate or multiple parameters with the same name into an HTTP request to confuse the back-end application logic",
+      "Overloading database parameters during queries",
+      "Sending excessive headers in an HTTP request",
+      "Inflating the size of JSON payloads"
+    ],
+    "correctAnswer": "Injecting duplicate or multiple parameters with the same name into an HTTP request to confuse the back-end application logic",
+    "topic": "Input Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Subresource Integrity (SRI)?",
+    "options": [
+      "A security feature allowing browsers to verify that files fetched from CDNs are delivered without unexpected manipulation",
+      "A mechanism to verify database record integrity",
+      "A hashing algorithm for password storage",
+      "A TLS certificate validation check"
+    ],
+    "correctAnswer": "A security feature allowing browsers to verify that files fetched from CDNs are delivered without unexpected manipulation",
+    "topic": "Defenses",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is DOM clobbering?",
+    "options": [
+      "An attack where an attacker exploits naming conventions in HTML elements to overwrite global JavaScript variables in the DOM",
+      "Crashing the browser by depleting DOM memory",
+      "Deleting all DOM nodes via XSS",
+      "Injecting malicious CSS into DOM elements"
+    ],
+    "correctAnswer": "An attack where an attacker exploits naming conventions in HTML elements to overwrite global JavaScript variables in the DOM",
+    "topic": "JavaScript Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Password Reset Poisoning?",
+    "options": [
+      "Manipulating request headers (like Host) during a password reset to cause the system to generate a reset link pointing to an attacker's domain",
+      "Injecting SQL into password reset fields",
+      "Guessing password reset tokens",
+      "Sending fake password reset emails to users"
+    ],
+    "correctAnswer": "Manipulating request headers (like Host) during a password reset to cause the system to generate a reset link pointing to an attacker's domain",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Business Logic Vulnerability?",
+    "options": [
+      "Flaws in the design and implementation of application workflows that allow attackers to manipulate legitimate processes for unintended outcomes",
+      "Syntax errors in business logic code",
+      "Database deadlocks caused by concurrent transactions",
+      "Server downtime during business hours"
+    ],
+    "correctAnswer": "Flaws in the design and implementation of application workflows that allow attackers to manipulate legitimate processes for unintended outcomes",
+    "topic": "Business Logic",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is an Insecure Direct Object Reference (IDOR)?",
+    "options": [
+      "When an application provides direct access to objects based on user-supplied input without verifying authorization for that specific object",
+      "When database references are corrupted",
+      "When API endpoints return 404 errors",
+      "When direct IP addresses are exposed in source code"
+    ],
+    "correctAnswer": "When an application provides direct access to objects based on user-supplied input without verifying authorization for that specific object",
+    "topic": "Access Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is DNS Rebinding?",
+    "options": [
+      "An attack where a malicious domain resolves to a private IP address, tricking a victim's browser into bypassing Same-Origin Policy against internal services",
+      "Hijacking DNS records via registrar takeover",
+      "Poisoning local DNS cache with fake IP entries",
+      "Forcing a router to change its DNS servers"
+    ],
+    "correctAnswer": "An attack where a malicious domain resolves to a private IP address, tricking a victim's browser into bypassing Same-Origin Policy against internal services",
+    "topic": "Network Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Cache Poisoning?",
+    "options": [
+      "Manipulating HTTP requests so that a caching server stores and serves a malicious response to other users",
+      "Clearing browser cache automatically",
+      "Injecting malware into CDN edge nodes physically",
+      "Corrupting database query caches"
+    ],
+    "correctAnswer": "Manipulating HTTP requests so that a caching server stores and serves a malicious response to other users",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Content Sniffing (MIME confusion)?",
+    "options": [
+      "When a browser ignores the declared Content-Type header and guesses the content type based on the file content, potentially executing scripts disguised as images",
+      "Reading HTTP headers via XSS",
+      "Analyzing network packets for MIME types",
+      "Compressing HTTP payloads"
+    ],
+    "correctAnswer": "When a browser ignores the declared Content-Type header and guesses the content type based on the file content, potentially executing scripts disguised as images",
+    "topic": "Browser Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is OAuth 2.0 State Parameter used for?",
+    "options": [
+      "To prevent CSRF attacks during the OAuth authentication redirect flow",
+      "To maintain user session state on the resource server",
+      "To store user profile data",
+      "To encrypt access tokens"
+    ],
+    "correctAnswer": "To prevent CSRF attacks during the OAuth authentication redirect flow",
+    "topic": "OAuth",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Open Redirect vulnerability?",
+    "options": [
+      "When an application takes a parameter and redirects the user to an arbitrary external URL without validation",
+      "When a website redirects HTTP to HTTPS",
+      "When DNS records point to multiple servers",
+      "When an API routes requests to backup servers"
+    ],
+    "correctAnswer": "When an application takes a parameter and redirects the user to an arbitrary external URL without validation",
+    "topic": "Access Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is JWT Key Confusion (Algorithm Substitution) attack?",
+    "options": [
+      "An attacker signs a JWT using HMAC (HS256) with the server's public RSA key as the secret, exploiting weak verification logic",
+      "Mixing up access tokens and refresh tokens",
+      "Decrypting JWTs using rainbow tables",
+      "Forcing tokens to expire prematurely"
+    ],
+    "correctAnswer": "An attacker signs a JWT using HMAC (HS256) with the server's public RSA key as the secret, exploiting weak verification logic",
+    "topic": "JWT",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Second-Order SQL Injection?",
+    "options": [
+      "When benign-looking input is stored in the database first, and later executed as an SQL command when retrieved and processed elsewhere",
+      "Injecting two SQL queries in a single request",
+      "An SQL injection that bypasses two layers of firewalls",
+      "An injection targeting secondary databases"
+    ],
+    "correctAnswer": "When benign-looking input is stored in the database first, and later executed as an SQL command when retrieved and processed elsewhere",
+    "topic": "Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Local File Inclusion (LFI)?",
+    "options": [
+      "A vulnerability allowing an attacker to include local files on the server through poorly sanitized input parameters",
+      "Uploading local files to a remote server",
+      "Including external JavaScript libraries in an HTML page",
+      "Reading browser local storage via API"
+    ],
+    "correctAnswer": "A vulnerability allowing an attacker to include local files on the server through poorly sanitized input parameters",
+    "topic": "File Inclusion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Remote File Inclusion (RFI)?",
+    "options": [
+      "A vulnerability allowing an attacker to include remote files (often via URLs) into the vulnerable application, leading to code execution",
+      "Downloading files from a remote server securely",
+      "Executing remote desktop sessions",
+      "Streaming media files over HTTP"
+    ],
+    "correctAnswer": "A vulnerability allowing an attacker to include remote files (often via URLs) into the vulnerable application, leading to code execution",
+    "topic": "File Inclusion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is XML Bomb (Billion Laughs attack)?",
+    "options": [
+      "A Denial of Service attack using exponential entity expansion in XML parsers to consume server memory",
+      "An XML injection that triggers explosions in external APIs",
+      "A tool to destroy XML databases",
+      "An automated XML parser crash script"
+    ],
+    "correctAnswer": "A Denial of Service attack using exponential entity expansion in XML parsers to consume server memory",
+    "topic": "XXE",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is HTTP Response Splitting?",
+    "options": [
+      "Injecting CRLF characters (%0d%0a) into HTTP headers to manipulate the server into forming two responses instead of one",
+      "Splitting large HTTP bodies across multiple packets",
+      "Caching half of an HTTP response",
+      "Dividing HTTP traffic between two servers"
+    ],
+    "correctAnswer": "Injecting CRLF characters (%0d%0a) into HTTP headers to manipulate the server into forming two responses instead of one",
+    "topic": "HTTP Headers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Race Condition in web applications?",
+    "options": [
+      "A flaw where multiple concurrent requests execute simultaneously in a non-thread-safe manner, causing logic errors (e.g., double spending)",
+      "A speed competition between two web scrapers",
+      "Network latency causing timeout errors",
+      "Asynchronous JavaScript callback delays"
+    ],
+    "correctAnswer": "A flaw where multiple concurrent requests execute simultaneously in a non-thread-safe manner, causing logic errors (e.g., double spending)",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Server-Side Request Forgery (SSRF) blind vulnerability?",
+    "options": [
+      "An SSRF where the application makes the requested internal call but does not return the response content to the attacker",
+      "An SSRF that only affects blind users",
+      "An SSRF that bypasses firewall rules automatically",
+      "An SSRF targeting database servers only"
+    ],
+    "correctAnswer": "An SSRF where the application makes the requested internal call but does not return the response content to the attacker",
+    "topic": "SSRF",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is GraphQL Batching Attack?",
+    "options": [
+      "Sending hundreds of queries in a single HTTP request array to overwhelm the server or bypass rate limits",
+      "Batching SQL queries in GraphQL resolvers",
+      "Compressing GraphQL payloads",
+      "Exporting GraphQL schemas in bulk"
+    ],
+    "correctAnswer": "Sending hundreds of queries in a single HTTP request array to overwhelm the server or bypass rate limits",
+    "topic": "API Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is WebSocket Hijacking (Cross-Site WebSocket Hijacking - CSWSH)?",
+    "options": [
+      "A CSRF-like attack where an attacker initiates a malicious WebSocket handshake from a victim's browser to an exposed endpoint",
+      "Intercepting WebSocket frames over unencrypted Wi-Fi",
+      "Injecting SQL into WebSocket messages",
+      "Flooding a WebSocket server with ping frames"
+    ],
+    "correctAnswer": "A CSRF-like attack where an attacker initiates a malicious WebSocket handshake from a victim's browser to an exposed endpoint",
+    "topic": "WebSockets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Content Security Policy (CSP) nonce?",
+    "options": [
+      "A cryptographically secure random number used in CSP headers to whitelist specific inline script execution",
+      "A permanent password for CSP administrators",
+      "An expiration timestamp for CSP policies",
+      "A hashing algorithm for CSP reports"
+    ],
+    "correctAnswer": "A cryptographically secure random number used in CSP headers to whitelist specific inline script execution",
+    "topic": "HTTP Headers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is HTTP Basic Authentication security flaw?",
+    "options": [
+      "Base64-encoded credentials are sent in plaintext with every request, making them vulnerable to interception without TLS",
+      "It uses weak SHA-1 hashing",
+      "It permits SQL injection in usernames",
+      "It lacks support for logout functionality"
+    ],
+    "correctAnswer": "Base64-encoded credentials are sent in plaintext with every request, making them vulnerable to interception without TLS",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is YAML Deserialization vulnerability?",
+    "options": [
+      "Unsafe parsing of YAML input that instantiates arbitrary objects, leading to remote code execution",
+      "Converting YAML files to JSON insecurely",
+      "Reading YAML configuration files via LFI",
+      "Injecting SQL into YAML documents"
+    ],
+    "correctAnswer": "Unsafe parsing of YAML input that instantiates arbitrary objects, leading to remote code execution",
+    "topic": "Deserialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is API Endpoint Enumeration?",
+    "options": [
+      "Discovering hidden or undocumented API routes by brute-forcing directory paths and parameter names",
+      "Counting the number of active API users",
+      "Measuring API response latency",
+      "Listing database tables through an API"
+    ],
+    "correctAnswer": "Discovering hidden or undocumented API routes by brute-forcing directory paths and parameter names",
+    "topic": "API Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Session Replay attack?",
+    "options": [
+      "Capturing valid authentication or transaction tokens and reusing them later to impersonate a user or repeat a transaction",
+      "Recording browser sessions on video",
+      "Replaying server error logs for debugging",
+      "Testing session expiration timers"
+    ],
+    "correctAnswer": "Capturing valid authentication or transaction tokens and reusing them later to impersonate a user or repeat a transaction",
+    "topic": "Session Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is CSP 'unsafe-inline' directive risk?",
+    "options": [
+      "It allows the execution of inline scripts and styles, effectively neutralizing XSS protections provided by CSP",
+      "It disables HTTPS enforcement",
+      "It allows cross-origin resource sharing from any domain",
+      "It permits insecure cookie transmission"
+    ],
+    "correctAnswer": "It allows the execution of inline scripts and styles, effectively neutralizing XSS protections provided by CSP",
+    "topic": "HTTP Headers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Command Injection?",
+    "options": [
+      "Executing arbitrary operating system commands on the server through vulnerable application input fields",
+      "Injecting SQL commands into the database",
+      "Sending terminal commands to client browsers",
+      "Running shell scripts in CSS files"
+    ],
+    "correctAnswer": "Executing arbitrary operating system commands on the server through vulnerable application input fields",
+    "topic": "Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Parameter Tampering?",
+    "options": [
+      "Modifying HTTP request parameters (hidden fields, cookies, query strings) to bypass client-side validation or business logic",
+      "Changing screen resolution parameters",
+      "Editing server configuration files",
+      "Injecting parameters into CSS stylesheets"
+    ],
+    "correctAnswer": "Modifying HTTP request parameters (hidden fields, cookies, query strings) to bypass client-side validation or business logic",
+    "topic": "Input Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "In advanced Web Cache Poisoning, what is 'Unkeyed Parameter Pollution'?",
+    "options": [
+      "Exploiting query parameters that affect the backend response but are excluded from cache key generation, poisoning the cache for all users",
+      "Injecting SQL into cached database keys",
+      "Bypassing cache headers with invalid tokens",
+      "Overloading cache memory with large headers"
+    ],
+    "correctAnswer": "Exploiting query parameters that affect the backend response but are excluded from cache key generation, poisoning the cache for all users",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a gadget chain in Java Insecure Deserialization attacks?",
+    "options": [
+      "A sequence of existing classes and method calls in the application classpath that an attacker chains together to achieve remote code execution during deserialization",
+      "A tool used to debug Java heap memory",
+      "A series of encrypted tokens used in OAuth",
+      "A chain of proxies used for SSRF"
+    ],
+    "correctAnswer": "A sequence of existing classes and method calls in the application classpath that an attacker chains together to achieve remote code execution during deserialization",
+    "topic": "Deserialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "How does a Padding Oracle attack work against CBC-mode encryption?",
+    "options": [
+      "An attacker repeatedly modifies ciphertext blocks and observes error responses (padding validity) to decrypt or forge messages without knowing the key",
+      "An attacker steals padding bits from TLS certificates",
+      "An attacker floods servers with padding requests to cause DoS",
+      "An attacker replaces padding algorithms with null bytes"
+    ],
+    "correctAnswer": "An attacker repeatedly modifies ciphertext blocks and observes error responses (padding validity) to decrypt or forge messages without knowing the key",
+    "topic": "Cryptography",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is DOM-based XSS sink vs. source analysis?",
+    "options": [
+      "Sources are JavaScript properties controllable by user input, while sinks are functions/DOM objects that execute code or render HTML unsafely",
+      "Sources are server databases, sinks are client cookies",
+      "Sources are HTTP headers, sinks are HTML comments",
+      "Sources are TLS certificates, sinks are private keys"
+    ],
+    "correctAnswer": "Sources are JavaScript properties controllable by user input, while sinks are functions/DOM objects that execute code or render HTML unsafely",
+    "topic": "XSS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Advanced Server-Side Template Injection (SSTI) sandbox escape?",
+    "options": [
+      "Bypassing restricted template engine execution contexts (sandboxes) to gain full access to underlying programming language execution (e.g., Python/Java)",
+      "Escaping HTML tags in a template",
+      "Bypassing WAF rules using URL encoding",
+      "Escaping Docker containers via template files"
+    ],
+    "correctAnswer": "Bypassing restricted template engine execution contexts (sandboxes) to gain full access to underlying programming language execution (e.g., Python/Java)",
+    "topic": "Template Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Subdomain Takeover and how does it occur?",
+    "options": [
+      "When a DNS CNAME points to an external service (like AWS S3 or GitHub Pages) that has been decommissioned or released, allowing anyone to claim that resource and serve content on the subdomain",
+      "Gaining root access to a parent domain via a subdomain vulnerability",
+      "Stealing TLS certificates of subdomains",
+      "Registering a similar-looking top-level domain"
+    ],
+    "correctAnswer": "When a DNS CNAME points to an external service (like AWS S3 or GitHub Pages) that has been decommissioned or released, allowing anyone to claim that resource and serve content on the subdomain",
+    "topic": "DNS Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is OAuth 2.0 PKCE (Proof Key for Code Exchange) designed to protect against?",
+    "options": [
+      "Authorization code interception attacks on public clients (like mobile or single-page apps)",
+      "CSRF during token exchange",
+      "JWT signature forgery",
+      "Token replay attacks"
+    ],
+    "correctAnswer": "Authorization code interception attacks on public clients (like mobile or single-page apps)",
+    "topic": "OAuth",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is GraphQL Introspection abuse?",
+    "options": [
+      "Querying the `__schema` meta-field to map out the entire GraphQL API schema, types, queries, and mutations, exposing undocumented endpoints",
+      "Injecting SQL into GraphQL schemas",
+      "Crashing the GraphQL server with recursive queries",
+      "Bypassing JWT verification in GraphQL resolvers"
+    ],
+    "correctAnswer": "Querying the `__schema` meta-field to map out the entire GraphQL API schema, types, queries, and mutations, exposing undocumented endpoints",
+    "topic": "API Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Universal XSS (UXSS)?",
+    "options": [
+      "A vulnerability in browser core or browser extensions that allows injection of scripts into arbitrary web pages regardless of origin policies",
+      "An XSS attack that works on all operating systems",
+      "An XSS payload that executes in both frontend and backend",
+      "An XSS vulnerability in all web frameworks"
+    ],
+    "correctAnswer": "A vulnerability in browser core or browser extensions that allows injection of scripts into arbitrary web pages regardless of origin policies",
+    "topic": "Browser Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is HTTP/2 Request Smuggling (CL.TE or TE.CL via HTTP/2 downgrade)?",
+    "options": [
+      "Exploiting translation mechanisms when an HTTP/2 front-end translates requests into HTTP/1.1 for back-end servers, causing framing discrepancies",
+      "Smuggling requests over encrypted HTTP/2 frames directly",
+      "Injecting malicious HTTP/2 push promises",
+      "Bypassing TLS verification in HTTP/2 multiplexing"
+    ],
+    "correctAnswer": "Exploiting translation mechanisms when an HTTP/2 front-end translates requests into HTTP/1.1 for back-end servers, causing framing discrepancies",
+    "topic": "HTTP Request Smuggling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Blind SSRF with OOB (Out-of-Band) interaction?",
+    "options": [
+      "Using DNS lookups or HTTP requests directed to an attacker-controlled external listener to confirm and exfiltrate data from an otherwise unobservable SSRF vulnerability",
+      "Blindly sending requests to internal ports without verification",
+      "An SSRF attack conducted without an internet connection",
+      "Using ICMP pings to map internal networks via SSRF"
+    ],
+    "correctAnswer": "Using DNS lookups or HTTP requests directed to an attacker-controlled external listener to confirm and exfiltrate data from an otherwise unobservable SSRF vulnerability",
+    "topic": "SSRF",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a Timing Attack against cryptographic implementations in web servers?",
+    "options": [
+      "Measuring the exact time taken by the server to process comparisons (like password hashes or API keys) to deduce secret values byte by byte",
+      "Timing out sessions intentionally",
+      "Attacking NTP servers via web requests",
+      "Executing DoS attacks during peak traffic hours"
+    ],
+    "correctAnswer": "Measuring the exact time taken by the server to process comparisons (like password hashes or API keys) to deduce secret values byte by byte",
+    "topic": "Cryptography",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Prototype Pollution leading to Remote Code Execution in Node.js?",
+    "options": [
+      "Polluting Object.prototype to inject properties (like `shell` or `execArgv`) into child_process spawn functions, leading to OS command execution",
+      "Writing malicious files to the disk via prototype methods",
+      "Overriding Node.js core modules directly",
+      "Crashing the V8 engine heap"
+    ],
+    "correctAnswer": "Polluting Object.prototype to inject properties (like `shell` or `execArgv`) into child_process spawn functions, leading to OS command execution",
+    "topic": "JavaScript Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is SAML Signature Wrapping (SSW) attack?",
+    "options": [
+      "Manipulating an XML signature in a SAML assertion by inserting an extraneous element while keeping the original signature intact, bypassing authentication checks",
+      "Encrypting SAML assertions with weak keys",
+      "Wrapping SAML tokens in JSON Web Tokens",
+      "Replaying old SAML assertions across domains"
+    ],
+    "correctAnswer": "Manipulating an XML signature in a SAML assertion by inserting an extraneous element while keeping the original signature intact, bypassing authentication checks",
+    "topic": "SAML",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Web Cache Deception?",
+    "options": [
+      "Trick a web cache into storing private user-specific responses by appending path extensions (like `.css`) that caching proxies treat as static assets",
+      "Poisoning the cache with malicious JavaScript",
+      "Deleting cache files remotely",
+      "Bypassing caching proxies entirely"
+    ],
+    "correctAnswer": "Trick a web cache into storing private user-specific responses by appending path extensions (like `.css`) that caching proxies treat as static assets",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Second-Order SSRF?",
+    "options": [
+      "When an application stores user-supplied URLs safely, but later uses them in a server-side outgoing request without validation during a background job",
+      "Chaining two SSRF proxies together",
+      "An SSRF attack that triggers a second SQL injection",
+      "Using DNS redirection to bounce SSRF requests"
+    ],
+    "correctAnswer": "When an application stores user-supplied URLs safely, but later uses them in a server-side outgoing request without validation during a background job",
+    "topic": "SSRF",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Advanced XXE via Error-Based Exfiltration?",
+    "options": [
+      "Triggering XML parsing errors that include the contents of sensitive local files directly within the parser exception message sent back to the user",
+      "Reading error logs via XXE",
+      "Injecting error handling code into XML schemas",
+      "Causing out-of-band DNS errors"
+    ],
+    "correctAnswer": "Triggering XML parsing errors that include the contents of sensitive local files directly within the parser exception message sent back to the user",
+    "topic": "XXE",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Polymorphic XSS / Mutation XSS (mXSS)?",
+    "options": [
+      "An attack where seemingly safe input mutates or changes shape when parsed and sanitized by the browser's innerHTML engine, transforming into executable script",
+      "An XSS payload that changes its signature every time it runs",
+      "An automated tool that generates XSS scripts",
+      "An XSS vector that infects database records polymorphically"
+    ],
+    "correctAnswer": "An attack where seemingly safe input mutates or changes shape when parsed and sanitized by the browser's innerHTML engine, transforming into executable script",
+    "topic": "XSS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a Hash Length Extension Attack?",
+    "options": [
+      "Exploiting vulnerability in Merkle–Damgård hash functions (like MD5, SHA-1) allowing an attacker to append data to a message with a known hash and compute a valid new hash without knowing the secret key",
+      "Brute-forcing longer password hashes",
+      "Padding hash values to prevent rainbow tables",
+      "Extending JWT expiration timestamps"
+    ],
+    "correctAnswer": "Exploiting vulnerability in Merkle–Damgård hash functions (like MD5, SHA-1) allowing an attacker to append data to a message with a known hash and compute a valid new hash without knowing the secret key",
+    "topic": "Cryptography",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Server-Side Request Forgery via FTP protocol wrapper exploitation?",
+    "options": [
+      "Leveraging PHP/libcurl wrappers like `ftp://` or `gopher://` within SSRF to interact with internal plaintext TCP services (like Redis, SMTP)",
+      "Using FTP servers to host malicious web shells",
+      "Brute-forcing FTP credentials over web forms",
+      "Intercepting FTP traffic in transit"
+    ],
+    "correctAnswer": "Leveraging PHP/libcurl wrappers like `ftp://` or `gopher://` within SSRF to interact with internal plaintext TCP services (like Redis, SMTP)",
+    "topic": "SSRF",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is JSON Hijacking (Old-school/Array to-ple attack)?",
+    "options": [
+      "Overriding the JavaScript `Array` constructor in a victim's browser before loading a vulnerable script that returns JSON as a top-level array, intercepting sensitive data",
+      "Injecting malicious JSON into APIs",
+      "Stealing JWT tokens via JSON injection",
+      "Modifying JSON payloads in transit"
+    ],
+    "correctAnswer": "Overriding the JavaScript `Array` constructor in a victim's browser before loading a vulnerable script that returns JSON as a top-level array, intercepting sensitive data",
+    "topic": "JavaScript Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a Race Condition in Single-Use Token validation (e.g., Password Reset / Coupon codes)?",
+    "options": [
+      "Sending multiple simultaneous requests with the same single-use token before the database transaction commits and marks the token as used, enabling reuse",
+      "Racing to guess token values via brute force",
+      "Expirations failing due to server time drift",
+      "Generating duplicate tokens via weak RNG"
+    ],
+    "correctAnswer": "Sending multiple simultaneous requests with the same single-use token before the database transaction commits and marks the token as used, enabling reuse",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Deserialization of Untrusted Data leading to JNDI Injection (Log4Shell style)?",
+    "options": [
+      "Exploiting logging or parsing mechanisms that perform JNDI lookups on user-controlled strings, fetching and executing remote Java code from a malicious LDAP/RMI server",
+      "Injecting SQL into log files",
+      "Deserializing XML log entries",
+      "Reading log files via LFI"
+    ],
+    "correctAnswer": "Exploiting logging or parsing mechanisms that perform JNDI lookups on user-controlled strings, fetching and executing remote Java code from a malicious LDAP/RMI server",
+    "topic": "Deserialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Cross-Site Script Inclusion (XSSI)?",
+    "options": [
+      "Including dynamic sensitive user data scripts from another origin via `<script>` tags and extracting the data using custom object setters or prototype pollution",
+      "A synonym for Stored XSS",
+      "Loading CSS stylesheets cross-origin",
+      "Bypassing CSP headers via script tags"
+    ],
+    "correctAnswer": "Including dynamic sensitive user data scripts from another origin via `<script>` tags and extracting the data using custom object setters or prototype pollution",
+    "topic": "XSS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Content Security Policy (CSP) bypass via JSONP endpoints?",
+    "options": [
+      "Abusing a trusted domain's legacy JSONP endpoint that accepts a callback parameter to reflect arbitrary JavaScript, bypassing strict CSP script-src directives",
+      "Using JSONP to inject SQL queries",
+      "Stealing CSP nonces via JSONP",
+      "Forcing JSONP endpoints to return 500 errors"
+    ],
+    "correctAnswer": "Abusing a trusted domain's legacy JSONP endpoint that accepts a callback parameter to reflect arbitrary JavaScript, bypassing strict CSP script-src directives",
+    "topic": "HTTP Headers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is HTTP/3 (QUIC) Security consideration regarding amplification attacks?",
+    "options": [
+      "UDP-based QUIC protocol can be abused for volumetric DDoS amplification attacks if source address validation is not properly implemented",
+      "QUIC packets lack encryption capabilities",
+      "QUIC connections are vulnerable to TCP SYN floods",
+      "HTTP/3 headers cannot be inspected by WAFs"
+    ],
+    "correctAnswer": "UDP-based QUIC protocol can be abused for volumetric DDoS amplification attacks if source address validation is not properly implemented",
+    "topic": "Network Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Advanced Parameter Pollution in NoSQL databases (NoSQL Injection)?",
+    "options": [
+      "Manipulating JSON query objects (e.g., injecting operators like `$ne` or `$gt`) in NoSQL inputs to alter database query logic and bypass authentication",
+      "Injecting SQL commands into NoSQL databases",
+      "Overloading NoSQL memory caches",
+      "Corrupting NoSQL collection indexes"
+    ],
+    "correctAnswer": "Manipulating JSON query objects (e.g., injecting operators like `$ne` or `$gt`) in NoSQL inputs to alter database query logic and bypass authentication",
+    "topic": "Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Mass Assignment / Object Graph Navigation (OGNL) Injection?",
+    "options": [
+      "Injecting OGNL expressions into frameworks like Apache Struts to execute arbitrary Java code via object property population",
+      "Assigning large arrays to database records",
+      "Overloading API rate limits",
+      "Bypassing JWT validation in Struts"
+    ],
+    "correctAnswer": "Injecting OGNL expressions into frameworks like Apache Struts to execute arbitrary Java code via object property population",
+    "topic": "Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a Bleichenbacher RSA Padding Oracle attack (PKCS#1 v1.5)?",
+    "options": [
+      "Inferring plaintext RSA messages by observing server error responses related to PKCS#1 v1.5 padding validity during decryption",
+      "A timing attack against AES encryption",
+      "Forging TLS certificates using weak RSA keys",
+      "Decrypting RSA private keys via brute force"
+    ],
+    "correctAnswer": "Inferring plaintext RSA messages by observing server error responses related to PKCS#1 v1.5 padding validity during decryption",
+    "topic": "Cryptography",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is WebSockets CSWSH combined with CSRF token leakage?",
+    "options": [
+      "Using a side-channel or XSS to steal an anti-CSRF token, then successfully establishing a malicious WebSocket connection to hijack user sessions",
+      "Stealing WebSockets traffic via TLS decryption",
+      "Injecting CSRF tokens into WebSocket frames",
+      "Forcing WebSocket handshakes over HTTP"
+    ],
+    "correctAnswer": "Using a side-channel or XSS to steal an anti-CSRF token, then successfully establishing a malicious WebSocket connection to hijack user sessions",
+    "topic": "WebSockets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Advanced File Upload Vulnerability via Polyglot Files?",
+    "options": [
+      "Creating a file that is validly interpreted in multiple formats simultaneously (e.g., both a valid JPEG image and valid PHP code) to bypass image upload checks and achieve RCE",
+      "Uploading multiple files in a single HTTP request",
+      "Compressing files to evade antivirus scans",
+      "Encrypting uploaded payloads"
+    ],
+    "correctAnswer": "Creating a file that is validly interpreted in multiple formats simultaneously (e.g., both a valid JPEG image and valid PHP code) to bypass image upload checks and achieve RCE",
+    "topic": "File Upload",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is DOM Clobbering to XSS escalation?",
+    "options": [
+      "Using DOM clobbering to overwrite global properties that unsafe client-side scripts rely on (e.g., `window.config.baseUrl`), redirecting script loading to an attacker's domain",
+      "Deleting DOM elements to crash XSS filters",
+      "Injecting HTML into DOM attributes",
+      "Bypassing CSP nonces via DOM manipulation"
+    ],
+    "correctAnswer": "Using DOM clobbering to overwrite global properties that unsafe client-side scripts rely on (e.g., `window.config.baseUrl`), redirecting script loading to an attacker's domain",
+    "topic": "JavaScript Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is HTTP Request Smuggling via `Transfer-Encoding: chunked` obfuscation?",
+    "options": [
+      "Crafting conflicting or malformed chunked transfer encoding headers (e.g., `Transfer-Encoding: xchunked` or folded headers) to cause front-end and back-end disagreement on request lengths",
+      "Injecting chunked payloads into SQL queries",
+      "Compressing HTTP chunks to evade WAFs",
+      "Smuggling requests over WebSocket frames"
+    ],
+    "correctAnswer": "Crafting conflicting or malformed chunked transfer encoding headers (e.g., `Transfer-Encoding: xchunked` or folded headers) to cause front-end and back-end disagreement on request lengths",
+    "topic": "HTTP Request Smuggling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is a blind out-of-band SQL Injection (OOB SQLi)?",
+    "options": [
+      "Triggering database functions (like `xp_dirtree` in MSSQL or `UTL_HTTP` in Oracle) to force the database server to make an outbound DNS or HTTP request containing exfiltrated query data",
+      "An SQL injection that blinds the database administrator",
+      "An SQL injection conducted without database error logs",
+      "Executing SQL queries over ICMP packets"
+    ],
+    "correctAnswer": "Triggering database functions (like `xp_dirtree` in MSSQL or `UTL_HTTP` in Oracle) to force the database server to make an outbound DNS or HTTP request containing exfiltrated query data",
+    "topic": "Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is JWT JWK Header Injection / Spoofing?",
+    "options": [
+      "Injecting a malicious JSON Web Key directly into the JWT header (`jwk` parameter) containing an attacker's public key, causing the server to verify the signature using the attacker's key",
+      "Injecting SQL into JWT claims",
+      "Stealing JWK endpoints via SSRF",
+      "Bypassing JWT expiration checks"
+    ],
+    "correctAnswer": "Injecting a malicious JSON Web Key directly into the JWT header (`jwk` parameter) containing an attacker's public key, causing the server to verify the signature using the attacker's key",
+    "topic": "JWT",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Advanced OAuth Account Hijacking via Proxy Redirect URIs?",
+    "options": [
+      "Exploiting open redirects or regular expression flaws in registered OAuth redirect URI validation to steal authorization codes and hijack accounts",
+      "Setting up a rogue OAuth provider server",
+      "Stealing client secrets via XSS",
+      "Replaying old authorization codes"
+    ],
+    "correctAnswer": "Exploiting open redirects or regular expression flaws in registered OAuth redirect URI validation to steal authorization codes and hijack accounts",
+    "topic": "OAuth",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Server-Side Request Forgery via IPv6 / local address obfuscation (e.g., `0.0.0.0`, `[::1]`)?",
+    "options": [
+      "Bypassing IP blacklist filters in SSRF by using alternative representations of localhost or private IPs like decimal, octal, hexadecimal, or IPv6 notation",
+      "Encrypting SSRF requests with IPv6",
+      "Tunneling SSRF over IPv6 multicast",
+      "Spoofing MAC addresses in SSRF payloads"
+    ],
+    "correctAnswer": "Bypassing IP blacklist filters in SSRF by using alternative representations of localhost or private IPs like decimal, octal, hexadecimal, or IPv6 notation",
+    "topic": "SSRF",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Deserialization in Python via `pickle` leading to RCE?",
+    "options": [
+      "Unsafe loading of serialized Python objects using the `pickle` module, where the `__reduce__` method can be crafted to execute arbitrary shell commands",
+      "Injecting Python code into JSON payloads",
+      "Reading Python source code via LFI",
+      "Bypassing Python type checking"
+    ],
+    "correctAnswer": "Unsafe loading of serialized Python objects using the `pickle` module, where the `__reduce__` method can be crafted to execute arbitrary shell commands",
+    "topic": "Deserialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Content Security Policy (CSP) bypass via angular/javascript gadget chaining?",
+    "options": [
+      "Using trusted angular libraries or existing application script gadgets to evaluate expressions and execute arbitrary JS even when inline scripts are blocked",
+      "Injecting angular templates via SQL injection",
+      "Stealing CSP nonces using angular services",
+      "Bypassing CSP via HTML comments"
+    ],
+    "correctAnswer": "Using trusted angular libraries or existing application script gadgets to evaluate expressions and execute arbitrary JS even when inline scripts are blocked",
+    "topic": "HTTP Headers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Web Cache Entanglement?",
+    "options": [
+      "A sophisticated cache poisoning technique where an unkeyed input is reflected into a cached response, causing subsequent legitimate users to receive corrupted or poisoned pages",
+      "Tangling network cables in the server room",
+      "Encrypting cached database queries",
+      "Locking cache threads via race conditions"
+    ],
+    "correctAnswer": "A sophisticated cache poisoning technique where an unkeyed input is reflected into a cached response, causing subsequent legitimate users to receive corrupted or poisoned pages",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is XML External Entity (XXE) out-of-band blind data exfiltration using malicious DTDs?",
+    "options": [
+      "Hosting a malicious DTD file on an external server that dynamically defines a parameter entity containing file contents and sends it to an attacker's endpoint",
+      "Exfiltrating XML data via SQL injection",
+      "Reading DTD files via LFI",
+      "Triggering XML bombs via external entities"
+    ],
+    "correctAnswer": "Hosting a malicious DTD file on an external server that dynamically defines a parameter entity containing file contents and sends it to an attacker's endpoint",
+    "topic": "XXE",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Advanced Prototype Pollution leading to Denial of Service via `__proto__.toString`?",
+    "options": [
+      "Polluting `Object.prototype.toString` or other core methods so that application logging or type coercion throws exceptions, crashing the Node.js process",
+      "Flooding server memory with prototype clones",
+      "Overwriting network protocol prototypes",
+      "Disabling garbage collection via prototype modification"
+    ],
+    "correctAnswer": "Polluting `Object.prototype.toString` or other core methods so that application logging or type coercion throws exceptions, crashing the Node.js process",
+    "topic": "JavaScript Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is HTTP Response Smuggling / Desync attack involving Content-Length and Transfer-Encoding headers (TE.CL)?",
+    "options": [
+      "Configuring headers so the front-end prioritizes Transfer-Encoding and the back-end prioritizes Content-Length, causing message boundary misalignment",
+      "Smuggling responses across TLS tunnels",
+      "Injecting headers into cache servers",
+      "Bypassing WAF rules using response splitting"
+    ],
+    "correctAnswer": "Configuring headers so the front-end prioritizes Transfer-Encoding and the back-end prioritizes Content-Length, causing message boundary misalignment",
+    "topic": "HTTP Request Smuggling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is Advanced GraphQL Batching DoS attack with alias overloading?",
+    "options": [
+      "Using GraphQL aliases to execute the same resource-intensive resolver hundreds of times within a single query, bypassing standard rate limits and exhausting server resources",
+      "Batching SQL queries to crash the database",
+      "Overloading GraphQL client browsers with DOM nodes",
+      "Injecting aliases into JWT headers"
+    ],
+    "correctAnswer": "Using GraphQL aliases to execute the same resource-intensive resolver hundreds of times within a single query, bypassing standard rate limits and exhausting server resources",
+    "topic": "API Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Security",
+    "question": "What is JWT Key ID (`kid`) Header Injection leading to SQL/Path Traversal?",
+    "options": [
+      "Manipulating the `kid` parameter in a JWT header to perform path traversal or SQL injection when the server uses it to retrieve the verification key from a file or database",
+      "Injecting SQL into JWT signatures",
+      "Stealing `kid` values via XSS",
+      "Bypassing token expiration checks via `kid`"
+    ],
+    "correctAnswer": "Manipulating the `kid` parameter in a JWT header to perform path traversal or SQL injection when the server uses it to retrieve the verification key from a file or database",
+    "topic": "JWT",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

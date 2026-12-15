@@ -1,0 +1,1206 @@
+[
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary purpose of AWS Identity and Access Management (IAM)?",
+    "options": [
+      "To monitor network traffic and detect threats",
+      "To manage access to AWS services and resources securely",
+      "To encrypt data at rest in S3 buckets",
+      "To scan EC2 instances for vulnerabilities"
+    ],
+    "correctAnswer": "To manage access to AWS services and resources securely",
+    "topic": "IAM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS service provides centralized logging of all API calls across your infrastructure?",
+    "options": [
+      "AWS CloudTrail",
+      "Amazon CloudWatch",
+      "AWS Config",
+      "Amazon GuardDuty"
+    ],
+    "correctAnswer": "AWS CloudTrail",
+    "topic": "Logging and Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What does the AWS Shared Responsibility Model state regarding security *of* the cloud?",
+    "options": [
+      "It is the sole responsibility of the customer",
+      "It is managed entirely by AWS",
+      "It is shared equally between AWS and the customer",
+      "It depends on the specific EC2 instance type selected"
+    ],
+    "correctAnswer": "It is managed entirely by AWS",
+    "topic": "Shared Responsibility Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS service is used to create and manage cryptographic keys?",
+    "options": [
+      "AWS Certificate Manager",
+      "AWS Key Management Service (KMS)",
+      "Amazon Inspector",
+      "AWS Secrets Manager"
+    ],
+    "correctAnswer": "AWS Key Management Service (KMS)",
+    "topic": "Encryption",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "By default, how are newly created Amazon S3 buckets configured regarding public access?",
+    "options": [
+      "Completely public",
+      "Public read-only",
+      "Blocked from public access",
+      "Accessible only by authenticated IAM users"
+    ],
+    "correctAnswer": "Blocked from public access",
+    "topic": "S3 Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the recommended best practice for the AWS account root user?",
+    "options": [
+      "Use it for daily administrative tasks",
+      "Share the credentials with the entire development team",
+      "Enable MFA and lock away the credentials",
+      "Disable CloudTrail for the root user"
+    ],
+    "correctAnswer": "Enable MFA and lock away the credentials",
+    "topic": "IAM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS service acts as a virtual firewall for your EC2 instances to control inbound and outbound traffic?",
+    "options": [
+      "Network ACL",
+      "Security Group",
+      "AWS WAF",
+      "Route 53 Resolver"
+    ],
+    "correctAnswer": "Security Group",
+    "topic": "Network Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which service uses machine learning to continuously monitor for malicious activity and unauthorized behavior?",
+    "options": [
+      "Amazon Inspector",
+      "Amazon GuardDuty",
+      "AWS Trusted Advisor",
+      "AWS Shield"
+    ],
+    "correctAnswer": "Amazon GuardDuty",
+    "topic": "Threat Detection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary function of AWS Shield?",
+    "options": [
+      "DDoS protection",
+      "Database encryption",
+      "Vulnerability scanning",
+      "IAM policy validation"
+    ],
+    "correctAnswer": "DDoS protection",
+    "topic": "Network Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS service helps you rotate, manage, and retrieve database credentials and API keys securely?",
+    "options": [
+      "AWS Secrets Manager",
+      "AWS KMS",
+      "AWS Systems Manager Parameter Store",
+      "AWS IAM"
+    ],
+    "correctAnswer": "AWS Secrets Manager",
+    "topic": "Secrets Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Under the AWS Shared Responsibility Model, who is responsible for customer data security in the cloud?",
+    "options": [
+      "AWS",
+      "The customer",
+      "Both AWS and the customer equally",
+      "Third-party auditors"
+    ],
+    "correctAnswer": "The customer",
+    "topic": "Shared Responsibility Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What does MFA stand for in the context of AWS security?",
+    "options": [
+      "Managed Firewall Access",
+      "Multi-Factor Authentication",
+      "Master File Authorization",
+      "Machine Filter Application"
+    ],
+    "correctAnswer": "Multi-Factor Authentication",
+    "topic": "IAM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS service is used to provision and manage public and private SSL/TLS certificates?",
+    "options": [
+      "AWS Certificate Manager (ACM)",
+      "AWS KMS",
+      "IAM",
+      "Amazon Inspector"
+    ],
+    "correctAnswer": "AWS Certificate Manager (ACM)",
+    "topic": "Encryption",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the main purpose of Amazon Inspector?",
+    "options": [
+      "To automatically assess applications for vulnerabilities and deviations from best practices",
+      "To manage firewall rules for VPCs",
+      "To analyze cloud logs for forensic investigations",
+      "To enforce organization-wide IAM policies"
+    ],
+    "correctAnswer": "To automatically assess applications for vulnerabilities and deviations from best practices",
+    "topic": "Vulnerability Assessment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS tool provides real-time guidance to help you provision your resources following AWS best practices, including security checks?",
+    "options": [
+      "AWS Trusted Advisor",
+      "AWS CloudTrail",
+      "Amazon CloudWatch",
+      "AWS IAM Access Analyzer"
+    ],
+    "correctAnswer": "AWS Trusted Advisor",
+    "topic": "Security Best Practices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What type of firewall operates at layer 7 of the OSI model to protect web applications from common exploits like SQL injection?",
+    "options": [
+      "AWS WAF",
+      "Network ACL",
+      "Security Group",
+      "AWS Shield"
+    ],
+    "correctAnswer": "AWS WAF",
+    "topic": "Network Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary function of AWS Config?",
+    "options": [
+      "To assess, audit, and evaluate the configurations of your AWS resources",
+      "To provision EC2 instances using automated scripts",
+      "To manage DNS routing securely",
+      "To store application environment variables"
+    ],
+    "correctAnswer": "To assess, audit, and evaluate the configurations of your AWS resources",
+    "topic": "Compliance and Auditing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which feature allows you to restrict S3 bucket access to specific virtual private clouds (VPCs) or IP addresses?",
+    "options": [
+      "S3 Bucket Policies",
+      "Security Groups",
+      "Network ACLs",
+      "IAM Users"
+    ],
+    "correctAnswer": "S3 Bucket Policies",
+    "topic": "S3 Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the standard AWS service for collecting, aggregating, and storing log data from various AWS resources?",
+    "options": [
+      "Amazon CloudWatch Logs",
+      "AWS CloudTrail",
+      "AWS Config",
+      "Amazon GuardDuty"
+    ],
+    "correctAnswer": "Amazon CloudWatch Logs",
+    "topic": "Logging and Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which of the following is a stateless firewall operating at the subnet level in a VPC?",
+    "options": [
+      "Network ACL",
+      "Security Group",
+      "AWS WAF",
+      "Route 53 Firewall"
+    ],
+    "correctAnswer": "Network ACL",
+    "topic": "Network Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the purpose of AWS Organizations Service Control Policies (SCPs)?",
+    "options": [
+      "To centrally control permissions across multiple AWS accounts",
+      "To manage database user accounts",
+      "To provision EC2 instances across regions",
+      "To automate billing alerts"
+    ],
+    "correctAnswer": "To centrally control permissions across multiple AWS accounts",
+    "topic": "Governance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which encryption standard is used by default for Amazon EBS volumes?",
+    "options": [
+      "AES-256",
+      "RSA-2048",
+      "DES",
+      "MD5"
+    ],
+    "correctAnswer": "AES-256",
+    "topic": "Encryption",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary role of Amazon Macie?",
+    "options": [
+      "To discover and protect sensitive data such as PII using machine learning",
+      "To scan EC2 instances for malware",
+      "To manage multi-factor authentication tokens",
+      "To monitor network traffic anomalies"
+    ],
+    "correctAnswer": "To discover and protect sensitive data such as PII using machine learning",
+    "topic": "Data Protection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS feature lets you grant cross-account access without having to create individual IAM users for each account?",
+    "options": [
+      "IAM Roles",
+      "IAM Groups",
+      "Security Groups",
+      "Access Control Lists"
+    ],
+    "correctAnswer": "IAM Roles",
+    "topic": "IAM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is AWS Artifact used for?",
+    "options": [
+      "Providing on-demand access to AWS compliance reports and select online agreements",
+      "Storing compiled application code and binaries",
+      "Managing Docker container images securely",
+      "Archiving old CloudTrail logs"
+    ],
+    "correctAnswer": "Providing on-demand access to AWS compliance reports and select online agreements",
+    "topic": "Compliance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "AWS Security Hub aggregates findings from which of the following?",
+    "options": [
+      "Amazon GuardDuty, Amazon Inspector, Amazon Macie, and AWS partner solutions",
+      "Only EC2 security groups and Network ACLs",
+      "Only IAM password policies",
+      "Only AWS Billing and Cost Management"
+    ],
+    "correctAnswer": "Amazon GuardDuty, Amazon Inspector, Amazon Macie, and AWS partner solutions",
+    "topic": "Security Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which protocol is typically used for secure remote management of Linux EC2 instances instead of plain telnet or unencrypted connections?",
+    "options": [
+      "SSH (Secure Shell)",
+      "FTP",
+      "HTTP",
+      "SNMP"
+    ],
+    "correctAnswer": "SSH (Secure Shell)",
+    "topic": "Compute Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the purpose of an IAM Policy?",
+    "options": [
+      "A document that defines permissions and what actions are allowed or denied",
+      "A rule that defines how data is encrypted in transit",
+      "A network route table entry for VPC traffic",
+      "A configuration setting for EC2 auto scaling"
+    ],
+    "correctAnswer": "A document that defines permissions and what actions are allowed or denied",
+    "topic": "IAM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which AWS service allows you to connect your on-premises directory to AWS, enabling users to sign into the AWS Management Console with their corporate credentials?",
+    "options": [
+      "AWS Directory Service",
+      "AWS IAM Identity Center (successor to AWS Single Sign-On)",
+      "AWS KMS",
+      "AWS Secrets Manager"
+    ],
+    "correctAnswer": "AWS IAM Identity Center (successor to AWS Single Sign-On)",
+    "topic": "Identity Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the security advantage of using Amazon VPC over a flat network structure?",
+    "options": [
+      "It allows you to isolate your cloud resources within a logically isolated virtual network",
+      "It automatically encrypts all hard drives attached to EC2",
+      "It prevents all external internet traffic permanently",
+      "It eliminates the need for IAM roles"
+    ],
+    "correctAnswer": "It allows you to isolate your cloud resources within a logically isolated virtual network",
+    "topic": "Network Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You need to evaluate IAM policies to identify any unauthenticated or overly permissive access to resources before deployment. Which AWS tool helps you analyze and validate IAM policies?",
+    "options": [
+      "IAM Access Analyzer",
+      "AWS CloudTrail",
+      "Amazon GuardDuty",
+      "AWS Shield Advanced"
+    ],
+    "correctAnswer": "IAM Access Analyzer",
+    "topic": "IAM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An enterprise wants to enforce a rule that no S3 bucket across any organizational account can ever be made public. What is the most effective way to accomplish this?",
+    "options": [
+      "Apply an AWS Organizations Service Control Policy (SCP) and S3 Account-level Block Public Access",
+      "Manually review every S3 bucket using AWS Trusted Advisor weekly",
+      "Write a custom Lambda function to delete public buckets",
+      "Attach an IAM policy to every individual user"
+    ],
+    "correctAnswer": "Apply an AWS Organizations Service Control Policy (SCP) and S3 Account-level Block Public Access",
+    "topic": "Governance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which of the following best describes the evaluation logic when an explicit DENY is present in an AWS IAM policy?",
+    "options": [
+      "An explicit DENY overrides all other permissions, regardless of any ALLOW statements",
+      "An explicit DENY is superseded by an explicit ALLOW if evaluated in a resource policy",
+      "An explicit DENY only applies if MFA is not enabled",
+      "An explicit DENY requires a secondary approval from the root user"
+    ],
+    "correctAnswer": "An explicit DENY overrides all other permissions, regardless of any ALLOW statements",
+    "topic": "IAM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "How can you ensure that traffic between two microservices running in different VPCs does not traverse the public internet?",
+    "options": [
+      "Use VPC Peering or AWS PrivateLink",
+      "Configure standard Security Groups with public IP routing",
+      "Use an Internet Gateway with custom Network ACLs",
+      "Enable AWS Shield on both subnets"
+    ],
+    "correctAnswer": "Use VPC Peering or AWS PrivateLink",
+    "topic": "Network Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary difference between AWS KMS customer managed keys (CMKs) and AWS managed keys?",
+    "options": [
+      "Customer managed keys provide full control over key policies, rotation, and deletion, whereas AWS managed keys are managed entirely by AWS on your behalf.",
+      "AWS managed keys support asymmetric encryption, while customer managed keys do not.",
+      "Customer managed keys can only be used for S3, whereas AWS managed keys can be used for EBS.",
+      "There is no functional difference; only the pricing model differs."
+    ],
+    "correctAnswer": "Customer managed keys provide full control over key policies, rotation, and deletion, whereas AWS managed keys are managed entirely by AWS on your behalf.",
+    "topic": "Encryption",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You suspect an IAM user's credentials have been compromised. What immediate actions should you take to mitigate risk?",
+    "options": [
+      "Deactivate/delete the user's access keys, revoke active sessions, and review CloudTrail logs",
+      "Delete the entire AWS account and restore from a backup",
+      "Change the AWS account root user password only",
+      "Increase the MFA token timeout duration"
+    ],
+    "correctAnswer": "Deactivate/delete the user's access keys, revoke active sessions, and review CloudTrail logs",
+    "topic": "Incident Response",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which service enables governance, compliance, and operational auditing by recording AWS API calls and delivering log files to an Amazon S3 bucket?",
+    "options": [
+      "AWS CloudTrail",
+      "Amazon CloudWatch",
+      "AWS Config",
+      "AWS Trusted Advisor"
+    ],
+    "correctAnswer": "AWS CloudTrail",
+    "topic": "Logging and Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the function of AWS Systems Manager Session Manager in terms of instance security?",
+    "options": [
+      "It allows secure, audited shell access to EC2 instances without needing SSH keys or open inbound ports (like port 22).",
+      "It automatically patches operating systems every night without user consent.",
+      "It encrypts all local ephemeral storage on EC2 instances using customer keys.",
+      "It acts as a layer 4 load balancer for high-availability web apps."
+    ],
+    "correctAnswer": "It allows secure, audited shell access to EC2 instances without needing SSH keys or open inbound ports (like port 22).",
+    "topic": "Compute Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "When configuring cross-account access using an IAM Role, what are the two main components required?",
+    "options": [
+      "A trust policy (assume role policy) on the role and a permissions policy attached to the role",
+      "An MFA token and a shared root password",
+      "A security group rule and a network ACL rule",
+      "An S3 bucket policy and a KMS grants list"
+    ],
+    "correctAnswer": "A trust policy (assume role policy) on the role and a permissions policy attached to the role",
+    "topic": "IAM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "How does AWS CloudTrail integrity validation work to ensure log files have not been tampered with?",
+    "options": [
+      "It uses SHA-256 for hashing and digital signatures (SHA-256 with RSA) to verify log file integrity.",
+      "It stores logs on blockchain-based storage automatically.",
+      "It encrypts logs with a secret key shared only with local law enforcement.",
+      "It creates duplicate logs in three different unlinked AWS accounts."
+    ],
+    "correctAnswer": "It uses SHA-256 for hashing and digital signatures (SHA-256 with RSA) to verify log file integrity.",
+    "topic": "Compliance and Auditing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary purpose of an Amazon VPC Endpoint (Interface Endpoint powered by AWS PrivateLink)?",
+    "options": [
+      "To securely connect your VPC to supported AWS services and VPC endpoint services without using public IPs or internet gateways",
+      "To allow public internet traffic into private subnets securely",
+      "To load balance traffic across multiple regions",
+      "To provide VPN connectivity to corporate headquarters"
+    ],
+    "correctAnswer": "To securely connect your VPC to supported AWS services and VPC endpoint services without using public IPs or internet gateways",
+    "topic": "Network Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the difference between AWS WAF and AWS Shield Standard?",
+    "options": [
+      "AWS WAF lets you filter specific web traffic based on rules, while AWS Shield Standard provides automatic, always-on network and transport layer DDoS protection.",
+      "AWS WAF protects databases, while AWS Shield protects S3 buckets.",
+      "AWS WAF is a paid service, whereas AWS Shield Standard must be purchased separately.",
+      "There is no difference; they are the same service with different names."
+    ],
+    "correctAnswer": "AWS WAF lets you filter specific web traffic based on rules, while AWS Shield Standard provides automatic, always-on network and transport layer DDoS protection.",
+    "topic": "Network Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which of the following describes how AWS KMS envelope encryption works?",
+    "options": [
+      "A plaintext data key is used to encrypt data, and a KMS key is used to encrypt that data key.",
+      "Data is encrypted twice using the exact same master key.",
+      "Data is split into fragments and distributed across multiple availability zones.",
+      "KMS encrypts the entire S3 bucket via public-private key pairs."
+    ],
+    "correctAnswer": "A plaintext data key is used to encrypt data, and a KMS key is used to encrypt that data key.",
+    "topic": "Encryption",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary benefit of using AWS Secrets Manager over storing database passwords in plain text configuration files?",
+    "options": [
+      "Automated secret rotation, IAM permission controls, and secure retrieval via API calls",
+      "Faster query execution times in Amazon RDS",
+      "Free storage with no API request limits",
+      "Automatic conversion of SQL queries to NoSQL"
+    ],
+    "correctAnswer": "Automated secret rotation, IAM permission controls, and secure retrieval via API calls",
+    "topic": "Secrets Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An auditor requests proof that your AWS environment complies with PCI-DSS. Which service should you use to quickly obtain AWS compliance certification reports?",
+    "options": [
+      "AWS Artifact",
+      "AWS Trusted Advisor",
+      "AWS Inspector",
+      "AWS Config"
+    ],
+    "correctAnswer": "AWS Artifact",
+    "topic": "Compliance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What does Amazon Macie use to identify personally identifiable information (PII) and intellectual property in S3 buckets?",
+    "options": [
+      "Machine learning and pattern matching",
+      "Manual tagging by security engineers",
+      "Network packet inspection",
+      "SQL injection filters"
+    ],
+    "correctAnswer": "Machine learning and pattern matching",
+    "topic": "Data Protection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Which IAM policy condition key allows you to restrict API requests based on whether the request came from a specific IP address range?",
+    "options": [
+      "aws:SourceIp",
+      "aws:PrincipalTag",
+      "aws:RequestedRegion",
+      "aws:SecureTransport"
+    ],
+    "correctAnswer": "aws:SourceIp",
+    "topic": "IAM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the purpose of enabling Amazon GuardDuty in your AWS account?",
+    "options": [
+      "To continuously monitor AWS accounts and workloads for unauthorized behavior and malicious activity using threat intelligence and ML",
+      "To automatically patch unpatched Linux vulnerabilities on EC2",
+      "To enforce encryption standards on all S3 buckets",
+      "To back up critical database snapshots daily"
+    ],
+    "correctAnswer": "To continuously monitor AWS accounts and workloads for unauthorized behavior and malicious activity using threat intelligence and ML",
+    "topic": "Threat Detection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "How can you enforce that all data sent to an S3 bucket must be encrypted in transit using HTTPS?",
+    "options": [
+      "Use a bucket policy with a condition checking `aws:SecureTransport` is `false`, with an explicit `Deny` effect.",
+      "Enable default encryption on the S3 bucket settings.",
+      "Install an SSL certificate directly onto the S3 bucket storage drives.",
+      "Configure a Security Group to block port 80 for the bucket."
+    ],
+    "correctAnswer": "Use a bucket policy with a condition checking `aws:SecureTransport` is `false`, with an explicit `Deny` effect.",
+    "topic": "S3 Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary function of AWS Config rules?",
+    "options": [
+      "To evaluate the configurations of AWS resources against desired baseline settings and report non-compliance",
+      "To automatically deploy cloud infrastructure via CloudFormation templates",
+      "To monitor CPU utilization and trigger Auto Scaling events",
+      "To scan container images for Common Vulnerabilities and Exposures (CVEs)"
+    ],
+    "correctAnswer": "To evaluate the configurations of AWS resources against desired baseline settings and report non-compliance",
+    "topic": "Compliance and Auditing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the difference between Security Groups and Network ACLs in an Amazon VPC?",
+    "options": [
+      "Security Groups are stateful and operate at the instance level; Network ACLs are stateless and operate at the subnet level.",
+      "Security Groups are stateless and operate at the subnet level; Network ACLs are stateful and operate at the instance level.",
+      "Security Groups only allow outbound traffic; Network ACLs only allow inbound traffic.",
+      "There is no functional difference; they are interchangeable."
+    ],
+    "correctAnswer": "Security Groups are stateful and operate at the instance level; Network ACLs are stateless and operate at the subnet level.",
+    "topic": "Network Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "Why would an organization use AWS Organizations with consolidated billing and multi-account architecture?",
+    "options": [
+      "To isolate workloads, enforce distinct security boundaries, and simplify cost management and governance",
+      "To increase the execution speed of EC2 instances",
+      "To bypass regional service quotas across different continents",
+      "To eliminate the need for encryption in transit"
+    ],
+    "correctAnswer": "To isolate workloads, enforce distinct security boundaries, and simplify cost management and governance",
+    "topic": "Governance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is Amazon Inspector's role regarding Amazon EC2 and container images?",
+    "options": [
+      "It automatically discovers and scans workloads for software vulnerabilities and unintended network exposure.",
+      "It provides real-time DDoS mitigation for web servers.",
+      "It monitors database query logs for SQL injection attempts.",
+      "It manages IAM user access keys and rotation schedules."
+    ],
+    "correctAnswer": "It automatically discovers and scans workloads for software vulnerabilities and unintended network exposure.",
+    "topic": "Vulnerability Assessment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is a VPC Flow Log?",
+    "options": [
+      "A feature that captures information about IP traffic going to and from network interfaces in your VPC",
+      "A log of all IAM console logins and API requests",
+      "A record of database query performance metrics",
+      "A tool that visualizes AWS billing anomalies"
+    ],
+    "correctAnswer": "A feature that captures information about IP traffic going to and from network interfaces in your VPC",
+    "topic": "Network Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the purpose of an AWS WAF Web ACL?",
+    "options": [
+      "To define a set of rules (such as IP match, rate-limiting, and SQL injection filters) that control web requests to resources like CloudFront or ALBs",
+      "To manage access control lists for S3 buckets across regions",
+      "To control inter-container communication in Amazon ECS",
+      "To restrict root user API access"
+    ],
+    "correctAnswer": "To define a set of rules (such as IP match, rate-limiting, and SQL injection filters) that control web requests to resources like CloudFront or ALBs",
+    "topic": "Network Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An application running on AWS needs to verify a user's identity via OpenID Connect (OIDC) or SAML 2.0 without managing passwords. Which feature should be used?",
+    "options": [
+      "IAM Identity Providers",
+      "IAM User Access Keys",
+      "AWS Secrets Manager",
+      "AWS Directory Service"
+    ],
+    "correctAnswer": "IAM Identity Providers",
+    "topic": "Identity Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You need to design a disaster recovery strategy where encryption keys must be replicated across regions securely. What feature of AWS KMS supports this?",
+    "options": [
+      "Multi-Region Keys",
+      "External Key Store (XKS)",
+      "Key Aliases",
+      "IAM Trust Policies"
+    ],
+    "correctAnswer": "Multi-Region Keys",
+    "topic": "Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An enterprise requires that all Amazon EBS volumes created across all AWS accounts must be encrypted by default using a specific customer managed key. What is the most robust mechanism to enforce this?",
+    "options": [
+      "Enable EBS encryption by default in all regions for each account and set the default KMS key to the designated customer managed key, reinforced by SCPs.",
+      "Rely on developers to manually check the encryption checkbox when launching instances.",
+      "Write a CloudWatch alarm that terminates unencrypted EC2 instances.",
+      "Attach an IAM policy to the root user."
+    ],
+    "correctAnswer": "Enable EBS encryption by default in all regions for each account and set the default KMS key to the designated customer managed key, reinforced by SCPs.",
+    "topic": "Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You are analyzing a potential security breach and need to inspect the volatile memory (RAM) of a compromised Linux EC2 instance without altering the disk state. What is the best practice approach?",
+    "options": [
+      "Use specialized forensic tools (like LiME) to capture a memory dump or leverage AWS Partner security solutions integrated with EC2.",
+      "Reboot the instance immediately to clear the memory.",
+      "Take an EBS snapshot and mount it on a different EC2 instance.",
+      "Check CloudTrail logs for memory utilization metrics."
+    ],
+    "correctAnswer": "Use specialized forensic tools (like LiME) to capture a memory dump or leverage AWS Partner security solutions integrated with EC2.",
+    "topic": "Incident Response",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An application in a private subnet needs to call an external third-party API over the internet. The security team mandates that the source IP address must be static and whitelisted. How should this be architected?",
+    "options": [
+      "Route traffic through a NAT Gateway placed in a public subnet, using the NAT Gateway's Elastic IP as the static source IP.",
+      "Attach an Elastic IP directly to the EC2 instances in the private subnet.",
+      "Use an Internet Gateway directly attached to the private subnet route table.",
+      "Configure an internal VPC endpoint for the third-party API."
+    ],
+    "correctAnswer": "Route traffic through a NAT Gateway placed in a public subnet, using the NAT Gateway's Elastic IP as the static source IP.",
+    "topic": "Network Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "When configuring AWS IAM assume-role with external ID for cross-account access by a third-party SaaS vendor, what is the primary security risk mitigated by the External ID?",
+    "options": [
+      "The 'confused deputy' problem, ensuring the third-party cannot assume your role using permissions granted by other customers.",
+      "Brute-force password guessing attacks on IAM users.",
+      "Man-in-the-middle attacks on HTTPS connections.",
+      "Accidental exposure of AWS secret access keys in public code repositories."
+    ],
+    "correctAnswer": "The 'confused deputy' problem, ensuring the third-party cannot assume your role using permissions granted by other customers.",
+    "topic": "IAM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You want to restrict access to a DynamoDB table so that users can only read or write items where a specific attribute matches their IAM username. How is this achieved?",
+    "options": [
+      "Using IAM policy condition keys such as `dynamodb:LeadingKeys` or `${aws:username}` within the policy statement.",
+      "Writing a custom Node.js script that filters rows at the application layer.",
+      "Using standard Security Groups applied directly to the DynamoDB table.",
+      "Configuring Network ACLs for the DynamoDB endpoint."
+    ],
+    "correctAnswer": "Using IAM policy condition keys such as `dynamodb:LeadingKeys` or `${aws:username}` within the policy statement.",
+    "topic": "IAM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An enterprise wants to implement centralized threat detection across 50 AWS accounts using Amazon GuardDuty. What is the most efficient configuration?",
+    "options": [
+      "Designate one AWS account as the GuardDuty administrator account and invite or automatically enroll the remaining 50 member accounts.",
+      "Manually enable GuardDuty in each account and check 50 separate consoles daily.",
+      "Write a custom Lambda function to parse CloudTrail logs across all accounts for anomalies.",
+      "Use AWS Trusted Advisor to aggregate GuardDuty alerts into an S3 bucket."
+    ],
+    "correctAnswer": "Designate one AWS account as the GuardDuty administrator account and invite or automatically enroll the remaining 50 member accounts.",
+    "topic": "Threat Detection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the key functional difference between an S3 Bucket Policy and an S3 Access Control List (ACL)?",
+    "options": [
+      "Bucket Policies are resource-based JSON policies that support granular conditions and principal specifications, whereas ACLs are a legacy access mechanism granting basic read/write permissions to specific AWS accounts or anonymous users.",
+      "ACLs support encryption keys, while Bucket Policies only support public access blocking.",
+      "Bucket Policies only apply to cross-account access, while ACLs apply to internal users.",
+      "There is no difference; ACLs are just a newer version of Bucket Policies."
+    ],
+    "correctAnswer": "Bucket Policies are resource-based JSON policies that support granular conditions and principal specifications, whereas ACLs are a legacy access mechanism granting basic read/write permissions to specific AWS accounts or anonymous users.",
+    "topic": "S3 Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You need to ensure that an AWS KMS customer managed key cannot be permanently deleted without a mandatory waiting period. What mechanism does AWS enforce?",
+    "options": [
+      "A mandatory waiting period ranging from 7 to 30 days (default 30 days) during which the key is in a pending deletion state.",
+      "An explicit approval signature from AWS Support.",
+      "Immediate deletion with no recovery option once the API call is executed.",
+      "A requirement to contact AWS executive management."
+    ],
+    "correctAnswer": "A mandatory waiting period ranging from 7 to 30 days (default 30 days) during which the key is in a pending deletion state.",
+    "topic": "Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "How can you implement zero-trust network access for an internal web application hosted on Amazon ECS so that users must authenticate via an identity provider before reaching the load balancer?",
+    "options": [
+      "Integrate an OIDC-compliant Identity Provider with an Application Load Balancer (ALB) listener rule using AWS-managed authentication.",
+      "Install a basic HTTP authentication file on the ECS container instances.",
+      "Use security groups to block all incoming traffic except from AWS internal IP ranges.",
+      "Rely solely on Network ACLs to filter out unauthenticated HTTP headers."
+    ],
+    "correctAnswer": "Integrate an OIDC-compliant Identity Provider with an Application Load Balancer (ALB) listener rule using AWS-managed authentication.",
+    "topic": "Identity Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An auditor finds that an IAM policy uses `NotAction` combined with an `Allow` effect. Why is this configuration generally considered dangerous?",
+    "options": [
+      "It grants permissions to all AWS actions *except* the ones explicitly listed, which can easily lead to unintended privilege escalation if new AWS services are released.",
+      "It completely disables all IAM evaluations for that user.",
+      "It forces the IAM policy to be evaluated as a deny-all statement.",
+      "It invalidates the user's MFA status immediately."
+    ],
+    "correctAnswer": "It grants permissions to all AWS actions *except* the ones explicitly listed, which can easily lead to unintended privilege escalation if new AWS services are released.",
+    "topic": "IAM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You need to protect an AWS API Gateway REST API against layer 7 volumetric attacks, bad bots, and SQL injection. What is the recommended service integration?",
+    "options": [
+      "Associate an AWS WAF Web ACL directly with the API Gateway stage.",
+      "Attach a Network ACL to the API Gateway endpoint.",
+      "Configure AWS Shield Advanced at the Route 53 DNS level only.",
+      "Use AWS Config rules to inspect API payloads."
+    ],
+    "correctAnswer": "Associate an AWS WAF Web ACL directly with the API Gateway stage.",
+    "topic": "Network Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the function of AWS Key Management Service (KMS) Key Policies?",
+    "options": [
+      "They are mandatory resource-based policies that control who can administer and use a KMS key.",
+      "They are IAM user policies that dictate which EC2 instances can launch.",
+      "They replace S3 bucket policies for encrypted objects.",
+      "They define password complexity requirements for IAM users."
+    ],
+    "correctAnswer": "They are mandatory resource-based policies that control who can administer and use a KMS key.",
+    "topic": "Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An organization wants to ensure that all CloudTrail logs are immutable and protected against deletion or modification, even by the account root user. How should this be configured?",
+    "options": [
+      "Configure the CloudTrail destination S3 bucket with S3 Object Lock in 'Compliance' mode.",
+      "Set an IAM policy denying all delete actions on the S3 bucket.",
+      "Enable Multi-Factor Authentication Delete on the S3 bucket.",
+      "Store the logs on an encrypted EBS volume attached to a locked EC2 instance."
+    ],
+    "correctAnswer": "Configure the CloudTrail destination S3 bucket with S3 Object Lock in 'Compliance' mode.",
+    "topic": "Logging and Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "How does AWS IAM Access Analyzer help secure resource permissions?",
+    "options": [
+      "It identifies resources (such as S3 buckets, IAM roles, or KMS keys) that are shared with external entities or other accounts by analyzing resource-based policies using automated reasoning.",
+      "It scans EC2 instance memory for rootkits.",
+      "It automatically deletes inactive IAM users after 90 days.",
+      "It rotates access keys automatically every 30 days."
+    ],
+    "correctAnswer": "It identifies resources (such as S3 buckets, IAM roles, or KMS keys) that are shared with external entities or other accounts by analyzing resource-based policies using automated reasoning.",
+    "topic": "IAM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You are designing a secure architecture where EC2 instances in private subnets must download patches from an internal artifact repository without traversing the internet. Which VPC feature enables this?",
+    "options": [
+      "VPC Gateway Endpoints or Interface Endpoints (AWS PrivateLink)",
+      "An Internet Gateway attached to the private subnet route table",
+      "A NAT Instance with public IP routing enabled",
+      "A VPC Peering connection to another public VPC"
+    ],
+    "correctAnswer": "VPC Gateway Endpoints or Interface Endpoints (AWS PrivateLink)",
+    "topic": "Network Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An application requires encryption of data at rest in Amazon RDS PostgreSQL, but the compliance mandate states that the encryption keys must be managed on-premises in a Hardware Security Module (HSM). How can this be achieved?",
+    "options": [
+      "Use AWS KMS Custom Key Store backed by AWS CloudHSM.",
+      "Store the database passwords in AWS Secrets Manager and use standard RDS encryption.",
+      "Write custom application-level encryption code before writing to RDS.",
+      "Use AWS Certificate Manager with private keys stored locally."
+    ],
+    "correctAnswer": "Use AWS KMS Custom Key Store backed by AWS CloudHSM.",
+    "topic": "Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary security benefit of using AWS Organizations Service Control Policies (SCPs) with the `FullAWSAccess` policy removed or modified?",
+    "options": [
+      "It establishes a hard ceiling of permissions for member accounts, ensuring that even administrator IAM users cannot exceed the guardrails defined by the management account.",
+      "It automatically encrypts all S3 buckets across the organization.",
+      "It forces all users to enable hardware MFA tokens.",
+      "It disables CloudTrail logging in member accounts."
+    ],
+    "correctAnswer": "It establishes a hard ceiling of permissions for member accounts, ensuring that even administrator IAM users cannot exceed the guardrails defined by the management account.",
+    "topic": "Governance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "When setting up a cross-account Amazon EventBridge event bus, what mechanism ensures that events from a source account can be securely sent to a target account's event bus?",
+    "options": [
+      "A resource-based policy attached to the target event bus that specifies the source account ARN and allowed event sources.",
+      "An IAM user access key shared via AWS Secrets Manager.",
+      "A security group rule allowing UDP port 443 between VPCs.",
+      "An S3 bucket policy acting as an event intermediary."
+    ],
+    "correctAnswer": "A resource-based policy attached to the target event bus that specifies the source account ARN and allowed event sources.",
+    "topic": "IAM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "A security engineer notices anomalous API calls originating from an IAM role associated with an ECS task. What is the most granular method to temporarily revoke or invalidate the active temporary security credentials for that role?",
+    "options": [
+      "Use the IAM `RevokeActiveSessions` API or attach an explicit Deny policy with a condition checking `aws:TokenIssueTime` before the compromise timestamp.",
+      "Delete the ECS task definition and recreate the cluster.",
+      "Change the AWS account root user password.",
+      "Modify the VPC Network ACL to block outbound traffic from the ECS subnet."
+    ],
+    "correctAnswer": "Use the IAM `RevokeActiveSessions` API or attach an explicit Deny policy with a condition checking `aws:TokenIssueTime` before the compromise timestamp.",
+    "topic": "Incident Response",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "How does AWS Shield Advanced differ from AWS Shield Standard in terms of mitigation and cost protection?",
+    "options": [
+      "AWS Shield Advanced provides 24/7 access to the AWS DDoS Response Team (DRT), cost protection against scaling spikes during a DDoS attack, and advanced application-layer visibility.",
+      "AWS Shield Advanced is completely free for all enterprise accounts, while Standard requires a monthly subscription.",
+      "AWS Shield Advanced only protects EC2 instances, while Standard protects S3 buckets.",
+      "There is no difference in features; only the name has changed."
+    ],
+    "correctAnswer": "AWS Shield Advanced provides 24/7 access to the AWS DDoS Response Team (DRT), cost protection against scaling spikes during a DDoS attack, and advanced application-layer visibility.",
+    "topic": "Network Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You need to automate the remediation of non-compliant AWS resources (e.g., automatically terminating or remediating public S3 buckets detected by AWS Config). What service combination is best suited for this?",
+    "options": [
+      "AWS Config managed rules combined with AWS Systems Manager Automation documents or AWS Lambda functions triggered via Amazon EventBridge.",
+      "AWS Trusted Advisor integrated with Amazon CloudWatch alarms.",
+      "Amazon GuardDuty linked directly to AWS Shield.",
+      "IAM Access Analyzer combined with AWS Artifact."
+    ],
+    "correctAnswer": "AWS Config managed rules combined with AWS Systems Manager Automation documents or AWS Lambda functions triggered via Amazon EventBridge.",
+    "topic": "Compliance and Auditing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the purpose of the `aws:PrincipalTag` condition key in an IAM policy?",
+    "options": [
+      "It allows you to restrict permissions based on the tags attached to the IAM user or role making the request, enabling attribute-based access control (ABAC).",
+      "It restricts access based on the tags assigned to the EC2 destination instance.",
+      "It ensures that all S3 objects are tagged with classification levels.",
+      "It validates MFA token serial numbers against IAM tags."
+    ],
+    "correctAnswer": "It allows you to restrict permissions based on the tags attached to the IAM user or role making the request, enabling attribute-based access control (ABAC).",
+    "topic": "IAM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An organization wants to ensure that all database credentials stored in AWS Secrets Manager are automatically rotated every 30 days. How is this implemented?",
+    "options": [
+      "Associate an AWS Lambda rotation function with the secret in Secrets Manager and configure the rotation schedule.",
+      "Enable automatic key rotation in AWS KMS for the database password.",
+      "Write a local cron job on each database server to update passwords.",
+      "Use AWS Config to regenerate passwords weekly."
+    ],
+    "correctAnswer": "Associate an AWS Lambda rotation function with the secret in Secrets Manager and configure the rotation schedule.",
+    "topic": "Secrets Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "How does Amazon GuardDuty integrate with AWS Security Hub?",
+    "options": [
+      "GuardDuty findings are automatically imported into Security Hub as security findings formatted in the AWS Security Finding Format (ASFF) for centralized dashboard viewing.",
+      "Security Hub acts as the underlying threat intelligence feed provider for GuardDuty.",
+      "GuardDuty replaces Security Hub for all multi-account log aggregation.",
+      "Security Hub blocks network traffic flagged by GuardDuty automatically without WAF."
+    ],
+    "correctAnswer": "GuardDuty findings are automatically imported into Security Hub as security findings formatted in the AWS Security Finding Format (ASFF) for centralized dashboard viewing.",
+    "topic": "Security Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "When setting up AWS IAM Identity Center (formerly AWS SSO) with an external identity provider like Azure AD or Okta, which protocol is used for federation and user provisioning?",
+    "options": [
+      "SAML 2.0 for authentication and SCIM for automated user/group provisioning",
+      "SMTP for email authentication and LDAP for directory queries",
+      "SSH keys and SCP for file transfers",
+      "OAuth 1.0 for console logins"
+    ],
+    "correctAnswer": "SAML 2.0 for authentication and SCIM for automated user/group provisioning",
+    "topic": "Identity Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "You need to design a network architecture that inspects all east-west and north-south traffic between VPCs and the internet using centralized firewall appliances. Which AWS service facilitates this design?",
+    "options": [
+      "AWS Network Firewall",
+      "AWS WAF",
+      "Amazon Route 53 Resolver DNS Firewall",
+      "AWS Shield Advanced"
+    ],
+    "correctAnswer": "AWS Network Firewall",
+    "topic": "Network Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the primary security implication of setting the `PublicAccessBlock` configuration at the AWS account level rather than individual S3 buckets?",
+    "options": [
+      "It provides an enforceable safety net that applies across all current and future S3 buckets in the account, preventing accidental public exposures even if developers forget to set bucket-level blocks.",
+      "It replaces the need for IAM policies entirely on S3 buckets.",
+      "It automatically encrypts all objects uploaded to S3 with customer managed keys.",
+      "It restricts S3 bucket access exclusively to the root user."
+    ],
+    "correctAnswer": "It provides an enforceable safety net that applies across all current and future S3 buckets in the account, preventing accidental public exposures even if developers forget to set bucket-level blocks.",
+    "topic": "S3 Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "An application running on an EC2 instance needs to decrypt sensitive configuration files encrypted with a specific KMS key. What permissions must be granted to the instance's IAM role?",
+    "options": [
+      "Permissions to call `kms:Decrypt` on the specific KMS key ARN, and the KMS key policy must also allow the IAM role to perform decryption.",
+      "Permissions to call `s3:GetObject` and `ec2:DescribeInstances`.",
+      "Permissions to act as the AWS account root user.",
+      "Permissions to modify VPC route tables."
+    ],
+    "correctAnswer": "Permissions to call `kms:Decrypt` on the specific KMS key ARN, and the KMS key policy must also allow the IAM role to perform decryption.",
+    "topic": "Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security",
+    "question": "What is the purpose of an AWS KMS Grant?",
+    "options": [
+      "A grant allows temporary delegation of KMS key usage permissions to other AWS services or principals without modifying the key policy directly.",
+      "A grant is a financial credit provided by AWS to cover encryption API costs.",
+      "A grant replaces IAM roles for cross-account S3 access.",
+      "A grant is a permanent license to use AWS hardware security modules."
+    ],
+    "correctAnswer": "A grant allows temporary delegation of KMS key usage permissions to other AWS services or principals without modifying the key policy directly.",
+    "topic": "Encryption",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

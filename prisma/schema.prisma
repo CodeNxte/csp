@@ -1,0 +1,1516 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  directUrl  = env("DIRECT_URL")
+  extensions = [citext, uuid_ossp(map: "uuid-ossp", schema: "extensions")]
+}
+
+model User {
+  id                      Int                       @id @default(autoincrement())
+  name                    String
+  email                   String                    @unique @db.Citext
+  password                String
+  username                String                    @unique @db.Citext
+  role                    UserRole                  @default(user)
+  planId                  String                    @default("free") @map("plan_id")
+  target_role             String?
+  bio                     String?
+  linkedin_url            String?
+  github_url              String?
+  location                String?
+  profile_image           String?
+  phone                   String?
+  education_status        String?
+  degree                  String?
+  college                 String?
+  graduation_year         Int?
+  verified                Boolean                   @default(false)
+  suspended               Boolean                   @default(false)
+  xp                      BigInt                    @default(0)
+  streak                  Int                       @default(0)
+  lastStreakAt            DateTime?                 @map("last_streak_at") @db.Timestamptz(6)
+  lastLoginAt             DateTime?                 @map("last_login_at") @db.Timestamptz(6)
+  created_at              DateTime                  @default(now()) @db.Timestamptz(6)
+  updated_at              DateTime                  @updatedAt @db.Timestamptz(6)
+  banned                  Boolean                   @default(false)
+  aptitudeProgresses      AptitudeProgress[]
+  assessmentAttempts      AssessmentAttempt[]
+  auditLogs               AuditLog[]
+  badgeUnlocks            BadgeUnlock[]
+  bannedByRecords         BannedUser[]              @relation("bannedBy")
+  unbannedByRecords       BannedUser[]              @relation("unbannedBy")
+  careerTarget            CareerTarget?
+  challengeAttempts       ChallengeAttempt[]
+  challengeSubmissions    ChallengeSubmission[]
+  contentHistory          ContentHistory[]
+  emailDeliveries         EmailDelivery[]
+  invoices                Invoice[]
+  assignedEscalations     MentorEscalation[]        @relation("AssignedEscalations")
+  mentorEscalations       MentorEscalation[]
+  mockInterviews          MockInterview[]
+  notifications           Notification[]
+  otpVerifications        OtpVerification[]
+  passwordResets          PasswordReset[]
+  payments                Payment[]
+  claimedReferrals        Referral[]                @relation("ClaimedReferrals")
+  referrals               Referral[]                @relation("UserReferrals")
+  refreshTokens           RefreshToken[]
+  resumeInterviews        ResumeInterview[]
+  resumeAnalyses          ResumeSkillAnalysis[]
+  atsAnalyses             AtsAnalysis[]
+  resumes                 Resume[]
+  roadmaps                Roadmap[]
+  skillTestSessions       SkillTestSession[]
+  targetRoleTopicProgress TargetRoleTopicProgress[]
+  initialSkillRoadmaps    InitialSkillRoadmap[]
+  skillGapAnalyses        SkillGapAnalysis[]
+  learningRoadmaps        LearningRoadmap[]
+  subscriptions           Subscription[]
+  activities              UserActivity[]
+  performances            UserPerformance?
+  statsHistory            UserStatsHistory[]
+  userSkills              UserSkill[]
+  vocabularyProgress      VocabularyProgress[]
+  voiceSessions           VoiceSession[]
+  xpEvents                XpEvent[]
+
+  @@index([email])
+  @@index([username])
+  @@index([planId])
+  @@index([role])
+  // Leaderboard filter (banned/suspended) + XP ordering used by every board page.
+  @@index([banned, suspended, xp])
+  @@index([id], map: "users_banned_by_records_idx")
+  @@index([id], map: "users_unbanned_by_records_idx")
+  @@map("users")
+}
+
+model RefreshToken {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  tokenHash String   @unique @map("token_hash")
+  expiresAt DateTime @map("expires_at") @db.Timestamptz(6)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("refresh_tokens")
+}
+
+model PasswordReset {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  tokenHash String   @unique @map("token_hash")
+  expiresAt DateTime @map("expires_at") @db.Timestamptz(6)
+  used      Boolean  @default(false)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("password_resets")
+}
+
+model OtpVerification {
+  id        Int      @id @default(autoincrement())
+  email     String   @db.Citext
+  userId    Int?     @map("user_id")
+  otpHash   String   @map("otp_hash")
+  type      String   @default("email_verification")
+  expiresAt DateTime @map("expires_at") @db.Timestamptz(6)
+  attempts  Int      @default(0)
+  verified  Boolean  @default(false)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User?    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([email, type])
+  @@index([userId])
+  @@map("otp_verifications")
+}
+
+model BannedUser {
+  id              Int       @id @default(autoincrement())
+  email           String    @unique @db.Citext
+  reason          String
+  adminNotes      String?   @map("admin_notes")
+  bannedBy        Int?      @map("banned_by")
+  bannedAt        DateTime  @default(now()) @map("banned_at") @db.Timestamptz(6)
+  unbannedAt      DateTime? @map("unbanned_at") @db.Timestamptz(6)
+  unbannedBy      Int?      @map("unbanned_by")
+  isActive        Boolean   @default(true) @map("is_active")
+  createdAt       DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
+  bannedByAdmin   User?     @relation("bannedBy", fields: [bannedBy], references: [id])
+  unbannedByAdmin User?     @relation("unbannedBy", fields: [unbannedBy], references: [id])
+
+  @@index([email])
+  @@index([isActive])
+  @@index([bannedBy])
+  @@index([unbannedBy])
+  @@map("banned_users")
+}
+
+model RegistrationSession {
+  id           Int      @id @default(autoincrement())
+  email        String   @unique @db.Citext
+  name         String
+  passwordHash String   @map("password_hash")
+  username     String?
+  targetRole   String?  @map("target_role")
+  otpHash      String?  @map("otp_hash")
+  attempts     Int      @default(0)
+  expiresAt    DateTime @map("expires_at") @db.Timestamptz(6)
+  consumed     Boolean  @default(false)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([email])
+  @@index([expiresAt])
+  @@map("registration_sessions")
+}
+
+model Skill {
+  id             Int         @id @default(autoincrement())
+  name           String      @unique
+  normalizedName String      @unique @map("normalized_name")
+  createdAt      DateTime    @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime    @updatedAt @map("updated_at") @db.Timestamptz(6)
+  userSkills     UserSkill[]
+
+  @@map("skills")
+}
+
+model CareerTarget {
+  id               Int      @id @default(autoincrement())
+  userId           Int      @unique @map("user_id")
+  targetRole       String?  @map("target_role")
+  skills           String[] @default([])
+  alternativeRoles String[] @default([]) @map("alternative_roles")
+  careerLevel      String?  @map("career_level")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("career_targets")
+}
+
+model UserSkill {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  skillId   Int      @map("skill_id")
+  skillName String   @map("skill_name")
+  source    String   @default("manual")
+  level     String?
+  verified  Boolean  @default(false)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  skill     Skill    @relation(fields: [skillId], references: [id], onDelete: Cascade)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, skillId])
+  @@index([userId])
+  @@index([skillId])
+  @@map("user_skills")
+}
+
+model Resume {
+  id              Int              @id @default(autoincrement())
+  userId          Int              @map("user_id")
+  title           String           @default("Untitled Resume")
+  template        String           @default("modern")
+  content         Json?
+  jobDescription  String?          @map("job_description")
+  atsScore        Int?             @map("ats_score")
+  shareToken      String?          @unique @map("share_token")
+  published       Boolean          @default(false)
+  parentId        Int?             @map("parent_id")
+  versionLabel    String?          @map("version_label")
+  templateVersion Int?             @map("template_version")
+  created_at      DateTime         @default(now()) @db.Timestamptz(6)
+  updated_at      DateTime         @updatedAt @db.Timestamptz(6)
+  resumeSnapshots ResumeSnapshot[]
+  parent          Resume?          @relation("ResumeVersions", fields: [parentId], references: [id])
+  children        Resume[]         @relation("ResumeVersions")
+  user            User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  atsAnalyses     AtsAnalysis[]
+
+  @@index([userId])
+  @@index([parentId])
+  @@map("resumes")
+}
+
+model ResumeSnapshot {
+  id         Int      @id @default(autoincrement())
+  resumeId   Int      @map("resume_id")
+  label      String   @default("Snapshot")
+  content    Json
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+  resume     Resume   @relation(fields: [resumeId], references: [id], onDelete: Cascade)
+
+  @@index([resumeId])
+  @@map("resume_snapshots")
+}
+
+model AptitudeQuestion {
+  id               Int      @id @default(autoincrement())
+  question         String
+  options          Json
+  correctAnswer    String   @map("correct_answer")
+  explanation      String?
+  topic            String?
+  subtopic         String?
+  level            String?
+  difficulty       String   @default("Easy")
+  category         String?
+  status           String   @default("active")
+  source           String   @default("manual")
+  generationPrompt String?  @map("generation_prompt")
+  generationModel  String?  @map("generation_model")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  @@index([category])
+  @@index([topic])
+  @@index([difficulty])
+  @@index([status])
+  @@index([source])
+  @@map("aptitude_questions")
+}
+
+model AptitudeProgress {
+  id                 Int       @id @default(autoincrement())
+  userId             Int       @map("user_id")
+  topic              String
+  category           String    @default("overall")
+  questionsAttempted Int       @default(0) @map("questions_attempted")
+  questionsCorrect   Int       @default(0) @map("questions_correct")
+  bestScore          Int       @default(0) @map("best_score")
+  lastAttempt        DateTime? @map("last_attempt") @db.Timestamptz(6)
+  createdAt          DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, topic])
+  @@map("aptitude_progress")
+}
+
+model AptitudeTopicCategory {
+  id        Int             @id @default(autoincrement())
+  name      String          @unique
+  createdAt DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
+  topics    AptitudeTopic[]
+
+  @@map("aptitude_topic_categories")
+}
+
+model AptitudeTopic {
+  id         Int                   @id @default(autoincrement())
+  name       String
+  categoryId Int                   @map("category_id")
+  createdAt  DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  levels     AptitudeTopicLevel[]
+  category   AptitudeTopicCategory @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@unique([name, categoryId])
+  @@map("aptitude_topics")
+}
+
+model AptitudeTopicLevel {
+  id        Int           @id @default(autoincrement())
+  topicId   Int           @map("topic_id")
+  level     String
+  subtopics String[]      @default([])
+  createdAt DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  topic     AptitudeTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  @@unique([topicId, level])
+  @@map("aptitude_topic_levels")
+}
+
+model SkillCatalog {
+  id                 Int              @id @default(autoincrement())
+  name               String           @unique
+  category           String
+  description        String?
+  levels             Json?
+  relatedRoles       String[]         @default([]) @map("related_roles")
+  dependsOn          String[]         @default([]) @map("depends_on")
+  learningResources  Json?            @map("learning_resources")
+  status             String           @default("active")
+  // Question generation targets and priority
+  questionTarget     Int              @default(0) @map("question_target")
+  generationPriority Int              @default(50) @map("generation_priority")
+  createdAt          DateTime         @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime         @updatedAt @map("updated_at") @db.Timestamptz(6)
+  genJobs            QuestionGenJob[]
+
+  @@index([category])
+  @@index([status])
+  @@index([generationPriority])
+  @@map("skill_catalog")
+}
+
+model RoleCatalog {
+  id                Int      @id @default(autoincrement())
+  title             String   @unique
+  category          String
+  description       String?
+  experienceLevel   String?  @map("experience_level")
+  essentialSkills   Json?    @map("essential_skills")
+  advancedSkills    Json?    @map("advanced_skills")
+  recommendedSkills Json?    @map("recommended_skills")
+  tools             Json?
+  coreTopics        Json?    @map("core_topics")
+  languages         Json?
+  frameworks        Json?
+  certifications    Json?
+  aptitudeTopics    Json?    @map("aptitude_topics")
+  status            String   @default("active")
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  normalSkills      Json?    @map("normal_skills")
+  skillRequirements Json?    @map("skill_requirements")
+  softSkills        Json?    @map("soft_skills")
+
+  @@index([category])
+  @@index([status])
+  @@map("role_catalog")
+}
+
+model SkillQuestion {
+  id               Int      @id @default(autoincrement())
+  skillName        String   @map("skill_name")
+  question         String
+  options          String[]
+  correctAnswer    String   @map("correct_answer")
+  explanation      String?
+  topic            String?
+  difficulty       String   @default("Medium")
+  status           String   @default("active")
+  source           String   @default("manual")
+  generationPrompt String?  @map("generation_prompt")
+  generationModel  String?  @map("generation_model")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([skillName])
+  @@index([status])
+  @@index([source])
+  // Skill-test draws: active questions of one skill at one difficulty tier.
+  @@index([skillName, status, difficulty])
+  @@map("skill_questions")
+}
+
+model SkillTestSession {
+  id                   Int                   @id @default(autoincrement())
+  userId               Int                   @map("user_id")
+  skill                String
+  role                 String?
+  difficulty           String
+  questionIds          BigInt[]              @default([]) @map("question_ids")
+  totalQuestions       Int                   @default(0) @map("total_questions")
+  status               String                @default("in_progress")
+  // Domain split: "official" = Skill Test Area scoring path (defaults for
+  // every legacy row); "practice" = main Target Role Roadmap practice tests
+  // (50% benchmark; never official Skill Scores).
+  mode                 String                @default("official")
+  answers              Json?
+  // Stage linkage: the Skill Test Roadmap stage this session belongs to
+  // (stage-scoped individual tests AND the stage's Finalized 50-Mark Exam,
+  // which is thereby "linked to stageId and userId" as a dedicated relation).
+  roadmapId            Int?                  @map("roadmap_id")
+  // Structured per-attempt report surfaced by History "View Report" and Gap
+  // Analysis: topic-wise performance (mustHave/goodToHave/coreTopics),
+  // AI-identified weakTopics and the AI retest recommendation.
+  reportData           Json?                 @map("report_data")
+  score                Int?
+  correct              Int?
+  wrong                Int?
+  unanswered           Int?
+  timeSpent            Int?                  @map("time_spent")
+  // Durable per-attempt identity (reporting requirement):
+  //  - attemptNo: 1-based attempt counter per (user, skill, stage) - every
+  //    retest of the same skill inside the same stage increments it;
+  //  - testCode: immutable human-readable test ID (TST-000001, ...).
+  // The composite unique below makes concurrent/duplicate test entry
+  // creation for the same user+skill+stage impossible at the database level.
+  attemptNo            Int                   @default(1) @map("attempt_no")
+  testCode             String?               @unique @map("test_code")
+  xpEarned             Int                   @default(0) @map("xp_earned")
+  submittedAt          DateTime?             @map("submitted_at") @db.Timestamptz(6)
+  startedAt            DateTime              @default(now()) @map("started_at") @db.Timestamptz(6)
+  deadline             DateTime?             @map("deadline") @db.Timestamptz(6)
+  extensionUsed        Boolean               @default(false) @map("extension_used")
+  extensionSeconds     Int                   @default(0) @map("extension_seconds")
+  updated_at           DateTime              @updatedAt @db.Timestamptz(6)
+  user                 User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  stage                InitialSkillRoadmap?  @relation("StageSessions", fields: [roadmapId], references: [id], onDelete: SetNull)
+  roadmapItems         RoadmapItem[]         @relation("RoadmapItemAssessmentSession")
+  learningRoadmapItems LearningRoadmapItem[] @relation("LearningRoadmapItemAssessment")
+
+  // Unique test entry per (user, skill, stage, attempt): concurrent double
+  // launches and duplicate submissions cannot insert twice; attemptNo
+  // increments per retest instead of creating a duplicate row.
+  @@unique([userId, skill, roadmapId, attemptNo])
+  @@index([userId])
+  @@index([status])
+  @@index([roadmapId])
+  // History ledger reads sort {userId} rows by submittedAt desc.
+  @@index([userId, submittedAt])
+  // Submission claim + stale-session expiry + evidence collection ({userId,status}).
+  @@index([userId, status])
+  @@map("skill_test_sessions")
+}
+
+model Roadmap {
+  id                 Int      @id @default(autoincrement())
+  userId             Int      @map("user_id")
+  title              String
+  targetRole         String   @map("target_role")
+  experienceLevel    String?  @map("experience_level")
+  source             String   @default("ai")
+  status             String   @default("active")
+  steps              Json
+  totalDurationWeeks Int?     @map("total_duration_weeks")
+  estimatedHours     Int?     @map("estimated_hours")
+  skillGapsSnapshot  Json?    @map("skill_gaps_snapshot")
+  testPerformance    Json?    @map("test_performance")
+  createdAt          DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("roadmaps")
+}
+
+model ResumeSkillAnalysis {
+  id               Int      @id @default(autoincrement())
+  userId           Int      @map("user_id")
+  fileName         String?  @map("file_name")
+  targetRole       String?  @map("target_role")
+  extracted        Json
+  source           String   @default("ai")
+  matchedSkills    Json     @default("[]") @map("matched_skills")
+  missingSkills    Json     @default("[]") @map("missing_skills")
+  weakAreas        Json     @default("[]") @map("weak_areas")
+  keywords         Json     @default("[]")
+  recommendedRoles Json     @default("[]") @map("recommended_roles")
+  summary          String?
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("resume_skill_analyses")
+}
+
+model InterviewQuestion {
+  id           Int      @id @default(autoincrement())
+  question     String
+  questionNorm String   @unique @map("question_norm")
+  role         String   @default("All Roles")
+  skill        String?
+  category     String   @default("General")
+  difficulty   String   @default("Medium")
+  kind         String   @default("Technical")
+  tips         String?
+  sampleAnswer String?  @map("sample_answer")
+  status       String   @default("active")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([status])
+  // Interview bank listing filters and session-question isolation.
+  @@index([kind, status])
+  @@index([category])
+  @@map("interview_questions")
+}
+
+model MockInterview {
+  id              Int       @id @default(autoincrement())
+  userId          Int       @map("user_id")
+  interviewType   String    @default("Mixed") @map("interview_type")
+  role            String    @default("Software Engineer")
+  difficulty      String    @default("Medium")
+  tone            String    @default("Professional")
+  interviewLength Int       @default(5) @map("interview_length")
+  questions       Json      @default("[]")
+  answers         Json      @default("[]")
+  scores          Json?
+  strengths       Json      @default("[]")
+  improvements    Json      @default("[]")
+  recommendations Json      @default("[]")
+  summary         String?
+  status          String    @default("in_progress")
+  durationSec     Int       @default(0) @map("duration_sec")
+  createdAt       DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  completedAt     DateTime? @map("completed_at") @db.Timestamptz(6)
+  user            User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // History pages list mock interviews per user, newest completed first.
+  @@index([userId, completedAt])
+  @@map("mock_interviews")
+}
+
+model ResumeInterview {
+  id          Int       @id @default(autoincrement())
+  userId      Int       @map("user_id")
+  targetRole  String?   @map("target_role")
+  resumeData  Json?     @map("resume_data")
+  questions   Json
+  answers     Json      @default("[]")
+  scores      Json?
+  feedback    Json?
+  status      String    @default("in_progress")
+  created_at  DateTime  @default(now()) @db.Timestamptz(6)
+  completedAt DateTime? @map("completed_at") @db.Timestamptz(6)
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // History pages list resume interviews per user, newest completed first.
+  @@index([userId, completedAt])
+  @@map("resume_interviews")
+}
+
+model VocabularyWord {
+  id            Int      @id @default(autoincrement())
+  word          String
+  meaning       String
+  example       String?
+  tamilMeaning  String?  @map("tamil_meaning")
+  synonyms      String?
+  antonyms      String?
+  difficulty    String   @default("Medium")
+  category      String   @default("General")
+  pronunciation String?
+  status        String   @default("active")
+  createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@index([word])
+  @@index([status])
+  @@map("vocabulary_words")
+}
+
+model VocabularyProgress {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  word      String
+  studiedAt DateTime @default(now()) @map("studied_at") @db.Timestamptz(6)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, word])
+  @@map("vocabulary_progress")
+}
+
+model VoiceSession {
+  id              Int                @id @default(autoincrement())
+  userId          Int                @map("user_id")
+  type            String
+  title           String
+  sourceId        String?            @map("source_id")
+  startedAt       DateTime?          @map("started_at") @db.Timestamptz(6)
+  completedAt     DateTime           @default(now()) @map("completed_at") @db.Timestamptz(6)
+  durationSeconds Int                @default(0) @map("duration_seconds")
+  status          String             @default("completed")
+  transcript      Json               @default("[]")
+  analysis        Json?
+  details         Json?
+  attemptId       Int?               @map("attempt_id")
+  createdAt       DateTime           @default(now()) @map("created_at") @db.Timestamptz(6)
+  attempt         AssessmentAttempt? @relation(fields: [attemptId], references: [id])
+  user            User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  // Voice history: per-user timeline, newest first.
+  @@index([userId, createdAt])
+  @@map("voice_sessions")
+}
+
+model SpeedDrill {
+  id           Int      @id @default(autoincrement())
+  phrase       String
+  title        String?
+  category     String   @default("General")
+  difficulty   String   @default("Medium")
+  focusSounds  String[] @default([]) @map("focus_sounds")
+  tip          String?
+  timeLimitSec Int      @default(30) @map("time_limit_sec")
+  sortOrder    Int      @default(0) @map("sort_order")
+  status       String   @default("active")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([status])
+  @@index([category])
+  @@map("speed_drills")
+}
+
+model SpeakingScenario {
+  id                Int      @id @default(autoincrement())
+  scenarioNo        String?  @unique @map("scenario_no")
+  title             String
+  category          String   @default("General")
+  difficulty        String   @default("Medium")
+  situation         String
+  objective         String?
+  instructions      String[] @default([])
+  conversationGoal  String?  @map("conversation_goal")
+  estimatedDuration String?  @map("estimated_duration")
+  timeLimit         Int      @default(300) @map("time_limit")
+  sortOrder         Int      @default(0) @map("sort_order")
+  status            String   @default("active")
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt         DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([status])
+  @@index([category])
+  @@map("speaking_scenarios")
+}
+
+model Payment {
+  id                Int       @id @default(autoincrement())
+  userId            Int       @map("user_id")
+  providerOrderId   String    @unique @map("provider_order_id")
+  providerPaymentId String?   @unique @map("provider_payment_id")
+  planId            String    @map("plan_id")
+  amountPaise       BigInt    @map("amount_paise")
+  status            String    @default("pending")
+  idempotencyKey    String?   @unique @map("idempotency_key")
+  created_at        DateTime  @default(now()) @db.Timestamptz(6)
+  updated_at        DateTime  @updatedAt @db.Timestamptz(6)
+  invoices          Invoice[]
+  user              User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("payments")
+}
+
+model Subscription {
+  id          Int       @id @default(autoincrement())
+  userId      Int       @map("user_id")
+  planId      String    @map("plan_id")
+  status      String    @default("active")
+  startedAt   DateTime  @default(now()) @map("started_at") @db.Timestamptz(6)
+  cancelledAt DateTime? @map("cancelled_at") @db.Timestamptz(6)
+  created_at  DateTime  @default(now()) @db.Timestamptz(6)
+  updated_at  DateTime  @updatedAt @db.Timestamptz(6)
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("subscriptions")
+}
+
+model Invoice {
+  id          Int      @id @default(autoincrement())
+  userId      Int      @map("user_id")
+  paymentId   Int?     @map("payment_id")
+  planId      String   @map("plan_id")
+  amountPaise BigInt   @map("amount_paise")
+  currency    String   @default("INR")
+  status      String   @default("paid")
+  created_at  DateTime @default(now()) @db.Timestamptz(6)
+  payment     Payment? @relation(fields: [paymentId], references: [id], onDelete: Restrict)
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("invoices")
+}
+
+model BillingWebhookEvent {
+  id              Int       @id @default(autoincrement())
+  providerEventId String?   @unique @map("provider_event_id")
+  eventType       String    @map("event_type")
+  payload         Json
+  signatureValid  Boolean   @default(false) @map("signature_valid")
+  processed       Boolean   @default(false)
+  processedAt     DateTime? @map("processed_at") @db.Timestamptz(6)
+  createdAt       DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@map("billing_webhook_events")
+}
+
+model XpEvent {
+  id             Int      @id @default(autoincrement())
+  userId         Int      @map("user_id")
+  type           String   @default("general")
+  amount         Int      @default(0)
+  idempotencyKey String?  @unique @map("idempotency_key")
+  created_at     DateTime @default(now()) @db.Timestamptz(6)
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  // Consistency scans by activity window (created_at >= since).
+  @@index([created_at])
+  @@map("xp_events")
+}
+
+model UserPerformance {
+  id                     Int      @id @default(autoincrement())
+  userId                 Int      @unique @map("user_id")
+  overallScore           Int      @default(0) @map("overall_score")
+  resumeScore            Int      @default(0) @map("resume_score")
+  skillScore             Int      @default(0) @map("skill_score")
+  aptitudeScore          Int      @default(0) @map("aptitude_score")
+  grammarScore           Int      @default(0) @map("grammar_score")
+  interviewScore         Int      @default(0) @map("interview_score")
+  voiceScore             Int      @default(0) @map("voice_score")
+  roadmapScore           Int      @default(0) @map("roadmap_score")
+  // Engine-owned consistency state (src/lib/consistency.ts). The baseline is
+  // 100% - every day missed costs 5 points, every completed 7-day streak
+  // recovers 1. These columns are written only by the awards chokepoints.
+  consistencyScore       Int      @default(100) @map("consistency_score")
+  consecutiveActiveDays  Int      @default(0) @map("consecutive_active_days")
+  highestConsistencyRate Int      @default(100) @map("highest_consistency_rate")
+  weeklyHistory          Json?    @map("weekly_history")
+  strengths              Json?
+  weaknesses             Json?
+  bestStreak             Int      @default(0) @map("best_streak")
+  dailyWorkingTime       BigInt   @default(0) @map("daily_working_time")
+  dailyCompleted         Boolean  @default(false) @map("daily_completed")
+  lastActiveDate         DateTime @default(now()) @map("last_active_date") @db.Timestamptz(6)
+  created_at             DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updated_at             DateTime @updatedAt @db.Timestamptz(6)
+  user                   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_performances")
+}
+
+/**
+ * Append-only stats history ledger (Task: consistency + XP auditing).
+ * Every XP award / consistency evolution in the awards chokepoints records the
+ * before/after values here so leaderboard snapshots and progress audits can be
+ * replayed deterministically. Rows are never mutated, only created.
+ */
+model UserStatsHistory {
+  id                     Int      @id @default(autoincrement())
+  userId                 Int      @map("user_id")
+  oldConsistency         Int      @map("old_consistency")
+  newConsistency         Int      @map("new_consistency")
+  oldXp                  BigInt   @map("old_xp")
+  newXp                  BigInt   @map("new_xp")
+  highestConsistencyRate Int      @map("highest_consistency_rate")
+  updatedAt              DateTime @default(now()) @map("updated_at") @db.Timestamptz(6)
+  user                   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // Leaderboard snapshots + per-user progress auditing both scan by user and
+  // recency; the composite index covers `findMany({ where: { userId },
+  // orderBy: { updatedAt: "desc" } })` without a sort node.
+  @@index([userId, updatedAt(sort: Desc)])
+  @@map("user_stats_history")
+}
+
+model Achievement {
+  id          Int           @id @default(autoincrement())
+  badgeId     String        @unique @map("badge_id")
+  name        String
+  description String        @default("")
+  category    String        @default("general")
+  icon        String?
+  xpReward    Int           @default(50) @map("xp_reward")
+  status      String        @default("active")
+  createdAt   DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime      @updatedAt @map("updated_at") @db.Timestamptz(6)
+  unlocks     BadgeUnlock[]
+
+  @@index([status])
+  @@map("achievements")
+}
+
+model BadgeUnlock {
+  id         Int         @id @default(autoincrement())
+  userId     Int         @map("user_id")
+  badgeId    String      @map("badge_id")
+  source     String      @default("automatic")
+  unlockedAt DateTime    @default(now()) @map("unlocked_at") @db.Timestamptz(6)
+  badge      Achievement @relation(fields: [badgeId], references: [badgeId])
+  user       User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, badgeId])
+  @@index([userId])
+  @@map("badge_unlocks")
+}
+
+model Referral {
+  id           Int      @id @default(autoincrement())
+  referrerId   Int      @map("referrer_id")
+  refereeId    Int?     @map("referee_id")
+  code         String   @unique
+  status       String   @default("pending")
+  rewardXp     Int      @default(200) @map("reward_xp")
+  rewardMonths Int      @default(0) @map("reward_months")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  referee      User?    @relation("ClaimedReferrals", fields: [refereeId], references: [id])
+  referrer     User     @relation("UserReferrals", fields: [referrerId], references: [id], onDelete: Cascade)
+
+  @@index([referrerId])
+  @@map("referrals")
+}
+
+model DailyChallenge {
+  id            Int                   @id @default(autoincrement())
+  day           Int                   @unique
+  challengeDate DateTime?             @map("challenge_date") @db.Date
+  type          String                @default("puzzle")
+  title         String
+  description   String
+  instructions  String                @default("")
+  taskText      String?               @map("task_text")
+  category      String?
+  topic         String?
+  difficulty    String                @default("Medium")
+  questionSpec  Json?                 @map("question_spec")
+  questionCount Int                   @default(1) @map("question_count")
+  xpReward      Int                   @default(50) @map("xp_reward")
+  status        String                @default("active")
+  createdAt     DateTime              @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt     DateTime              @updatedAt @map("updated_at") @db.Timestamptz(6)
+  attempts      ChallengeAttempt[]
+  submissions   ChallengeSubmission[]
+
+  @@index([status])
+  // "Today's challenge" reads by calendar date; `day` has its own unique key.
+  @@index([challengeDate])
+  @@map("daily_challenges")
+}
+
+model ChallengeSubmission {
+  id               Int            @id @default(autoincrement())
+  userId           Int            @map("user_id")
+  challengeId      Int            @map("challenge_id")
+  day              Int
+  solutionText     String         @map("solution_text")
+  isCorrect        Boolean        @default(false) @map("is_correct")
+  submittedAt      DateTime       @default(now()) @map("submitted_at") @db.Timestamptz(6)
+  timeTakenSeconds Int            @default(0) @map("time_taken_seconds")
+  score            Int            @default(0)
+  rank             Int?
+  feedback         String?
+  createdAt        DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime       @updatedAt @map("updated_at") @db.Timestamptz(6)
+  challenge        DailyChallenge @relation(fields: [challengeId], references: [id], onDelete: Cascade)
+  user             User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([challengeId, isCorrect, timeTakenSeconds, submittedAt])
+  @@index([day, isCorrect, timeTakenSeconds])
+  @@index([userId, day])
+  @@map("challenge_submissions")
+}
+
+model ChallengeAttempt {
+  id               Int             @id @default(autoincrement())
+  userId           Int             @map("user_id")
+  dailyChallengeId Int?            @map("daily_challenge_id")
+  day              Int
+  attemptIndex     Int             @default(1) @map("attempt_index")
+  questionIds      BigInt[]        @default([]) @map("question_ids")
+  answers          Json            @default("{}")
+  score            Int             @default(0)
+  correct          Int             @default(0)
+  total            Int             @default(0)
+  durationSec      Int             @default(0) @map("duration_sec")
+  status           String          @default("active")
+  isRetake         Boolean         @default(false) @map("is_retake")
+  startedAt        DateTime        @default(now()) @map("started_at") @db.Timestamptz(6)
+  completedAt      DateTime?       @map("completed_at") @db.Timestamptz(6)
+  expiresAt        DateTime?       @map("expires_at") @db.Timestamptz(6)
+  dailyChallenge   DailyChallenge? @relation(fields: [dailyChallengeId], references: [id])
+  user             User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, day, attemptIndex])
+  @@index([userId])
+  // Streak/analytics/program scans always filter {userId} + {status: "completed"}.
+  @@index([userId, status])
+  @@map("challenge_attempts")
+}
+
+model AssessmentAttempt {
+  id            Int            @id @default(autoincrement())
+  userId        Int            @map("user_id")
+  type          String
+  name          String
+  topic         String?
+  difficulty    String         @default("Medium")
+  score         Int            @default(0)
+  accuracy      Int            @default(0)
+  questions     Int            @default(0)
+  correct       Int            @default(0)
+  wrong         Int            @default(0)
+  duration      Int            @default(0)
+  status        String         @default("completed")
+  meta          Json?
+  created_at    DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  user          User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  voiceSessions VoiceSession[]
+
+  @@index([userId])
+  @@index([type])
+  // Evidence + grading queries always read {userId, type, status}.
+  @@index([userId, type, status])
+  @@map("assessment_attempts")
+}
+
+model UserActivity {
+  id         Int      @id @default(autoincrement())
+  userId     Int      @map("user_id")
+  type       String
+  detail     String
+  module     String?
+  score      Int?
+  duration   String?
+  status     String   @default("success")
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  // Consistency scans cover per-user windows: {userId} + created_at range.
+  @@index([userId, created_at])
+  @@map("user_activities")
+}
+
+model ContentHistory {
+  id         Int      @id @default(autoincrement())
+  userId     Int      @map("user_id")
+  type       String
+  input      Json?
+  output     String?
+  created_at DateTime @default(now()) @db.Timestamptz(6)
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("content_histories")
+}
+
+model Notification {
+  id        Int      @id @default(autoincrement())
+  userId    Int      @map("user_id")
+  type      String
+  title     String?
+  message   String
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  // Notification list poll: unfiltered-unread page per user, newest first.
+  @@index([userId, read, createdAt])
+  @@map("notifications")
+}
+
+model AuditLog {
+  id         Int      @id @default(autoincrement())
+  adminId    Int?     @map("admin_id")
+  adminName  String   @map("admin_name")
+  action     String
+  target     String?
+  entity     String?
+  entityId   String?  @map("entity_id")
+  beforeData Json?    @map("before_data")
+  afterData  Json?    @map("after_data")
+  ipAddress  String?  @map("ip_address")
+  severity   String   @default("info")
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  admin      User?    @relation(fields: [adminId], references: [id])
+
+  @@index([createdAt])
+  @@index([adminId])
+  @@map("audit_logs")
+}
+
+/**
+ * Append-only AI/voice request trace (admin AI & voice monitoring).
+ * One row per traced AI/voice request, carrying its full structured event
+ * timeline — including provider fallbacks and retries, with the ORIGINAL
+ * primary-provider failure preserved even when a fallback recovers
+ * (finalStatus RECOVERED). Rows are never mutated after the terminal write.
+ * Writes are best-effort: tracing failures must never crash the voice
+ * pipeline. userId has deliberately NO FK so traces survive user deletion
+ * (audit data); userId is supplementary identity, never the sole key.
+ */
+model AiRequestTrace {
+  id                Int      @id @default(autoincrement())
+  requestId         String   @unique @map("request_id")
+  userId            Int?     @map("user_id")
+  sessionId         String?  @map("session_id")
+  // feature: LIVE_COMMUNICATION | INTERVIEW | VOCABULARY | TTS | ASR | AI
+  feature           String
+  // operation: ASR | TTS | AI_RESPONSE | EVALUATION | SESSION
+  operation         String
+  providerPrimary   String?  @map("provider_primary")
+  providerSelected  String?  @map("provider_selected")
+  fallbackProvider  String?  @map("fallback_provider")
+  fallbackTriggered Boolean  @default(false) @map("fallback_triggered")
+  fallbackReason    String?  @map("fallback_reason")
+  errorCode         String?  @map("error_code")
+  errorMessage      String?  @map("error_message")
+  retryCount        Int      @default(0) @map("retry_count")
+  durationMs        Int?     @map("duration_ms")
+  // Terminal status vocabulary (comment-enforced):
+  // SUCCESS | FAILED | FALLBACK | RECOVERED | TIMEOUT | CANCELLED
+  finalStatus       String   @map("final_status")
+  events            Json     @default("[]")
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  // Admin monitoring scans: recency-first listing.
+  @@index([createdAt(sort: Desc)])
+  @@index([userId])
+  @@index([finalStatus])
+  @@index([feature])
+  @@map("ai_request_traces")
+}
+
+model AppConfig {
+  key       String   @id
+  value     String
+  label     String?
+  grp       String   @default("general") @map("grp")
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@index([grp])
+  @@map("app_configs")
+}
+
+model EmailTemplate {
+  id          Int      @id @default(autoincrement())
+  key         String   @unique
+  name        String
+  subject     String
+  bodyHtml    String   @map("body_html")
+  bodyText    String   @default("") @map("body_text")
+  description String?
+  variables   String[] @default([])
+  status      String   @default("active")
+  created_at  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updated_at  DateTime @updatedAt @db.Timestamptz(6)
+
+  @@index([status])
+  @@map("email_templates")
+}
+
+model NotificationTemplate {
+  id          Int      @id @default(autoincrement())
+  key         String   @unique
+  name        String
+  type        String   @default("system")
+  title       String
+  message     String
+  description String?
+  status      String   @default("active")
+  created_at  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updated_at  DateTime @updatedAt @db.Timestamptz(6)
+
+  @@index([status])
+  @@map("notification_templates")
+}
+
+model EmailDelivery {
+  id            Int       @id @default(autoincrement())
+  userId        Int?      @map("user_id")
+  toEmail       String    @map("to_email")
+  templateKey   String    @map("template_key")
+  subject       String
+  provider      String    @default("brevo_smtp")
+  providerId    String?   @unique @map("provider_id")
+  status        String    @default("attempted")
+  error         String?
+  attempts      Int       @default(0)
+  sentAt        DateTime? @map("sent_at") @db.Timestamptz(6)
+  lastAttemptAt DateTime  @default(now()) @map("last_attempt_at") @db.Timestamptz(6)
+  created_at    DateTime  @default(now()) @db.Timestamptz(6)
+  user          User?     @relation(fields: [userId], references: [id])
+
+  @@index([status, lastAttemptAt])
+  @@index([userId])
+  @@index([templateKey])
+  @@map("email_deliveries")
+}
+
+model ResumeTemplateRegistry {
+  id          Int                      @id @default(autoincrement())
+  templateId  String                   @unique @map("template_id")
+  name        String
+  description String?
+  category    String                   @default("Professional")
+  atsLevel    String                   @default("Medium") @map("ats_level")
+  status      String                   @default("active")
+  sortOrder   Int                      @default(0) @map("sort_order")
+  definition  Json?
+  version     Int                      @default(1)
+  source      String                   @default("custom")
+  note        String?
+  parentId    Int?                     @map("parent_id")
+  created_at  DateTime                 @default(now()) @db.Timestamptz(6)
+  updated_at  DateTime                 @updatedAt @db.Timestamptz(6)
+  parent      ResumeTemplateRegistry?  @relation("TemplateDuplicate", fields: [parentId], references: [id])
+  duplicates  ResumeTemplateRegistry[] @relation("TemplateDuplicate")
+
+  @@index([status])
+  @@index([source])
+  @@index([parentId])
+  @@map("resume_templates")
+}
+
+model ResumeTemplateVersion {
+  id         Int      @id @default(autoincrement())
+  templateId String   @map("template_id")
+  version    Int
+  definition Json
+  note       String?
+  createdBy  String?  @map("created_by")
+  created_at DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  @@unique([templateId, version])
+  @@index([templateId, version])
+  @@map("resume_template_versions")
+}
+
+model MentorEscalation {
+  id             Int       @id @default(autoincrement())
+  userId         Int       @map("user_id")
+  assignedTo     Int?      @map("assigned_to")
+  conversationId String?   @map("conversation_id")
+  status         String    @default("open")
+  category       String    @default("technical")
+  priority       String    @default("medium")
+  reason         String
+  summary        String?
+  internalNotes  String?   @map("internal_notes")
+  resolution     String?
+  resolvedAt     DateTime? @map("resolved_at") @db.Timestamptz(6)
+  read           Boolean   @default(false)
+  emailSent      Boolean   @default(false) @map("email_sent")
+  createdAt      DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime  @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
+  assignedAdmin  User?     @relation("AssignedEscalations", fields: [assignedTo], references: [id], onUpdate: NoAction)
+  user           User      @relation(fields: [userId], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@index([userId])
+  @@index([assignedTo])
+  @@index([status])
+  @@index([priority])
+  @@index([category])
+  @@index([read])
+  @@index([createdAt])
+  @@map("mentor_escalations")
+}
+
+// Versioned initial assessment roadmap, auto-derived from the user's profile
+// and target role. One active roadmap per user per target role; prior versions
+// are archived (not deleted) when regenerated.
+model InitialSkillRoadmap {
+  id               Int      @id @default(autoincrement())
+  userId           Int      @map("user_id")
+  targetRole       String   @map("target_role")
+  targetRoleId     Int?     @map("target_role_id")
+  roleVersion      Int?     @map("role_version")
+  title            String
+  version          Int      @default(1)
+  status           String   @default("active") // active | archived | stale
+  generationSource String   @default("profile") @map("generation_source") // profile | role-change | manual
+  items            Json // ordered roadmap items with skill/topic refs, prerequisites, eligibility
+  totalItems       Int      @default(0) @map("total_items")
+  completedItems   Int      @default(0) @map("completed_items")
+  generatedAt      DateTime @default(now()) @map("generated_at") @db.Timestamptz(6)
+  updated_at       DateTime @updatedAt @db.Timestamptz(6)
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  itemsList        RoadmapItem[] @relation("initialRoadmapItems")
+  sourceAnalysisId Int?          @map("source_analysis_id")
+  evidenceHash     String?       @map("evidence_hash")
+  // adaptive regeneration status: ready | generating | failed
+  generationStatus String        @default("ready") @map("generation_status")
+
+  // ── Skill Test Roadmap Stage architecture (Stage 1 → Stage N) ─────────
+  // This model IS the stage container ("SkillRoadmapStage or equivalent").
+  // `stageCode` is the user-facing unique Stage ID (STG-01, STG-02, ...),
+  // unique per user; NULL for internal non-stage rows ("mastery" adaptive
+  // focus roadmaps, "target-role" phase-2 curriculum roadmaps).
+  stageCode            String?  @map("stage_code")
+  // 1 = initial profile-based stage, 2+ = user-customized AI-ordered stages.
+  stageNumber          Int      @default(1) @map("stage_number")
+  // BASELINE_PROFILE | CUSTOM_AI_ORDERED
+  stageType            String   @default("BASELINE_PROFILE") @map("stage_type")
+  // ALL profile skills (Stage 1) or the user-searched/selected skills (Stage 2+).
+  selectedSkills       String[] @default([]) @map("selected_skills")
+  // IN_PROGRESS | COMPLETED - COMPLETED stages render as a collapsed box.
+  stageStatus          String   @default("IN_PROGRESS") @map("stage_status")
+  // Unlocks ONLY when every child skill test in this stage is completed.
+  isFinalExamUnlocked  Boolean  @default(false) @map("is_final_exam_unlocked")
+  // When true the entire stage is COMPLETED and the next Stage Customizer unlocks.
+  isFinalExamCompleted Boolean  @default(false) @map("is_final_exam_completed")
+
+  sessions SkillTestSession[] @relation("StageSessions")
+
+  @@unique([userId, stageCode])
+  // One version of a roadmap per (user, role): concurrent or duplicate
+  // generation for the same user+role cannot persist two rows with the same
+  // version number - the DB rejects the second create.
+  @@unique([userId, targetRole, version])
+  @@index([userId])
+  @@index([targetRole])
+  @@index([status])
+  @@index([version])
+  @@index([userId, stageStatus])
+  @@map("initial_skill_roadmaps")
+}
+
+// An ordered assessment item within an InitialSkillRoadmap. Tracks completion
+// status and links to the SkillTestSession that assessed it.
+model RoadmapItem {
+  id                    Int       @id @default(autoincrement())
+  initialRoadmapId      Int       @map("initial_roadmap_id")
+  itemOrder             Int       @map("item_order")
+  skillId               Int?      @map("skill_id")
+  skillName             String    @map("skill_name")
+  topicId               Int?      @map("topic_id")
+  topicName             String?   @map("topic_name")
+  description           String?
+  // Strict evaluated-curriculum scope: mustHave | goodToHave | coreTopics.
+  category              String    @default("coreTopics")
+  // Marks the item's test is scored out of (individual skill tests = 30).
+  totalMarks            Int       @default(30) @map("total_marks")
+  requiredLevel         Int       @default(50) @map("required_level")
+  currentScore          Int       @default(0) @map("current_score")
+  gap                   Int       @default(0)
+  priority              String    @default("medium") // high | medium | low
+  recommendedDifficulty String    @default("Medium") @map("recommended_difficulty")
+  estimatedHours        Int       @default(0) @map("estimated_hours")
+  status                String    @default("pending") // pending | in_progress | completed | skipped
+  assessed              Boolean   @default(false)
+  prerequisiteIds       Int[]     @default([]) @map("prerequisite_ids") // item ids this depends on
+  assessmentSessionId   Int?      @map("assessment_session_id")
+  completedAt           DateTime? @map("completed_at") @db.Timestamptz(6)
+  createdAt             DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updated_at            DateTime  @updatedAt @db.Timestamptz(6)
+
+  initialRoadmap    InitialSkillRoadmap @relation("initialRoadmapItems", fields: [initialRoadmapId], references: [id], onDelete: Cascade)
+  assessmentSession SkillTestSession?   @relation("RoadmapItemAssessmentSession", fields: [assessmentSessionId], references: [id])
+
+  @@index([initialRoadmapId])
+  @@index([itemOrder])
+  @@index([status])
+  @@index([skillName])
+  // Gate-item selection reads {roadmap, status} ordered by itemOrder; retries by {roadmap, skillName}.
+  @@index([initialRoadmapId, status, itemOrder])
+  @@map("roadmap_items")
+}
+
+// Practice-benchmark progress for one topic of the permanent Target Role
+// Roadmap. Additive state only: rows record the 50% practice benchmark per
+// (user, role, topic) and are never written by official Skill Engine tests -
+// official Skill Score calculations live exclusively in the Skill Test Area.
+model TargetRoleTopicProgress {
+  id            Int       @id @default(autoincrement())
+  userId        Int       @map("user_id")
+  targetRole    String    @map("target_role")
+  topic         String
+  // mustHave | coreTopics | goodToHave (strict evaluated curriculum scope)
+  category      String
+  bestScore     Int       @default(0) @map("best_score")
+  attempts      Int       @default(0)
+  passed        Boolean   @default(false)
+  passedAt      DateTime? @map("passed_at") @db.Timestamptz(6)
+  lastScore     Int?      @map("last_score")
+  lastAttemptAt DateTime  @default(now()) @map("last_attempt_at") @db.Timestamptz(6)
+  createdAt     DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, targetRole, topic])
+  @@index([userId, targetRole])
+  @@map("target_role_topic_progress")
+}
+
+// Versioned skill-gap analysis record. One latest analysis per user per target
+// role; prior versions are preserved for history. `type` distinguishes
+// per-test analyses (after each individual skill test) from the comprehensive
+// one generated after the final assessment.
+model SkillGapAnalysis {
+  id               Int      @id @default(autoincrement())
+  userId           Int      @map("user_id")
+  targetRole       String   @map("target_role")
+  targetRoleId     Int?     @map("target_role_id")
+  version          Int      @default(1)
+  assessmentRef    Int?     @map("assessment_ref") // SkillTestSession id of the triggering attempt
+  status           String   @default("completed") // generating | completed | failed | archived
+  type             String   @default("per_test") // per_test | comprehensive
+  masteryStatus    String?  @map("mastery_status") // achieved | not_reached | blocked
+  source           String   @default("ai") // ai | fallback
+  overallReadiness Int      @default(0) @map("overall_readiness")
+  result           Json // structured gap analysis output
+  errorMessage     String?  @map("error_message")
+  generatedAt      DateTime @default(now()) @map("generated_at") @db.Timestamptz(6)
+  updated_at       DateTime @updatedAt @db.Timestamptz(6)
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([targetRole])
+  @@index([version])
+  @@index([status])
+  @@index([userId, type])
+  @@map("skill_gap_analyses")
+}
+
+// Versioned personalized learning roadmap, generated after the gap analysis.
+// Separate from the initial assessment roadmap. Preserves completed items
+// and historical versions.
+model LearningRoadmap {
+  id                   Int      @id @default(autoincrement())
+  userId               Int      @map("user_id")
+  targetRole           String   @map("target_role")
+  version              Int      @default(1)
+  status               String   @default("active") // active | archived | stale
+  source               String   @default("ai") // ai | fallback
+  basedOnGapAnalysisId Int?     @map("based_on_gap_analysis_id")
+  title                String
+  items                Json // ordered learning items
+  totalItems           Int      @default(0) @map("total_items")
+  completedItems       Int      @default(0) @map("completed_items")
+  generatedAt          DateTime @default(now()) @map("generated_at") @db.Timestamptz(6)
+  updated_at           DateTime @updatedAt @db.Timestamptz(6)
+  user                 User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  itemsList LearningRoadmapItem[] @relation("learningRoadmapItems")
+
+  @@index([userId])
+  @@index([targetRole])
+  @@index([status])
+  @@index([version])
+  @@map("learning_roadmaps")
+}
+
+// An ordered learning item within a LearningRoadmap. Tracks completion
+// progress and links to related reassessments.
+model LearningRoadmapItem {
+  id                  Int               @id @default(autoincrement())
+  learningRoadmapId   Int               @map("learning_roadmap_id")
+  itemOrder           Int               @map("item_order")
+  topic               String
+  skill               String?
+  targetRole          String?           @map("target_role")
+  priority            String            @default("medium") // high | medium | low
+  prerequisite        String?
+  learningObjective   String?           @map("learning_objective")
+  suggestedContent    String?           @map("suggested_content")
+  practiceExercise    String?           @map("practice_exercise")
+  expectedOutcome     String?           @map("expected_outcome")
+  completionCriteria  String?           @map("completion_criteria")
+  recommendedSequence Int               @default(1) @map("recommended_sequence")
+  relatedAssessmentId Int?              @map("related_assessment_id")
+  relatedAssessment   SkillTestSession? @relation("LearningRoadmapItemAssessment", fields: [relatedAssessmentId], references: [id])
+  reason              String?
+  status              String            @default("pending") // pending | in_progress | completed
+  completedAt         DateTime?         @map("completed_at") @db.Timestamptz(6)
+  createdAt           DateTime          @default(now()) @map("created_at") @db.Timestamptz(6)
+  updated_at          DateTime          @updatedAt @db.Timestamptz(6)
+
+  learningRoadmap LearningRoadmap @relation("learningRoadmapItems", fields: [learningRoadmapId], references: [id], onDelete: Cascade)
+
+  @@index([learningRoadmapId])
+  @@index([itemOrder])
+  @@index([status])
+  @@map("learning_roadmap_items")
+}
+
+enum UserRole {
+  user
+  admin
+  super_admin
+  content_admin
+
+  @@map("user_role")
+}
+
+// ── Question Generation Center ─────────────────────────────────────────────
+
+// A generation job tracks the progress of filling a skill question bank
+// toward its configured target. One canonical job per skill (unique on
+// skillCatalogId). The job is idempotent: re-triggering always calculates
+// the missing count from live DB state - never re-generates existing questions.
+model QuestionGenJob {
+  id               Int       @id @default(autoincrement())
+  skillCatalogId   Int       @map("skill_catalog_id")
+  skillName        String    @map("skill_name")
+  category         String
+  targetCount      Int       @default(0) @map("target_count")
+  priority         Int       @default(50)
+  // Status: pending | running | complete | failed | paused
+  status           String    @default("pending")
+  // Last generation metadata
+  lastRunAt        DateTime? @map("last_run_at") @db.Timestamptz(6)
+  lastRunBy        String?   @map("last_run_by") // "scheduler" | "admin:<id>"
+  lastModel        String?   @map("last_model")
+  lastInserted     Int       @default(0) @map("last_inserted")
+  lastError        String?   @map("last_error")
+  totalInserted    Int       @default(0) @map("total_inserted")
+  // Scheduler eligibility
+  schedulerEnabled Boolean   @default(true) @map("scheduler_enabled")
+  createdAt        DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  skillCatalog SkillCatalog @relation(fields: [skillCatalogId], references: [id], onDelete: Cascade)
+
+  @@unique([skillCatalogId])
+  @@index([status])
+  @@index([priority])
+  @@index([schedulerEnabled])
+  @@index([skillName])
+  @@map("question_gen_jobs")
+}
+
+// Records each nightly scheduler execution - start time, finish time,
+// skills processed, questions generated, and any errors.
+model SchedulerRun {
+  id              Int       @id @default(autoincrement())
+  startedAt       DateTime  @default(now()) @map("started_at") @db.Timestamptz(6)
+  finishedAt      DateTime? @map("finished_at") @db.Timestamptz(6)
+  // Status: running | complete | failed | skipped | timeout
+  status          String    @default("running")
+  skillsProcessed Int       @default(0) @map("skills_processed")
+  questionsAdded  Int       @default(0) @map("questions_added")
+  jobsAttempted   Int       @default(0) @map("jobs_attempted")
+  jobsFailed      Int       @default(0) @map("jobs_failed")
+  triggeredBy     String    @default("scheduler") @map("triggered_by") // scheduler | admin | cron
+  errorSummary    String?   @map("error_summary")
+  meta            Json? // detailed per-skill result log
+
+  @@index([startedAt])
+  @@index([status])
+  @@map("scheduler_runs")
+}
+
+model AtsAnalysis {
+  id               Int      @id @default(autoincrement())
+  userId           Int      @map("user_id")
+  resumeId         Int?     @map("resume_id")
+  fileName         String?  @map("file_name")
+  analysisType     String   @default("general") @map("analysis_type")
+  targetRole       String?  @map("target_role")
+  experienceLevel  String?  @map("experience_level")
+  targetCompany    String?  @map("target_company")
+  jobDescription   String?  @map("job_description")
+  score            Int      @default(0)
+  categoryScores   Json     @default("{}") @map("category_scores")
+  strengths        String[] @default([])
+  criticalIssues   String[] @default([]) @map("critical_issues")
+  recommendations  Json     @default("[]")
+  missingSkills    String[] @default([]) @map("missing_skills")
+  matchedSkills    String[] @default([]) @map("matched_skills")
+  formattingIssues String[] @default([]) @map("formatting_issues")
+  bulletRewrites   Json     @default("[]") @map("bullet_rewrites")
+  actionPlan       Json     @default("[]") @map("action_plan")
+  summary          String?
+  status           String   @default("completed")
+  errorMessage     String?  @map("error_message")
+  engine           String   @default("AI")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  resume           Resume?  @relation(fields: [resumeId], references: [id], onDelete: SetNull)
+
+  @@index([userId, analysisType])
+  @@index([resumeId])
+  @@index([createdAt])
+  @@map("ats_analyses")
+}

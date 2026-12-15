@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the primary command-line interface tool used for Salesforce DX?",
+    "options": [
+      "Salesforce CLI (sfdx / sf)",
+      "Ant Migration Tool",
+      "Workbench",
+      "Data Loader CLI"
+    ],
+    "correctAnswer": "Salesforce CLI (sfdx / sf)",
+    "topic": "Salesforce CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which file defines the configuration for a Salesforce DX project?",
+    "options": [
+      "sfdx-project.json",
+      "package.xml",
+      "project-config.xml",
+      "salesforce.json"
+    ],
+    "correctAnswer": "sfdx-project.json",
+    "topic": "Project Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is a scratch org in Salesforce DX?",
+    "options": [
+      "A temporary, configurable Salesforce environment for development",
+      "A production backup environment",
+      "A permanent sandbox used for UAT",
+      "An unmanaged package installation org"
+    ],
+    "correctAnswer": "A temporary, configurable Salesforce environment for development",
+    "topic": "Scratch Orgs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command is used to authorize a Dev Hub org in the Salesforce CLI?",
+    "options": [
+      "sf login devhub",
+      "sf org login web -d",
+      "sfdx force:auth:web:login -d",
+      "sf auth web login --set-default-dev-hub"
+    ],
+    "correctAnswer": "sf org login web -d",
+    "topic": "Dev Hub",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What type of source format does Salesforce DX use by default?",
+    "options": [
+      "Metadata API format",
+      "Unlocked package format",
+      "Salesforce DX source format",
+      "Eclipse format"
+    ],
+    "correctAnswer": "Salesforce DX source format",
+    "topic": "Source Format",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command creates a new scratch org?",
+    "options": [
+      "sf org create scratch",
+      "sfdx force:org:create",
+      "sf create scratch-org",
+      "sfdx scratch:org:new"
+    ],
+    "correctAnswer": "sf org create scratch",
+    "topic": "Scratch Orgs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the default maximum lifespan of a scratch org?",
+    "options": [
+      "7 days",
+      "30 days",
+      "1 day",
+      "60 days"
+    ],
+    "correctAnswer": "30 days",
+    "topic": "Scratch Orgs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command opens a scratch org in your default browser?",
+    "options": [
+      "sf org open",
+      "sfdx force:org:open",
+      "sf browser open",
+      "sfdx open:org"
+    ],
+    "correctAnswer": "sf org open",
+    "topic": "Scratch Orgs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What command converts Salesforce DX source format to Metadata API format?",
+    "options": [
+      "sf project convert source",
+      "sfdx force:source:convert",
+      "sf convert metadata",
+      "sfdx force:mdapi:convert"
+    ],
+    "correctAnswer": "sf project convert source",
+    "topic": "Source Conversion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command pushes local source changes to a scratch org?",
+    "options": [
+      "sf project deploy start",
+      "sfdx force:source:push",
+      "sf source push",
+      "sfdx force:project:push"
+    ],
+    "correctAnswer": "sf project deploy start",
+    "topic": "Source Tracking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command pulls changes from a scratch org to your local project?",
+    "options": [
+      "sf project retrieve start",
+      "sfdx force:source:pull",
+      "sf source pull",
+      "sfdx force:project:pull"
+    ],
+    "correctAnswer": "sf project retrieve start",
+    "topic": "Source Tracking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the name of the feature that enables packaging in Salesforce DX?",
+    "options": [
+      "Second-Generation Packaging (2GP)",
+      "Managed Package 1.0",
+      "Unlocked Packaging 1GP",
+      "Global Packaging"
+    ],
+    "correctAnswer": "Second-Generation Packaging (2GP)",
+    "topic": "Packaging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Where are user-specific CLI configuration settings usually stored?",
+    "options": [
+      ".sfdx/config.json",
+      "package.json",
+      "sfdx-project.json",
+      "settings.xml"
+    ],
+    "correctAnswer": ".sfdx/config.json",
+    "topic": "Salesforce CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command displays the status of local source files relative to the scratch org?",
+    "options": [
+      "sf project deploy preview",
+      "sfdx force:source:status",
+      "sf source status",
+      "sfdx force:status:report"
+    ],
+    "correctAnswer": "sf project deploy preview",
+    "topic": "Source Tracking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What edition of Salesforce must be enabled to act as a Dev Hub?",
+    "options": [
+      "Enterprise, Unlimited, Developer, or Professional (with special conditions)",
+      "Only Professional Edition",
+      "Only Developer Edition",
+      "Contact Manager Edition"
+    ],
+    "correctAnswer": "Enterprise, Unlimited, Developer, or Professional (with special conditions)",
+    "topic": "Dev Hub",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "How does Salesforce DX handle source tracking in scratch orgs?",
+    "options": [
+      "Using the SourceMember tooling API object",
+      "Using git commit hashes stored in the database",
+      "Using an external MySQL database",
+      "Manually comparing package.xml files"
+    ],
+    "correctAnswer": "Using the SourceMember tooling API object",
+    "topic": "Scratch Orgs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the purpose of the 'packageDirectories' array in sfdx-project.json?",
+    "options": [
+      "To specify the local folders that contain source code for the project",
+      "To list external npm dependencies",
+      "To configure scratch org shape limits",
+      "To map production deployment credentials"
+    ],
+    "correctAnswer": "To specify the local folders that contain source code for the project",
+    "topic": "Project Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which property in sfdx-project.json links a package to its Dev Hub namespace?",
+    "options": [
+      "namespace",
+      "packageAlias",
+      "sfdxPackage",
+      "hubOrg"
+    ],
+    "correctAnswer": "namespace",
+    "topic": "Packaging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is a Scratch Org Definition File used for?",
+    "options": [
+      "To define the shape, features, and edition of a scratch org",
+      "To define Apex test execution parameters",
+      "To store environment variables for CI/CD pipelines",
+      "To map custom metadata types to sObjects"
+    ],
+    "correctAnswer": "To define the shape, features, and edition of a scratch org",
+    "topic": "Scratch Orgs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command is used to create a Second-Generation Unlocked Package?",
+    "options": [
+      "sf package create --package-type Unlocked",
+      "sfdx force:package:create -t unlocked",
+      "sf create unlocked-package",
+      "sfdx package:unlocked:create"
+    ],
+    "correctAnswer": "sf package create --package-type Unlocked",
+    "topic": "Packaging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the role of an alias in the Salesforce CLI?",
+    "options": [
+      "To provide a shorthand, easy-to-remember name for an authenticated org username",
+      "To rename local Apex classes during deployment",
+      "To map git branches to scratch orgs automatically",
+      "To define alternative namespace prefixes"
+    ],
+    "correctAnswer": "To provide a shorthand, easy-to-remember name for an authenticated org username",
+    "topic": "Salesforce CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command generates an encryption key for scratch org data import?",
+    "options": [
+      "sf sgd encryption generate",
+      "sfdx force:org:shape:create",
+      "sf community template generate",
+      "Salesforce DX does not have a dedicated encryption key generation command for standard imports"
+    ],
+    "correctAnswer": "Salesforce DX does not have a dedicated encryption key generation command for standard imports",
+    "topic": "Data Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "How do you run Apex tests in a scratch org using the Salesforce CLI?",
+    "options": [
+      "sf apex run test",
+      "sfdx force:apex:test:run",
+      "sf test apex run",
+      "sfdx apex:test:execute"
+    ],
+    "correctAnswer": "sf apex run test",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What does a Salesforce DX scratch org shape allow you to do?",
+    "options": [
+      "Model a scratch org after a production or sandbox org's features, limits, and licenses",
+      "Automatically format Apex code into specific indentation styles",
+      "Generate UML class diagrams from your source code",
+      "Compress metadata files into a single zip archive"
+    ],
+    "correctAnswer": "Model a scratch org after a production or sandbox org's features, limits, and licenses",
+    "topic": "Scratch Orgs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command is used to export sample data from an org for use in Salesforce DX data plans?",
+    "options": [
+      "sf data export tree",
+      "sfdx force:data:tree:export",
+      "sf export data tree",
+      "sfdx data:tree:export"
+    ],
+    "correctAnswer": "sf data export tree",
+    "topic": "Data Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the purpose of the .forceignore file?",
+    "options": [
+      "To specify files and directories that should be ignored during source tracking, deployments, and retrievals",
+      "To list Git branches that are excluded from CI/CD pipelines",
+      "To exclude specific Apex classes from test coverage calculations",
+      "To hide sensitive data from Salesforce CLI logs"
+    ],
+    "correctAnswer": "To specify files and directories that should be ignored during source tracking, deployments, and retrievals",
+    "topic": "Source Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which command installs a Second-Generation Package version into a scratch org?",
+    "options": [
+      "sf package install",
+      "sfdx force:package:install",
+      "sf install package",
+      "sfdx force:package:version:install"
+    ],
+    "correctAnswer": "sf package install",
+    "topic": "Packaging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "How are custom labels represented in Salesforce DX source format compared to Metadata API format?",
+    "options": [
+      "Split into individual XML files per label under a CustomLabels directory",
+      "Combined into a single massive CustomLabels.labels file",
+      "Stored as JSON key-value pairs",
+      "Embedded directly inside Apex trigger files"
+    ],
+    "correctAnswer": "Split into individual XML files per label under a CustomLabels directory",
+    "topic": "Source Format",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What command generates a boilerplate Lightning Web Component (LWC) in a Salesforce DX project?",
+    "options": [
+      "sf lightning generate component",
+      "sfdx force:lightning:component:create",
+      "sf generate lightning component",
+      "sfdx lightning:lwc:create"
+    ],
+    "correctAnswer": "sf lightning generate component",
+    "topic": "Development",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "Which authentication mechanism is recommended for headless, automated CI/CD environments with Salesforce DX?",
+    "options": [
+      "JWT-based Server-to-Server Flow",
+      "Web Server OAuth Flow with browser login",
+      "Basic Username and Password authentication",
+      "API Token Header injection"
+    ],
+    "correctAnswer": "JWT-based Server-to-Server Flow",
+    "topic": "CI/CD & Auth",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "When configuring a Scratch Org Definition File, what is the significance of the 'features' parameter?",
+    "options": [
+      "It enables non-default or pilot Salesforce features like MultiCurrency or LiveAgent in the scratch org",
+      "It defines the maximum number of custom objects allowed",
+      "It specifies which Visualforce components are compiled",
+      "It dictates the browser compatibility mode"
+    ],
+    "correctAnswer": "It enables non-default or pilot Salesforce features like MultiCurrency or LiveAgent in the scratch org",
+    "topic": "Scratch Orgs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "How does Second-Generation Packaging (2GP) manage dependencies between different packages?",
+    "options": [
+      "Via subscriber package version IDs (04t) specified in sfdx-project.json packageDirectories",
+      "Using standard package.xml manifest files during compilation",
+      "Through automatic runtime dependency injection via Apex interfaces",
+      "By manually uploading jar files into static resources"
+    ],
+    "correctAnswer": "Via subscriber package version IDs (04t) specified in sfdx-project.json packageDirectories",
+    "topic": "Packaging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What happens when you run a selective deployment using Salesforce DX and source tracking fails due to conflicting SourceMember records?",
+    "options": [
+      "You must resolve conflicts by using sf project deploy start --ignore-conflicts or updating local/remote states",
+      "Salesforce automatically deletes the conflicting components from production",
+      "The CLI permanently disables source tracking for that project folder",
+      "You are forced to recreate the Dev Hub org"
+    ],
+    "correctAnswer": "You must resolve conflicts by using sf project deploy start --ignore-conflicts or updating local/remote states",
+    "topic": "Source Tracking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "In the context of 2GP, what is the distinction between a beta package version and a released package version?",
+    "options": [
+      "Beta versions can be upgraded and deprecated but cannot be installed in production; released versions are immutable and production-ready",
+      "Beta versions expire after 24 hours; released versions never expire",
+      "Beta versions require a Dev Hub license; released versions do not",
+      "Beta versions use Metadata API format while released versions use DX source format"
+    ],
+    "correctAnswer": "Beta versions can be upgraded and deprecated but cannot be installed in production; released versions are immutable and production-ready",
+    "topic": "Packaging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the precise function of the 'org-api-version' configuration setting in Salesforce DX projects?",
+    "options": [
+      "It sets the default REST/SOAP API version used by CLI commands when communicating with Salesforce orgs",
+      "It enforces the minimum API version requirement for all Apex triggers in the repository",
+      "It determines the Salesforce release version for newly created scratch orgs",
+      "It restricts users from deploying code older than the specified API version"
+    ],
+    "correctAnswer": "It sets the default REST/SOAP API version used by CLI commands when communicating with Salesforce orgs",
+    "topic": "Project Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "How can you implement a custom plugin for the Salesforce CLI?",
+    "options": [
+      "By creating a Node.js / TypeScript project utilizing the @salesforce/command or oclif framework",
+      "By writing an Apex class that implements the CLIPlugin interface",
+      "By configuring custom Ant XML tasks inside the build.xml file",
+      "By registering Python scripts in the sfdx-project.json file"
+    ],
+    "correctAnswer": "By creating a Node.js / TypeScript project utilizing the @salesforce/command or oclif framework",
+    "topic": "Salesforce CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "When utilizing Salesforce DX data plans (data tree import/export), how are parent-child relationships maintained across multiple records?",
+    "options": [
+      "Using reference identifiers (e.g., @ref1) defined in the plan JSON and data files",
+      "Using auto-incrementing database primary keys",
+      "By querying Salesforce ID fields dynamically during import",
+      "Through external ID matching rules exclusively"
+    ],
+    "correctAnswer": "Using reference identifiers (e.g., @ref1) defined in the plan JSON and data files",
+    "topic": "Data Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What architectural challenge does a 'lockfile' or dependency locking mechanism solve in Salesforce DX monorepos with multiple package directories?",
+    "options": [
+      "Ensuring deterministic resolution and ordering of interdependent local packages during compilation and packaging",
+      "Preventing two developers from editing the same Apex class simultaneously",
+      "Locking the scratch org database to prevent concurrent test executions",
+      "Encrypting sensitive API tokens stored in environment variables"
+    ],
+    "correctAnswer": "Ensuring deterministic resolution and ordering of interdependent local packages during compilation and packaging",
+    "topic": "Packaging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the underlying mechanism when executing 'sf project deploy start' with the --test-level RunLocalTests option?",
+    "options": [
+      "It instructs the Metadata API deployment engine to run all unit tests in the target org except those marked with TestVisible",
+      "It runs only the unit tests associated with the specific components included in the deployment package",
+      "It skips all test execution to speed up deployment",
+      "It executes tests locally on the developer's machine using a mock runtime"
+    ],
+    "correctAnswer": "It instructs the Metadata API deployment engine to run all unit tests in the target org except those marked with TestVisible",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "How do you configure custom settings or custom metadata type records to be automatically populated in a scratch org?",
+    "options": [
+      "By including them in the project source tree within their respective folders and deploying them via source push/deploy",
+      "By executing raw SQL insert statements against the scratch org database",
+      "By writing a post-install script in Java",
+      "Scratch orgs do not support custom metadata population without manual UI entry"
+    ],
+    "correctAnswer": "By including them in the project source tree within their respective folders and deploying them via source push/deploy",
+    "topic": "Scratch Orgs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is a 'Org Shape for Scratch Orgs' and what limitation does it help overcome?",
+    "options": [
+      "It replicates feature and license settings of a production org to scratch orgs, eliminating the need to specify them manually in definition files",
+      "It compresses the scratch org source size to fit within GitHub storage limits",
+      "It allows developers to bypass the 30-day scratch org expiration limit indefinitely",
+      "It converts Managed Package 1GP code into 2GP source format automatically"
+    ],
+    "correctAnswer": "It replicates feature and license settings of a production org to scratch orgs, eliminating the need to specify them manually in definition files",
+    "topic": "Scratch Orgs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "In a multi-package Salesforce DX project, what does 'ancestorId' or 'ancestorVersion' represent in package version creation?",
+    "options": [
+      "The preceding package version ID used to validate upgrade compatibility and manage upgrade paths",
+      "The parent Dev Hub organization ID that owns the package registry",
+      "The Git commit hash of the initial repository commit",
+      "The base template version of the scratch org definition file"
+    ],
+    "correctAnswer": "The preceding package version ID used to validate upgrade compatibility and manage upgrade paths",
+    "topic": "Packaging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "How does the Salesforce CLI handle concurrency when multiple CI/CD jobs execute parallel deployments to the same scratch org?",
+    "options": [
+      "Salesforce DX does not manage external pipeline concurrency; colliding deployments can cause race conditions and deployment failures unless isolated",
+      "It automatically queues all jobs into a distributed thread pool",
+      "It merges conflicting source files on the fly before sending payloads",
+      "It automatically provisions a new isolated scratch org for each thread"
+    ],
+    "correctAnswer": "Salesforce DX does not manage external pipeline concurrency; colliding deployments can cause race conditions and deployment failures unless isolated",
+    "topic": "CI/CD & Auth",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "What is the structural difference between handling standard value sets (picklists) in Metadata API format versus Salesforce DX source format?",
+    "options": [
+      "DX source format separates individual picklist values into distinct XML files inside standardValueSets/ or customValueSets/",
+      "DX source format stores all picklist values inside a binary SQLite database file",
+      "Metadata API format requires picklists to be hardcoded in Apex triggers",
+      "There is no structural difference; both formats use a single monolithic file"
+    ],
+    "correctAnswer": "DX source format separates individual picklist values into distinct XML files inside standardValueSets/ or customValueSets/",
+    "topic": "Source Format",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Salesforce DX",
+    "question": "When configuring a JWT-based connected app for Salesforce DX CLI authorization, which step is critical for successful authentication?",
+    "options": [
+      "Pre-authorizing the connected app for specific profiles or users and uploading a valid X509 certificate",
+      "Enabling Basic HTTP Authentication in the connected app policies",
+      "Disabling all IP address restrictions globally across Salesforce",
+      "Generating an API token via the user's personal settings page"
+    ],
+    "correctAnswer": "Pre-authorizing the connected app for specific profiles or users and uploading a valid X509 certificate",
+    "topic": "CI/CD & Auth",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

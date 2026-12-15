@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "WebSockets",
+    "question": "What is the primary purpose of the WebSocket protocol?",
+    "options": [
+      "To replace DNS",
+      "To provide full-duplex communication channels over a single TCP connection",
+      "To encrypt web traffic",
+      "To style web pages"
+    ],
+    "correctAnswer": "To provide full-duplex communication channels over a single TCP connection",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which HTTP header is used by a client to request a WebSocket handshake?",
+    "options": [
+      "Upgrade: websocket",
+      "Connection: keep-alive",
+      "Transfer-Encoding: chunked",
+      "Content-Type: application/json"
+    ],
+    "correctAnswer": "Upgrade: websocket",
+    "topic": "Handshake",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the default secure WebSocket URI scheme?",
+    "options": [
+      "http://",
+      "ws://",
+      "wss://",
+      "secure://"
+    ],
+    "correctAnswer": "wss://",
+    "topic": "URIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which underlying transport protocol do WebSockets rely on?",
+    "options": [
+      "UDP",
+      "TCP",
+      "ICMP",
+      "SCTP"
+    ],
+    "correctAnswer": "TCP",
+    "topic": "Transport Layer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "In JavaScript, what is the standard class used to create a new WebSocket connection?",
+    "options": [
+      "WebSocketClient",
+      "SocketConnection",
+      "WebSocket",
+      "NetworkSocket"
+    ],
+    "correctAnswer": "WebSocket",
+    "topic": "Client API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which event is fired when a WebSocket connection is successfully established?",
+    "options": [
+      "onopen",
+      "onconnect",
+      "onstart",
+      "onready"
+    ],
+    "correctAnswer": "onopen",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which event is triggered on a WebSocket object when a message is received from the server?",
+    "options": [
+      "onreceive",
+      "onmessage",
+      "ondata",
+      "onread"
+    ],
+    "correctAnswer": "onmessage",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What method is used on a JavaScript WebSocket instance to send data to the server?",
+    "options": [
+      "post()",
+      "transmit()",
+      "send()",
+      "push()"
+    ],
+    "correctAnswer": "send()",
+    "topic": "Client API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the default unsecure WebSocket URI scheme?",
+    "options": [
+      "ws://",
+      "http://",
+      "wss://",
+      "web://"
+    ],
+    "correctAnswer": "ws://",
+    "topic": "URIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which method is used to close a WebSocket connection explicitly from the client side?",
+    "options": [
+      "disconnect()",
+      "terminate()",
+      "close()",
+      "stop()"
+    ],
+    "correctAnswer": "close()",
+    "topic": "Client API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which property on a WebSocket instance returns the current state of the connection?",
+    "options": [
+      "connectionState",
+      "readyState",
+      "status",
+      "state"
+    ],
+    "correctAnswer": "readyState",
+    "topic": "Client API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which event is fired when a WebSocket connection is closed?",
+    "options": [
+      "onfinish",
+      "onterminate",
+      "onclose",
+      "onend"
+    ],
+    "correctAnswer": "onclose",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Compared to traditional HTTP polling, what is a major advantage of WebSockets?",
+    "options": [
+      "Lower latency and reduced network overhead",
+      "Larger packet size limits",
+      "Automatic database indexing",
+      "Built-in HTML rendering"
+    ],
+    "correctAnswer": "Lower latency and reduced network overhead",
+    "topic": "Advantages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which header must be present in a valid WebSocket handshake request to indicate the upgrade type?",
+    "options": [
+      "Connection: Upgrade",
+      "Protocol: WebSocket",
+      "Mode: Duplex",
+      "Type: Realtime"
+    ],
+    "correctAnswer": "Connection: Upgrade",
+    "topic": "Handshake",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which event is triggered if an error occurs with the WebSocket connection?",
+    "options": [
+      "onfail",
+      "onerror",
+      "onproblem",
+      "onfault"
+    ],
+    "correctAnswer": "onerror",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the purpose of the Sec-WebSocket-Key header in the handshake request?",
+    "options": [
+      "To encrypt the entire payload",
+      "To provide proof that the server understands the WebSocket protocol",
+      "To authenticate the user's password",
+      "To compress outgoing frames"
+    ],
+    "correctAnswer": "To provide proof that the server understands the WebSocket protocol",
+    "topic": "Handshake",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "How is the Sec-WebSocket-Accept header value calculated by the server?",
+    "options": [
+      "By hashing the client key with SHA-256",
+      "By concatenating the client key with a specific GUID and taking the SHA-1 hash, then base64 encoding it",
+      "By reversing the client key string",
+      "By encrypting the key using RSA"
+    ],
+    "correctAnswer": "By concatenating the client key with a specific GUID and taking the SHA-1 hash, then base64 encoding it",
+    "topic": "Handshake",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What does a `readyState` value of `1` represent on a WebSocket object?",
+    "options": [
+      "CONNECTING",
+      "OPEN",
+      "CLOSING",
+      "CLOSED"
+    ],
+    "correctAnswer": "OPEN",
+    "topic": "Client API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which mechanism do WebSockets use to verify that a connection is still active and prevent timeouts?",
+    "options": [
+      "TCP Keep-Alive and WebSocket Ping/Pong frames",
+      "HTTP GET requests",
+      "Cookie refreshing",
+      "DNS lookups"
+    ],
+    "correctAnswer": "TCP Keep-Alive and WebSocket Ping/Pong frames",
+    "topic": "Protocol Framing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is masking in the context of WebSocket frames?",
+    "options": [
+      "Hiding data from intermediate proxies using XOR encryption with a random 4-byte key from client to server",
+      "Compressing text data",
+      "Hiding user IP addresses",
+      "Obfuscating JavaScript code"
+    ],
+    "correctAnswer": "Hiding data from intermediate proxies using XOR encryption with a random 4-byte key from client to server",
+    "topic": "Protocol Framing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Are frames sent from a server to a client required to be masked according to RFC 6455?",
+    "options": [
+      "Yes, always",
+      "No, server-to-client frames must not be masked",
+      "Only for binary data",
+      "Only if requested by the client"
+    ],
+    "correctAnswer": "No, server-to-client frames must not be masked",
+    "topic": "Protocol Framing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What happens if a client receives an unmasked frame from a server?",
+    "options": [
+      "It processes it normally",
+      "It drops the frame and fails the connection",
+      "It automatically masks it",
+      "It throws a warning in the console"
+    ],
+    "correctAnswer": "It drops the frame and fails the connection",
+    "topic": "Protocol Framing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which status code in a close frame indicates a normal closure?",
+    "options": [
+      "1000",
+      "1001",
+      "1006",
+      "1011"
+    ],
+    "correctAnswer": "1000",
+    "topic": "Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the purpose of subprotocols in WebSockets (specified via `Sec-WebSocket-Protocol`)?",
+    "options": [
+      "To define application-level protocols running on top of WebSockets",
+      "To choose between TCP and UDP",
+      "To select the encryption algorithm",
+      "To handle DNS resolution"
+    ],
+    "correctAnswer": "To define application-level protocols running on top of WebSockets",
+    "topic": "Subprotocols",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which data types can be sent natively through the JavaScript `WebSocket.send()` method?",
+    "options": [
+      "String only",
+      "String, Blob, and ArrayBuffer",
+      "JSON objects only",
+      "Any JavaScript object directly"
+    ],
+    "correctAnswer": "String, Blob, and ArrayBuffer",
+    "topic": "Client API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "How do WebSockets handle load balancing across multiple backend server instances?",
+    "options": [
+      "Standard HTTP load balancers work automatically without sticky sessions",
+      "They require sticky sessions or specialized WebSocket-aware load balancers",
+      "Load balancing is impossible with WebSockets",
+      "Every client connects to all servers simultaneously"
+    ],
+    "correctAnswer": "They require sticky sessions or specialized WebSocket-aware load balancers",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the magic GUID string defined in RFC 6455 for the WebSocket handshake computation?",
+    "options": [
+      "258EAFA5-E914-47DA-95CA-C5AB0DC85B11",
+      "12345678-ABCD-EF01-2345-6789ABCDEF01",
+      "C93F-4A9B-8102-DEADBEEF",
+      "WebSocket-Magic-Guid-2011"
+    ],
+    "correctAnswer": "258EAFA5-E914-47DA-95CA-C5AB0DC85B11",
+    "topic": "Handshake",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What does a `readyState` value of `3` signify?",
+    "options": [
+      "CONNECTING",
+      "OPEN",
+      "CLOSING",
+      "CLOSED"
+    ],
+    "correctAnswer": "CLOSED",
+    "topic": "Client API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Why might a corporate firewall block WebSocket connections?",
+    "options": [
+      "Because they use non-standard ports or bypass traditional HTTP inspection proxies",
+      "Because they use UDP",
+      "Because they require Flash Player",
+      "Because they disable TCP"
+    ],
+    "correctAnswer": "Because they use non-standard ports or bypass traditional HTTP inspection proxies",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the primary role of the `binaryType` property on a JavaScript WebSocket instance?",
+    "options": [
+      "To specify whether to send binary or text",
+      "To control whether incoming binary data is returned as a Blob or ArrayBuffer",
+      "To compress binary payloads",
+      "To check if the server supports binary data"
+    ],
+    "correctAnswer": "To control whether incoming binary data is returned as a Blob or ArrayBuffer",
+    "topic": "Client API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "How does frame fragmentation work in the WebSocket protocol?",
+    "options": [
+      "Large messages can be split into multiple frames with the FIN bit set to 0 for intermediate frames and 1 for the final frame",
+      "Messages are split into equal 512-byte TCP packets",
+      "Frames are compressed using GZIP",
+      "Data is split across multiple parallel TCP connections"
+    ],
+    "correctAnswer": "Large messages can be split into multiple frames with the FIN bit set to 0 for intermediate frames and 1 for the final frame",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the exact bitwise structure of the first two bytes of a basic WebSocket frame header?",
+    "options": [
+      "FIN (1 bit) + RSV1,2,3 (3 bits) + Opcode (4 bits) + MASK (1 bit) + Payload len (7 bits)",
+      "Source Port (16 bits) + Destination Port (16 bits)",
+      "Version (8 bits) + Flags (8 bits)",
+      "Flags (4 bits) + Length (12 bits)"
+    ],
+    "correctAnswer": "FIN (1 bit) + RSV1,2,3 (3 bits) + Opcode (4 bits) + MASK (1 bit) + Payload len (7 bits)",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What opcode represents a continuation frame in the WebSocket specification?",
+    "options": [
+      "0x0",
+      "0x1",
+      "0x2",
+      "0x8"
+    ],
+    "correctAnswer": "0x0",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Which opcode indicates a connection close control frame?",
+    "options": [
+      "0x8",
+      "0x9",
+      "0xA",
+      "0x1"
+    ],
+    "correctAnswer": "0x8",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the purpose of the RSV1, RSV2, and RSV3 bits in the WebSocket frame header?",
+    "options": [
+      "They are reserved for future extensions (like per-message compression)",
+      "They indicate error correction codes",
+      "They specify routing flags",
+      "They denote authorization tokens"
+    ],
+    "correctAnswer": "They are reserved for future extensions (like per-message compression)",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "If a WebSocket frame has a payload length indicator of 126, where is the actual extended payload length found?",
+    "options": [
+      "In the next 2 bytes following the basic header",
+      "In the next 8 bytes following the basic header",
+      "In the HTTP headers",
+      "In the masking key"
+    ],
+    "correctAnswer": "In the next 2 bytes following the basic header",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "If a WebSocket frame has a payload length indicator of 127, where is the actual extended payload length found?",
+    "options": [
+      "In the next 8 bytes following the basic header",
+      "In the next 2 bytes following the basic header",
+      "It is not supported",
+      "In the query parameters"
+    ],
+    "correctAnswer": "In the next 8 bytes following the basic header",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is WebSocket hijacking (or Cross-Site WebSocket Hijacking - CSWSH)?",
+    "options": [
+      "An attack where a malicious site opens a WebSocket connection to a vulnerable server using the victim's ambient credentials (cookies)",
+      "Stealing TCP packets via Wireshark",
+      "Injecting SQL into WebSocket frames",
+      "Overflooding the server with ping frames"
+    ],
+    "correctAnswer": "An attack where a malicious site opens a WebSocket connection to a vulnerable server using the victim's ambient credentials (cookies)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "How can developers mitigate Cross-Site WebSocket Hijacking (CSWSH)?",
+    "options": [
+      "By validating the Origin header during the handshake phase",
+      "By disabling HTTPS",
+      "By disabling masking",
+      "By using UDP instead of TCP"
+    ],
+    "correctAnswer": "By validating the Origin header during the handshake phase",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What does RFC 7692 introduce for WebSockets?",
+    "options": [
+      "Per-Message Compression extensions (deflate-stream for WebSockets)",
+      "Security authentication via OAuth2 tokens",
+      "Multiplexing multiple logical channels over one WebSocket",
+      "Binary framing optimization"
+    ],
+    "correctAnswer": "Per-Message Compression extensions (deflate-stream for WebSockets)",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the behavior of a WebSocket client if it receives an unsolicited Pong frame?",
+    "options": [
+      "It must ignore it",
+      "It must close the connection",
+      "It must echo back a Ping frame",
+      "It throws a syntax error"
+    ],
+    "correctAnswer": "It must ignore it",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What opcode represents a Ping frame?",
+    "options": [
+      "0x9",
+      "0xA",
+      "0x8",
+      "0x1"
+    ],
+    "correctAnswer": "0x9",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What is the maximum payload length allowed for control frames (like Ping, Pong, and Close)?",
+    "options": [
+      "125 bytes",
+      "1024 bytes",
+      "65535 bytes",
+      "Unlimited"
+    ],
+    "correctAnswer": "125 bytes",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "Why cannot standard HTTP cookies be automatically attached to subprotocol or custom WebSocket handshakes in browser environments when connecting cross-origin?",
+    "options": [
+      "Because browsers do not send custom request headers or credentials in the WebSocket constructor without explicit configuration (`withCredentials` equivalents)",
+      "Because cookies are permanently disabled in WebSockets",
+      "Because cookies are encrypted using a different cipher",
+      "Because WebSockets run on UDP"
+    ],
+    "correctAnswer": "Because browsers do not send custom request headers or credentials in the WebSocket constructor without explicit configuration (`withCredentials` equivalents)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebSockets",
+    "question": "What happens if a control frame is fragmented?",
+    "options": [
+      "The connection must be failed, as control frames cannot be fragmented",
+      "The fragments are reassembled automatically",
+      "The control frame is treated as a text message",
+      "The payload is compressed"
+    ],
+    "correctAnswer": "The connection must be failed, as control frames cannot be fragmented",
+    "topic": "Protocol Framing",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

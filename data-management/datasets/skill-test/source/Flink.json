@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Flink",
+    "question": "What is Apache Flink primarily designed for?",
+    "options": [
+      "Batch processing only",
+      "Stateful computations over unbounded and bounded streams",
+      "Relational database management",
+      "Static web hosting"
+    ],
+    "correctAnswer": "Stateful computations over unbounded and bounded streams",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which of the following describes a Flink DataStream?",
+    "options": [
+      "A static collection of records",
+      "An unbounded sequence of events",
+      "A database table index",
+      "A configuration file"
+    ],
+    "correctAnswer": "An unbounded sequence of events",
+    "topic": "DataStream API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the name of Flink's cluster manager used for resource allocation and job execution?",
+    "options": [
+      "Flink Master",
+      "JobManager",
+      "StreamCoordinator",
+      "TaskManagerDriver"
+    ],
+    "correctAnswer": "JobManager",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What component in a Flink cluster actually executes the tasks?",
+    "options": [
+      "JobManager",
+      "TaskManager",
+      "WorkerNode",
+      "Dispatcher"
+    ],
+    "correctAnswer": "TaskManager",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which time characteristic measures the time when the event actually occurred on the source device?",
+    "options": [
+      "Processing time",
+      "Ingestion time",
+      "Event time",
+      "System time"
+    ],
+    "correctAnswer": "Event time",
+    "topic": "Time Semantics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which time characteristic refers to the system time of the TaskManager executing the respective operation?",
+    "options": [
+      "Processing time",
+      "Ingestion time",
+      "Event time",
+      "Wall-clock time"
+    ],
+    "correctAnswer": "Processing time",
+    "topic": "Time Semantics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the purpose of Checkpoints in Apache Flink?",
+    "options": [
+      "To log user activity",
+      "To provide fault tolerance via state recovery",
+      "To debug syntax errors",
+      "To monitor network bandwidth"
+    ],
+    "correctAnswer": "To provide fault tolerance via state recovery",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which API is used for batch processing in modern Flink applications?",
+    "options": [
+      "DataSet API",
+      "Table & SQL API",
+      "RDD API",
+      "DStream API"
+    ],
+    "correctAnswer": "Table & SQL API",
+    "topic": "Table API & SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "How does Flink handle bounded streams?",
+    "options": [
+      "As batch processing",
+      "By ignoring them",
+      "By converting them to infinite loops",
+      "By dropping every second record"
+    ],
+    "correctAnswer": "As batch processing",
+    "topic": "DataStream API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which method is commonly used to group data by a key in a DataStream?",
+    "options": [
+      "groupBy()",
+      "keyBy()",
+      "partitionBy()",
+      "filterBy()"
+    ],
+    "correctAnswer": "keyBy()",
+    "topic": "DataStream API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is a Savepoint in Flink?",
+    "options": [
+      "An automatic periodic backup",
+      "A manually triggered checkpoint used for updates or migration",
+      "A temporary file cache",
+      "A database index"
+    ],
+    "correctAnswer": "A manually triggered checkpoint used for updates or migration",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which language does Flink NOT natively provide an API for?",
+    "options": [
+      "Java",
+      "Scala",
+      "Python",
+      "Ruby"
+    ],
+    "correctAnswer": "Ruby",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the primary abstraction for reading data into a Flink application?",
+    "options": [
+      "Source",
+      "Reader",
+      "InputCollector",
+      "StreamConnector"
+    ],
+    "correctAnswer": "Source",
+    "topic": "DataSources",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which mechanism defines how elements are grouped into finite sets based on time or count?",
+    "options": [
+      "Windows",
+      "Triggers",
+      "Watermarks",
+      "Sinks"
+    ],
+    "correctAnswer": "Windows",
+    "topic": "Windowing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is a Flink Sink used for?",
+    "options": [
+      "Reading data from external systems",
+      "Writing data out to external storage or systems",
+      "Cleaning up memory leaks",
+      "Dropping corrupt messages"
+    ],
+    "correctAnswer": "Writing data out to external storage or systems",
+    "topic": "DataSinks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which algorithm does Flink use to implement distributed snapshots for fault tolerance?",
+    "options": [
+      "Paxos",
+      "Raft",
+      "Chandy-Lamport (modified)",
+      "Two-Phase Commit"
+    ],
+    "correctAnswer": "Chandy-Lamport (modified)",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the function of a Watermark in Flink's event-time processing?",
+    "options": [
+      "To filter out duplicate events",
+      "To measure the progress of event time and handle out-of-order data",
+      "To trigger garbage collection",
+      "To synchronize TaskManagers"
+    ],
+    "correctAnswer": "To measure the progress of event time and handle out-of-order data",
+    "topic": "Time Semantics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which state backend stores state as Java objects on the Java heap within TaskManager JVMs?",
+    "options": [
+      "RocksDBStateBackend",
+      "MemoryStateBackend",
+      "HashMapStateBackend",
+      "FileSystemStateBackend"
+    ],
+    "correctAnswer": "HashMapStateBackend",
+    "topic": "State Backend",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Which state backend serializes state into native memory/disk via an embedded database, suitable for very large states?",
+    "options": [
+      "HashMapStateBackend",
+      "RocksDBStateBackend",
+      "MemoryStateBackend",
+      "RedisStateBackend"
+    ],
+    "correctAnswer": "RocksDBStateBackend",
+    "topic": "State Backend",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the role of the Dispatcher in Flink's architecture?",
+    "options": [
+      "It coordinates the execution of a single job",
+      "It provides a REST interface and spawns a JobManager for each submitted job",
+      "It manages network buffers between TaskManagers",
+      "It schedules garbage collection"
+    ],
+    "correctAnswer": "It provides a REST interface and spawns a JobManager for each submitted job",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What happens during a Flink operator chain optimization?",
+    "options": [
+      "Multiple operators are merged into a single thread to avoid serialization and network overhead",
+      "Operators are split across different machines",
+      "Operators are converted to batch jobs",
+      "Operators are executed in sequential batch loops"
+    ],
+    "correctAnswer": "Multiple operators are merged into a single thread to avoid serialization and network overhead",
+    "topic": "Performance Tuning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "How does Flink achieve exactly-once processing semantics combined with sinks?",
+    "options": [
+      "Using distributed transactions via Two-Phase Commit (2PC) sink",
+      "By storing all data indefinitely in memory",
+      "By using a centralized relational database lock",
+      "Flink only supports at-most-once semantics"
+    ],
+    "correctAnswer": "Using distributed transactions via Two-Phase Commit (2PC) sink",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is a broadcast state in Flink?",
+    "options": [
+      "State that is shared across all nodes in a cluster via Kafka",
+      "State that is fed to one stream and broadcasted to all parallel instances of another operator stream",
+      "State that is written to a public log file",
+      "State that is cleared after every checkpoint"
+    ],
+    "correctAnswer": "State that is fed to one stream and broadcasted to all parallel instances of another operator stream",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the purpose of Flink's ProcessFunction?",
+    "options": [
+      "To execute low-level operations with direct access to time, state, and timers",
+      "To process standard SQL queries",
+      "To format log outputs",
+      "To connect directly to JDBC databases"
+    ],
+    "correctAnswer": "To execute low-level operations with direct access to time, state, and timers",
+    "topic": "DataStream API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the difference between a tumbling window and a sliding window?",
+    "options": [
+      "Tumbling windows overlap, sliding windows do not",
+      "Tumbling windows are of fixed duration and do not overlap, whereas sliding windows can overlap",
+      "Tumbling windows use event time, sliding windows use processing time",
+      "There is no difference"
+    ],
+    "correctAnswer": "Tumbling windows are of fixed duration and do not overlap, whereas sliding windows can overlap",
+    "topic": "Windowing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What does a Asynchronous I/O operation in Flink allow you to do?",
+    "options": [
+      "Read data from external databases without blocking the stream processing thread",
+      "Execute batch jobs asynchronously",
+      "Write logs to disk faster",
+      "Avoid using checkpoints"
+    ],
+    "correctAnswer": "Read data from external databases without blocking the stream processing thread",
+    "topic": "DataStream API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "How are side outputs used in Flink?",
+    "options": [
+      "To print debug statements to the console",
+      "To emit data to secondary data streams alongside the main stream based on specific conditions",
+      "To redirect errors to a crash log",
+      "To back up state data to disk"
+    ],
+    "correctAnswer": "To emit data to secondary data streams alongside the main stream based on specific conditions",
+    "topic": "DataStream API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the function of a Trigger in Flink windowing?",
+    "options": [
+      "It determines when a window is ready to be evaluated and its results emitted",
+      "It triggers job restarts upon failure",
+      "It starts the Flink cluster",
+      "It connects to external messaging queues"
+    ],
+    "correctAnswer": "It determines when a window is ready to be evaluated and its results emitted",
+    "topic": "Windowing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is an Evictor in the context of Flink windows?",
+    "options": [
+      "A component that removes elements from a window after or before the window function is applied",
+      "A component that deletes old checkpoint files",
+      "A component that evicts idle TaskManagers",
+      "A mechanism to drop late data entirely"
+    ],
+    "correctAnswer": "A component that removes elements from a window after or before the window function is applied",
+    "topic": "Windowing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the role of Flink's ResourceManager?",
+    "options": [
+      "It handles resource allocation, deallocation, and task slot provisioning across cluster nodes",
+      "It manages disk space usage for RocksDB",
+      "It optimizes SQL query execution plans",
+      "It monitors user access permissions"
+    ],
+    "correctAnswer": "It handles resource allocation, deallocation, and task slot provisioning across cluster nodes",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "How does Flink handle state migration when modifying a job topology and restoring from a savepoint?",
+    "options": [
+      "By automatically matching operator UIDs and state descriptors to reassign state safely",
+      "By wiping out all state and starting fresh",
+      "By requiring manual binary translation of state files",
+      "State cannot be restored if topology changes"
+    ],
+    "correctAnswer": "By automatically matching operator UIDs and state descriptors to reassign state safely",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the purpose of Flink's incremental checkpoints when using RocksDB?",
+    "options": [
+      "They back up only the SST files created or modified since the last checkpoint, reducing snapshot duration and storage",
+      "They store checkpoints in incremental relational database tables",
+      "They merge all state into a single monolithic file every hour",
+      "They only back up metadata while ignoring actual state data"
+    ],
+    "correctAnswer": "They back up only the SST files created or modified since the last checkpoint, reducing snapshot duration and storage",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "Explain how aligned checkpoints work in Flink.",
+    "options": [
+      "Barriers from input channels are aligned at the operator so state snapshotting reflects a consistent stream offset",
+      "Tasks pause processing completely until all cluster nodes restart",
+      "Data streams are sorted globally before checkpointing",
+      "Checkpoints are written sequentially to a single disk"
+    ],
+    "correctAnswer": "Barriers from input channels are aligned at the operator so state snapshotting reflects a consistent stream offset",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the main advantage of unaligned checkpoints introduced in Flink 1.11?",
+    "options": [
+      "They avoid backpressure-induced checkpoint timeouts by including in-flight data buffers directly in the checkpoint state",
+      "They completely eliminate the need for persistent storage",
+      "They require zero memory overhead",
+      "They prevent network congestion by disabling encryption"
+    ],
+    "correctAnswer": "They avoid backpressure-induced checkpoint timeouts by including in-flight data buffers directly in the checkpoint state",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "How does Flink's memory model isolate managed memory (used by RocksDB and batch sorting) from JVM heap memory?",
+    "options": [
+      "Managed memory is allocated off-heap using sun.misc.Unsafe or native byte buffers managed explicitly by Flink",
+      "It runs RocksDB in a separate operating system process",
+      "It relies entirely on JVM garbage collection tuning",
+      "Managed memory is written to temporary swap files"
+    ],
+    "correctAnswer": "Managed memory is allocated off-heap using sun.misc.Unsafe or native byte buffers managed explicitly by Flink",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the mechanism behind Flink's credit-based flow control for network communication?",
+    "options": [
+      "Receivers grant explicit input credits (buffers) to senders, preventing network buffer exhaustion and receiver overload",
+      "Senders pay a network tax based on payload size",
+      "TCP sliding window sizes are managed via shell scripts",
+      "TaskManagers poll each other using blocking sockets"
+    ],
+    "correctAnswer": "Receivers grant explicit input credits (buffers) to senders, preventing network buffer exhaustion and receiver overload",
+    "topic": "Network Stack",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "In Flink SQL, what is a Hop Window (sliding window) definition syntax pattern?",
+    "options": [
+      "HOP(time_attr, slide, size)",
+      "SLIDE(time_attr, size, hop)",
+      "WINDOW(SLIDING, size, interval)",
+      "ROLLING(time_attr, interval)"
+    ],
+    "correctAnswer": "HOP(time_attr, slide, size)",
+    "topic": "Table API & SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the function of a Custom Partitioner (CustomPartitioner interface) in Flink?",
+    "options": [
+      "To define custom routing logic for data distribution across downstream task slots based on key values",
+      "To partition RocksDB database tables on disk",
+      "To split input files into blocks",
+      "To allocate memory segments"
+    ],
+    "correctAnswer": "To define custom routing logic for data distribution across downstream task slots based on key values",
+    "topic": "DataStream API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "How does Flink's Table API handle changelog streams (e.g., INSERT, UPDATE_BEFORE, UPDATE_AFTER, DELETE)?",
+    "options": [
+      "Using Retract / Append / Upsert streams to communicate state changes downstream",
+      "By converting all updates into batch inserts",
+      "By throwing an exception when an update occurs",
+      "By deleting the entire state table on every update"
+    ],
+    "correctAnswer": "Using Retract / Append / Upsert streams to communicate state changes downstream",
+    "topic": "Table API & SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is local-recovery in Flink's checkpointing architecture?",
+    "options": [
+      "A feature that writes a secondary copy of checkpoint state to local disk on the TaskManager to speed up failover recovery",
+      "A mechanism to recover jobs without restarting the JobManager",
+      "A backup option that stores data in local browser caches",
+      "A feature that re-runs queries from scratch locally"
+    ],
+    "correctAnswer": "A feature that writes a secondary copy of checkpoint state to local disk on the TaskManager to speed up failover recovery",
+    "topic": "State & Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What are TypeInformation and TypeSerializer in Flink used for?",
+    "options": [
+      "Flink's type system abstraction to efficiently serialize and deserialize data types without relying entirely on Java reflection",
+      "To validate JSON schemas over HTTP",
+      "To enforce strict typing in Scala compiler plugins",
+      "To map SQL data types to database drivers"
+    ],
+    "correctAnswer": "Flink's type system abstraction to efficiently serialize and deserialize data types without relying entirely on Java reflection",
+    "topic": "Serialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the difference between KeyedState and OperatorState?",
+    "options": [
+      "KeyedState is partitioned/keyed per stream record key, whereas OperatorState is bound to parallel operator instances",
+      "KeyedState is stored in memory, OperatorState is stored in RocksDB",
+      "KeyedState is only used for batch jobs, OperatorState for streaming",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "KeyedState is partitioned/keyed per stream record key, whereas OperatorState is bound to parallel operator instances",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "How does Flink implement interval joins between two streams?",
+    "options": [
+      "By buffering elements of both streams in state within a specified time bounds and emitting matches when conditions are met",
+      "By performing a full outer join across all historical data in a batch",
+      "By joining streams using processing time only",
+      "By sending all data to an external relational database"
+    ],
+    "correctAnswer": "By buffering elements of both streams in state within a specified time bounds and emitting matches when conditions are met",
+    "topic": "DataStream API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What is the purpose of the `WatermarkStrategy` interface in modern Flink?",
+    "options": [
+      "To combine timestamp assigners and watermark generators into a unified definition for data sources",
+      "To define network timeout limits",
+      "To schedule periodic checkpoint triggers",
+      "To monitor memory usage thresholds"
+    ],
+    "correctAnswer": "To combine timestamp assigners and watermark generators into a unified definition for data sources",
+    "topic": "Time Semantics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flink",
+    "question": "What causes backpressure in Flink, and how can it be monitored?",
+    "options": [
+      "It occurs when downstream operators cannot process data as fast as upstream operators produce it, monitored via input/output buffer usage metrics in the Flink Web UI",
+      "It is caused by network cable failures, monitored via ping latency",
+      "It is triggered by JVM garbage collection pauses exclusively",
+      "It happens when disk drives are full, monitored via OS logs"
+    ],
+    "correctAnswer": "It occurs when downstream operators cannot process data as fast as upstream operators produce it, monitored via input/output buffer usage metrics in the Flink Web UI",
+    "topic": "Performance Tuning",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

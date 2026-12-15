@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Zustand",
+    "question": "What is Zustand primarily used for in React applications?",
+    "options": [
+      "State management",
+      "Routing",
+      "Styling components",
+      "Server-side rendering setup"
+    ],
+    "correctAnswer": "State management",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Which function is used to create a store in Zustand?",
+    "options": [
+      "createStore",
+      "create",
+      "makeStore",
+      "useStore"
+    ],
+    "correctAnswer": "create",
+    "topic": "Store Creation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you typically access the state in a functional React component using Zustand?",
+    "options": [
+      "Using the custom hook returned by create",
+      "Using useContext",
+      "Using Redux connect",
+      "Using useState"
+    ],
+    "correctAnswer": "Using the custom hook returned by create",
+    "topic": "Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What does Zustand stand for in German?",
+    "options": [
+      "State",
+      "Condition",
+      "Store",
+      "Action"
+    ],
+    "correctAnswer": "State",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Is Zustand dependent on React Context providers?",
+    "options": [
+      "Yes, always",
+      "No, it works outside React tree",
+      "Only in development mode",
+      "Only with SSR"
+    ],
+    "correctAnswer": "No, it works outside React tree",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you update state inside a Zustand store action?",
+    "options": [
+      "Using set()",
+      "Using dispatch()",
+      "Using setState()",
+      "Using mutate()"
+    ],
+    "correctAnswer": "Using set()",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What package manager command is used to install Zustand?",
+    "options": [
+      "npm install zustand",
+      "npm add zustand-state",
+      "npm get zustand",
+      "npm i react-zustand"
+    ],
+    "correctAnswer": "npm install zustand",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What type of function is passed to create() to define the store?",
+    "options": [
+      "Initializer function",
+      "Reducer function",
+      "Context function",
+      "Provider function"
+    ],
+    "correctAnswer": "Initializer function",
+    "topic": "Store Creation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Can Zustand store hold functions as well as primitive values?",
+    "options": [
+      "Yes",
+      "No",
+      "Only strings",
+      "Only numbers"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "State Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Which hook-like syntax is standard when calling a created Zustand store?",
+    "options": [
+      "const state = useStore()",
+      "const { count, inc } = useStore()",
+      "const [state] = useStore()",
+      "const store = useZustand()"
+    ],
+    "correctAnswer": "const { count, inc } = useStore()",
+    "topic": "Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you read the entire state without destructuring?",
+    "options": [
+      "const state = useStore(state => state)",
+      "const state = useStore()",
+      "const state = getAll()",
+      "const state = readStore()"
+    ],
+    "correctAnswer": "const state = useStore(state => state)",
+    "topic": "Selectors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Does Zustand support TypeScript out of the box?",
+    "options": [
+      "Yes",
+      "No",
+      "Requires extra typings package",
+      "Only with Redux bridge"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "TypeScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What does the set function merge state updates with?",
+    "options": [
+      "Existing state",
+      "Initial state",
+      "Global window object",
+      "Local component state"
+    ],
+    "correctAnswer": "Existing state",
+    "topic": "State Updates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Can you use Zustand outside of React components (e.g., in utility functions)?",
+    "options": [
+      "Yes, using store.getState()",
+      "No, never",
+      "Only in tests",
+      "Only with async helpers"
+    ],
+    "correctAnswer": "Yes, using store.getState()",
+    "topic": "Vanilla JS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you reset a Zustand store if you defined a reset action?",
+    "options": [
+      "Calling the custom reset action",
+      "Refreshing the page",
+      "Deleting the store",
+      "Calling reset() from the import"
+    ],
+    "correctAnswer": "Calling the custom reset action",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the primary benefit of Zustand compared to Redux boilerplate?",
+    "options": [
+      "Less boilerplate and simpler syntax",
+      "More files required",
+      "Stricter action types",
+      "Required middleware setup"
+    ],
+    "correctAnswer": "Less boilerplate and simpler syntax",
+    "topic": "Comparison",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Which method allows you to subscribe to store changes outside of React?",
+    "options": [
+      "store.subscribe()",
+      "store.listen()",
+      "store.watch()",
+      "store.observe()"
+    ],
+    "correctAnswer": "store.subscribe()",
+    "topic": "Vanilla JS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What does the `set` function return or accept as its first argument?",
+    "options": [
+      "An object or an updater function",
+      "A string identifier",
+      "An action type",
+      "A dispatch object"
+    ],
+    "correctAnswer": "An object or an updater function",
+    "topic": "State Updates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Can you have multiple stores in a single Zustand application?",
+    "options": [
+      "Yes, as many as you want",
+      "No, only one global store is allowed",
+      "Maximum two stores",
+      "Only one per file"
+    ],
+    "correctAnswer": "Yes, as many as you want",
+    "topic": "Store Creation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the recommended tool for persisting Zustand state to localStorage?",
+    "options": [
+      "persist middleware",
+      "localStoragePlugin",
+      "storageStore",
+      "react-local-storage"
+    ],
+    "correctAnswer": "persist middleware",
+    "topic": "Middleware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you trigger a state mutation from outside a React component?",
+    "options": [
+      "store.setState()",
+      "store.dispatch()",
+      "store.update()",
+      "store.mutate()"
+    ],
+    "correctAnswer": "store.setState()",
+    "topic": "Vanilla JS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Does Zustand automatically batch state updates in React 18?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for synchronous updates",
+      "Only when configured"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What library author or organization maintains Zustand?",
+    "options": [
+      "Poimandres (Pmndrs)",
+      "Facebook",
+      "Vercel",
+      "Redux team"
+    ],
+    "correctAnswer": "Poimandres (Pmndrs)",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Are Zustand selectors required to prevent unnecessary re-renders?",
+    "options": [
+      "Highly recommended",
+      "Forbidden",
+      "Only used in class components",
+      "Required by TypeScript"
+    ],
+    "correctAnswer": "Highly recommended",
+    "topic": "Selectors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Can actions in Zustand be asynchronous (e.g., fetching data from an API)?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if wrapped in Redux thunks",
+      "Only using async middleware"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Async Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the default storage mechanism used by the `persist` middleware?",
+    "options": [
+      "localStorage",
+      "sessionStorage",
+      "IndexedDB",
+      "Cookies"
+    ],
+    "correctAnswer": "localStorage",
+    "topic": "Middleware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you inspect Zustand state changes in browser developer tools?",
+    "options": [
+      "devtools middleware",
+      "Redux DevTools Extension natively",
+      "console.log only",
+      "React DevTools profiler"
+    ],
+    "correctAnswer": "devtools middleware",
+    "topic": "Debugging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What parameter does the initializer function receive?",
+    "options": [
+      "set, get, and api",
+      "dispatch and getState",
+      "state and action",
+      "context and props"
+    ],
+    "correctAnswer": "set, get, and api",
+    "topic": "Store Creation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Which helper is used to read the current state value inside an action without subscribing to it?",
+    "options": [
+      "get()",
+      "read()",
+      "state()",
+      "fetch()"
+    ],
+    "correctAnswer": "get()",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Does Zustand support combining multiple middlewares?",
+    "options": [
+      "Yes, by nesting them",
+      "No, only one middleware per store",
+      "Only using createStore",
+      "Only with Redux devtools"
+    ],
+    "correctAnswer": "Yes, by nesting them",
+    "topic": "Middleware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How does the default equality function in Zustand compare state selections to prevent re-renders?",
+    "options": [
+      "Object.is (shallow equality by default)",
+      "Deep equality check",
+      "JSON.stringify comparison",
+      "Strict inequality (!==)"
+    ],
+    "correctAnswer": "Object.is (shallow equality by default)",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you implement a custom equality check for a selector in Zustand?",
+    "options": [
+      "Pass a second argument (equality function) to the store hook",
+      "Use the shallow middleware on the store definition",
+      "Configure it in the persist options",
+      "Override Object.is globally"
+    ],
+    "correctAnswer": "Pass a second argument (equality function) to the store hook",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What utility does Zustand export to easily perform shallow comparisons on object selections?",
+    "options": [
+      "shallow",
+      "useShallow",
+      "compareShallow",
+      "isShallow"
+    ],
+    "correctAnswer": "shallow",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the correct way to type a store with TypeScript when using middleware like `persist`?",
+    "options": [
+      "Chain `devtools<PersistMiddleware<...>>()` or use Currying syntax",
+      "TypeScript cannot infer types with middleware",
+      "Cast the store with `as any`",
+      "Define types in a separate .d.ts file"
+    ],
+    "correctAnswer": "Chain `devtools<PersistMiddleware<...>>()` or use Currying syntax",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you handle updating nested state immutably in Zustand using the `set` function?",
+    "options": [
+      "Spread existing nested objects: set(state => ({ user: { ...state.user, name: 'New' } }))",
+      "Direct mutation: state.user.name = 'New'",
+      "Call set with mutate: set({ 'user.name': 'New' })",
+      "Use Redux immer directly inside set"
+    ],
+    "correctAnswer": "Spread existing nested objects: set(state => ({ user: { ...state.user, name: 'New' } }))",
+    "topic": "State Updates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Which popular middleware can be integrated into Zustand to allow mutable state updates via Immer?",
+    "options": [
+      "immer middleware",
+      "mutator middleware",
+      "draft middleware",
+      "proxy middleware"
+    ],
+    "correctAnswer": "immer middleware",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you use the `immer` middleware in a Zustand store definition?",
+    "options": [
+      "create(immer((set, get) => ({ ... })))",
+      "create({ ... }, { immer: true })",
+      "create().use(immer())",
+      "immer(create((set) => ({ ... })))"
+    ],
+    "correctAnswer": "create(immer((set, get) => ({ ... })))",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Can you persist only a specific subset of state properties using the `persist` middleware?",
+    "options": [
+      "Yes, using the `partialize` option",
+      "No, it always persists the entire state",
+      "Yes, by passing an array in `whitelist`",
+      "Only by writing a custom storage engine"
+    ],
+    "correctAnswer": "Yes, using the `partialize` option",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you handle asynchronous data loading and error handling inside a Zustand action?",
+    "options": [
+      "Try/catch block inside an async action calling set() for loading, success, and error",
+      "Using redux-thunk middleware",
+      "Using React Suspense boundaries exclusively",
+      "Defining async reducers"
+    ],
+    "correctAnswer": "Try/catch block inside an async action calling set() for loading, success, and error",
+    "topic": "Async Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the purpose of the `api` object provided as the third argument to the store initializer?",
+    "options": [
+      "It provides methods like getState, setState, subscribe, and destroy",
+      "It manages React component rendering lifecycle",
+      "It connects the store to React Context provider",
+      "It handles network requests automatically"
+    ],
+    "correctAnswer": "It provides methods like getState, setState, subscribe, and destroy",
+    "topic": "Store API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you completely destroy or cleanup a Zustand store instance?",
+    "options": [
+      "store.destroy()",
+      "store.reset()",
+      "unmountStore()",
+      "store.clear()"
+    ],
+    "correctAnswer": "store.destroy()",
+    "topic": "Store API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "When using `persist`, how can you migrate the stored state structure when your data model changes over time?",
+    "options": [
+      "Using the `version` and `migrate` options in persist config",
+      "Using automatic schema migration plugins",
+      "Clearing local storage on every app load",
+      "It is not possible with Zustand"
+    ],
+    "correctAnswer": "Using the `version` and `migrate` options in persist config",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What happens if you do not use a selector when calling the Zustand store hook in a component?",
+    "options": [
+      "The component re-renders on any state change in the store",
+      "The component never re-renders",
+      "TypeScript throws a compilation error",
+      "Zustand throws a runtime error"
+    ],
+    "correctAnswer": "The component re-renders on any state change in the store",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you create a store slice pattern (splitting a large store into smaller modules)?",
+    "options": [
+      "Define separate initializer functions and combine them into one store creation call",
+      "Use combineReducers from Redux",
+      "Use multiple create() calls and merge their hooks",
+      "Use React Context for each slice"
+    ],
+    "correctAnswer": "Define separate initializer functions and combine them into one store creation call",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you type store slices in TypeScript to ensure type safety across combined slices?",
+    "options": [
+      "Type each slice as StateCreator<MySliceType>",
+      "Use any for combined slices",
+      "Cast the combined store with unknown",
+      "Type definition is automatic without annotations"
+    ],
+    "correctAnswer": "Type each slice as StateCreator<MySliceType>",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you subscribe to a specific slice of state changes outside of React?",
+    "options": [
+      "store.subscribe(selector, listener)",
+      "store.watch(selector)",
+      "store.addListener(selector)",
+      "store.onStateChange(selector)"
+    ],
+    "correctAnswer": "store.subscribe(selector, listener)",
+    "topic": "Vanilla JS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the `replace` parameter in `set(updater, replace)` used for?",
+    "options": [
+      "To replace the entire state object instead of merging with existing state",
+      "To replace a specific property in the state",
+      "To reset the store to initial values",
+      "To replace middleware functions"
+    ],
+    "correctAnswer": "To replace the entire state object instead of merging with existing state",
+    "topic": "State Updates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you integrate Zustand with Server-Side Rendering (SSR) in Next.js?",
+    "options": [
+      "By initializing the store with initial props passed from SSR or using hydration patterns",
+      "By wrapping the root layout in a Zustand Provider",
+      "SSR is not supported by Zustand",
+      "By disabling React hydration"
+    ],
+    "correctAnswer": "By initializing the store with initial props passed from SSR or using hydration patterns",
+    "topic": "SSR",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is a common pitfall when returning an object directly in a selector without `useShallow`?",
+    "options": [
+      "Infinite re-renders or unnecessary renders because a new object reference is returned every render",
+      "Memory leaks in the browser",
+      "Data corruption in localStorage",
+      "Type mismatch errors"
+    ],
+    "correctAnswer": "Infinite re-renders or unnecessary renders because a new object reference is returned every render",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you write unit tests for a Zustand store in Jest or Vitest?",
+    "options": [
+      "Call store.setState() and store.getState() directly in tests, and use store.persist.clearStorage() if needed",
+      "Render the store inside a MockedProvider",
+      "Use Redux testing library utilities",
+      "Mock React DOM for every test"
+    ],
+    "correctAnswer": "Call store.setState() and store.getState() directly in tests, and use store.persist.clearStorage() if needed",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you reset a store tested across multiple test cases?",
+    "options": [
+      "Call a custom reset action or reset state using store.setState(initialState, true)",
+      "Restart the test runner",
+      "Delete the node_modules cache",
+      "Re-import the store module in each test"
+    ],
+    "correctAnswer": "Call a custom reset action or reset state using store.setState(initialState, true)",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Can Zustand be used with React Native?",
+    "options": [
+      "Yes, and you can pass AsyncStorage to the persist middleware",
+      "No, it only works in web browsers",
+      "Only with web-views",
+      "Only on iOS"
+    ],
+    "correctAnswer": "Yes, and you can pass AsyncStorage to the persist middleware",
+    "topic": "React Native",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you configure Redux DevTools name and options for a Zustand store?",
+    "options": [
+      "Pass configuration object as the second argument to devtools middleware",
+      "Configure it in package.json",
+      "Set environment variables",
+      "It configures itself automatically without options"
+    ],
+    "correctAnswer": "Pass configuration object as the second argument to devtools middleware",
+    "topic": "Debugging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the purpose of `subscribeWithSelector` middleware?",
+    "options": [
+      "It allows subscribing to a specific slice of state changes rather than the entire state object",
+      "It automatically adds selectors to all React components",
+      "It connects Redux devtools with selectors",
+      "It optimizes selector performance"
+    ],
+    "correctAnswer": "It allows subscribing to a specific slice of state changes rather than the entire state object",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you handle derived state (computed values) in Zustand?",
+    "options": [
+      "Compute values inside selectors or derive them during render/actions",
+      "Use computed middleware exclusively",
+      "Use Vue-style computed properties",
+      "Store derived values in localStorage"
+    ],
+    "correctAnswer": "Compute values inside selectors or derive them during render/actions",
+    "topic": "Derived State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What does the `combine` utility function do in Zustand v4/v5?",
+    "options": [
+      "Helps infer types when creating a store by combining initial state and actions",
+      "Combines multiple separate stores into one",
+      "Combines React Context with Zustand",
+      "Combines two middleware functions"
+    ],
+    "correctAnswer": "Helps infer types when creating a store by combining initial state and actions",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you prevent the `persist` middleware from writing to storage on every minor state change (debouncing/throttling)?",
+    "options": [
+      "By providing a custom storage object with custom setItem logic or debounced wrapper",
+      "By setting debounce: true in persist options",
+      "It is built-in via the throttle option",
+      "Using requestAnimationFrame middleware"
+    ],
+    "correctAnswer": "By providing a custom storage object with custom setItem logic or debounced wrapper",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the significance of the `onRehydrateStorage` listener in the `persist` middleware?",
+    "options": [
+      "It lets you run a callback when hydration from storage finishes or errors",
+      "It forces re-rendering of all components during hydration",
+      "It deletes corrupted storage data automatically",
+      "It prevents hydration mismatches in SSR"
+    ],
+    "correctAnswer": "It lets you run a callback when hydration from storage finishes or errors",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you share state between multiple independent Zustand stores or make one store react to another?",
+    "options": [
+      "By subscribing to one store inside another store's definition using store.subscribe()",
+      "By nesting create() inside create()",
+      "Using React Context providers for both stores",
+      "It is structurally impossible"
+    ],
+    "correctAnswer": "By subscribing to one store inside another store's definition using store.subscribe()",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "Why might you use `useShallow` when selecting an array of items from a Zustand store?",
+    "options": [
+      "To prevent re-renders when the array reference changes but its items' primitive values or length remain identical",
+      "To mutate the array safely inside the component",
+      "To sort the array in ascending order automatically",
+      "To persist the array to localStorage"
+    ],
+    "correctAnswer": "To prevent re-renders when the array reference changes but its items' primitive values or length remain identical",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How does `createStore` differ from `create` in Zustand?",
+    "options": [
+      "`createStore` creates a vanilla store without React hook bindings, whereas `create` includes React hook bindings",
+      "`createStore` is deprecated, `create` is modern",
+      "`createStore` requires a React Context provider",
+      "`create` is for Vanilla JS, `createStore` is for React"
+    ],
+    "correctAnswer": "`createStore` creates a vanilla store without React hook bindings, whereas `create` includes React hook bindings",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you implement a custom middleware in Zustand from scratch?",
+    "options": [
+      "Write a higher-order function that wraps the store creator (set, get, api) and returns a modified store creator",
+      "Extend the StateCreator base class",
+      "Override the global create function prototype",
+      "Register a plugin via store.use()"
+    ],
+    "correctAnswer": "Write a higher-order function that wraps the store creator (set, get, api) and returns a modified store creator",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "When building a Zustand store with slices in TypeScript, how do you prevent circular type reference errors when slices reference each other's actions?",
+    "options": [
+      "By explicitly typing the `StateCreator` with full store type as the third generic parameter: StateCreator<Store, [], [], Slice>",
+      "By using `any` for all inter-slice dependencies",
+      "By avoiding slice pattern entirely",
+      "By declaring all actions as global functions"
+    ],
+    "correctAnswer": "By explicitly typing the `StateCreator` with full store type as the third generic parameter: StateCreator<Store, [], [], Slice>",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How does Zustand's useStore implementation avoid the 'tearing' problem in concurrent React (React 18)?",
+    "options": [
+      "By using React's `useSyncExternalStore` hook under the hood",
+      "By disabling concurrent rendering mode",
+      "By wrapping state updates in React `flushSync`",
+      "By forcing synchronous re-renders on every mutation"
+    ],
+    "correctAnswer": "By using React's `useSyncExternalStore` hook under the hood",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the precise role of middleware mutator chains (the `Mutators` generic tuple in `StateCreator`) in Zustand TypeScript definitions?",
+    "options": [
+      "They accumulate middleware type transformations so the final store type correctly reflects applied middlewares",
+      "They mutate the runtime state object before returning it to React",
+      "They determine the order of network requests in async actions",
+      "They handle automatic garbage collection of store listeners"
+    ],
+    "correctAnswer": "They accumulate middleware type transformations so the final store type correctly reflects applied middlewares",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you implement undo/redo functionality in a Zustand store?",
+    "options": [
+      "By writing a custom middleware or state wrapper that maintains past and future state arrays",
+      "By using the built-in `undoRedo` middleware",
+      "By calling window.history.back()",
+      "Undo/redo is impossible in Zustand without Redux"
+    ],
+    "correctAnswer": "By writing a custom middleware or state wrapper that maintains past and future state arrays",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you handle SSR hydration mismatches when using the `persist` middleware in Next.js?",
+    "options": [
+      "Use a custom hook to check hydration status (e.g., tracking `hasHydrated` state) before rendering persisted values on the client",
+      "Disable SSR entirely for all pages",
+      "Wrap the component in a CSS display:none until mounted",
+      "Store all data in cookies instead of localStorage"
+    ],
+    "correctAnswer": "Use a custom hook to check hydration status (e.g., tracking `hasHydrated` state) before rendering persisted values on the client",
+    "topic": "SSR",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the exact signature and behavior of the `subscribe` function returned by `createStore`?",
+    "options": [
+      "(listener: (state: T, previousState: T) => void) => () => void, which returns an unsubscribe cleanup function",
+      "(selector, callback) => void, which updates the DOM",
+      "(action) => void, which dispatches events",
+      "() => Promise<T>, which resolves to current state"
+    ],
+    "correctAnswer": "(listener: (state: T, previousState: T) => void) => () => void, which returns an unsubscribe cleanup function",
+    "topic": "Store API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you create a scoped/contextual Zustand store instance (e.g., for multi-tenant widgets or multiple instances on a page)?",
+    "options": [
+      "Using React Context to hold a `createStore` instance and a custom Provider/useContext hook",
+      "By passing a store ID string to the global create function",
+      "By using Redux Provider instead",
+      "Zustand stores cannot be scoped to React Context"
+    ],
+    "correctAnswer": "Using React Context to hold a `createStore` instance and a custom Provider/useContext hook",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How does `useShallow` handle nested object and array comparisons compared to default equality?",
+    "options": [
+      "It performs a structural (shallow equality) check on object keys or array items rather than reference equality",
+      "It performs a deep recursive traversal of all nested objects",
+      "It serializes objects into JSON strings for comparison",
+      "It ignores nested objects entirely"
+    ],
+    "correctAnswer": "It performs a structural (shallow equality) check on object keys or array items rather than reference equality",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What potential issue arises if you call `get()` inside a render function or selector without proper memoization or subscription?",
+    "options": [
+      "It breaks reactivity and components won't re-read or update when that state changes",
+      "It causes infinite render loops",
+      "It triggers a memory leak in React fiber tree",
+      "It throws a TypeScript compilation error"
+    ],
+    "correctAnswer": "It breaks reactivity and components won't re-read or update when that state changes",
+    "topic": "Selectors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you inspect or intercept state updates globally across all stores (e.g., for logging or analytics)?",
+    "options": [
+      "By writing a custom middleware that wraps store creation and hooks into `api.setState`",
+      "By modifying the global Array prototype",
+      "By listening to window 'storage' events only",
+      "Using React DevTools hooks"
+    ],
+    "correctAnswer": "By writing a custom middleware that wraps store creation and hooks into `api.setState`",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "In TypeScript, how do you type a selector function passed to the store hook to ensure type inference of the selected slice?",
+    "options": [
+      "(state: MyStoreState) => SelectedSliceType",
+      "Generic type parameter <T>(state: T) => any",
+      "Using `keyof MyStoreState` exclusively",
+      "Type annotations are not allowed in selectors"
+    ],
+    "correctAnswer": "(state: MyStoreState) => SelectedSliceType",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How does the `persist` middleware handle asynchronous storage backends (like AsyncStorage or IndexedDB wrappers)?",
+    "options": [
+      "It handles promises returned by storage methods (`getItem`, `setItem`) and defers hydration until resolved",
+      "It blocks the main JavaScript thread until storage reads complete",
+      "It requires synchronous wrappers around all async storage engines",
+      "Async storage is not supported by persist middleware"
+    ],
+    "correctAnswer": "It handles promises returned by storage methods (`getItem`, `setItem`) and defers hydration until resolved",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the behavior of `set` when passed a partial state object versus an updater function when state updates depend on previous state?",
+    "options": [
+      "An updater function (`state => ({ count: state.count + 1 })`) ensures you work with the latest state, preventing race conditions in asynchronous actions",
+      "Partial state objects are faster and safer for async updates",
+      "There is no difference in execution behavior",
+      "Updater functions cause infinite loops"
+    ],
+    "correctAnswer": "An updater function (`state => ({ count: state.count + 1 })`) ensures you work with the latest state, preventing race conditions in asynchronous actions",
+    "topic": "State Updates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you implement transient updates (updating state without triggering React re-renders) in Zustand?",
+    "options": [
+      "Mutate or read via `store.setState()` and `store.getState()` directly without calling the React hook in components",
+      "Use `useTransient` hook",
+      "Pass `render: false` in selector options",
+      "Transient updates are prohibited in Zustand"
+    ],
+    "correctAnswer": "Mutate or read via `store.setState()` and `store.getState()` directly without calling the React hook in components",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you correctly type combined store slices when one slice needs to invoke an action defined in another slice in TypeScript?",
+    "options": [
+      "Explicitly define the full store interface and pass it as the store generic to all participating StateCreators",
+      "Use type assertions (`as unknown as`) on every function call",
+      "Define all actions in a single monolithic file",
+      "TypeScript infers cross-slice actions automatically without types"
+    ],
+    "correctAnswer": "Explicitly define the full store interface and pass it as the store generic to all participating StateCreators",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the purpose of the `skipHydration` option in the `persist` middleware configuration?",
+    "options": [
+      "To prevent the store from automatically hydrating from storage upon creation, allowing manual control via `useStore.persist.rehydrate()`",
+      "To skip persisting state when the user logs out",
+      "To skip validation during schema migration",
+      "To disable localStorage writing entirely"
+    ],
+    "correctAnswer": "To prevent the store from automatically hydrating from storage upon creation, allowing manual control via `useStore.persist.rehydrate()`",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you synchronize Zustand store state across multiple browser tabs/windows?",
+    "options": [
+      "By implementing a custom storage engine or listener that listens to window `storage` events and calls `api.setState()`",
+      "It happens automatically without configuration",
+      "Using WebSockets exclusively",
+      "Tabs cannot share Zustand state"
+    ],
+    "correctAnswer": "By implementing a custom storage engine or listener that listens to window `storage` events and calls `api.setState()`",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How does Zustand handle garbage collection of listeners when components unmount?",
+    "options": [
+      "`useSyncExternalStore` automatically unsubscribes the component listener when the React component unmounts",
+      "You must manually call store.destroy() in `useEffect` cleanup",
+      "Listeners remain active in memory indefinitely",
+      "Garbage collection is handled by Redux devtools"
+    ],
+    "correctAnswer": "`useSyncExternalStore` automatically unsubscribes the component listener when the React component unmounts",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the technical limitation when combining `devtools` and `persist` middlewares in TypeScript?",
+    "options": [
+      "Middleware ordering matters; incorrect nesting causes TypeScript type instantiation errors due to complex generic inference",
+      "They cannot be used together under any circumstances",
+      "Persist middleware overwrites devtools history",
+      "Devtools crashes when storage persistence is enabled"
+    ],
+    "correctAnswer": "Middleware ordering matters; incorrect nesting causes TypeScript type instantiation errors due to complex generic inference",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you implement optimistic updates for mutations (e.g., API calls) in a Zustand store?",
+    "options": [
+      "Update state immediately with optimistic data via `set()`, execute API call in try/catch, and revert state in the `catch` block if the API fails",
+      "Use React Suspense error boundaries",
+      "Use Redux optimistic middleware",
+      "Optimistic updates require server-side rendering support"
+    ],
+    "correctAnswer": "Update state immediately with optimistic data via `set()`, execute API call in try/catch, and revert state in the `catch` block if the API fails",
+    "topic": "Async Actions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the internal mechanism used by `devtools` middleware to communicate with browser extensions?",
+    "options": [
+      "It connects to `window.__REDUX_DEVTOOLS_EXTENSION__` if present and sends action/state payloads",
+      "It opens a WebSocket connection to localhost",
+      "It writes logs to browser console table format",
+      "It uses React DevTools profiler API"
+    ],
+    "correctAnswer": "It connects to `window.__REDUX_DEVTOOLS_EXTENSION__` if present and sends action/state payloads",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How do you write a custom equality function for `useStore` that deeply compares two state objects?",
+    "options": [
+      "Pass a deep equality function (like lodash `isEqual`) as the second argument to the store hook",
+      "Use `useShallow` with recursion depth set to infinity",
+      "Configure deep equality in store creation options",
+      "Deep equality is built into Zustand core"
+    ],
+    "correctAnswer": "Pass a deep equality function (like lodash `isEqual`) as the second argument to the store hook",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What occurs when `api.setState()` is called with `replace: true` on a store utilizing the `persist` middleware?",
+    "options": [
+      "The entire state in both memory and storage is replaced with the new object, potentially wiping out un-specified persisted fields unless carefully managed",
+      "Only persisted fields are updated",
+      "Storage is cleared completely",
+      "The store throws a type error"
+    ],
+    "correctAnswer": "The entire state in both memory and storage is replaced with the new object, potentially wiping out un-specified persisted fields unless carefully managed",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you test asynchronous actions in a Zustand store using Jest/Vitest without making real network requests?",
+    "options": [
+      "Mock the API module using `jest.mock()` or `vi.mock()`, dispatch the store action, and assert state changes using `store.getState()`",
+      "Wrap tests in React Testing Library `waitFor`",
+      "Use Redux mock store implementation",
+      "Async actions cannot be tested in Zustand"
+    ],
+    "correctAnswer": "Mock the API module using `jest.mock()` or `vi.mock()`, dispatch the store action, and assert state changes using `store.getState()`",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "In Zustand v5, what significant breaking changes or internal refactorings were introduced regarding hooks and React integration?",
+    "options": [
+      "Stricter TypeScript inference, removal of deprecated exports, and better alignment with React 19 / `useSyncExternalStore` requirements",
+      "Transitioning from hooks to class components",
+      "Mandatory use of Redux DevTools",
+      "Removal of persist middleware"
+    ],
+    "correctAnswer": "Stricter TypeScript inference, removal of deprecated exports, and better alignment with React 19 / `useSyncExternalStore` requirements",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "How can you create a computed property (derived state) that caches its result based on dependencies, similar to Reselect in Redux?",
+    "options": [
+      "By using memoization libraries like `memoizee` or `normalizr` inside a custom selector function",
+      "Computed properties are built directly into Zustand `create`",
+      "Using Vue computed syntax in store definition",
+      "By storing all computed values in localStorage"
+    ],
+    "correctAnswer": "By using memoization libraries like `memoizee` or `normalizr` inside a custom selector function",
+    "topic": "Derived State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Zustand",
+    "question": "What is the exact type signature of `StateCreator` in Zustand's TypeScript definitions?",
+    "options": [
+      "StateCreator<T, Mis, Mos, U>",
+      "StateCreator<State, Action>",
+      "StoreApi<T>",
+      "StoreCreator<T, U>"
+    ],
+    "correctAnswer": "StateCreator<T, Mis, Mos, U>",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

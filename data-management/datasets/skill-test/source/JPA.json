@@ -1,0 +1,1892 @@
+[
+  {
+    "skillName": "JPA",
+    "question": "What does JPA stand for?",
+    "options": [
+      "Java Persistence API",
+      "Java Programming Architecture",
+      "Java Platform Application",
+      "JSON Persistence Automation"
+    ],
+    "correctAnswer": "Java Persistence API",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to designate a class as a JPA entity?",
+    "options": [
+      "@Table",
+      "@Entity",
+      "@Persistent",
+      "@Model"
+    ],
+    "correctAnswer": "@Entity",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation specifies the primary key of an entity?",
+    "options": [
+      "@Key",
+      "@PrimaryKey",
+      "@Id",
+      "@Index"
+    ],
+    "correctAnswer": "@Id",
+    "topic": "Identifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which interface represents the primary API for interacting with the persistence context?",
+    "options": [
+      "EntityManagerFactory",
+      "EntityTransaction",
+      "EntityManager",
+      "PersistenceContext"
+    ],
+    "correctAnswer": "EntityManager",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the standard configuration file name and location for JPA in a non-Spring Java SE environment?",
+    "options": [
+      "persistence.xml in META-INF",
+      "jpa-config.xml in WEB-INF",
+      "hibernate.cfg.xml in root",
+      "database.properties in META-INF"
+    ],
+    "correctAnswer": "persistence.xml in META-INF",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to customize the mapped table name for an entity?",
+    "options": [
+      "@DatabaseTable",
+      "@TableName",
+      "@Table",
+      "@EntityTable"
+    ],
+    "correctAnswer": "@Table",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method of EntityManager is used to persist a new entity instance?",
+    "options": [
+      "save()",
+      "persist()",
+      "insert()",
+      "update()"
+    ],
+    "correctAnswer": "persist()",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method of EntityManager is used to find an entity by its primary key?",
+    "options": [
+      "get()",
+      "load()",
+      "find()",
+      "search()"
+    ],
+    "correctAnswer": "find()",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to specify how a primary key should be generated?",
+    "options": [
+      "@GeneratedValue",
+      "@AutoIncrement",
+      "@SequenceKey",
+      "@KeyGenerator"
+    ],
+    "correctAnswer": "@GeneratedValue",
+    "topic": "Identifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a field to a specific database column?",
+    "options": [
+      "@Field",
+      "@Column",
+      "@DatabaseField",
+      "@MapTo"
+    ],
+    "correctAnswer": "@Column",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to exclude a field from being persisted in the database?",
+    "options": [
+      "@Transient",
+      "@Ignore",
+      "@NonPersistent",
+      "@Skip"
+    ],
+    "correctAnswer": "@Transient",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method of EntityManager removes an entity instance from the database?",
+    "options": [
+      "delete()",
+      "remove()",
+      "drop()",
+      "clear()"
+    ],
+    "correctAnswer": "remove()",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What does JPQL stand for?",
+    "options": [
+      "Java Persistence Query Language",
+      "Java Programming Query Layer",
+      "JSON Persistent Query Logic",
+      "Java Platform Quick Language"
+    ],
+    "correctAnswer": "Java Persistence Query Language",
+    "topic": "JPQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which interface is used to control transactions in JPA?",
+    "options": [
+      "TransactionManager",
+      "EntityTransaction",
+      "DatabaseTransaction",
+      "JtaTransaction"
+    ],
+    "correctAnswer": "EntityTransaction",
+    "topic": "Transactions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a Many-to-One relationship?",
+    "options": [
+      "@OneToMany",
+      "@ManyToOne",
+      "@ToOne",
+      "@JoinMany"
+    ],
+    "correctAnswer": "@ManyToOne",
+    "topic": "Associations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a One-to-Many relationship?",
+    "options": [
+      "@ManyToOne",
+      "@OneToMany",
+      "@ToMany",
+      "@CollectionTable"
+    ],
+    "correctAnswer": "@OneToMany",
+    "topic": "Associations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a One-to-One relationship?",
+    "options": [
+      "@OneToOne",
+      "@SingleMapping",
+      "@OneJoin",
+      "@DirectLink"
+    ],
+    "correctAnswer": "@OneToOne",
+    "topic": "Associations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a Many-to-Many relationship?",
+    "options": [
+      "@ManyAndMany",
+      "@ManyToMany",
+      "@CrossTable",
+      "@JointTable"
+    ],
+    "correctAnswer": "@ManyToMany",
+    "topic": "Associations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation specifies the foreign key column in an association mapping?",
+    "options": [
+      "@ForeignKey",
+      "@JoinColumn",
+      "@RefColumn",
+      "@LinkColumn"
+    ],
+    "correctAnswer": "@JoinColumn",
+    "topic": "Associations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which factory interface is responsible for creating EntityManager instances?",
+    "options": [
+      "EntityManagerProvider",
+      "EntityManagerFactory",
+      "PersistenceFactory",
+      "SessionFacotry"
+    ],
+    "correctAnswer": "EntityManagerFactory",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method is used to start a transaction in EntityTransaction?",
+    "options": [
+      "start()",
+      "begin()",
+      "open()",
+      "execute()"
+    ],
+    "correctAnswer": "begin()",
+    "topic": "Transactions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method commits the active transaction in EntityTransaction?",
+    "options": [
+      "save()",
+      "flush()",
+      "commit()",
+      "persist()"
+    ],
+    "correctAnswer": "commit()",
+    "topic": "Transactions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method rolls back the active transaction in EntityTransaction?",
+    "options": [
+      "undo()",
+      "revert()",
+      "rollback()",
+      "cancel()"
+    ],
+    "correctAnswer": "rollback()",
+    "topic": "Transactions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map temporal date/time fields in JPA?",
+    "options": [
+      "@DateMapping",
+      "@Temporal",
+      "@TimeField",
+      "@Calendar"
+    ],
+    "correctAnswer": "@Temporal",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to store Java enums as strings or ordinals in the database?",
+    "options": [
+      "@Enumerated",
+      "@EnumType",
+      "@DataType",
+      "@StringEnum"
+    ],
+    "correctAnswer": "@Enumerated",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which JPA lifecycle callback annotation is executed before an entity is persisted for the first time?",
+    "options": [
+      "@PreUpdate",
+      "@PrePersist",
+      "@BeforeSave",
+      "@OnCreate"
+    ],
+    "correctAnswer": "@PrePersist",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which JPA lifecycle callback annotation is executed after an entity has been loaded from the database?",
+    "options": [
+      "@PostLoad",
+      "@AfterFind",
+      "@PostFetch",
+      "@OnLoad"
+    ],
+    "correctAnswer": "@PostLoad",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which class is used to bootstrap an EntityManagerFactory using persistence.xml?",
+    "options": [
+      "EntityManagerBootstrap",
+      "Persistence",
+      "JPAInitializer",
+      "DataSourceFactory"
+    ],
+    "correctAnswer": "Persistence",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a composite primary key class to an entity?",
+    "options": [
+      "@CompositeKey",
+      "@EmbeddedId",
+      "@MultiId",
+      "@PrimaryGroup"
+    ],
+    "correctAnswer": "@EmbeddedId",
+    "topic": "Identifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation marks a class as embeddable, meaning its fields are part of owning entity tables?",
+    "options": [
+      "@Component",
+      "@Embeddable",
+      "@SubEntity",
+      "@Nested"
+    ],
+    "correctAnswer": "@Embeddable",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used within an entity to include an Embeddable object?",
+    "options": [
+      "@Embedded",
+      "@NestedObject",
+      "@Include",
+      "@InnerEntity"
+    ],
+    "correctAnswer": "@Embedded",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the default fetch type for One-to-Many associations in JPA?",
+    "options": [
+      "EAGER",
+      "LAZY",
+      "IMMEDIATE",
+      "DELAYED"
+    ],
+    "correctAnswer": "LAZY",
+    "topic": "Associations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the default fetch type for Many-to-One associations in JPA?",
+    "options": [
+      "LAZY",
+      "EAGER",
+      "IMMEDIATE",
+      "PASSIVE"
+    ],
+    "correctAnswer": "EAGER",
+    "topic": "Associations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method of EntityManager clears the persistence context, detaching all managed entities?",
+    "options": [
+      "reset()",
+      "clear()",
+      "detachAll()",
+      "flushAndClear()"
+    ],
+    "correctAnswer": "clear()",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method of EntityManager checks if an entity instance is currently in the persistence context?",
+    "options": [
+      "contains()",
+      "isManaged()",
+      "exists()",
+      "isTracked()"
+    ],
+    "correctAnswer": "contains()",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method forces synchronization of the persistence context to the database?",
+    "options": [
+      "sync()",
+      "flush()",
+      "write()",
+      "commitChanges()"
+    ],
+    "correctAnswer": "flush()",
+    "topic": "EntityManager",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation defines a named JPQL query directly on an entity?",
+    "options": [
+      "@Query",
+      "@NamedQuery",
+      "@SqlMapping",
+      "@EntityQuery"
+    ],
+    "correctAnswer": "@NamedQuery",
+    "topic": "JPQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method creates a typed JPQL query from an EntityManager?",
+    "options": [
+      "createQuery(string, class)",
+      "createTypedQuery(string)",
+      "getNamedQuery(string)",
+      "executeJPQL(string)"
+    ],
+    "correctAnswer": "createQuery(string, class)",
+    "topic": "JPQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method on a Query object executes a SELECT statement and returns a list of results?",
+    "options": [
+      "execute()",
+      "getResultList()",
+      "fetch()",
+      "findList()"
+    ],
+    "correctAnswer": "getResultList()",
+    "topic": "JPQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which method on a Query object is used for executing update or delete bulk operations?",
+    "options": [
+      "execute()",
+      "executeUpdate()",
+      "runUpdate()",
+      "commitUpdate()"
+    ],
+    "correctAnswer": "executeUpdate()",
+    "topic": "JPQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation specifies the name of the database sequence for primary key generation?",
+    "options": [
+      "@SequenceGenerator",
+      "@DbSequence",
+      "@KeySequence",
+      "@AutoSequence"
+    ],
+    "correctAnswer": "@SequenceGenerator",
+    "topic": "Identifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which strategy in @GeneratedValue relies on an auto-incrementing database column?",
+    "options": [
+      "GenerationType.SEQUENCE",
+      "GenerationType.IDENTITY",
+      "GenerationType.TABLE",
+      "GenerationType.AUTO"
+    ],
+    "correctAnswer": "GenerationType.IDENTITY",
+    "topic": "Identifiers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation defines a secondary table for an entity?",
+    "options": [
+      "@SecondaryTable",
+      "@ExtraTable",
+      "@JoinedTable",
+      "@SubTable"
+    ],
+    "correctAnswer": "@SecondaryTable",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a collection of basic types or embeddables?",
+    "options": [
+      "@ElementCollection",
+      "@BasicCollection",
+      "@CollectionMapping",
+      "@ListMapping"
+    ],
+    "correctAnswer": "@ElementCollection",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which lifecycle callback annotation is executed before an entity is updated in the database?",
+    "options": [
+      "@BeforeUpdate",
+      "@PreUpdate",
+      "@OnUpdate",
+      "@PreSave"
+    ],
+    "correctAnswer": "@PreUpdate",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which lifecycle callback annotation is executed after an entity has been updated in the database?",
+    "options": [
+      "@PostUpdate",
+      "@AfterUpdate",
+      "@OnUpdateComplete",
+      "@CommitUpdate"
+    ],
+    "correctAnswer": "@PostUpdate",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which lifecycle callback annotation is executed before an entity is removed from the database?",
+    "options": [
+      "@PreDelete",
+      "@PreRemove",
+      "@BeforeRemove",
+      "@OnDelete"
+    ],
+    "correctAnswer": "@PreRemove",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which lifecycle callback annotation is executed after an entity has been removed from the database?",
+    "options": [
+      "@PostDelete",
+      "@PostRemove",
+      "@AfterDelete",
+      "@OnRemoveComplete"
+    ],
+    "correctAnswer": "@PostRemove",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation is used to map a large object such as a byte array or CLOB/BLOB?",
+    "options": [
+      "@LargeObject",
+      "@Lob",
+      "@BinaryData",
+      "@BlobColumn"
+    ],
+    "correctAnswer": "@Lob",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which annotation specifies that an entity field should be treated as basic mapping type?",
+    "options": [
+      "@Simple",
+      "@Basic",
+      "@Standard",
+      "@ColumnType"
+    ],
+    "correctAnswer": "@Basic",
+    "topic": "Mapping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the primary difference between persist() and merge() in an EntityManager?",
+    "options": [
+      "persist() makes a transient entity managed, while merge() copies state into a managed entity instance.",
+      "persist() is used for updates, merge() is for inserts.",
+      "persist() requires an active transaction, merge() does not.",
+      "There is no functional difference."
+    ],
+    "correctAnswer": "persist() makes a transient entity managed, while merge() copies state into a managed entity instance.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What happens when you call remove() on a detached entity instance?",
+    "options": [
+      "It is successfully deleted from the database.",
+      "An IllegalArgumentException or EntityNotFoundException is thrown because detached entities cannot be removed directly.",
+      "It becomes managed and is updated instead.",
+      "The operation is ignored silently."
+    ],
+    "correctAnswer": "An IllegalArgumentException or EntityNotFoundException is thrown because detached entities cannot be removed directly.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Which inheritance mapping strategy creates a single database table for an entire class hierarchy, using a discriminator column?",
+    "options": [
+      "TABLE_PER_CLASS",
+      "JOINED",
+      "SINGLE_TABLE",
+      "VERTICAL_INHERITANCE"
+    ],
+    "correctAnswer": "SINGLE_TABLE",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "In the JOINED inheritance strategy, how are tables represented in the database?",
+    "options": [
+      "One table for all classes with a discriminator column.",
+      "A separate table for each concrete and abstract class containing all fields.",
+      "A parent table containing common fields and separate tables for subclasses containing subclass-specific fields joined by foreign key.",
+      "No tables are created; it uses XML mapping instead."
+    ],
+    "correctAnswer": "A parent table containing common fields and separate tables for subclasses containing subclass-specific fields joined by foreign key.",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the main drawback of the TABLE_PER_CLASS inheritance strategy?",
+    "options": [
+      "Polymorphic queries require UNION operations across multiple tables, which can be inefficient.",
+      "It cannot support relationships.",
+      "It requires a discriminator column.",
+      "Subclasses cannot have unique fields."
+    ],
+    "correctAnswer": "Polymorphic queries require UNION operations across multiple tables, which can be inefficient.",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What does cascade type CascadeType.ALL mean?",
+    "options": [
+      "Operations like persist, merge, remove, refresh, and detach are cascaded to the associated entity.",
+      "Only delete operations are cascaded.",
+      "No operations are cascaded.",
+      "Only persist and merge are cascaded."
+    ],
+    "correctAnswer": "Operations like persist, merge, remove, refresh, and detach are cascaded to the associated entity.",
+    "topic": "Associations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of orphanRemoval = true in a One-to-Many or One-to-One association?",
+    "options": [
+      "It deletes the child entity from the database when it is dereferenced or removed from the parent collection.",
+      "It prevents foreign key violations.",
+      "It automatically fetches child records eagerly.",
+      "It deletes the parent entity when all children are removed."
+    ],
+    "correctAnswer": "It deletes the child entity from the database when it is dereferenced or removed from the parent collection.",
+    "topic": "Associations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the role of the Criteria API in JPA?",
+    "options": [
+      "To define type-safe programmatic queries as an alternative to JPQL strings.",
+      "To configure connection pools.",
+      "To validate database schemas at runtime.",
+      "To map JSON payloads to entities."
+    ],
+    "correctAnswer": "To define type-safe programmatic queries as an alternative to JPQL strings.",
+    "topic": "Criteria API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is a Persistence Context?",
+    "options": [
+      "A set of entity instances in which for any persistent entity identity there is a unique entity instance.",
+      "A configuration file inside META-INF.",
+      "A database connection pool managed by the server.",
+      "An immutable cache shared across all application threads."
+    ],
+    "correctAnswer": "A set of entity instances in which for any persistent entity identity there is a unique entity instance.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the difference between application-managed and container-managed EntityManagers?",
+    "options": [
+      "Application-managed EntityManagers are obtained directly from EntityManagerFactory by the app; container-managed EntityManagers are injected by the Java EE/Spring container and lifecycle is managed automatically.",
+      "Container-managed EntityManagers can only run queries, not updates.",
+      "Application-managed ones do not support transactions.",
+      "There is no difference."
+    ],
+    "correctAnswer": "Application-managed EntityManagers are obtained directly from EntityManagerFactory by the app; container-managed EntityManagers are injected by the Java EE/Spring container and lifecycle is managed automatically.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What happens during the flush operation in JPA?",
+    "options": [
+      "Pending changes in the persistence context are synchronized with the database.",
+      "The persistence context is cleared and all entities are detached.",
+      "The database connection is closed.",
+      "All second-level cache entries are evicted."
+    ],
+    "correctAnswer": "Pending changes in the persistence context are synchronized with the database.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does optimistic locking work in JPA?",
+    "options": [
+      "Using a version attribute (@Version) to detect concurrent modifications and throw an OptimisticLockException.",
+      "Locking database rows with SELECT ... FOR UPDATE.",
+      "Preventing multiple threads from accessing the EntityManager.",
+      "Locking tables at the database transaction level."
+    ],
+    "correctAnswer": "Using a version attribute (@Version) to detect concurrent modifications and throw an OptimisticLockException.",
+    "topic": "Locking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does pessimistic locking work in JPA?",
+    "options": [
+      "By acquiring actual database locks (e.g., SELECT ... FOR UPDATE) immediately during a query to prevent concurrent access by other transactions.",
+      "By using a @Version field.",
+      "By throwing exceptions before reading data.",
+      "By disabling transactions entirely."
+    ],
+    "correctAnswer": "By acquiring actual database locks (e.g., SELECT ... FOR UPDATE) immediately during a query to prevent concurrent access by other transactions.",
+    "topic": "Locking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the @MappedSuperclass annotation?",
+    "options": [
+      "To allow inheritance of mapping information from a non-entity superclass to child entities without creating a table for the superclass itself.",
+      "To define a superclass that represents a standalone database table.",
+      "To mark an entity as abstract in JPQL queries.",
+      "To cache superclass queries."
+    ],
+    "correctAnswer": "To allow inheritance of mapping information from a non-entity superclass to child entities without creating a table for the superclass itself.",
+    "topic": "Mapping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the N+1 select problem in JPA?",
+    "options": [
+      "Executing 1 query to fetch a list of parent entities, and then N additional queries to fetch associated child entities for each parent when lazily loaded incorrectly.",
+      "An error caused by having more than N entities in a context.",
+      "A performance issue where N+1 indexes are created on tables.",
+      "A deadlock scenario during transaction commit."
+    ],
+    "correctAnswer": "Executing 1 query to fetch a list of parent entities, and then N additional queries to fetch associated child entities for each parent when lazily loaded incorrectly.",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How can you solve or mitigate the N+1 select problem in JPQL?",
+    "options": [
+      "Using JOIN FETCH in the query",
+      "Setting fetch type to LAZY everywhere",
+      "Using @Transient on associations",
+      "Calling em.clear() frequently"
+    ],
+    "correctAnswer": "Using JOIN FETCH in the query",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the second-level (L2) cache in JPA?",
+    "options": [
+      "To cache entity data across multiple EntityManager instances and persistence contexts to reduce database trips.",
+      "To store HTTP session attributes.",
+      "To cache compiled JPQL queries only.",
+      "To store database connection configurations."
+    ],
+    "correctAnswer": "To cache entity data across multiple EntityManager instances and persistence contexts to reduce database trips.",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the difference between find() and getReference() in EntityManager?",
+    "options": [
+      "find() hits the database immediately and returns null if not found; getReference() returns a proxy reference immediately without hitting the db until a property is accessed, throwing EntityNotFoundException if missing.",
+      "getReference() executes immediately, find() uses a proxy.",
+      "getReference() only works on detached entities.",
+      "There is no difference."
+    ],
+    "correctAnswer": "find() hits the database immediately and returns null if not found; getReference() returns a proxy reference immediately without hitting the db until a property is accessed, throwing EntityNotFoundException if missing.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the @NamedNativeQuery annotation?",
+    "options": [
+      "To define a native SQL query with a specific name that can be executed via the EntityManager.",
+      "To define a JPQL query that runs on a specific database vendor.",
+      "To configure named database connections.",
+      "To map native Java types."
+    ],
+    "correctAnswer": "To define a native SQL query with a specific name that can be executed via the EntityManager.",
+    "topic": "JPQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is a stateless or stateful persistence context in JPA terminology?",
+    "options": [
+      "JPA persistence contexts are inherently stateful (acting as a transactional cache and unit of work); stateless persistence is not a native JPA concept.",
+      "Stateless contexts do not require transactions.",
+      "Stateful contexts persist data permanently without commits.",
+      "Stateless contexts allow direct JDBC access."
+    ],
+    "correctAnswer": "JPA persistence contexts are inherently stateful (acting as a transactional cache and unit of work); stateless persistence is not a native JPA concept.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What does the @SqlResultSetMapping annotation do?",
+    "options": [
+      "It maps the output of native SQL queries to entity instances, scalar values, or constructor results.",
+      "It maps SQL exceptions to JPA runtime exceptions.",
+      "It automatically creates database result sets.",
+      "It configures JDBC result set fetching sizes."
+    ],
+    "correctAnswer": "It maps the output of native SQL queries to entity instances, scalar values, or constructor results.",
+    "topic": "Mapping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the refresh() method on EntityManager?",
+    "options": [
+      "To reload the state of an entity instance from the database, overwriting any uncommitted local changes.",
+      "To commit the current transaction and start a new one.",
+      "To clear the L2 cache.",
+      "To refresh the database connection pool."
+    ],
+    "correctAnswer": "To reload the state of an entity instance from the database, overwriting any uncommitted local changes.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the detach() method on EntityManager?",
+    "options": [
+      "To remove an entity from the persistence context so changes to it are no longer tracked or synchronized.",
+      "To delete the entity from the database.",
+      "To close the entity manager.",
+      "To rollback the current transaction."
+    ],
+    "correctAnswer": "To remove an entity from the persistence context so changes to it are no longer tracked or synchronized.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "In JPQL, what is the difference between an INNER JOIN and a LEFT JOIN?",
+    "options": [
+      "INNER JOIN returns only entities that have matching associations; LEFT JOIN returns all entities from the left side regardless of whether they have a matching association.",
+      "LEFT JOIN is faster than INNER JOIN.",
+      "INNER JOIN can only be used with collections.",
+      "There is no difference in JPQL."
+    ],
+    "correctAnswer": "INNER JOIN returns only entities that have matching associations; LEFT JOIN returns all entities from the left side regardless of whether they have a matching association.",
+    "topic": "JPQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is a constructor expression in JPQL?",
+    "options": [
+      "A way to select and populate custom non-entity DTO classes directly in the SELECT clause (e.g., SELECT new com.example.DTO(e.id) FROM Entity e).",
+      "A way to instantiate entities with default constructor values.",
+      "A method to initialize entity listeners.",
+      "A technique for creating database sequences."
+    ],
+    "correctAnswer": "A way to select and populate custom non-entity DTO classes directly in the SELECT clause (e.g., SELECT new com.example.DTO(e.id) FROM Entity e).",
+    "topic": "JPQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the @MapKey annotation in JPA?",
+    "options": [
+      "To specify the property of the target entity to be used as the map key when mapping a java.util.Map relationship.",
+      "To define a primary key map.",
+      "To map composite keys.",
+      "To encrypt entity primary keys."
+    ],
+    "correctAnswer": "To specify the property of the target entity to be used as the map key when mapping a java.util.Map relationship.",
+    "topic": "Associations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the function of the @OrderColumn annotation?",
+    "options": [
+      "It maintains the persistent order of elements in a java.util.List collection by storing the index in a specified database column.",
+      "It sorts database query results automatically.",
+      "It orders primary key generation.",
+      "It creates an index on a database column."
+    ],
+    "correctAnswer": "It maintains the persistent order of elements in a java.util.List collection by storing the index in a specified database column.",
+    "topic": "Associations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the default transaction type specified in persistence.xml for Java SE environments?",
+    "options": [
+      "RESOURCE_LOCAL",
+      "JTA",
+      "CONTAINER",
+      "APPLICATION"
+    ],
+    "correctAnswer": "RESOURCE_LOCAL",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the default transaction type specified in persistence.xml for Java EE / Jakarta EE container-managed environments?",
+    "options": [
+      "JTA",
+      "RESOURCE_LOCAL",
+      "MANAGED",
+      "CONTAINER_TX"
+    ],
+    "correctAnswer": "JTA",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What does a pessimistic write lock (LockModeType.PESSIMISTIC_WRITE) typically translate to in SQL?",
+    "options": [
+      "SELECT ... FOR UPDATE",
+      "SELECT ... LOCK IN SHARE MODE",
+      "LOCK TABLE ... IN EXCLUSIVE MODE",
+      "SELECT ... FOR READ ONLY"
+    ],
+    "correctAnswer": "SELECT ... FOR UPDATE",
+    "topic": "Locking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What happens if you modify a managed entity's property within an active transaction without explicitly calling merge() or update()?",
+    "options": [
+      "The changes are automatically detected via dirty checking and synchronized to the database upon flush or commit.",
+      "The changes are ignored.",
+      "An exception is thrown.",
+      "You must call persist() again."
+    ],
+    "correctAnswer": "The changes are automatically detected via dirty checking and synchronized to the database upon flush or commit.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is dirty checking in JPA?",
+    "options": [
+      "The automatic mechanism by which the persistence context detects changes made to managed entities during a transaction and schedules SQL update statements.",
+      "A process that checks database tables for corrupt records.",
+      "A validation check on entity fields before insertion.",
+      "A tool to find unused entity mappings."
+    ],
+    "correctAnswer": "The automatic mechanism by which the persistence context detects changes made to managed entities during a transaction and schedules SQL update statements.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How can you pass named parameters into a JPQL query?",
+    "options": [
+      "Using the colon prefix, e.g., query.setParameter(\"name\", value)",
+      "Using question marks, e.g., query.setParameter(1, value)",
+      "Using dollar signs, e.g., ${name}",
+      "Using hash symbols, e.g., #name"
+    ],
+    "correctAnswer": "Using the colon prefix, e.g., query.setParameter(\"name\", value)",
+    "topic": "JPQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How do you pass positional parameters into a JPQL query?",
+    "options": [
+      "Using integer indexes, e.g., query.setParameter(1, value)",
+      "Using question marks with names",
+      "Using array indices",
+      "Positional parameters are not supported in JPA"
+    ],
+    "correctAnswer": "Using integer indexes, e.g., query.setParameter(1, value)",
+    "topic": "JPQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the @Converter annotation in JPA 2.1+?",
+    "options": [
+      "To convert custom Java attribute types to database column types and vice versa.",
+      "To convert JSON payloads into DTOs.",
+      "To convert JPQL queries into SQL.",
+      "To convert entity managers between persistence units."
+    ],
+    "correctAnswer": "To convert custom Java attribute types to database column types and vice versa.",
+    "topic": "Mapping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the @EntityListeners annotation?",
+    "options": [
+      "To specify callback listener classes containing lifecycle event methods for an entity.",
+      "To listen to HTTP requests arriving at the application server.",
+      "To listen for database connection drops.",
+      "To monitor persistence context size."
+    ],
+    "correctAnswer": "To specify callback listener classes containing lifecycle event methods for an entity.",
+    "topic": "Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What does setting spring.jpa.hibernate.ddl-auto=validate do in Spring Boot?",
+    "options": [
+      "Validates that the database schema matches the JPA entity mappings at startup, throwing an exception if there are mismatches.",
+      "Automatically drops and recreates the database schema.",
+      "Updates the schema incrementally.",
+      "Does nothing."
+    ],
+    "correctAnswer": "Validates that the database schema matches the JPA entity mappings at startup, throwing an exception if there are mismatches.",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the difference between GenerationType.AUTO and GenerationType.SEQUENCE?",
+    "options": [
+      "AUTO lets the JPA provider choose the generation strategy based on the database dialect; SEQUENCE explicitly uses a database sequence.",
+      "SEQUENCE is deprecated, AUTO is modern.",
+      "AUTO works only with MySQL, SEQUENCE works only with Oracle.",
+      "There is no difference."
+    ],
+    "correctAnswer": "AUTO lets the JPA provider choose the generation strategy based on the database dialect; SEQUENCE explicitly uses a database sequence.",
+    "topic": "Identifiers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of a persistence unit in JPA?",
+    "options": [
+      "A grouping of entity classes, configuration settings, and data source definitions defined by a persistence.xml file.",
+      "A single database transaction block.",
+      "An isolated thread pool for executing queries.",
+      "A collection of repositories."
+    ],
+    "correctAnswer": "A grouping of entity classes, configuration settings, and data source definitions defined by a persistence.xml file.",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Can an entity class have a non-default (parameterized) public constructor without a default (no-arg) constructor?",
+    "options": [
+      "No, JPA providers require a public or protected no-arg constructor to instantiate entities via reflection.",
+      "Yes, JPA uses constructor injection automatically.",
+      "Yes, as long as getters and setters are present.",
+      "Only if @Builder is used."
+    ],
+    "correctAnswer": "No, JPA providers require a public or protected no-arg constructor to instantiate entities via reflection.",
+    "topic": "Entities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the @AssociationOverride annotation?",
+    "options": [
+      "To override association mapping details (such as join columns or tables) inherited from a mapped superclass or embeddable.",
+      "To replace an entity with another entity entirely.",
+      "To change fetch types globally.",
+      "To override transaction boundaries."
+    ],
+    "correctAnswer": "To override association mapping details (such as join columns or tables) inherited from a mapped superclass or embeddable.",
+    "topic": "Associations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the @AttributeOverride annotation?",
+    "options": [
+      "To override column mapping details (such as column name or length) of attributes inherited from a mapped superclass or embeddable.",
+      "To override entity class names.",
+      "To override validation constraints.",
+      "To override primary key generation rules."
+    ],
+    "correctAnswer": "To override column mapping details (such as column name or length) of attributes inherited from a mapped superclass or embeddable.",
+    "topic": "Mapping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What happens when you invoke flush() on an EntityManager during a transaction?",
+    "options": [
+      "SQL statements corresponding to the current state of the persistence context are sent to the database, but the transaction is not yet committed.",
+      "The transaction is committed immediately.",
+      "All managed entities are detached.",
+      "The database rolls back automatically."
+    ],
+    "correctAnswer": "SQL statements corresponding to the current state of the persistence context are sent to the database, but the transaction is not yet committed.",
+    "topic": "EntityManager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Explain the concept of entity identity (equality) in JPA. When are two entity instances considered equal?",
+    "options": [
+      "When they are instances of the same entity class and have the same primary key value, regardless of whether they are the exact same object reference.",
+      "Only when they share the exact same memory reference (==).",
+      "When all their non-primary key fields match.",
+      "When they belong to the same persistence context."
+    ],
+    "correctAnswer": "When they are instances of the same entity class and have the same primary key value, regardless of whether they are the exact same object reference.",
+    "topic": "Entities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the precise mechanism behind bytecode enhancement in JPA providers like Hibernate?",
+    "options": [
+      "It modifies entity bytecode at load-time or build-time to intercept field accesses and mutations, enabling advanced lazy loading and dirty checking without proxy objects.",
+      "It compiles JPQL directly into native machine code.",
+      "It converts Java classes into XML configurations.",
+      "It generates database schemas automatically."
+    ],
+    "correctAnswer": "It modifies entity bytecode at load-time or build-time to intercept field accesses and mutations, enabling advanced lazy loading and dirty checking without proxy objects.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the JPA 2.2 / 3.0 Stream API support (getResultStream()) interact with JDBC cursors and memory management?",
+    "options": [
+      "It streams query results lazily, keeping a JDBC cursor open, which requires the stream to be consumed within an active transaction and closed (via try-with-resources) to prevent connection leaks.",
+      "It loads all results into memory first and then wraps them in a Java Stream.",
+      "It executes a new database query for every element consumed from the stream.",
+      "It buffers results in the L2 cache automatically."
+    ],
+    "correctAnswer": "It streams query results lazily, keeping a JDBC cursor open, which requires the stream to be consumed within an active transaction and closed (via try-with-resources) to prevent connection leaks.",
+    "topic": "JPQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the exact behavioral difference between FlushModeType.AUTO and FlushModeType.COMMIT?",
+    "options": [
+      "AUTO flushes the persistence context before query execution and transaction commit to ensure query results reflect pending changes; COMMIT flushes only at transaction commit time.",
+      "AUTO flushes on every method call; COMMIT never flushes.",
+      "AUTO is for reads, COMMIT is for writes.",
+      "There is no functional difference in modern JPA."
+    ],
+    "correctAnswer": "AUTO flushes the persistence context before query execution and transaction commit to ensure query results reflect pending changes; COMMIT flushes only at transaction commit time.",
+    "topic": "EntityManager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "In a bidirectional Many-to-One / One-to-Many relationship, why is it critical to manage both sides of the association in memory when modifying state?",
+    "options": [
+      "Because JPA manages database persistence via the owning side (Many side with @JoinColumn), but in-memory object graph consistency requires updating the inverse collection (One side) to avoid stale references within the same transaction.",
+      "Because failing to do so causes an immediate SQLException.",
+      "Because JPA throws a NullPointerException during flush.",
+      "Because the non-owning side cannot be saved."
+    ],
+    "correctAnswer": "Because JPA manages database persistence via the owning side (Many side with @JoinColumn), but in-memory object graph consistency requires updating the inverse collection (One side) to avoid stale references within the same transaction.",
+    "topic": "Associations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is a 'MultipleBagFetchException' in Hibernate/JPA, and under what conditions does it occur?",
+    "options": [
+      "It occurs when attempting to fetch multiple java.util.List (bag) collections simultaneously in a single JPQL query using JOIN FETCH, leading to a Cartesian product and unpredictable memory duplication.",
+      "It happens when a bag collection exceeds its maximum capacity.",
+      "It occurs when a Set is fetched alongside a List.",
+      "It is thrown when duplicate primary keys are inserted."
+    ],
+    "correctAnswer": "It occurs when attempting to fetch multiple java.util.List (bag) collections simultaneously in a single JPQL query using JOIN FETCH, leading to a Cartesian product and unpredictable memory duplication.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the persistence provider handle entity equality (equals() and hashCode()) when entities are uninitialized proxies?",
+    "options": [
+      "Relying on direct field access in equals() can trigger lazy loading or fail if fields are null on the proxy; best practice is to implement equals/hashCode using immutable business keys or identifier getters (which initialize the proxy safely).",
+      "Proxies override equals() to always return true.",
+      "Proxies cannot be used in HashSets.",
+      "Equality is determined solely by memory address."
+    ],
+    "correctAnswer": "Relying on direct field access in equals() can trigger lazy loading or fail if fields are null on the proxy; best practice is to implement equals/hashCode using immutable business keys or identifier getters (which initialize the proxy safely).",
+    "topic": "Entities",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the precise sequence of operations executed by the EntityManager during the commit phase of a transaction?",
+    "options": [
+      "1. Synchronize persistence context (flush), 2. Execute entity lifecycle callbacks (@PreUpdate/@PrePersist), 3. Execute SQL statements against JDBC connection, 4. Synchronize L2 cache, 5. Commit JDBC transaction.",
+      "1. Commit JDBC transaction, 2. Flush context, 3. Execute callbacks.",
+      "1. Clear persistence context, 2. Commit transaction, 3. Flush.",
+      "1. Execute SQL, 2. Flush, 3. Commit."
+    ],
+    "correctAnswer": "1. Synchronize persistence context (flush), 2. Execute entity lifecycle callbacks (@PreUpdate/@PrePersist), 3. Execute SQL statements against JDBC connection, 4. Synchronize L2 cache, 5. Commit JDBC transaction.",
+    "topic": "EntityManager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "Explain how `@IdClass` and `@EmbeddedId` differ in mapping composite primary keys.",
+    "options": [
+      "@IdClass uses a separate class whose fields are mirrored individually inside the entity class annotated with @Id; @EmbeddedId embeds an instance of the composite key class directly inside the entity using @EmbeddedId.",
+      "@EmbeddedId is deprecated in favor of @IdClass.",
+      "@IdClass does not support foreign keys.",
+      "@EmbeddedId cannot be used in JPQL queries."
+    ],
+    "correctAnswer": "@IdClass uses a separate class whose fields are mirrored individually inside the entity class annotated with @Id; @EmbeddedId embeds an instance of the composite key class directly inside the entity using @EmbeddedId.",
+    "topic": "Identifiers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the distinction between a shared (application-level) EntityManager and a transaction-scoped EntityManager?",
+    "options": [
+      "Transaction-scoped EntityManagers are bound to the active JTA transaction and closed/cleared when it ends; shared EntityManagers (like extended persistence contexts) span across multiple transactions, preserving managed state.",
+      "Transaction-scoped EntityManagers do not require transactions.",
+      "Shared EntityManagers can only be used in Java SE.",
+      "There is no functional distinction."
+    ],
+    "correctAnswer": "Transaction-scoped EntityManagers are bound to the active JTA transaction and closed/cleared when it ends; shared EntityManagers (like extended persistence contexts) span across multiple transactions, preserving managed state.",
+    "topic": "EntityManager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is a persistent bag, and how does it differ from a persistent set or list in JPA providers?",
+    "options": [
+      "A bag is an unordered collection that allows duplicate elements (mapped via java.util.List without @OrderColumn); unlike sets, adding elements to a bag does not require initializing or loading existing elements from the database.",
+      "A bag is a synchronized thread-safe collection.",
+      "A bag is identical to a java.util.Set.",
+      "A bag represents a database view."
+    ],
+    "correctAnswer": "A bag is an unordered collection that allows duplicate elements (mapped via java.util.List without @OrderColumn); unlike sets, adding elements to a bag does not require initializing or loading existing elements from the database.",
+    "topic": "Associations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the Criteria API handle multiselection (returning tuples or object arrays) compared to JPQL constructor expressions?",
+    "options": [
+      "CriteriaBuilder.tuple() or array() allows grouping multiple selection paths into a Tuple object or Object[], whereas JPQL uses 'SELECT new DTO(...)' to map directly to custom POJOs.",
+      "Criteria API cannot return multiple attributes.",
+      "JPQL cannot return object arrays.",
+      "Tuple results are automatically converted to JSON."
+    ],
+    "correctAnswer": "CriteriaBuilder.tuple() or array() allows grouping multiple selection paths into a Tuple object or Object[], whereas JPQL uses 'SELECT new DTO(...)' to map directly to custom POJOs.",
+    "topic": "Criteria API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What are entity graphs (@NamedEntityGraph), and how do they solve the fetching dilemma in JPA?",
+    "options": [
+      "They allow declaratively or programmatically defining graph templates that specify which fetch attributes should be EAGERly fetched for a specific query, overriding default lazy settings without modifying entity defaults or causing N+1 queries.",
+      "They generate graphical UI diagrams of database schemas.",
+      "They map entities to graph databases like Neo4j.",
+      "They are used exclusively for caching JPQL execution plans."
+    ],
+    "correctAnswer": "They allow declaratively or programmatically defining graph templates that specify which fetch attributes should be EAGERly fetched for a specific query, overriding default lazy settings without modifying entity defaults or causing N+1 queries.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the exact behavior of orphanRemoval = true versus cascade = CascadeType.REMOVE?",
+    "options": [
+      "orphanRemoval cascades deletes when a child is disassociated from the parent collection even without parent deletion; CascadeType.REMOVE cascades deletion only when the parent entity itself is deleted.",
+      "They are exact synonyms with no behavioral differences.",
+      "CascadeType.REMOVE disassociates children, while orphanRemoval deletes them.",
+      "orphanRemoval only works in One-to-One mappings."
+    ],
+    "correctAnswer": "orphanRemoval cascades deletes when a child is disassociated from the parent collection even without parent deletion; CascadeType.REMOVE cascades deletion only when the parent entity itself is deleted.",
+    "topic": "Associations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does optimistic locking handle collection updates (e.g., adding an item to a One-to-Many collection) when the @Version annotation is placed on the parent entity?",
+    "options": [
+      "In standard JPA, modifying a collection does not automatically increment the parent's @Version unless the collection is annotated with @OptimisticLock(excluded = false) or dirty checking detects collection modification (depending on provider implementation).",
+      "Collection updates automatically increment the version of all child records.",
+      "Optimistic locking is disabled for all collections.",
+      "It throws an OptimisticLockException immediately."
+    ],
+    "correctAnswer": "In standard JPA, modifying a collection does not automatically increment the parent's @Version unless the collection is annotated with @OptimisticLock(excluded = false) or dirty checking detects collection modification (depending on provider implementation).",
+    "topic": "Locking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose and mechanics of the @Access annotation in JPA?",
+    "options": [
+      "It specifies whether the persistence provider accesses entity state via fields (AccessType.FIELD) or property getter/setter methods (AccessType.PROPERTY), which can also be mixed per class or property.",
+      "It controls database access permissions and security roles.",
+      "It determines whether transaction access is read-only.",
+      "It configures thread access limits on the EntityManager."
+    ],
+    "correctAnswer": "It specifies whether the persistence provider accesses entity state via fields (AccessType.FIELD) or property getter/setter methods (AccessType.PROPERTY), which can also be mixed per class or property.",
+    "topic": "Mapping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is a 'StatelessSession' in Hibernate, and how does it differ from a standard JPA EntityManager?",
+    "options": [
+      "A StatelessSession provides a lower-level, non-transactional (in terms of persistence context) batch-processing API that bypasses the first-level cache, dirty checking, and lifecycle callbacks for maximum bulk insert/update throughput.",
+      "It is a standard JPA interface mandatory in all implementations.",
+      "It maintains an in-memory cache of all processed records.",
+      "It does not require JDBC connections."
+    ],
+    "correctAnswer": "A StatelessSession provides a lower-level, non-transactional (in terms of persistence context) batch-processing API that bypasses the first-level cache, dirty checking, and lifecycle callbacks for maximum bulk insert/update throughput.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the JPA provider resolve cascading merge operations when dealing with detached entities containing transient or newly created child instances?",
+    "options": [
+      "During merge(), the provider traverses the entity graph: existing managed counterparts are updated, detached entities are reattached, and transient/new child instances encountered are persisted (if CascadeType.MERGE or ALL is set).",
+      "It throws an EntityNotFoundException for transient children.",
+      "It ignores transient children entirely.",
+      "It converts all child instances to detached states."
+    ],
+    "correctAnswer": "During merge(), the provider traverses the entity graph: existing managed counterparts are updated, detached entities are reattached, and transient/new child instances encountered are persisted (if CascadeType.MERGE or ALL is set).",
+    "topic": "EntityManager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the role of metamodel classes (e.g., Entity_.class) in the JPA Criteria API, and how are they generated?",
+    "options": [
+      "They provide static metamodel representations of entity attributes, enabling compile-time type-safe criteria queries; they are typically generated automatically by an annotation processor (e.g., hibernate-jpamodelgen) during compilation.",
+      "They define database table indexes.",
+      "They are XML schema validation descriptors.",
+      "They represent compiled JPQL execution plans."
+    ],
+    "correctAnswer": "They provide static metamodel representations of entity attributes, enabling compile-time type-safe criteria queries; they are typically generated automatically by an annotation processor (e.g., hibernate-jpamodelgen) during compilation.",
+    "topic": "Criteria API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What happens to persistence context state when an unhandled exception occurs inside a container-managed transaction (CMT)?",
+    "options": [
+      "The JTA transaction is marked for rollback, and the container invalidates and discards the persistence context, forcing all managed entities to become detached and discarding un-flushed changes.",
+      "The persistence context is automatically flushed and committed.",
+      "Managed entities remain in the persistence context and can be reused.",
+      "The EntityManager instance is closed permanently."
+    ],
+    "correctAnswer": "The JTA transaction is marked for rollback, and the container invalidates and discards the persistence context, forcing all managed entities to become detached and discarding un-flushed changes.",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the @SqlResultSetMapping handle polymorphic query results when mapping native queries to entity inheritance hierarchies?",
+    "options": [
+      "Using @EntityResult combined with a discriminator column or explicit column mappings to instruct the provider which subclass entity to instantiate for each row.",
+      "It maps all rows to the base abstract class.",
+      "Polymorphic native queries are not supported in JPA.",
+      "It throws a PersistenceException."
+    ],
+    "correctAnswer": "Using @EntityResult combined with a discriminator column or explicit column mappings to instruct the provider which subclass entity to instantiate for each row.",
+    "topic": "Mapping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the precise effect of combining FetchType.LAZY with @OneToOne relationships mapped via @JoinColumn on the owning side?",
+    "options": [
+      "In standard JPA, @OneToOne owning side associations cannot be truly lazy unless bytecode enhancement is enabled, because the provider must determine whether the foreign key is null or points to a record to populate the proxy.",
+      "They become eagerly loaded automatically.",
+      "They throw a LazyInitializationException immediately upon entity load.",
+      "They require @MapsId to function correctly."
+    ],
+    "correctAnswer": "In standard JPA, @OneToOne owning side associations cannot be truly lazy unless bytecode enhancement is enabled, because the provider must determine whether the foreign key is null or points to a record to populate the proxy.",
+    "topic": "Associations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the function of the @MapsId annotation in JPA?",
+    "options": [
+      "It maps a derived primary key, specifying that the primary key of the current entity is taken directly from the primary key of a @OneToOne or @ManyToOne relationship attribute.",
+      "It maps map collection keys to entity IDs.",
+      "It generates auto-incremented UUIDs.",
+      "It overrides foreign key constraints."
+    ],
+    "correctAnswer": "It maps a derived primary key, specifying that the primary key of the current entity is taken directly from the primary key of a @OneToOne or @ManyToOne relationship attribute.",
+    "topic": "Identifiers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the architectural difference between second-level cache concurrency strategies (Transactional, ReadWrite, NonstrictReadWrite, ReadOnly)?",
+    "options": [
+      "They define how cache consistency is maintained against concurrent database transactions, ranging from strict distributed locking (Transactional) to eventual consistency or immutable caching (ReadOnly).",
+      "They determine how many database connections can be opened simultaneously.",
+      "They configure thread pool sizes for EntityManager factories.",
+      "They manage HTTP session replication."
+    ],
+    "correctAnswer": "They define how cache consistency is maintained against concurrent database transactions, ranging from strict distributed locking (Transactional) to eventual consistency or immutable caching (ReadOnly).",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does query cache interact with the second-level cache in JPA/Hibernate?",
+    "options": [
+      "The query cache stores only primary key identifiers (or scalar values) resulting from a query; when executed again, if underlying entity data has changed, entities are fetched from the L2 cache using those stored IDs.",
+      "The query cache stores full entity objects, bypassing L2 cache entirely.",
+      "Query cache requires transactions to be disabled.",
+      "Query cache caches raw JDBC result sets directly."
+    ],
+    "correctAnswer": "The query cache stores only primary key identifiers (or scalar values) resulting from a query; when executed again, if underlying entity data has changed, entities are fetched from the L2 cache using those stored IDs.",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the exact cause of a `LazyInitializationException`, and under what architectural pattern is it most frequently encountered?",
+    "options": [
+      "It occurs when attempting to access an uninitialized lazy association outside of an active persistence context / transaction, commonly seen in the 'Open Session in View' anti-pattern or when returning detached entities to controller/view layers.",
+      "It happens when database connections are exhausted.",
+      "It is thrown when an entity lacks a no-arg constructor.",
+      "It occurs during transaction commit failures."
+    ],
+    "correctAnswer": "It occurs when attempting to access an uninitialized lazy association outside of an active persistence context / transaction, commonly seen in the 'Open Session in View' anti-pattern or when returning detached entities to controller/view layers.",
+    "topic": "Associations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How do JPA callback methods behave when executed within a batch operation (e.g., bulk update via JPQL update statement)?",
+    "options": [
+      "JPQL bulk update/delete queries execute directly in the database and bypass the persistence context, meaning JPA lifecycle callback methods (@PreUpdate, etc.) and entity listeners are NOT invoked.",
+      "Lifecycle callbacks are executed for every affected row individually.",
+      "Bulk updates trigger automatic entity re-hydration and callback execution.",
+      "An exception is thrown if lifecycle callbacks are present on entities targeted by bulk queries."
+    ],
+    "correctAnswer": "JPQL bulk update/delete queries execute directly in the database and bypass the persistence context, meaning JPA lifecycle callback methods (@PreUpdate, etc.) and entity listeners are NOT invoked.",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the `@TargetEntity` annotation in JPA association mappings?",
+    "options": [
+      "To explicitly specify the target entity class of a collection or relationship when raw types or interfaces are used instead of generics.",
+      "To target a specific database table for insertion.",
+      "To specify which database dialect to use.",
+      "To configure polymorphic fetching."
+    ],
+    "correctAnswer": "To explicitly specify the target entity class of a collection or relationship when raw types or interfaces are used instead of generics.",
+    "topic": "Associations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does pessimistic locking with LockModeType.PESSIMISTIC_READ differ from PESSIMISTIC_WRITE?",
+    "options": [
+      "PESSIMISTIC_READ acquires a shared lock (e.g., SELECT ... LOCK IN SHARE MODE) allowing other transactions to read but not update the locked data; PESSIMISTIC_WRITE acquires an exclusive lock preventing both reads and writes.",
+      "PESSIMISTIC_READ is for read-only databases; PESSIMISTIC_WRITE is for updates.",
+      "PESSIMISTIC_READ causes deadlocks instantly.",
+      "There is no difference in database execution."
+    ],
+    "correctAnswer": "PESSIMISTIC_READ acquires a shared lock (e.g., SELECT ... LOCK IN SHARE MODE) allowing other transactions to read but not update the locked data; PESSIMISTIC_WRITE acquires an exclusive lock preventing both reads and writes.",
+    "topic": "Locking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the implication of using `ConstraintMode.NO_CONSTRAINT` in foreign key declarations (@ForeignKey)?",
+    "options": [
+      "It instructs the schema generation tool to create entity mappings and relationships without generating actual foreign key constraints in the underlying database DDL.",
+      "It disables validation checks in Java code.",
+      "It prevents null pointer exceptions during entity persistence.",
+      "It forces database constraints to be checked asynchronously."
+    ],
+    "correctAnswer": "It instructs the schema generation tool to create entity mappings and relationships without generating actual foreign key constraints in the underlying database DDL.",
+    "topic": "Mapping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the JPA provider manage persistence context synchronization when an extended persistence context is injected into a stateless session bean (SLSB)?",
+    "options": [
+      "JPA specification prohibits using extended persistence contexts in stateless session beans because SLSB instances are not bound to a conversational lifecycle, resulting in a DeploymentException or PersistenceException.",
+      "Extended persistence contexts convert SLSBs into stateful session beans automatically.",
+      "The context is cleared after every method invocation.",
+      "It functions identically to transaction-scoped contexts."
+    ],
+    "correctAnswer": "JPA specification prohibits using extended persistence contexts in stateless session beans because SLSB instances are not bound to a conversational lifecycle, resulting in a DeploymentException or PersistenceException.",
+    "topic": "EntityManager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the exact behavioral difference between `EntityManager.lock(entity, LockModeType.OPTIMISTIC)` and having a `@Version` field alone?",
+    "options": [
+      "Explicitly calling em.lock() forces a version check and potential increment even if the entity itself was not modified in the persistence context during the current transaction.",
+      "It converts optimistic locking into pessimistic locking.",
+      "It disables version checking entirely.",
+      "It locks the database table exclusively."
+    ],
+    "correctAnswer": "Explicitly calling em.lock() forces a version check and potential increment even if the entity itself was not modified in the persistence context during the current transaction.",
+    "topic": "Locking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is a 'cartesian product problem' in JPA fetching, and how does it manifest?",
+    "options": [
+      "When fetching multiple collection associations simultaneously via JOIN FETCH or EAGER loading, the resulting SQL cross join multiplies result rows exponentially, causing severe memory bloat and performance degradation.",
+      "It occurs when multiplying entity primary keys during insertion.",
+      "It is a math error in JPQL aggregate functions.",
+      "It happens when database tables lack primary keys."
+    ],
+    "correctAnswer": "When fetching multiple collection associations simultaneously via JOIN FETCH or EAGER loading, the resulting SQL cross join multiplies result rows exponentially, causing severe memory bloat and performance degradation.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does `@DiscriminatorFormula` work in single table inheritance hierarchies?",
+    "options": [
+      "It allows defining a SQL expression or formula instead of a static column name to determine the discriminator value used to instantiate the correct subclass entity.",
+      "It calculates entity primary keys dynamically.",
+      "It generates database triggers automatically.",
+      "It computes version numbers for optimistic locking."
+    ],
+    "correctAnswer": "It allows defining a SQL expression or formula instead of a static column name to determine the discriminator value used to instantiate the correct subclass entity.",
+    "topic": "Inheritance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the purpose of the `jakarta.persistence.lock.timeout` query hint?",
+    "options": [
+      "To specify the maximum milliseconds the database should wait to acquire a pessimistic lock before throwing a lock timeout exception.",
+      "To set the query execution timeout limit.",
+      "To configure transaction timeout limits in JTA.",
+      "To control second-level cache expiration time."
+    ],
+    "correctAnswer": "To specify the maximum milliseconds the database should wait to acquire a pessimistic lock before throwing a lock timeout exception.",
+    "topic": "Locking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the JPA provider handle entity state transitions when an entity with a generated primary key is persisted, cleared, and re-merged?",
+    "options": [
+      "After clear(), the entity is detached; re-merging copies its state into a new managed instance, issuing an SQL INSERT if the ID was unmanaged/null or an UPDATE if the ID is recognized as persistent.",
+      "It always issues a DELETE followed by an INSERT.",
+      "It throws an IllegalStateException.",
+      "It treats the entity as transient and fails."
+    ],
+    "correctAnswer": "After clear(), the entity is detached; re-merging copies its state into a new managed instance, issuing an SQL INSERT if the ID was unmanaged/null or an UPDATE if the ID is recognized as persistent.",
+    "topic": "EntityManager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the underlying mechanism of attribute converters (`@Converter(autoApply = true)`) regarding null values?",
+    "options": [
+      "By default, standard attribute converters receive and return null values unless overridden; providers do not automatically skip converter execution for nulls unless specified otherwise.",
+      "Converters never receive null values.",
+      "Converters throw NullPointerException on null attributes.",
+      "Null values are converted to empty strings automatically."
+    ],
+    "correctAnswer": "By default, standard attribute converters receive and return null values unless overridden; providers do not automatically skip converter execution for nulls unless specified otherwise.",
+    "topic": "Mapping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How do JPQL subqueries correlate with outer query variables, and what are the limitations regarding collection properties?",
+    "options": [
+      "Correlated subqueries reference outer query variables in the WHERE clause (e.g., WHERE e.salary > (SELECT AVG(sub.salary) FROM Sub e sub WHERE sub.dept = e.dept)); collections in subqueries require explicit joining or existential operators like MEMBER OF.",
+      "Subqueries cannot reference outer variables.",
+      "Subqueries must be written in native SQL.",
+      "Collection properties cannot be used in subqueries."
+    ],
+    "correctAnswer": "Correlated subqueries reference outer query variables in the WHERE clause (e.g., WHERE e.salary > (SELECT AVG(sub.salary) FROM Sub e sub WHERE sub.dept = e.dept)); collections in subqueries require explicit joining or existential operators like MEMBER OF.",
+    "topic": "JPQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the exact effect of setting `jakarta.persistence.query.timeout` query hint versus JDBC statement timeout?",
+    "options": [
+      "JPA query hint sets the timeout at the JPA abstraction layer (often translated to Statement.setQueryTimeout under the hood by the provider), aborting query execution if it exceeds the specified duration.",
+      "JPA query hints only work in Java SE environments.",
+      "JDBC timeouts apply to transactions, JPA query timeouts apply to connections.",
+      "There is no difference."
+    ],
+    "correctAnswer": "JPA query hint sets the timeout at the JPA abstraction layer (often translated to Statement.setQueryTimeout under the hood by the provider), aborting query execution if it exceeds the specified duration.",
+    "topic": "JPQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How does the `jakarta.persistence.cache.sharedMode` property in persistence.xml control entity caching behavior?",
+    "options": [
+      "It dictates the caching strategy across the persistence unit, with modes like ALL (cache all entities), NONE (disable cache), ENABLE_SELECTIVE (cache only entities marked with @Cacheable), and DISABLE_SELECTIVE.",
+      "It configures distributed cache node clustering.",
+      "It controls query result caching exclusively.",
+      "It sets the maximum cache memory size."
+    ],
+    "correctAnswer": "It dictates the caching strategy across the persistence unit, with modes like ALL (cache all entities), NONE (disable cache), ENABLE_SELECTIVE (cache only entities marked with @Cacheable), and DISABLE_SELECTIVE.",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "What is the precise role of the `EntityManagerFactoryBuilder` in Spring-managed JPA bootstrapping?",
+    "options": [
+      "It provides a fluent builder API to construct a customized EntityManagerFactory bean by combining DataSource, persistence unit definitions, vendor-specific JPA properties, and packages to scan.",
+      "It builds database connection pools directly.",
+      "It compiles JPQL queries at startup.",
+      "It generates database migration scripts."
+    ],
+    "correctAnswer": "It provides a fluent builder API to construct a customized EntityManagerFactory bean by combining DataSource, persistence unit definitions, vendor-specific JPA properties, and packages to scan.",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "JPA",
+    "question": "How do lifecycle events interact with cascading operations during entity persistence graphs?",
+    "options": [
+      "Lifecycle callbacks (@PrePersist, etc.) are triggered recursively for all cascaded child entities in the order they are processed within the persistence context during flush or commit operations.",
+      "Callbacks are only triggered for the root parent entity.",
+      "Cascading operations bypass all lifecycle callbacks.",
+      "Callbacks are executed asynchronously in background threads."
+    ],
+    "correctAnswer": "Lifecycle callbacks (@PrePersist, etc.) are triggered recursively for all cascaded child entities in the order they are processed within the persistence context during flush or commit operations.",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

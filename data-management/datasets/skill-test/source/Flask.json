@@ -1,0 +1,2018 @@
+[
+  {
+    "skillName": "Flask",
+    "question": "What is Flask?",
+    "options": [
+      "A micro web framework for Python",
+      "A relational database management system",
+      "A JavaScript frontend library",
+      "An operating system kernel"
+    ],
+    "correctAnswer": "A micro web framework for Python",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which Python library is Flask built on top of?",
+    "options": [
+      "Werkzeug and Jinja2",
+      "Django and NumPy",
+      "Pandas and SciPy",
+      "Twisted and CherryPy"
+    ],
+    "correctAnswer": "Werkzeug and Jinja2",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you create a basic Flask application instance?",
+    "options": [
+      "app = Flask(__name__)",
+      "app = create_app()",
+      "app = WebApp()",
+      "flask = Flask.init()"
+    ],
+    "correctAnswer": "app = Flask(__name__)",
+    "topic": "Application Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which decorator is typically used to define a route in Flask?",
+    "options": [
+      "@app.route()",
+      "@flask.route()",
+      "@app.map()",
+      "@route.def()"
+    ],
+    "correctAnswer": "@app.route()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What method is used to run a local development server in Flask?",
+    "options": [
+      "app.run()",
+      "app.start()",
+      "flask.run()",
+      "app.serve()"
+    ],
+    "correctAnswer": "app.run()",
+    "topic": "Server",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the default port on which a Flask development server runs?",
+    "options": [
+      "5000",
+      "8000",
+      "8080",
+      "3000"
+    ],
+    "correctAnswer": "5000",
+    "topic": "Server",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which object represents incoming request data in Flask?",
+    "options": [
+      "request",
+      "response",
+      "session",
+      "g"
+    ],
+    "correctAnswer": "request",
+    "topic": "Request Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you access query string parameters sent via GET in Flask?",
+    "options": [
+      "request.args",
+      "request.form",
+      "request.values",
+      "request.files"
+    ],
+    "correctAnswer": "request.args",
+    "topic": "Request Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you access form data submitted via POST in Flask?",
+    "options": [
+      "request.form",
+      "request.args",
+      "request.data",
+      "request.query"
+    ],
+    "correctAnswer": "request.form",
+    "topic": "Request Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which function is used to render HTML templates in Flask?",
+    "options": [
+      "render_template()",
+      "include_template()",
+      "load_template()",
+      "display_template()"
+    ],
+    "correctAnswer": "render_template()",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Where does Flask look for template files by default?",
+    "options": [
+      "templates folder",
+      "views folder",
+      "html folder",
+      "public folder"
+    ],
+    "correctAnswer": "templates folder",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Where does Flask look for static files (like CSS and JS) by default?",
+    "options": [
+      "static folder",
+      "assets folder",
+      "public folder",
+      "resources folder"
+    ],
+    "correctAnswer": "static folder",
+    "topic": "Static Files",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What template engine does Flask use by default?",
+    "options": [
+      "Jinja2",
+      "Mako",
+      "Jinja1",
+      "Django Templates"
+    ],
+    "correctAnswer": "Jinja2",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you generate URLs for specific functions in Flask?",
+    "options": [
+      "url_for()",
+      "get_url()",
+      "route_url()",
+      "link_for()"
+    ],
+    "correctAnswer": "url_for()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which function redirects a user to a different endpoint or URL in Flask?",
+    "options": [
+      "redirect()",
+      "forward()",
+      "transfer()",
+      "jump()"
+    ],
+    "correctAnswer": "redirect()",
+    "topic": "Response",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you abort a request with a specific HTTP status code (e.g., 404)?",
+    "options": [
+      "abort(404)",
+      "raise(404)",
+      "error(404)",
+      "stop(404)"
+    ],
+    "correctAnswer": "abort(404)",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of the `session` object in Flask?",
+    "options": [
+      "To store user-specific data across requests securely using cookies",
+      "To manage database connections",
+      "To cache static files",
+      "To log server errors"
+    ],
+    "correctAnswer": "To store user-specific data across requests securely using cookies",
+    "topic": "Sessions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What configuration setting is mandatory for using the Flask `session` object?",
+    "options": [
+      "SECRET_KEY",
+      "DEBUG",
+      "DATABASE_URI",
+      "SESSION_TIMEOUT"
+    ],
+    "correctAnswer": "SECRET_KEY",
+    "topic": "Sessions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you enable debug mode in a Flask application via app.run?",
+    "options": [
+      "app.run(debug=True)",
+      "app.run(mode='debug')",
+      "app.run(development=True)",
+      "app.run(verbose=True)"
+    ],
+    "correctAnswer": "app.run(debug=True)",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which HTTP methods are allowed by default on a Flask route if none are specified?",
+    "options": [
+      "GET",
+      "POST",
+      "GET and POST",
+      "ALL"
+    ],
+    "correctAnswer": "GET",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you specify multiple allowed HTTP methods for a single route in Flask?",
+    "options": [
+      "methods=['GET', 'POST']",
+      "method='GET, POST'",
+      "methods=('GET', 'POST')",
+      "allowed=['GET', 'POST']"
+    ],
+    "correctAnswer": "methods=['GET', 'POST']",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What Python module provides command-line integration for running Flask apps?",
+    "options": [
+      "flask (via flask run)",
+      "python-runner",
+      "wsgi-cli",
+      "flask-shell"
+    ],
+    "correctAnswer": "flask (via flask run)",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What environment variable must be set to tell the `flask` CLI which file to run?",
+    "options": [
+      "FLASK_APP",
+      "FLASK_RUN",
+      "PYTHON_APP",
+      "FLASK_FILE"
+    ],
+    "correctAnswer": "FLASK_APP",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you access uploaded files in a Flask request?",
+    "options": [
+      "request.files",
+      "request.uploads",
+      "request.media",
+      "request.binary"
+    ],
+    "correctAnswer": "request.files",
+    "topic": "File Uploads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What method is called on an uploaded file object to save it to disk?",
+    "options": [
+      "save()",
+      "write()",
+      "store()",
+      "dump()"
+    ],
+    "correctAnswer": "save()",
+    "topic": "File Uploads",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which built-in Flask object is used to store data for the duration of a single request?",
+    "options": [
+      "g",
+      "request",
+      "session",
+      "local"
+    ],
+    "correctAnswer": "g",
+    "topic": "Contexts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What are the two core contexts in Flask?",
+    "options": [
+      "Application context and Request context",
+      "Server context and Client context",
+      "Session context and Global context",
+      "Template context and View context"
+    ],
+    "correctAnswer": "Application context and Request context",
+    "topic": "Contexts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which decorator is used to register a function to run before each request?",
+    "options": [
+      "@app.before_request",
+      "@app.pre_request",
+      "@app.before_run",
+      "@app.setup_request"
+    ],
+    "correctAnswer": "@app.before_request",
+    "topic": "Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which decorator is used to register a function to run after each request?",
+    "options": [
+      "@app.after_request",
+      "@app.post_request",
+      "@app.end_request",
+      "@app.teardown_request"
+    ],
+    "correctAnswer": "@app.after_request",
+    "topic": "Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you define a variable part in a Flask route URL?",
+    "options": [
+      "<variable_name>",
+      "{variable_name}",
+      ":variable_name",
+      "[variable_name]"
+    ],
+    "correctAnswer": "<variable_name>",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the default data type of a variable passed in a Flask route?",
+    "options": [
+      "string",
+      "int",
+      "float",
+      "path"
+    ],
+    "correctAnswer": "string",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you specify an integer converter for a route variable in Flask?",
+    "options": [
+      "<int:variable_name>",
+      "<integer:variable_name>",
+      "<number:variable_name>",
+      "<digit:variable_name>"
+    ],
+    "correctAnswer": "<int:variable_name>",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which function converts a Python dictionary or list into a JSON response in Flask?",
+    "options": [
+      "jsonify()",
+      "to_json()",
+      "json_encode()",
+      "make_json()"
+    ],
+    "correctAnswer": "jsonify()",
+    "topic": "JSON",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is Werkzeug?",
+    "options": [
+      "A WSGI utility library for Python",
+      "An ORM for Flask",
+      "A template engine",
+      "A CSS framework"
+    ],
+    "correctAnswer": "A WSGI utility library for Python",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What does WSGI stand for in Python web development?",
+    "options": [
+      "Web Server Gateway Interface",
+      "Web Service Gateway Integration",
+      "Web Standard General Interface",
+      "Web Server Global Infrastructure"
+    ],
+    "correctAnswer": "Web Server Gateway Interface",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you set a cookie on a response in Flask?",
+    "options": [
+      "response.set_cookie('key', 'value')",
+      "response.cookies['key'] = 'value'",
+      "session.set_cookie('key', 'value')",
+      "request.set_cookie('key', 'value')"
+    ],
+    "correctAnswer": "response.set_cookie('key', 'value')",
+    "topic": "Cookies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you read a cookie from a request in Flask?",
+    "options": [
+      "request.cookies.get('key')",
+      "request.get_cookie('key')",
+      "session.get('key')",
+      "request.cookie['key']"
+    ],
+    "correctAnswer": "request.cookies.get('key')",
+    "topic": "Cookies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which decorator is used to handle specific HTTP error codes globally in Flask?",
+    "options": [
+      "@app.errorhandler()",
+      "@app.catch_error()",
+      "@app.handle_exception()",
+      "@app.error()"
+    ],
+    "correctAnswer": "@app.errorhandler()",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the primary purpose of Flask extensions?",
+    "options": [
+      "To add specific functionality like database integration, authentication, etc.",
+      "To replace Jinja2",
+      "To compile Python code to C",
+      "To manage system packages"
+    ],
+    "correctAnswer": "To add specific functionality like database integration, authentication, etc.",
+    "topic": "Extensions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you install Flask using pip?",
+    "options": [
+      "pip install Flask",
+      "pip get Flask",
+      "pip add Flask",
+      "install flask"
+    ],
+    "correctAnswer": "pip install Flask",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What object represents the current request headers in Flask?",
+    "options": [
+      "request.headers",
+      "request.meta",
+      "request.environ",
+      "request.head"
+    ],
+    "correctAnswer": "request.headers",
+    "topic": "Request Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the return type of a standard view function in Flask?",
+    "options": [
+      "Any object that can be converted to a response (str, tuple, Response)",
+      "Only valid HTML strings",
+      "Only Response objects",
+      "Only JSON dictionaries"
+    ],
+    "correctAnswer": "Any object that can be converted to a response (str, tuple, Response)",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you pass variables from Python to a Jinja2 template in `render_template`?",
+    "options": [
+      "render_template('index.html', user=user)",
+      "render_template('index.html', {'user': user})",
+      "render_template('index.html', context=user)",
+      "render_template('index.html').set(user=user)"
+    ],
+    "correctAnswer": "render_template('index.html', user=user)",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which syntax is used in Jinja2 templates to output a variable's value?",
+    "options": [
+      "{{ variable }}",
+      "{% variable %}",
+      "{# variable #}",
+      "${ variable }"
+    ],
+    "correctAnswer": "{{ variable }}",
+    "topic": "Jinja2",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which syntax is used in Jinja2 templates for control structures like loops or conditionals?",
+    "options": [
+      "{% ... %}",
+      "{{ ... }}",
+      "{# ... #}",
+      "$[ ... ]"
+    ],
+    "correctAnswer": "{% ... %}",
+    "topic": "Jinja2",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Which syntax is used in Jinja2 templates for comments?",
+    "options": [
+      "{# ... #}",
+      "{% ... %}",
+      "{{ ... }}",
+      "<!-- ... -->"
+    ],
+    "correctAnswer": "{# ... #}",
+    "topic": "Jinja2",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What extension is commonly used for SQLAlchemy integration in Flask?",
+    "options": [
+      "Flask-SQLAlchemy",
+      "Flask-DB",
+      "SQLAlchemy-Flask",
+      "Flask-ORM"
+    ],
+    "correctAnswer": "Flask-SQLAlchemy",
+    "topic": "Databases",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What extension is commonly used for user authentication in Flask?",
+    "options": [
+      "Flask-Login",
+      "Flask-Auth",
+      "Flask-User",
+      "Flask-Security"
+    ],
+    "correctAnswer": "Flask-Login",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you start an interactive Python shell with the Flask application context loaded?",
+    "options": [
+      "flask shell",
+      "python -m flask.shell",
+      "flask console",
+      "python flask_shell.py"
+    ],
+    "correctAnswer": "flask shell",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What does the `__name__` argument passed to the Flask class represent?",
+    "options": [
+      "The name of the current module or package",
+      "The name of the database",
+      "The title of the website",
+      "The server IP address"
+    ],
+    "correctAnswer": "The name of the current module or package",
+    "topic": "Application Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of Blueprints in Flask?",
+    "options": [
+      "To organize a Flask application into modular components and blueprints",
+      "To generate PDF blueprints of the database",
+      "To design UI wireframes",
+      "To compile templates faster"
+    ],
+    "correctAnswer": "To organize a Flask application into modular components and blueprints",
+    "topic": "Blueprints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you register a Blueprint named `admin_bp` to your main Flask app?",
+    "options": [
+      "app.register_blueprint(admin_bp)",
+      "app.add_blueprint(admin_bp)",
+      "admin_bp.init_app(app)",
+      "app.blueprint(admin_bp)"
+    ],
+    "correctAnswer": "app.register_blueprint(admin_bp)",
+    "topic": "Blueprints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you push an application context manually in Flask?",
+    "options": [
+      "with app.app_context():",
+      "app.push_context()",
+      "app.context().push()",
+      "with app.context():"
+    ],
+    "correctAnswer": "with app.app_context():",
+    "topic": "Contexts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "When is a request context automatically popped in Flask?",
+    "options": [
+      "When the request handling is finished",
+      "When the app stops running",
+      "When an error occurs",
+      "When session expires"
+    ],
+    "correctAnswer": "When the request handling is finished",
+    "topic": "Contexts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the difference between `request.args` and `request.form`?",
+    "options": [
+      "args holds URL query parameters, form holds POST body form data",
+      "args holds POST data, form holds GET data",
+      "args is read-only, form is read-write",
+      "args is for JSON, form is for HTML"
+    ],
+    "correctAnswer": "args holds URL query parameters, form holds POST body form data",
+    "topic": "Request Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you access JSON data sent in the body of an incoming POST request?",
+    "options": [
+      "request.get_json()",
+      "request.json_data",
+      "request.json()",
+      "request.parse_json()"
+    ],
+    "correctAnswer": "request.get_json()",
+    "topic": "Request Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What happens if a client sends invalid JSON and you call `request.get_json()` without arguments?",
+    "options": [
+      "It returns a 400 Bad Request error automatically",
+      "It returns None",
+      "It raises a JSONDecodeError",
+      "It returns an empty dictionary"
+    ],
+    "correctAnswer": "It returns a 400 Bad Request error automatically",
+    "topic": "Request Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you implement a custom route converter in Flask?",
+    "options": [
+      "Subclass BaseConverter and register it in app.url_map.converters",
+      "Write a decorator and attach it to app",
+      "Use custom Blueprint routers",
+      "Override app.route()"
+    ],
+    "correctAnswer": "Subclass BaseConverter and register it in app.url_map.converters",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of the `make_response()` function in Flask?",
+    "options": [
+      "To create a response object so you can modify headers or status codes before returning",
+      "To render a template into a string",
+      "To generate JSON payloads",
+      "To trigger client-side redirects"
+    ],
+    "correctAnswer": "To create a response object so you can modify headers or status codes before returning",
+    "topic": "Response",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you return a custom HTTP status code along with a string message from a view?",
+    "options": [
+      "return 'Not Found', 404",
+      "return make_response('Not Found', 404)",
+      "return abort(404, 'Not Found')",
+      "return Response('Not Found', status=404)"
+    ],
+    "correctAnswer": "return 'Not Found', 404",
+    "topic": "Response",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What design pattern is commonly used with Flask extensions for app initialization?",
+    "options": [
+      "The Factory Pattern (init_app)",
+      "The Singleton Pattern",
+      "The Observer Pattern",
+      "The Prototype Pattern"
+    ],
+    "correctAnswer": "The Factory Pattern (init_app)",
+    "topic": "Application Factory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is an application factory function?",
+    "options": [
+      "A function that creates, configures, and returns a Flask application instance",
+      "A function that generates database migrations",
+      "A factory class for creating requests",
+      "A tool to build Docker images for Flask"
+    ],
+    "correctAnswer": "A function that creates, configures, and returns a Flask application instance",
+    "topic": "Application Factory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you load configuration from a Python file in Flask?",
+    "options": [
+      "app.config.from_pyfile('config.py')",
+      "app.config.load('config.py')",
+      "app.config.from_object('config')",
+      "app.config.read('config.py')"
+    ],
+    "correctAnswer": "app.config.from_pyfile('config.py')",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you load configuration from environment variables with a specific prefix in Flask?",
+    "options": [
+      "app.config.from_envvar() or using FLASK_ prefix",
+      "app.config.load_env()",
+      "app.load_environment()",
+      "app.config.from_os()"
+    ],
+    "correctAnswer": "app.config.from_envvar() or using FLASK_ prefix",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is session data serialization format used by default in Flask?",
+    "options": [
+      "JSON (via itsdangerous and JSON dumps/loads)",
+      "Pickle",
+      "YAML",
+      "XML"
+    ],
+    "correctAnswer": "JSON (via itsdangerous and JSON dumps/loads)",
+    "topic": "Sessions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What library does Flask use internally to sign cookies and provide cryptographic tokens?",
+    "options": [
+      "itsdangerous",
+      "cryptography",
+      "PyJWT",
+      "hashlib"
+    ],
+    "correctAnswer": "itsdangerous",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you protect a Flask route against CSRF attacks?",
+    "options": [
+      "Using an extension like Flask-WTF",
+      "Flask does it automatically on all routes",
+      "Using request.csrf_token",
+      "Setting app.config['CSRF'] = True"
+    ],
+    "correctAnswer": "Using an extension like Flask-WTF",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of the `g` object in Flask?",
+    "options": [
+      "A general namespace for sharing data during a single request lifecycle",
+      "To store global application variables across all users and threads",
+      "To manage database global locks",
+      "To store global configuration settings"
+    ],
+    "correctAnswer": "A general namespace for sharing data during a single request lifecycle",
+    "topic": "Contexts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the difference between `before_request` and `before_first_request` (deprecated in recent versions)?",
+    "options": [
+      "before_request runs before every request; before_first_request ran only before the first request",
+      "before_request is for admin routes only",
+      "There is no difference",
+      "before_request runs after server startup"
+    ],
+    "correctAnswer": "before_request runs before every request; before_first_request ran only before the first request",
+    "topic": "Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you teardown database connections or clean up resources after a request?",
+    "options": [
+      "@app.teardown_request or @app.teardown_appcontext",
+      "@app.after_request",
+      "@app.cleanup_request",
+      "@app.close_request"
+    ],
+    "correctAnswer": "@app.teardown_request or @app.teardown_appcontext",
+    "topic": "Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you stream a large response in Flask?",
+    "options": [
+      "Return a generator function inside the response",
+      "Use app.stream()",
+      "Use request.stream",
+      "Return a file object directly"
+    ],
+    "correctAnswer": "Return a generator function inside the response",
+    "topic": "Response",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What function allows sending files (like downloads) from the filesystem in Flask?",
+    "options": [
+      "send_file()",
+      "send_from_directory()",
+      "Both send_file() and send_from_directory()",
+      "download_file()"
+    ],
+    "correctAnswer": "Both send_file() and send_from_directory()",
+    "topic": "File Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What security risk does `send_from_directory()` mitigate compared to `send_file()`?",
+    "options": [
+      "Path traversal attacks (directory traversal)",
+      "SQL Injection",
+      "Cross-Site Scripting (XSS)",
+      "Remote Code Execution"
+    ],
+    "correctAnswer": "Path traversal attacks (directory traversal)",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you add a custom Jinja2 filter to your Flask application?",
+    "options": [
+      "app.jinja_env.filters['my_filter'] = my_func",
+      "@app.template_filter()",
+      "Both app.jinja_env.filters[...] and @app.template_filter()",
+      "app.add_filter()"
+    ],
+    "correctAnswer": "Both app.jinja_env.filters[...] and @app.template_filter()",
+    "topic": "Jinja2",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you add a custom Jinja2 global function to your Flask application?",
+    "options": [
+      "app.jinja_env.globals['my_func'] = my_func",
+      "@app.template_global()",
+      "Both app.jinja_env.globals[...] and @app.template_global()",
+      "app.add_global()"
+    ],
+    "correctAnswer": "Both app.jinja_env.globals[...] and @app.template_global()",
+    "topic": "Jinja2",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is `url_for('static', filename='style.css')` used for?",
+    "options": [
+      "Generating the correct URL for static assets with cache-busting support",
+      "Reading the style.css file content",
+      "Compiling CSS files",
+      "Injecting inline CSS into templates"
+    ],
+    "correctAnswer": "Generating the correct URL for static assets with cache-busting support",
+    "topic": "Static Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How can you pass extra keyword arguments to `url_for()` for a route that takes variables?",
+    "options": [
+      "url_for('view_func', id=5)",
+      "url_for('view_func', {'id': 5})",
+      "url_for('view_func?id=5')",
+      "url_for('view_func', [5])"
+    ],
+    "correctAnswer": "url_for('view_func', id=5)",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of flashing messages in Flask (`flash()`)?",
+    "options": [
+      "To record a message at the end of a request to be accessed and displayed on the next request",
+      "To flash the server terminal output",
+      "To send flash notifications via WebSockets",
+      "To display JavaScript alert popups"
+    ],
+    "correctAnswer": "To record a message at the end of a request to be accessed and displayed on the next request",
+    "topic": "Messaging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you retrieve flashed messages in a Jinja2 template?",
+    "options": [
+      "get_flashed_messages()",
+      "request.flashed_messages()",
+      "session.get_flashed()",
+      "flashes()"
+    ],
+    "correctAnswer": "get_flashed_messages()",
+    "topic": "Messaging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you test Flask applications?",
+    "options": [
+      "Using Flask's built-in test client (`app.test_client()`)",
+      "Using unittest or pytest directly on view functions",
+      "Using Selenium only",
+      "Using Postman exclusively"
+    ],
+    "correctAnswer": "Using Flask's built-in test client (`app.test_client()`)",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you send a POST request with JSON data using Flask's test client?",
+    "options": [
+      "client.post('/url', json={'key': 'value'})",
+      "client.post('/url', data={'key': 'value'})",
+      "client.post_json('/url', {'key': 'value'})",
+      "client.send_json('/url', {'key': 'value'})"
+    ],
+    "correctAnswer": "client.post('/url', json={'key': 'value'})",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is a WSGI server used for in production with Flask?",
+    "options": [
+      "To serve Flask applications concurrently, securely, and efficiently (e.g., Gunicorn, uWSGI)",
+      "To compile Flask into binary executables",
+      "To manage frontend assets",
+      "To handle database migrations"
+    ],
+    "correctAnswer": "To serve Flask applications concurrently, securely, and efficiently (e.g., Gunicorn, uWSGI)",
+    "topic": "Deployment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Why is the built-in Flask development server not recommended for production?",
+    "options": [
+      "It is not designed to be efficient, secure, or handle high concurrency",
+      "It only supports Python 2",
+      "It does not support routing",
+      "It does not support HTML rendering"
+    ],
+    "correctAnswer": "It is not designed to be efficient, secure, or handle high concurrency",
+    "topic": "Deployment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you handle method-based views (Class-Based Views) in Flask?",
+    "options": [
+      "By subclassing `flask.views.MethodView`",
+      "By subclassing `flask.views.View`",
+      "Both MethodView and View",
+      "Using `@app.class_view`"
+    ],
+    "correctAnswer": "Both MethodView and View",
+    "topic": "Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you register a `MethodView` class with a route in Flask?",
+    "options": [
+      "app.add_url_rule('/url', view_func=MyView.as_view('my_view'))",
+      "app.route('/url')(MyView)",
+      "@app.route('/url') class MyView...",
+      "app.register_view('/url', MyView)"
+    ],
+    "correctAnswer": "app.add_url_rule('/url', view_func=MyView.as_view('my_view'))",
+    "topic": "Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of `url_map` in a Flask application?",
+    "options": [
+      "It stores all registered URL rules and matching patterns",
+      "It provides a visual map of the website",
+      "It maps database tables to URLs",
+      "It stores client IP addresses"
+    ],
+    "correctAnswer": "It stores all registered URL rules and matching patterns",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How can you inspect all registered routes in a Flask app via the command line?",
+    "options": [
+      "flask routes",
+      "flask list-routes",
+      "flask show-urls",
+      "flask map"
+    ],
+    "correctAnswer": "flask routes",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of the `PROPAGATE_EXCEPTIONS` configuration in Flask?",
+    "options": [
+      "Whether exceptions are re-raised or handled by error handlers during testing",
+      "Whether errors are emailed to the admin",
+      "Whether database errors rollback transactions",
+      "Whether debug mode is active"
+    ],
+    "correctAnswer": "Whether exceptions are re-raised or handled by error handlers during testing",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you implement custom error pages for 404 and 500 errors in Flask?",
+    "options": [
+      "Using `@app.errorhandler(404)` and `@app.errorhandler(500)`",
+      "Using `@app.error(404)`",
+      "By modifying `error.html` in templates",
+      "Using Blueprint error handlers only"
+    ],
+    "correctAnswer": "Using `@app.errorhandler(404)` and `@app.errorhandler(500)`",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is a subdomains feature in Flask Blueprints?",
+    "options": [
+      "Allows a Blueprint to be restricted to a specific subdomain",
+      "Allows nesting multiple Flask apps",
+      "Allows connecting to subdomain databases",
+      "Allows routing via sub-paths"
+    ],
+    "correctAnswer": "Allows a Blueprint to be restricted to a specific subdomain",
+    "topic": "Blueprints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you specify a static folder path when creating a Blueprint?",
+    "options": [
+      "Blueprint('admin', __name__, static_folder='static')",
+      "Blueprint('admin', __name__, static='path')",
+      "Blueprint('admin', __name__, assets='static')",
+      "Blueprint('admin', __name__, static_path='/static')"
+    ],
+    "correctAnswer": "Blueprint('admin', __name__, static_folder='static')",
+    "topic": "Blueprints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What happens if you modify `session` inside a view function in Flask?",
+    "options": [
+      "Flask automatically serializes and signs it into a cookie in the response",
+      "It is stored in server-side memory",
+      "It is written to the database immediately",
+      "It requires an explicit session.save() call"
+    ],
+    "correctAnswer": "Flask automatically serializes and signs it into a cookie in the response",
+    "topic": "Sessions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you clear or delete a session in Flask?",
+    "options": [
+      "session.clear()",
+      "session.delete()",
+      "session.pop_all()",
+      "session.reset()"
+    ],
+    "correctAnswer": "session.clear()",
+    "topic": "Sessions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the role of `current_app` proxy in Flask?",
+    "options": [
+      "A proxy pointing to the application handling the current request, allowing decoupled access",
+      "A direct reference to the Flask class",
+      "A pointer to the current database instance",
+      "An alias for request.app"
+    ],
+    "correctAnswer": "A proxy pointing to the application handling the current request, allowing decoupled access",
+    "topic": "Contexts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How does Werkzeug handle thread safety for request and application locals?",
+    "options": [
+      "Using thread-local storage and LocalProxy objects",
+      "Using global locks",
+      "Using asynchronous event loops exclusively",
+      "By spawning a new process per request"
+    ],
+    "correctAnswer": "Using thread-local storage and LocalProxy objects",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What underlying data structure does Werkzeug use to implement thread-local proxies in Flask?",
+    "options": [
+      "Local and LocalStack",
+      "ThreadLocal and Stack",
+      "ContextManager and Queue",
+      "ProxyManager and ThreadPool"
+    ],
+    "correctAnswer": "Local and LocalStack",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How can you extend Flask's request object to add custom parsing methods globally?",
+    "options": [
+      "Subclass `flask.Request` and set `app.request_class = MyRequest`",
+      "Modify `request` directly in `before_request`",
+      "Use a middleware decorator on `app`",
+      "Override `request.parse()`"
+    ],
+    "correctAnswer": "Subclass `flask.Request` and set `app.request_class = MyRequest`",
+    "topic": "Request Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How can you extend Flask's response object globally?",
+    "options": [
+      "Subclass `flask.Response` and set `app.response_class = MyResponse`",
+      "Use `app.after_request` exclusively",
+      "Set `app.response` attribute",
+      "Modify `make_response` function"
+    ],
+    "correctAnswer": "Subclass `flask.Response` and set `app.response_class = MyResponse`",
+    "topic": "Response",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the exact mechanism by which Flask's client-side session prevents tampering?",
+    "options": [
+      "HMAC signature generation using itsdangerous with the SECRET_KEY",
+      "AES-256 encryption by default",
+      "SSL/TLS certificate pinning",
+      "JWT token signing with RSA keys"
+    ],
+    "correctAnswer": "HMAC signature generation using itsdangerous with the SECRET_KEY",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Are Flask client-side sessions encrypted by default, or just signed?",
+    "options": [
+      "Signed (integrity-protected), but not encrypted unless using an encrypted serializer",
+      "Encrypted with AES by default",
+      "Neither signed nor encrypted",
+      "Encrypted using public-private keys"
+    ],
+    "correctAnswer": "Signed (integrity-protected), but not encrypted unless using an encrypted serializer",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you implement session encryption in Flask using `itsdangerous`?",
+    "options": [
+      "By setting up a `URLSafeTimedSerializer` wrapped with an encryption mechanism or custom session interface",
+      "By setting `app.config['SESSION_ENCRYPT'] = True`",
+      "By using `app.secret_key` with salt",
+      "Sessions cannot be encrypted in Flask"
+    ],
+    "correctAnswer": "By setting up a `URLSafeTimedSerializer` wrapped with an encryption mechanism or custom session interface",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is a custom `SessionInterface` in Flask used for?",
+    "options": [
+      "To implement alternative session storage backends (e.g., Redis, Memcached, database)",
+      "To change the cookie name",
+      "To encrypt request headers",
+      "To serialize JSON responses"
+    ],
+    "correctAnswer": "To implement alternative session storage backends (e.g., Redis, Memcached, database)",
+    "topic": "Sessions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you register a custom `SessionInterface` on a Flask app?",
+    "options": [
+      "app.session_interface = MyCustomSessionInterface()",
+      "app.config['SESSION_INTERFACE'] = ...",
+      "app.register_session(MyCustomSessionInterface)",
+      "app.add_session_interface(...)"
+    ],
+    "correctAnswer": "app.session_interface = MyCustomSessionInterface()",
+    "topic": "Sessions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What method must a custom `SessionInterface` implement to load a session?",
+    "options": [
+      "open_session(app, request)",
+      "load_session(request)",
+      "get_session(app)",
+      "read_session(app, request)"
+    ],
+    "correctAnswer": "open_session(app, request)",
+    "topic": "Sessions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What method must a custom `SessionInterface` implement to save a session?",
+    "options": [
+      "save_session(app, session, response)",
+      "store_session(app, session)",
+      "write_session(session, response)",
+      "commit_session(app, response)"
+    ],
+    "correctAnswer": "save_session(app, session, response)",
+    "topic": "Sessions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How does Flask handle asynchronous view functions (async def) introduced in Flask 2.0+?",
+    "options": [
+      "Runs them on an event loop via Asgiref/Anyio wrapper when called",
+      "Converts them to synchronous functions automatically",
+      "Requires ASGI server like Uvicorn or Hypercorn to run",
+      "Both runs them on an event loop and requires an ASGI server for full async capabilities"
+    ],
+    "correctAnswer": "Both runs them on an event loop and requires an ASGI server for full async capabilities",
+    "topic": "Async",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Can you use standard WSGI middleware with an async Flask route?",
+    "options": [
+      "WSGI middleware does not natively support async streaming; ASGI middleware or an ASGI adapter is needed",
+      "Yes, WSGI middleware handles async natively",
+      "Only if debug mode is disabled",
+      "No middleware can be used with async routes"
+    ],
+    "correctAnswer": "WSGI middleware does not natively support async streaming; ASGI middleware or an ASGI adapter is needed",
+    "topic": "Async",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of `app.wsgi_app` attribute?",
+    "options": [
+      "It is the callable WSGI application instance that WSGI servers invoke",
+      "It is a debugging tool for routes",
+      "It is a middleware wrapper generator",
+      "It stores WSGI environment logs"
+    ],
+    "correctAnswer": "It is the callable WSGI application instance that WSGI servers invoke",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you write a custom WSGI middleware in Flask?",
+    "options": [
+      "By wrapping `app.wsgi_app` in a class that implements the WSGI application protocol `__call__(self, environ, start_response)`",
+      "By writing a function with `@app.middleware`",
+      "By subclassing `Flask` and overriding `__call__`",
+      "Both wrapping `app.wsgi_app` and subclassing `Flask`"
+    ],
+    "correctAnswer": "Both wrapping `app.wsgi_app` and subclassing `Flask`",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the function of `ProxyFix` middleware from Werkzeug?",
+    "options": [
+      "To correct request headers (like X-Forwarded-For/Host/Proto) when running behind a reverse proxy like Nginx",
+      "To proxy requests to external APIs",
+      "To fix SSL certificate errors",
+      "To cache proxy responses"
+    ],
+    "correctAnswer": "To correct request headers (like X-Forwarded-For/Host/Proto) when running behind a reverse proxy like Nginx",
+    "topic": "Deployment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you integrate `ProxyFix` into a Flask application?",
+    "options": [
+      "app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1, x_prefix=1)",
+      "app.config['PROXY_FIX'] = True",
+      "ProxyFix.init_app(app)",
+      "app.use(ProxyFix)"
+    ],
+    "correctAnswer": "app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1, x_prefix=1)",
+    "topic": "Deployment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you implement deferred application initialization with Flask extensions?",
+    "options": [
+      "Create the extension instance globally without app, then call `ext.init_app(app)` inside the factory",
+      "Pass app directly to every extension constructor",
+      "Use `app.register_extension()`",
+      "Extensions cannot be deferred"
+    ],
+    "correctAnswer": "Create the extension instance globally without app, then call `ext.init_app(app)` inside the factory",
+    "topic": "Application Factory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What happens if you access `current_app` outside of an application context?",
+    "options": [
+      "Raises a RuntimeError: Working outside of application context.",
+      "Returns None",
+      "Returns a dummy app object",
+      "Raises a KeyError"
+    ],
+    "correctAnswer": "Raises a RuntimeError: Working outside of application context.",
+    "topic": "Contexts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How can you run background tasks safely in Flask without blocking requests?",
+    "options": [
+      "Using task queues like Celery, RQ, or Huey combined with application context passing",
+      "Using Python's `threading.Thread` without context",
+      "Using `asyncio` inside synchronous views without an event loop",
+      "Using `time.sleep()` in a separate thread"
+    ],
+    "correctAnswer": "Using task queues like Celery, RQ, or Huey combined with application context passing",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Why must you push an application context inside a background task (like Celery) when interacting with Flask-SQLAlchemy?",
+    "options": [
+      "Because Flask extensions rely on `current_app` and app context to find database configurations and engines",
+      "To prevent memory leaks",
+      "To speed up query execution",
+      "Because Celery runs on Python 3"
+    ],
+    "correctAnswer": "Because Flask extensions rely on `current_app` and app context to find database configurations and engines",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you test template rendering and context variables in Flask without making HTTP requests?",
+    "options": [
+      "Using `template_rendered` signal from `flask` namespace",
+      "Using `app.test_client()`",
+      "Using `app.jinja_env.get_template()` directly",
+      "Using pytest fixtures only"
+    ],
+    "correctAnswer": "Using `template_rendered` signal from `flask` namespace",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What mechanism does Flask provide for decoupling components via event notification?",
+    "options": [
+      "Blinker signals (`flask.signals`)",
+      "Python's `logging` module",
+      "WebSocket event emitters",
+      "Observer design pattern decorators"
+    ],
+    "correctAnswer": "Blinker signals (`flask.signals`)",
+    "topic": "Signals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "Name two built-in signals provided by Flask.",
+    "options": [
+      "`request_started` and `request_finished` (also `got_request_exception`, `template_rendered`)",
+      "`app_created` and `app_destroyed`",
+      "`session_opened` and `session_closed`",
+      "`db_connected` and `db_disconnected`"
+    ],
+    "correctAnswer": "`request_started` and `request_finished` (also `got_request_exception`, `template_rendered`)",
+    "topic": "Signals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you connect a receiver function to a Flask signal?",
+    "options": [
+      "signal_name.connect(receiver_func, sender=app)",
+      "signal_name.on(receiver_func)",
+      "@app.on(signal_name)",
+      "signal_name.subscribe(receiver_func)"
+    ],
+    "correctAnswer": "signal_name.connect(receiver_func, sender=app)",
+    "topic": "Signals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of `app.logger` in Flask?",
+    "options": [
+      "A pre-configured standard Python logger (`logging.Logger`) initialized with the app's name",
+      "A database query logger",
+      "An access log file writer",
+      "A WSGI error stream handler"
+    ],
+    "correctAnswer": "A pre-configured standard Python logger (`logging.Logger`) initialized with the app's name",
+    "topic": "Logging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you configure custom logging handlers in Flask production environments?",
+    "options": [
+      "By attaching handlers to `app.logger` or configuring logging via `logging.config.dictConfig`",
+      "By setting `app.config['LOG_LEVEL']`",
+      "By modifying Gunicorn logs only",
+      "By overriding `app.log()` method"
+    ],
+    "correctAnswer": "By attaching handlers to `app.logger` or configuring logging via `logging.config.dictConfig`",
+    "topic": "Logging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the behavior of `app.url_rule_class`?",
+    "options": [
+      "Allows customizing the class used to represent individual URL rules (useful for custom matching logic)",
+      "Defines the base route class",
+      "Sets global routing rules",
+      "Controls HTTP method validation"
+    ],
+    "correctAnswer": "Allows customizing the class used to represent individual URL rules (useful for custom matching logic)",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you handle subdomains with dynamic wildcards in Flask routing?",
+    "options": [
+      "Using subdomain parameters like `@app.route('/', subdomain='<username>')` and configuring `SERVER_NAME`",
+      "Using `<subdomain:name>` in the route path",
+      "Subdomains cannot have wildcards",
+      "Using Blueprint host matching"
+    ],
+    "correctAnswer": "Using subdomain parameters like `@app.route('/', subdomain='<username>')` and configuring `SERVER_NAME`",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What configuration key is required when using subdomains or subdomain routing in Flask?",
+    "options": [
+      "SERVER_NAME",
+      "DOMAIN_NAME",
+      "HOST_NAME",
+      "SUBDOMAIN_BASE"
+    ],
+    "correctAnswer": "SERVER_NAME",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you implement HTTP Basic Authentication manually in Flask without extensions?",
+    "options": [
+      "Using `werkzeug.security.check_password_hash` and parsing `request.authorization`",
+      "Using `request.headers['Authorization']` with custom Base64 decoding",
+      "Both `request.authorization` and manual header parsing",
+      "Using `app.auth()` decorator"
+    ],
+    "correctAnswer": "Both `request.authorization` and manual header parsing",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What function should be used to hash passwords securely before storing them in a database in Flask apps?",
+    "options": [
+      "werkzeug.security.generate_password_hash",
+      "hashlib.sha256",
+      "hashlib.md5",
+      "os.encrypt"
+    ],
+    "correctAnswer": "werkzeug.security.generate_password_hash",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What function should be used to verify a password against its stored hash in Flask apps?",
+    "options": [
+      "werkzeug.security.check_password_hash",
+      "werkzeug.security.verify_password",
+      "hashlib.verify",
+      "auth.check_hash"
+    ],
+    "correctAnswer": "werkzeug.security.check_password_hash",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you implement content negotiation (e.g., returning JSON or HTML based on Accept header) in a Flask view?",
+    "options": [
+      "Checking `request.accept_mimetypes` best match",
+      "Using `request.is_json`",
+      "Checking `request.headers['Content-Type']`",
+      "Using `request.content_type`"
+    ],
+    "correctAnswer": "Checking `request.accept_mimetypes` best match",
+    "topic": "Request Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of `app.teardown_appcontext` handlers?",
+    "options": [
+      "Functions called when the application context is popped, ideal for cleaning up database sessions",
+      "Functions called when the server shuts down",
+      "Functions called before request handling starts",
+      "Functions called when an uncaught exception occurs"
+    ],
+    "correctAnswer": "Functions called when the application context is popped, ideal for cleaning up database sessions",
+    "topic": "Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How can you override default JSON serialization behavior (e.g., handling datetime objects) in Flask?",
+    "options": [
+      "Subclassing `flask.json.provider.DefaultJSONProvider` (or setting `app.json_provider_class`)",
+      "Modifying `json.dumps` globally",
+      "Overriding `jsonify()` function",
+      "Setting `app.config['JSON_SERIALIZER']`"
+    ],
+    "correctAnswer": "Subclassing `flask.json.provider.DefaultJSONProvider` (or setting `app.json_provider_class`)",
+    "topic": "JSON",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the behavior of Flask when `TRAP_HTTP_EXCEPTIONS` configuration is set to True?",
+    "options": [
+      "HTTP exceptions are trapped and passed to the WSGI error log or exception handlers instead of returning error pages directly",
+      "Exceptions are ignored",
+      "Debug toolbar is activated",
+      "All HTTP requests return 500"
+    ],
+    "correctAnswer": "HTTP exceptions are trapped and passed to the WSGI error log or exception handlers instead of returning error pages directly",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you create a custom CLI command in Flask using the Click library integration?",
+    "options": [
+      "Using `@app.cli.command('command-name')` decorator",
+      "Using `@app.command()`",
+      "Writing a function in `manage.py` with argparse",
+      "Using `@flask.cli()`"
+    ],
+    "correctAnswer": "Using `@app.cli.command('command-name')` decorator",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you group multiple custom CLI commands into a command group in Flask?",
+    "options": [
+      "Using `@app.cli.group()`",
+      "Using `@app.group_command()`",
+      "Using Click's `click.Group` class",
+      "Both `@app.cli.group()` and Click's group class"
+    ],
+    "correctAnswer": "Both `@app.cli.group()` and Click's group class",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of `app.got_first_request` flag in older Flask versions or internal state tracking?",
+    "options": [
+      "Tracks whether the application has processed at least one request",
+      "Tracks whether server startup is complete",
+      "Tracks database initialization",
+      "Tracks user authentication state"
+    ],
+    "correctAnswer": "Tracks whether the application has processed at least one request",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you prevent XSS vulnerabilities in Jinja2 templates rendered by Flask?",
+    "options": [
+      "Jinja2 auto-escapes all variables by default unless explicitly marked safe (`| safe`)",
+      "You must manually call `html.escape()` on every variable",
+      "XSS is prevented by Werkzeug request parsing",
+      "Using Content Security Policy headers only"
+    ],
+    "correctAnswer": "Jinja2 auto-escapes all variables by default unless explicitly marked safe (`| safe`)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the effect of the `|safe` filter in Jinja2?",
+    "options": [
+      "Marks a string as HTML-safe, disabling auto-escaping for that variable",
+      "Encrypts the string output",
+      "Sanitizes HTML tags against malicious scripts",
+      "Compresses the string"
+    ],
+    "correctAnswer": "Marks a string as HTML-safe, disabling auto-escaping for that variable",
+    "topic": "Jinja2",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you perform database migrations seamlessly with Flask?",
+    "options": [
+      "Using Flask-Migrate (which wraps Alembic and Flask-SQLAlchemy)",
+      "Writing raw SQL migration scripts",
+      "Using Django ORM migrations",
+      "Using `app.db.migrate()`"
+    ],
+    "correctAnswer": "Using Flask-Migrate (which wraps Alembic and Flask-SQLAlchemy)",
+    "topic": "Databases",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What command initializes migrations repository when using Flask-Migrate?",
+    "options": [
+      "flask db init",
+      "flask migrate init",
+      "flask db create",
+      "flask init-db"
+    ],
+    "correctAnswer": "flask db init",
+    "topic": "Databases",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What command generates a new migration script based on model changes in Flask-Migrate?",
+    "options": [
+      "flask db migrate -m \"description\"",
+      "flask db revision",
+      "flask migrate generate",
+      "flask db update"
+    ],
+    "correctAnswer": "flask db migrate -m \"description\"",
+    "topic": "Databases",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What command applies pending migrations to the database in Flask-Migrate?",
+    "options": [
+      "flask db upgrade",
+      "flask db apply",
+      "flask migrate run",
+      "flask db push"
+    ],
+    "correctAnswer": "flask db upgrade",
+    "topic": "Databases",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How can you share configuration across multiple Flask application instances (e.g., development, testing, production)?",
+    "options": [
+      "Using a base configuration class and subclassing it for DevConfig, TestConfig, ProdConfig, then loading via `app.config.from_object`",
+      "Using environment variables exclusively",
+      "Using a single global config file with if-else statements",
+      "Flask does not support multi-environment configurations"
+    ],
+    "correctAnswer": "Using a base configuration class and subclassing it for DevConfig, TestConfig, ProdConfig, then loading via `app.config.from_object`",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the purpose of `app.config.from_mapping()`?",
+    "options": [
+      "To update application configuration from a dictionary or keyword arguments",
+      "To map URLs to views",
+      "To map database columns to models",
+      "To map environment variables to config keys"
+    ],
+    "correctAnswer": "To update application configuration from a dictionary or keyword arguments",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "How do you handle conditional routing or dynamic view registration after the app has started?",
+    "options": [
+      "Routes must generally be registered before the app starts handling requests; runtime route addition requires manipulating `app.add_url_rule()` before the first request or utilizing blueprints",
+      "You can call `@app.route` anytime during request handling",
+      "Routes are immutable and cannot be added dynamically",
+      "Using `app.update_routes()`"
+    ],
+    "correctAnswer": "Routes must generally be registered before the app starts handling requests; runtime route addition requires manipulating `app.add_url_rule()` before the first request or utilizing blueprints",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Flask",
+    "question": "What is the significance of the `_external=True` parameter in `url_for()`?",
+    "options": [
+      "Forces `url_for()` to generate an absolute URL including the scheme and domain (e.g., https://example.com/path)",
+      "Generates a URL for external websites only",
+      "Bypasses internal routing cache",
+      "Forces HTTPS protocol"
+    ],
+    "correctAnswer": "Forces `url_for()` to generate an absolute URL including the scheme and domain (e.g., https://example.com/path)",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

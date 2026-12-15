@@ -1,0 +1,2102 @@
+[
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary function of an LLM API endpoint?",
+    "options": [
+      "To compile source code into machine code",
+      "To send prompts and receive generated text responses",
+      "To manage relational database queries",
+      "To train neural networks from scratch"
+    ],
+    "correctAnswer": "To send prompts and receive generated text responses",
+    "topic": "API Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which HTTP method is most commonly used for sending text generation requests to modern LLM APIs?",
+    "options": [
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE"
+    ],
+    "correctAnswer": "POST",
+    "topic": "API Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What data format is universally used for payload exchange in modern LLM REST APIs?",
+    "options": [
+      "XML",
+      "CSV",
+      "JSON",
+      "YAML"
+    ],
+    "correctAnswer": "JSON",
+    "topic": "API Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What parameter is typically used in an LLM API request to pass secret credentials?",
+    "options": [
+      "API Key header",
+      "Cookie header",
+      "Query string parameter 'password'",
+      "Local storage"
+    ],
+    "correctAnswer": "API Key header",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does 'temperature' control in an LLM text generation API?",
+    "options": [
+      "The server processing speed",
+      "The randomness and creativity of the output",
+      "The maximum token length",
+      "The cost of the API call"
+    ],
+    "correctAnswer": "The randomness and creativity of the output",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a 'token' in the context of LLM APIs?",
+    "options": [
+      "A cryptographic authentication key",
+      "A chunk of text used for processing and billing",
+      "A database record ID",
+      "A pricing tier identifier"
+    ],
+    "correctAnswer": "A chunk of text used for processing and billing",
+    "topic": "Tokens",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which parameter limits the maximum length of the generated response in an LLM API?",
+    "options": [
+      "max_tokens",
+      "limit_length",
+      "response_size",
+      "character_cap"
+    ],
+    "correctAnswer": "max_tokens",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary role of a 'system prompt' in chat completion APIs?",
+    "options": [
+      "To define system hardware specs",
+      "To set the behavior, persona, or constraints of the assistant",
+      "To execute terminal commands on the server",
+      "To store user login credentials"
+    ],
+    "correctAnswer": "To set the behavior, persona, or constraints of the assistant",
+    "topic": "Prompts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is an SDK in the context of working with LLM APIs?",
+    "options": [
+      "System Disk Kernel",
+      "Software Development Kit",
+      "Standard Data Key",
+      "Simple Deployment Kubernetes"
+    ],
+    "correctAnswer": "Software Development Kit",
+    "topic": "SDKs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What HTTP status code typically indicates a successful LLM API request?",
+    "options": [
+      "200 OK",
+      "201 Created",
+      "400 Bad Request",
+      "500 Internal Server Error"
+    ],
+    "correctAnswer": "200 OK",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What HTTP status code indicates that the LLM API rate limit has been exceeded?",
+    "options": [
+      "401 Unauthorized",
+      "404 Not Found",
+      "429 Too Many Requests",
+      "503 Service Unavailable"
+    ],
+    "correctAnswer": "429 Too Many Requests",
+    "topic": "Rate Limiting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of the 'stop' parameter in an LLM API request?",
+    "options": [
+      "To halt the server permanently",
+      "To tell the model when to stop generating further text",
+      "To pause billing temporarily",
+      "To cancel an ongoing stream"
+    ],
+    "correctAnswer": "To tell the model when to stop generating further text",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "In chat completion APIs, how are conversation histories typically structured?",
+    "options": [
+      "As a single string separated by commas",
+      "As an array of message objects with roles and content",
+      "As an SQL database dump",
+      "As an XML tree structure"
+    ],
+    "correctAnswer": "As an array of message objects with roles and content",
+    "topic": "Chat APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What are the standard role names commonly used in chat completion message arrays?",
+    "options": [
+      "admin, user, guest",
+      "system, user, assistant",
+      "master, slave, client",
+      "input, process, output"
+    ],
+    "correctAnswer": "system, user, assistant",
+    "topic": "Chat APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which pricing model is most standard for commercial LLM APIs?",
+    "options": [
+      "Flat monthly subscription",
+      "Per-token usage pricing",
+      "Pay-per-gigabyte of bandwidth",
+      "Free open access"
+    ],
+    "correctAnswer": "Per-token usage pricing",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does streaming an LLM API response allow you to do?",
+    "options": [
+      "Download the model weights locally",
+      "Receive generated text chunk-by-chunk as it is being produced",
+      "Bypass rate limits entirely",
+      "Automatically translate responses into multiple languages"
+    ],
+    "correctAnswer": "Receive generated text chunk-by-chunk as it is being produced",
+    "topic": "Streaming",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which header field is commonly used to pass a Bearer token for API authentication?",
+    "options": [
+      "Authorization",
+      "Authentication-Key",
+      "X-API-Token",
+      "User-Credentials"
+    ],
+    "correctAnswer": "Authorization",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is an embedding API used for?",
+    "options": [
+      "Generating creative stories",
+      "Converting text into numerical vectors for semantic search",
+      "Translating code between programming languages",
+      "Summarizing long PDF documents"
+    ],
+    "correctAnswer": "Converting text into numerical vectors for semantic search",
+    "topic": "Embeddings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does the 'top_p' parameter control in text generation?",
+    "options": [
+      "Nucleus sampling for vocabulary diversity",
+      "Total token count limit",
+      "Processing priority queue",
+      "Network packet size"
+    ],
+    "correctAnswer": "Nucleus sampling for vocabulary diversity",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a common reason for receiving a 401 Unauthorized error from an LLM API?",
+    "options": [
+      "The prompt is too long",
+      "An invalid or missing API key was provided",
+      "The model is currently overloaded",
+      "The rate limit was reached"
+    ],
+    "correctAnswer": "An invalid or missing API key was provided",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which of the following is an example of an LLM provider API?",
+    "options": [
+      "PostgreSQL",
+      "OpenAI API",
+      "Apache HTTP Server",
+      "Redis"
+    ],
+    "correctAnswer": "OpenAI API",
+    "topic": "Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary purpose of setting a 'seed' parameter in an LLM API request?",
+    "options": [
+      "To plant virtual trees",
+      "To enable reproducible outputs across API calls",
+      "To initialize database tables",
+      "To speed up server response time"
+    ],
+    "correctAnswer": "To enable reproducible outputs across API calls",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does JSON stand for in the context of API payloads?",
+    "options": [
+      "Java Syntax Object Notation",
+      "JavaScript Object Notation",
+      "Junction Serialized Output Network",
+      "Joint Standard Operational Node"
+    ],
+    "correctAnswer": "JavaScript Object Notation",
+    "topic": "API Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do you typically specify which model version to use in an LLM API request?",
+    "options": [
+      "By setting a 'model' field in the JSON payload",
+      "By changing the port number in the URL",
+      "By appending your birthdate to the request",
+      "By selecting it in your computer's BIOS"
+    ],
+    "correctAnswer": "By setting a 'model' field in the JSON payload",
+    "topic": "API Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is tokenization?",
+    "options": [
+      "Encrypting credit card details",
+      "Splitting input text into smaller units (tokens) recognized by the model",
+      "Converting audio files into MP3 format",
+      "Generating unique session IDs"
+    ],
+    "correctAnswer": "Splitting input text into smaller units (tokens) recognized by the model",
+    "topic": "Tokens",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which tool can be used to manually test LLM API endpoints without writing custom code?",
+    "options": [
+      "Postman",
+      "Microsoft Excel",
+      "Adobe Photoshop",
+      "Notepad"
+    ],
+    "correctAnswer": "Postman",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does a model's 'context window' refer to?",
+    "options": [
+      "The physical size of the server screen",
+      "The maximum number of tokens (input + output) the model can handle at once",
+      "The time of day the API is most responsive",
+      "The browser window running the application"
+    ],
+    "correctAnswer": "The maximum number of tokens (input + output) the model can handle at once",
+    "topic": "Context Window",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the typical format of a streaming response chunk in SSE (Server-Sent Events) APIs?",
+    "options": [
+      "data: {...}\\n\\n",
+      "chunk=<...>\\\\n",
+      "STREAM_START ... STREAM_END",
+      "packet|...|end"
+    ],
+    "correctAnswer": "data: {...}\\n\\n",
+    "topic": "Streaming",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Why should API keys for LLMs never be hardcoded into client-side frontend code?",
+    "options": [
+      "They will make the webpage load slower",
+      "Anyone can inspect the source code and steal your API key",
+      "Browsers do not support HTTP requests",
+      "JavaScript cannot parse JSON responses"
+    ],
+    "correctAnswer": "Anyone can inspect the source code and steal your API key",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is an Image Generation API endpoint typically used for?",
+    "options": [
+      "Creating images from text prompts",
+      "Compressing JPEG photos",
+      "Extracting text from scanned documents",
+      "Converting PNGs to SVGs"
+    ],
+    "correctAnswer": "Creating images from text prompts",
+    "topic": "Multimodal APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is an Audio Transcription (Speech-to-Text) API used for?",
+    "options": [
+      "Converting spoken audio files into written text",
+      "Generating synthetic voice narration",
+      "Translating text into Morse code",
+      "Amplifying microphone volume"
+    ],
+    "correctAnswer": "Converting spoken audio files into written text",
+    "topic": "Multimodal APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a common benefit of using official SDKs (like OpenAI Python package) over raw HTTP requests?",
+    "options": [
+      "Automatic handling of retries, serialization, and typing",
+      "Free API usage tiers",
+      "Bypassing network firewalls",
+      "Guaranteed 100% uptime"
+    ],
+    "correctAnswer": "Automatic handling of retries, serialization, and typing",
+    "topic": "SDKs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does the 'presence_penalty' parameter do?",
+    "options": [
+      "Charges your account more for long prompts",
+      "Discourages the model from repeating tokens based on their presence in the text so far",
+      "Penalizes the user for slow typing",
+      "Limits the number of concurrent users"
+    ],
+    "correctAnswer": "Discourages the model from repeating tokens based on their presence in the text so far",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does the 'frequency_penalty' parameter do?",
+    "options": [
+      "Adjusts the Wi-Fi frequency for API requests",
+      "Discourages the model from repeating tokens based on their overall frequency in the generated text",
+      "Controls the number of requests per second",
+      "Sets the refresh rate of streaming tokens"
+    ],
+    "correctAnswer": "Discourages the model from repeating tokens based on their overall frequency in the generated text",
+    "topic": "Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is 'JSON mode' or structured output support in LLM APIs?",
+    "options": [
+      "A feature that forces the model to output valid JSON matching a specified schema",
+      "A mode that turns off all text generation",
+      "A setting that converts API responses to plain text",
+      "An error logging format"
+    ],
+    "correctAnswer": "A feature that forces the model to output valid JSON matching a specified schema",
+    "topic": "Structured Outputs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a playground in LLM provider dashboards?",
+    "options": [
+      "A recreational breakroom for developers",
+      "An interactive web interface to test prompts and adjust API parameters without coding",
+      "A simulator for game development",
+      "A sandbox for testing database migrations"
+    ],
+    "correctAnswer": "An interactive web interface to test prompts and adjust API parameters without coding",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does 'latency' refer to in API interactions?",
+    "options": [
+      "The total cost of the request",
+      "The time delay between sending a request and receiving the response",
+      "The length of the prompt string",
+      "The accuracy of the model's answer"
+    ],
+    "correctAnswer": "The time delay between sending a request and receiving the response",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is function calling (or tool use) in LLM APIs?",
+    "options": [
+      "Calling external software functions via programming languages",
+      "The ability of the model to output structured JSON arguments to invoke external tools",
+      "A debugging method for Python functions",
+      "A way to compile C++ code on the server"
+    ],
+    "correctAnswer": "The ability of the model to output structured JSON arguments to invoke external tools",
+    "topic": "Function Calling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is an API base URL?",
+    "options": [
+      "The root web address for accessing an API's endpoints",
+      "The home page of the company's marketing website",
+      "The URL where documentation is hosted",
+      "The download link for SDK installers"
+    ],
+    "correctAnswer": "The root web address for accessing an API's endpoints",
+    "topic": "API Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which of the following is typically returned in the usage metadata of an LLM API response?",
+    "options": [
+      "Prompt tokens, completion tokens, and total tokens",
+      "CPU temperature and RAM usage",
+      "User credit card balance",
+      "Server geographical coordinates"
+    ],
+    "correctAnswer": "Prompt tokens, completion tokens, and total tokens",
+    "topic": "Tokens",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is prompt injection?",
+    "options": [
+      "Injecting liquid coolant into server racks",
+      "A security vulnerability where malicious input overrides system instructions",
+      "A method for speeding up token generation",
+      "A database backup technique"
+    ],
+    "correctAnswer": "A security vulnerability where malicious input overrides system instructions",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a batch API endpoint used for?",
+    "options": [
+      "Cooking large meals in a data center",
+      "Submitting asynchronous groups of requests at lower cost and higher throughput limits",
+      "Downloading all model weights at once",
+      "Cleaning up old log files"
+    ],
+    "correctAnswer": "Submitting asynchronous groups of requests at lower cost and higher throughput limits",
+    "topic": "Batch Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does 'multimodal' mean when referring to LLM APIs?",
+    "options": [
+      "Supporting multiple programming languages",
+      "Supporting multiple input and output types such as text, images, and audio",
+      "Running across multiple cloud providers simultaneously",
+      "Using multiple API keys at once"
+    ],
+    "correctAnswer": "Supporting multiple input and output types such as text, images, and audio",
+    "topic": "Multimodal APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of setting usage limits or spending caps on an LLM API account?",
+    "options": [
+      "To improve model intelligence",
+      "To prevent unexpected high charges from bugs or malicious usage",
+      "To increase token generation speed",
+      "To unlock premium models"
+    ],
+    "correctAnswer": "To prevent unexpected high charges from bugs or malicious usage",
+    "topic": "Billing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How are environment variables typically used with LLM APIs?",
+    "options": [
+      "To store API keys securely outside of source code",
+      "To configure room temperature in the office",
+      "To define CSS styles for chat widgets",
+      "To store user passwords in plain text"
+    ],
+    "correctAnswer": "To store API keys securely outside of source code",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the main advantage of fine-tuning an LLM via API?",
+    "options": [
+      "Adapting the model's style, format, or knowledge for specialized tasks",
+      "Reducing the API cost to zero",
+      "Making the model run locally on a smartphone",
+      "Eliminating all hallucinations entirely"
+    ],
+    "correctAnswer": "Adapting the model's style, format, or knowledge for specialized tasks",
+    "topic": "Fine-Tuning",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a Vision API feature in LLM multimodal models?",
+    "options": [
+      "The ability to analyze and answer questions about images",
+      "A webcam streaming tool",
+      "An optical character recognition tool for printing PDFs",
+      "A facial recognition security login"
+    ],
+    "correctAnswer": "The ability to analyze and answer questions about images",
+    "topic": "Multimodal APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of an API documentation page?",
+    "options": [
+      "To provide instructions, code examples, and schema definitions for developers",
+      "To sell merchandise",
+      "To track employee attendance",
+      "To publish company press releases"
+    ],
+    "correctAnswer": "To provide instructions, code examples, and schema definitions for developers",
+    "topic": "API Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does a 503 Service Unavailable error typically mean when calling an LLM API?",
+    "options": [
+      "Your API key is invalid",
+      "The provider's servers are temporarily overloaded or down",
+      "Your prompt exceeded the maximum token limit",
+      "You have run out of account credits"
+    ],
+    "correctAnswer": "The provider's servers are temporarily overloaded or down",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Which of the following describes a stateless LLM API interaction?",
+    "options": [
+      "The server remembers every conversation you've ever had",
+      "Each API request must include the full conversation history if context is needed",
+      "The model only works without an internet connection",
+      "State is saved automatically in browser cookies"
+    ],
+    "correctAnswer": "Each API request must include the full conversation history if context is needed",
+    "topic": "Chat APIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is exponential backoff?",
+    "options": [
+      "A backing up strategy for databases",
+      "A retry strategy that waits increasingly longer periods between failed API requests",
+      "A method for calculating token counts exponentially",
+      "A scaling algorithm for server clusters"
+    ],
+    "correctAnswer": "A retry strategy that waits increasingly longer periods between failed API requests",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How does prompt caching (available in advanced LLM APIs) optimize API usage?",
+    "options": [
+      "It deletes old prompts from your local hard drive",
+      "It stores and reuses computed attention states for repeated prefix prompts, reducing latency and cost",
+      "It automatically caches API keys in browser memory",
+      "It prevents prompt injection attacks"
+    ],
+    "correctAnswer": "It stores and reuses computed attention states for repeated prefix prompts, reducing latency and cost",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary purpose of logprobs in an LLM API response?",
+    "options": [
+      "To log system errors in production",
+      "To return token log probabilities, indicating the model's confidence in generated tokens",
+      "To log the time taken for network routing",
+      "To track user login sessions"
+    ],
+    "correctAnswer": "To return token log probabilities, indicating the model's confidence in generated tokens",
+    "topic": "Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "When implementing function calling, what happens after the LLM returns a tool_calls payload?",
+    "options": [
+      "The API request terminates and returns an error",
+      "Your application must execute the local function, then send the results back to the LLM in a new API turn",
+      "The model automatically executes the function on the server",
+      "The database is updated directly via SQL"
+    ],
+    "correctAnswer": "Your application must execute the local function, then send the results back to the LLM in a new API turn",
+    "topic": "Function Calling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the main architectural difference between completion endpoints (/completions) and chat completion endpoints (/chat/completions)?",
+    "options": [
+      "Chat endpoints accept an array of structured message objects with roles, whereas completion endpoints take a raw text prompt string",
+      "Chat endpoints only support streaming responses",
+      "Completion endpoints are strictly for image generation",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Chat endpoints accept an array of structured message objects with roles, whereas completion endpoints take a raw text prompt string",
+    "topic": "Chat APIs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a major limitation of handling token counts purely by string character length?",
+    "options": [
+      "Characters are always equal to tokens",
+      "Different languages, code snippets, and special characters tokenize at drastically different ratios",
+      "Character counting requires GPU acceleration",
+      "APIs do not accept character counts"
+    ],
+    "correctAnswer": "Different languages, code snippets, and special characters tokenize at drastically different ratios",
+    "topic": "Tokens",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does client-side Server-Sent Events (SSE) parsing require when consuming streaming LLM responses?",
+    "options": [
+      "Opening a persistent WebSocket connection",
+      "Reading chunks from the response body stream, splitting by newline, and stripping the 'data: ' prefix",
+      "Using multithreaded C++ binaries",
+      "Polling the API every 100 milliseconds using GET requests"
+    ],
+    "correctAnswer": "Reading chunks from the response body stream, splitting by newline, and stripping the 'data: ' prefix",
+    "topic": "Streaming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do rate limit headers (like x-ratelimit-remaining and x-ratelimit-reset) help developers?",
+    "options": [
+      "They provide the current stock price of the API provider",
+      "They allow programmatic monitoring of remaining request/token quotas and when they reset",
+      "They dictate the maximum token generation speed",
+      "They store user authentication cookies"
+    ],
+    "correctAnswer": "They allow programmatic monitoring of remaining request/token quotas and when they reset",
+    "topic": "Rate Limiting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the function of the 'logit_bias' parameter in LLM APIs?",
+    "options": [
+      "To increase or decrease the likelihood of specific tokens appearing in the generation",
+      "To balance server load across multiple data centers",
+      "To measure user sentiment bias",
+      "To adjust the floating-point precision of model weights"
+    ],
+    "correctAnswer": "To increase or decrease the likelihood of specific tokens appearing in the generation",
+    "topic": "Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the typical payload structure required for sending an image alongside a text prompt in a multimodal chat API?",
+    "options": [
+      "A base64 encoded string or image URL passed within an image_url content object inside the message array",
+      "An FTP file transfer link",
+      "A separate HTTP multipart form upload for every request",
+      "An SQL binary large object (BLOB)"
+    ],
+    "correctAnswer": "A base64 encoded string or image URL passed within an image_url content object inside the message array",
+    "topic": "Multimodal APIs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is Retrieval-Augmented Generation (RAG) in the context of API workflows?",
+    "options": [
+      "A database backup protocol",
+      "A pattern where external documents are retrieved via search and injected into the LLM API prompt context",
+      "A fine-tuning technique for model weights",
+      "A method for compressing API JSON payloads"
+    ],
+    "correctAnswer": "A pattern where external documents are retrieved via search and injected into the LLM API prompt context",
+    "topic": "RAG Workflows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does a 'finish_reason' of 'length' indicate in a chat completion response?",
+    "options": [
+      "The API request timed out due to slow network",
+      "Generation stopped because the model hit the max_tokens limit",
+      "The prompt string was too short",
+      "The response was successfully completed"
+    ],
+    "correctAnswer": "Generation stopped because the model hit the max_tokens limit",
+    "topic": "Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of a tokenizer library (like tiktoken) when working with LLM APIs?",
+    "options": [
+      "To render user interface components",
+      "To accurately count tokens client-side before making API calls to manage context windows and budgets",
+      "To encrypt API keys in transit",
+      "To convert Python code into JavaScript"
+    ],
+    "correctAnswer": "To accurately count tokens client-side before making API calls to manage context windows and budgets",
+    "topic": "Tokens",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do you handle API key rotation securely in a production server environment?",
+    "options": [
+      "Hardcode multiple keys and rotate them alphabetically",
+      "Store keys in a secure secret manager (e.g., AWS Secrets Manager, HashiCorp Vault) and inject them via environment variables",
+      "Email new keys to all users",
+      "Commit keys to a private GitHub branch"
+    ],
+    "correctAnswer": "Store keys in a secure secret manager (e.g., AWS Secrets Manager, HashiCorp Vault) and inject them via environment variables",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the difference between RPM and TPM limits in LLM APIs?",
+    "options": [
+      "Requests Per Minute (RPM) vs Tokens Per Minute (TPM)",
+      "Random Processing Memory vs Total Packet Memory",
+      "Rotations Per Minute vs Time Per Message",
+      "Read Processing Modules vs Transport Protocol Models"
+    ],
+    "correctAnswer": "Requests Per Minute (RPM) vs Tokens Per Minute (TPM)",
+    "topic": "Rate Limiting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is structured output enforcement (e.g., JSON Schema / Response Format) designed to prevent?",
+    "options": [
+      "Network latency spikes",
+      "Malformed or unexpected output formats that break downstream code parsing",
+      "Excessive API billing charges",
+      "API authentication failures"
+    ],
+    "correctAnswer": "Malformed or unexpected output formats that break downstream code parsing",
+    "topic": "Structured Outputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary purpose of embedding normalization in vector search APIs?",
+    "options": [
+      "To compress vector size by 90%",
+      "To ensure all embedding vectors have a unit length of 1, enabling efficient cosine similarity via dot products",
+      "To translate vectors into human-readable text",
+      "To prevent floating-point overflow errors"
+    ],
+    "correctAnswer": "To ensure all embedding vectors have a unit length of 1, enabling efficient cosine similarity via dot products",
+    "topic": "Embeddings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a common architectural pattern for handling high-concurrency LLM API traffic in web applications?",
+    "options": [
+      "Synchronous blocking calls on every user keystroke",
+      "Asynchronous task queues (e.g., Celery, BullMQ) combined with streaming WebSockets or SSE",
+      "Direct database polling",
+      "Single-threaded execution loops"
+    ],
+    "correctAnswer": "Asynchronous task queues (e.g., Celery, BullMQ) combined with streaming WebSockets or SSE",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does a 'finish_reason' of 'content_filter' mean?",
+    "options": [
+      "The generation was truncated due to token limits",
+      "Output was omitted or halted because it triggered safety or moderation classifiers",
+      "The model completed successfully without errors",
+      "The request was blocked due to invalid JSON schema"
+    ],
+    "correctAnswer": "Output was omitted or halted because it triggered safety or moderation classifiers",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Why might a developer use an API gateway or proxy in front of multiple LLM providers?",
+    "options": [
+      "To increase network latency intentionally",
+      "To implement fallback routing, load balancing, cost tracking, and unified logging across providers",
+      "To bypass API authentication entirely",
+      "To convert all text into binary data"
+    ],
+    "correctAnswer": "To implement fallback routing, load balancing, cost tracking, and unified logging across providers",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the significance of the `user` parameter in some LLM API request payloads (e.g., OpenAI's `user`)?",
+    "options": [
+      "It sets the username displayed in the chatbot UI",
+      "It passes a unique end-user identifier to help providers monitor and detect abuse or policy violations",
+      "It authenticates the user's password",
+      "It determines billing tax rates"
+    ],
+    "correctAnswer": "It passes a unique end-user identifier to help providers monitor and detect abuse or policy violations",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do asynchronous Batch APIs differ from standard synchronous LLM API calls?",
+    "options": [
+      "Batch APIs process requests within 24 hours at discounted rates and higher rate limits, whereas synchronous calls return immediately",
+      "Batch APIs only work without an internet connection",
+      "Batch APIs are strictly for image processing",
+      "There is no cost or speed difference"
+    ],
+    "correctAnswer": "Batch APIs process requests within 24 hours at discounted rates and higher rate limits, whereas synchronous calls return immediately",
+    "topic": "Batch Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a common strategy for managing context window overflow in long-running chat applications?",
+    "options": [
+      "Deleting the entire database",
+      "Sliding window history truncation or summarizing older turns into a compressed system message",
+      "Increasing the computer's RAM",
+      "Disabling streaming responses"
+    ],
+    "correctAnswer": "Sliding window history truncation or summarizing older turns into a compressed system message",
+    "topic": "Chat APIs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary function of a Moderation API endpoint?",
+    "options": [
+      "To check if text or images violate safety policies (hate speech, self-harm, sexual content, etc.)",
+      "To moderate CPU temperatures",
+      "To automatically correct spelling and grammar",
+      "To format output into valid JSON"
+    ],
+    "correctAnswer": "To check if text or images violate safety policies (hate speech, self-harm, sexual content, etc.)",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is function calling parallelization supported by modern LLM APIs?",
+    "options": [
+      "Running multiple Python interpreters simultaneously",
+      "The ability of the model to generate multiple tool call requests in a single response turn",
+      "Executing API calls across multiple cloud regions",
+      "Streaming text chunks while computing embeddings"
+    ],
+    "correctAnswer": "The ability of the model to generate multiple tool call requests in a single response turn",
+    "topic": "Function Calling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of setting `parallel_tool_calls: false` in an API request?",
+    "options": [
+      "To disable all tool calls entirely",
+      "To restrict the model to executing only one tool call at a time",
+      "To speed up overall token generation",
+      "To enable multi-threading on the client side"
+    ],
+    "correctAnswer": "To restrict the model to executing only one tool call at a time",
+    "topic": "Function Calling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What does a 422 Unprocessable Entity error typically indicate in an LLM API context?",
+    "options": [
+      "The server is down for maintenance",
+      "The request body is syntactically valid JSON, but violates semantic validation rules (e.g., invalid parameter type or range)",
+      "The API key has expired",
+      "The rate limit was exceeded"
+    ],
+    "correctAnswer": "The request body is syntactically valid JSON, but violates semantic validation rules (e.g., invalid parameter type or range)",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How are fine-tuned models referenced in API requests after training completes?",
+    "options": [
+      "By setting `model` to the custom fine-tuned model ID/name assigned by the provider",
+      "By using a special authentication header",
+      "By changing the API base endpoint URL",
+      "By appending '?finetuned=true' to the query string"
+    ],
+    "correctAnswer": "By setting `model` to the custom fine-tuned model ID/name assigned by the provider",
+    "topic": "Fine-Tuning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the difference between zero-shot, few-shot prompting managed via API parameters versus system prompts?",
+    "options": [
+      "System prompts set persistent behavior, whereas few-shot examples provide input-output demonstrations within the message history",
+      "Few-shot prompting requires fine-tuning the model weights",
+      "Zero-shot prompting does not use tokens",
+      "There is no conceptual difference"
+    ],
+    "correctAnswer": "System prompts set persistent behavior, whereas few-shot examples provide input-output demonstrations within the message history",
+    "topic": "Prompts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of specifying a `response_format` with `type: \"json_object\"`?",
+    "options": [
+      "To compress the response into a zip file",
+      "To guarantee that the model's output will parse as a valid JSON object",
+      "To translate the response into JavaScript syntax",
+      "To return raw binary data"
+    ],
+    "correctAnswer": "To guarantee that the model's output will parse as a valid JSON object",
+    "topic": "Structured Outputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "Why might a developer implement request timeouts when calling LLM APIs?",
+    "options": [
+      "To prevent client applications from hanging indefinitely when downstream provider latency spikes",
+      "To comply with API billing requirements",
+      "To automatically increase rate limits",
+      "To reduce token count consumption"
+    ],
+    "correctAnswer": "To prevent client applications from hanging indefinitely when downstream provider latency spikes",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the role of an API schema validator (like Pydantic or JSONSchema) in robust LLM API integrations?",
+    "options": [
+      "To encrypt network traffic",
+      "To programmatically validate that structured JSON outputs from the LLM match expected data models before execution",
+      "To generate API documentation automatically",
+      "To cache embedding vectors"
+    ],
+    "correctAnswer": "To programmatically validate that structured JSON outputs from the LLM match expected data models before execution",
+    "topic": "Structured Outputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a Webhook used for in asynchronous LLM API workflows (such as batch jobs or audio transcriptions)?",
+    "options": [
+      "A callback URL where the provider automatically sends a notification POST request when a long-running job finishes",
+      "A tool for debugging network packets",
+      "A mechanism for streaming chat tokens in real time",
+      "A client-side event listener for mouse clicks"
+    ],
+    "correctAnswer": "A callback URL where the provider automatically sends a notification POST request when a long-running job finishes",
+    "topic": "Batch Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary advantage of using a dedicated embedding dimension reduction API or technique?",
+    "options": [
+      "Improving model reasoning capabilities",
+      "Reducing storage requirements and vector search latency while retaining semantic performance",
+      "Eliminating API rate limits entirely",
+      "Translating embeddings into audio"
+    ],
+    "correctAnswer": "Reducing storage requirements and vector search latency while retaining semantic performance",
+    "topic": "Embeddings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How does server-side rate limiting affect high-throughput client applications?",
+    "options": [
+      "It speeds up execution",
+      "It results in 429 Too Many Requests errors if concurrency or token velocity exceeds tier thresholds",
+      "It automatically scales up server instances",
+      "It compresses JSON payloads"
+    ],
+    "correctAnswer": "It results in 429 Too Many Requests errors if concurrency or token velocity exceeds tier thresholds",
+    "topic": "Rate Limiting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of passing `temperature: 0` in an API call?",
+    "options": [
+      "To make the output completely deterministic and reproducible, reducing creative variance",
+      "To shut down the model instance",
+      "To set generation speed to maximum",
+      "To disable output token generation"
+    ],
+    "correctAnswer": "To make the output completely deterministic and reproducible, reducing creative variance",
+    "topic": "Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the significance of the `system_fingerprint` field returned in API response metadata?",
+    "options": [
+      "It identifies the user's operating system",
+      "It represents the backend configuration/model version snapshot, helping developers track reproducibility",
+      "It is an encryption hash of the API key",
+      "It tracks billing transaction IDs"
+    ],
+    "correctAnswer": "It represents the backend configuration/model version snapshot, helping developers track reproducibility",
+    "topic": "Parameters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is an advantage of using SDK client pooling or connection reuse in backend API services?",
+    "options": [
+      "It reduces TCP handshake overhead and lowers connection establishment latency for frequent API calls",
+      "It bypasses API rate limits",
+      "It provides free token quotas",
+      "It eliminates the need for API keys"
+    ],
+    "correctAnswer": "It reduces TCP handshake overhead and lowers connection establishment latency for frequent API calls",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How does a developer handle multi-turn function calling loops in code?",
+    "options": [
+      "By running a `while` loop that checks if the response contains `tool_calls`, executes them, appends tool result messages to the conversation array, and calls the API again",
+      "By using recursive SQL queries",
+      "By restarting the server on every tool call",
+      "By disabling chat history"
+    ],
+    "correctAnswer": "By running a `while` loop that checks if the response contains `tool_calls`, executes them, appends tool result messages to the conversation array, and calls the API again",
+    "topic": "Function Calling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the security risk of insecure direct object references (IDOR) or unvalidated input when constructing dynamic LLM prompts via API?",
+    "options": [
+      "SQL injection on the client browser",
+      "Prompt injection and unauthorized data exfiltration via user-manipulated parameters",
+      "Corrupted JSON parsing libraries",
+      "Excessive CPU fan noise"
+    ],
+    "correctAnswer": "Prompt injection and unauthorized data exfiltration via user-manipulated parameters",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary difference between synchronous text generation and streaming text generation in terms of HTTP connections?",
+    "options": [
+      "Synchronous uses standard request-response closing the connection after full delivery; streaming keeps an open persistent connection sending chunked transfer encoding",
+      "Streaming requires UDP packets",
+      "Synchronous only works with GET requests",
+      "There is no connection difference"
+    ],
+    "correctAnswer": "Synchronous uses standard request-response closing the connection after full delivery; streaming keeps an open persistent connection sending chunked transfer encoding",
+    "topic": "Streaming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is model aliasing (e.g., pointing `gpt-4o` to a specific point release) used for by API providers?",
+    "options": [
+      "To confuse developers",
+      "To route API requests to updated model weights and bug fixes without requiring clients to change version strings in their code",
+      "To change pricing tiers dynamically",
+      "To encrypt API payloads"
+    ],
+    "correctAnswer": "To route API requests to updated model weights and bug fixes without requiring clients to change version strings in their code",
+    "topic": "API Basics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of passing an `id` or `name` field in a chat message object when using multi-agent or multi-user API architectures?",
+    "options": [
+      "To distinguish between different speakers or agents within the same role in the conversation history",
+      "To set user login credentials",
+      "To determine billing rates",
+      "To specify output token limits"
+    ],
+    "correctAnswer": "To distinguish between different speakers or agents within the same role in the conversation history",
+    "topic": "Chat APIs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary technical mechanism behind speculative decoding when optimizing LLM API inference performance?",
+    "options": [
+      "Using a smaller, faster draft model to generate token candidates that are then verified in parallel by the target large model",
+      "Running multiple API keys simultaneously",
+      "Caching all possible prompt responses in RAM",
+      "Compressing prompt text into binary embeddings"
+    ],
+    "correctAnswer": "Using a smaller, faster draft model to generate token candidates that are then verified in parallel by the target large model",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "When implementing a custom retry middleware for an LLM API client, how should jitter be incorporated into exponential backoff?",
+    "options": [
+      "By adding random statistical noise to the backoff delay interval to prevent thundering herd problems across distributed clients",
+      "By doubling the delay after every successful request",
+      "By resetting the connection every 10 milliseconds",
+      "By randomly changing the API key on failure"
+    ],
+    "correctAnswer": "By adding random statistical noise to the backoff delay interval to prevent thundering herd problems across distributed clients",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do advanced context caching mechanisms (e.g., Anthropic's prompt caching or OpenAI's cached tokens) alter API pricing and latency characteristics?",
+    "options": [
+      "They bill cached input tokens at a significantly reduced rate and bypass prefix prefill computation overhead, lowering TTFT (Time to First Token)",
+      "They make all API calls completely free of charge",
+      "They increase TTFT while decreasing output token cost",
+      "They store embeddings permanently in vector databases"
+    ],
+    "correctAnswer": "They bill cached input tokens at a significantly reduced rate and bypass prefix prefill computation overhead, lowering TTFT (Time to First Token)",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the precise architectural flow when an API client encounters a chunked Server-Sent Event (SSE) stream disconnection mid-generation?",
+    "options": [
+      "The client must abort the entire operation and return a 500 error",
+      "The client can parse the accumulated tokens received so far, inspect the `finish_reason`, and optionally send a continuation prompt containing the partial output",
+      "The server automatically retries the stream from the exact byte",
+      "WebSocket heartbeats resume the connection automatically"
+    ],
+    "correctAnswer": "The client can parse the accumulated tokens received so far, inspect the `finish_reason`, and optionally send a continuation prompt containing the partial output",
+    "topic": "Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do constrained decoding algorithms (such as Guidance, Outlines, or native API JSON Schema enforcement) manipulate model logits during generation?",
+    "options": [
+      "By setting the logits of illegal tokens (those violating the grammar/schema) to negative infinity (-inf), guaranteeing they receive zero probability",
+      "By increasing the temperature parameter dynamically",
+      "By running post-processing regex replacement on the final text string",
+      "By modifying the model's self-attention weights directly"
+    ],
+    "correctAnswer": "By setting the logits of illegal tokens (those violating the grammar/schema) to negative infinity (-inf), guaranteeing they receive zero probability",
+    "topic": "Structured Outputs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "In distributed LLM API gateways, what is the role of token bucket algorithms in rate limiting?",
+    "options": [
+      "To encrypt API keys using bucket hashing",
+      "To allow burst traffic up to a maximum capacity while enforcing a steady-state token refill rate for RPM/TPM compliance",
+      "To store cached prompt embeddings in memory buckets",
+      "To balance load across GPU clusters"
+    ],
+    "correctAnswer": "To allow burst traffic up to a maximum capacity while enforcing a steady-state token refill rate for RPM/TPM compliance",
+    "topic": "Rate Limiting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the impact of prompt injection vulnerabilities on tool-use / function-calling LLM APIs?",
+    "options": [
+      "It causes network timeouts",
+      "Malicious user input can hijack the control flow, tricking the model into generating unauthorized tool arguments (e.g., deleting records or exfiltrating data)",
+      "It disables streaming mode entirely",
+      "It corrupts the API provider's database weights"
+    ],
+    "correctAnswer": "Malicious user input can hijack the control flow, tricking the model into generating unauthorized tool arguments (e.g., deleting records or exfiltrating data)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How does multi-modal token budget calculation differ for image inputs compared to text in APIs like OpenAI or Anthropic?",
+    "options": [
+      "Images are always counted as exactly 1 token",
+      "Image token consumption is typically calculated deterministically based on image dimensions, tile grids, and base detail resolution settings",
+      "Image tokens are billed based on file size in megabytes",
+      "Images do not consume tokens; only text prompts do"
+    ],
+    "correctAnswer": "Image token consumption is typically calculated deterministically based on image dimensions, tile grids, and base detail resolution settings",
+    "topic": "Multimodal APIs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the exact mechanism of KV (Key-Value) cache eviction policies in high-performance LLM serving engines when handling large concurrent API contexts?",
+    "options": [
+      "Evicting oldest request histories from GPU VRAM using strategies like PagedAttention to manage memory fragmentation and prevent OOM errors",
+      "Deleting API keys when usage exceeds limits",
+      "Flushing the system database every hour",
+      "Restarting worker nodes on every token generation"
+    ],
+    "correctAnswer": "Evicting oldest request histories from GPU VRAM using strategies like PagedAttention to manage memory fragmentation and prevent OOM errors",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "When designing an asynchronous orchestration pipeline using LLM batch APIs, how do you handle idempotency for webhook delivery failures?",
+    "options": [
+      "By generating unique request IDs, storing job state in a transactional database, and designing webhook handlers to safely process duplicate delivery events",
+      "By ignoring webhook failures and assuming success",
+      "By disabling batch processing",
+      "By making all API calls synchronous"
+    ],
+    "correctAnswer": "By generating unique request IDs, storing job state in a transactional database, and designing webhook handlers to safely process duplicate delivery events",
+    "topic": "Batch Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the mathematical purpose of temperature scaling and top_p (nucleus) sampling combined in LLM generation pipelines?",
+    "options": [
+      "Temperature scales the raw logit distribution before softmax, while top_p truncates the cumulative probability distribution tail for sampling",
+      "Top_p scales token length while temperature controls network speed",
+      "They are redundant parameters serving the same function",
+      "Temperature converts text to embeddings, while top_p handles tokenization"
+    ],
+    "correctAnswer": "Temperature scales the raw logit distribution before softmax, while top_p truncates the cumulative probability distribution tail for sampling",
+    "topic": "Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do distributed tracing tools (like OpenTelemetry) instrument LLM API calls in microservice architectures?",
+    "options": [
+      "By capturing spans that record prompt content, token usage metadata, latency, cost attribution, and downstream tool execution traces",
+      "By encrypting API requests in transit",
+      "By running local LLM instances inside Docker containers",
+      "By blocking unauthorized HTTP traffic"
+    ],
+    "correctAnswer": "By capturing spans that record prompt content, token usage metadata, latency, cost attribution, and downstream tool execution traces",
+    "topic": "Tooling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What security consideration must be addressed when accepting base64-encoded binary images via user-facing APIs for multimodal LLM consumption?",
+    "options": [
+      "Preventing denial-of-service (DoS) attacks via oversized payloads, memory exhaustion during decoding, and validating MIME types",
+      "Ensuring the image resolution is exactly 1080p",
+      "Encrypting the image with RSA keys",
+      "Converting base64 to plain text"
+    ],
+    "correctAnswer": "Preventing denial-of-service (DoS) attacks via oversized payloads, memory exhaustion during decoding, and validating MIME types",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the architectural tradeoff between server-side fine-tuning versus client-side RAG (Retrieval-Augmented Generation) in enterprise API integration?",
+    "options": [
+      "Fine-tuning adapts model style, tone, and formatting but struggles with dynamic factual knowledge updates; RAG provides real-time verifiable factual grounding without weight retraining",
+      "Fine-tuning is always free while RAG is expensive",
+      "RAG requires modifying model weights, whereas fine-tuning does not",
+      "There are no architectural tradeoffs"
+    ],
+    "correctAnswer": "Fine-tuning adapts model style, tone, and formatting but struggles with dynamic factual knowledge updates; RAG provides real-time verifiable factual grounding without weight retraining",
+    "topic": "Fine-Tuning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do you implement semantic caching in front of LLM inference APIs to reduce cost and latency?",
+    "options": [
+      "By hashing exact prompt strings only",
+      "By generating embedding vectors for incoming prompts, comparing them via cosine similarity against a vector database of previous responses, and returning cached outputs if similarity exceeds a threshold",
+      "By caching all API keys in local RAM",
+      "By compressing responses using gzip"
+    ],
+    "correctAnswer": "By generating embedding vectors for incoming prompts, comparing them via cosine similarity against a vector database of previous responses, and returning cached outputs if similarity exceeds a threshold",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the exact function of logprobs output in evaluating model hallucination or uncertainty in automated API workflows?",
+    "options": [
+      "Logprobs provide token-level log probabilities; averaging or exponentiating these values gives a confidence score to trigger fallback logic or human review when confidence drops",
+      "Logprobs measure network bandwidth consumption",
+      "Logprobs calculate the financial cost per token",
+      "Logprobs determine the optimal batch size for API requests"
+    ],
+    "correctAnswer": "Logprobs provide token-level log probabilities; averaging or exponentiating these values gives a confidence score to trigger fallback logic or human review when confidence drops",
+    "topic": "Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What protocol challenges arise when streaming LLM responses through serverless functions (e.g., AWS Lambda, Vercel Serverless) with strict execution timeouts?",
+    "options": [
+      "Serverless runtimes often buffer response streams until completion or terminate execution upon timeout, breaking real-time SSE streaming delivery",
+      "Serverless functions cannot execute HTTP requests",
+      "JSON payloads are automatically rejected by serverless runtimes",
+      "Serverless functions require WebSocket servers to be running locally"
+    ],
+    "correctAnswer": "Serverless runtimes often buffer response streams until completion or terminate execution upon timeout, breaking real-time SSE streaming delivery",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do provider-specific safety classifiers operate asynchronously or synchronously during API execution?",
+    "options": [
+      "They inspect input prompts and output tokens against proprietary ML classification models, triggering `finish_reason: content_filter` or raising API exceptions if thresholds are breached",
+      "They compress prompt text into embeddings",
+      "They calculate the exact token count for billing",
+      "They translate prompts into multiple languages"
+    ],
+    "correctAnswer": "They inspect input prompts and output tokens against proprietary ML classification models, triggering `finish_reason: content_filter` or raising API exceptions if thresholds are breached",
+    "topic": "Safety",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the structural impact of strict JSON schema definitions on LLM API completion speed (tokens per second)?",
+    "options": [
+      "It increases generation speed infinitely",
+      "It can introduce slight overhead due to constrained decoding masking logits, but prevents costly invalid output generation loops",
+      "It converts all output into binary data, slowing down parsing",
+      "It has zero impact on performance"
+    ],
+    "correctAnswer": "It can introduce slight overhead due to constrained decoding masking logits, but prevents costly invalid output generation loops",
+    "topic": "Structured Outputs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "When building multi-agent systems via LLM APIs, what is the purpose of managing distinct conversation state forks?",
+    "options": [
+      "To allow parallel execution branches where different agent personas explore separate problem-solving paths without polluting shared history",
+      "To save storage space on the database",
+      "To bypass API rate limits",
+      "To compress prompt length"
+    ],
+    "correctAnswer": "To allow parallel execution branches where different agent personas explore separate problem-solving paths without polluting shared history",
+    "topic": "Chat APIs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the underlying mechanism of continuous batching (or iteration-level scheduling) in LLM inference servers serving API requests?",
+    "options": [
+      "Grouping requests by user account ID",
+      "Dynamically batching individual sequences at each generation iteration rather than waiting for entire requests to finish, maximizing GPU utilization",
+      "Processing all requests in a single massive prompt string",
+      "Caching prompt prefixes in redis"
+    ],
+    "correctAnswer": "Dynamically batching individual sequences at each generation iteration rather than waiting for entire requests to finish, maximizing GPU utilization",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do you securely handle sensitive PII (Personally Identifiable Information) masking before transmitting payloads to third-party LLM APIs?",
+    "options": [
+      "By passing raw PII directly and relying on the provider's privacy policy",
+      "By implementing a local tokenization/anonymization proxy layer that redacts PII using regex or NER models before API transmission, then reversing redactions on response",
+      "By encrypting PII with base64 encoding",
+      "By storing PII in browser local storage"
+    ],
+    "correctAnswer": "By implementing a local tokenization/anonymization proxy layer that redacts PII using regex or NER models before API transmission, then reversing redactions on response",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What are the implications of the 'lost in the middle' phenomenon when designing long-context RAG pipelines for LLM APIs?",
+    "options": [
+      "Tokens placed at the very beginning or end of large context windows are processed better than information buried in the middle, requiring strategic placement of retrieved chunks",
+      "Context windows shrink automatically over time",
+      "Middle tokens cost twice as much as edge tokens",
+      "Middle tokens cause HTTP 429 errors"
+    ],
+    "correctAnswer": "Tokens placed at the very beginning or end of large context windows are processed better than information buried in the middle, requiring strategic placement of retrieved chunks",
+    "topic": "Context Window",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the technical definition and purpose of grammar-constrained decoding (e.g., using EBNF or regular expressions) in LLM API completion engines?",
+    "options": [
+      "Enforcing strict syntactic compliance by masking invalid logits at every generation step to match a formal grammar specification",
+      "Checking spelling and grammar mistakes in the prompt",
+      "Translating programming languages into English",
+      "Compressing API response sizes"
+    ],
+    "correctAnswer": "Enforcing strict syntactic compliance by masking invalid logits at every generation step to match a formal grammar specification",
+    "topic": "Structured Outputs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How does dynamic model routing in an LLM gateway architecture optimize enterprise operating costs?",
+    "options": [
+      "By routing simple queries to smaller, cheaper models (e.g., Llama-3-8B or GPT-4o-mini) and escalating complex queries to frontier models (e.g., GPT-4o or Claude 3.5 Sonnet)",
+      "By turning off models during nighttime hours",
+      "By compressing all prompts into single-token strings",
+      "By caching all responses indefinitely"
+    ],
+    "correctAnswer": "By routing simple queries to smaller, cheaper models (e.g., Llama-3-8B or GPT-4o-mini) and escalating complex queries to frontier models (e.g., GPT-4o or Claude 3.5 Sonnet)",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the precise role of the `seed` parameter in maintaining determinism across distributed API clusters with load balancers?",
+    "options": [
+      "It guarantees absolute determinism only if the request hits the exact same underlying hardware instance and serving engine configuration, as distributed hardware differences can still introduce floating-point divergence",
+      "It completely guarantees identical output across all providers and models",
+      "It sets the random number generator seed on the client's local machine",
+      "It has no effect in distributed clusters"
+    ],
+    "correctAnswer": "It guarantees absolute determinism only if the request hits the exact same underlying hardware instance and serving engine configuration, as distributed hardware differences can still introduce floating-point divergence",
+    "topic": "Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What security vulnerability is introduced when an LLM API application executes tool call outputs (like generated shell commands or SQL queries) without strict sanitization or sandboxing?",
+    "options": [
+      "Cross-site scripting (XSS) in the browser",
+      "Remote Code Execution (RCE) or SQL injection via indirect prompt injection attacks",
+      "HTTP 401 Unauthorized errors",
+      "Token budget exhaustion"
+    ],
+    "correctAnswer": "Remote Code Execution (RCE) or SQL injection via indirect prompt injection attacks",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do multimodal embedding APIs encode spatial relationships in images for cross-modal retrieval?",
+    "options": [
+      "By projecting image patches and text tokens into a shared multi-dimensional vector space using joint vision-language encoders",
+      "By converting images into ASCII art",
+      "By storing pixel coordinates in an SQL database",
+      "By compressing images into JPEG format"
+    ],
+    "correctAnswer": "By projecting image patches and text tokens into a shared multi-dimensional vector space using joint vision-language encoders",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the architectural significance of zero-data retention (ZDR) agreements when enterprises utilize commercial LLM APIs?",
+    "options": [
+      "Providers guarantee that prompt and completion data are not logged or stored persistently on disk and are not used for model training, ensuring data privacy",
+      "Data is deleted after 24 hours via batch jobs",
+      "All requests are processed without internet access",
+      "API billing is reduced to zero"
+    ],
+    "correctAnswer": "Providers guarantee that prompt and completion data are not logged or stored persistently on disk and are not used for model training, ensuring data privacy",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "When implementing custom stop sequences in chat completion APIs, what edge case must client parsers handle regarding token boundaries?",
+    "options": [
+      "Stop sequences might be split across multiple generated tokens, requiring partial match buffers in the stream parser",
+      "Stop sequences automatically shut down the server",
+      "Stop sequences increase token billing costs",
+      "Stop sequences disable JSON formatting"
+    ],
+    "correctAnswer": "Stop sequences might be split across multiple generated tokens, requiring partial match buffers in the stream parser",
+    "topic": "Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the mathematical relationship between perplexity and log probabilities in LLM API evaluation metrics?",
+    "options": [
+      "Perplexity is the exponentiated average negative log-likelihood of a sequence of tokens",
+      "Perplexity is the exact sum of all input characters",
+      "Perplexity measures network packet loss during streaming",
+      "Log probabilities are unrelated to model evaluation"
+    ],
+    "correctAnswer": "Perplexity is the exponentiated average negative log-likelihood of a sequence of tokens",
+    "topic": "Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do distributed vector database integrations with LLM APIs handle multi-tenant isolation for enterprise security?",
+    "options": [
+      "By storing all tenant data in a single global table",
+      "By enforcing metadata filtering and namespace partitioning on every similarity search query executed via API",
+      "By encrypting vectors with random salts",
+      "By limiting searches to 10 results maximum"
+    ],
+    "correctAnswer": "By enforcing metadata filtering and namespace partitioning on every similarity search query executed via API",
+    "topic": "RAG Workflows",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary technical challenge of implementing streaming function calling responses in modern LLM APIs?",
+    "options": [
+      "Handling interleaved text generation and partial JSON tool argument fragments being streamed concurrently over SSE channels",
+      "Translating tool calls into binary machine code",
+      "Preventing WebSocket disconnections",
+      "Counting tokens accurately in real time"
+    ],
+    "correctAnswer": "Handling interleaved text generation and partial JSON tool argument fragments being streamed concurrently over SSE channels",
+    "topic": "Function Calling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of implementing circuit breaker patterns in LLM API client SDKs?",
+    "options": [
+      "To trip electrical breakers in data centers",
+      "To temporarily halt API calls to an failing or overloaded provider endpoint, preventing cascading application failures and allowing recovery time",
+      "To reset user authentication keys automatically",
+      "To clear browser cache and cookies"
+    ],
+    "correctAnswer": "To temporarily halt API calls to an failing or overloaded provider endpoint, preventing cascading application failures and allowing recovery time",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do fine-tuned model training APIs handle dataset formatting validation prior to job initiation?",
+    "options": [
+      "By checking JSONL structure, message role alternating rules, token count limits, and schema compliance before accepting the training job",
+      "By compiling the training data into C++ binaries",
+      "By encrypting the dataset with SSL certificates",
+      "By executing SQL queries on the dataset"
+    ],
+    "correctAnswer": "By checking JSONL structure, message role alternating rules, token count limits, and schema compliance before accepting the training job",
+    "topic": "Fine-Tuning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the impact of context window token position on attention weight distribution in transformer-based LLM APIs?",
+    "options": [
+      "Attention weights are distributed evenly across all tokens regardless of position",
+      "Positional encodings (like RoPE) cause attention distributions to vary based on relative token distances, often favoring recency and primacy",
+      "Attention weights drop to zero for all tokens past position 1000",
+      "Positional encodings are stripped out during API serialization"
+    ],
+    "correctAnswer": "Positional encodings (like RoPE) cause attention distributions to vary based on relative token distances, often favoring recency and primacy",
+    "topic": "Context Window",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What security mechanism protects API endpoints against Server-Side Request Forgery (SSRF) when LLM agents are equipped with web-fetching tools?",
+    "options": [
+      "Disabling all network connections on the server",
+      "Strict URL parsing, whitelisting allowed domains, blocking private IP ranges (RFC 1918), and inspecting redirects",
+      "Encrypting URL strings with base64",
+      "Requiring user passwords for every web fetch"
+    ],
+    "correctAnswer": "Strict URL parsing, whitelisting allowed domains, blocking private IP ranges (RFC 1918), and inspecting redirects",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do developers handle graceful degradation when an LLM API provider experiences degraded performance or partial outages?",
+    "options": [
+      "By implementing automated fallback routing to secondary provider endpoints (e.g., fallback from OpenAI to Anthropic or local open-source models)",
+      "By displaying an unhandled 500 error page to users",
+      "By increasing retry attempts infinitely",
+      "By shutting down the client application"
+    ],
+    "correctAnswer": "By implementing automated fallback routing to secondary provider endpoints (e.g., fallback from OpenAI to Anthropic or local open-source models)",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the technical definition of prefill phase versus decode phase in LLM API inference performance metrics?",
+    "options": [
+      "Prefill processes the input prompt tokens in parallel to compute KV caches, while decode generates output tokens autoregressively one by one",
+      "Prefill charges billing tokens, while decode is free",
+      "Prefill handles streaming, while decode handles synchronous responses",
+      "Prefill encodes images, while decode parses text"
+    ],
+    "correctAnswer": "Prefill processes the input prompt tokens in parallel to compute KV caches, while decode generates output tokens autoregressively one by one",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of setting frequency and presence penalties to negative values in specialized creative writing LLM API use cases?",
+    "options": [
+      "To encourage the model to repeat words and phrases frequently, amplifying stylistic repetition",
+      "To decrease token billing costs",
+      "To speed up generation latency",
+      "To enforce strict JSON schema compliance"
+    ],
+    "correctAnswer": "To encourage the model to repeat words and phrases frequently, amplifying stylistic repetition",
+    "topic": "Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do enterprise LLM gateways implement cost allocation and chargeback tracking per internal department?",
+    "options": [
+      "By logging API request metadata including custom user/team headers, token counts, model tiers, and calculating proportional costs",
+      "By dividing total cloud bills equally among all employees",
+      "By hardcoding separate API keys for every employee",
+      "By restricting API usage to business hours"
+    ],
+    "correctAnswer": "By logging API request metadata including custom user/team headers, token counts, model tiers, and calculating proportional costs",
+    "topic": "Billing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the precise role of top_k filtering in combination with top_p in LLM token sampling pipelines?",
+    "options": [
+      "Top_k restricts sampling to the k most likely tokens first, after which top_p (nucleus sampling) further filters the subset based on cumulative probability",
+      "Top_k controls maximum token length while top_p controls creativity",
+      "They are mutually exclusive parameters that cannot be used together",
+      "Top_k handles embeddings while top_p handles text generation"
+    ],
+    "correctAnswer": "Top_k restricts sampling to the k most likely tokens first, after which top_p (nucleus sampling) further filters the subset based on cumulative probability",
+    "topic": "Parameters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What architectural pattern prevents context pollution when managing multi-turn conversational agents with external tool execution loops?",
+    "options": [
+      "Appending intermediate tool outputs and model tool calls as distinct message objects (`role: \"tool\"` and `role: \"assistant\"`) in the maintained message history array",
+      "Deleting the conversation history after every turn",
+      "Storing state in browser local storage",
+      "Disabling system prompts entirely"
+    ],
+    "correctAnswer": "Appending intermediate tool outputs and model tool calls as distinct message objects (`role: \"tool\"` and `role: \"assistant\"`) in the maintained message history array",
+    "topic": "Chat APIs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do proprietary LLM embedding APIs protect against model inversion and reconstruction attacks on vector databases?",
+    "options": [
+      "By applying dimensionality reduction, normalization, and asymmetric embedding transformations that prevent direct reconstruction of source text from vectors",
+      "By encrypting vector values with SSL certificates",
+      "By requiring user passwords for vector search queries",
+      "By limiting vector dimensions to 16 bits"
+    ],
+    "correctAnswer": "By applying dimensionality reduction, normalization, and asymmetric embedding transformations that prevent direct reconstruction of source text from vectors",
+    "topic": "Embeddings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the impact of prompt token optimization (e.g., whitespace stripping, XML tag structuring) on enterprise LLM API expenditure at scale?",
+    "options": [
+      "It has zero financial impact",
+      "It significantly reduces input token prefill costs and latency across millions of daily API invocations",
+      "It increases output token generation speed",
+      "It causes frequent 429 rate limit errors"
+    ],
+    "correctAnswer": "It significantly reduces input token prefill costs and latency across millions of daily API invocations",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the precise handling required by API clients when receiving an HTTP 429 response containing a `Retry-After` header?",
+    "options": [
+      "Instantly aborting the application process",
+      "Pausing execution for the duration specified in the `Retry-After` header before re-attempting the API request",
+      "Switching to a different API provider immediately",
+      "Doubling the requested token count"
+    ],
+    "correctAnswer": "Pausing execution for the duration specified in the `Retry-After` header before re-attempting the API request",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do modern LLM API serving frameworks handle concurrent prompt evaluation and autoregressive decoding resource contention on GPUs?",
+    "options": [
+      "Through continuous batching schedulers that interleave prefill steps of new requests with decode steps of active sequences",
+      "By assigning one dedicated GPU per user request",
+      "By queuing all requests sequentially without batching",
+      "By disabling streaming responses"
+    ],
+    "correctAnswer": "Through continuous batching schedulers that interleave prefill steps of new requests with decode steps of active sequences",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the security risk of insecure deserialization when parsing complex JSON tool call arguments returned by LLM APIs?",
+    "options": [
+      "Cross-site scripting (XSS) in browser UI components",
+      "Arbitrary code execution or type confusion vulnerabilities if dynamic types (e.g., eval or unsafe casting) are used in application handlers",
+      "HTTP 503 service unavailable errors",
+      "Token budget overconsumption"
+    ],
+    "correctAnswer": "Arbitrary code execution or type confusion vulnerabilities if dynamic types (e.g., eval or unsafe casting) are used in application handlers",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary technical objective of applying LoRA (Low-Rank Adaptation) weights during fine-tuning API deployments?",
+    "options": [
+      "To freeze base model weights while training low-rank adapter matrices, drastically reducing training compute, storage, and serving overhead",
+      "To increase prompt token generation speed by 10x",
+      "To bypass API rate limit thresholds",
+      "To convert embedding vectors into text strings"
+    ],
+    "correctAnswer": "To freeze base model weights while training low-rank adapter matrices, drastically reducing training compute, storage, and serving overhead",
+    "topic": "Fine-Tuning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do API clients verify the cryptographic integrity and authenticity of webhook notifications received from LLM batch processing pipelines?",
+    "options": [
+      "By checking the HMAC signature header sent in the webhook request against a shared secret using cryptographic hashing",
+      "By checking the sender's IP address against a public list",
+      "By parsing the JSON payload structure",
+      "By pinging the sender server"
+    ],
+    "correctAnswer": "By checking the HMAC signature header sent in the webhook request against a shared secret using cryptographic hashing",
+    "topic": "Batch Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is a major advantage of using chat completion APIs over raw text completion APIs?",
+    "options": [
+      "Built-in structure for multi-turn conversations, system prompts, and role management",
+      "Free API usage tiers",
+      "Unlimited context windows",
+      "Faster network routing"
+    ],
+    "correctAnswer": "Built-in structure for multi-turn conversations, system prompts, and role management",
+    "topic": "Chat APIs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do you handle rate limit errors (HTTP 429) robustly in an API integration script?",
+    "options": [
+      "By implementing exponential backoff with jitter and automatic retries",
+      "By terminating the script immediately",
+      "By switching to an unauthenticated request",
+      "By deleting the API key"
+    ],
+    "correctAnswer": "By implementing exponential backoff with jitter and automatic retries",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the primary role of the `tools` parameter in a chat completion API payload?",
+    "options": [
+      "To define a list of functions/tools the model is permitted to call during generation",
+      "To install software updates on the server",
+      "To configure network firewalls",
+      "To select hardware accelerators"
+    ],
+    "correctAnswer": "To define a list of functions/tools the model is permitted to call during generation",
+    "topic": "Function Calling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the function of client-side token counting libraries (like `tiktoken`) before making API requests?",
+    "options": [
+      "To estimate token costs and prevent context window overflow exceptions",
+      "To encrypt API payloads",
+      "To format output into valid HTML",
+      "To manage database connections"
+    ],
+    "correctAnswer": "To estimate token costs and prevent context window overflow exceptions",
+    "topic": "Tokens",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the significance of the `tool_choice` parameter in function calling APIs?",
+    "options": [
+      "It allows developers to force the model to call a specific tool, auto-select, or disable tool usage entirely",
+      "It selects the programming language for the response",
+      "It sets the token generation speed",
+      "It controls billing currency"
+    ],
+    "correctAnswer": "It allows developers to force the model to call a specific tool, auto-select, or disable tool usage entirely",
+    "topic": "Function Calling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "How do you manage ongoing conversation state in stateless LLM chat completion APIs?",
+    "options": [
+      "By appending each new user and assistant message to an array and sending the full array with every subsequent API request",
+      "By relying on server-side session cookies",
+      "By saving state in an SQL database without sending history",
+      "By using WebSocket heartbeats"
+    ],
+    "correctAnswer": "By appending each new user and assistant message to an array and sending the full array with every subsequent API request",
+    "topic": "Chat APIs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "LLM APIs",
+    "question": "What is the purpose of the `response_format` parameter set to JSON schema in advanced LLM APIs?",
+    "options": [
+      "To enforce strict structural compliance of model outputs against a predefined JSON schema",
+      "To compress responses into zip archives",
+      "To translate text into JavaScript",
+      "To enable streaming output chunks"
+    ],
+    "correctAnswer": "To enforce strict structural compliance of model outputs against a predefined JSON schema",
+    "topic": "Structured Outputs",
+    "difficulty": "Medium",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "RTOS",
+    "question": "What is the primary difference between a General-Purpose OS and a Real-Time Operating System?",
+    "options": [
+      "Cost of the license",
+      "Deterministic behavior and meeting deadlines",
+      "Support for graphical user interfaces",
+      "Number of supported peripheral drivers"
+    ],
+    "correctAnswer": "Deterministic behavior and meeting deadlines",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "In an RTOS, what does the term 'task' or 'thread' typically represent?",
+    "options": [
+      "A separate hardware processor core",
+      "An independent thread of execution with its own stack",
+      "A software interrupt handler only",
+      "A hardware timer peripheral"
+    ],
+    "correctAnswer": "An independent thread of execution with its own stack",
+    "topic": "Task Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Which of the following describes a 'hard' real-time system?",
+    "options": [
+      "Missing a deadline causes degraded system performance",
+      "Missing a deadline results in total system failure",
+      "Deadlines are recommendations rather than requirements",
+      "Tasks do not have deadlines"
+    ],
+    "correctAnswer": "Missing a deadline results in total system failure",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the function of the RTOS scheduler?",
+    "options": [
+      "To allocate memory for variables",
+      "To determine which task should execute next",
+      "To compile C code into machine code",
+      "To manage network packets"
+    ],
+    "correctAnswer": "To determine which task should execute next",
+    "topic": "Scheduling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What happens during a context switch in an RTOS?",
+    "options": [
+      "The CPU is reset",
+      "The current task's state is saved and the next task's state is restored",
+      "Power to the microcontroller is toggled",
+      "Flash memory is erased"
+    ],
+    "correctAnswer": "The current task's state is saved and the next task's state is restored",
+    "topic": "Task Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Which task state indicates that a task is currently executing on the CPU?",
+    "options": [
+      "Ready",
+      "Blocked",
+      "Running",
+      "Suspended"
+    ],
+    "correctAnswer": "Running",
+    "topic": "Task States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a semaphore primarily used for in an RTOS?",
+    "options": [
+      "Dynamic memory allocation",
+      "Signaling and resource management",
+      "Mathematical calculations",
+      "Generating PWM signals"
+    ],
+    "correctAnswer": "Signaling and resource management",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What does a mutex stand for?",
+    "options": [
+      "Multi-execution",
+      "Mutual exclusion",
+      "Memory extension",
+      "Master exchange"
+    ],
+    "correctAnswer": "Mutual exclusion",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the purpose of a tick interrupt in an RTOS?",
+    "options": [
+      "To provide a time base for delays and timeouts",
+      "To handle UART communication errors",
+      "To check for keyboard input",
+      "To reboot the system periodically"
+    ],
+    "correctAnswer": "To provide a time base for delays and timeouts",
+    "topic": "Time Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Which of the following is a characteristic of a 'soft' real-time system?",
+    "options": [
+      "Catastrophic failure upon missing a deadline",
+      "Deadlines are strictly enforced by hardware",
+      "Missing a deadline degrades quality of service without failure",
+      "No deadlines exist"
+    ],
+    "correctAnswer": "Missing a deadline degrades quality of service without failure",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is task starvation?",
+    "options": [
+      "When a task runs out of stack memory",
+      "When a low-priority task never gets CPU time because higher-priority tasks dominate",
+      "When a task is blocked waiting for a timer",
+      "When the CPU overheats"
+    ],
+    "correctAnswer": "When a low-priority task never gets CPU time because higher-priority tasks dominate",
+    "topic": "Scheduling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Which RTOS primitive is best suited for protecting a critical section shared by multiple tasks?",
+    "options": [
+      "Queue",
+      "Mutex",
+      "Timer",
+      "Event group"
+    ],
+    "correctAnswer": "Mutex",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a message queue used for?",
+    "options": [
+      "Passing data between tasks or from an ISR to a task",
+      "Sorting task priorities",
+      "Allocating heap memory",
+      "Configuring GPIO pins"
+    ],
+    "correctAnswer": "Passing data between tasks or from an ISR to a task",
+    "topic": "Inter-Task Communication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What does a task's stack store?",
+    "options": [
+      "Global variables",
+      "Local variables, return addresses, and register states during interrupts",
+      "Source code of the task",
+      "Peripheral register maps"
+    ],
+    "correctAnswer": "Local variables, return addresses, and register states during interrupts",
+    "topic": "Task Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "In preemptive scheduling, what happens when a higher-priority task becomes ready?",
+    "options": [
+      "It waits until the current task finishes",
+      "It immediately interrupts the running lower-priority task",
+      "The system crashes",
+      "It is placed in the suspended state"
+    ],
+    "correctAnswer": "It immediately interrupts the running lower-priority task",
+    "topic": "Scheduling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is cooperative scheduling?",
+    "options": [
+      "Tasks voluntarily yield control of the CPU to other tasks",
+      "The OS forcibly switches tasks every millisecond",
+      "Multiple CPUs cooperate on a single task",
+      "Tasks share all global variables without locks"
+    ],
+    "correctAnswer": "Tasks voluntarily yield control of the CPU to other tasks",
+    "topic": "Scheduling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the 'Blocked' state in an RTOS?",
+    "options": [
+      "When a task is waiting for an event, timeout, or resource",
+      "When a task has finished execution and is deleted",
+      "When a task is waiting for its priority to be raised",
+      "When the CPU is turned off"
+    ],
+    "correctAnswer": "When a task is waiting for an event, timeout, or resource",
+    "topic": "Task States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Why should floating-point operations be handled carefully in ISRs or tasks?",
+    "options": [
+      "Float operations are illegal in RTOS",
+      "They may require FPU register context saving, adding overhead",
+      "They automatically disable all interrupts",
+      "They consume all heap memory"
+    ],
+    "correctAnswer": "They may require FPU register context saving, adding overhead",
+    "topic": "Interrupts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is an idle task in an RTOS?",
+    "options": [
+      "A task that runs when no other application tasks are ready",
+      "A task that shuts down the system",
+      "A task that handles user button presses",
+      "A high-priority diagnostic task"
+    ],
+    "correctAnswer": "A task that runs when no other application tasks are ready",
+    "topic": "Task Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What does API stand for in the context of software and RTOS?",
+    "options": [
+      "Advanced Peripheral Interface",
+      "Application Programming Interface",
+      "Automatic Priority Interrupt",
+      "Asynchronous Process Integration"
+    ],
+    "correctAnswer": "Application Programming Interface",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a binary semaphore?",
+    "options": [
+      "A semaphore that can take only values 0 and 1",
+      "A semaphore used only for 16-bit integers",
+      "A semaphore that stores binary code",
+      "A semaphore with two priority levels"
+    ],
+    "correctAnswer": "A semaphore that can take only values 0 and 1",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a counting semaphore?",
+    "options": [
+      "A semaphore that counts the number of active tasks",
+      "A semaphore with an integer value used for managing a resource pool of multiple units",
+      "A timer that counts down to zero",
+      "A debugging tool that counts context switches"
+    ],
+    "correctAnswer": "A semaphore with an integer value used for managing a resource pool of multiple units",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Which component manages the allocation and freeing of dynamic memory in an RTOS?",
+    "options": [
+      "Heap manager",
+      "Stack pointer",
+      "Interrupt controller",
+      "GPIO controller"
+    ],
+    "correctAnswer": "Heap manager",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a watchdog timer used for in real-time systems?",
+    "options": [
+      "To measure task execution time accurately",
+      "To reset the system if software locks up or stops responding",
+      "To synchronize network time",
+      "To log debug messages"
+    ],
+    "correctAnswer": "To reset the system if software locks up or stops responding",
+    "topic": "Reliability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What does 'reentrant' mean for a function?",
+    "options": [
+      "It can be interrupted and called again safely before the previous invocation finishes",
+      "It can only be executed once during the program lifecycle",
+      "It automatically runs at a higher priority",
+      "It uses zero stack memory"
+    ],
+    "correctAnswer": "It can be interrupted and called again safely before the previous invocation finishes",
+    "topic": "Concurrency",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is jitter in a real-time system?",
+    "options": [
+      "Hardware vibration of the circuit board",
+      "Undesirable variation in the periodicity of task execution or event response",
+      "Electrical noise on analog inputs",
+      "Random memory corruption"
+    ],
+    "correctAnswer": "Undesirable variation in the periodicity of task execution or event response",
+    "topic": "Timing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Which of the following is NOT a typical state for an RTOS task?",
+    "options": [
+      "Running",
+      "Ready",
+      "Compiled",
+      "Blocked"
+    ],
+    "correctAnswer": "Compiled",
+    "topic": "Task States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a critical section?",
+    "options": [
+      "A section of code that accesses shared resources and must not be concurrently interrupted or accessed",
+      "The part of code that initializes the hardware",
+      "The main function of the application",
+      "A task that has the highest priority"
+    ],
+    "correctAnswer": "A section of code that accesses shared resources and must not be concurrently interrupted or accessed",
+    "topic": "Concurrency",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is event flags / event groups used for?",
+    "options": [
+      "Notifying a task of the occurrence of one or more events using bit flags",
+      "Displaying errors on an LCD screen",
+      "Setting hardware interrupt priorities",
+      "Managing network routing tables"
+    ],
+    "correctAnswer": "Notifying a task of the occurrence of one or more events using bit flags",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the main purpose of using an RTOS instead of a super-loop (infinite while loop) architecture?",
+    "options": [
+      "Better handling of complex timing, multitasking, and modularity",
+      "It requires less ROM memory",
+      "It eliminates the need for any programming knowledge",
+      "It removes all bugs from the code automatically"
+    ],
+    "correctAnswer": "Better handling of complex timing, multitasking, and modularity",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is priority inversion?",
+    "options": [
+      "When a high-priority task is indirectly preempted or delayed by a lower-priority task holding a shared resource",
+      "When task priorities are inverted during compilation",
+      "When the idle task runs instead of a high-priority task",
+      "When interrupts are disabled globally"
+    ],
+    "correctAnswer": "When a high-priority task is indirectly preempted or delayed by a lower-priority task holding a shared resource",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "How does priority inheritance solve the priority inversion problem?",
+    "options": [
+      "By permanently raising the low-priority task's priority above all other tasks",
+      "By temporarily boosting the priority of the low-priority task holding the resource to match the blocked high-priority task",
+      "By killing the low-priority task immediately",
+      "By disabling preemption globally"
+    ],
+    "correctAnswer": "By temporarily boosting the priority of the low-priority task holding the resource to match the blocked high-priority task",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a deadlock?",
+    "options": [
+      "A situation where two or more tasks are permanently blocked, each waiting for a resource held by another",
+      "When a task executes an infinite loop without yielding",
+      "When stack overflow corrupts system memory",
+      "When an ISR takes longer than the tick period"
+    ],
+    "correctAnswer": "A situation where two or more tasks are permanently blocked, each waiting for a resource held by another",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Which of the following conditions is NOT required for a deadlock to occur (Coffman conditions)?",
+    "options": [
+      "Mutual exclusion",
+      "Hold and wait",
+      "Preemption allowed",
+      "Circular wait"
+    ],
+    "correctAnswer": "Preemption allowed",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the key difference between a Mutex and a Binary Semaphore?",
+    "options": [
+      "Mutexes support priority inheritance; semaphores generally do not and can be used for signaling across different tasks/ISRs",
+      "Semaphores can hold data, mutexes cannot",
+      "Mutexes are faster than semaphores",
+      "Semaphores can only be used in ISRs"
+    ],
+    "correctAnswer": "Mutexes support priority inheritance; semaphores generally do not and can be used for signaling across different tasks/ISRs",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is 'Deferred Interrupt Processing'?",
+    "options": [
+      "Ignoring interrupts until the CPU is idle",
+      "Handling time-sensitive work in the ISR and deferring heavy processing to a task via a semaphore or queue",
+      "Disabling interrupts during critical sections",
+      "Delaying task startup until all peripherals are initialized"
+    ],
+    "correctAnswer": "Handling time-sensitive work in the ISR and deferring heavy processing to a task via a semaphore or queue",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is Rate Monotonic Scheduling (RMS)?",
+    "options": [
+      "A dynamic priority scheduling algorithm based on current CPU load",
+      "A static priority scheduling algorithm where tasks with shorter periods are assigned higher priorities",
+      "A scheduling algorithm that assigns priorities randomly",
+      "A round-robin scheduling method for equal-priority tasks"
+    ],
+    "correctAnswer": "A static priority scheduling algorithm where tasks with shorter periods are assigned higher priorities",
+    "topic": "Scheduling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is Earliest Deadline First (EDF) scheduling?",
+    "options": [
+      "A static scheduling algorithm based on task creation order",
+      "A dynamic scheduling algorithm where the task with the absolute deadline closest to the current time has highest priority",
+      "An algorithm that kills tasks that miss deadlines",
+      "A scheduling algorithm used only in general-purpose OS"
+    ],
+    "correctAnswer": "A dynamic scheduling algorithm where the task with the absolute deadline closest to the current time has highest priority",
+    "topic": "Scheduling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is stack overflow in an RTOS task, and how is it typically detected?",
+    "options": [
+      "When heap allocation fails; detected by NULL pointer checks",
+      "When a task uses more stack space than allocated; detected by stack canary values or memory protection units (MPU)",
+      "When task priority is set too high; detected by watchdog timers",
+      "When too many tasks are created; detected by the scheduler"
+    ],
+    "correctAnswer": "When a task uses more stack space than allocated; detected by stack canary values or memory protection units (MPU)",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Why is calling blocking RTOS API functions (like `vTaskDelay` or queue receives with timeout) inside an Interrupt Service Routine (ISR) prohibited?",
+    "options": [
+      "ISRs do not have a task control block (TCB) or execution context to block on, which can crash the scheduler",
+      "ISRs run too fast for blocking functions",
+      "Blocking functions consume all heap memory in an ISR",
+      "It is allowed in all modern RTOSes"
+    ],
+    "correctAnswer": "ISRs do not have a task control block (TCB) or execution context to block on, which can crash the scheduler",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the purpose of `fromISR` API variants (e.g., `xQueueSendFromISR`) in FreeRTOS?",
+    "options": [
+      "To execute tasks inside the ISR",
+      "Safe versions of APIs designed to be called from interrupt contexts, handling context switch requests properly",
+      "To disable interrupts during queue operations",
+      "To allocate memory inside an interrupt"
+    ],
+    "correctAnswer": "Safe versions of APIs designed to be called from interrupt contexts, handling context switch requests properly",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a Memory Protection Unit (MPU) used for in an RTOS environment?",
+    "options": [
+      "To encrypt data stored in external RAM",
+      "To hardware-enforce memory boundaries between tasks to prevent memory corruption and implement fault containment",
+      "To expand the physical RAM size using cache",
+      "To speed up heap allocation operations"
+    ],
+    "correctAnswer": "To hardware-enforce memory boundaries between tasks to prevent memory corruption and implement fault containment",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is task notification in modern RTOS (like FreeRTOS task notifications) compared to semaphores?",
+    "options": [
+      "A heavier synchronization mechanism that requires queue creation",
+      "A lightweight, direct-to-task notification mechanism that uses less RAM and executes faster than semaphores",
+      "An obsolete feature replaced by mutexes",
+      "A mechanism exclusively for inter-processor communication"
+    ],
+    "correctAnswer": "A lightweight, direct-to-task notification mechanism that uses less RAM and executes faster than semaphores",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is lock-free programming in concurrent systems?",
+    "options": [
+      "Programming without using mutexes or semaphores, relying instead on atomic operations",
+      "Locking the CPU registers during execution",
+      "Disabling all locks in the hardware memory controller",
+      "Using recursive mutexes exclusively"
+    ],
+    "correctAnswer": "Programming without using mutexes or semaphores, relying instead on atomic operations",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is priority ceiling protocol?",
+    "options": [
+      "Setting a maximum priority limit that any task can achieve",
+      "A synchronization protocol where every resource is assigned a ceiling priority equal to the highest priority task that can use it, preventing unbounded priority inversion",
+      "A method to ceiling task execution time",
+      "An algorithm that drops low-priority tasks"
+    ],
+    "correctAnswer": "A synchronization protocol where every resource is assigned a ceiling priority equal to the highest priority task that can use it, preventing unbounded priority inversion",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is context switch overhead?",
+    "options": [
+      "The CPU cycles and time consumed by the RTOS kernel to save the old task state and load the new task state",
+      "The total memory consumed by all task control blocks",
+      "The time it takes to boot the RTOS",
+      "The delay caused by hardware timers"
+    ],
+    "correctAnswer": "The CPU cycles and time consumed by the RTOS kernel to save the old task state and load the new task state",
+    "topic": "Task Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "In a tickless idle mode, what does the RTOS do to save power?",
+    "options": [
+      "It turns off the CPU permanently",
+      "It stops the periodic tick interrupt and sleeps until the next scheduled task wakeup or external interrupt",
+      "It runs tasks at a lower clock frequency",
+      "It disables all peripheral clocks"
+    ],
+    "correctAnswer": "It stops the periodic tick interrupt and sleeps until the next scheduled task wakeup or external interrupt",
+    "topic": "Power Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the difference between synchronous and asynchronous messaging in RTOS queues?",
+    "options": [
+      "Synchronous messaging blocks the sender/receiver until the message is transferred; asynchronous messaging uses buffers to decouple sender and receiver",
+      "Synchronous uses interrupts, asynchronous uses polling",
+      "Synchronous requires no memory, asynchronous requires heap",
+      "There is no difference"
+    ],
+    "correctAnswer": "Synchronous messaging blocks the sender/receiver until the message is transferred; asynchronous messaging uses buffers to decouple sender and receiver",
+    "topic": "Inter-Task Communication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a recursive mutex?",
+    "options": [
+      "A mutex that calls itself recursively",
+      "A mutex that can be locked multiple times by the same task without causing a deadlock, requiring an equal number of unlocks",
+      "A mutex shared across multiple processor cores",
+      "A mutex that automatically resets after a timeout"
+    ],
+    "correctAnswer": "A mutex that can be locked multiple times by the same task without causing a deadlock, requiring an equal number of unlocks",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the consequence of unbounded priority inversion?",
+    "options": [
+      "A high-priority task misses its deadline because medium-priority tasks indefinitely preempt a low-priority task holding a needed resource",
+      "The system runs twice as fast",
+      "Memory leaks occur in the heap",
+      "All tasks are converted to idle tasks"
+    ],
+    "correctAnswer": "A high-priority task misses its deadline because medium-priority tasks indefinitely preempt a low-priority task holding a needed resource",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is static vs dynamic task allocation in an RTOS?",
+    "options": [
+      "Dynamic allocation creates tasks at compile time; static at runtime",
+      "Static allocation assigns memory (TCB and stack) at compile time using arrays; dynamic allocates memory from the heap at runtime",
+      "Static allocation uses mutexes; dynamic uses semaphores",
+      "There is no difference in memory safety"
+    ],
+    "correctAnswer": "Static allocation assigns memory (TCB and stack) at compile time using arrays; dynamic allocates memory from the heap at runtime",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is an RTOS software timer?",
+    "options": [
+      "A hardware peripheral timer configured by the OS",
+      "A timer managed by the RTOS kernel that executes a callback function after a specified period, running in the context of a timer daemon/service task",
+      "A timer used to measure execution time of a single instruction",
+      "An analog circuit timer"
+    ],
+    "correctAnswer": "A timer managed by the RTOS kernel that executes a callback function after a specified period, running in the context of a timer daemon/service task",
+    "topic": "Time Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the purpose of memory pools in RTOS heap management?",
+    "options": [
+      "To prevent external fragmentation by allocating fixed-size memory blocks",
+      "To store backup copies of the firmware",
+      "To speed up integer arithmetic",
+      "To share memory between different microcontrollers"
+    ],
+    "correctAnswer": "To prevent external fragmentation by allocating fixed-size memory blocks",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a spinlock in the context of multi-core RTOS?",
+    "options": [
+      "A synchronization primitive where a task repeatedly loops ('spins') checking if a lock is available, rather than blocking",
+      "A mechanical lock on the CPU cooling fan",
+      "A task state when waiting for a semaphore",
+      "A queue that spins messages in a circle"
+    ],
+    "correctAnswer": "A synchronization primitive where a task repeatedly loops ('spins') checking if a lock is available, rather than blocking",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Why are busy-wait loops generally discouraged in RTOS task implementation?",
+    "options": [
+      "They consume 100% of the CPU time, starving other tasks and preventing power saving",
+      "They are illegal in C programming",
+      "They cause stack overflows instantly",
+      "They disable all hardware peripherals"
+    ],
+    "correctAnswer": "They consume 100% of the CPU time, starving other tasks and preventing power saving",
+    "topic": "Task Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is task migration in an Symmetric Multiprocessing (SMP) RTOS?",
+    "options": [
+      "Moving a task's code from flash to RAM",
+      "Moving a task's execution from one CPU core to another",
+      "Transferring task data over a network",
+      "Upgrading the RTOS version"
+    ],
+    "correctAnswer": "Moving a task's execution from one CPU core to another",
+    "topic": "SMP",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the role of the Task Control Block (TCB)?",
+    "options": [
+      "To store task metadata including stack pointer, priority, state, and task name",
+      "To control the hardware bus clock",
+      "To compile the task source code",
+      "To manage peripheral interrupt vectors"
+    ],
+    "correctAnswer": "To store task metadata including stack pointer, priority, state, and task name",
+    "topic": "Task Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is internal fragmentation in heap memory management?",
+    "options": [
+      "Wasted memory inside an allocated block because the allocated block is larger than requested",
+      "Memory lost between allocated blocks",
+      "Corruption of stack memory",
+      "Division of tasks into smaller sub-tasks"
+    ],
+    "correctAnswer": "Wasted memory inside an allocated block because the allocated block is larger than requested",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is external fragmentation in heap memory management?",
+    "options": [
+      "Total free memory is sufficient for a request, but it is divided into non-contiguous small blocks",
+      "Memory lost inside a specific buffer block",
+      "When external sensors disconnect from the RTOS",
+      "Stack overflow caused by recursion"
+    ],
+    "correctAnswer": "Total free memory is sufficient for a request, but it is divided into non-contiguous small blocks",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is asynchronous event handling via event groups?",
+    "options": [
+      "Waiting for any or all of a specified set of independent event flags to be set before unblocking a task",
+      "Handling interrupts in the main loop",
+      "Sending emails from an RTOS task",
+      "Using hardware timers for delays"
+    ],
+    "correctAnswer": "Waiting for any or all of a specified set of independent event flags to be set before unblocking a task",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Analyze the implications of using non-reentrant legacy libraries inside multiple RTOS tasks. What is the correct mitigation?",
+    "options": [
+      "Wrap every call to the legacy library with a dedicated mutex or execute all calls within a single dedicated serializer task",
+      "Increase the RTOS tick frequency",
+      "Allocate more stack memory to each task",
+      "Disable task preemption globally"
+    ],
+    "correctAnswer": "Wrap every call to the legacy library with a dedicated mutex or execute all calls within a single dedicated serializer task",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Under what precise conditions can a priority inversion lead to a catastrophic failure in a hard real-time system using preemptive fixed-priority scheduling?",
+    "options": [
+      "When a medium-priority task preempts a low-priority task that holds a mutex needed by a high-priority task, causing the high-priority task to miss its strict deadline",
+      "When all tasks have identical priorities",
+      "When the heap manager runs out of memory during task creation",
+      "When the tick interrupt frequency is too high"
+    ],
+    "correctAnswer": "When a medium-priority task preempts a low-priority task that holds a mutex needed by a high-priority task, causing the high-priority task to miss its strict deadline",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the formal schedulability test condition for Rate Monotonic Scheduling (RMS) given a set of $n$ periodic tasks with utilization $U = \\sum (C_i / T_i)?$",
+    "options": [
+      "$U \\le n(2^{1/n} - 1)$ for guaranteed schedulability, though exact analysis can handle up to $100\\%$ in certain harmonic cases",
+      "$U \\le 1.0$ always guarantees schedulability",
+      "$U \\le 0.5$ strictly",
+      "$U = \\sum (T_i / C_i) \\le 1$"
+    ],
+    "correctAnswer": "$U \\le n(2^{1/n} - 1)$ for guaranteed schedulability, though exact analysis can handle up to $100\\%$ in certain harmonic cases",
+    "topic": "Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "How does an RTOS kernel implement efficient O(1) scheduling (such as in µC/OS-III or FreeRTOS with bitmap optimization)?",
+    "options": [
+      "By searching a linked list of all tasks sequentially",
+      "By using hardware instruction set extensions (like ARM CLZ - Count Leading Zeros) and bit-maps to find the highest priority ready task in constant time",
+      "By sorting tasks by execution time every tick",
+      "By executing tasks in round-robin order only"
+    ],
+    "correctAnswer": "By using hardware instruction set extensions (like ARM CLZ - Count Leading Zeros) and bit-maps to find the highest priority ready task in constant time",
+    "topic": "Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What architectural challenge arises when implementing lock-free data structures (like single-producer single-consumer rings) on weakly-ordered memory architectures (such as ARMv7/v8 or POWER)?",
+    "options": [
+      "Memory reordering by the CPU or compiler can cause readers to see inconsistent state, requiring explicit memory barriers (acquire/release semantics)",
+      "Mutexes must be used instead of atomic variables",
+      "Context switches become infinite",
+      "Stack memory gets corrupted automatically"
+    ],
+    "correctAnswer": "Memory reordering by the CPU or compiler can cause readers to see inconsistent state, requiring explicit memory barriers (acquire/release semantics)",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "In an asymmetric or symmetric multi-core RTOS, what is cache coherency overhead and how does it impact real-time determinism?",
+    "options": [
+      "Cache invalidation and snoop traffic across cores invalidate L1/L2 caches, causing unpredictable memory access latency (cache miss penalties) that harms worst-case execution time (WCET)",
+      "It speeds up task execution by 200%",
+      "It eliminates context switch overhead completely",
+      "It has no impact on real-time performance"
+    ],
+    "correctAnswer": "Cache invalidation and snoop traffic across cores invalidate L1/L2 caches, causing unpredictable memory access latency (cache miss penalties) that harms worst-case execution time (WCET)",
+    "topic": "SMP",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the fundamental difference between Priority Ceiling Protocol (PCP) and Immediate Priority Ceiling (IPCP / Priority Protect Protocol)?",
+    "options": [
+      "Under IPCP, a task's priority is raised to the ceiling priority immediately upon acquiring the resource, rather than only when blocking a higher-priority task",
+      "IPCP only works on single-core processors, PCP on multi-core",
+      "PCP causes deadlocks, IPCP prevents all deadlocks",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Under IPCP, a task's priority is raised to the ceiling priority immediately upon acquiring the resource, rather than only when blocking a higher-priority task",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "When designing a Zero-Copy network stack or message pipeline in an RTOS, what mechanism is typically used to pass buffers between tasks without CPU memcpy overhead?",
+    "options": [
+      "Passing pointers to dynamically or pool-allocated buffers via message queues, coupled with strict ownership transfer protocols and reference counting",
+      "Using global variables protected by spinlocks",
+      "Using software timers",
+      "Disabling interrupts during data transmission"
+    ],
+    "correctAnswer": "Passing pointers to dynamically or pool-allocated buffers via message queues, coupled with strict ownership transfer protocols and reference counting",
+    "topic": "Inter-Task Communication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the primary danger of using recursive mutexes in complex real-time software architectures?",
+    "options": [
+      "They obscure locking logic and make it difficult to reason about invariants and priority inheritance correctness across nested function calls",
+      "They take up more RAM than standard mutexes",
+      "They cannot be used with queues",
+      "They automatically trigger watchdog resets"
+    ],
+    "correctAnswer": "They obscure locking logic and make it difficult to reason about invariants and priority inheritance correctness across nested function calls",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Explain the concept of Worst-Case Execution Time (WCET) analysis and why it is notoriously difficult for modern superscalar processors with pipelines and caches.",
+    "options": [
+      "WCET is the maximum time a task takes to execute; out-of-order execution, branch prediction, and cache hits/misses make path analysis non-deterministic and extremely complex",
+      "WCET is easily calculated by summing the source code lines",
+      "WCET only depends on the crystal oscillator frequency",
+      "Modern processors eliminate WCET variations entirely"
+    ],
+    "correctAnswer": "WCET is the maximum time a task takes to execute; out-of-order execution, branch prediction, and cache hits/misses make path analysis non-deterministic and extremely complex",
+    "topic": "Timing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "How do Memory Protection Units (MPUs) enforce privilege levels (e.g., Thread Mode Privileged vs Unprivileged in ARM Cortex-M) in conjunction with RTOS task switching?",
+    "options": [
+      "The RTOS context switch routine reprograms the MPU region registers (or switches MPU task descriptors) during the context switch to match the memory permissions of the incoming task",
+      "The hardware automatically knows every task's memory map without OS intervention",
+      "MPUs only protect memory when the CPU is halted",
+      "MPUs prevent all context switches from occurring"
+    ],
+    "correctAnswer": "The RTOS context switch routine reprograms the MPU region registers (or switches MPU task descriptors) during the context switch to match the memory permissions of the incoming task",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is 'Priority Bleed' or chaining priority inversion in nested resource locking, and how is it mitigated?",
+    "options": [
+      "When priority inversion extends across multiple nested resource locks; mitigated by strict protocol design, flattening lock hierarchies, or using ceiling protocols",
+      "When task priority leaks into the heap manager",
+      "When interrupts are delayed by high-priority tasks",
+      "When the RTOS tick timer overflows"
+    ],
+    "correctAnswer": "When priority inversion extends across multiple nested resource locks; mitigated by strict protocol design, flattening lock hierarchies, or using ceiling protocols",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the precise mechanism by which a tickless idle implementation maintains accurate timekeeping without periodic tick interrupts?",
+    "options": [
+      "The OS programs a low-power hardware timer to fire an interrupt exactly at the next expected wakeup time and adjusts the system time counter by the elapsed sleep duration upon wakeup",
+      "It pauses time until an external button is pressed",
+      "It uses an analog RC circuit to estimate time",
+      "Timekeeping is frozen and reset to zero upon wakeup"
+    ],
+    "correctAnswer": "The OS programs a low-power hardware timer to fire an interrupt exactly at the next expected wakeup time and adjusts the system time counter by the elapsed sleep duration upon wakeup",
+    "topic": "Power Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "In Safety-Critical RTOS certification (e.g., DO-178C / ISO 26262 ASIL D), why is dynamic memory allocation (e.g., standard `malloc`/`free`) strictly prohibited or heavily restricted?",
+    "options": [
+      "It introduces non-deterministic execution time and inevitable heap fragmentation leading to unpredictable out-of-memory crashes",
+      "It compiles into illegal machine instructions",
+      "It requires floating-point hardware",
+      "It increases power consumption by 50%"
+    ],
+    "correctAnswer": "It introduces non-deterministic execution time and inevitable heap fragmentation leading to unpredictable out-of-memory crashes",
+    "topic": "Safety-Critical",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is an atomic Read-Modify-Write (RMW) instruction, and why is it crucial for RTOS synchronization primitives?",
+    "options": [
+      "An indivisible hardware instruction (like Load-Linked/Store-Conditional or Compare-And-Swap) that prevents race conditions when modifying shared synchronization flags across tasks/ISRs",
+      "A software loop that reads and writes RAM 1000 times",
+      "An instruction that speeds up division operations",
+      "A compiler optimization for string copying"
+    ],
+    "correctAnswer": "An indivisible hardware instruction (like Load-Linked/Store-Conditional or Compare-And-Swap) that prevents race conditions when modifying shared synchronization flags across tasks/ISRs",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Analyze the potential race condition when an ISR posts to a queue and immediately requests a context switch, while the scheduler is currently inside another critical section.",
+    "options": [
+      "The context switch request is deferred (pend-SV mechanism in ARM) until the critical section exits and interrupts/scheduler locks are cleared, ensuring atomic scheduler state",
+      "The system immediately halts with a hard fault",
+      "The queue data is corrupted and lost",
+      "The ISR is executed a second time"
+    ],
+    "correctAnswer": "The context switch request is deferred (pend-SV mechanism in ARM) until the critical section exits and interrupts/scheduler locks are cleared, ensuring atomic scheduler state",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the 'Hidden Channel' or timing side-channel vulnerability in multi-tenant RTOS partitions sharing hardware caches?",
+    "options": [
+      "Tasks can infer sensitive data or cryptographic keys of other tasks by measuring cache hit/miss latency variations",
+      "Tasks can transmit radio waves through the power pins",
+      "Tasks can read each other's stack directly without permission",
+      "The RTOS kernel leaks debug logs over UART"
+    ],
+    "correctAnswer": "Tasks can infer sensitive data or cryptographic keys of other tasks by measuring cache hit/miss latency variations",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "How does dynamic voltage and frequency scaling (DVFS) interact with RTOS scheduling guarantees?",
+    "options": [
+      "Lowering voltage/frequency reduces CPU performance, extending task execution times; the RTOS scheduler must factor DVFS states into schedulability analysis to prevent deadline misses",
+      "DVFS has no effect on real-time task deadlines",
+      "DVFS automatically doubles task priorities",
+      "DVFS bypasses the RTOS scheduler entirely"
+    ],
+    "correctAnswer": "Lowering voltage/frequency reduces CPU performance, extending task execution times; the RTOS scheduler must factor DVFS states into schedulability analysis to prevent deadline misses",
+    "topic": "Power Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the precise role of a Memory Management Unit (MMU) versus a Memory Protection Unit (MPU) in advanced RTOS implementations?",
+    "options": [
+      "An MMU supports virtual memory translation, paging, and process isolation; an MPU provides memory protection and region attributes without virtual address translation",
+      "An MMU is for 8-bit microcontrollers, an MPU is for 64-bit servers",
+      "An MPU is faster because it uses software emulation",
+      "They are identical terms for the same hardware"
+    ],
+    "correctAnswer": "An MMU supports virtual memory translation, paging, and process isolation; an MPU provides memory protection and region attributes without virtual address translation",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the phenomenon known as 'Task Jitter Accumulation' in distributed or chained real-time task dependencies?",
+    "options": [
+      "Timing variations at each stage of a pipeline propagate and amplify downstream, increasing the maximum end-to-end response time jitter",
+      "Tasks randomly changing their priority levels over time",
+      "Hardware clock drift caused by temperature changes",
+      "Network packet loss in TCP/IP stacks"
+    ],
+    "correctAnswer": "Timing variations at each stage of a pipeline propagate and amplify downstream, increasing the maximum end-to-end response time jitter",
+    "topic": "Timing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Explain how a multilevel feedback queue scheduler differs from fixed-priority preemptive scheduling in a real-time context.",
+    "options": [
+      "Multilevel feedback queues dynamically adjust task priorities based on CPU burst history, which makes deterministic hard real-time guarantees extremely difficult compared to fixed static priorities",
+      "Multilevel feedback queues are strictly deterministic and faster than RMS",
+      "They are only used in bare-metal systems",
+      "They disallow any task preemption"
+    ],
+    "correctAnswer": "Multilevel feedback queues dynamically adjust task priorities based on CPU burst history, which makes deterministic hard real-time guarantees extremely difficult compared to fixed static priorities",
+    "topic": "Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is a 'Phantom Wakeup' or spurious wakeup in condition variables or event synchronization, and how must RTOS application code handle it?",
+    "options": [
+      "When a task unblocks without the condition actually being true due to race conditions or broadcast signals; code must check the predicate inside a while loop after waking",
+      "When the CPU wakes up from deep sleep spontaneously due to cosmic rays",
+      "When a timer triggers twice in one tick",
+      "When stack overflow triggers an interrupt"
+    ],
+    "correctAnswer": "When a task unblocks without the condition actually being true due to race conditions or broadcast signals; code must check the predicate inside a while loop after waking",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the architectural impact of interrupt latency on high-frequency sampling tasks in an RTOS?",
+    "options": [
+      "High interrupt latency delays ISR execution, causing sample jitter or buffer overruns in high-frequency data acquisition peripherals",
+      "It improves overall system throughput",
+      "It reduces power consumption significantly",
+      "It has no impact if tasks are preemptive"
+    ],
+    "correctAnswer": "High interrupt latency delays ISR execution, causing sample jitter or buffer overruns in high-frequency data acquisition peripherals",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Analyze the behavior of a system where a high-priority task enters an infinite busy-wait loop waiting for a low-priority task to release a resource, while preemption is enabled.",
+    "options": [
+      "The high-priority task will immediately preempt the low-priority task, consume 100% CPU, and prevent the low-priority task from running to release the resource, resulting in a deadlock/livelock",
+      "The RTOS scheduler will automatically lower the high-priority task's priority",
+      "The system will enter sleep mode",
+      "The low-priority task will run faster to finish sooner"
+    ],
+    "correctAnswer": "The high-priority task will immediately preempt the low-priority task, consume 100% CPU, and prevent the low-priority task from running to release the resource, resulting in a deadlock/livelock",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is 'Load-Linked / Store-Conditional' (LL/SC) and why is it superior to simple test-and-set locks in lock-free RTOS programming?",
+    "options": [
+      "LL/SC pairs detect if another core modified the memory address between the load and store operations, avoiding the bus contention and atomic lock bottlenecks of test-and-set",
+      "LL/SC requires twice as much RAM",
+      "LL/SC is a software algorithm that replaces hardware timers",
+      "There is no performance difference"
+    ],
+    "correctAnswer": "LL/SC pairs detect if another core modified the memory address between the load and store operations, avoiding the bus contention and atomic lock bottlenecks of test-and-set",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "How does Time-Triggered Co-operative (TTC) architecture differ from event-driven priority-preemptive RTOS scheduling?",
+    "options": [
+      "TTC executes all tasks deterministically according to a pre-runtime scheduled timeline (schedule table), eliminating runtime scheduling overhead and race conditions at the cost of flexibility",
+      "TTC uses dynamic priority assignment every microsecond",
+      "TTC only supports a single task",
+      "TTC relies entirely on hardware interrupts for task dispatch"
+    ],
+    "correctAnswer": "TTC executes all tasks deterministically according to a pre-runtime scheduled timeline (schedule table), eliminating runtime scheduling overhead and race conditions at the cost of flexibility",
+    "topic": "Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the precise consequence of a stack overflow in a flat memory model RTOS (no MPU/MMU)?",
+    "options": [
+      "The overflowing stack silently corrupts adjacent task stacks or global variables, leading to unpredictable, intermittent, and catastrophic system failures",
+      "The RTOS catches the exception and restarts the task safely",
+      "The CPU halts instantly with a hardware trap",
+      "Heap memory is automatically expanded"
+    ],
+    "correctAnswer": "The overflowing stack silently corrupts adjacent task stacks or global variables, leading to unpredictable, intermittent, and catastrophic system failures",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "In safety-critical systems, what is 'Freedom from Interference' (FSI) and how is it achieved in an RTOS?",
+    "options": [
+      "Ensuring that a failure in one software partition/task cannot corrupt the memory, timing, or execution of another partition, achieved via hardware MPU/MMU and time partitioning",
+      "Allowing all tasks to share all memory freely",
+      "Disabling all interrupts during task execution",
+      "Using dynamic memory allocation exclusively"
+    ],
+    "correctAnswer": "Ensuring that a failure in one software partition/task cannot corrupt the memory, timing, or execution of another partition, achieved via hardware MPU/MMU and time partitioning",
+    "topic": "Safety-Critical",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "What is the purpose of an RTOS tracing tool (such as Percepio Tracealyzer or SEGGER SystemView) and how does it capture events with minimal probe effect?",
+    "options": [
+      "It records kernel events into a circular RAM buffer using fast atomic instrumentation points, minimizing CPU overhead and time distortion",
+      "It stops the CPU every millisecond to dump RAM to a PC",
+      "It simulates the RTOS code on a desktop computer",
+      "It recompiles the code with debug symbols enabled"
+    ],
+    "correctAnswer": "It records kernel events into a circular RAM buffer using fast atomic instrumentation points, minimizing CPU overhead and time distortion",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RTOS",
+    "question": "Analyze the impact of nested interrupts on RTOS stack depth requirements. How must task stacks or system stack pointers be sized?",
+    "options": [
+      "Task stacks must accommodate local variables plus the maximum possible nested interrupt frame sizes if ISRs execute on the interrupted task's stack",
+      "Interrupts do not use stack memory",
+      "Stack size only depends on global variable count",
+      "Nested interrupts are illegal in all RTOS"
+    ],
+    "correctAnswer": "Task stacks must accommodate local variables plus the maximum possible nested interrupt frame sizes if ISRs execute on the interrupted task's stack",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

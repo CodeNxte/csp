@@ -1,0 +1,1892 @@
+[
+  {
+    "skillName": "Pinia",
+    "question": "What is Pinia primarily used for in Vue applications?",
+    "options": [
+      "Routing",
+      "State Management",
+      "Form Validation",
+      "Server-Side Rendering"
+    ],
+    "correctAnswer": "State Management",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which Vue versions are officially supported by Pinia?",
+    "options": [
+      "Vue 2 only",
+      "Vue 3 only",
+      "Vue 2 and Vue 3",
+      "Vue 1 and Vue 2"
+    ],
+    "correctAnswer": "Vue 2 and Vue 3",
+    "topic": "Compatibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What function is used to create a store in Pinia?",
+    "options": [
+      "createStore",
+      "defineStore",
+      "useStore",
+      "makeStore"
+    ],
+    "correctAnswer": "defineStore",
+    "topic": "Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What function is used to initialize the Pinia root instance?",
+    "options": [
+      "createPinia",
+      "initPinia",
+      "setupPinia",
+      "makePinia"
+    ],
+    "correctAnswer": "createPinia",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you install Pinia using npm?",
+    "options": [
+      "npm install vue-pinia",
+      "npm install pinia",
+      "npm add @vue/pinia",
+      "npm install @pinia/core"
+    ],
+    "correctAnswer": "npm install pinia",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which option property in `defineStore` defines the reactive state?",
+    "options": [
+      "data",
+      "state",
+      "store",
+      "variables"
+    ],
+    "correctAnswer": "state",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which option property in `defineStore` is equivalent to computed properties?",
+    "options": [
+      "methods",
+      "computed",
+      "getters",
+      "actions"
+    ],
+    "correctAnswer": "getters",
+    "topic": "Getters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which option property in `defineStore` handles business logic and mutations?",
+    "options": [
+      "actions",
+      "mutations",
+      "methods",
+      "functions"
+    ],
+    "correctAnswer": "actions",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "True or Does Pinia require explicit mutation functions like Vuex?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in strict mode",
+      "Only for asynchronous actions"
+    ],
+    "correctAnswer": "No",
+    "topic": "Mutations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you register Pinia with a Vue 3 application instance?",
+    "options": [
+      "app.use(createPinia())",
+      "app.pinia()",
+      "app.register(Pinia)",
+      "Pinia.install(app)"
+    ],
+    "correctAnswer": "app.use(createPinia())",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What does a store definition function usually start with as a naming convention?",
+    "options": [
+      "get",
+      "fetch",
+      "use",
+      "create"
+    ],
+    "correctAnswer": "use",
+    "topic": "Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "In a setup store, what replaces the `state` object?",
+    "options": [
+      "ref() and reactive() declarations",
+      "data() function",
+      "computed properties",
+      "props"
+    ],
+    "correctAnswer": "ref() and reactive() declarations",
+    "topic": "Setup Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "In a setup store, what replaces `getters`?",
+    "options": [
+      "computed()",
+      "ref()",
+      "watch()",
+      "methods"
+    ],
+    "correctAnswer": "computed()",
+    "topic": "Setup Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "In a setup store, what replaces `actions`?",
+    "options": [
+      "Regular functions",
+      "Async functions only",
+      "Mutations",
+      "Watchers"
+    ],
+    "correctAnswer": "Regular functions",
+    "topic": "Setup Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you access the store instance inside a Vue component?",
+    "options": [
+      "Call the useStore function",
+      "Import store directly",
+      "Use mapState only",
+      "Use inject('pinia')"
+    ],
+    "correctAnswer": "Call the useStore function",
+    "topic": "Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which helper function extracts properties from a store while maintaining reactivity?",
+    "options": [
+      "toRefs",
+      "extract",
+      "reactive",
+      "mapProps"
+    ],
+    "correctAnswer": "toRefs",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which method resets the state of an Options Store to its initial value?",
+    "options": [
+      "reset()",
+      "$reset()",
+      "clear()",
+      "$clear()"
+    ],
+    "correctAnswer": "$reset()",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can Pinia actions contain asynchronous code?",
+    "options": [
+      "Yes",
+      "No",
+      "Only with plugins",
+      "Only in setup stores"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the primary benefit of Pinia over Vuex?",
+    "options": [
+      "TypeScript support and lighter bundle",
+      "Requires mutations",
+      "Uses class-based syntax",
+      "Only works in Vue 2"
+    ],
+    "correctAnswer": "TypeScript support and lighter bundle",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you patch multiple state properties at once in Pinia?",
+    "options": [
+      "store.$patch()",
+      "store.update()",
+      "store.mutate()",
+      "store.$set()"
+    ],
+    "correctAnswer": "store.$patch()",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which method allows listening to state changes in a store?",
+    "options": [
+      "$subscribe()",
+      "$watch()",
+      "$listen()",
+      "$observe()"
+    ],
+    "correctAnswer": "$subscribe()",
+    "topic": "Subscriptions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which method allows listening to action calls in a store?",
+    "options": [
+      "$onAction()",
+      "$watchAction()",
+      "$subscribeAction()",
+      "$actionListen()"
+    ],
+    "correctAnswer": "$onAction()",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the return type of `defineStore`?",
+    "options": [
+      "A function to use the store",
+      "An object representing the store",
+      "A Vue component",
+      "A Pinia instance"
+    ],
+    "correctAnswer": "A function to use the store",
+    "topic": "Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Does Pinia support DevTools out of the box?",
+    "options": [
+      "Yes",
+      "No",
+      "Requires extra configuration",
+      "Only in production"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "DevTools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the first argument passed to `defineStore`?",
+    "options": [
+      "The store ID (unique name)",
+      "The state object",
+      "The component name",
+      "The router instance"
+    ],
+    "correctAnswer": "The store ID (unique name)",
+    "topic": "Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you access other stores inside a Pinia action?",
+    "options": [
+      "Import and call the other store's useStore function",
+      "Pass it as an argument",
+      "Use store.parent",
+      "Use root.stores"
+    ],
+    "correctAnswer": "Import and call the other store's useStore function",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can getters access other getters in the same store?",
+    "options": [
+      "Yes, using `this`",
+      "No",
+      "Only via actions",
+      "Only via state"
+    ],
+    "correctAnswer": "Yes, using `this`",
+    "topic": "Getters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Are Pinia getters cached?",
+    "options": [
+      "Yes, they are cached like computed properties",
+      "No, they run every time",
+      "Only if specified",
+      "Only in setup stores"
+    ],
+    "correctAnswer": "Yes, they are cached like computed properties",
+    "topic": "Getters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you replace the entire state of a store at once?",
+    "options": [
+      "Assigning a new object to `store.$state`",
+      "Calling `store.replaceState()`",
+      "Calling `store.$reset()`",
+      "Using `store.$patch()` with a string"
+    ],
+    "correctAnswer": "Assigning a new object to `store.$state`",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What package provides Vue 2 composition API bindings for Pinia?",
+    "options": [
+      "@vue/composition-api",
+      "pinia-vue2",
+      "vue-demi",
+      "vuex-bridge"
+    ],
+    "correctAnswer": "pinia-vue2",
+    "topic": "Compatibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What happens if you try to use `store.$reset()` on a Setup store?",
+    "options": [
+      "It throws an error or is not available by default",
+      "It resets successfully",
+      "It deletes the store",
+      "It resets only the actions"
+    ],
+    "correctAnswer": "It throws an error or is not available by default",
+    "topic": "Setup Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you add plugins to Pinia?",
+    "options": [
+      "pinia.use(plugin)",
+      "app.use(plugin)",
+      "defineStore.use(plugin)",
+      "store.use(plugin)"
+    ],
+    "correctAnswer": "pinia.use(plugin)",
+    "topic": "Plugins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you have multiple stores in a Pinia application?",
+    "options": [
+      "Yes, as many as needed",
+      "No, only one store is allowed",
+      "Maximum of 5 stores",
+      "Only one store per component"
+    ],
+    "correctAnswer": "Yes, as many as needed",
+    "topic": "Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is `this` inside an Options store action?",
+    "options": [
+      "The store instance",
+      "The Vue component instance",
+      "The global window object",
+      "Undefined"
+    ],
+    "correctAnswer": "The store instance",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you destructure state properties from a store without losing reactivity?",
+    "options": [
+      "Using `storeToRefs`",
+      "Using `toRefs` directly on store",
+      "Using `reactive`",
+      "Reactivity cannot be kept during destructuring"
+    ],
+    "correctAnswer": "Using `storeToRefs`",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which function is imported from `pinia` to destructure state safely?",
+    "options": [
+      "storeToRefs",
+      "toStoreRefs",
+      "mapStores",
+      "mapState"
+    ],
+    "correctAnswer": "storeToRefs",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Where is the Pinia instance stored when using Vue 3?",
+    "options": [
+      "In the Vue application context",
+      "In the global window object",
+      "In localStorage",
+      "In the router"
+    ],
+    "correctAnswer": "In the Vue application context",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What does SSR stand for in the context of Pinia and Vue?",
+    "options": [
+      "Server-Side Rendering",
+      "Single State Repository",
+      "Simple Store Router",
+      "Synchronous State Resolution"
+    ],
+    "correctAnswer": "Server-Side Rendering",
+    "topic": "SSR",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you access getters from within an action?",
+    "options": [
+      "Through `this.getterName`",
+      "Through `getters.getterName`",
+      "Through `store.getters`",
+      "Through `state.getterName`"
+    ],
+    "correctAnswer": "Through `this.getterName`",
+    "topic": "Getters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can getters accept arguments in Pinia?",
+    "options": [
+      "Yes, by returning a function",
+      "No, never",
+      "Only in setup stores",
+      "Only via actions"
+    ],
+    "correctAnswer": "Yes, by returning a function",
+    "topic": "Getters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the recommended tool for inspecting Pinia stores in development?",
+    "options": [
+      "Vue DevTools",
+      "Redux DevTools",
+      "Chrome Console",
+      "Network Tab"
+    ],
+    "correctAnswer": "Vue DevTools",
+    "topic": "DevTools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which of the following is NOT a core concept of Pinia?",
+    "options": [
+      "Mutations",
+      "State",
+      "Getters",
+      "Actions"
+    ],
+    "correctAnswer": "Mutations",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you clear or dispose of a store instance manually?",
+    "options": [
+      "store.$dispose()",
+      "store.$destroy()",
+      "store.$clear()",
+      "store.$close()"
+    ],
+    "correctAnswer": "store.$dispose()",
+    "topic": "Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you use Pinia without Vue DevTools installed?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in production",
+      "Only with Vue 2"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "DevTools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What type of function is `defineStore`?",
+    "options": [
+      "A factory function",
+      "A constructor",
+      "A lifecycle hook",
+      "A directive"
+    ],
+    "correctAnswer": "A factory function",
+    "topic": "Stores",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which option is used to map multiple stores in Options API components?",
+    "options": [
+      "mapStores",
+      "mapState",
+      "mapActions",
+      "mapGetters"
+    ],
+    "correctAnswer": "mapStores",
+    "topic": "Options API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "When defining state in an Options store, why must it be a arrow function returning an object?",
+    "options": [
+      "To avoid state sharing across server requests and component instances",
+      "Because Vue requires all functions to be arrow functions",
+      "It is just a stylistic choice",
+      "To improve performance"
+    ],
+    "correctAnswer": "To avoid state sharing across server requests and component instances",
+    "topic": "State",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the primary extension file name for TypeScript-based store definitions?",
+    "options": [
+      ".ts",
+      ".js",
+      ".vue",
+      ".json"
+    ],
+    "correctAnswer": ".ts",
+    "topic": "TypeScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How can you pass a custom object to `store.$patch()`?",
+    "options": [
+      "By passing a partial state object",
+      "By passing a string of code",
+      "By passing an array of functions",
+      "By passing a boolean"
+    ],
+    "correctAnswer": "By passing a partial state object",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is an alternative way to use `store.$patch()` for complex state modifications?",
+    "options": [
+      "Passing a mutation function to `$patch`",
+      "Calling `store.$mutate()`",
+      "Using `store.$refresh()`",
+      "Passing a callback to `store.$update()`"
+    ],
+    "correctAnswer": "Passing a mutation function to `$patch`",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you handle hydration of Pinia state during Server-Side Rendering (SSR)?",
+    "options": [
+      "Using `pinia.state.value` on the server and client",
+      "Using `localStorage`",
+      "Using cookies manually",
+      "Pinia handles SSR hydration automatically without extra code"
+    ],
+    "correctAnswer": "Using `pinia.state.value` on the server and client",
+    "topic": "SSR",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What does the `after()` callback in `store.$onAction()` do?",
+    "options": [
+      "Triggers after the action resolves successfully",
+      "Triggers before the action starts",
+      "Triggers if the action throws an error",
+      "Cleans up the action listener"
+    ],
+    "correctAnswer": "Triggers after the action resolves successfully",
+    "topic": "Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What does the `onError()` callback in `store.$onAction()` do?",
+    "options": [
+      "Catches errors thrown by the action",
+      "Catches subscription errors",
+      "Catches SSR hydration errors",
+      "Catches type errors"
+    ],
+    "correctAnswer": "Catches errors thrown by the action",
+    "topic": "Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can a Pinia plugin add new state properties to an Options store?",
+    "options": [
+      "Yes, by mutating `store.$state` or setting properties directly on `store`",
+      "No, state is immutable in plugins",
+      "Only in setup stores",
+      "Only during app initialization"
+    ],
+    "correctAnswer": "Yes, by mutating `store.$state` or setting properties directly on `store`",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you add a new state property in a plugin that works correctly with SSR and DevTools?",
+    "options": [
+      "Assign it to `store.$state`",
+      "Use `ref()` inside the plugin",
+      "Use `reactive()` inside the plugin",
+      "Assign it directly to `store` without `$state`"
+    ],
+    "correctAnswer": "Assign it to `store.$state`",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the purpose of `pinia-plugin-persistedstate`?",
+    "options": [
+      "To save store state in storage like localStorage or sessionStorage",
+      "To persist store actions across reloads",
+      "To cache getters permanently",
+      "To sync state across browser tabs automatically"
+    ],
+    "correctAnswer": "To save store state in storage like localStorage or sessionStorage",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you define type safety for state in an Options store with TypeScript?",
+    "options": [
+      "TypeScript infers it, or you can type the state return object",
+      "Using `as State` keyword only",
+      "Using `defineState` helper",
+      "Type safety is not supported in Options stores"
+    ],
+    "correctAnswer": "TypeScript infers it, or you can type the state return object",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you type getters that depend on other getters or state in TypeScript for Options stores?",
+    "options": [
+      "TypeScript infers return types automatically from the getter body",
+      "Explicit return type annotations are mandatory",
+      "Using `ReturnType` helper",
+      "Using `as Getter`"
+    ],
+    "correctAnswer": "TypeScript infers return types automatically from the getter body",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you use `mapActions` in an Options API component's `methods`?",
+    "options": [
+      "...mapActions(useStore, ['actionName'])",
+      "mapActions(useStore, ['actionName'])",
+      "methods: mapActions(useStore)",
+      "actions: mapActions(useStore)"
+    ],
+    "correctAnswer": "...mapActions(useStore, ['actionName'])",
+    "topic": "Options API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you access router instances inside Pinia actions?",
+    "options": [
+      "Yes, by importing the router instance",
+      "No, router and pinia cannot interact",
+      "Only via component methods",
+      "Only using Vuex wrappers"
+    ],
+    "correctAnswer": "Yes, by importing the router instance",
+    "topic": "Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What happens when you call `store.$reset()` on an Options store that contains custom non-state properties added by plugins?",
+    "options": [
+      "It resets the state defined in `state()`, plugins handle their own reset if needed",
+      "It resets everything including plugin properties",
+      "It throws an error",
+      "It does nothing"
+    ],
+    "correctAnswer": "It resets the state defined in `state()`, plugins handle their own reset if needed",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you test a Pinia store independently in Vitest or Jest?",
+    "options": [
+      "setActivePinia(createPinia()) before testing",
+      "Import store directly without pinia setup",
+      "Mount the store as a Vue component",
+      "Testing Pinia requires a running browser"
+    ],
+    "correctAnswer": "setActivePinia(createPinia()) before testing",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which function is used to set the active Pinia instance during unit testing?",
+    "options": [
+      "setActivePinia",
+      "setPiniaInstance",
+      "initTestPinia",
+      "createTestPinia"
+    ],
+    "correctAnswer": "setActivePinia",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you mock store actions easily during component unit tests?",
+    "options": [
+      "Yes, by replacing store.actionName with a jest/vitest mock function",
+      "No, actions are read-only",
+      "Only by rewriting the store definition",
+      "Only using Vue Test Utils plugins"
+    ],
+    "correctAnswer": "Yes, by replacing store.actionName with a jest/vitest mock function",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "In a Setup store, how do you define a getter that accepts parameters?",
+    "options": [
+      "Return a function from a computed property or regular function",
+      "Pass arguments directly to the computed property",
+      "Use a getter keyword",
+      "Setup stores do not support parametrized getters"
+    ],
+    "correctAnswer": "Return a function from a computed property or regular function",
+    "topic": "Setup Stores",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the behavior of `store.$dispose()`?",
+    "options": [
+      "Stops all watchers, subscriptions, and removes the store from the Pinia instance",
+      "Clears the local storage data",
+      "Deletes the store file from disk",
+      "Resets store state"
+    ],
+    "correctAnswer": "Stops all watchers, subscriptions, and removes the store from the Pinia instance",
+    "topic": "Stores",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you access the store ID from inside a store instance?",
+    "options": [
+      "store.$id",
+      "store.id",
+      "store.$options.id",
+      "store.getName()"
+    ],
+    "correctAnswer": "store.$id",
+    "topic": "Stores",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you use multiple Pinia instances in a single application?",
+    "options": [
+      "Yes, useful for advanced SSR or multi-app setups",
+      "No, exactly one instance is enforced globally",
+      "Only in Vue 2",
+      "Only with testing"
+    ],
+    "correctAnswer": "Yes, useful for advanced SSR or multi-app setups",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you pass a specific Pinia instance to a component when multiple instances exist?",
+    "options": [
+      "Provide it using Vue's provide/inject or pass it to `useStore(pinia)`",
+      "Import createPinia locally",
+      "Use app.use(piniaInstance)",
+      "Pinia instances cannot be passed explicitly"
+    ],
+    "correctAnswer": "Provide it using Vue's provide/inject or pass it to `useStore(pinia)`",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What type of mutation event is passed to `$subscribe` when using `store.$patch()` with an object?",
+    "options": [
+      "type: 'patch object'",
+      "type: 'direct'",
+      "type: 'mutated'",
+      "type: 'custom'"
+    ],
+    "correctAnswer": "type: 'patch object'",
+    "topic": "Subscriptions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What type of mutation event is passed to `$subscribe` when using `store.$patch()` with a function?",
+    "options": [
+      "type: 'patch function'",
+      "type: 'function'",
+      "type: 'callback'",
+      "type: 'mutation'"
+    ],
+    "correctAnswer": "type: 'patch function'",
+    "topic": "Subscriptions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What type of mutation event is passed to `$subscribe` when state is mutated directly?",
+    "options": [
+      "type: 'direct'",
+      "type: 'mutation'",
+      "type: 'assign'",
+      "type: 'set'"
+    ],
+    "correctAnswer": "type: 'direct'",
+    "topic": "Subscriptions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you prevent a specific property from being serialized when persisting state?",
+    "options": [
+      "Using plugin-specific configuration like `paths` or `omit`",
+      "Marking it as readonly",
+      "Using `skipPersist` keyword in state",
+      "Pinia persists all properties without exception"
+    ],
+    "correctAnswer": "Using plugin-specific configuration like `paths` or `omit`",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can Setup stores have nested state properties created with `reactive()`?",
+    "options": [
+      "Yes, `reactive()` creates deep reactive objects",
+      "No, only `ref()` is allowed",
+      "Only primitives can be used",
+      "Setup stores do not support state"
+    ],
+    "correctAnswer": "Yes, `reactive()` creates deep reactive objects",
+    "topic": "Setup Stores",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you share state between two different stores in Pinia?",
+    "options": [
+      "Import one store inside an action or getter of the other store",
+      "Declare them in the same file",
+      "Use Vuex modules",
+      "State sharing between stores is strictly forbidden"
+    ],
+    "correctAnswer": "Import one store inside an action or getter of the other store",
+    "topic": "Stores",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the role of `pinia._s`?",
+    "options": [
+      "An internal Map holding all registered store instances",
+      "The root state object",
+      "The list of plugins",
+      "The DevTools connection tracker"
+    ],
+    "correctAnswer": "An internal Map holding all registered store instances",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you reset state in a Setup store if `$reset()` is not generated automatically?",
+    "options": [
+      "Define a custom `$reset` action or reset properties manually",
+      "Call `store.$reset()` anyway",
+      "Setup stores always generate `$reset()` automatically",
+      "Use `store.$state = defaultState`"
+    ],
+    "correctAnswer": "Define a custom `$reset` action or reset properties manually",
+    "topic": "Setup Stores",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you use Pinia outside of a Vue component setup function or lifecycle?",
+    "options": [
+      "Yes, as long as the Pinia instance has been installed and is active",
+      "No, Vue component context is strictly required",
+      "Only inside asynchronous functions",
+      "Only in router guards"
+    ],
+    "correctAnswer": "Yes, as long as the Pinia instance has been installed and is active",
+    "topic": "Usage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What happens if you call `useStore()` before `app.use(pinia)`?",
+    "options": [
+      "Pinia throws an error stating that Pinia was not installed",
+      "It works normally using a default instance",
+      "It creates a new pinia instance automatically",
+      "It returns null"
+    ],
+    "correctAnswer": "Pinia throws an error stating that Pinia was not installed",
+    "topic": "Initialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you access root state inside a getter when using Options stores?",
+    "options": [
+      "Via `this` context which includes other stores if accessed, or via state parameter",
+      "Using `rootState` parameter",
+      "Using `store.root`",
+      "Root state is not accessible in getters"
+    ],
+    "correctAnswer": "Via `this` context which includes other stores if accessed, or via state parameter",
+    "topic": "Getters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the TypeScript type for a store instance in Pinia?",
+    "options": [
+      "Store<Id, State, Getters, Actions>",
+      "PiniaStore",
+      "VueStore",
+      "StoreInstance"
+    ],
+    "correctAnswer": "Store<Id, State, Getters, Actions>",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you extract the state type of a store in TypeScript?",
+    "options": [
+      "StoreState<typeof useStore>",
+      "StateOf<typeof useStore>",
+      "Parameters<typeof useStore>[0]",
+      "ReturnType<typeof useStore>['$state']"
+    ],
+    "correctAnswer": "ReturnType<typeof useStore>['$state']",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you chain multiple `$patch()` calls?",
+    "options": [
+      "Yes, though usually combined into a single patch object or function",
+      "No, `$patch` returns undefined",
+      "Only in setup stores",
+      "Only with asynchronous actions"
+    ],
+    "correctAnswer": "Yes, though usually combined into a single patch object or function",
+    "topic": "State",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you inspect action parameters inside `store.$onAction()`?",
+    "options": [
+      "Through the `args` property of the execution context object",
+      "Through `action.parameters`",
+      "Through `arguments` array",
+      "Through `payload`"
+    ],
+    "correctAnswer": "Through the `args` property of the execution context object",
+    "topic": "Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the purpose of the `name` property on the context object passed to Pinia plugins?",
+    "options": [
+      "It holds the store ID",
+      "It holds the plugin name",
+      "It holds the root application name",
+      "It holds the component name"
+    ],
+    "correctAnswer": "It holds the store ID",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you conditionally apply plugin logic based on the store ID?",
+    "options": [
+      "Check `context.store.$id` inside the plugin function",
+      "Use plugin options config",
+      "Register separate plugins per store",
+      "Conditional plugins are not supported"
+    ],
+    "correctAnswer": "Check `context.store.$id` inside the plugin function",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you write a type definition for custom properties added by a Pinia plugin in TypeScript?",
+    "options": [
+      "Using module augmentation on `pinia` or `PiniaCustomProperties` interface",
+      "Using type casting `as any`",
+      "Declaring global variables",
+      "TypeScript cannot type plugin properties"
+    ],
+    "correctAnswer": "Using module augmentation on `pinia` or `PiniaCustomProperties` interface",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What exact TypeScript interface must be augmented to add custom properties to store instances via plugins?",
+    "options": [
+      "PiniaCustomProperties",
+      "StoreCustomProperties",
+      "PiniaStoreCustom",
+      "CustomStoreInterface"
+    ],
+    "correctAnswer": "PiniaCustomProperties",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Which interface must be augmented to add custom options when defining an Options store in TypeScript?",
+    "options": [
+      "DefineStoreOptionsCustomProperties",
+      "StoreOptionsExtensions",
+      "PiniaStoreOptions",
+      "CustomDefineOptions"
+    ],
+    "correctAnswer": "DefineStoreOptionsCustomProperties",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How does Pinia handle circular dependencies between two stores during initialization?",
+    "options": [
+      "Initialization order matters; calling useStore inside actions/getters rather than top-level prevents circular dependency issues",
+      "Pinia automatically resolves circular references at compile time",
+      "Circular dependencies cause an infinite loop and crash immediately",
+      "Pinia merges the two stores into one"
+    ],
+    "correctAnswer": "Initialization order matters; calling useStore inside actions/getters rather than top-level prevents circular dependency issues",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What happens if you call `useStore()` at the top level of a JavaScript/TypeScript module file outside of any function or component setup?",
+    "options": [
+      "It may throw an error if the Pinia instance is not yet active (e.g. before app.use(pinia))",
+      "It works perfectly in all scenarios",
+      "It defers execution until app mount",
+      "It creates a static unreactive store"
+    ],
+    "correctAnswer": "It may throw an error if the Pinia instance is not yet active (e.g. before app.use(pinia))",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you serialize and deserialize Pinia state across client-server boundaries in Nuxt 3 or custom SSR setups?",
+    "options": [
+      "Using `nuxtApp.payload.state` or `pinia.state.value` serialization into HTML window scripts",
+      "Using `JSON.stringify` on local storage",
+      "Using cookies for every store property automatically",
+      "SSR serialization requires third-party binary protocols"
+    ],
+    "correctAnswer": "Using `nuxtApp.payload.state` or `pinia.state.value` serialization into HTML window scripts",
+    "topic": "SSR",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "In a Setup store, how can you create a private state property that is not exposed to components or DevTools?",
+    "options": [
+      "Declare a regular JavaScript variable or ref outside the returned object of the setup function",
+      "Mark it with a leading underscore",
+      "Use private keyword in TypeScript",
+      "All variables in a setup store are automatically public"
+    ],
+    "correctAnswer": "Declare a regular JavaScript variable or ref outside the returned object of the setup function",
+    "topic": "Setup Stores",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do Pinia plugins hook into store creation internally?",
+    "options": [
+      "By registering a callback function on `pinia._p` that executes during store instantiation",
+      "By overriding the global `defineStore` function",
+      "By modifying Vue's provide/inject mechanism",
+      "By intercepting router hooks"
+    ],
+    "correctAnswer": "By registering a callback function on `pinia._p` that executes during store instantiation",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the exact signature of a Pinia plugin function?",
+    "options": [
+      "(context: PiniaPluginContext) => void | PartialStore",
+      "(store: Store) => void",
+      "(pinia: Pinia, store: Store) => void",
+      "(options: StoreOptions) => Store"
+    ],
+    "correctAnswer": "(context: PiniaPluginContext) => void | PartialStore",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How can you create a custom computed property inside a Pinia plugin that reacts to state changes?",
+    "options": [
+      "Using Vue's `computed()` and attaching it to `store` and `store.$state` if needed",
+      "Using store getters directly",
+      "Plugins cannot create computed properties",
+      "Using watchEffect exclusively"
+    ],
+    "correctAnswer": "Using Vue's `computed()` and attaching it to `store` and `store.$state` if needed",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "When using `store.$subscribe()`, how do you access the exact nested property path that changed?",
+    "options": [
+      "Through `mutation.events` (in array mutation contexts) or `mutation.key` / `mutation.path` depending on the change type",
+      "Through `mutation.path` always",
+      "Through `state.changedPath`",
+      "Through `event.target`"
+    ],
+    "correctAnswer": "Through `mutation.events` (in array mutation contexts) or `mutation.key` / `mutation.path` depending on the change type",
+    "topic": "Subscriptions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the behavior of `store.$subscribe` when `flush: 'sync'` option is passed?",
+    "options": [
+      "Triggers the watcher synchronously as soon as the state mutation occurs, before DOM updates",
+      "Triggers after DOM updates",
+      "Throttles subscriptions",
+      "Queues updates for the next tick"
+    ],
+    "correctAnswer": "Triggers the watcher synchronously as soon as the state mutation occurs, before DOM updates",
+    "topic": "Subscriptions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you intercept or cancel an action execution from inside `store.$onAction()`?",
+    "options": [
+      "You cannot cancel execution directly, but you can catch errors or prevent side effects based on `args`",
+      "Yes, by throwing a special CancelException",
+      "Yes, by returning false from the callback",
+      "Actions are completely un-interceptable"
+    ],
+    "correctAnswer": "You cannot cancel execution directly, but you can catch errors or prevent side effects based on `args`",
+    "topic": "Actions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How does Pinia optimize memory usage for stores that are no longer used in component trees?",
+    "options": [
+      "Setup stores and options stores remain in memory until explicitly disposed via `$dispose()`, unless garbage collected with the app instance",
+      "Stores are automatically garbage collected immediately when the last component unmounts",
+      "Pinia unloads stores from memory after 5 minutes of inactivity",
+      "Memory is freed only on page refresh"
+    ],
+    "correctAnswer": "Setup stores and options stores remain in memory until explicitly disposed via `$dispose()`, unless garbage collected with the app instance",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the internal mechanism Pinia uses to track store state reactivity?",
+    "options": [
+      "Vue 3's `reactive` and `ref` reactivity system",
+      "A custom virtual DOM diffing algorithm",
+      "RxJS Observables",
+      "Proxy-based event emitters from Vuex 4"
+    ],
+    "correctAnswer": "Vue 3's `reactive` and `ref` reactivity system",
+    "topic": "Reactivity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you properly type a store with state containing complex union types or generic types in TypeScript?",
+    "options": [
+      "Using explicit generic parameters in `defineStore<Id, State, Getters, Actions>(id, options)`",
+      "TypeScript cannot handle complex unions in Pinia",
+      "Using `as any` casting everywhere",
+      "Using `defineGenericStore` helper"
+    ],
+    "correctAnswer": "Using explicit generic parameters in `defineStore<Id, State, Getters, Actions>(id, options)`",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the return type of `store.$onAction()`?",
+    "options": [
+      "A function to stop/remove the action listener (unsubscribe)",
+      "A Promise resolving when the action finishes",
+      "The store instance",
+      "A boolean success flag"
+    ],
+    "correctAnswer": "A function to stop/remove the action listener (unsubscribe)",
+    "topic": "Actions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you handle race conditions in asynchronous Pinia actions (e.g., cancelling outdated API requests)?",
+    "options": [
+      "Using standard JavaScript `AbortController` inside the action",
+      "Pinia automatically cancels concurrent action calls",
+      "Using store locking mechanisms built into Pinia",
+      "Race conditions cannot occur in Pinia actions"
+    ],
+    "correctAnswer": "Using standard JavaScript `AbortController` inside the action",
+    "topic": "Actions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you define a store dynamically at runtime with a generated ID?",
+    "options": [
+      "Yes, by passing a dynamic string to `defineStore(dynamicId, options)`",
+      "No, store IDs must be static string literals known at compile time",
+      "Only in Vue 2 compatibility mode",
+      "Only inside plugins"
+    ],
+    "correctAnswer": "Yes, by passing a dynamic string to `defineStore(dynamicId, options)`",
+    "topic": "Stores",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What potential issue arises when defining stores dynamically with user-generated IDs?",
+    "options": [
+      "ID collision if two dynamic stores receive the same generated ID",
+      "Memory leak in Vue DevTools",
+      "TypeScript compilation failure",
+      "Reactivity loss across components"
+    ],
+    "correctAnswer": "ID collision if two dynamic stores receive the same generated ID",
+    "topic": "Stores",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you test store actions that call other asynchronous stores using Vitest?",
+    "options": [
+      "Mock the dependent store or use `setActivePinia` with real store instances",
+      "Mocking other stores is prohibited in Pinia",
+      "Wrap the test in a Vue Router context",
+      "Use `jest.mock` on the store file itself"
+    ],
+    "correctAnswer": "Mock the dependent store or use `setActivePinia` with real store instances",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the underlying implementation of `storeToRefs`?",
+    "options": [
+      "It iterates over store properties and wraps non-functions in `toRef(store, key)`",
+      "It creates a shallow copy of the state object",
+      "It converts all refs to reactive objects",
+      "It clones the store instance"
+    ],
+    "correctAnswer": "It iterates over store properties and wraps non-functions in `toRef(store, key)`",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Why does destructuring a Pinia store directly without `storeToRefs` break reactivity?",
+    "options": [
+      "Because store properties are extracted as static JS values rather than getter/ref references",
+      "Because ES6 destructuring is asynchronous",
+      "Because Pinia freezes store objects",
+      "Because Vue 3 does not support destructuring"
+    ],
+    "correctAnswer": "Because store properties are extracted as static JS values rather than getter/ref references",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How can you inspect raw, non-reactive state values from a store without triggering reactivity tracking?",
+    "options": [
+      "Using `toRaw(store.$state)`",
+      "Using `store.$state.raw`",
+      "Using `JSON.parse(JSON.stringify(store))`",
+      "Using `store.$rawState`"
+    ],
+    "correctAnswer": "Using `toRaw(store.$state)`",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What happens when you assign a new object to `store.$state` during SSR hydration?",
+    "options": [
+      "It replaces the entire store state with the hydrated server state",
+      "It throws a mutation error",
+      "It merges the state recursively",
+      "It resets the store to initial defaults"
+    ],
+    "correctAnswer": "It replaces the entire store state with the hydrated server state",
+    "topic": "SSR",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you write a custom Pinia plugin that serializes state changes to WebSockets?",
+    "options": [
+      "Subscribe to `store.$subscribe()` inside `pinia.use()` and emit state changes over WebSocket",
+      "Modify WebSocket protocols inside `defineStore`",
+      "Use WebSocket actions in every store",
+      "WebSockets cannot be integrated with Pinia plugins"
+    ],
+    "correctAnswer": "Subscribe to `store.$subscribe()` inside `pinia.use()` and emit state changes over WebSocket",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the significance of the `_customProperties` set in Pinia internals?",
+    "options": [
+      "It tracks custom properties added by plugins to prevent duplicate warnings or incorrect handling",
+      "It stores private action logs",
+      "It holds DevTools inspection metadata",
+      "It manages SSR state hydration flags"
+    ],
+    "correctAnswer": "It tracks custom properties added by plugins to prevent duplicate warnings or incorrect handling",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you ensure type safety when calling `store.$patch()` with nested objects in TypeScript?",
+    "options": [
+      "TypeScript infers nested paths automatically, but partial typing or function syntax can be used for strict checks",
+      "Passing nested objects is forbidden in TypeScript",
+      "You must use `as` casting for every nested level",
+      "Type safety is disabled during `$patch`"
+    ],
+    "correctAnswer": "TypeScript infers nested paths automatically, but partial typing or function syntax can be used for strict checks",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you use Pinia with non-Vue frameworks (e.g., React or Vanilla JS)?",
+    "options": [
+      "Pinia core is technically decoupled from Vue reactivity, but it relies heavily on Vue's reactivity core (`@vue/reactivity`), making it usable with vanilla JS/TS with `@vue/reactivity` installed",
+      "No, Pinia is strictly coupled to Vue components",
+      "Yes, without any external dependencies",
+      "Only with React via a bridge library"
+    ],
+    "correctAnswer": "Pinia core is technically decoupled from Vue reactivity, but it relies heavily on Vue's reactivity core (`@vue/reactivity`), making it usable with vanilla JS/TS with `@vue/reactivity` installed",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the exact behavior of `store.$reset()` in an Options store with getter dependencies?",
+    "options": [
+      "It resets all state properties to their initial factory return values, causing getters to recompute based on reset state",
+      "It resets getters as well as state",
+      "It throws an error if getters depend on state",
+      "It resets only modified state properties"
+    ],
+    "correctAnswer": "It resets all state properties to their initial factory return values, causing getters to recompute based on reset state",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you handle multi-tab state synchronization using Pinia and plugins?",
+    "options": [
+      "Listen to `window.storage` events inside a Pinia plugin and update `store.$patch()` accordingly",
+      "Pinia synchronizes tabs automatically",
+      "Using Service Workers exclusively",
+      "Multi-tab sync is impossible with Pinia"
+    ],
+    "correctAnswer": "Listen to `window.storage` events inside a Pinia plugin and update `store.$patch()` accordingly",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What does `pinia.use()` return?",
+    "options": [
+      "The Pinia instance itself, allowing for method chaining",
+      "Void",
+      "The plugin registration ID",
+      "A store instance"
+    ],
+    "correctAnswer": "The Pinia instance itself, allowing for method chaining",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you configure Pinia DevTools integration programmatically if needed?",
+    "options": [
+      "DevTools are enabled by default and integrate via Vue DevTools hook; custom configuration is rarely needed outside Nuxt/Vue setup",
+      "Using `pinia.enableDevTools()`",
+      "Setting `devtools: true` in `createPinia()`",
+      "DevTools require a separate npm package"
+    ],
+    "correctAnswer": "DevTools are enabled by default and integrate via Vue DevTools hook; custom configuration is rarely needed outside Nuxt/Vue setup",
+    "topic": "DevTools",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What happens when an action calls another action within the same store using `this`?",
+    "options": [
+      "It executes successfully within the same action execution context and action hooks",
+      "It creates an infinite recursion error",
+      "It runs asynchronously in a separate worker thread",
+      "It throws a binding error"
+    ],
+    "correctAnswer": "It executes successfully within the same action execution context and action hooks",
+    "topic": "Actions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you write a strict type definition for a Setup store with complex getters and actions in TypeScript?",
+    "options": [
+      "TypeScript infers Setup store types automatically from return statements of the setup function",
+      "Explicit interfaces must be passed to `defineStore<Id, Result>`",
+      "Using `StoreDefinition` type helper",
+      "Setup stores do not support TypeScript inference"
+    ],
+    "correctAnswer": "TypeScript infers Setup store types automatically from return statements of the setup function",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the purpose of the `payload` argument in action subscription error handlers (`onError`)?",
+    "options": [
+      "It contains the error thrown during the action execution",
+      "It contains the state before the action ran",
+      "It contains the arguments passed to the action",
+      "It contains the store ID"
+    ],
+    "correctAnswer": "It contains the error thrown during the action execution",
+    "topic": "Actions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you ensure state immutability enforcement during development in Pinia?",
+    "options": [
+      "Pinia does not enforce deep freezing by default for performance, unlike Vuex strict mode, but mutations are tracked via subscriptions",
+      "Using `Object.freeze()` on state factory",
+      "Using `pinia.strict()`",
+      "Pinia freezes state automatically in development mode"
+    ],
+    "correctAnswer": "Pinia does not enforce deep freezing by default for performance, unlike Vuex strict mode, but mutations are tracked via subscriptions",
+    "topic": "State",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Can you define local state inside a component that syncs with a Pinia store without explicit watchers?",
+    "options": [
+      "Yes, by mapping store refs directly using `storeToRefs` inside computed properties or v-model bindings",
+      "No, explicit watchers are always required",
+      "Only using `v-model` directives",
+      "Local state and store state cannot be linked"
+    ],
+    "correctAnswer": "Yes, by mapping store refs directly using `storeToRefs` inside computed properties or v-model bindings",
+    "topic": "Usage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the internal structure of `pinia.state.value`?",
+    "options": [
+      "An object where keys are store IDs and values are the corresponding store state objects",
+      "A flat array of all store properties",
+      "A serialized JSON string",
+      "A Vue reactive Map"
+    ],
+    "correctAnswer": "An object where keys are store IDs and values are the corresponding store state objects",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you implement code splitting with Pinia stores in a large enterprise application?",
+    "options": [
+      "Stores are naturally code-split when imported dynamically inside lazy-loaded components or async routes",
+      "Using `defineAsyncStore` helper",
+      "Configuring Webpack chunk names in `defineStore`",
+      "Stores cannot be code-split"
+    ],
+    "correctAnswer": "Stores are naturally code-split when imported dynamically inside lazy-loaded components or async routes",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What happens when a code-split store is imported after the initial Pinia installation?",
+    "options": [
+      "Pinia registers the store dynamically on first use (`useStore` call)",
+      "It throws an unregistered store error",
+      "It requires manual re-initialization with `pinia.use`",
+      "It crashes the application router"
+    ],
+    "correctAnswer": "Pinia registers the store dynamically on first use (`useStore` call)",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you handle unit testing for components that use multiple interdependent Pinia stores?",
+    "options": [
+      "Initialize Pinia with `setActivePinia` and let stores load naturally or mock specific store actions as needed",
+      "Mock all stores globally using Jest manual mocks",
+      "Testing interdependent stores is discouraged",
+      "Wrap components in a special TestStoreProvider"
+    ],
+    "correctAnswer": "Initialize Pinia with `setActivePinia` and let stores load naturally or mock specific store actions as needed",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the exact behavior of `store.$dispose()` on a store that is later accessed again via `useStore()`?",
+    "options": [
+      "The store is recreated fresh with initial state",
+      "It throws an error because disposed stores cannot be reused",
+      "It restores the old disposed instance",
+      "It returns undefined"
+    ],
+    "correctAnswer": "The store is recreated fresh with initial state",
+    "topic": "Stores",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you prevent store state from being wiped out during hot module replacement (HMR) in Vite?",
+    "options": [
+      "Pinia handles HMR automatically for stores using `import.meta.hot` accept hooks",
+      "Using `localStorage` backups",
+      "HMR is not supported in Pinia",
+      "Disabling Vite HMR for store files"
+    ],
+    "correctAnswer": "Pinia handles HMR automatically for stores using `import.meta.hot` accept hooks",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the role of `skipHydration` option in persistent state plugins?",
+    "options": [
+      "Marks specific state properties so they are not overwritten by storage during client load",
+      "Skips server-side rendering entirely",
+      "Skips DevTools logging",
+      "Ignores action errors during hydration"
+    ],
+    "correctAnswer": "Marks specific state properties so they are not overwritten by storage during client load",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you write a getter in an Options store that accesses another store's getter?",
+    "options": [
+      "Import the other store's useStore, call it inside the getter, and access its property",
+      "Use root getters syntax",
+      "Pass the other store as an argument",
+      "Getters cannot access other stores"
+    ],
+    "correctAnswer": "Import the other store's useStore, call it inside the getter, and access its property",
+    "topic": "Getters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "Why is it recommended to call `useStore()` inside component setup or actions rather than at the top level of non-component files?",
+    "options": [
+      "To ensure an active Pinia instance is present and avoid initialization timing errors",
+      "To improve JavaScript execution speed",
+      "To satisfy TypeScript lint rules only",
+      "Top level calls are actually recommended"
+    ],
+    "correctAnswer": "To ensure an active Pinia instance is present and avoid initialization timing errors",
+    "topic": "Usage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "What is the exact return value of `createPinia()`?",
+    "options": [
+      "An object representing the Pinia root instance with methods like `use`, `state`, and `install`",
+      "A Vue plugin constructor",
+      "A store definition factory",
+      "A boolean initialization flag"
+    ],
+    "correctAnswer": "An object representing the Pinia root instance with methods like `use`, `state`, and `install`",
+    "topic": "Initialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pinia",
+    "question": "How do you inspect all currently registered store IDs programmatically from the pinia instance?",
+    "options": [
+      "Using `pinia._s.keys()`",
+      "Using `pinia.getStoreIds()`",
+      "Using `pinia.state.value` keys",
+      "Store IDs cannot be inspected programmatically"
+    ],
+    "correctAnswer": "Using `pinia.state.value` keys",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

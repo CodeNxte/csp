@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Makefile",
+    "question": "What is the default filename that the 'make' utility looks for in the current directory?",
+    "options": [
+      "build.mk",
+      "Makefile",
+      "compile.txt",
+      "make.file"
+    ],
+    "correctAnswer": "Makefile",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "Which character must be used at the beginning of a command line in a Makefile rule?",
+    "options": [
+      "A space",
+      "A tab",
+      "A semicolon",
+      "A colon"
+    ],
+    "correctAnswer": "A tab",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the automatic variable '$@' represent in a rule?",
+    "options": [
+      "The target name",
+      "The first prerequisite",
+      "All prerequisites",
+      "The directory of the target"
+    ],
+    "correctAnswer": "The target name",
+    "topic": "Automatic Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the automatic variable '$<' represent in a rule?",
+    "options": [
+      "The target name",
+      "The first prerequisite",
+      "All prerequisites newer than the target",
+      "The file name of the recipe"
+    ],
+    "correctAnswer": "The first prerequisite",
+    "topic": "General",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do you add a comment in a Makefile?",
+    "options": [
+      "// Comment",
+      "/* Comment */",
+      "# Comment",
+      "-- Comment"
+    ],
+    "correctAnswer": "# Comment",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "Which command-line option is used to specify a different Makefile instead of the default?",
+    "options": [
+      "-m",
+      "-f",
+      "-file",
+      "-make"
+    ],
+    "correctAnswer": "-f",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the primary purpose of a Makefile?",
+    "options": [
+      "To write text documents",
+      "To automate the compilation and building of software",
+      "To manage database migrations",
+      "To style web pages"
+    ],
+    "correctAnswer": "To automate the compilation and building of software",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do you reference or expand a user-defined variable named 'CC' in a Makefile?",
+    "options": [
+      "$CC",
+      "$(CC)",
+      "{CC}",
+      "%CC%"
+    ],
+    "correctAnswer": "$(CC)",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is a target in a Makefile typically followed by?",
+    "options": [
+      "A semicolon (;)",
+      "An equals sign (=)",
+      "A colon (:)",
+      "A dot (.)"
+    ],
+    "correctAnswer": "A colon (:)",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "Which command-line option can you use with 'make' to perform a 'dry run' and print the commands without executing them?",
+    "options": [
+      "-n",
+      "-t",
+      "-d",
+      "-s"
+    ],
+    "correctAnswer": "-n",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the standard name of the target conventionally used to clean up compiled object files and binaries?",
+    "options": [
+      "purge",
+      "remove",
+      "clean",
+      "delete"
+    ],
+    "correctAnswer": "clean",
+    "topic": "Conventions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "Which operator is used for simple, recursively expanded variables in GNU Make?",
+    "options": [
+      "=",
+      ":=",
+      "+=",
+      "?="
+    ],
+    "correctAnswer": "=",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do you tell 'make' to run a specific target named 'install'?",
+    "options": [
+      "make run install",
+      "make target=install",
+      "make install",
+      "execute make install"
+    ],
+    "correctAnswer": "make install",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What happens if a target file already exists and is newer than all of its prerequisites?",
+    "options": [
+      "The recipe is executed anyway",
+      "Make outputs an error",
+      "Make does nothing and reports that the target is up to date",
+      "The target is deleted"
+    ],
+    "correctAnswer": "Make does nothing and reports that the target is up to date",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "Which built-in variable in GNU Make holds the default C compiler command?",
+    "options": [
+      "CXX",
+      "CC",
+      "LD",
+      "COMPILER"
+    ],
+    "correctAnswer": "CC",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the assignment operator for simply expanded variables, which evaluates the right-hand side once at definition time?",
+    "options": [
+      "=",
+      ":=",
+      "+=",
+      "?="
+    ],
+    "correctAnswer": ":=",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the '?=' assignment operator do?",
+    "options": [
+      "Appends text to a variable",
+      "Defines a variable only if it has not been defined yet",
+      "Conditionally executes a command",
+      "Compares two variables for equality"
+    ],
+    "correctAnswer": "Defines a variable only if it has not been defined yet",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is a 'phony' target (.PHONY) used for in a Makefile?",
+    "options": [
+      "To optimize file compilation speeds",
+      "To tell make that the target does not correspond to an actual file on disk",
+      "To create hidden targets",
+      "To suppress compiler warnings"
+    ],
+    "correctAnswer": "To tell make that the target does not correspond to an actual file on disk",
+    "topic": "Advanced Targets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do you append text to an existing variable in a Makefile?",
+    "options": [
+      "=+",
+      "+=",
+      "append",
+      ":+"
+    ],
+    "correctAnswer": "+=",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the automatic variable '$^' evaluate to?",
+    "options": [
+      "Only the first prerequisite",
+      "The target name",
+      "All prerequisites separated by spaces, with duplicates removed",
+      "All prerequisites separated by spaces, including duplicates"
+    ],
+    "correctAnswer": "All prerequisites separated by spaces, with duplicates removed",
+    "topic": "Automatic Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What character prefix suppresses the printing of a specific recipe command to the terminal during execution?",
+    "options": [
+      "@",
+      "-",
+      "+",
+      "!"
+    ],
+    "correctAnswer": "@",
+    "topic": "Execution Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What prefix allows a recipe line to fail (return a non-zero exit status) without stopping the execution of the make process?",
+    "options": [
+      "@",
+      "-",
+      "+",
+      "~"
+    ],
+    "correctAnswer": "-",
+    "topic": "Execution Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is a pattern rule used for?",
+    "options": [
+      "To match regex strings in source code",
+      "To define a general rule for building files based on file name extensions, like %.o: %.c",
+      "To enforce strict coding style patterns",
+      "To include external makefiles"
+    ],
+    "correctAnswer": "To define a general rule for building files based on file name extensions, like %.o: %.c",
+    "topic": "Pattern Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do you include another Makefile within a Makefile?",
+    "options": [
+      "import filename",
+      "include filename",
+      "load filename",
+      "source filename"
+    ],
+    "correctAnswer": "include filename",
+    "topic": "Directives",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the $(wildcard pattern) function do?",
+    "options": [
+      "Deletes files matching the pattern",
+      "Returns a list of file names that match a shell file name pattern",
+      "Checks if files exist",
+      "Replaces wildcards in text"
+    ],
+    "correctAnswer": "Returns a list of file names that match a shell file name pattern",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the $(patsubst pattern,replacement,text) function do?",
+    "options": [
+      "Substitutes text inside a file",
+      "Finds and replaces pattern matches in the given text list",
+      "Replaces compiler flags",
+      "Validates syntax patterns"
+    ],
+    "correctAnswer": "Finds and replaces pattern matches in the given text list",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "Which flag allows 'make' to execute multiple jobs (recipes) concurrently in parallel?",
+    "options": [
+      "-p",
+      "-j",
+      "-par",
+      "-c"
+    ],
+    "correctAnswer": "-j",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the purpose of the '$(shell ...)' function?",
+    "options": [
+      "To open an interactive shell session",
+      "To execute a shell command and return its output as the value",
+      "To change the default shell used by make",
+      "To test if a shell is installed"
+    ],
+    "correctAnswer": "To execute a shell command and return its output as the value",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What are static pattern rules?",
+    "options": [
+      "Rules that apply to a static list of files without dynamic substitution",
+      "Pattern rules that apply only to a specific, explicit list of targets rather than all matching files",
+      "Rules that cannot be modified by environment variables",
+      "Rules that execute sequentially instead of in parallel"
+    ],
+    "correctAnswer": "Pattern rules that apply only to a specific, explicit list of targets rather than all matching files",
+    "topic": "Pattern Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do you write a multi-line recipe where each line executes in the same shell invocation?",
+    "options": [
+      "Using a backslash (\\) at the end of each line",
+      "Enclosing the block in curly braces",
+      "Writing them on separate indented lines without special syntax",
+      "Using double semicolons"
+    ],
+    "correctAnswer": "Using a backslash (\\) at the end of each line",
+    "topic": "Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the function of secondary expansion (.SECONDARY) in GNU Make?",
+    "options": [
+      "It evaluates prerequisites a second time after all targets are parsed, allowing automatic variables in prerequisite lists",
+      "It compiles every source file twice for verification",
+      "It retries failed targets automatically",
+      "It creates backup copies of targets"
+    ],
+    "correctAnswer": "It evaluates prerequisites a second time after all targets are parsed, allowing automatic variables in prerequisite lists",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do order-only prerequisites differ from normal prerequisites?",
+    "options": [
+      "Order-only prerequisites are built after the target is built",
+      "Changes to order-only prerequisites do not cause the target to become out-of-date and trigger a rebuild",
+      "Order-only prerequisites run in parallel with the target",
+      "Order-only prerequisites must be declared before any other prerequisites"
+    ],
+    "correctAnswer": "Changes to order-only prerequisites do not cause the target to become out-of-date and trigger a rebuild",
+    "topic": "Prerequisites",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What syntax is used to specify order-only prerequisites in a rule?",
+    "options": [
+      "Target: normal1 normal2 || order1 order2",
+      "Target: normal1 normal2 | order1 order2",
+      "Target: normal1 normal2 ; order1 order2",
+      "Target: normal1 normal2 -> order1 order2"
+    ],
+    "correctAnswer": "Target: normal1 normal2 | order1 order2",
+    "topic": "Prerequisites",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the behavior of the '$?' automatic variable?",
+    "options": [
+      "Evaluates to all prerequisites",
+      "Evaluates to prerequisites that are newer than the target",
+      "Evaluates to the exit status of the last command",
+      "Evaluates to the target's stem"
+    ],
+    "correctAnswer": "Evaluates to prerequisites that are newer than the target",
+    "topic": "Automatic Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the '$*' automatic variable represent?",
+    "options": [
+      "All prerequisites",
+      "The stem matched by a pattern rule or static pattern rule",
+      "The file suffix",
+      "The target name without extensions"
+    ],
+    "correctAnswer": "The stem matched by a pattern rule or static pattern rule",
+    "topic": "Automatic Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do you define a multi-line user-defined function or macro in GNU Make?",
+    "options": [
+      "Using the define and endef directives",
+      "Using function and endfunction keywords",
+      "Using macro and endmacro blocks",
+      "Using multiline := [...]"
+    ],
+    "correctAnswer": "Using the define and endef directives",
+    "topic": "Advanced Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the purpose of target-specific variable values?",
+    "options": [
+      "To make variables read-only for specific targets",
+      "To assign a variable value that applies only to a specific target and its prerequisites",
+      "To scope variables to specific subdirectories",
+      "To prevent variable shadowing across rules"
+    ],
+    "correctAnswer": "To assign a variable value that applies only to a specific target and its prerequisites",
+    "topic": "Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How does GNU Make handle 'evaluated' recursive variables versus simply expanded variables regarding performance?",
+    "options": [
+      "Recursive variables are re-evaluated every time they are referenced, which can cause performance overhead or infinite loops if not careful",
+      "Simply expanded variables consume more memory because they pre-compile recipes",
+      "Recursive variables are evaluated once at startup, making them faster than simply expanded ones",
+      "There is no performance difference between them"
+    ],
+    "correctAnswer": "Recursive variables are re-evaluated every time they are referenced, which can cause performance overhead or infinite loops if not careful",
+    "topic": "Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is a 'double-colon' rule (::) used for in GNU Make?",
+    "options": [
+      "To define a rule that runs in parallel",
+      "To define multiple independent rules for the same target, allowing different sets of recipes to run depending on which prerequisites are out of date",
+      "To declare a rule as a macro function",
+      "To make a target completely immutable"
+    ],
+    "correctAnswer": "To define multiple independent rules for the same target, allowing different sets of recipes to run depending on which prerequisites are out of date",
+    "topic": "Advanced Targets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the $(eval ...) function do?",
+    "options": [
+      "Evaluates a mathematical expression",
+      "Parses its argument as makefile syntax and evaluates it into the make program's data structures",
+      "Executes a python script inside the Makefile",
+      "Evaluates and prints variable contents for debugging"
+    ],
+    "correctAnswer": "Parses its argument as makefile syntax and evaluates it into the make program's data structures",
+    "topic": "Advanced Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What are 'prerequisite directories' or VPATH and vpath used for?",
+    "options": [
+      "To define environment PATH variables for shell commands",
+      "To instruct make to search for prerequisites and source files in directories other than the current directory",
+      "To specify where compiled binaries should be installed",
+      "To map virtual environments"
+    ],
+    "correctAnswer": "To instruct make to search for prerequisites and source files in directories other than the current directory",
+    "topic": "Search Paths",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How do conditional directives likeifeq, else, and endif behave during the parsing phase?",
+    "options": [
+      "They are evaluated at runtime when the recipe executes",
+      "They are evaluated when the Makefile is parsed, before any rules are executed",
+      "They are evaluated only if the target is out of date",
+      "They are evaluated interactively in the shell"
+    ],
+    "correctAnswer": "They are evaluated when the Makefile is parsed, before any rules are executed",
+    "topic": "Conditionals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What is the purpose of the .DELETE_ON_ERROR special target?",
+    "options": [
+      "It deletes all object files if the clean target is called",
+      "It deletes the target of a rule if its recipe fails with a non-zero exit status, preventing corrupted half-built files",
+      "It removes environment variables on error",
+      "It deletes temporary make files upon compilation failure"
+    ],
+    "correctAnswer": "It deletes the target of a rule if its recipe fails with a non-zero exit status, preventing corrupted half-built files",
+    "topic": "Special Targets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "How can you prevent GNU Make from printing the directory entering and leaving messages when using recursive make with $(MAKE)?",
+    "options": [
+      "Using the --no-print-directory flag",
+      "Setting SILENT = true",
+      "Using the -s flag globally without exception",
+      "Prefixing $(MAKE) with an underscore"
+    ],
+    "correctAnswer": "Using the --no-print-directory flag",
+    "topic": "Recursive Make",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Makefile",
+    "question": "What does the $(call variable,param1,param2) function do?",
+    "options": [
+      "Calls an external C function",
+      "Invokes a user-defined macro/variable, passing arguments substituted into $(1), $(2), etc.",
+      "Calls a shell subprocess with parameters",
+      "Triggers a recursive make invocation"
+    ],
+    "correctAnswer": "Invokes a user-defined macro/variable, passing arguments substituted into $(1), $(2), etc.",
+    "topic": "Advanced Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,2060 @@
+[
+  {
+    "skillName": "Pandas",
+    "question": "What is the primary data structure in Pandas for handling one-dimensional labeled data?",
+    "options": [
+      "DataFrame",
+      "Series",
+      "Panel",
+      "Index"
+    ],
+    "correctAnswer": "Series",
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which of the following functions is used to read a CSV file into a Pandas DataFrame?",
+    "options": [
+      "pd.read_excel()",
+      "pd.load_csv()",
+      "pd.read_csv()",
+      "pd.open_csv()"
+    ],
+    "correctAnswer": "pd.read_csv()",
+    "topic": "IO Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you check the first 5 rows of a DataFrame named 'df'?",
+    "options": [
+      "df.top()",
+      "df.head()",
+      "df.first()",
+      "df.show()"
+    ],
+    "correctAnswer": "df.head()",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What attribute of a DataFrame returns a tuple representing the dimensionality (rows, columns)?",
+    "options": [
+      "df.size",
+      "df.axes",
+      "df.shape",
+      "df.dimensions"
+    ],
+    "correctAnswer": "df.shape",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to get a concise summary of a DataFrame, including data types and memory usage?",
+    "options": [
+      "df.describe()",
+      "df.info()",
+      "df.summary()",
+      "df.dtypes"
+    ],
+    "correctAnswer": "df.info()",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you select a single column named 'Age' from a DataFrame 'df' as a Series?",
+    "options": [
+      "df.Age",
+      "df['Age']",
+      "Both df.Age and df['Age']",
+      "df.select('Age')"
+    ],
+    "correctAnswer": "Both df.Age and df['Age']",
+    "topic": "Indexing and Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What function is used to calculate descriptive statistics (mean, std, min, max, etc.) for numerical columns?",
+    "options": [
+      "df.stats()",
+      "df.describe()",
+      "df.summary()",
+      "df.compute()"
+    ],
+    "correctAnswer": "df.describe()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method drops missing values (NaN) from a DataFrame?",
+    "options": [
+      "df.drop_na()",
+      "df.dropna()",
+      "df.fill_na()",
+      "df.remove_null()"
+    ],
+    "correctAnswer": "df.dropna()",
+    "topic": "Missing Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method fills missing values in a DataFrame with a specified value?",
+    "options": [
+      "df.fillna()",
+      "df.replace_na()",
+      "df.insert_na()",
+      "df.patchna()"
+    ],
+    "correctAnswer": "df.fillna()",
+    "topic": "Missing Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you rename columns 'A' and 'B' to 'Col1' and 'Col2' respectively in a DataFrame 'df'?",
+    "options": [
+      "df.rename({'A': 'Col1', 'B': 'Col2'})",
+      "df.rename(columns={'A': 'Col1', 'B': 'Col2'})",
+      "df.columns = ['Col1', 'Col2']",
+      "Both B and C"
+    ],
+    "correctAnswer": "Both B and C",
+    "topic": "Data Manipulation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method returns the last 5 rows of a DataFrame?",
+    "options": [
+      "df.bottom()",
+      "df.tail()",
+      "df.last()",
+      "df.end()"
+    ],
+    "correctAnswer": "df.tail()",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the correct standard alias for importing Pandas?",
+    "options": [
+      "import pandas as pan",
+      "import pandas as pds",
+      "import pandas as pd",
+      "import pd as pandas"
+    ],
+    "correctAnswer": "import pandas as pd",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which attribute returns the data types of all columns in a DataFrame?",
+    "options": [
+      "df.types",
+      "df.dtypes",
+      "df.datatype",
+      "df.infer_types()"
+    ],
+    "correctAnswer": "df.dtypes",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you find the number of unique values in a Pandas Series 's'?",
+    "options": [
+      "s.count_unique()",
+      "s.unique_count()",
+      "s.nunique()",
+      "s.unique().length"
+    ],
+    "correctAnswer": "s.nunique()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method returns an array of unique values in a Series?",
+    "options": [
+      "s.distinct()",
+      "s.unique()",
+      "s.get_unique()",
+      "s.set()"
+    ],
+    "correctAnswer": "s.unique()",
+    "topic": "Data Manipulation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you sort a DataFrame 'df' by column 'Score' in descending order?",
+    "options": [
+      "df.sort('Score', ascending=False)",
+      "df.sort_values(by='Score', ascending=False)",
+      "df.sort_index(by='Score', ascending=False)",
+      "df.order(by='Score', desc=True)"
+    ],
+    "correctAnswer": "df.sort_values(by='Score', ascending=False)",
+    "topic": "Sorting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which function writes a DataFrame to a CSV file?",
+    "options": [
+      "df.to_csv()",
+      "df.write_csv()",
+      "pd.write_csv()",
+      "df.save_csv()"
+    ],
+    "correctAnswer": "df.to_csv()",
+    "topic": "IO Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'inplace=True' parameter do in Pandas methods?",
+    "options": [
+      "Speeds up execution time",
+      "Modifies the DataFrame in place without returning a new copy",
+      "Creates a deep copy of the DataFrame",
+      "Saves the DataFrame to disk"
+    ],
+    "correctAnswer": "Modifies the DataFrame in place without returning a new copy",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to remove duplicate rows from a DataFrame?",
+    "options": [
+      "df.removedups()",
+      "df.drop_duplicates()",
+      "df.unique()",
+      "df.distinct()"
+    ],
+    "correctAnswer": "df.drop_duplicates()",
+    "topic": "Data Manipulation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you calculate the sum of values in each column of a DataFrame?",
+    "options": [
+      "df.total()",
+      "df.add()",
+      "df.sum()",
+      "df.aggregate('sum')"
+    ],
+    "correctAnswer": "df.sum()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the return type of 'df['ColumnName']' when the DataFrame has multiple columns?",
+    "options": [
+      "DataFrame",
+      "Series",
+      "List",
+      "Dict"
+    ],
+    "correctAnswer": "Series",
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which function converts a Python dictionary into a Pandas DataFrame?",
+    "options": [
+      "pd.DataFrame()",
+      "pd.DictToDF()",
+      "pd.read_dict()",
+      "DataFrame.from_dict()"
+    ],
+    "correctAnswer": "pd.DataFrame()",
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you check if any values in a Series are missing (NaN)?",
+    "options": [
+      "s.hasna",
+      "s.isnull().any()",
+      "s.missing()",
+      "s.has_nulls()"
+    ],
+    "correctAnswer": "s.isnull().any()",
+    "topic": "Missing Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method converts a DataFrame into a NumPy ndarray?",
+    "options": [
+      "df.to_numpy()",
+      "df.array",
+      "df.values",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Interoperability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the expression 'df.columns' return?",
+    "options": [
+      "A list of column names",
+      "An Index object containing column labels",
+      "A Series of column names",
+      "A NumPy array of columns"
+    ],
+    "correctAnswer": "An Index object containing column labels",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you reset the index of a DataFrame 'df', dropping the old index?",
+    "options": [
+      "df.reset_index(drop=True)",
+      "df.drop_index()",
+      "df.reindex()",
+      "df.reset(drop=True)"
+    ],
+    "correctAnswer": "df.reset_index(drop=True)",
+    "topic": "Indexing and Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method returns the mean of each column in a DataFrame?",
+    "options": [
+      "df.average()",
+      "df.mean()",
+      "df.median()",
+      "df.avg()"
+    ],
+    "correctAnswer": "df.mean()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you count the frequency of each unique value in a Series 's'?",
+    "options": [
+      "s.count()",
+      "s.value_counts()",
+      "s.frequencies()",
+      "s.groupby()"
+    ],
+    "correctAnswer": "s.value_counts()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which parameter in pd.read_csv() specifies custom missing value markers?",
+    "options": [
+      "na_values",
+      "missing_tokens",
+      "null_values",
+      "na_rep"
+    ],
+    "correctAnswer": "na_values",
+    "topic": "IO Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the total number of elements in a DataFrame 'df'?",
+    "options": [
+      "df.shape",
+      "df.size",
+      "df.length",
+      "df.count()"
+    ],
+    "correctAnswer": "df.size",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to rename row indices or column labels?",
+    "options": [
+      "df.change_labels()",
+      "df.rename()",
+      "df.set_names()",
+      "df.relabel()"
+    ],
+    "correctAnswer": "df.rename()",
+    "topic": "Data Manipulation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you select rows where column 'Age' is greater than 30?",
+    "options": [
+      "df[df.Age > 30]",
+      "df.select(df['Age'] > 30)",
+      "df.filter(Age > 30)",
+      "df.where(df['Age'] > 30)"
+    ],
+    "correctAnswer": "df[df.Age > 30]",
+    "topic": "Indexing and Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which function reads an Excel file into a Pandas DataFrame?",
+    "options": [
+      "pd.read_csv()",
+      "pd.read_excel()",
+      "pd.load_excel()",
+      "pd.open_excel()"
+    ],
+    "correctAnswer": "pd.read_excel()",
+    "topic": "IO Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What attribute returns the index labels of a DataFrame?",
+    "options": [
+      "df.labels",
+      "df.index",
+      "df.rows",
+      "df.axes[0]"
+    ],
+    "correctAnswer": "df.index",
+    "topic": "Inspection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method checks if each element in a DataFrame is null (NaN)?",
+    "options": [
+      "df.isna()",
+      "df.isnull()",
+      "Both A and B",
+      "df.hasna()"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Missing Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you drop a column named 'Temp' from a DataFrame 'df'?",
+    "options": [
+      "df.drop('Temp', axis=1)",
+      "df.remove('Temp')",
+      "df.drop_column('Temp')",
+      "df.delete('Temp')"
+    ],
+    "correctAnswer": "df.drop('Temp', axis=1)",
+    "topic": "Data Manipulation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What method computes pairwise correlation of columns in a DataFrame?",
+    "options": [
+      "df.cov()",
+      "df.corr()",
+      "df.relation()",
+      "df.association()"
+    ],
+    "correctAnswer": "df.corr()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to convert string dates to datetime objects in a Series?",
+    "options": [
+      "pd.to_datetime()",
+      "s.to_date()",
+      "pd.date_parse()",
+      "s.as_datetime()"
+    ],
+    "correctAnswer": "pd.to_datetime()",
+    "topic": "Datetime",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you set an existing column 'ID' as the index of a DataFrame?",
+    "options": [
+      "df.index = df['ID']",
+      "df.set_index('ID')",
+      "Both A and B",
+      "df.reindex('ID')"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Indexing and Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does 'df.min()' return for a DataFrame with mixed numerical and text data?",
+    "options": [
+      "Raises an error",
+      "Returns the minimum of numerical columns by default",
+      "Returns the alphabetical minimum of all columns",
+      "Returns NaN"
+    ],
+    "correctAnswer": "Returns the minimum of numerical columns by default",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which function generates a sequence of dates?",
+    "options": [
+      "pd.date_range()",
+      "pd.seq_dates()",
+      "pd.calendar()",
+      "pd.period_range()"
+    ],
+    "correctAnswer": "pd.date_range()",
+    "topic": "Datetime",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you select rows by integer-location based indexing?",
+    "options": [
+      "df.loc[]",
+      "df.iloc[]",
+      "df.ix[]",
+      "df.iat[]"
+    ],
+    "correctAnswer": "df.iloc[]",
+    "topic": "Indexing and Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you select rows by label-based indexing?",
+    "options": [
+      "df.iloc[]",
+      "df.loc[]",
+      "df.at[]",
+      "df.select_index()"
+    ],
+    "correctAnswer": "df.loc[]",
+    "topic": "Indexing and Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method appends rows of another DataFrame to the end of the current DataFrame?",
+    "options": [
+      "df.add()",
+      "df.append()",
+      "pd.concat()",
+      "Both B and C"
+    ],
+    "correctAnswer": "Both B and C",
+    "topic": "Combining Data",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the standard function to read JSON data into a DataFrame?",
+    "options": [
+      "pd.read_json()",
+      "pd.load_json()",
+      "pd.get_json()",
+      "pd.json_to_df()"
+    ],
+    "correctAnswer": "pd.read_json()",
+    "topic": "IO Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method replaces specified values with other values in a DataFrame?",
+    "options": [
+      "df.change()",
+      "df.substitute()",
+      "df.replace()",
+      "df.swap()"
+    ],
+    "correctAnswer": "df.replace()",
+    "topic": "Data Manipulation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you compute the cumulative sum along a DataFrame column?",
+    "options": [
+      "df.sum(cumulative=True)",
+      "df.cumsum()",
+      "df.running_sum()",
+      "df.sum_cum()"
+    ],
+    "correctAnswer": "df.cumsum()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method returns the median of values in a Series?",
+    "options": [
+      "s.median()",
+      "s.middle()",
+      "s.centile()",
+      "s.quantile(0.5)"
+    ],
+    "correctAnswer": "s.median()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the expression 'df.T' do?",
+    "options": [
+      "Translates the DataFrame",
+      "Transposes the DataFrame (rows become columns)",
+      "Truncates the DataFrame",
+      "Triggers garbage collection"
+    ],
+    "correctAnswer": "Transposes the DataFrame (rows become columns)",
+    "topic": "Data Manipulation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method checks if values in a Series are contained in a Python list?",
+    "options": [
+      "s.contains()",
+      "s.in()",
+      "s.isin()",
+      "s.member()"
+    ],
+    "correctAnswer": "s.isin()",
+    "topic": "Indexing and Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'axis=1' argument typically refer to in Pandas DataFrame methods?",
+    "options": [
+      "Rows",
+      "Columns",
+      "Index",
+      "Both rows and columns"
+    ],
+    "correctAnswer": "Columns",
+    "topic": "Core Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you perform an inner join between two DataFrames 'df1' and 'df2' on a common column 'key'?",
+    "options": [
+      "pd.merge(df1, df2, on='key', how='inner')",
+      "df1.join(df2, on='key', how='inner')",
+      "pd.join(df1, df2, on='key')",
+      "df1.merge(df2, key, type='inner')"
+    ],
+    "correctAnswer": "pd.merge(df1, df2, on='key', how='inner')",
+    "topic": "Combining Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which function is used to group data in a DataFrame based on some criteria?",
+    "options": [
+      "df.cluster()",
+      "df.groupby()",
+      "df.bucket()",
+      "df.partition()"
+    ],
+    "correctAnswer": "df.groupby()",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the difference between df.loc[] and df.iloc[]?",
+    "options": [
+      "df.loc uses integer position, df.iloc uses labels",
+      "df.loc uses labels, df.iloc uses integer position",
+      "df.loc is faster than df.iloc",
+      "There is no difference"
+    ],
+    "correctAnswer": "df.loc uses labels, df.iloc uses integer position",
+    "topic": "Indexing and Selection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you apply a custom Python function element-wise to a Pandas Series 's'?",
+    "options": [
+      "s.apply(func)",
+      "s.map(func)",
+      "Both A and B",
+      "s.transform_element(func)"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to apply a function along an axis of a DataFrame (e.g., row-wise or column-wise)?",
+    "options": [
+      "df.apply()",
+      "df.map()",
+      "df.applymap()",
+      "df.aggregate()"
+    ],
+    "correctAnswer": "df.apply()",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the result of merging two DataFrames with overlapping column names without specifying 'suffixes'?",
+    "options": [
+      "An error is raised",
+      "Pandas automatically drops the overlapping columns",
+      "Pandas appends '_x' and '_y' suffixes to the overlapping column names",
+      "The right DataFrame overwrites the left DataFrame"
+    ],
+    "correctAnswer": "Pandas appends '_x' and '_y' suffixes to the overlapping column names",
+    "topic": "Combining Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you pivot a DataFrame, reshaping from long to wide format?",
+    "options": [
+      "df.reshape()",
+      "df.pivot()",
+      "df.pivot_table()",
+      "Both B and C"
+    ],
+    "correctAnswer": "Both B and C",
+    "topic": "Reshaping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method converts a wide format DataFrame into a long format (melting)?",
+    "options": [
+      "pd.melt()",
+      "df.unpivot()",
+      "df.stack()",
+      "df.melt()"
+    ],
+    "correctAnswer": "df.melt()",
+    "topic": "Reshaping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the primary difference between df.stack() and df.unstack()?",
+    "options": [
+      "stack pivots columns to rows; unstack pivots rows to columns",
+      "stack pivots rows to columns; unstack pivots columns to rows",
+      "stack drops NaN values; unstack fills NaN values",
+      "There is no difference"
+    ],
+    "correctAnswer": "stack pivots columns to rows; unstack pivots rows to columns",
+    "topic": "Reshaping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you compute exponential moving average or rolling statistics in Pandas?",
+    "options": [
+      "df.rolling().mean()",
+      "df.moving_average()",
+      "df.window()",
+      "df.rolling_mean()"
+    ],
+    "correctAnswer": "df.rolling().mean()",
+    "topic": "Window Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method handles categorical data conversion for a Series?",
+    "options": [
+      "s.as_categorical()",
+      "s.astype('category')",
+      "s.to_category()",
+      "pd.categorical(s)"
+    ],
+    "correctAnswer": "s.astype('category')",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'dropna=False' parameter in 'value_counts()' achieve?",
+    "options": [
+      "Removes missing values from the result",
+      "Includes counts of NaN (missing) values in the output",
+      "Raises an error if NaNs are present",
+      "Fills NaNs with zero before counting"
+    ],
+    "correctAnswer": "Includes counts of NaN (missing) values in the output",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you calculate percentage change between the current and a prior element in a Series?",
+    "options": [
+      "s.pct_change()",
+      "s.percent_diff()",
+      "s.rate_change()",
+      "s.diff_percent()"
+    ],
+    "correctAnswer": "s.pct_change()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which parameter in pd.read_csv() allows you to parse specific columns as datetime objects?",
+    "options": [
+      "date_cols",
+      "parse_dates",
+      "datetime_columns",
+      "convert_dates"
+    ],
+    "correctAnswer": "parse_dates",
+    "topic": "IO Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you rank the values in a Series?",
+    "options": [
+      "s.sort()",
+      "s.rank()",
+      "s.order()",
+      "s.grade()"
+    ],
+    "correctAnswer": "s.rank()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is method chaining in Pandas?",
+    "options": [
+      "Linking multiple operations sequentially using dot notation",
+      "Connecting two DataFrames together like a chain",
+      "Joining strings across multiple columns",
+      "Iterating through rows using a while loop"
+    ],
+    "correctAnswer": "Linking multiple operations sequentially using dot notation",
+    "topic": "Core Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to bin continuous data into discrete intervals (buckets)?",
+    "options": [
+      "pd.bucket()",
+      "pd.cut()",
+      "pd.bin()",
+      "pd.interval()"
+    ],
+    "correctAnswer": "pd.cut()",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the difference between pd.cut() and pd.qcut()?",
+    "options": [
+      "pd.cut uses sample quantiles; pd.qcut uses equal-sized bins",
+      "pd.cut uses equal-sized bins by value; pd.qcut uses sample quantiles for equal-sized bins by count",
+      "There is no difference",
+      "pd.qcut only works on categorical data"
+    ],
+    "correctAnswer": "pd.cut uses equal-sized bins by value; pd.qcut uses sample quantiles for equal-sized bins by count",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you extract the year component from a Series of datetime objects?",
+    "options": [
+      "s.dt.year",
+      "s.year",
+      "s.date.year",
+      "s.extract('year')"
+    ],
+    "correctAnswer": "s.dt.year",
+    "topic": "Datetime",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which string accessor method is used to perform string operations on a Pandas Series?",
+    "options": [
+      "s.string",
+      "s.str",
+      "s.text",
+      "s.chars"
+    ],
+    "correctAnswer": "s.str",
+    "topic": "String Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you filter a DataFrame string column for rows containing a specific substring 'apple'?",
+    "options": [
+      "df[df['col'].str.contains('apple')]",
+      "df[df['col'].contains('apple')]",
+      "df[df['col'] == 'apple']",
+      "df.filter(like='apple')"
+    ],
+    "correctAnswer": "df[df['col'].str.contains('apple')]",
+    "topic": "String Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the purpose of the 'agg()' or 'aggregate()' method after a groupby operation?",
+    "options": [
+      "To filter rows based on a condition",
+      "To apply one or more aggregation functions to group columns",
+      "To merge two groups together",
+      "To sort the grouped data"
+    ],
+    "correctAnswer": "To apply one or more aggregation functions to group columns",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you compute the covariance matrix of a DataFrame?",
+    "options": [
+      "df.corr()",
+      "df.cov()",
+      "df.variance()",
+      "df.var_matrix()"
+    ],
+    "correctAnswer": "df.cov()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to fill missing values using previous valid observation (forward fill)?",
+    "options": [
+      "df.fillna(method='ffill')",
+      "df.ffill()",
+      "Both A and B",
+      "df.forward_fill()"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Missing Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'as_index=False' parameter do in a groupby operation?",
+    "options": [
+      "Disables indexing entirely",
+      "Keeps the group keys as regular columns instead of setting them as the DataFrame index",
+      "Returns an unindexed NumPy array",
+      "Sorts the index in reverse order"
+    ],
+    "correctAnswer": "Keeps the group keys as regular columns instead of setting them as the DataFrame index",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you combine two DataFrames vertically (row-wise concatenation)?",
+    "options": [
+      "pd.concat([df1, df2], axis=0)",
+      "pd.merge(df1, df2)",
+      "df1.join(df2)",
+      "pd.append_rows(df1, df2)"
+    ],
+    "correctAnswer": "pd.concat([df1, df2], axis=0)",
+    "topic": "Combining Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which function computes the expansion (expanding window) calculations, such as expanding sum?",
+    "options": [
+      "df.expanding().sum()",
+      "df.cumulative().sum()",
+      "df.growth().sum()",
+      "df.extend().sum()"
+    ],
+    "correctAnswer": "df.expanding().sum()",
+    "topic": "Window Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you parse a JSON string column into separate columns in a DataFrame?",
+    "options": [
+      "pd.json_normalize()",
+      "df.json_split()",
+      "df.parse_json()",
+      "pd.read_json_string()"
+    ],
+    "correctAnswer": "pd.json_normalize()",
+    "topic": "IO Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the function of the 'query()' method in a DataFrame?",
+    "options": [
+      "Executes SQL queries on an external database",
+      "Evaluates a boolean expression string to filter DataFrame rows",
+      "Searches for text in string columns using regex",
+      "Returns column names matching a pattern"
+    ],
+    "correctAnswer": "Evaluates a boolean expression string to filter DataFrame rows",
+    "topic": "Indexing and Selection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you sample 10 random rows from a DataFrame 'df'?",
+    "options": [
+      "df.sample(10)",
+      "df.random(10)",
+      "df.take_random(10)",
+      "df.head(10)"
+    ],
+    "correctAnswer": "df.sample(10)",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method converts categorical or text columns into one-hot encoded dummy variables?",
+    "options": [
+      "pd.get_dummies()",
+      "df.one_hot()",
+      "pd.dummies()",
+      "df.to_dummies()"
+    ],
+    "correctAnswer": "pd.get_dummies()",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'eval()' method do on a DataFrame?",
+    "options": [
+      "Evaluates Python code strings to compute new column values or expressions efficiently",
+      "Evaluates machine learning models",
+      "Evaluates memory usage",
+      "Evaluates missing value distributions"
+    ],
+    "correctAnswer": "Evaluates Python code strings to compute new column values or expressions efficiently",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you drop columns that contain any missing values?",
+    "options": [
+      "df.dropna(axis=1)",
+      "df.dropna(axis=1, how='any')",
+      "Both A and B",
+      "df.drop_na_columns()"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Missing Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the purpose of the 'transform()' method when used with groupby?",
+    "options": [
+      "Returns a DataFrame with the same shape as the original, containing transformed values aligned with the original index",
+      "Returns an aggregated DataFrame reduced by group keys",
+      "Transforms column names into uppercase",
+      "Applies a machine learning transformer"
+    ],
+    "correctAnswer": "Returns a DataFrame with the same shape as the original, containing transformed values aligned with the original index",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you calculate the difference between current and previous row values in a Series?",
+    "options": [
+      "s.diff()",
+      "s.delta()",
+      "s.subtract_prev()",
+      "s.lag()"
+    ],
+    "correctAnswer": "s.diff()",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method sets multiple index levels on a DataFrame?",
+    "options": [
+      "df.set_index(['col1', 'col2'])",
+      "df.multi_index()",
+      "df.hierarchical_index()",
+      "df.index_levels()"
+    ],
+    "correctAnswer": "df.set_index(['col1', 'col2'])",
+    "topic": "MultiIndex",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you select data from a MultiIndex DataFrame level 'A'?",
+    "options": [
+      "df.xs('A', level='level_name')",
+      "df.loc['A']",
+      "Both A and B",
+      "df.select_level('A')"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "MultiIndex",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'filter()' method on a DataFrame do when given 'like='abc''?",
+    "options": [
+      "Filters rows where column values contain 'abc'",
+      "Filters axis labels (columns or index) containing the string 'abc'",
+      "Filters missing values",
+      "Queries the DataFrame using SQL LIKE syntax"
+    ],
+    "correctAnswer": "Filters axis labels (columns or index) containing the string 'abc'",
+    "topic": "Indexing and Selection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which parameter in pd.read_csv() skips a specific number of rows at the beginning of the file?",
+    "options": [
+      "skip_rows",
+      "skiprows",
+      "ignore_rows",
+      "first_row"
+    ],
+    "correctAnswer": "skiprows",
+    "topic": "IO Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you replace infinite values (inf / -inf) with NaN in a DataFrame?",
+    "options": [
+      "df.replace([np.inf, -np.inf], np.nan)",
+      "df.replace_inf()",
+      "df.infs_to_nan()",
+      "df.fix_inf()"
+    ],
+    "correctAnswer": "df.replace([np.inf, -np.inf], np.nan)",
+    "topic": "Missing Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the purpose of the 'resample()' method in Pandas time series analysis?",
+    "options": [
+      "To upscale or downscale frequency of time-series data",
+      "To resample random rows with replacement",
+      "To change timezone offsets",
+      "To interpolate missing timestamps"
+    ],
+    "correctAnswer": "To upscale or downscale frequency of time-series data",
+    "topic": "Datetime",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you localize a timezone-naive datetime Series to 'UTC'?",
+    "options": [
+      "s.dt.tz_localize('UTC')",
+      "s.dt.tz_convert('UTC')",
+      "s.timezone('UTC')",
+      "pd.to_datetime(s, tz='UTC')"
+    ],
+    "correctAnswer": "s.dt.tz_localize('UTC')",
+    "topic": "Datetime",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method is used to interpolate missing values in a Series or DataFrame?",
+    "options": [
+      "df.interp()",
+      "df.interpolate()",
+      "df.fill_linear()",
+      "df.bridge()"
+    ],
+    "correctAnswer": "df.interpolate()",
+    "topic": "Missing Data",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you sort a DataFrame by its index rather than its column values?",
+    "options": [
+      "df.sort_index()",
+      "df.sort_indices()",
+      "df.order_index()",
+      "df.sort(axis=0)"
+    ],
+    "correctAnswer": "df.sort_index()",
+    "topic": "Sorting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the correct way to compute the dot product of two DataFrames or Series?",
+    "options": [
+      "df1.dot(df2)",
+      "df1 * df2",
+      "np.dot(df1, df2)",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Data Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "Which method allows iteration over (index, Series) pairs in a DataFrame?",
+    "options": [
+      "df.iterrows()",
+      "df.items()",
+      "df.iteritems()",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "topic": "Iteration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the primary memory efficiency drawback of using 'object' dtype for string columns in Pandas?",
+    "options": [
+      "It stores pointers to Python objects on the heap, leading to cache inefficiency and high overhead",
+      "It compresses data too much, slowing down CPU access",
+      "It converts all integers to floats",
+      "It prevents saving to CSV"
+    ],
+    "correctAnswer": "It stores pointers to Python objects on the heap, leading to cache inefficiency and high overhead",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How does Pandas' Copy-on-Write (CoW) mechanism (introduced in modern Pandas versions) affect memory and assignment?",
+    "options": [
+      "It immediately copies all DataFrames on assignment to avoid SettingWithCopyWarning",
+      "It defers deep copying until a modification is actually made to a duplicated view, improving performance and memory",
+      "It disables chained assignment entirely",
+      "It makes all operations immutable by default"
+    ],
+    "correctAnswer": "It defers deep copying until a modification is actually made to a duplicated view, improving performance and memory",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What causes the infamous 'SettingWithCopyWarning' in Pandas?",
+    "options": [
+      "Trying to modify a DataFrame that has more than 100 columns",
+      "Chained indexing where an operation might or might not operate on a copy rather than the original DataFrame slice",
+      "Using inplace=True on a Series instead of a DataFrame",
+      "Merging two DataFrames with duplicate indices"
+    ],
+    "correctAnswer": "Chained indexing where an operation might or might not operate on a copy rather than the original DataFrame slice",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How can you optimize memory usage when reading a large CSV file with mixed types using pd.read_csv()?",
+    "options": [
+      "Using the 'chunksize' parameter to process data iteratively and specifying 'dtype' dictionary for columns",
+      "Setting low_memory=False and memory_map=True",
+      "Using 'engine=python'",
+      "Both A and B"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the structural advantage of using pandas ArrowDtype (backed by PyArrow) over traditional NumPy-backed dtypes?",
+    "options": [
+      "Native support for missing values (NA) across all data types including integers and strings without converting to float or object",
+      "Faster NumPy matrix multiplication",
+      "Automatic GPU acceleration",
+      "Compatibility with Excel files only"
+    ],
+    "correctAnswer": "Native support for missing values (NA) across all data types including integers and strings without converting to float or object",
+    "topic": "Data Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you perform a non-equi join (e.g., matching ranges or intervals) between two DataFrames in Pandas?",
+    "options": [
+      "Using pd.merge_asof() or pd.merge() with conditional filtering on interval indexes",
+      "Using standard pd.merge(df1, df2, on='range')",
+      "Using df1.join(df2, how='range')",
+      "Non-equi joins are not supported in Pandas"
+    ],
+    "correctAnswer": "Using pd.merge_asof() or pd.merge() with conditional filtering on interval indexes",
+    "topic": "Combining Data",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the internal data structure of a Pandas Index object?",
+    "options": [
+      "A Python list of strings",
+      "An immutable NumPy ndarray backed by specialized hash tables for high-performance lookup",
+      "A linked list of pointers",
+      "A SQLite database table"
+    ],
+    "correctAnswer": "An immutable NumPy ndarray backed by specialized hash tables for high-performance lookup",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How does groupby aggregation performance compare between standard aggregation and cython-optimized built-in reductions (e.g., .sum(), .mean())?",
+    "options": [
+      "Built-in reductions execute in compiled Cython bypassing Python loops, making them significantly faster than custom apply() functions",
+      "Custom apply() functions are always faster due to JIT compilation",
+      "There is no performance difference",
+      "Cython reductions only work on Series, not DataFrames"
+    ],
+    "correctAnswer": "Built-in reductions execute in compiled Cython bypassing Python loops, making them significantly faster than custom apply() functions",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the purpose of the Categorical accessor (.cat) in Pandas, and how does it optimize memory?",
+    "options": [
+      "It stores categorical data as integer codes backed by a categories array, drastically reducing memory usage for repeated string columns",
+      "It converts all text to binary machine code",
+      "It creates an index hash table for every row",
+      "It removes duplicate rows automatically"
+    ],
+    "correctAnswer": "It stores categorical data as integer codes backed by a categories array, drastically reducing memory usage for repeated string columns",
+    "topic": "Data Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you handle duplicate index labels when performing a lookup or slice with df.loc[]?",
+    "options": [
+      "df.loc[] raises a KeyError if the index is not unique",
+      "df.loc[] returns a DataFrame containing all rows matching the duplicate index label",
+      "df.loc[] automatically drops all duplicates",
+      "df.loc[] returns only the first occurrence"
+    ],
+    "correctAnswer": "df.loc[] returns a DataFrame containing all rows matching the duplicate index label",
+    "topic": "Indexing and Selection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the difference between rolling(window).apply() and rolling(window).agg()?",
+    "options": [
+      "apply accepts custom Python functions passing window arrays, while agg is optimized for built-in reduction functions",
+      "agg is deprecated in modern Pandas",
+      "apply only works on DataFrames, agg only on Series",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "apply accepts custom Python functions passing window arrays, while agg is optimized for built-in reduction functions",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you perform an optimized string matching or regex extraction across a large Series without slow Python-level loops?",
+    "options": [
+      "Using s.str.extract() or s.str.findall() which leverage compiled C-level regular expression engines (re library)",
+      "Using list comprehensions with Python's re module",
+      "Using df.apply(lambda x: re.match(...))",
+      "Using s.map(str.split)"
+    ],
+    "correctAnswer": "Using s.str.extract() or s.str.findall() which leverage compiled C-level regular expression engines (re library)",
+    "topic": "String Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'observed=True' parameter in groupby do when grouping by Categorical columns?",
+    "options": [
+      "It restricts group results only to the observed categories present in the data, dropping unobserved categories with zero counts",
+      "It forces Pandas to observe memory consumption during grouping",
+      "It prints progress bars during aggregation",
+      "It ensures categorical ordering is ignored"
+    ],
+    "correctAnswer": "It restricts group results only to the observed categories present in the data, dropping unobserved categories with zero counts",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How does pd.merge_asof() work when merging time-series or ordered data?",
+    "options": [
+      "It performs an exact equality join on timestamp columns",
+      "It matches keys based on nearest neighbor or previous value rather than exact equality",
+      "It merges dataframes based on index positions only",
+      "It raises an error if timestamps do not match perfectly"
+    ],
+    "correctAnswer": "It matches keys based on nearest neighbor or previous value rather than exact equality",
+    "topic": "Combining Data",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is a SparseSeries / SparseDataFrame in Pandas and when should it be used?",
+    "options": [
+      "Data structures optimized for data with a high proportion of missing or default values, storing only non-null elements to save memory",
+      "Data structures used for parallel computing across clusters",
+      "Data structures that store only summary statistics",
+      "Data structures designed specifically for image processing"
+    ],
+    "correctAnswer": "Data structures optimized for data with a high proportion of missing or default values, storing only non-null elements to save memory",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How can you execute custom Cython or numba-accelerated functions within rolling window calculations?",
+    "options": [
+      "Passing engine='numba' or engine='cython' to rolling().apply() or rolling().agg()",
+      "Using numba.jit decorators directly inside standard Python loops",
+      "Pandas does not support external acceleration engines",
+      "By converting the DataFrame to a Spark RDD"
+    ],
+    "correctAnswer": "Passing engine='numba' or engine='cython' to rolling().apply() or rolling().agg()",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the underlying mechanism of a MultiIndex swaplevel() operation?",
+    "options": [
+      "It reorganizes the hierarchical index levels by swapping their order without altering the underlying data values",
+      "It deletes one level of the index",
+      "It converts MultiIndex into a single flat index",
+      "It sorts the index alphabetically"
+    ],
+    "correctAnswer": "It reorganizes the hierarchical index levels by swapping their order without altering the underlying data values",
+    "topic": "MultiIndex",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you perform a cross join (Cartesian product) between two DataFrames 'df1' and 'df2' in modern Pandas?",
+    "options": [
+      "pd.merge(df1, df2, how='cross')",
+      "pd.concat([df1, df2], axis=1)",
+      "df1.join(df2, how='outer')",
+      "df1.cross_join(df2)"
+    ],
+    "correctAnswer": "pd.merge(df1, df2, how='cross')",
+    "topic": "Combining Data",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the significance of the 'block manager' (BlockManager) in Pandas internal architecture?",
+    "options": [
+      "It groups columns of the same data type into contiguous 2D NumPy blocks to optimize vectorized operations and memory layout",
+      "It manages block storage devices on disk",
+      "It handles network blocks in distributed Pandas",
+      "It blocks unauthorized thread access"
+    ],
+    "correctAnswer": "It groups columns of the same data type into contiguous 2D NumPy blocks to optimize vectorized operations and memory layout",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you handle memory fragmentation in a DataFrame caused by repeatedly adding or inserting new columns?",
+    "options": [
+      "Calling df.copy() to deforce block reorganization or using pd.concat() to create a fresh BlockManager layout",
+      "Running df.dropna()",
+      "Using df.reindex()",
+      "Clearing the garbage collector with gc.collect()"
+    ],
+    "correctAnswer": "Calling df.copy() to deforce block reorganization or using pd.concat() to create a fresh BlockManager layout",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the difference between transform() and agg() when applied to a groupby object in terms of output dimensions?",
+    "options": [
+      "transform returns an object with the same shape as the original grouped DataFrame, whereas agg returns a reduced/aggregated DataFrame indexed by group keys",
+      "agg returns the original shape, transform returns reduced shape",
+      "There is no difference in output dimensions",
+      "transform only works on Series, agg only on DataFrames"
+    ],
+    "correctAnswer": "transform returns an object with the same shape as the original grouped DataFrame, whereas agg returns a reduced/aggregated DataFrame indexed by group keys",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you efficiently iterate over large DataFrames without running into memory or performance bottlenecks?",
+    "options": [
+      "Using df.iterrows() with generator expressions",
+      "Using pd.read_csv(..., chunksize=n) or vectorization instead of row-wise iteration",
+      "Using df.values with a Cython loop",
+      "Using df.apply() row-wise"
+    ],
+    "correctAnswer": "Using pd.read_csv(..., chunksize=n) or vectorization instead of row-wise iteration",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'closed=' parameter in rolling() or interval functions control?",
+    "options": [
+      "Whether the intervals are closed on the left, right, both, or neither side",
+      "Whether the file handle is closed after reading",
+      "Whether the groupby operation closes memory streams",
+      "Whether missing values are dropped"
+    ],
+    "correctAnswer": "Whether the intervals are closed on the left, right, both, or neither side",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you evaluate custom window functions with variable window sizes (e.g., based on time duration like '2h' instead of row count)?",
+    "options": [
+      "Passing a timedelta or offset string (e.g., rolling('2h')) to the rolling method",
+      "Using expanding() with time filters",
+      "Using resample() exclusively",
+      "Time-based rolling windows are not supported"
+    ],
+    "correctAnswer": "Passing a timedelta or offset string (e.g., rolling('2h')) to the rolling method",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the effect of using 'level' parameter in methods like df.sum(level=0) for MultiIndex DataFrames?",
+    "options": [
+      "It aggregates the DataFrame along a specific hierarchical index level (note: deprecated in favor of groupby(level=...))",
+      "It changes the index level values",
+      "It filters rows by index level",
+      "It drops a specific index level"
+    ],
+    "correctAnswer": "It aggregates the DataFrame along a specific hierarchical index level (note: deprecated in favor of groupby(level=...))",
+    "topic": "MultiIndex",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How can you perform conditional updates on a DataFrame column without triggering SettingWithCopyWarning?",
+    "options": [
+      "Using df.loc[condition, 'col'] = new_value",
+      "Using df['col'][condition] = new_value",
+      "Using df.set_value()",
+      "Using df.update_where()"
+    ],
+    "correctAnswer": "Using df.loc[condition, 'col'] = new_value",
+    "topic": "Indexing and Selection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the purpose of the 'dropna' parameter in DataFrame.pivot_table()?",
+    "options": [
+      "To exclude columns or rows whose multi-index entries are all NaN from the resulting pivot table",
+      "To drop all missing values from the source DataFrame before pivoting",
+      "To fill NaN values with zeros in the output",
+      "To remove duplicate index keys"
+    ],
+    "correctAnswer": "To exclude columns or rows whose multi-index entries are all NaN from the resulting pivot table",
+    "topic": "Reshaping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you construct a custom PeriodIndex with business quarter end frequency?",
+    "options": [
+      "pd.period_range(start='2020', periods=4, freq='BQ')",
+      "pd.date_range(freq='Q')",
+      "pd.period('2020', freq='BUSINESS_Q')",
+      "pd.freq_range('BQ')"
+    ],
+    "correctAnswer": "pd.period_range(start='2020', periods=4, freq='BQ')",
+    "topic": "Datetime",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the difference between Series.map() and Series.apply() when mapping dictionary values?",
+    "options": [
+      "map accepts a dictionary or function for element-wise mapping, while apply accepts functions (and can take DataFrames/Series but not dicts directly for mapping)",
+      "apply is faster for dictionary mapping",
+      "map is deprecated",
+      "There is no difference"
+    ],
+    "correctAnswer": "map accepts a dictionary or function for element-wise mapping, while apply accepts functions (and can take DataFrames/Series but not dicts directly for mapping)",
+    "topic": "Data Manipulation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you serialize a Pandas DataFrame into a highly compressed, columnar binary format native to the Python ecosystem?",
+    "options": [
+      "df.to_parquet()",
+      "df.to_pickle()",
+      "Both A and B",
+      "df.to_binary()"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "IO Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the role of the 'usecols' parameter in pd.read_csv()?",
+    "options": [
+      "It loads only a subset of specified columns, reducing memory consumption and parsing time",
+      "It selects columns based on data types",
+      "It renames columns during loading",
+      "It defines column widths for fixed-width files"
+    ],
+    "correctAnswer": "It loads only a subset of specified columns, reducing memory consumption and parsing time",
+    "topic": "IO Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you handle overlapping column names during a join operation when you want to update left table values with right table values where available?",
+    "options": [
+      "Using df1.update(df2)",
+      "Using pd.merge() with custom suffixes and combine_first()",
+      "Both A and B",
+      "Using df1.combine(df2, lambda s1, s2: s2.combine_first(s1))"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Combining Data",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the internal mechanism of 'groupby().nth()'?",
+    "options": [
+      "It selects the nth row from each group based on original order",
+      "It calculates the nth percentile of each group",
+      "It drops every nth row",
+      "It merges every nth DataFrame"
+    ],
+    "correctAnswer": "It selects the nth row from each group based on original order",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you perform frequency sampling alignment when combining two time-series DataFrames with mismatched frequencies?",
+    "options": [
+      "Using df1.align(df2, join='outer', method='pad')",
+      "Using resample() or reindex() with interpolation/ffill",
+      "Both A and B",
+      "Time-series alignment must be done manually with loops"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Datetime",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'axis' argument mean in DataFrame.drop_duplicates()?",
+    "options": [
+      "subset of columns or row-wise duplication checking (though drop_duplicates uses 'subset' for columns and operates across rows)",
+      "It specifies whether to check along rows (0) or columns (1)",
+      "It specifies the index level to check",
+      "It has no axis argument"
+    ],
+    "correctAnswer": "It specifies whether to check along rows (0) or columns (1)",
+    "topic": "Data Manipulation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you convert a hierarchical MultiIndex column structure into a single flat column level by joining names with an underscore?",
+    "options": [
+      "df.columns = ['_'.join(col) for col in df.columns.values]",
+      "df.columns.flatten()",
+      "df.flatten_columns('_')",
+      "df.stack().reset_index()"
+    ],
+    "correctAnswer": "df.columns = ['_'.join(col) for col in df.columns.values]",
+    "topic": "MultiIndex",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the purpose of the 'min_periods' parameter in rolling or expanding window calculations?",
+    "options": [
+      "To specify the minimum number of observations in a window required to have a value (otherwise result is NaN)",
+      "To set the minimum window size",
+      "To filter out outliers below a threshold",
+      "To limit memory allocation"
+    ],
+    "correctAnswer": "To specify the minimum number of observations in a window required to have a value (otherwise result is NaN)",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you compute weighted averages using Pandas groupby and aggregation?",
+    "options": [
+      "Defining a custom lambda function dividing the sum of products by the sum of weights, or using numpy.average",
+      "Using df.groupby().weighted_mean()",
+      "Using pd.weighted_average()",
+      "Weighted averages require external libraries"
+    ],
+    "correctAnswer": "Defining a custom lambda function dividing the sum of products by the sum of weights, or using numpy.average",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the difference between df.to_sql() with 'if_exists='append'' versus 'if_exists='replace''?",
+    "options": [
+      "'append' adds rows to an existing table; 'replace' drops the table and recreates it before inserting new data",
+      "'append' replaces existing rows; 'replace' appends rows",
+      "There is no difference",
+      "'append' throws an error if table exists"
+    ],
+    "correctAnswer": "'append' adds rows to an existing table; 'replace' drops the table and recreates it before inserting new data",
+    "topic": "IO Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you optimize an integer column that contains missing values without converting it to float64?",
+    "options": [
+      "Using Pandas' nullable integer extension dtype (e.g., 'Int64' with capital 'I') or ArrowDtype",
+      "Using object dtype",
+      "Using boolean dtype",
+      "Integer columns cannot contain missing values without becoming float"
+    ],
+    "correctAnswer": "Using Pandas' nullable integer extension dtype (e.g., 'Int64' with capital 'I') or ArrowDtype",
+    "topic": "Data Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the behavior of DataFrame.astype() when type conversion fails due to incompatible data (e.g. string to int)?",
+    "options": [
+      "It raises a ValueError",
+      "It silently converts invalid values to NaN",
+      "It ignores the conversion",
+      "It converts the column to float"
+    ],
+    "correctAnswer": "It raises a ValueError",
+    "topic": "Data Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you perform rolling window operations grouped by a categorical or identifier column?",
+    "options": [
+      "Grouping first and then calling rolling() on the grouped object (e.g., df.groupby('id').rolling(...))",
+      "Using window functions directly on unindexed data",
+      "Using pivot tables",
+      "Rolling operations cannot be grouped"
+    ],
+    "correctAnswer": "Grouping first and then calling rolling() on the grouped object (e.g., df.groupby('id').rolling(...))",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the purpose of the 'dropna=True' parameter in DataFrame.value_counts()?",
+    "options": [
+      "To exclude rows containing NaN values from the frequency count",
+      "To drop duplicate columns",
+      "To remove rows with zero values",
+      "To fill NaNs before counting"
+    ],
+    "correctAnswer": "To exclude rows containing NaN values from the frequency count",
+    "topic": "Descriptive Statistics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you calculate exponential weighted moving statistics (e.g., EWMA)?",
+    "options": [
+      "df.ewm(span=...).mean()",
+      "df.exponential_mean()",
+      "df.rolling(span=...).mean()",
+      "df.weighted_moving()"
+    ],
+    "correctAnswer": "df.ewm(span=...).mean()",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the consequence of modifying a DataFrame slice obtained via chained indexing (e.g., df['col1'][df['col2'] == 5] = 10)?",
+    "options": [
+      "It may trigger a SettingWithCopyWarning and fail to modify the original DataFrame if a temporary copy was returned",
+      "It immediately optimizes the DataFrame memory",
+      "It throws a SyntaxError",
+      "It updates the original DataFrame reliably"
+    ],
+    "correctAnswer": "It may trigger a SettingWithCopyWarning and fail to modify the original DataFrame if a temporary copy was returned",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you unstack a DataFrame with multiple levels of column indices down to a flat Series?",
+    "options": [
+      "df.stack().stack() or stacking all index levels until no columns remain",
+      "df.unstack().unstack()",
+      "df.flatten()",
+      "df.squeeze()"
+    ],
+    "correctAnswer": "df.stack().stack() or stacking all index levels until no columns remain",
+    "topic": "Reshaping",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What is the primary benefit of using pd.CategoricalDtype with specified categories and ordered=True?",
+    "options": [
+      "It enables logical comparisons (e.g., 'Low' < 'High') and correct sorting order in plots and aggregation",
+      "It compresses strings using ZIP compression",
+      "It speeds up matrix multiplication",
+      "It prevents missing values"
+    ],
+    "correctAnswer": "It enables logical comparisons (e.g., 'Low' < 'High') and correct sorting order in plots and aggregation",
+    "topic": "Data Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you extract the underlying PyArrow Table from a Pandas DataFrame backed by Arrow dtypes?",
+    "options": [
+      "pa.Table.from_pandas(df)",
+      "df.to_arrow()",
+      "df.arrow_table",
+      "df.values"
+    ],
+    "correctAnswer": "pa.Table.from_pandas(df)",
+    "topic": "Interoperability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "What does the 'axis=1' mean when performing a DataFrame alignment operation during addition or merging?",
+    "options": [
+      "Alignment occurs along column labels",
+      "Alignment occurs along row index labels",
+      "Alignment is disabled",
+      "Alignment occurs along both dimensions simultaneously"
+    ],
+    "correctAnswer": "Alignment occurs along column labels",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Pandas",
+    "question": "How do you write a custom aggregation function in a groupby operation that returns multiple output columns per group?",
+    "options": [
+      "Passing a function that returns a Pandas Series or dict of calculated values within groupby.agg()",
+      "Returning a multi-dimensional NumPy array",
+      "Custom multi-column aggregations are not supported",
+      "Using df.apply() exclusively"
+    ],
+    "correctAnswer": "Passing a function that returns a Pandas Series or dict of calculated values within groupby.agg()",
+    "topic": "Aggregation and Grouping",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

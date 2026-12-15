@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "CUDA",
+    "question": "What does CUDA stand for?",
+    "options": [
+      "Compute Unified Device Architecture",
+      "Common Unified Data Access",
+      "Compute Utility Data Algorithm",
+      "Core Unified Driver Application"
+    ],
+    "correctAnswer": "Compute Unified Device Architecture",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which company developed the CUDA programming model?",
+    "options": [
+      "AMD",
+      "Intel",
+      "NVIDIA",
+      "ARM"
+    ],
+    "correctAnswer": "NVIDIA",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the file extension typically used for CUDA source files?",
+    "options": [
+      ".cu",
+      ".cuda",
+      ".cuh",
+      ".gpu"
+    ],
+    "correctAnswer": ".cu",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which keyword is used to define a CUDA kernel function?",
+    "options": [
+      "__device__",
+      "__global__",
+      "__host__",
+      "__kernel__"
+    ],
+    "correctAnswer": "__global__",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How are kernel execution configuration parameters passed in CUDA C/C++?",
+    "options": [
+      "Using square brackets []",
+      "Using angle brackets <<<>>>",
+      "Using parentheses ()",
+      "Using curly braces {}"
+    ],
+    "correctAnswer": "Using angle brackets <<<>>>",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function is typically used to allocate memory on the GPU device?",
+    "options": [
+      "malloc()",
+      "cudaMalloc()",
+      "gpuAlloc()",
+      "cudaMemAlloc()"
+    ],
+    "correctAnswer": "cudaMalloc()",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function is used to copy data between host and device?",
+    "options": [
+      "cudaMemcpy()",
+      "memcpy()",
+      "cudaCopy()",
+      "cudaDataTransfer()"
+    ],
+    "correctAnswer": "cudaMemcpy()",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the built-in variable that represents the thread index within a block?",
+    "options": [
+      "blockIdx",
+      "threadIdx",
+      "blockDim",
+      "gridDim"
+    ],
+    "correctAnswer": "threadIdx",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the built-in variable that represents the block index within a grid?",
+    "options": [
+      "threadIdx",
+      "blockIdx",
+      "gridDim",
+      "blockDim"
+    ],
+    "correctAnswer": "blockIdx",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a CUDA warp?",
+    "options": [
+      "A group of 32 threads executed in lockstep",
+      "A single thread block",
+      "A memory alignment unit",
+      "A GPU core"
+    ],
+    "correctAnswer": "A group of 32 threads executed in lockstep",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function frees memory allocated on the device?",
+    "options": [
+      "free()",
+      "cudaFree()",
+      "cudaMemFree()",
+      "gpuFree()"
+    ],
+    "correctAnswer": "cudaFree()",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which qualifier specifies a function that runs on the CPU and is called from the CPU?",
+    "options": [
+      "__global__",
+      "__device__",
+      "__host__",
+      "__cpu__"
+    ],
+    "correctAnswer": "__host__",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which qualifier specifies a function that runs on the GPU and can only be called from the GPU?",
+    "options": [
+      "__global__",
+      "__device__",
+      "__host__",
+      "__kernel__"
+    ],
+    "correctAnswer": "__device__",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the name of the NVIDIA compiler used for CUDA code?",
+    "options": [
+      "nvcc",
+      "gcc",
+      "g++",
+      "clang-cuda"
+    ],
+    "correctAnswer": "nvcc",
+    "topic": "Compilation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which built-in variable specifies the dimensions of a thread block?",
+    "options": [
+      "gridDim",
+      "blockDim",
+      "threadIdx",
+      "blockIdx"
+    ],
+    "correctAnswer": "blockDim",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which built-in variable specifies the dimensions of a grid?",
+    "options": [
+      "blockDim",
+      "gridDim",
+      "threadIdx",
+      "blockIdx"
+    ],
+    "correctAnswer": "gridDim",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What type does cudaMemcpy require to specify direction of transfer?",
+    "options": [
+      "cudaMemcpyKind",
+      "cudaDirection",
+      "enumTransfer",
+      "transferType"
+    ],
+    "correctAnswer": "cudaMemcpyKind",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which value represents copying data from host to device in cudaMemcpy?",
+    "options": [
+      "cudaMemcpyHostToHost",
+      "cudaMemcpyHostToDevice",
+      "cudaMemcpyDeviceToHost",
+      "cudaMemcpyDeviceToDevice"
+    ],
+    "correctAnswer": "cudaMemcpyHostToDevice",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is global memory in CUDA?",
+    "options": [
+      "On-chip cache for registers",
+      "Off-chip DRAM accessible by all threads and the host",
+      "Read-only constant memory",
+      "Shared memory within a block"
+    ],
+    "correctAnswer": "Off-chip DRAM accessible by all threads and the host",
+    "topic": "Memory Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is shared memory in CUDA?",
+    "options": [
+      "On-chip memory shared by threads within the same block",
+      "Memory shared across different GPUs",
+      "Global system RAM",
+      "Host RAM mapped to device"
+    ],
+    "correctAnswer": "On-chip memory shared by threads within the same block",
+    "topic": "Memory Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What function is used to check for errors in CUDA API calls?",
+    "options": [
+      "cudaGetLastError()",
+      "cudaCheckError()",
+      "cudaError()",
+      "cudaGetError()"
+    ],
+    "correctAnswer": "cudaGetLastError()",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What does a return value of 'cudaSuccess' indicate?",
+    "options": [
+      "The GPU is full",
+      "The API call completed without error",
+      "Kernel compilation finished",
+      "Memory was freed successfully"
+    ],
+    "correctAnswer": "The API call completed without error",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which header file must be included to use CUDA runtime API functions?",
+    "options": [
+      "<cuda.h>",
+      "<cuda_runtime.h>",
+      "<device_launch_parameters.h>",
+      "<gpu.h>"
+    ],
+    "correctAnswer": "<cuda_runtime.h>",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Are CUDA kernel launches synchronous or asynchronous with respect to the host?",
+    "options": [
+      "Synchronous",
+      "Asynchronous",
+      "Both simultaneously",
+      "Depends on the compiler flag"
+    ],
+    "correctAnswer": "Asynchronous",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function blocks the host until all preceding device tasks are complete?",
+    "options": [
+      "cudaDeviceSynchronize()",
+      "cudaThreadWait()",
+      "cudaWait()",
+      "cudaHostSync()"
+    ],
+    "correctAnswer": "cudaDeviceSynchronize()",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the maximum number of dimensions a CUDA thread block can have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the maximum number of dimensions a CUDA grid can have?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function returns the number of compute-capable devices available?",
+    "options": [
+      "cudaGetDeviceCount()",
+      "cudaDeviceCount()",
+      "cudaGetNumDevices()",
+      "cudaQueryDevices()"
+    ],
+    "correctAnswer": "cudaGetDeviceCount()",
+    "topic": "Device Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What does a standard CUDA thread use to store local variables that don't fit in registers?",
+    "options": [
+      "Shared memory",
+      "Local memory (off-chip DRAM)",
+      "Constant memory",
+      "Texture memory"
+    ],
+    "correctAnswer": "Local memory (off-chip DRAM)",
+    "topic": "Memory Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the extension for header files containing CUDA runtime definitions or helper functions?",
+    "options": [
+      ".h",
+      ".cu",
+      ".cuh",
+      ".hpp"
+    ],
+    "correctAnswer": ".cuh",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is warp divergence?",
+    "options": [
+      "Threads in different blocks taking different paths",
+      "Threads in the same warp taking different conditional branches",
+      "Hardware failure in a Streaming Multiprocessor",
+      "Memory access conflict in shared memory"
+    ],
+    "correctAnswer": "Threads in the same warp taking different conditional branches",
+    "topic": "Execution Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How does warp divergence affect execution performance?",
+    "options": [
+      "It speeds up execution",
+      "It serializes execution paths, reducing performance",
+      "It has no effect on performance",
+      "It causes a segmentation fault"
+    ],
+    "correctAnswer": "It serializes execution paths, reducing performance",
+    "topic": "Execution Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is memory coalescing in CUDA?",
+    "options": [
+      "Merging multiple allocations into one",
+      "Combining global memory accesses by threads in a warp into a single transaction",
+      "Synchronizing shared memory writes",
+      "Caching data in constant memory"
+    ],
+    "correctAnswer": "Combining global memory accesses by threads in a warp into a single transaction",
+    "topic": "Memory Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a shared memory bank conflict?",
+    "options": [
+      "Two threads writing to global memory simultaneously",
+      "Multiple threads in a warp accessing different addresses in the same shared memory bank",
+      "Running out of shared memory space",
+      "Host and device attempting to access shared memory at the same time"
+    ],
+    "correctAnswer": "Multiple threads in a warp accessing different addresses in the same shared memory bank",
+    "topic": "Memory Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which intrinsic function synchronizes all threads within the same thread block?",
+    "options": [
+      "__threadfence()",
+      "__syncthreads()",
+      "cudaDeviceSynchronize()",
+      "__syncwarp()"
+    ],
+    "correctAnswer": "__syncthreads()",
+    "topic": "Execution Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is pinned (page-locked) host memory used for?",
+    "options": [
+      "Reducing GPU temperature",
+      "Enabling faster asynchronous data transfers between host and device",
+      "Storing constant variables automatically",
+      "Preventing page faults on the GPU"
+    ],
+    "correctAnswer": "Enabling faster asynchronous data transfers between host and device",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function is used to allocate pinned host memory?",
+    "options": [
+      "malloc()",
+      "cudaHostAlloc()",
+      "cudaMallocHost()",
+      "Both cudaHostAlloc() and cudaMallocHost()"
+    ],
+    "correctAnswer": "Both cudaHostAlloc() and cudaMallocHost()",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a CUDA stream?",
+    "options": [
+      "A file stream for GPU logging",
+      "A sequence of commands that execute in issue-order on the device",
+      "A pipeline for streaming video from GPU to host",
+      "A collection of all threads in a grid"
+    ],
+    "correctAnswer": "A sequence of commands that execute in issue-order on the device",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How do you specify a non-default (non-zero) stream when launching a kernel?",
+    "options": [
+      "Passing it as the 4th parameter in execution configuration <<<D, B, N, s>>>",
+      "Using a compiler flag",
+      "Setting a global variable",
+      "Calling cudaStreamCreate inside the kernel"
+    ],
+    "correctAnswer": "Passing it as the 4th parameter in execution configuration <<<D, B, N, s>>>",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is Unified Memory in CUDA?",
+    "options": [
+      "A memory space accessible from any CPU socket only",
+      "A managed memory pointer space accessible from both CPU and GPU with automatic migration",
+      "A hardware bridge between RAM and VRAM",
+      "A way to combine shared and global memory"
+    ],
+    "correctAnswer": "A managed memory pointer space accessible from both CPU and GPU with automatic migration",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function is used to allocate Unified Memory?",
+    "options": [
+      "cudaMalloc()",
+      "cudaMallocManaged()",
+      "cudaHostAlloc()",
+      "cudaUnifiedAlloc()"
+    ],
+    "correctAnswer": "cudaMallocManaged()",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is constant memory optimized for?",
+    "options": [
+      "Frequent write operations by all threads",
+      "Broadcasting read-only data to all threads in a warp",
+      "Storing large arrays sequentially",
+      "Dynamic memory allocation inside kernels"
+    ],
+    "correctAnswer": "Broadcasting read-only data to all threads in a warp",
+    "topic": "Memory Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How is constant memory typically declared in a CUDA module?",
+    "options": [
+      "__global__ const float c_arr[100];",
+      "__device__ __constant__ float c_arr[100];",
+      "__shared__ float c_arr[100];",
+      "__constant__ float c_arr[100];"
+    ],
+    "correctAnswer": "__device__ __constant__ float c_arr[100];",
+    "topic": "Memory Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the typical size limit of the constant memory cache per SM?",
+    "options": [
+      "64 KB",
+      "8 KB",
+      "1 MB",
+      "16 GB"
+    ],
+    "correctAnswer": "64 KB",
+    "topic": "Memory Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What does occupancy refer to in CUDA?",
+    "options": [
+      "The percentage of active warps compared to the maximum supported by an SM",
+      "The amount of global memory currently in use",
+      "The CPU usage during kernel execution",
+      "The number of blocks in a grid"
+    ],
+    "correctAnswer": "The percentage of active warps compared to the maximum supported by an SM",
+    "topic": "Performance Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which API function can help determine the launch configuration for a desired occupancy?",
+    "options": [
+      "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+      "cudaGetOccupancy",
+      "cudaCheckOccupancy",
+      "cudaOccupancyCalculate"
+    ],
+    "correctAnswer": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+    "topic": "Performance Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is dynamic parallelism in CUDA?",
+    "options": [
+      "Running multiple CPU threads alongside the GPU",
+      "Launching CUDA kernels from within other CUDA kernels",
+      "Allocating shared memory at runtime via kernel arguments",
+      "Changing block sizes dynamically during execution"
+    ],
+    "correctAnswer": "Launching CUDA kernels from within other CUDA kernels",
+    "topic": "Advanced Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is texture memory optimized for?",
+    "options": [
+      "Sequential linear access",
+      "2D spatial locality and caching",
+      "Atomic write operations",
+      "Atomic reduction operations"
+    ],
+    "correctAnswer": "2D spatial locality and caching",
+    "topic": "Memory Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the purpose of cooperative groups in CUDA?",
+    "options": [
+      "To manage host threads",
+      "To provide flexible thread synchronization patterns beyond traditional block boundaries",
+      "To group different GPU devices together",
+      "To handle error exceptions across streams"
+    ],
+    "correctAnswer": "To provide flexible thread synchronization patterns beyond traditional block boundaries",
+    "topic": "Execution Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How do you pass dynamically allocated shared memory to a kernel?",
+    "options": [
+      "Using the third parameter in execution configuration <<<grid, block, sharedMemBytes>>>",
+      "Using cudaMallocManaged",
+      "Using a pointer passed as a standard kernel argument",
+      "Using the __shared__ keyword with a variable size"
+    ],
+    "correctAnswer": "Using the third parameter in execution configuration <<<grid, block, sharedMemBytes>>>",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the role of atomic functions in CUDA (e.g., atomicAdd)?",
+    "options": [
+      "To speed up floating-point arithmetic",
+      "To perform read-modify-write operations safely without race conditions",
+      "To ensure threads in a warp execute synchronously",
+      "To atomize memory allocations"
+    ],
+    "correctAnswer": "To perform read-modify-write operations safely without race conditions",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function copies data asynchronously between host and device using streams?",
+    "options": [
+      "cudaMemcpy()",
+      "cudaMemcpyAsync()",
+      "cudaAsyncCopy()",
+      "cudaStreamMemcpy()"
+    ],
+    "correctAnswer": "cudaMemcpyAsync()",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the purpose of cudaStreamSynchronize()?",
+    "options": [
+      "To synchronize all streams in the context",
+      "To block the host until all operations in a specific stream are complete",
+      "To synchronize two different devices",
+      "To synchronize host threads"
+    ],
+    "correctAnswer": "To block the host until all operations in a specific stream are complete",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What does a stream marked as cudaStreamNonBlocking do?",
+    "options": [
+      "It prevents synchronization with the default stream (stream 0)",
+      "It cannot be synchronized",
+      "It bypasses the GPU scheduler",
+      "It executes concurrently with the default stream"
+    ],
+    "correctAnswer": "It executes concurrently with the default stream",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a CUDA event used for?",
+    "options": [
+      "Handling keyboard interrupts on the GPU",
+      "Recording timestamps and monitoring progress in streams for synchronization",
+      "Catching hardware exceptions",
+      "Triggering host callbacks"
+    ],
+    "correctAnswer": "Recording timestamps and monitoring progress in streams for synchronization",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function records a CUDA event in a stream?",
+    "options": [
+      "cudaEventRecord()",
+      "cudaRecordEvent()",
+      "cudaEventCreate()",
+      "cudaStreamRecord()"
+    ],
+    "correctAnswer": "cudaEventRecord()",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How do you calculate the elapsed time between two recorded CUDA events in milliseconds?",
+    "options": [
+      "cudaEventDiff()",
+      "cudaEventElapsedTime()",
+      "cudaGetElapsedTime()",
+      "cudaMeasureTime()"
+    ],
+    "correctAnswer": "cudaEventElapsedTime()",
+    "topic": "Performance Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What happens when a kernel encounters an unhandled exception (like illegal memory access)?",
+    "options": [
+      "The kernel ignores it and continues",
+      "The device context becomes invalid, and subsequent CUDA calls return an error",
+      "The CPU catches a standard C++ exception",
+      "The system automatically reboots"
+    ],
+    "correctAnswer": "The device context becomes invalid, and subsequent CUDA calls return an error",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the purpose of the `extern __shared__` syntax?",
+    "options": [
+      "To declare shared memory of dynamically determined size at kernel launch",
+      "To access shared memory from the host",
+      "To share variables across different program files",
+      "To declare constant memory arrays"
+    ],
+    "correctAnswer": "To declare shared memory of dynamically determined size at kernel launch",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the maximum number of threads per block across modern CUDA architectures (e.g., compute capability 3.5+)?",
+    "options": [
+      "512",
+      "1024",
+      "2048",
+      "4096"
+    ],
+    "correctAnswer": "1024",
+    "topic": "Execution Model",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is warp shuffle (__shfl_sync)?",
+    "options": [
+      "A mechanism to shuffle threads across different blocks",
+      "A mechanism for threads within a warp to exchange register data directly without shared memory",
+      "A sorting algorithm implemented in hardware",
+      "A method for randomizing thread execution order"
+    ],
+    "correctAnswer": "A mechanism for threads within a warp to exchange register data directly without shared memory",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the primary requirement for using `__shfl_sync()` safely in Volta and newer architectures?",
+    "options": [
+      "A mask indicating participating threads must be passed",
+      "The warp must be fully synchronized with __syncthreads() first",
+      "It can only be called from shared memory functions",
+      "It requires unified memory pointers"
+    ],
+    "correctAnswer": "A mask indicating participating threads must be passed",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a persistent thread pattern in CUDA?",
+    "options": [
+      "Threads that never terminate and continuously poll a work queue",
+      "Threads stored in non-volatile memory",
+      "Threads that persist across multiple CPU function calls",
+      "A debugging mode for single-stepping"
+    ],
+    "correctAnswer": "Threads that never terminate and continuously poll a work queue",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is Tensor Cores execution model?",
+    "options": [
+      "Scalar floating-point processing per thread",
+      "Mixed-precision matrix multiply-accumulate operations executed per warp",
+      "Integer bitwise operations at the grid level",
+      "Asynchronous memory copy units"
+    ],
+    "correctAnswer": "Mixed-precision matrix multiply-accumulate operations executed per warp",
+    "topic": "Hardware Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What matrix dimensions are typically required for foundational WMMA (Warp Matrix Multiply and Accumulate) operations in Tensor Cores (e.g., FP16)?",
+    "options": [
+      "8x8x8",
+      "16x16x16",
+      "32x32x32",
+      "64x64x64"
+    ],
+    "correctAnswer": "16x16x16",
+    "topic": "Hardware Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is asynchronous copy (`cp.async`) introduced in Ampere architecture?",
+    "options": [
+      "Copying data between host and device without CPU intervention",
+      "Moving data directly from global memory to shared memory bypassing intermediate registers",
+      "Asynchronous thread block launching",
+      "Background compilation of PTX code"
+    ],
+    "correctAnswer": "Moving data directly from global memory to shared memory bypassing intermediate registers",
+    "topic": "Memory Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How do you commit and wait for a group of asynchronous shared memory copies (`cp.async`)?",
+    "options": [
+      "Using cudaStreamSynchronize()",
+      "Using `cp.async.commit_group` and `cp.async.wait_group` primitives",
+      "Using __syncthreads() alone",
+      "Using atomicAdd operations"
+    ],
+    "correctAnswer": "Using `cp.async.commit_group` and `cp.async.wait_group` primitives",
+    "topic": "Memory Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the purpose of `cudaMemAdvise`?",
+    "options": [
+      "To print performance hints to stdout",
+      "To give advice to the Unified Memory subsystem on memory usage patterns (e.g., read-mostly)",
+      "To suggest optimal block sizes to the developer",
+      "To recommend compiler flags"
+    ],
+    "correctAnswer": "To give advice to the Unified Memory subsystem on memory usage patterns (e.g., read-mostly)",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a CUDA context?",
+    "options": [
+      "The scope of local variables inside a kernel",
+      "An analog to a CPU process state containing device memory allocations and loaded modules",
+      "The version of the CUDA toolkit installed",
+      "The stream ID currently executing"
+    ],
+    "correctAnswer": "An analog to a CPU process state containing device memory allocations and loaded modules",
+    "topic": "Device Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is Peer-to-Peer (P2P) access in multi-GPU systems?",
+    "options": [
+      "Sharing data over a local network between different computers",
+      "Direct reading and writing between GPU memories over PCIe/NVLink without copying to host",
+      "Communicating between host threads and device threads",
+      "Synchronization between different streams on the same GPU"
+    ],
+    "correctAnswer": "Direct reading and writing between GPU memories over PCIe/NVLink without copying to host",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "Which function enables P2P memory access between two CUDA devices?",
+    "options": [
+      "cudaDeviceEnablePeerAccess()",
+      "cudaEnableP2P()",
+      "cudaPeerAccessEnable()",
+      "cudaSetPeerDevice()"
+    ],
+    "correctAnswer": "cudaDeviceEnablePeerAccess()",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is PTX (Parallel Thread Execution)?",
+    "options": [
+      "A high-level C++ template library for CUDA",
+      "A low-level virtual machine and instruction set architecture (ISA) for CUDA",
+      "A profiling tool for measuring execution time",
+      "A Python wrapper for CUDA runtime"
+    ],
+    "correctAnswer": "A low-level virtual machine and instruction set architecture (ISA) for CUDA",
+    "topic": "Compilation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What does JIT (Just-In-Time) compilation do in CUDA?",
+    "options": [
+      "Compiles host C++ code at runtime",
+      "Compiles PTX code to native GPU machine code (SASS) when the application loads",
+      "Optimizes Python scripts into CUDA kernels",
+      "Translates OpenCL to CUDA at runtime"
+    ],
+    "correctAnswer": "Compiles PTX code to native GPU machine code (SASS) when the application loads",
+    "topic": "Compilation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is SASS in the context of NVIDIA GPU compilation?",
+    "options": [
+      "Streaming Asynchronous System Software",
+      "Assembly-like low-level machine instruction set executed directly by the GPU hardware",
+      "Static Analysis Software for Security",
+      "Shared Architecture Streaming Syntax"
+    ],
+    "correctAnswer": "Assembly-like low-level machine instruction set executed directly by the GPU hardware",
+    "topic": "Compilation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a multi-instance GPU (MIG) feature?",
+    "options": [
+      "Running multiple CUDA versions simultaneously on one GPU",
+      "Partitioning a physical GPU into secure, isolated hardware instances with dedicated compute and memory",
+      "Spreading a single kernel across multiple GPUs",
+      "Running multiple host processes on one device context"
+    ],
+    "correctAnswer": "Partitioning a physical GPU into secure, isolated hardware instances with dedicated compute and memory",
+    "topic": "Hardware Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is `__ldg()` used for?",
+    "options": [
+      "Loading data through the read-only data cache (texture cache) explicitly",
+      "Loading data globally with atomics",
+      "Locking device global memory",
+      "Lowering register pressure via local memory"
+    ],
+    "correctAnswer": "Loading data through the read-only data cache (texture cache) explicitly",
+    "topic": "Memory Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is register spilling?",
+    "options": [
+      "Writing kernel output to the host console",
+      "When a kernel uses more registers than available per thread, causing variables to overflow to local memory (DRAM)",
+      "A hardware failure in register files",
+      "Sharing registers across thread blocks"
+    ],
+    "correctAnswer": "When a kernel uses more registers than available per thread, causing variables to overflow to local memory (DRAM)",
+    "topic": "Performance Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How can you inspect register usage and potential spilling during compilation with nvcc?",
+    "options": [
+      "Using the `-Xptxas -v` flag",
+      "Using `--print-registers` flag",
+      "Using `-g` debug flag",
+      "Using `--spill-report` flag"
+    ],
+    "correctAnswer": "Using the `-Xptxas -v` flag",
+    "topic": "Performance Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a grid-level synchronization mechanism available in cooperative groups?",
+    "options": [
+      "`cg::this_grid().sync()`",
+      "__syncthreads()",
+      "cudaDeviceSynchronize() from inside the kernel",
+      "cudaGridSync()"
+    ],
+    "correctAnswer": "`cg::this_grid().sync()`",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the prerequisite for using `cg::this_grid().sync()` inside a kernel?",
+    "options": [
+      "The kernel must be launched using `cudaLaunchCooperativeKernel`",
+      "The kernel must be compiled with `-arch=compute_30`",
+      "The block size must be exactly 32",
+      "Unified memory must be disabled"
+    ],
+    "correctAnswer": "The kernel must be launched using `cudaLaunchCooperativeKernel`",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is warp ballot function (`__ballot_sync`)?",
+    "options": [
+      "A voting system for thread scheduling priority",
+      "Evaluates a predicate across active threads in a warp and returns a bitmask representing the results",
+      "Locks a warp until a vote is complete",
+      "Performs atomic increments across warps"
+    ],
+    "correctAnswer": "Evaluates a predicate across active threads in a warp and returns a bitmask representing the results",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the purpose of `cudaMemPrefetchAsync`?",
+    "options": [
+      "To copy memory from device to host automatically",
+      "To migrate managed memory to a specified device or host asynchronously before execution",
+      "To pre-allocate pinned host memory",
+      "To cache global arrays in constant memory"
+    ],
+    "correctAnswer": "To migrate managed memory to a specified device or host asynchronously before execution",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the CUDA Driver API vs. Runtime API distinction?",
+    "options": [
+      "Driver API is lower-level, providing more granular control and explicit context management; Runtime API is higher-level and easier to use",
+      "Driver API only runs on CPU; Runtime API runs on GPU",
+      "Driver API is deprecated; Runtime API is the only supported interface",
+      "Driver API is written in Python; Runtime API is in C++"
+    ],
+    "correctAnswer": "Driver API is lower-level, providing more granular control and explicit context management; Runtime API is higher-level and easier to use",
+    "topic": "Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is a typical symptom of uncoalesced global memory accesses in profiling tools?",
+    "options": [
+      "High memory bandwidth utilization",
+      "Low memory efficiency / high number of memory transactions per request",
+      "Zero warp divergence",
+      "Excessive shared memory bank conflicts"
+    ],
+    "correctAnswer": "Low memory efficiency / high number of memory transactions per request",
+    "topic": "Performance Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is `__threadfence()`?",
+    "options": [
+      "Synchronizes all threads in a thread block",
+      "A memory fence ensuring all global and shared memory accesses are visible to all threads in the block or device",
+      "Prevents threads from exiting early",
+      "Synchronizes host and device execution"
+    ],
+    "correctAnswer": "A memory fence ensuring all global and shared memory accesses are visible to all threads in the block or device",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What does `__threadfence_block()` guarantee?",
+    "options": [
+      "Memory visibility across the entire GPU device",
+      "Memory visibility only to threads within the same thread block",
+      "Memory visibility to the host CPU",
+      "Memory visibility across all streams"
+    ],
+    "correctAnswer": "Memory visibility only to threads within the same thread block",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is an indirect kernel launch feature in CUDA graphs?",
+    "options": [
+      "Launching a kernel whose parameters are determined by GPU execution without CPU intervention",
+      "Calling a kernel through a function pointer stored on the host",
+      "Executing kernels via network sockets",
+      "Launching kernels asynchronously without streams"
+    ],
+    "correctAnswer": "Launching a kernel whose parameters are determined by GPU execution without CPU intervention",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "How does nvcc handle separable compilation (`-rdc=true`)?",
+    "options": [
+      "It compiles device code into separate object files that can be linked across multiple `.cu` files, enabling device-to-device calls and dynamic parallelism",
+      "It compiles code exclusively for the CPU host",
+      "It disables all device optimizations",
+      "It compiles faster by skipping syntax checks"
+    ],
+    "correctAnswer": "It compiles device code into separate object files that can be linked across multiple `.cu` files, enabling device-to-device calls and dynamic parallelism",
+    "topic": "Compilation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CUDA",
+    "question": "What is the role of the `cuda-memcheck` (or compute-sanitizer) tool?",
+    "options": [
+      "To measure GPU clock speed",
+      "To detect memory access errors (out-of-bounds, invalid reads/writes) and race conditions in CUDA code",
+      "To optimize register allocation",
+      "To convert CUDA code to OpenCL"
+    ],
+    "correctAnswer": "To detect memory access errors (out-of-bounds, invalid reads/writes) and race conditions in CUDA code",
+    "topic": "Performance Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

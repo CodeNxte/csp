@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Prometheus",
+    "question": "What is Prometheus primarily used for?",
+    "options": [
+      "Relational database management",
+      "Monitoring and alerting",
+      "Load balancing",
+      "Source code version control"
+    ],
+    "correctAnswer": "Monitoring and alerting",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What query language does Prometheus use?",
+    "options": [
+      "SQL",
+      "GraphQL",
+      "PromQL",
+      "LogQL"
+    ],
+    "correctAnswer": "PromQL",
+    "topic": "PromQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Prometheus typically collect metrics from targets?",
+    "options": [
+      "Push model",
+      "Pull model",
+      "Pub/Sub model",
+      "File drop model"
+    ],
+    "correctAnswer": "Pull model",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What format are Prometheus metrics exposed in by default?",
+    "options": [
+      "JSON",
+      "XML",
+      "Plain text exposition format",
+      "YAML"
+    ],
+    "correctAnswer": "Plain text exposition format",
+    "topic": "Data Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which component is responsible for firing alerts based on Prometheus metrics?",
+    "options": [
+      "Alertmanager",
+      "Grafana",
+      "Pushgateway",
+      "Promtool"
+    ],
+    "correctAnswer": "Alertmanager",
+    "topic": "Alerting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What protocol does Prometheus use to scrape metrics?",
+    "options": [
+      "FTP",
+      "HTTP",
+      "gRPC",
+      "AMQP"
+    ],
+    "correctAnswer": "HTTP",
+    "topic": "Scraping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the default port that a Prometheus server listens on?",
+    "options": [
+      "8080",
+      "9090",
+      "3000",
+      "443"
+    ],
+    "correctAnswer": "9090",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is a single data point in Prometheus called?",
+    "options": [
+      "Sample",
+      "Log",
+      "Record",
+      "Span"
+    ],
+    "correctAnswer": "Sample",
+    "topic": "Data Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which of the following is NOT a core Prometheus metric type?",
+    "options": [
+      "Counter",
+      "Gauge",
+      "Histogram",
+      "String"
+    ],
+    "correctAnswer": "String",
+    "topic": "Metric Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What file format is used for Prometheus configuration?",
+    "options": [
+      "JSON",
+      "YAML",
+      "TOML",
+      "INI"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which metric type represents a single numerical value that can arbitrarily go up and down?",
+    "options": [
+      "Counter",
+      "Gauge",
+      "Histogram",
+      "Summary"
+    ],
+    "correctAnswer": "Gauge",
+    "topic": "Metric Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which metric type represents a cumulative metric that only goes up (except upon reset)?",
+    "options": [
+      "Counter",
+      "Gauge",
+      "Histogram",
+      "Info"
+    ],
+    "correctAnswer": "Counter",
+    "topic": "Metric Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the name of the built-in web UI dashboard included with Prometheus?",
+    "options": [
+      "Kibana",
+      "Graphite",
+      "Prometheus expression browser",
+      "Grafana"
+    ],
+    "correctAnswer": "Prometheus expression browser",
+    "topic": "UI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What component is used to receive metrics from short-lived batch jobs that Prometheus cannot scrape directly?",
+    "options": [
+      "Pushgateway",
+      "Alertmanager",
+      "Node Exporter",
+      "Promtail"
+    ],
+    "correctAnswer": "Pushgateway",
+    "topic": "Pushgateway",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which official exporter is used to collect hardware and OS metrics from Linux servers?",
+    "options": [
+      "Node Exporter",
+      "System Exporter",
+      "OS Exporter",
+      "Linux Exporter"
+    ],
+    "correctAnswer": "Node Exporter",
+    "topic": "Exporters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What command-line tool is used for testing Prometheus configuration files and rules?",
+    "options": [
+      "promtool",
+      "promtest",
+      "promcheck",
+      "kubectl"
+    ],
+    "correctAnswer": "promtool",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "In Prometheus, what are key-value pairs attached to a metric name called?",
+    "options": [
+      "Tags",
+      "Labels",
+      "Annotations",
+      "Indices"
+    ],
+    "correctAnswer": "Labels",
+    "topic": "Data Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which open-source visualization tool is most commonly paired with Prometheus for rich dashboards?",
+    "options": [
+      "Grafana",
+      "Tableau",
+      "Splunk",
+      "Kibana"
+    ],
+    "correctAnswer": "Grafana",
+    "topic": "Visualization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the default endpoint path where Prometheus scrapes metrics from a target?",
+    "options": [
+      "/metrics",
+      "/prometheus",
+      "/status",
+      "/api/v1/telemetry"
+    ],
+    "correctAnswer": "/metrics",
+    "topic": "Scraping",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Can Prometheus scrape targets dynamically using service discovery?",
+    "options": [
+      "No, targets must be statically defined",
+      "Yes, it supports multiple service discovery mechanisms",
+      "Yes, but only via third-party plugins",
+      "Only for Kubernetes"
+    ],
+    "correctAnswer": "Yes, it supports multiple service discovery mechanisms",
+    "topic": "Service Discovery",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the primary storage engine used by Prometheus to store time-series data locally?",
+    "options": [
+      "LevelDB",
+      "TSDB",
+      "RocksDB",
+      "InnoDB"
+    ],
+    "correctAnswer": "TSDB",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which of the following is an example of a valid metric name in Prometheus?",
+    "options": [
+      "http_requests_total",
+      "123_requests",
+      "http-requests-total",
+      "http.requests.total"
+    ],
+    "correctAnswer": "http_requests_total",
+    "topic": "Data Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does 'SLO' stand for in the context of Prometheus monitoring and reliability?",
+    "options": [
+      "Service Level Objective",
+      "System Link Operation",
+      "Standard Log Output",
+      "Server Load Optimizer"
+    ],
+    "correctAnswer": "Service Level Objective",
+    "topic": "Reliability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which organization originally created Prometheus before it graduated from CNCF?",
+    "options": [
+      "Google",
+      "SoundCloud",
+      "Netflix",
+      "Uber"
+    ],
+    "correctAnswer": "SoundCloud",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the name of the CNCF project tier that Prometheus achieved?",
+    "options": [
+      "Incubating",
+      "Graduated",
+      "Sandbox",
+      "Archived"
+    ],
+    "correctAnswer": "Graduated",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which function in PromQL calculates the per-second rate of increase of a time series?",
+    "options": [
+      "increase()",
+      "rate()",
+      "delta()",
+      "deriv()"
+    ],
+    "correctAnswer": "rate()",
+    "topic": "PromQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does a histogram metric automatically generate alongside bucket counts?",
+    "options": [
+      "A sum and a count",
+      "A maximum and a minimum",
+      "A median and a mode",
+      "A standard deviation"
+    ],
+    "correctAnswer": "A sum and a count",
+    "topic": "Metric Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which configuration block in prometheus.yml defines the jobs and targets to scrape?",
+    "options": [
+      "scrape_configs",
+      "target_configs",
+      "collect_configs",
+      "job_configs"
+    ],
+    "correctAnswer": "scrape_configs",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the default retention time for local storage in Prometheus if not specified?",
+    "options": [
+      "24 hours",
+      "7 days",
+      "15 days",
+      "30 days"
+    ],
+    "correctAnswer": "15 days",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What type of database is Prometheus TSDB?",
+    "options": [
+      "Relational database",
+      "Time-series database",
+      "Graph database",
+      "Document store"
+    ],
+    "correctAnswer": "Time-series database",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which PromQL selector operator matches labels that regex-match a pattern?",
+    "options": [
+      "=~",
+      "!=",
+      "=!",
+      "!~"
+    ],
+    "correctAnswer": "=~",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the purpose of the `irate()` function in PromQL compared to `rate()`?",
+    "options": [
+      "Calculates rate over the entire range window",
+      "Calculates the per-second rate based on the last two data points",
+      "Calculates rate using exponential smoothing",
+      "Calculates integer rates only"
+    ],
+    "correctAnswer": "Calculates the per-second rate based on the last two data points",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How are Prometheus metric blocks stored on disk in the TSDB?",
+    "options": [
+      "As monolithic single large files",
+      "In blocks of typically 2 hours containing chunks, WAL, and metadata",
+      "In relational tables inside SQLite",
+      "As continuous append-only CSV files"
+    ],
+    "correctAnswer": "In blocks of typically 2 hours containing chunks, WAL, and metadata",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the `vector()` function do in PromQL?",
+    "options": [
+      "Converts a scalar to an instantaneous vector",
+      "Converts a vector to a scalar",
+      "Multiplies two vectors together",
+      "Flattens a range vector into an instant vector"
+    ],
+    "correctAnswer": "Converts a scalar to an instantaneous vector",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "In alert rules, what field defines the duration for which an expression must be true before an alert fires?",
+    "options": [
+      "wait",
+      "delay",
+      "for",
+      "duration"
+    ],
+    "correctAnswer": "for",
+    "topic": "Alerting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the Alertmanager feature 'grouping' accomplish?",
+    "options": [
+      "Combines multiple alerts of similar nature into a single notification",
+      "Groups multiple Prometheus servers together",
+      "Groups metrics by label values",
+      "Combines multiple PromQL queries into one"
+    ],
+    "correctAnswer": "Combines multiple alerts of similar nature into a single notification",
+    "topic": "Alertmanager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which Prometheus feature allows pre-computing frequently needed or computationally expensive expressions and saving them as new metrics?",
+    "options": [
+      "Recording rules",
+      "Alerting rules",
+      "Scrape hooks",
+      "Summary transformations"
+    ],
+    "correctAnswer": "Recording rules",
+    "topic": "Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the function of the Write-Ahead Log (WAL) in Prometheus TSDB?",
+    "options": [
+      "To compress old data blocks for long-term storage",
+      "To record newly incoming samples before they are flushed to disk chunks, ensuring durability against crashes",
+      "To log all PromQL queries executed by users",
+      "To store alert history for Alertmanager"
+    ],
+    "correctAnswer": "To record newly incoming samples before they are flushed to disk chunks, ensuring durability against crashes",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "When performing vector matching in PromQL, what does `ignoring(label_name)` do?",
+    "options": [
+      "Deletes the label from the resulting time series",
+      "Drops the specified label from consideration during matching between two vectors",
+      "Ignores errors caused by missing labels",
+      "Filters out time series containing that label"
+    ],
+    "correctAnswer": "Drops the specified label from consideration during matching between two vectors",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the purpose of the `histogram_quantile()` function?",
+    "options": [
+      "Calculates the sum of all histogram observations",
+      "Calculates estimated quantiles (e.g., p99, p95) from histogram bucket metrics",
+      "Counts the total number of observations in a histogram",
+      "Converts a gauge into a histogram"
+    ],
+    "correctAnswer": "Calculates estimated quantiles (e.g., p99, p95) from histogram bucket metrics",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Which Alertmanager concept suppresses notifications for matching alerts if another specified alert is already firing?",
+    "options": [
+      "Inhibition",
+      "Mute-time",
+      "Routing",
+      "Throttling"
+    ],
+    "correctAnswer": "Inhibition",
+    "topic": "Alertmanager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the difference between an instant vector and a range vector in PromQL?",
+    "options": [
+      "Instant vectors contain a single sample per time series; range vectors contain a set of samples over a time window.",
+      "Instant vectors contain floats; range vectors contain strings.",
+      "Instant vectors are used for alerts; range vectors are used for scraping.",
+      "There is no difference; they are interchangeable."
+    ],
+    "correctAnswer": "Instant vectors contain a single sample per time series; range vectors contain a set of samples over a time window.",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Prometheus handle counter resets (e.g., when a monitored service restarts)?",
+    "options": [
+      "It crashes and requires manual intervention",
+      "Functions like `rate()` and `increase()` automatically detect the reset and adjust calculations accordingly",
+      "It treats the drop as negative sample data",
+      "It permanently deletes the time series"
+    ],
+    "correctAnswer": "Functions like `rate()` and `increase()` automatically detect the reset and adjust calculations accordingly",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the function of relabeling (`relabel_configs`) in Prometheus configuration?",
+    "options": [
+      "To rewrite alert notifications before sending to Slack",
+      "To dynamically modify target labels and metadata before a scrape occurs",
+      "To rename metrics inside the TSDB storage engine",
+      "To translate PromQL queries from SQL syntax"
+    ],
+    "correctAnswer": "To dynamically modify target labels and metadata before a scrape occurs",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the Prometheus Operator?",
+    "options": [
+      "A human administrator responsible for on-call rotation",
+      "A Kubernetes operator that simplifies and automates deployment and configuration of Prometheus instances",
+      "A software library used to instrument Go applications",
+      "A desktop GUI client for viewing Prometheus metrics"
+    ],
+    "correctAnswer": "A Kubernetes operator that simplifies and automates deployment and configuration of Prometheus instances",
+    "topic": "Kubernetes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the `offset` modifier do in PromQL?",
+    "options": [
+      "Shifts the time range of a query backward in time",
+      "Offsets metric values by a fixed scalar addition",
+      "Shifts alert firing times by a delay duration",
+      "Offsets label indices in vector matching"
+    ],
+    "correctAnswer": "Shifts the time range of a query backward in time",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is `metric_relabel_configs` used for?",
+    "options": [
+      "Modifying target instance labels before scraping",
+      "Filtering or modifying labels on metrics immediately after they are scraped but before ingestion",
+      "Relabeling alerts in Alertmanager",
+      "Renaming Grafana dashboard panels"
+    ],
+    "correctAnswer": "Filtering or modifying labels on metrics immediately after they are scraped but before ingestion",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the purpose of the `sum by (label_name)` clause in PromQL?",
+    "options": [
+      "Aggregates time series by summing values while retaining only the specified labels in the result",
+      "Sums values across all time series, dropping all labels",
+      "Filters time series that contain the specified label",
+      "Sorts time series by the specified label name"
+    ],
+    "correctAnswer": "Aggregates time series by summing values while retaining only the specified labels in the result",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the Prometheus `remote_write` feature used for?",
+    "options": [
+      "Writing logs to Elasticsearch",
+      "Streaming scraped time-series data to remote long-term storage systems or other Prometheus instances",
+      "Writing configuration files from a central Git repository",
+      "Pushing alerts to external webhook receivers without Alertmanager"
+    ],
+    "correctAnswer": "Streaming scraped time-series data to remote long-term storage systems or other Prometheus instances",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Prometheus determine if a target is `up`?",
+    "options": [
+      "Based on whether the last HTTP scrape request returned a 200 OK status",
+      "Based on ICMP ping responses",
+      "Based on TCP SYN packet acknowledgments",
+      "Based on whether the target process is running in Kubernetes"
+    ],
+    "correctAnswer": "Based on whether the last HTTP scrape request returned a 200 OK status",
+    "topic": "Scraping",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the `absent()` function return in PromQL?",
+    "options": [
+      "Returns 1 if the vector passed has no elements, and an empty result if it has elements",
+      "Returns 0 if a metric is missing",
+      "Deletes absent metrics from storage",
+      "Returns the duration a metric has been absent"
+    ],
+    "correctAnswer": "Returns 1 if the vector passed has no elements, and an empty result if it has elements",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is a Summary metric type in Prometheus, and how does it differ from a Histogram?",
+    "options": [
+      "Summaries calculate configurable quantiles over a sliding time window on the client side, whereas Histograms calculate quantiles on the server from fixed buckets.",
+      "Summaries are only for gauges; Histograms are only for counters.",
+      "Summaries do not support counts or sums, unlike Histograms.",
+      "Summaries are deprecated in favor of gauges."
+    ],
+    "correctAnswer": "Summaries calculate configurable quantiles over a sliding time window on the client side, whereas Histograms calculate quantiles on the server from fixed buckets.",
+    "topic": "Metric Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the function of the `changes()` function in PromQL?",
+    "options": [
+      "Returns the number of times a gauge value has changed within the specified time range",
+      "Returns the number of configuration reloads",
+      "Returns the sum of all changes in counter values",
+      "Returns the difference between start and end values"
+    ],
+    "correctAnswer": "Returns the number of times a gauge value has changed within the specified time range",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the Alertmanager receiver configuration define?",
+    "options": [
+      "Where and how alert notifications are sent (e.g., PagerDuty, Slack, email)",
+      "Which Prometheus servers can send alerts to Alertmanager",
+      "The threshold rules for triggering alerts",
+      "The scheduling of on-call rotations"
+    ],
+    "correctAnswer": "Where and how alert notifications are sent (e.g., PagerDuty, Slack, email)",
+    "topic": "Alertmanager",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "In Prometheus, what is the purpose of the `/-/reload` HTTP endpoint?",
+    "options": [
+      "Triggers a graceful reload of the Prometheus configuration file without restarting the process",
+      "Restarts the Prometheus server container",
+      "Clears the TSDB storage cache",
+      "Reloads all active Alertmanager routes"
+    ],
+    "correctAnswer": "Triggers a graceful reload of the Prometheus configuration file without restarting the process",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is a multi-target exporter pattern in Prometheus used for?",
+    "options": [
+      "Scraping multiple Prometheus servers simultaneously",
+      "Using an intermediary exporter to dynamically probe or scrape targets that cannot expose Prometheus metrics natively (e.g., blackbox exporter)",
+      "Writing metrics to multiple remote storage backends",
+      "Running multiple scrape loops in a single thread"
+    ],
+    "correctAnswer": "Using an intermediary exporter to dynamically probe or scrape targets that cannot expose Prometheus metrics natively (e.g., blackbox exporter)",
+    "topic": "Exporters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the `clamp_max()` function do in PromQL?",
+    "options": [
+      "Clamps the sample values of all time series in the vector to have a maximum of the specified scalar",
+      "Removes metrics that exceed the maximum scrape limit",
+      "Limits the maximum number of time series returned in a query result",
+      "Sets the upper bound for histogram buckets"
+    ],
+    "correctAnswer": "Clamps the sample values of all time series in the vector to have a maximum of the specified scalar",
+    "topic": "PromQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the purpose of the `scrape_timeout` setting in a Prometheus job configuration?",
+    "options": [
+      "Defines how long Prometheus waits for a target to respond to a scrape request before timing out",
+      "Defines the interval between consecutive scrape attempts",
+      "Defines how long data is retained in memory",
+      "Defines the maximum duration of a PromQL query execution"
+    ],
+    "correctAnswer": "Defines how long Prometheus waits for a target to respond to a scrape request before timing out",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the role of `_bucket` time series associated with a Prometheus histogram?",
+    "options": [
+      "They store cumulative counter values for observations falling less than or equal to each upper bound (`le`)",
+      "They store the exact unaggregated values of every observation",
+      "They store the standard deviation of observations",
+      "They store error logs for failed scrapes"
+    ],
+    "correctAnswer": "They store cumulative counter values for observations falling less than or equal to each upper bound (`le`)",
+    "topic": "Metric Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How can you prevent Prometheus from scraping a specific target temporarily without deleting it from the configuration?",
+    "options": [
+      "By setting `enabled: false` or using relabeling to drop the target, or using service discovery filters",
+      "By sending a SIGSTOP signal to the target",
+      "By deleting the `/metrics` endpoint on the target",
+      "By restarting Prometheus with a different flag"
+    ],
+    "correctAnswer": "By setting `enabled: false` or using relabeling to drop the target, or using service discovery filters",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "In PromQL, what is the behavior of binary operations between two instant vectors with unmatching labels?",
+    "options": [
+      "They return an empty result unless matching behavior (`on` or `ignoring`) and cardinality (`one-to-one` or `many-to-one`) are explicitly specified",
+      "They automatically perform cartesian product matching",
+      "They raise a syntax error",
+      "They match metrics by order of appearance in storage"
+    ],
+    "correctAnswer": "They return an empty result unless matching behavior (`on` or `ignoring`) and cardinality (`one-to-one` or `many-to-one`) are explicitly specified",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Explain how head block chunk compaction works in Prometheus TSDB.",
+    "options": [
+      "Prometheus periodically compacts smaller TSDB blocks into larger ones on disk and runs head block chunk persistence to reduce memory usage and index size.",
+      "Prometheus deletes all chunks older than 2 hours and replaces them with summaries.",
+      "Compaction only happens when remote storage is enabled.",
+      "Compaction merges multiple Prometheus servers into a single master instance."
+    ],
+    "correctAnswer": "Prometheus periodically compacts smaller TSDB blocks into larger ones on disk and runs head block chunk persistence to reduce memory usage and index size.",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the underlying algorithmic data structure used by Prometheus TSDB for storing and compressing timestamp-value samples?",
+    "options": [
+      "Gorilla time-series compression algorithm (XOR delta-of-deltas for values, delta-of-timestamps)",
+      "B-Tree indexing with LZ4 compression",
+      "LSM-Tree with Snappy compression",
+      "R-Tree spatial indexing"
+    ],
+    "correctAnswer": "Gorilla time-series compression algorithm (XOR delta-of-deltas for values, delta-of-timestamps)",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does `label_replace()` work in PromQL?",
+    "options": [
+      "It modifies existing label values or creates a new label by matching regex patterns against existing label values.",
+      "It replaces metric names across all storage blocks.",
+      "It replaces Prometheus scrape targets dynamically.",
+      "It updates alert labels in Alertmanager routes."
+    ],
+    "correctAnswer": "It modifies existing label values or creates a new label by matching regex patterns against existing label values.",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is a subquery in PromQL and what syntax does it use?",
+    "options": [
+      "A query that runs inside another query over a specified time range, using syntax like `rate(http_requests_total[5m])[30m:1m]`",
+      "A query executed against a remote storage backend using SQL syntax",
+      "A nested alert rule definition inside Alertmanager",
+      "A query that retrieves metrics from child processes"
+    ],
+    "correctAnswer": "A query that runs inside another query over a specified time range, using syntax like `rate(http_requests_total[5m])[30m:1m]`",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What happens during a PromQL query evaluation if a target misses a scrape interval (e.g., due to network blip)?",
+    "options": [
+      "Prometheus uses staleness handling, allowing the last known sample value to remain valid for up to 5 minutes (or `staleness_delta`) before treating it as stale.",
+      "Prometheus immediately interpolates a linear value between surrounding points.",
+      "The query returns NaN for all missing intervals.",
+      "Prometheus triggers an automatic alert for target down."
+    ],
+    "correctAnswer": "Prometheus uses staleness handling, allowing the last known sample value to remain valid for up to 5 minutes (or `staleness_delta`) before treating it as stale.",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Explain the mechanics of `group_left` or `group_right` in PromQL multi-vector matching.",
+    "options": [
+      "They enable many-to-one or one-to-many matching where the side with the higher cardinality gets the labels from the one-side explicitly included in the output.",
+      "They group metrics by left-hand or right-hand label values.",
+      "They sort vector results in ascending or descending order.",
+      "They dictate which remote storage endpoint receives the write request."
+    ],
+    "correctAnswer": "They enable many-to-one or one-to-many matching where the side with the higher cardinality gets the labels from the one-side explicitly included in the output.",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the function of the `timestamp()` modifier function in PromQL?",
+    "options": [
+      "Returns the timestamp of each of the samples of the given vector as the number of seconds since epoch (1970-01-01)",
+      "Returns the current system time of the Prometheus server",
+      "Returns the age of the TSDB head block",
+      "Converts string timestamps into Unix epoch format"
+    ],
+    "correctAnswer": "Returns the timestamp of each of the samples of the given vector as the number of seconds since epoch (1970-01-01)",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Prometheus handle high cardinality issues, and what are their effects?",
+    "options": [
+      "High cardinality (unbounded label values like user IDs or UUIDs) exhausts memory for the TSDB index and head chunks, leading to OOM crashes.",
+      "High cardinality slows down HTTP scrape requests but has zero impact on memory or disk.",
+      "High cardinality automatically triggers Prometheus sharding.",
+      "High cardinality converts counters into gauges."
+    ],
+    "correctAnswer": "High cardinality (unbounded label values like user IDs or UUIDs) exhausts memory for the TSDB index and head chunks, leading to OOM crashes.",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the purpose of Prometheus exemplars?",
+    "options": [
+      "To link aggregate metrics (like histograms or counters) to specific trace IDs (e.g., OpenTelemetry/Jaeger traces) via sample-level metadata",
+      "To provide example queries in the expression browser",
+      "To serve as template alert configurations",
+      "To cache expensive PromQL query results"
+    ],
+    "correctAnswer": "To link aggregate metrics (like histograms or counters) to specific trace IDs (e.g., OpenTelemetry/Jaeger traces) via sample-level metadata",
+    "topic": "Data Model",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the difference between `keep_firing_for` in an Alertmanager routing tree and the `for` duration in a Prometheus alert rule?",
+    "options": [
+      "`for` specifies how long an alert condition must be true before firing; `keep_firing_for` ensures an alert continues firing in Alertmanager for a specified duration even if the underlying condition clears.",
+      "`keep_firing_for` defines scrape intervals; `for` defines retention duration.",
+      "They are synonyms used across different versions of Prometheus.",
+      "`keep_firing_for` is used exclusively in recording rules."
+    ],
+    "correctAnswer": "`for` specifies how long an alert condition must be true before firing; `keep_firing_for` ensures an alert continues firing in Alertmanager for a specified duration even if the underlying condition clears.",
+    "topic": "Alertmanager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "In Prometheus TSDB, what is the 'WAL replay' phase during startup?",
+    "options": [
+      "Reading the Write-Ahead Log from disk to reconstruct the state of active head chunk series and memory index after an ungraceful shutdown or restart",
+      "Replaying old scrape responses to test target health",
+      "Sending historical metrics to remote storage",
+      "Re-evaluating all alert rules from the past 15 days"
+    ],
+    "correctAnswer": "Reading the Write-Ahead Log from disk to reconstruct the state of active head chunk series and memory index after an ungraceful shutdown or restart",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the `quantile_over_time()` function do, and how does it differ from `histogram_quantile()`?",
+    "options": [
+      "`quantile_over_time()` calculates the phi-quantile of values in a range vector over time for a single series; `histogram_quantile()` calculates quantiles across histogram bucket distributions from multiple series.",
+      "`quantile_over_time()` only works on counters; `histogram_quantile()` works on gauges.",
+      "They are identical functions with different names.",
+      "`quantile_over_time()` is executed on the client side."
+    ],
+    "correctAnswer": "`quantile_over_time()` calculates the phi-quantile of values in a range vector over time for a single series; `histogram_quantile()` calculates quantiles across histogram bucket distributions from multiple series.",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Prometheus target sharding work in large-scale deployments?",
+    "options": [
+      "Using `shards` and `shard_index` parameters in scrape configs or via Prometheus Operator hash-mod service discovery to split targets across multiple Prometheus replicas",
+      "By automatically clustering nodes via Raft consensus",
+      "By load balancing scrapes using an external NGINX proxy",
+      "By dividing TSDB blocks across multiple storage volumes"
+    ],
+    "correctAnswer": "Using `shards` and `shard_index` parameters in scrape configs or via Prometheus Operator hash-mod service discovery to split targets across multiple Prometheus replicas",
+    "topic": "Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the exact formula used by `rate()` when calculating per-second rates over a range window containing counter resets?",
+    "options": [
+      "It extrapolates the delta between the first and last points, accounting for any counter resets detected within the window by adding the value before reset to the value after reset.",
+      "It divides the difference between the last and first sample value by the window duration in seconds without reset checking.",
+      "It averages the instantaneous `irate()` values across all samples in the window.",
+      "It calculates the linear regression slope of all points in the range window."
+    ],
+    "correctAnswer": "It extrapolates the delta between the first and last points, accounting for any counter resets detected within the window by adding the value before reset to the value after reset.",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the purpose of Native Histograms (Sparse Histograms) introduced in Prometheus v2.40+?",
+    "options": [
+      "To replace traditional fixed-bucket histograms with exponentially growing buckets, supporting dynamic resolution and drastically reducing memory/storage overhead for high-cardinality data",
+      "To store string-based metrics in histogram buckets",
+      "To allow Prometheus to scrape non-HTTP targets natively",
+      "To eliminate the need for Alertmanager"
+    ],
+    "correctAnswer": "To replace traditional fixed-bucket histograms with exponentially growing buckets, supporting dynamic resolution and drastically reducing memory/storage overhead for high-cardinality data",
+    "topic": "Metric Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Thanos or Cortex integrate with Prometheus for long-term storage and global querying?",
+    "options": [
+      "By attaching sidecar containers that upload TSDB blocks to object storage (e.g., S3/GCS) and providing a Querier component to federate PromQL across multiple Prometheus instances",
+      "By replacing Prometheus TSDB entirely with a relational database",
+      "By forwarding metrics via SNMP traps",
+      "By running SQL queries against Prometheus memory cache"
+    ],
+    "correctAnswer": "By attaching sidecar containers that upload TSDB blocks to object storage (e.g., S3/GCS) and providing a Querier component to federate PromQL across multiple Prometheus instances",
+    "topic": "Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the `holt_winters()` function do in PromQL?",
+    "options": [
+      "Produces a smoothed time series based on exponential smoothing (Holt-Winters method) to forecast future behavior or detect anomalies",
+      "Calculates standard deviation over rolling windows",
+      "Computes the derivative of counter metrics",
+      "Performs linear regression on range vectors"
+    ],
+    "correctAnswer": "Produces a smoothed time series based on exponential smoothing (Holt-Winters method) to forecast future behavior or detect anomalies",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "In Prometheus relabeling rules, what is the default value of `action` if not explicitly specified?",
+    "options": [
+      "replace",
+      "keep",
+      "drop",
+      "hashmod"
+    ],
+    "correctAnswer": "replace",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the function of the `label_join()` PromQL function?",
+    "options": [
+      "Concatenates multiple existing label values using a specified separator string to create a new label",
+      "Joins two instant vectors based on shared label values",
+      "Combines multiple metric streams into a single vector",
+      "Merges two Alertmanager routing trees"
+    ],
+    "correctAnswer": "Concatenates multiple existing label values using a specified separator string to create a new label",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Prometheus handle out-of-order sample ingestion (introduced in recent Prometheus versions)?",
+    "options": [
+      "By permitting ingestion of samples with timestamps older than the head block's current maximum timestamp within a configured out-of-order time window",
+      "By permanently rejecting all out-of-order samples with a 400 error",
+      "By buffering them in RAM until the server restarts",
+      "By rewriting all historical block timestamps"
+    ],
+    "correctAnswer": "By permitting ingestion of samples with timestamps older than the head block's current maximum timestamp within a configured out-of-order time window",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the architectural significance of the Prometheus exposition format specification adhering to OpenMetrics standards?",
+    "options": [
+      "It standardizes telemetry text format interoperability, defining strict rules for metadata, native histograms, exemplars, and help/type comments across cloud-native tools",
+      "It converts Prometheus metrics into JSON-RPC packets",
+      "It encrypts scrape traffic using TLS 1.3",
+      "It replaces PromQL with standard SQL"
+    ],
+    "correctAnswer": "It standardizes telemetry text format interoperability, defining strict rules for metadata, native histograms, exemplars, and help/type comments across cloud-native tools",
+    "topic": "Data Model",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What does the `topk()` aggregation operator do in PromQL, and how does it handle ties?",
+    "options": [
+      "Returns the $k$ time series with the highest floating-point values; ties are arbitrarily broken to return exactly $k$ elements unless sub-sorting is applied",
+      "Returns all time series except the bottom $k$ elements",
+      "Returns the sum of the top $k$ values",
+      "Sorts all time series in descending order without limiting the count"
+    ],
+    "correctAnswer": "Returns the $k$ time series with the highest floating-point values; ties are arbitrarily broken to return exactly $k$ elements unless sub-sorting is applied",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the purpose of the `honor_labels` setting in a Prometheus scrape configuration?",
+    "options": [
+      "If conflicting labels exist between the target's exposed metrics and Prometheus server target labels, `honor_labels: true` preserves the target's labels instead of prefixing/renaming them with `exported_`",
+      "It forces Prometheus to honor alert silence rules in Alertmanager",
+      "It ensures scrape targets honor HTTP keep-alive headers",
+      "It validates OpenMetrics compliance on scraped endpoints"
+    ],
+    "correctAnswer": "If conflicting labels exist between the target's exposed metrics and Prometheus server target labels, `honor_labels: true` preserves the target's labels instead of prefixing/renaming them with `exported_`",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does PromQL handle empty range vectors when evaluating functions like `rate()` or `increase()`?",
+    "options": [
+      "If no samples are found within the range window, the function returns an empty vector result",
+      "It defaults to 0 for all time series",
+      "It interpolates missing values from the previous hour",
+      "It throws a query execution exception"
+    ],
+    "correctAnswer": "If no samples are found within the range window, the function returns an empty vector result",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the internal mechanism of Alertmanager's HA (High Availability) clustering?",
+    "options": [
+      "Alertmanager instances use a gossip protocol (hash ring / memberlist) to communicate cluster state, silence synchronizations, and coordinate notification deduplication",
+      "They use a primary-secondary relational database lock",
+      "They rely entirely on Kubernetes StatefulSet DNS resolution",
+      "They poll a shared Redis cache for active alert states"
+    ],
+    "correctAnswer": "Alertmanager instances use a gossip protocol (hash ring / memberlist) to communicate cluster state, silence synchronizations, and coordinate notification deduplication",
+    "topic": "Alertmanager",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the function of the `drop` action in Prometheus relabeling configs?",
+    "options": [
+      "Drops the target (or metric) entirely from being scraped/ingested if the regex matches the specified source labels",
+      "Drops the oldest chunk from TSDB storage",
+      "Drops connection handles after a scrape timeout",
+      "Drops alert notifications in Alertmanager"
+    ],
+    "correctAnswer": "Drops the target (or metric) entirely from being scraped/ingested if the regex matches the specified source labels",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "Explain how `predict_linear()` works in PromQL.",
+    "options": [
+      "Uses simple linear regression on the range vector to predict the value of the time series $t$ seconds into the future based on recent trends",
+      "Predicts future disk exhaustion using machine learning models",
+      "Interpolates missing data points between past scrapes",
+      "Calculates the rate of change acceleration"
+    ],
+    "correctAnswer": "Uses simple linear regression on the range vector to predict the value of the time series $t$ seconds into the future based on recent trends",
+    "topic": "PromQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "What is the significance of the `_sum` and `_count` suffixes in Prometheus summary and histogram metrics?",
+    "options": [
+      "`_sum` stores the total sum of all observed values, and `_count` stores the total number of individual observations recorded",
+      "`_sum` and `_count` are error counters for failed observations",
+      "They represent the minimum and maximum values observed",
+      "They are internal labels used by PromQL subqueries"
+    ],
+    "correctAnswer": "`_sum` stores the total sum of all observed values, and `_count` stores the total number of individual observations recorded",
+    "topic": "Metric Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Prometheus",
+    "question": "How does Prometheus implement service discovery for Kubernetes (`kubernetes_sd_configs`)?",
+    "options": [
+      "By continuously watching the Kubernetes API server for changes to resources like Pods, Services, Endpoints, and Ingress to dynamically build and update scrape targets",
+      "By periodically running `kubectl get pods` via shell execution",
+      "By requiring Kubernetes pods to push registration payloads to Prometheus",
+      "By polling kubelet metrics on port 10255 exclusively"
+    ],
+    "correctAnswer": "By continuously watching the Kubernetes API server for changes to resources like Pods, Services, Endpoints, and Ingress to dynamically build and update scrape targets",
+    "topic": "Service Discovery",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

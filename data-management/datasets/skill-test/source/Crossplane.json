@@ -1,0 +1,1234 @@
+[
+  {
+    "skillName": "Crossplane",
+    "question": "What is Crossplane primarily used for?",
+    "options": [
+      "Building and managing cloud infrastructure using Kubernetes",
+      "Writing unit tests for Go applications",
+      "Monitoring network traffic in a service mesh",
+      "Serving as a relational database backend"
+    ],
+    "correctAnswer": "Building and managing cloud infrastructure using Kubernetes",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which Kubernetes concept does Crossplane heavily rely on to extend the API?",
+    "options": [
+      "Custom Resource Definitions (CRDs)",
+      "PersistentVolumeClaims",
+      "NetworkPolicies",
+      "HorizontalPodAutoscalers"
+    ],
+    "correctAnswer": "Custom Resource Definitions (CRDs)",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is a Managed Resource (MR) in Crossplane?",
+    "options": [
+      "A representation of a single external infrastructure resource",
+      "A pod running inside a managed Kubernetes cluster",
+      "A configuration file stored in a Git repository",
+      "A policy engine for Kubernetes manifests"
+    ],
+    "correctAnswer": "A representation of a single external infrastructure resource",
+    "topic": "Managed Resources",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which CLI tool is commonly used to interact with and manage Crossplane packages?",
+    "options": [
+      "kubectl",
+      "helm",
+      "crossplane",
+      "docker"
+    ],
+    "correctAnswer": "kubectl",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the name of the Crossplane component responsible for installing and managing providers and configurations?",
+    "options": [
+      "Package Manager",
+      "Helm Operator",
+      "Cluster Autoscaler",
+      "Kubelet"
+    ],
+    "correctAnswer": "Package Manager",
+    "topic": "Packages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which command is typically used to install Crossplane into a Kubernetes cluster?",
+    "options": [
+      "helm install crossplane",
+      "kubectl apply -f crossplane.yaml",
+      "crossplane init",
+      "docker run crossplane"
+    ],
+    "correctAnswer": "helm install crossplane",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What are Crossplane Providers used for?",
+    "options": [
+      "To enable Crossplane to interact with specific cloud or service APIs",
+      "To authenticate users via OAuth2",
+      "To provide load balancing across worker nodes",
+      "To encrypt secrets at rest in etcd"
+    ],
+    "correctAnswer": "To enable Crossplane to interact with specific cloud or service APIs",
+    "topic": "Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which object type in Crossplane contains credentials used by a Provider to communicate with a cloud provider?",
+    "options": [
+      "ProviderConfig",
+      "SecretStore",
+      "ClusterRole",
+      "Deployment"
+    ],
+    "correctAnswer": "ProviderConfig",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is a Composite Resource (XR) in Crossplane?",
+    "options": [
+      "A custom API type that combines multiple infrastructure resources",
+      "A database table containing user permissions",
+      "A composite container image for microservices",
+      "A network bridge connecting two pods"
+    ],
+    "correctAnswer": "A custom API type that combines multiple infrastructure resources",
+    "topic": "Compositions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What does XRD stand for in Crossplane?",
+    "options": [
+      "CompositeResourceDefinition",
+      "CloudResourceDeployment",
+      "CrossplaneReleaseDescriptor",
+      "CustomResourceData"
+    ],
+    "correctAnswer": "CompositeResourceDefinition",
+    "topic": "XRD",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which API group do Crossplane Managed Resources typically use?",
+    "options": [
+      "*.crossplane.io",
+      "apps/v1",
+      "core/v1",
+      "networking.k8s.io"
+    ],
+    "correctAnswer": "*.crossplane.io",
+    "topic": "API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of a Claim (XRC) in Crossplane?",
+    "options": [
+      "To allow application teams to request infrastructure defined by platform teams",
+      "To claim ownership of orphaned Kubernetes pods",
+      "To request storage space from a PersistentVolume",
+      "To handle security certificates for ingress controllers"
+    ],
+    "correctAnswer": "To allow application teams to request infrastructure defined by platform teams",
+    "topic": "Claims",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which namespace scope do Crossplane Claims usually belong to?",
+    "options": [
+      "Namespaced",
+      "Cluster-scoped",
+      "Global-scoped",
+      "Ephemeral-scoped"
+    ],
+    "correctAnswer": "Namespaced",
+    "topic": "Claims",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which namespace scope do Crossplane Composite Resources (XRs) usually belong to?",
+    "options": [
+      "Cluster-scoped",
+      "Namespaced",
+      "Tenant-scoped",
+      "Pod-scoped"
+    ],
+    "correctAnswer": "Cluster-scoped",
+    "topic": "Compositions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does Crossplane typically observe the state of external infrastructure?",
+    "options": [
+      "By periodically reconciling and polling the cloud provider API",
+      "By listening to webhook events from cloud providers",
+      "By analyzing system logs in Kubernetes",
+      "By parsing incoming HTTP webhooks from applications"
+    ],
+    "correctAnswer": "By periodically reconciling and polling the cloud provider API",
+    "topic": "Reconciliation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is a Crossplane Configuration package?",
+    "options": [
+      "A package containing XRDs and Compositions for a specific platform setup",
+      "A collection of Helm charts for deploying WordPress",
+      "A database dump of user configurations",
+      "A set of Linux kernel parameters"
+    ],
+    "correctAnswer": "A package containing XRDs and Compositions for a specific platform setup",
+    "topic": "Packages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which format are Crossplane Compositions traditionally written in?",
+    "options": [
+      "YAML",
+      "JSON",
+      "TOML",
+      "INI"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Compositions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What Kubernetes API object represents an installed Crossplane Provider?",
+    "options": [
+      "Provider",
+      "CloudProvider",
+      "Extension",
+      "Addon"
+    ],
+    "correctAnswer": "Provider",
+    "topic": "Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the primary benefit of using Crossplane instead of traditional Terraform?",
+    "options": [
+      "Continuous reconciliation and desired state management natively in Kubernetes",
+      "Faster execution of bash scripts",
+      "No need for an API server",
+      "Elimination of all cloud costs"
+    ],
+    "correctAnswer": "Continuous reconciliation and desired state management natively in Kubernetes",
+    "topic": "Comparisons",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which open-source project is Crossplane built on top of?",
+    "options": [
+      "Kubernetes",
+      "OpenStack",
+      "Apache Mesos",
+      "Nomad"
+    ],
+    "correctAnswer": "Kubernetes",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What status condition indicates that a Crossplane managed resource is successfully synced and ready?",
+    "options": [
+      "Ready: True",
+      "Synced: Active",
+      "Status: Running",
+      "Health: Green"
+    ],
+    "correctAnswer": "Ready: True",
+    "topic": "Managed Resources",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which tool can be used to build Crossplane packages?",
+    "options": [
+      "up",
+      "make",
+      "buildx",
+      "cross-cli"
+    ],
+    "correctAnswer": "up",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the name of the official registry where Crossplane packages are shared?",
+    "options": [
+      "Upbound Marketplace",
+      "Docker Hub",
+      "Helm Hub",
+      "Artifact Hub"
+    ],
+    "correctAnswer": "Upbound Marketplace",
+    "topic": "Packages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "In Crossplane, what is a ProviderRevision?",
+    "options": [
+      "An immutable record of a specific version of an installed Provider",
+      "A backup of cloud provider credentials",
+      "A log file of API requests",
+      "A rollback mechanism for failed deployments"
+    ],
+    "correctAnswer": "An immutable record of a specific version of an installed Provider",
+    "topic": "Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How are sensitive values like database passwords typically handled in Crossplane?",
+    "options": [
+      "Stored in Kubernetes Secrets and referenced in resource specs",
+      "Written in plaintext inside the Composition",
+      "Printed to the controller logs for auditing",
+      "Hardcoded in the ProviderConfig"
+    ],
+    "correctAnswer": "Stored in Kubernetes Secrets and referenced in resource specs",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What does the `spec.writeConnectionSecretToRef` field do in a Managed Resource?",
+    "options": [
+      "Tells Crossplane where to output connection details such as endpoints and credentials as a Secret",
+      "Writes provider access keys back to the cloud provider",
+      "Encrypts the entire Kubernetes etcd database",
+      "Sends a notification email to the administrator"
+    ],
+    "correctAnswer": "Tells Crossplane where to output connection details such as endpoints and credentials as a Secret",
+    "topic": "Secrets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Which of the following is a supported cloud provider for Crossplane?",
+    "options": [
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "topic": "Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of the `crossplane` command-line utility?",
+    "options": [
+      "To manage Crossplane packages and build configurations",
+      "To compile Go code into binary executables",
+      "To manage cloud networking routes directly",
+      "To monitor cluster CPU utilization"
+    ],
+    "correctAnswer": "To manage Crossplane packages and build configurations",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Can Crossplane manage resources outside of traditional public clouds (e.g., on-premises hardware or SaaS)?",
+    "options": [
+      "Yes, through community or custom providers",
+      "No, Crossplane only supports AWS, Azure, and GCP",
+      "Only if running on bare-metal Kubernetes",
+      "Only through external shell scripts"
+    ],
+    "correctAnswer": "Yes, through community or custom providers",
+    "topic": "Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What happens when a Crossplane Claim is deleted?",
+    "options": [
+      "The underlying composite resource and managed resources may be deleted depending on the deletion policy",
+      "Only the Kubernetes API object is removed, leaving cloud resources intact forever",
+      "The entire Kubernetes cluster is destroyed",
+      "An error is thrown and deletion is blocked permanently"
+    ],
+    "correctAnswer": "The underlying composite resource and managed resources may be deleted depending on the deletion policy",
+    "topic": "Compositions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the primary role of Composition Functions introduced in Crossplane v1.11+",
+    "options": [
+      "To generate and patch resources using external programming languages and logic instead of patches/transforms",
+      "To replace standard Kubernetes controllers with shell scripts",
+      "To optimize memory allocation inside worker nodes",
+      "To provide graphical dashboard rendering"
+    ],
+    "correctAnswer": "To generate and patch resources using external programming languages and logic instead of patches/transforms",
+    "topic": "Composition Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "In a Composition, what is the function of `patches` with type `FromCompositeFieldPath`?",
+    "options": [
+      "To copy a field value from the Composite Resource to a Managed Resource",
+      "To copy a field value from a Managed Resource back to the Composite Resource",
+      "To delete a field from the Kubernetes CRD schema",
+      "To transform a string into a base64 encoded secret"
+    ],
+    "correctAnswer": "To copy a field value from the Composite Resource to a Managed Resource",
+    "topic": "Compositions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the default deletion policy for a Crossplane Managed Resource?",
+    "options": [
+      "Delete",
+      "Orphan",
+      "Retain",
+      "Purge"
+    ],
+    "correctAnswer": "Delete",
+    "topic": "Managed Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How can you prevent a Crossplane managed resource from being deleted in the cloud when the Kubernetes resource is removed?",
+    "options": [
+      "Set `spec.deletionPolicy: Orphan`",
+      "Set `spec.deletionPolicy: Retain` in the ProviderConfig",
+      "Add an annotation `crossplane.io/keep-resource=true`",
+      "Delete the Provider before deleting the resource"
+    ],
+    "correctAnswer": "Set `spec.deletionPolicy: Orphan`",
+    "topic": "Managed Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of `provider-upjet-*` providers in Crossplane?",
+    "options": [
+      "Providers auto-generated from Terraform providers using Upjet",
+      "Providers optimized for Upbound cloud billing",
+      "High-availability proxy providers for cloud APIs",
+      "Providers that run inside AWS Lambda functions"
+    ],
+    "correctAnswer": "Providers auto-generated from Terraform providers using Upjet",
+    "topic": "Providers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How do Composition Environment Configs work?",
+    "options": [
+      "They allow sharing key-value configuration data across multiple compositions in a cluster",
+      "They inject environment variables into application pods",
+      "They configure cloud provider region settings globally",
+      "They store kubeconfig files for external clusters"
+    ],
+    "correctAnswer": "They allow sharing key-value configuration data across multiple compositions in a cluster",
+    "topic": "Compositions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is `crossplane-runtime`?",
+    "options": [
+      "A Go library providing core controller and reconciler frameworks for building Crossplane providers and extensions",
+      "A lightweight container runtime used by Crossplane pods",
+      "A command-line tool to run Crossplane locally on Minikube",
+      "An admission webhook controller for security policies"
+    ],
+    "correctAnswer": "A Go library providing core controller and reconciler frameworks for building Crossplane providers and extensions",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "In a Composition, what does `patchSets` allow you to do?",
+    "options": [
+      "Define reusable groups of patches that can be applied across multiple resources in the composition",
+      "Set up automatic security patching for underlying cloud VMs",
+      "Patch Kubernetes CRDs without restarting the API server",
+      "Apply git patches to the Crossplane source code"
+    ],
+    "correctAnswer": "Define reusable groups of patches that can be applied across multiple resources in the composition",
+    "topic": "Compositions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of `observedGeneration` in Crossplane Managed Resources?",
+    "options": [
+      "To track the latest metadata generation processed by the controller",
+      "To count how many times the resource has been updated in the cloud",
+      "To determine the version of the cloud provider API",
+      "To measure reconciliation latency in seconds"
+    ],
+    "correctAnswer": "To track the latest metadata generation processed by the controller",
+    "topic": "Reconciliation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does Crossplane handle connection secrets when multiple managed resources contribute to a single claim?",
+    "options": [
+      "Using connection secret publishing and multi-resource publishing mechanisms to merge secrets into the claim's secret",
+      "Overwriting the secret with whichever resource reconciles last",
+      "Failing the reconciliation due to secret collision",
+      "Storing them separately in the default namespace without merging"
+    ],
+    "correctAnswer": "Using connection secret publishing and multi-resource publishing mechanisms to merge secrets into the claim's secret",
+    "topic": "Secrets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the function of the `spec.compositeTypeRef` in a CompositeResourceDefinition (XRD)?",
+    "options": [
+      "It links the XRD to the specific Go type or API version representation of the composite resource",
+      "It defines the parent cloud provider network",
+      "It specifies the maximum number of replicas allowed",
+      "It points to the external Terraform module repository"
+    ],
+    "correctAnswer": "It links the XRD to the specific Go type or API version representation of the composite resource",
+    "topic": "XRD",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is a `StoreConfig` in Crossplane used for?",
+    "options": [
+      "To configure where and how Crossplane stores connection details (e.g., Kubernetes Secrets or Vault)",
+      "To manage local disk storage volumes for provider pods",
+      "To configure Helm chart repository endpoints",
+      "To define caching policies for cloud object storage"
+    ],
+    "correctAnswer": "To configure where and how Crossplane stores connection details (e.g., Kubernetes Secrets or Vault)",
+    "topic": "Secrets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What happens if a Crossplane Composition defines a resource with `base` and no patches?",
+    "options": [
+      "The resource will be created in the cloud with exact static values defined in the base template every time",
+      "Crossplane will throw a validation error because patches are mandatory",
+      "Crossplane will ignore the resource entirely",
+      "Dynamic values will be populated randomly"
+    ],
+    "correctAnswer": "The resource will be created in the cloud with exact static values defined in the base template every time",
+    "topic": "Compositions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How can you inspect the status and events of a stuck Crossplane managed resource?",
+    "options": [
+      "Using `kubectl describe` on the managed resource instance",
+      "By viewing the cloud provider AWS CloudTrail logs",
+      "By restarting the Kubernetes kube-apiserver",
+      "Using `helm status crossplane`"
+    ],
+    "correctAnswer": "Using `kubectl describe` on the managed resource instance",
+    "topic": "Troubleshooting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the role of the `provider-helm` in Crossplane?",
+    "options": [
+      "To manage Helm releases on Kubernetes clusters as Crossplane managed resources",
+      "To install Crossplane providers using Helm charts",
+      "To upgrade the Kubernetes cluster control plane",
+      "To package Crossplane configurations into Helm charts"
+    ],
+    "correctAnswer": "To manage Helm releases on Kubernetes clusters as Crossplane managed resources",
+    "topic": "Providers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "In Crossplane Composition Functions, what is the role of `Pipeline`?",
+    "options": [
+      "A sequence of functions executed in order to generate and mutate desired resources",
+      "A CI/CD pipeline running GitHub Actions inside Crossplane",
+      "A data stream pipeline for cloud monitoring metrics",
+      "A networking pipeline for service mesh communication"
+    ],
+    "correctAnswer": "A sequence of functions executed in order to generate and mutate desired resources",
+    "topic": "Composition Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of `spec.writeConnectionSecretToRef` in a Claim compared to a Managed Resource?",
+    "options": [
+      "It allows application teams to receive connection secrets in their own namespace where the claim resides",
+      "It encrypts the cloud provider root account password",
+      "It sends the secret via webhook to an external vault",
+      "It is identical and has no differences"
+    ],
+    "correctAnswer": "It allows application teams to receive connection secrets in their own namespace where the claim resides",
+    "topic": "Secrets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How are Crossplane Provider pods authenticated against cloud APIs like AWS?",
+    "options": [
+      "Using IAM roles for service accounts (IRSA), static credentials in Secrets, or node instance profiles",
+      "Using SSH key pairs stored in ConfigMaps",
+      "Using basic authentication with hardcoded username and password",
+      "Crossplane does not support cloud authentication"
+    ],
+    "correctAnswer": "Using IAM roles for service accounts (IRSA), static credentials in Secrets, or node instance profiles",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of the `crossplane.io/external-name` annotation on a Managed Resource?",
+    "options": [
+      "To link the Kubernetes managed resource to the existing external cloud resource ID or name",
+      "To rename the Kubernetes pod running the provider",
+      "To set the DNS hostname of the cluster",
+      "To specify the external Git repository URL"
+    ],
+    "correctAnswer": "To link the Kubernetes managed resource to the existing external cloud resource ID or name",
+    "topic": "Managed Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is a Composition `Mode` in Crossplane?",
+    "options": [
+      "The distinction between using patches/transforms and Composition Functions",
+      "Whether Crossplane runs in read-only or read-write mode",
+      "The scaling mode of the provider controller deployment",
+      "The networking mode of the Kubernetes cluster (overlay vs routing)"
+    ],
+    "correctAnswer": "The distinction between using patches/transforms and Composition Functions",
+    "topic": "Compositions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does Crossplane handle drift detection between desired state and actual infrastructure state?",
+    "options": [
+      "Reconcilers continuously fetch actual state from the cloud API and compare it against the desired spec",
+      "Cloud providers send webhooks to Crossplane whenever drift occurs",
+      "Operators must manually trigger a drift check using `kubectl diff`",
+      "Drift detection is not supported in Crossplane"
+    ],
+    "correctAnswer": "Reconcilers continuously fetch actual state from the cloud API and compare it against the desired spec",
+    "topic": "Reconciliation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of `spec.ignoreChanges` in some Crossplane managed resources?",
+    "options": [
+      "To tell Crossplane not to overwrite specific fields that may be modified externally by cloud services",
+      "To ignore errors returned by the cloud provider API during deletion",
+      "To disable reconciliation loops entirely for debugging",
+      "To skip logging for specific resource types"
+    ],
+    "correctAnswer": "To tell Crossplane not to overwrite specific fields that may be modified externally by cloud services",
+    "topic": "Managed Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What does a `ProviderConfig` `controllerConfigRef` allow you to do?",
+    "options": [
+      "Customize the Deployment spec of the Provider controller (e.g., resources, tolerations, environment variables)",
+      "Configure global timeouts for all cloud API calls",
+      "Define RBAC rules for application developers",
+      "Set up TLS certificates for webhook communication"
+    ],
+    "correctAnswer": "Customize the Deployment spec of the Provider controller (e.g., resources, tolerations, environment variables)",
+    "topic": "Providers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "In a Composition, what is the role of `Transforms` when patching fields?",
+    "options": [
+      "To modify field values during transfer (e.g., math, string formatting, mapping, or base64 encoding)",
+      "To transform YAML files into JSON before applying",
+      "To convert Kubernetes CRDs into Helm charts",
+      "To migrate cloud resources from one region to another"
+    ],
+    "correctAnswer": "To modify field values during transfer (e.g., math, string formatting, mapping, or base64 encoding)",
+    "topic": "Compositions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of the `crossplane.io/paused` annotation on a resource?",
+    "options": [
+      "To temporarily suspend reconciliation for that resource",
+      "To pause the Kubernetes cluster nodes",
+      "To stop cloud provider billing",
+      "To freeze container execution inside pods"
+    ],
+    "correctAnswer": "To temporarily suspend reconciliation for that resource",
+    "topic": "Reconciliation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How can you install a custom Composition Function written in Python or TypeScript?",
+    "options": [
+      "Deploy it as a gRPC-based function container in the cluster and reference it in the Composition pipeline",
+      "Run it as a local cronjob on the host machine",
+      "Embed the Python script directly inside the XRD YAML file",
+      "Crossplane only supports Go-based functions"
+    ],
+    "correctAnswer": "Deploy it as a gRPC-based function container in the cluster and reference it in the Composition pipeline",
+    "topic": "Composition Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the function of `spec.publishConnectionDetailsTo` in a Managed Resource?",
+    "options": [
+      "To specify where connection details should be published as a Kubernetes Secret",
+      "To publish API documentation to a developer portal",
+      "To send Slack notifications on connection failure",
+      "To export metrics to Prometheus"
+    ],
+    "correctAnswer": "To specify where connection details should be published as a Kubernetes Secret",
+    "topic": "Secrets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is `ComposedTemplate` within a Crossplane Composition?",
+    "options": [
+      "The definition template for a single resource (Managed Resource or another XR) that the composition will create",
+      "A template for generating XRD Custom Resource Definitions",
+      "A blueprint for setting up CI/CD pipelines",
+      "A template for cluster autoscaling groups"
+    ],
+    "correctAnswer": "The definition template for a single resource (Managed Resource or another XR) that the composition will create",
+    "topic": "Compositions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does Crossplane handle circular dependencies between managed resources in a composition?",
+    "options": [
+      "Reconcilers resolve dependencies through status references and retry until referenced resources are ready and have generated required IDs",
+      "Crossplane automatically aborts and rolls back the transaction",
+      "It causes a permanent deadlock in the Kubernetes API server",
+      "Circular dependencies are resolved using static topological sorting at startup"
+    ],
+    "correctAnswer": "Reconcilers resolve dependencies through status references and retry until referenced resources are ready and have generated required IDs",
+    "topic": "Reconciliation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "When writing a custom Composition Function using the Crossplane SDK (e.g., in Go or Python), how does the function communicate with the Crossplane Composition engine?",
+    "options": [
+      "Over gRPC via a stream where requests contain observed state and desired state responses",
+      "By writing JSON files to a shared Kubernetes PersistentVolume",
+      "Via REST HTTP endpoints exposed by kube-apiserver",
+      "Using stdout/stderr pipes captured by the package manager"
+    ],
+    "correctAnswer": "Over gRPC via a stream where requests contain observed state and desired state responses",
+    "topic": "Composition Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Explain the exact mechanism of `ToCompositeFieldPath` patch type in a Composition.",
+    "options": [
+      "It copies a field value from a Managed Resource's status or spec back to the Composite Resource's spec or status",
+      "It copies a field from the Composite Resource to the Managed Resource spec",
+      "It writes connection secrets directly into the Composite Resource metadata",
+      "It transforms composite types into native Kubernetes types"
+    ],
+    "correctAnswer": "It copies a field value from a Managed Resource's status or spec back to the Composite Resource's spec or status",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of the `usertoken` or credential rotation controllers in advanced Crossplane provider setups?",
+    "options": [
+      "To automatically refresh short-lived cloud IAM tokens or database credentials used by provider reconcilers",
+      "To rotate Kubernetes TLS certificates for the API server",
+      "To generate new passwords for application developers every hour",
+      "To update expired container image tags in deployments"
+    ],
+    "correctAnswer": "To automatically refresh short-lived cloud IAM tokens or database credentials used by provider reconcilers",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does Crossplane's `Managed` reconciler handle API rate-limiting or throttling from underlying cloud providers?",
+    "options": [
+      "It uses exponential backoff and requeue intervals in the controller loop before retrying failed API requests",
+      "It immediately fails the resource and marks it as permanently unhealthy",
+      "It scales up the number of Kubernetes API servers to bypass rate limits",
+      "It switches automatically to a secondary cloud provider"
+    ],
+    "correctAnswer": "It uses exponential backoff and requeue intervals in the controller loop before retrying failed API requests",
+    "topic": "Reconciliation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the difference between `CompositeResourceDefinition` (XRD) `spec.claimNames` and `spec.names`?",
+    "options": [
+      "`names` defines the plural, singular, and kind for the cluster-scoped XR, while `claimNames` defines them for the namespaced XRC claim",
+      "`claimNames` is used for cloud provider names, and `names` is for Kubernetes names",
+      "`names` is deprecated and `claimNames` replaces it entirely",
+      "`claimNames` defines RBAC cluster roles, while `names` defines namespace scopes"
+    ],
+    "correctAnswer": "`names` defines the plural, singular, and kind for the cluster-scoped XR, while `claimNames` defines them for the namespaced XRC claim",
+    "topic": "XRD",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "When using Upjet-based providers, how are complex types and nested structs handled between Terraform schemas and Crossplane Go types?",
+    "options": [
+      "Upjet automatically generates conversion code between Terraform runtime structs and Kubernetes CRD OpenAPI schemas",
+      "They must be manually converted using complex Composition Functions in Python",
+      "Nested structs are unsupported and cause runtime panics",
+      "Terraform schemas are ignored entirely in favor of native Go structs"
+    ],
+    "correctAnswer": "Upjet automatically generates conversion code between Terraform runtime structs and Kubernetes CRD OpenAPI schemas",
+    "topic": "Providers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does Crossplane implement leader election for its provider controllers to ensure high availability?",
+    "options": [
+      "Using Kubernetes Lease objects in the coordination.k8s.io API group",
+      "Using an external Redis locking cluster",
+      "Using Raft consensus protocol running across provider pods",
+      "Leader election is not supported; running multiple replicas will cause race conditions"
+    ],
+    "correctAnswer": "Using Kubernetes Lease objects in the coordination.k8s.io API group",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of `CompositionValidation` or dry-run validation in Crossplane?",
+    "options": [
+      "To validate compositions and composition functions against test composite resources before cluster deployment",
+      "To test cloud provider API uptime without creating resources",
+      "To validate Kubernetes node resource capacity",
+      "To check Helm chart syntax before installation"
+    ],
+    "correctAnswer": "To validate compositions and composition functions against test composite resources before cluster deployment",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Explain how `ConnectionDetails` mapping works in a Composition when merging secrets from multiple managed resources.",
+    "options": [
+      "Connection secret keys can be renamed, filtered, or combined using connection secret publishing rules in the composition",
+      "Secrets are concatenated blindly into a single binary string",
+      "Only the first managed resource's secret is retained; others are dropped",
+      "Connection secrets cannot be merged across multiple resources"
+    ],
+    "correctAnswer": "Connection secret keys can be renamed, filtered, or combined using connection secret publishing rules in the composition",
+    "topic": "Secrets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is an `EnvironmentConfig` selector used for in advanced Crossplane compositions?",
+    "options": [
+      "To dynamically select environment configuration objects based on labels matching the composite resource or context",
+      "To select AWS environment regions based on latency",
+      "To pick container runtime environments for pod execution",
+      "To choose Git branching strategies"
+    ],
+    "correctAnswer": "To dynamically select environment configuration objects based on labels matching the composite resource or context",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How do Crossplane Providers handle late-initialization of fields not specified in the desired manifest but populated by the cloud provider?",
+    "options": [
+      "The controller populates those observed fields into the managed resource spec or status so subsequent reconciliations remain stable",
+      "The controller immediately deletes the resource because the manifest didn't match",
+      "The controller throws a validation error for unexpected fields",
+      "Late initialization is not supported; unmanaged fields cause endless reconciliation loops"
+    ],
+    "correctAnswer": "The controller populates those observed fields into the managed resource spec or status so subsequent reconciliations remain stable",
+    "topic": "Managed Resources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the internal purpose of `ManagedReconciler` in `crossplane-runtime`?",
+    "options": [
+      "It implements the standard observe, create, update, delete (CUD) control loop lifecycle for external cloud APIs",
+      "It reconciles Kubernetes Deployment replicas with pod statuses",
+      "It manages cross-cluster networking peering",
+      "It syncs Git repositories with Kubernetes manifests"
+    ],
+    "correctAnswer": "It implements the standard observe, create, update, delete (CUD) control loop lifecycle for external cloud APIs",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How can you implement custom business logic or validation before a Composition creates managed resources?",
+    "options": [
+      "By using Composition Functions that inspect, validate, and reject or modify the desired state programmatically",
+      "By writing custom admission webhooks in C++",
+      "By modifying the Kubernetes kube-apiserver source code",
+      "By adding bash scripts inside the ProviderConfig"
+    ],
+    "correctAnswer": "By using Composition Functions that inspect, validate, and reject or modify the desired state programmatically",
+    "topic": "Composition Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the role of `ProviderRevision` garbage collection in Crossplane?",
+    "options": [
+      "To automatically prune old, inactive provider revision CustomResources and their associated Deployments when a provider is upgraded",
+      "To clean up unused cloud provider virtual machines",
+      "To delete orphaned Kubernetes secrets",
+      "To remove old container images from the node cache"
+    ],
+    "correctAnswer": "To automatically prune old, inactive provider revision CustomResources and their associated Deployments when a provider is upgraded",
+    "topic": "Providers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "In Crossplane, what is a `CompositionRevision` and why is it immutable?",
+    "options": [
+      "A versioned snapshot of a Composition created when an XRD or Composition changes, ensuring existing XRs continue using their exact compilation rules",
+      "A read-only backup of cloud provider database snapshots",
+      "An encrypted log of composition error messages",
+      "A compiled binary of a Composition Function"
+    ],
+    "correctAnswer": "A versioned snapshot of a Composition created when an XRD or Composition changes, ensuring existing XRs continue using their exact compilation rules",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does `crossplane-runtime` handle external secret stores like HashiCorp Vault instead of Kubernetes Secrets?",
+    "options": [
+      "Through `StoreConfig` resources configured with a Vault plugin backend to write connection details directly to Vault",
+      "By mounting Vault token files into the provider container",
+      "By converting Vault secrets into base64 Kubernetes ConfigMaps",
+      "Vault integration is natively unsupported by Crossplane"
+    ],
+    "correctAnswer": "Through `StoreConfig` resources configured with a Vault plugin backend to write connection details directly to Vault",
+    "topic": "Secrets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What happens during a Crossplane Composite Resource deletion if `spec.deletionPolicy` on a managed resource is set to `Orphan`, but the XR itself is deleted?",
+    "options": [
+      "The XR and its claim are deleted, but the managed resource and actual cloud infrastructure remain intact and unmanaged",
+      "The deletion fails because orphaned resources block XR deletion",
+      "The cloud infrastructure is immediately destroyed despite the policy",
+      "The managed resource is moved to a quarantine namespace"
+    ],
+    "correctAnswer": "The XR and its claim are deleted, but the managed resource and actual cloud infrastructure remain intact and unmanaged",
+    "topic": "Managed Resources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How do Composition Functions handle state passing between multiple functions in a pipeline?",
+    "options": [
+      "Each function receives the current observed state and desired state, applies mutations, and passes the updated desired state to the next function in the gRPC stream",
+      "Functions communicate via shared environment variables in the pod",
+      "Functions write temporary files to an ephemeral volume",
+      "Functions execute in parallel without passing state between them"
+    ],
+    "correctAnswer": "Each function receives the current observed state and desired state, applies mutations, and passes the updated desired state to the next function in the gRPC stream",
+    "topic": "Composition Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the significance of the `crossplane.io/composition-update-policy` annotation on a Composite Resource?",
+    "options": [
+      "It determines whether the XR automatically updates to the latest compatible Composition revision or remains pinned to its current revision",
+      "It controls whether provider packages auto-update to newer patch versions",
+      "It sets the timeout for composition reconciliation loops",
+      "It toggles between patch-based compositions and function-based compositions"
+    ],
+    "correctAnswer": "It determines whether the XR automatically updates to the latest compatible Composition revision or remains pinned to its current revision",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How can you debug a failing Composition Function that runs as an external gRPC container?",
+    "options": [
+      "Check the function container's stderr logs and inspect the function trace returned in the Composite Resource status conditions",
+      "Attach an interactive debugger via SSH to the cloud provider host",
+      "Run `kubectl debug` on the Crossplane CLI binary",
+      "Inspect the etcd database using sqlite3"
+    ],
+    "correctAnswer": "Check the function container's stderr logs and inspect the function trace returned in the Composite Resource status conditions",
+    "topic": "Composition Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the function of `patches` with type `PatchToPatch` or complex patch transforms using `transforms: [{type: \"map\"}]`?",
+    "options": [
+      "To map specific input values from a composite field to completely different output values based on a dictionary mapping table",
+      "To translate YAML syntax into JSON syntax",
+      "To route network packets between cloud VPCs",
+      "To map Kubernetes RBAC roles to cloud IAM policies"
+    ],
+    "correctAnswer": "To map specific input values from a composite field to completely different output values based on a dictionary mapping table",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "Explain how Crossplane handles multi-cluster control planes where a central management cluster provisions resources in spoke clusters.",
+    "options": [
+      "By using provider-kubernetes pointing to kubeconfig secrets of spoke clusters to manage native or custom resources remotely",
+      "By running a complete Crossplane installation inside every pod",
+      "By tunneling API requests through SSH port forwarding",
+      "Multi-cluster provisioning is natively impossible in Crossplane"
+    ],
+    "correctAnswer": "By using provider-kubernetes pointing to kubeconfig secrets of spoke clusters to manage native or custom resources remotely",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of `spec.providerRef` in a Managed Resource?",
+    "options": [
+      "To explicitly reference a specific ProviderConfig resource to be used for authenticating and communicating with the cloud API",
+      "To reference the parent Terraform module configuration",
+      "To point to the container image registry for the provider",
+      "To link the managed resource to a Kubernetes Node"
+    ],
+    "correctAnswer": "To explicitly reference a specific ProviderConfig resource to be used for authenticating and communicating with the cloud API",
+    "topic": "Providers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does `crossplane-runtime` implement optimistic concurrency control during resource updates?",
+    "options": [
+      "Using Kubernetes metadata resource versions (`resourceVersion`) to prevent race conditions and concurrent update conflicts",
+      "By locking the entire etcd database during reconciliation",
+      "Using distributed file locks on shared volumes",
+      "Concurrency control is not implemented in Crossplane"
+    ],
+    "correctAnswer": "Using Kubernetes metadata resource versions (`resourceVersion`) to prevent race conditions and concurrent update conflicts",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the role of `XRD` validation rules (CEL - Common Expression Language) in Crossplane v1.14+?",
+    "options": [
+      "To define custom validation constraints and CEL expressions directly in the XRD schema to validate composite resource specs before creation",
+      "To compile Go functions into WebAssembly for execution",
+      "To encrypt connection secrets using AES-256",
+      "To optimize cloud provider cost calculations"
+    ],
+    "correctAnswer": "To define custom validation constraints and CEL expressions directly in the XRD schema to validate composite resource specs before creation",
+    "topic": "XRD",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How do you handle conditional creation of resources within a traditional patch-and-transform Composition?",
+    "options": [
+      "Using `spec.resources[].readinessChecks` and CEL-based conditional inclusion or patch policies if supported by composition features",
+      "By writing bash `if/else` statements inside YAML comments",
+      "Conditional resource creation is impossible in patch-and-transform mode",
+      "By restarting the Crossplane pod with different environment variables"
+    ],
+    "correctAnswer": "Using `spec.resources[].readinessChecks` and CEL-based conditional inclusion or patch policies if supported by composition features",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the exact sequence of events when a user applies a Crossplane Claim (XRC)?",
+    "options": [
+      "Claim is created -> Crossplane instantiates the corresponding Composite Resource (XR) -> XR Composition creates Managed Resources -> Providers reconcile external infrastructure",
+      "Managed Resources are created first -> Claim validates them -> XR is generated",
+      "Cloud provider creates the resources -> Claim syncs back to Kubernetes -> XR is deleted",
+      "XRD validates the claim -> Helm chart installs the provider -> Pods restart"
+    ],
+    "correctAnswer": "Claim is created -> Crossplane instantiates the corresponding Composite Resource (XR) -> XR Composition creates Managed Resources -> Providers reconcile external infrastructure",
+    "topic": "Compositions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "What is the purpose of `spec.runtimeConfigRef` in Crossplane Package installs (Provider or Configuration)?",
+    "options": [
+      "To reference a RuntimeConfig object that customizes the deployment parameters (like service accounts or RBAC) of the package controller",
+      "To configure cloud provider runtime regions",
+      "To set Go garbage collection limits for the cluster",
+      "To define container image pull secrets"
+    ],
+    "correctAnswer": "To reference a RuntimeConfig object that customizes the deployment parameters (like service accounts or RBAC) of the package controller",
+    "topic": "Packages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Crossplane",
+    "question": "How does Crossplane manage schema version upgrades for CustomResourceDefinitions (CRDs) in Providers?",
+    "options": [
+      "Through conversion webhooks and CRD version upgrades managed by package revisions during provider updates",
+      "By manually editing the etcd database keys",
+      "By deleting all existing managed resources and recreating them",
+      "Schema upgrades are automatically blocked to prevent data loss"
+    ],
+    "correctAnswer": "Through conversion webhooks and CRD version upgrades managed by package revisions during provider updates",
+    "topic": "Providers",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

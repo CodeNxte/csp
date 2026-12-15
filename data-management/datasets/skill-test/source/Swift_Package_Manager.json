@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the name of the manifest file used by Swift Package Manager?",
+    "options": [
+      "Package.json",
+      "Package.swift",
+      "Podfile",
+      "Cartfile"
+    ],
+    "correctAnswer": "Package.swift",
+    "topic": "Manifest",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which command is used to initialize a new library package in Swift?",
+    "options": [
+      "swift package init --type library",
+      "swift init lib",
+      "spm create library",
+      "swift build --new"
+    ],
+    "correctAnswer": "swift package init --type library",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which directory is the default location for source files in a Swift package?",
+    "options": [
+      "Sources",
+      "Src",
+      "Classes",
+      "Swift"
+    ],
+    "correctAnswer": "Sources",
+    "topic": "Directory Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which directory is the default location for test files in a Swift package?",
+    "options": [
+      "Tests",
+      "Spec",
+      "UnitTests",
+      "SourceTests"
+    ],
+    "correctAnswer": "Tests",
+    "topic": "Directory Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the name of the file where SwiftPM locks exact dependency versions?",
+    "options": [
+      "Package.resolved",
+      "Package.lock",
+      "Podfile.lock",
+      "Cartfile.resolved"
+    ],
+    "correctAnswer": "Package.resolved",
+    "topic": "Dependencies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which Swift command compiles a Swift package?",
+    "options": [
+      "swift build",
+      "swift compile",
+      "swift make",
+      "swift run"
+    ],
+    "correctAnswer": "swift build",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which Swift command executes an executable product defined in a package?",
+    "options": [
+      "swift run",
+      "swift execute",
+      "swift start",
+      "swift launch"
+    ],
+    "correctAnswer": "swift run",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which Swift command runs the unit tests in a package?",
+    "options": [
+      "swift test",
+      "swift check",
+      "swift unit",
+      "swift run tests"
+    ],
+    "correctAnswer": "swift test",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the minimum required Swift toolchain version declaration in a Package.swift file called?",
+    "options": [
+      "swift-tools-version",
+      "swift-version",
+      "tools-version",
+      "package-version"
+    ],
+    "correctAnswer": "swift-tools-version",
+    "topic": "Manifest",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How is the minimum tools version specified at the top of a Package.swift file?",
+    "options": [
+      "// swift-tools-version:5.5",
+      "#swift-tools-version 5.5",
+      "version = 5.5",
+      "tools(5.5)"
+    ],
+    "correctAnswer": "// swift-tools-version:5.5",
+    "topic": "Manifest",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which command cleans the build artifacts of a Swift package?",
+    "options": [
+      "swift package clean",
+      "swift clean",
+      "swift remove build",
+      "swift package reset"
+    ],
+    "correctAnswer": "swift package clean",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What parameter is passed to `swift package init` to create an executable instead of a library?",
+    "options": [
+      "--type executable",
+      "--executable",
+      "--bin",
+      "--app"
+    ],
+    "correctAnswer": "--type executable",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which property in Package.swift defines the name of the package?",
+    "options": [
+      "name",
+      "packageName",
+      "title",
+      "moduleName"
+    ],
+    "correctAnswer": "name",
+    "topic": "Manifest",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What type is used to declare products in a Package.swift manifest?",
+    "options": [
+      "Product",
+      "Package.Product",
+      "Target",
+      "Dependency"
+    ],
+    "correctAnswer": "Product",
+    "topic": "Manifest",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What type is used to declare targets in a Package.swift manifest?",
+    "options": [
+      "Target",
+      "Module",
+      "SourceTarget",
+      "PackageTarget"
+    ],
+    "correctAnswer": "Target",
+    "topic": "Manifest",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which argument in a target definition specifies its dependencies on other targets or products?",
+    "options": [
+      "dependencies",
+      "needs",
+      "imports",
+      "links"
+    ],
+    "correctAnswer": "dependencies",
+    "topic": "Targets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What type of product can be defined to produce a command-line tool or application?",
+    "options": [
+      ".executable",
+      ".library",
+      ".binary",
+      ".plugin"
+    ],
+    "correctAnswer": ".executable",
+    "topic": "Products",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What type of product is typically shared as reusable code across packages?",
+    "options": [
+      ".library",
+      ".executable",
+      ".binary",
+      ".module"
+    ],
+    "correctAnswer": ".library",
+    "topic": "Products",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which command updates local dependencies to their latest allowed versions?",
+    "options": [
+      "swift package update",
+      "swift update",
+      "swift package refresh",
+      "swift upgrade"
+    ],
+    "correctAnswer": "swift package update",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Where are cached packages typically stored locally on macOS by default?",
+    "options": [
+      "~/.swiftpm",
+      "~/Library/Caches/org.swift.swiftpm",
+      "~/Documents/SwiftPM",
+      "/usr/local/swiftpm"
+    ],
+    "correctAnswer": "~/Library/Caches/org.swift.swiftpm",
+    "topic": "Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which command generates an Xcode project from a Swift package?",
+    "options": [
+      "swift package generate-xcodeproj",
+      "swift xcode",
+      "swift package xcode",
+      "swift generate project"
+    ],
+    "correctAnswer": "swift package generate-xcodeproj",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Can Swift Package Manager be used directly within Xcode without generating an xcodeproj file?",
+    "options": [
+      "Yes, Xcode integrates SwiftPM natively",
+      "No, an xcodeproj is always required",
+      "Only via third-party plugins",
+      "Only on Linux"
+    ],
+    "correctAnswer": "Yes, Xcode integrates SwiftPM natively",
+    "topic": "Xcode Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which file should generally be committed to version control to ensure deterministic builds across a team?",
+    "options": [
+      "Package.resolved",
+      ".build/",
+      "Package.swift.bak",
+      "DerivedData/"
+    ],
+    "correctAnswer": "Package.resolved",
+    "topic": "Dependencies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which file should generally be ignored in version control (added to .gitignore)?",
+    "options": [
+      ".build",
+      "Package.swift",
+      "Package.resolved",
+      "Sources/"
+    ],
+    "correctAnswer": ".build",
+    "topic": "Directory Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the standard name of the module that includes test utilities for a package target named 'MyLibrary'?",
+    "options": [
+      "MyLibraryTests",
+      "MyLibrarySpec",
+      "TestMyLibrary",
+      "MyLibrary-Test"
+    ],
+    "correctAnswer": "MyLibraryTests",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What macro or import is standard for writing unit tests in Swift packages?",
+    "options": [
+      "import XCTest",
+      "import SwiftTest",
+      "import TestingFramework",
+      "import UnitTesting"
+    ],
+    "correctAnswer": "import XCTest",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which command displays the resolved dependency graph in text format?",
+    "options": [
+      "swift package dump-package",
+      "swift package show-dependencies",
+      "swift package graph",
+      "swift dependencies list"
+    ],
+    "correctAnswer": "swift package show-dependencies",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What format is the `swift package dump-package` output returned in?",
+    "options": [
+      "JSON",
+      "XML",
+      "YAML",
+      "Plist"
+    ],
+    "correctAnswer": "JSON",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which of the following is a valid target type in a Swift package besides executable and library?",
+    "options": [
+      ".systemLibrary",
+      ".application",
+      ".framework",
+      ".bundle"
+    ],
+    "correctAnswer": ".systemLibrary",
+    "topic": "Targets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you specify a dependency version requirement that allows any version up to the next major version?",
+    "options": [
+      ".upToNextMajor(from: \"1.0.0\")",
+      ".exact(\"1.0.0\")",
+      ".branch(\"main\")",
+      ".revision(\"abc1234\")"
+    ],
+    "correctAnswer": ".upToNextMajor(from: \"1.0.0\")",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What does the `.upToNextMinor(from:)` version requirement allow?",
+    "options": [
+      "Patches updates only, keeping minor and major versions fixed",
+      "Minor and patch updates, keeping major version fixed",
+      "Any update up to the next major version",
+      "Only exact version matches"
+    ],
+    "correctAnswer": "Minor and patch updates, keeping major version fixed",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you define a conditional dependency for a target that only applies on macOS?",
+    "options": [
+      ".target(name: \"MyTarget\", dependencies: [.product(name: \"Foo\", package: \"Foo\", condition: .when(platforms: [.macOS]))])",
+      ".target(name: \"MyTarget\", dependencies: [\"Foo\"], if: .macOS)",
+      ".target(name: \"MyTarget\", dependencies: [\"Foo\"], platforms: [.macOS])",
+      ".target(name: \"MyTarget\", dependencies: [(\"Foo\", .macOS)])"
+    ],
+    "correctAnswer": ".target(name: \"MyTarget\", dependencies: [.product(name: \"Foo\", package: \"Foo\", condition: .when(platforms: [.macOS]))])",
+    "topic": "Conditional Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which Package.swift API specifies the platforms (like iOS 15, macOS 12) supported by a package?",
+    "options": [
+      "platforms",
+      "supportedPlatforms",
+      "deploymentTargets",
+      "osVersions"
+    ],
+    "correctAnswer": "platforms",
+    "topic": "Manifest",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the correct syntax for declaring supported platforms in Package.swift?",
+    "options": [
+      "platforms: [.iOS(.v15), .macOS(.v12)]",
+      "supportedPlatforms: [.iOS(\"15.0\")]",
+      "targets: [.platform(.iOS_15)]",
+      "os: [.iOS = \"15.0\"]"
+    ],
+    "correctAnswer": "platforms: [.iOS(.v15), .macOS(.v12)]",
+    "topic": "Manifest",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you declare a binary target pointing to a remote XCFramework zip archive?",
+    "options": [
+      ".binaryTarget(name: \"MyBin\", url: \"https://example.com/bin.zip\", checksum: \"abc123...\")",
+      ".binaryTarget(name: \"MyBin\", path: \"path/to/bin.xcframework\")",
+      ".binaryTarget(name: \"MyBin\", remote: \"https://example.com/bin.zip\")",
+      ".xcframework(name: \"MyBin\", url: \"...\")"
+    ],
+    "correctAnswer": ".binaryTarget(name: \"MyBin\", url: \"https://example.com/bin.zip\", checksum: \"abc123...\")",
+    "topic": "Binary Targets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is required when adding a remote binary target in Swift Package Manager?",
+    "options": [
+      "A cryptographic SHA256 checksum",
+      "An RSA signature",
+      "A public GPG key",
+      "An Apple Developer certificate fingerprint"
+    ],
+    "correctAnswer": "A cryptographic SHA256 checksum",
+    "topic": "Binary Targets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How can you specify a local path dependency in Package.swift?",
+    "options": [
+      ".package(path: \"../MyLocalPackage\")",
+      ".package(url: \"file://../MyLocalPackage\")",
+      ".localPackage(name: \"Foo\", path: \"..\")",
+      ".package(local: \"../MyLocalPackage\")"
+    ],
+    "correctAnswer": ".package(path: \"../MyLocalPackage\")",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which target property allows you to include non-source assets (like images, plists, or JSON files) in your package?",
+    "options": [
+      "resources",
+      "assets",
+      "exclude",
+      "publicHeadersPath"
+    ],
+    "correctAnswer": "resources",
+    "topic": "Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What resource processing rule copies a resource file into the bundle as-is without optimization?",
+    "options": [
+      ".process",
+      ".copy",
+      ".exclude",
+      ".omit"
+    ],
+    "correctAnswer": ".copy",
+    "topic": "Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you access package-bundled resources in code in a Swift package?",
+    "options": [
+      "Bundle.module",
+      "Bundle.main",
+      "Bundle(for: type(of: self))",
+      "Bundle.current"
+    ],
+    "correctAnswer": "Bundle.module",
+    "topic": "Resources",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you exclude a specific file or directory from being treated as part of a target?",
+    "options": [
+      "exclude: [\"SupportingFiles\"]",
+      "ignore: [\"SupportingFiles\"]",
+      "skip: [\"SupportingFiles\"]",
+      "private: [\"SupportingFiles\"]"
+    ],
+    "correctAnswer": "exclude: [\"SupportingFiles\"]",
+    "topic": "Targets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the purpose of target parameter `publicHeadersPath`?",
+    "options": [
+      "To specify the directory containing public C/C++/Objective-C header files",
+      "To specify where compiled Swift modules are exported",
+      "To locate public Swift source files",
+      "To configure header doc generation"
+    ],
+    "correctAnswer": "To specify the directory containing public C/C++/Objective-C header files",
+    "topic": "Interoperability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you add custom Swift compiler flags to a target in Package.swift?",
+    "options": [
+      "swiftSettings: [.define(\"DEBUG\"), .unsafeFlags([\"-Xswiftc\", \"-O\"])]",
+      "compilerFlags: [\"-O\"]",
+      "flags: [.swift(\"-O\")]",
+      "settings: [CompilerFlag(\"-O\")]"
+    ],
+    "correctAnswer": "swiftSettings: [.define(\"DEBUG\"), .unsafeFlags([\"-Xswiftc\", \"-O\"])]",
+    "topic": "Compiler Settings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is a Swift Package plugin introduced in Swift 5.6 used for?",
+    "options": [
+      "Automating tasks like code generation, linting, or custom build actions",
+      "Managing package network requests",
+      "Defining UI components",
+      "Packaging iOS apps for App Store submission"
+    ],
+    "correctAnswer": "Automating tasks like code generation, linting, or custom build actions",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which product type is used to declare a Swift Package Command or Build Tool plugin?",
+    "options": [
+      ".plugin",
+      ".command",
+      ".tool",
+      ".automation"
+    ],
+    "correctAnswer": ".plugin",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you run a custom package plugin from the command line?",
+    "options": [
+      "swift package <plugin-name>",
+      "swift run plugin <plugin-name>",
+      "swift plugin execute <plugin-name>",
+      "swift exec <plugin-name>"
+    ],
+    "correctAnswer": "swift package <plugin-name>",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What environment variable can override the default package cache location?",
+    "options": [
+      "SWIFT_PACKAGE_CACHE_PATH",
+      "SPM_CACHE_DIR",
+      "SWIFT_REMOTES_CACHE",
+      "PACKAGE_MANAGER_CACHE"
+    ],
+    "correctAnswer": "SWIFT_PACKAGE_CACHE_PATH",
+    "topic": "Environment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How can you disable network access during a `swift build` or `swift test` invocation?",
+    "options": [
+      "--disable-sandbox",
+      "--offline",
+      "--no-net",
+      "--local-only"
+    ],
+    "correctAnswer": "--offline",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What version constraint format allows any version greater than or equal to a specific version?",
+    "options": [
+      ".from(\"1.2.3\")",
+      ".atLeast(\"1.2.3\")",
+      ".minimum(\"1.2.3\")",
+      ".upToNextMajor(from: \"1.2.3\")"
+    ],
+    "correctAnswer": ".from(\"1.2.3\")",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you point to a specific Git branch for a package dependency?",
+    "options": [
+      ".branch(\"develop\")",
+      ".git(branch: \"develop\")",
+      ".tag(\"develop\")",
+      ".ref(\"refs/heads/develop\")"
+    ],
+    "correctAnswer": ".branch(\"develop\")",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you point to a specific Git commit hash for a package dependency?",
+    "options": [
+      ".revision(\"e3b0c44...\")",
+      ".commit(\"e3b0c44...\")",
+      ".hash(\"e3b0c44...\")",
+      ".sha(\"e3b0c44...\")"
+    ],
+    "correctAnswer": ".revision(\"e3b0c44...\")",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the primary purpose of a `.systemLibrary` target?",
+    "options": [
+      "To bridge a C library installed on the host system via pkg-config or header search paths",
+      "To link Foundation or UIKit automatically",
+      "To run shell scripts on the host system",
+      "To download precompiled binaries from Homebrew"
+    ],
+    "correctAnswer": "To bridge a C library installed on the host system via pkg-config or header search paths",
+    "topic": "Interoperability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What file must accompany a `.systemLibrary` target to define how system headers are located?",
+    "options": [
+      "module.map",
+      "system.json",
+      "pkg-config.txt",
+      "headers.plist"
+    ],
+    "correctAnswer": "module.map",
+    "topic": "Interoperability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which parameter in Package.swift allows you to specify custom search paths for package dependencies in enterprise environments?",
+    "options": [
+      "Identified via Netrc or custom registries; CLI flags like --package-path or mirror settings",
+      "registry-config.json",
+      "mirrors file or swift package-registry configuration",
+      "config.swift"
+    ],
+    "correctAnswer": "mirrors file or swift package-registry configuration",
+    "topic": "Enterprise",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How can you specify linker settings for a target in Package.swift?",
+    "options": [
+      "linkerSettings: [.linkedLibrary(\"sqlite3\")]",
+      "link: [\"sqlite3\"]",
+      "linker: [.system(\"sqlite3\")]",
+      "linkSettings: [.library(\"sqlite3\")]"
+    ],
+    "correctAnswer": "linkerSettings: [.linkedLibrary(\"sqlite3\")]",
+    "topic": "Linker Settings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Which command checks out and resolves dependencies without building the package?",
+    "options": [
+      "swift package resolve",
+      "swift package fetch",
+      "swift package install",
+      "swift resolve"
+    ],
+    "correctAnswer": "swift package resolve",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the role of the PackageDescription module?",
+    "options": [
+      "It provides the DSL structures and APIs used to write the Package.swift manifest",
+      "It defines all standard library collections",
+      "It provides Xcode UI rendering for packages",
+      "It compiles Swift source files into object code"
+    ],
+    "correctAnswer": "It provides the DSL structures and APIs used to write the Package.swift manifest",
+    "topic": "Manifest",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you specify a custom source directory for a target instead of the default 'Sources/TargetName'?",
+    "options": [
+      "path: \"CustomSourcePath/TargetName\"",
+      "sources: \"CustomSourcePath\"",
+      "directory: \"CustomSourcePath\"",
+      "srcPath: \"CustomSourcePath\""
+    ],
+    "correctAnswer": "path: \"CustomSourcePath/TargetName\"",
+    "topic": "Targets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "When developing a package with multiple targets, can target A depend on a test target B?",
+    "options": [
+      "No, targets cannot depend on test targets",
+      "Yes, if test target B is marked public",
+      "Yes, using .testDependency",
+      "Only if both are executable targets"
+    ],
+    "correctAnswer": "No, targets cannot depend on test targets",
+    "topic": "Targets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How does SwiftPM handle diamond dependency conflicts (two dependencies requiring different minor versions of the same transitive dependency)?",
+    "options": [
+      "It resolves to the highest version satisfying the constraints according to semantic versioning rules",
+      "It fails the build immediately",
+      "It compiles both versions into separate namespaces",
+      "It prompts the user interactively during every build"
+    ],
+    "correctAnswer": "It resolves to the highest version satisfying the constraints according to semantic versioning rules",
+    "topic": "Dependency Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What mechanism does SwiftPM use to verify the integrity of downloaded zip archives for binary targets or registry packages?",
+    "options": [
+      "SHA256 cryptographic checksum verification",
+      "MD5 hash verification",
+      "RSA digital signatures verified against Apple root CA",
+      "Code signing identity verification via Keychain"
+    ],
+    "correctAnswer": "SHA256 cryptographic checksum verification",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "In a Package.swift file using tools-version 5.8+, how can you declare package collections configuration or package access credentials?",
+    "options": [
+      "Package collections configuration and authentication are handled via global CLI config files (~/.swift/config.json or ~/.swiftpm/credentials) rather than direct manifest properties",
+      "By setting `credentials: [...]` inside the Package initializer",
+      "By declaring `registryCredentials` in Package.swift",
+      "Through environment variables exclusively parsed by PackageDescription"
+    ],
+    "correctAnswer": "Package collections configuration and authentication are handled via global CLI config files (~/.swift/config.json or ~/.swiftpm/credentials) rather than direct manifest properties",
+    "topic": "Enterprise",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do Target dependency conditions (`condition: .when(...)`) behave when evaluating target-to-target dependencies within the same package?",
+    "options": [
+      "Conditional restrictions apply to product and target dependencies, ensuring platform-specific compilation constraints propagate correctly through the dependency graph",
+      "They are ignored for local targets and only apply to remote package dependencies",
+      "They cause a compilation error if used within the same package",
+      "They only apply when building via Xcode, not swift build"
+    ],
+    "correctAnswer": "Conditional restrictions apply to product and target dependencies, ensuring platform-specific compilation constraints propagate correctly through the dependency graph",
+    "topic": "Conditional Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the exact JSON structure version currently used in `Package.resolved` files (as of Swift 5.8+)?",
+    "options": [
+      "Version 3 (or Version 2 depending on Swift version, tracking pins and manifests)",
+      "Version 1",
+      "Version 5",
+      "Plist format"
+    ],
+    "correctAnswer": "Version 3 (or Version 2 depending on Swift version, tracking pins and manifests)",
+    "topic": "Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How can you inject custom build settings or compiler flags into a dependency package that you do not own?",
+    "options": [
+      "You cannot directly modify dependency manifests via local package overrides; instead, use patch files, local edits via swift package edit, or fork the dependency",
+      "By adding override flags in your root Package.swift under dependency settings",
+      "By setting SWIFT_FLAGS environment variable targeting the sub-package name",
+      "By editing Package.resolved directly"
+    ],
+    "correctAnswer": "You cannot directly modify dependency manifests via local package overrides; instead, use patch files, local edits via swift package edit, or fork the dependency",
+    "topic": "Advanced Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the effect of the `swift package edit <package-name>` command?",
+    "options": [
+      "It checks out the dependency as a mutable local checkout in the Packages directory, allowing direct edits",
+      "It opens the package in Xcode for debugging",
+      "It unlocks Package.resolved and removes version pinning",
+      "It converts a remote dependency into a binary target"
+    ],
+    "correctAnswer": "It checks out the dependency as a mutable local checkout in the Packages directory, allowing direct edits",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do Swift Package Manager plugins sandbox execution when running build-tool or command plugins?",
+    "options": [
+      "Plugins run in a strict sandbox denying arbitrary network and file system access unless explicitly granted permissions via command-line prompts or manifest declarations",
+      "Plugins run with root privileges on the host machine",
+      "Plugins have unrestricted access to the user's home directory",
+      "Plugins execute inside a Docker container managed by SwiftPM"
+    ],
+    "correctAnswer": "Plugins run in a strict sandbox denying arbitrary network and file system access unless explicitly granted permissions via command-line prompts or manifest declarations",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What protocol must a custom SE-0303 Command Plugin implement?",
+    "options": [
+      "CommandPlugin",
+      "SwiftPlugin",
+      "BuildToolPlugin",
+      "PackagePlugin"
+    ],
+    "correctAnswer": "CommandPlugin",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What protocol must a custom SE-0303 Build Tool Plugin implement?",
+    "options": [
+      "BuildToolPlugin",
+      "CommandPlugin",
+      "TargetPlugin",
+      "CompilationPlugin"
+    ],
+    "correctAnswer": "BuildToolPlugin",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "When creating a macro package (SE-0404 Swift Macros), what specialized target type is declared in Package.swift?",
+    "options": [
+      "macro(name:)",
+      "plugin(name:)",
+      "target(name: ...)",
+      "compilerPlugin(name:)"
+    ],
+    "correctAnswer": "macro(name:)",
+    "topic": "Macros",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Why must Swift Macros be defined in a separate target with specific dependencies (like SwiftSyntax)?",
+    "options": [
+      "Macros execute compile-time code generation using SwiftSyntax and must be built as a host-tool executable separate from client target code",
+      "Because SwiftPM prohibits macros in library targets due to binary size concerns",
+      "To allow Xcode to run unit tests on macro expansions locally",
+      "Because macro expansion requires Objective-C runtime bridging"
+    ],
+    "correctAnswer": "Macros execute compile-time code generation using SwiftSyntax and must be built as a host-tool executable separate from client target code",
+    "topic": "Macros",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How does SwiftPM handle custom package registries conforming to SE-0292 (Swift Package Registry Service)?",
+    "options": [
+      "It communicates with HTTP-based registry APIs for metadata lookup and source archive downloads, configured via config files",
+      "It pulls packages exclusively via git clone over HTTPS",
+      "It uses decentralized IPFS nodes to resolve package hashes",
+      "It indexes packages using local CocoaPods specs repositories"
+    ],
+    "correctAnswer": "It communicates with HTTP-based registry APIs for metadata lookup and source archive downloads, configured via config files",
+    "topic": "Registries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What command allows configuring a custom package registry URL in SwiftPM?",
+    "options": [
+      "swift package-registry set <registry-url>",
+      "swift config set registry <url>",
+      "swift registry add <url>",
+      "swift package config --registry <url>"
+    ],
+    "correctAnswer": "swift package-registry set <registry-url>",
+    "topic": "Registries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the behavior when a package dependency specifies a requirement using `.revision` and the upstream repository rewrites history (force pushes)?",
+    "options": [
+      "Dependency resolution may fail if the cached object database no longer contains the exact commit hash, requiring a clean fetch or cache reset",
+      "SwiftPM automatically updates the local commit pointer to match the new HEAD",
+      "SwiftPM ignores the remote change and uses local delta compression",
+      "Xcode automatically merges the rewritten history"
+    ],
+    "correctAnswer": "Dependency resolution may fail if the cached object database no longer contains the exact commit hash, requiring a clean fetch or cache reset",
+    "topic": "Dependency Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How can you force SwiftPM to resolve dependencies without using or updating the local shared cache (`--cache-path` or global cache)?",
+    "options": [
+      "Using CLI flags such as `--disable-local-cache` or configuring isolated scratch directories",
+      "By setting SWIFT_NO_CACHE=1 environment variable",
+      "By deleting the .git folder in the root package",
+      "By running swift build with --clean-caches"
+    ],
+    "correctAnswer": "Using CLI flags such as `--disable-local-cache` or configuring isolated scratch directories",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "In a complex multi-package workspace, what does `swift package unedit <package-name>` do?",
+    "options": [
+      "Reverts a mutable editable package checkout back to its original remote dependency reference managed in Package.resolved",
+      "Deletes the package from the local file system permanently",
+      "Commits and pushes local edits to the remote git repository",
+      "Unlinks the package from Xcode project settings"
+    ],
+    "correctAnswer": "Reverts a mutable editable package checkout back to its original remote dependency reference managed in Package.resolved",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the structural relationship between Swift workspaces (`Package.swift` with multiple local package paths or swift-workspace configurations) and Xcode workspaces (`.xcworkspace`)?",
+    "options": [
+      "Swift packages can contain multiple sub-packages or local paths, and Xcode natively interprets folder structures and Package.swift references without needing an .xcworkspace file for SPM coordination",
+      "Xcode workspaces are mandatory for any multi-package Swift project",
+      "SwiftPM generates a hidden .xcworkspace file inside every .build directory",
+      "Swift packages cannot reference other local packages unless wrapped in an xcworkspace"
+    ],
+    "correctAnswer": "Swift packages can contain multiple sub-packages or local paths, and Xcode natively interprets folder structures and Package.swift references without needing an .xcworkspace file for SPM coordination",
+    "topic": "Workspaces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How are custom target settings like `.unsafeFlags` evaluated by SwiftPM security policy?",
+    "options": [
+      "Unsafe flags disable certain compiler safety checks or allow arbitrary toolchain arguments, causing SwiftPM to emit warnings and restricting their use in published dependencies consumed by others",
+      "They are executed with administrator privileges during build",
+      "They automatically pass cryptographic verification if signed",
+      "They are only permitted when compiling on Linux"
+    ],
+    "correctAnswer": "Unsafe flags disable certain compiler safety checks or allow arbitrary toolchain arguments, causing SwiftPM to emit warnings and restricting their use in published dependencies consumed by others",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the significance of the `swift-tools-version` minor number (e.g., in `5.9`)?",
+    "options": [
+      "It dictates the minimum Swift compiler and PackageDescription API feature set required to parse and compile the Package.swift manifest",
+      "It specifies the exact runtime Swift version used for iOS app execution",
+      "It is purely informational and has no functional impact on compilation",
+      "It locks the minimum macOS version for package execution"
+    ],
+    "correctAnswer": "It dictates the minimum Swift compiler and PackageDescription API feature set required to parse and compile the Package.swift manifest",
+    "topic": "Manifest",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How does SwiftPM handle target name collisions across different remote packages in the dependency graph?",
+    "options": [
+      "SwiftPM enforces unique module naming across the entire dependency graph; duplicate target names among independent packages result in a resolution/compilation error",
+      "SwiftPM automatically prefixes colliding target names with the package name",
+      "SwiftPM allows duplicate names by scoping them entirely to their parent package namespace",
+      "It renames the conflicting target alphabetically"
+    ],
+    "correctAnswer": "SwiftPM enforces unique module naming across the entire dependency graph; duplicate target names among independent packages result in a resolution/compilation error",
+    "topic": "Target Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the purpose of Package Collections (SE-0291)?",
+    "options": [
+      "To curate and distribute collections of trusted Swift packages in JSON format for discoverability in IDEs and CLI",
+      "To bundle multiple packages into a single static archive file (.a)",
+      "To manage unit test collections across multiple repositories",
+      "To synchronize provisioning profiles for package signing"
+    ],
+    "correctAnswer": "To curate and distribute collections of trusted Swift packages in JSON format for discoverability in IDEs and CLI",
+    "topic": "Package Collections",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How do you add a package collection to SwiftPM via the command line?",
+    "options": [
+      "swift package-collection add <collection-url>",
+      "swift collection add <url>",
+      "swift package add-collection <url>",
+      "swift register collection <url>"
+    ],
+    "correctAnswer": "swift package-collection add <collection-url>",
+    "topic": "Package Collections",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What happens when a binary target XCFramework contains slices for simulator and device, and you compile for a catalyst target?",
+    "options": [
+      "SwiftPM selects the appropriate slice matching the target architecture and OS environment defined by the build settings, failing if the slice is missing",
+      "SwiftPM automatically strips simulator architectures for release builds",
+      "It falls back to a software emulation layer",
+      "Catalyst builds are unsupported by binary targets"
+    ],
+    "correctAnswer": "SwiftPM selects the appropriate slice matching the target architecture and OS environment defined by the build settings, failing if the slice is missing",
+    "topic": "Binary Targets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "Can a Swift package define multiple executables and multiple libraries simultaneously within the same `Package.swift` manifest?",
+    "options": [
+      "Yes, by defining multiple products and targets and wiring them together in the products and targets arrays",
+      "No, a package can only define either libraries or executables, never both",
+      "Only if separate Package.swift files are created in subdirectories",
+      "Only when targeting macOS, not Linux"
+    ],
+    "correctAnswer": "Yes, by defining multiple products and targets and wiring them together in the products and targets arrays",
+    "topic": "Manifest",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the architectural role of SwiftPM's `LLBuild` engine integration?",
+    "options": [
+      "LLBuild serves as the low-level build system core that executes dependency graphs, tracks file changes, and schedules parallel compilation tasks",
+      "LLBuild compiles Swift source code into LLVM bitcode directly",
+      "LLBuild manages cryptographic signatures for remote git repositories",
+      "LLBuild renders Xcode UI dependency trees"
+    ],
+    "correctAnswer": "LLBuild serves as the low-level build system core that executes dependency graphs, tracks file changes, and schedules parallel compilation tasks",
+    "topic": "Build System",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How does SwiftPM handle conditional compilation flags passed down to transitive dependencies?",
+    "options": [
+      "Target-specific Swift settings and compiler definitions do not automatically leak to transitive dependencies unless explicitly exposed or defined globally",
+      "Compiler flags automatically propagate to all upstream and downstream dependencies",
+      "Transitive dependencies override root package compiler flags",
+      "SwiftPM prohibits compiler flags in dependencies entirely"
+    ],
+    "correctAnswer": "Target-specific Swift settings and compiler definitions do not automatically leak to transitive dependencies unless explicitly exposed or defined globally",
+    "topic": "Compiler Settings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "What is the purpose of the `.perPlatform` or platform-specific condition checks in resource declarations or dependencies?",
+    "options": [
+      "To restrict inclusion or linkage of resources and dependencies to specific operating systems (like iOS, macOS, watchOS, tvOS, Linux, Windows)",
+      "To compile separate binaries for Intel and Apple Silicon architectures",
+      "To toggle optimization levels between debug and release",
+      "To enforce code signing on macOS only"
+    ],
+    "correctAnswer": "To restrict inclusion or linkage of resources and dependencies to specific operating systems (like iOS, macOS, watchOS, tvOS, Linux, Windows)",
+    "topic": "Conditional Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "If a package dependency specifies a requirement using `.exact(\"1.2.3\")`, how does SwiftPM handle patch releases on upstream?",
+    "options": [
+      "SwiftPM refuses to update or select any version other than 1.2.3, strictly enforcing exact matching",
+      "SwiftPM automatically upgrades to 1.2.4 if available",
+      "SwiftPM treats it as equivalent to .from(\"1.2.3\")",
+      "It triggers a warning and falls back to semantic version resolution"
+    ],
+    "correctAnswer": "SwiftPM refuses to update or select any version other than 1.2.3, strictly enforcing exact matching",
+    "topic": "Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Swift Package Manager",
+    "question": "How can you pass custom environment variables to a Swift Package Command Plugin during execution?",
+    "options": [
+      "Command plugins can inspect environment variables passed to the swift package CLI invocation or via plugin input parameters",
+      "By declaring environment variables inside Package.swift targets",
+      "Through Xcode scheme environment variables exclusively",
+      "Environment variables are stripped by the plugin sandbox"
+    ],
+    "correctAnswer": "Command plugins can inspect environment variables passed to the swift package CLI invocation or via plugin input parameters",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

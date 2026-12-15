@@ -1,0 +1,1990 @@
+[
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is Eloquent in Laravel?",
+    "options": [
+      "A template engine",
+      "An Object-Relational Mapper",
+      "A CSS framework",
+      "A package manager"
+    ],
+    "correctAnswer": "An Object-Relational Mapper",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to retrieve all records from an Eloquent model?",
+    "options": [
+      "get()",
+      "all()",
+      "fetch()",
+      "retrieve()"
+    ],
+    "correctAnswer": "all()",
+    "topic": "Retrieving Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What convention does Eloquent use for database table names by default?",
+    "options": [
+      "Singular PascalCase",
+      "Plural snake_case",
+      "Singular camelCase",
+      "Plural kebab-case"
+    ],
+    "correctAnswer": "Plural snake_case",
+    "topic": "Conventions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method retrieves a model by its primary key or throws an exception?",
+    "options": [
+      "find()",
+      "findOrFail()",
+      "getOrFail()",
+      "searchOrFail()"
+    ],
+    "correctAnswer": "findOrFail()",
+    "topic": "Retrieving Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the default primary key column name for Eloquent models?",
+    "options": [
+      "uuid",
+      "code",
+      "id",
+      "primary_key"
+    ],
+    "correctAnswer": "id",
+    "topic": "Conventions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you specify a custom table name for an Eloquent model?",
+    "options": [
+      "protected $table = 'name';",
+      "public $sql_table = 'name';",
+      "protected $db = 'name';",
+      "public $table_name = 'name';"
+    ],
+    "correctAnswer": "protected $table = 'name';",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to insert a new record into the database using Eloquent?",
+    "options": [
+      "save()",
+      "insert()",
+      "persist()",
+      "store()"
+    ],
+    "correctAnswer": "save()",
+    "topic": "Inserts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which Eloquent method creates and saves a new model in a single step?",
+    "options": [
+      "make()",
+      "create()",
+      "generate()",
+      "build()"
+    ],
+    "correctAnswer": "create()",
+    "topic": "Inserts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What property is used to define mass-assignable attributes on a model?",
+    "options": [
+      "$fillable",
+      "$guarded",
+      "$allow",
+      "$mass"
+    ],
+    "correctAnswer": "$fillable",
+    "topic": "Mass Assignment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What property is used to define attributes that should NOT be mass-assignable?",
+    "options": [
+      "$protected",
+      "$except",
+      "$guarded",
+      "$hidden"
+    ],
+    "correctAnswer": "$guarded",
+    "topic": "Mass Assignment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method updates an existing model instance?",
+    "options": [
+      "refresh()",
+      "save()",
+      "modify()",
+      "updateRecord()"
+    ],
+    "correctAnswer": "save()",
+    "topic": "Updates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method deletes an instance of an Eloquent model?",
+    "options": [
+      "remove()",
+      "destroy()",
+      "delete()",
+      "drop()"
+    ],
+    "correctAnswer": "delete()",
+    "topic": "Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How can you delete a model directly by its primary key without retrieving it first?",
+    "options": [
+      "User::remove($id)",
+      "User::destroy($id)",
+      "User::delete($id)",
+      "User::drop($id)"
+    ],
+    "correctAnswer": "User::destroy($id)",
+    "topic": "Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What trait enables soft deletes in Eloquent?",
+    "options": [
+      "HasDeletes",
+      "SoftDeletes",
+      "Removable",
+      "LogicalDelete"
+    ],
+    "correctAnswer": "SoftDeletes",
+    "topic": "Soft Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What column name does the SoftDeletes trait look for by default?",
+    "options": [
+      "deleted_at",
+      "removed_at",
+      "is_deleted",
+      "deleted"
+    ],
+    "correctAnswer": "deleted_at",
+    "topic": "Soft Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method adds a basic WHERE clause to an Eloquent query?",
+    "options": [
+      "filter()",
+      "where()",
+      "find()",
+      "match()"
+    ],
+    "correctAnswer": "where()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method returns the first record matching a query, or null?",
+    "options": [
+      "first()",
+      "get()",
+      "take()",
+      "single()"
+    ],
+    "correctAnswer": "first()",
+    "topic": "Retrieving Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you count the number of records matching an Eloquent query?",
+    "options": [
+      "size()",
+      "number()",
+      "count()",
+      "total()"
+    ],
+    "correctAnswer": "count()",
+    "topic": "Aggregates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method checks if any records exist for a given query?",
+    "options": [
+      "has()",
+      "exists()",
+      "check()",
+      "any()"
+    ],
+    "correctAnswer": "exists()",
+    "topic": "Aggregates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does the `firstOrFail()` method do if no record is found?",
+    "options": [
+      "Returns null",
+      "Throws a ModelNotFoundException",
+      "Returns false",
+      "Creates a new record"
+    ],
+    "correctAnswer": "Throws a ModelNotFoundException",
+    "topic": "Retrieving Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which property defines custom timestamps column names if they differ from created_at and updated_at?",
+    "options": [
+      "$timeColumns",
+      "$timestampNames",
+      "CREATED_AT and UPDATED_AT constants",
+      "$dates"
+    ],
+    "correctAnswer": "CREATED_AT and UPDATED_AT constants",
+    "topic": "Timestamps",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you disable automatic timestamps on an Eloquent model?",
+    "options": [
+      "public $timestamps = false;",
+      "protected $auto_timestamps = false;",
+      "public $time = false;",
+      "protected $useTimestamps = false;"
+    ],
+    "correctAnswer": "public $timestamps = false;",
+    "topic": "Timestamps",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which property is used to hide attributes from model JSON serialization?",
+    "options": [
+      "$private",
+      "$secret",
+      "$hidden",
+      "$secure"
+    ],
+    "correctAnswer": "$hidden",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which property is used to explicitly whitelist attributes for model JSON serialization?",
+    "options": [
+      "$show",
+      "$visible",
+      "$exposed",
+      "$public"
+    ],
+    "correctAnswer": "$visible",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you convert an Eloquent model instance directly to a JSON string?",
+    "options": [
+      "$model->json()",
+      "$model->toJson()",
+      "$model->stringify()",
+      "json_encode($model)"
+    ],
+    "correctAnswer": "$model->toJson()",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method appends values to model arrays and JSON that do not have a corresponding database column?",
+    "options": [
+      "$append",
+      "appends()",
+      "$appends",
+      "addAppends()"
+    ],
+    "correctAnswer": "$appends",
+    "topic": "Accessors & Mutators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the naming convention for an Eloquent accessor method in modern Laravel?",
+    "options": [
+      "getFooAttribute",
+      "fooAttribute",
+      "getCamelCaseAttribute",
+      "attributeFoo"
+    ],
+    "correctAnswer": "fooAttribute",
+    "topic": "Accessors & Mutators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to limit the number of results returned by an Eloquent query?",
+    "options": [
+      "take()",
+      "limit()",
+      "Both take() and limit()",
+      "setMax()"
+    ],
+    "correctAnswer": "Both take() and limit()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to skip a given number of results in a query?",
+    "options": [
+      "offset()",
+      "skip()",
+      "Both skip() and offset()",
+      "jump()"
+    ],
+    "correctAnswer": "Both skip() and offset()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you order the results of an Eloquent query?",
+    "options": [
+      "sort()",
+      "orderBy()",
+      "rank()",
+      "arrange()"
+    ],
+    "correctAnswer": "orderBy()",
+    "topic": "Querying",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method defines a one-to-one relationship in an Eloquent model?",
+    "options": [
+      "hasOne()",
+      "belongsTo()",
+      "references()",
+      "single()"
+    ],
+    "correctAnswer": "hasOne()",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method defines the inverse of a one-to-one or one-to-many relationship?",
+    "options": [
+      "hasOne()",
+      "inverseOf()",
+      "belongsTo()",
+      "parent()"
+    ],
+    "correctAnswer": "belongsTo()",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method defines a one-to-many relationship in an Eloquent model?",
+    "options": [
+      "hasMany()",
+      "hasMultiple()",
+      "manyToOne()",
+      "contains()"
+    ],
+    "correctAnswer": "hasMany()",
+    "topic": "Relationships",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to eager load relationships and prevent the N+1 query problem?",
+    "options": [
+      "load()",
+      "with()",
+      "include()",
+      "fetch()"
+    ],
+    "correctAnswer": "with()",
+    "topic": "Eager Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the primary benefit of eager loading relationships?",
+    "options": [
+      "Faster write speeds",
+      "Solving the N+1 query problem",
+      "Smaller database footprint",
+      "Automatic validation"
+    ],
+    "correctAnswer": "Solving the N+1 query problem",
+    "topic": "Eager Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method attaches a related model in a many-to-many relationship?",
+    "options": [
+      "connect()",
+      "link()",
+      "attach()",
+      "add()"
+    ],
+    "correctAnswer": "attach()",
+    "topic": "Many-to-Many",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method detaches a related model in a many-to-many relationship?",
+    "options": [
+      "disconnect()",
+      "remove()",
+      "detach()",
+      "unlink()"
+    ],
+    "correctAnswer": "detach()",
+    "topic": "Many-to-Many",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method syncs records in a many-to-many relationship, removing any not in the given array?",
+    "options": [
+      "update()",
+      "sync()",
+      "replace()",
+      "refresh()"
+    ],
+    "correctAnswer": "sync()",
+    "topic": "Many-to-Many",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you define a many-to-many relationship method in Eloquent?",
+    "options": [
+      "hasMany()",
+      "belongsToMany()",
+      "manyToMany()",
+      "crossJoin()"
+    ],
+    "correctAnswer": "belongsToMany()",
+    "topic": "Many-to-Many",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is a database scope in Eloquent used for?",
+    "options": [
+      "Defining database connections",
+      "Reusing query logic across models",
+      "Setting security policies",
+      "Managing migrations"
+    ],
+    "correctAnswer": "Reusing query logic across models",
+    "topic": "Query Scopes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you prefix local query scope method names within an Eloquent model?",
+    "options": [
+      "filterBy",
+      "scope",
+      "query",
+      "select"
+    ],
+    "correctAnswer": "scope",
+    "topic": "Query Scopes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to include soft-deleted models in a query result?",
+    "options": [
+      "withDeleted()",
+      "withTrashed()",
+      "includeDeleted()",
+      "restoreAll()"
+    ],
+    "correctAnswer": "withTrashed()",
+    "topic": "Soft Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method retrieves ONLY soft-deleted models in a query?",
+    "options": [
+      "onlyTrashed()",
+      "trashedOnly()",
+      "deleted()",
+      "archive()"
+    ],
+    "correctAnswer": "onlyTrashed()",
+    "topic": "Soft Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you restore a soft-deleted model instance?",
+    "options": [
+      "revive()",
+      "recover()",
+      "restore()",
+      "undo()"
+    ],
+    "correctAnswer": "restore()",
+    "topic": "Soft Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method permanently deletes a soft-deleted model from the database?",
+    "options": [
+      "remove()",
+      "forceDelete()",
+      "permanentDelete()",
+      "destroy()"
+    ],
+    "correctAnswer": "forceDelete()",
+    "topic": "Soft Deletes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which database connection property can be set on a model to use a non-default database?",
+    "options": [
+      "$connection",
+      "$db",
+      "$database",
+      "$server"
+    ],
+    "correctAnswer": "$connection",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the return type of an Eloquent `all()` method call?",
+    "options": [
+      "Illuminate\\Database\\Eloquent\\Collection",
+      "Array",
+      "StdClass",
+      "QueryBuilder"
+    ],
+    "correctAnswer": "Illuminate\\Database\\Eloquent\\Collection",
+    "topic": "Collections",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you specify a custom primary key name on an Eloquent model?",
+    "options": [
+      "protected $primaryKey = 'custom_id';",
+      "public $key = 'custom_id';",
+      "protected $id = 'custom_id';",
+      "public $primary = 'custom_id';"
+    ],
+    "correctAnswer": "protected $primaryKey = 'custom_id';",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What property defines whether the primary key is auto-incrementing?",
+    "options": [
+      "$incrementing",
+      "$autoIncrement",
+      "$auto",
+      "$keyType"
+    ],
+    "correctAnswer": "$incrementing",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What property defines the data type of the model's primary key?",
+    "options": [
+      "$keyType",
+      "$primaryType",
+      "$idType",
+      "$dataType"
+    ],
+    "correctAnswer": "$keyType",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of the `$casts` property in an Eloquent model?",
+    "options": [
+      "To convert attribute data types to common data types",
+      "To cast SQL exceptions",
+      "To perform database migrations",
+      "To cast models into collections"
+    ],
+    "correctAnswer": "To convert attribute data types to common data types",
+    "topic": "Attribute Casting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you define a custom accessor using Attribute classes (introduced in Laravel 9)?",
+    "options": [
+      "Protected function foo(): Attribute",
+      "Public function getFooAttribute()",
+      "Public function foo(): Attribute",
+      "Protected function attributeFoo()"
+    ],
+    "correctAnswer": "Public function foo(): Attribute",
+    "topic": "Accessors & Mutators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is a polymorphic relation in Eloquent?",
+    "options": [
+      "A relationship where a model can belong to more than one type of model on a single association",
+      "A relationship with multiple foreign keys",
+      "A database view mapped to a model",
+      "A model with multiple primary keys"
+    ],
+    "correctAnswer": "A relationship where a model can belong to more than one type of model on a single association",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method defines a polymorphic one-to-many relationship on the parent model?",
+    "options": [
+      "morphMany()",
+      "hasManyMorph()",
+      "morphTo()",
+      "morphOne()"
+    ],
+    "correctAnswer": "morphMany()",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method defines the inverse side of a polymorphic relationship?",
+    "options": [
+      "morphTo()",
+      "morphMany()",
+      "belongsToMorph()",
+      "morphInverse()"
+    ],
+    "correctAnswer": "morphTo()",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of model observers in Eloquent?",
+    "options": [
+      "To group event listeners for a model into a single class",
+      "To monitor database performance",
+      "To watch for live database changes via WebSockets",
+      "To handle database migrations"
+    ],
+    "correctAnswer": "To group event listeners for a model into a single class",
+    "topic": "Events & Observers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which Eloquent event fires right before a model is saved to the database (both create and update)?",
+    "options": [
+      "saving",
+      "creating",
+      "updating",
+      "storing"
+    ],
+    "correctAnswer": "saving",
+    "topic": "Events & Observers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How can you stop the execution of a save operation from inside a model event handler?",
+    "options": [
+      "return false;",
+      "throw new Exception()",
+      "break;",
+      "$model->cancel()"
+    ],
+    "correctAnswer": "return false;",
+    "topic": "Events & Observers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is a global scope in Eloquent?",
+    "options": [
+      "A constraint added to all queries for a given model automatically",
+      "A scope available across all models in the application",
+      "A database index optimization",
+      "A query executed in global database transaction"
+    ],
+    "correctAnswer": "A constraint added to all queries for a given model automatically",
+    "topic": "Query Scopes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you temporarily remove all global scopes from an Eloquent query?",
+    "options": [
+      "User::all()->removeScopes()",
+      "User::withoutGlobalScopes()->get()",
+      "User::ignoreScopes()->get()",
+      "User::global(false)->get()"
+    ],
+    "correctAnswer": "User::withoutGlobalScopes()->get()",
+    "topic": "Query Scopes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does the `firstOrCreate()` method do?",
+    "options": [
+      "Finds a record matching attributes, or instantiates without saving",
+      "Finds a record matching attributes, or creates and saves a new record",
+      "Throws an error if the record does not exist",
+      "Updates the record if found, or creates it if not"
+    ],
+    "correctAnswer": "Finds a record matching attributes, or creates and saves a new record",
+    "topic": "Retrieving / Creating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does the `updateOrCreate()` method do?",
+    "options": [
+      "Updates an existing record or creates a new one if it doesn't exist",
+      "Updates all records matching criteria",
+      "Updates a record and creates a backup",
+      "Creates a record and updates its timestamps"
+    ],
+    "correctAnswer": "Updates an existing record or creates a new one if it doesn't exist",
+    "topic": "Retrieving / Creating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you eager load nested relationships in Eloquent?",
+    "options": [
+      "User::with('posts.comments')->get()",
+      "User::with('posts')->with('comments')->get()",
+      "Both options are valid",
+      "User::withNested('posts', 'comments')->get()"
+    ],
+    "correctAnswer": "Both options are valid",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is constrained eager loading used for?",
+    "options": [
+      "Adding query constraints to the eager loaded relationship query",
+      "Limiting the total number of models loaded",
+      "Forcing lazy loading",
+      "Caching eager loaded queries"
+    ],
+    "correctAnswer": "Adding query constraints to the eager loaded relationship query",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to load relationships on an already existing model instance?",
+    "options": [
+      "with()",
+      "load()",
+      "fetch()",
+      "include()"
+    ],
+    "correctAnswer": "load()",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does the `has()` method do in Eloquent queries?",
+    "options": [
+      "Filters models based on the existence of relationship records",
+      "Checks if a column exists",
+      "Loads a relationship",
+      "Counts relationship records"
+    ],
+    "correctAnswer": "Filters models based on the existence of relationship records",
+    "topic": "Querying Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How can you filter models that have relationships with specific query conditions?",
+    "options": [
+      "whereHas()",
+      "filterHas()",
+      "hasWhere()",
+      "withWhere()"
+    ],
+    "correctAnswer": "whereHas()",
+    "topic": "Querying Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is a `has-many-through` relationship used for?",
+    "options": [
+      "Accessing distant relations via an intermediate relation",
+      "Joining three tables in a many-to-many relationship",
+      "Polymorphic many-to-many mappings",
+      "Caching relationship queries"
+    ],
+    "correctAnswer": "Accessing distant relations via an intermediate relation",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method defines a `has-many-through` relationship?",
+    "options": [
+      "hasManyThrough()",
+      "hasThrough()",
+      "deepHasMany()",
+      "remoteHasMany()"
+    ],
+    "correctAnswer": "hasManyThrough()",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you retrieve intermediate table columns (pivot data) in a many-to-many relationship?",
+    "options": [
+      "Using the ->pivot property on related models",
+      "Using ->intermediate",
+      "Using ->extra",
+      "Using ->pivotData"
+    ],
+    "correctAnswer": "Using the ->pivot property on related models",
+    "topic": "Many-to-Many",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you instruct Eloquent to include specific pivot columns when retrieving a many-to-many relationship?",
+    "options": [
+      "withPivot('column_name')",
+      "selectPivot('column_name')",
+      "includePivot('column_name')",
+      "pivot('column_name')"
+    ],
+    "correctAnswer": "withPivot('column_name')",
+    "topic": "Many-to-Many",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of the `replicate()` method on an Eloquent model?",
+    "options": [
+      "To create a shallow copy of the model instance without saving it",
+      "To duplicate a database table",
+      "To replicate data to a secondary database",
+      "To clone a model and save it immediately"
+    ],
+    "correctAnswer": "To create a shallow copy of the model instance without saving it",
+    "topic": "Model Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you determine if two Eloquent model instances represent the same database record?",
+    "options": [
+      "$model1 === $model2",
+      "$model1->is($model2)",
+      "$model1->equals($model2)",
+      "$model1->id === $model2->id"
+    ],
+    "correctAnswer": "$model1->is($model2)",
+    "topic": "Model Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method refreshes the model instance with fresh data from the database?",
+    "options": [
+      "reload()",
+      "fresh()",
+      "refresh()",
+      "sync()"
+    ],
+    "correctAnswer": "refresh()",
+    "topic": "Model Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the difference between `fresh()` and `refresh()`?",
+    "options": [
+      "`fresh()` returns a new model instance, while `refresh()` updates the existing instance",
+      "`refresh()` returns a new model, while `fresh()` updates the existing one",
+      "There is no difference",
+      "`fresh()` queries the database cache, while `refresh()` queries disk"
+    ],
+    "correctAnswer": "`fresh()` returns a new model instance, while `refresh()` updates the existing instance",
+    "topic": "Model Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you chunk large database results in Eloquent to save memory?",
+    "options": [
+      "User::chunk(100, function ($users) { ... })",
+      "User::batch(100, function ($users) { ... })",
+      "User::split(100, function ($users) { ... })",
+      "User::paginate(100)->each(...)"
+    ],
+    "correctAnswer": "User::chunk(100, function ($users) { ... })",
+    "topic": "Advanced Queries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is lazy eager loading?",
+    "options": [
+      "Loading relationships after the parent model has already been retrieved",
+      "Loading relationships only when accessed via dynamic properties",
+      "Delaying query execution until rendering",
+      "Loading relationships asynchronously"
+    ],
+    "correctAnswer": "Loading relationships after the parent model has already been retrieved",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you prevent lazy loading globally across your application?",
+    "options": [
+      "Model::preventLazyLoading()",
+      "Eloquent::disableLazyLoading()",
+      "Config::set('eloquent.lazy', false)",
+      "Model::unguentLazyLoading()"
+    ],
+    "correctAnswer": "Model::preventLazyLoading()",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What happens when lazy loading is prevented and a relationship is lazily loaded?",
+    "options": [
+      "It returns null",
+      "It throws a LazyLoadingViolationException",
+      "It automatically eager loads the relation",
+      "It throws a QueryException"
+    ],
+    "correctAnswer": "It throws a LazyLoadingViolationException",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method retrieves a cursor for iterating through a large dataset one model at a time with low memory usage?",
+    "options": [
+      "cursor()",
+      "stream()",
+      "iterate()",
+      "generator()"
+    ],
+    "correctAnswer": "cursor()",
+    "topic": "Advanced Queries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you perform a transaction ensuring multiple Eloquent operations succeed or all fail?",
+    "options": [
+      "DB::transaction(function () { ... })",
+      "Eloquent::transaction(function () { ... })",
+      "Model::transaction(function () { ... })",
+      "Transaction::run(function () { ... })"
+    ],
+    "correctAnswer": "DB::transaction(function () { ... })",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is polymorphic many-to-many relationship called in Eloquent?",
+    "options": [
+      "morphToMany",
+      "belongsToManyMorph",
+      "polymorphicMany",
+      "manyMorphToMany"
+    ],
+    "correctAnswer": "morphToMany",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you define custom polymorphic type maps (morph maps) in Eloquent?",
+    "options": [
+      "Relation::enforceMorphMap([...])",
+      "Model::setMorphMap([...])",
+      "Eloquent::morphMap([...])",
+      "Schema::morphMap([...])"
+    ],
+    "correctAnswer": "Relation::enforceMorphMap([...])",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method allows querying relationship counts without loading the relationship models themselves?",
+    "options": [
+      "withCount()",
+      "loadCount()",
+      "Both withCount() and loadCount()",
+      "hasCount()"
+    ],
+    "correctAnswer": "Both withCount() and loadCount()",
+    "topic": "Eager Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you write a conditional query clause in Eloquent based on a boolean value?",
+    "options": [
+      "$query->when($condition, function ($q) { ... })",
+      "$query->if($condition, function ($q) { ... })",
+      "$query->condition($condition, ...)",
+      "$query->check($condition, ...)"
+    ],
+    "correctAnswer": "$query->when($condition, function ($q) { ... })",
+    "topic": "Advanced Queries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of the `push()` method on an Eloquent model?",
+    "options": [
+      "To save the model and all of its loaded relationships to the database",
+      "To push a model onto a queue",
+      "To push items into a collection attribute",
+      "To push events to an event bus"
+    ],
+    "correctAnswer": "To save the model and all of its loaded relationships to the database",
+    "topic": "Model Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to touch the `updated_at` timestamp of a model and its parent relationships?",
+    "options": [
+      "touch()",
+      "refreshTimestamp()",
+      "updateTime()",
+      "ping()"
+    ],
+    "correctAnswer": "touch()",
+    "topic": "Timestamps",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How can you disable events for a specific Eloquent save operation?",
+    "options": [
+      "WithoutEvents::run(fn() => $model->save())",
+      "$model->saveQuietly()",
+      "$model->silentSave()",
+      "$model->saveWithoutEvents()"
+    ],
+    "correctAnswer": "$model->saveQuietly()",
+    "topic": "Events & Observers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of custom casts implementing `CastsAttributes` interface?",
+    "options": [
+      "To define complex transformation logic between database values and model attributes",
+      "To cast custom HTTP exceptions",
+      "To define custom validation rules",
+      "To serialize models into XML"
+    ],
+    "correctAnswer": "To define complex transformation logic between database values and model attributes",
+    "topic": "Attribute Casting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method allows you to scope queries using an invokable class object?",
+    "options": [
+      "scopedBy()",
+      "addScope()",
+      "filterBy()",
+      "applyScope()"
+    ],
+    "correctAnswer": "scopedBy()",
+    "topic": "Query Scopes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you eager load a polymorphic relation with specific conditional loading per type?",
+    "options": [
+      "morphWith()",
+      "withMorph()",
+      "loadMorph()",
+      "Both morphWith() and loadMorph()"
+    ],
+    "correctAnswer": "Both morphWith() and loadMorph()",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of the `$perPage` property on an Eloquent model?",
+    "options": [
+      "To define the default number of items displayed per page in pagination",
+      "To set the maximum records returned in API responses",
+      "To limit database result sets globally",
+      "To configure pagination links count"
+    ],
+    "correctAnswer": "To define the default number of items displayed per page in pagination",
+    "topic": "Pagination",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "Which method is used to paginate an Eloquent query using cursor-based pagination?",
+    "options": [
+      "cursorPaginate()",
+      "simplePaginate()",
+      "fastPaginate()",
+      "scrollPaginate()"
+    ],
+    "correctAnswer": "cursorPaginate()",
+    "topic": "Pagination",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What happens when you call `Model::reguard()`?",
+    "options": [
+      "Re-enables mass assignment protection after using `unguard()`",
+      "Restores global scopes",
+      "Re-enables soft deletes",
+      "Turns timestamps back on"
+    ],
+    "correctAnswer": "Re-enables mass assignment protection after using `unguard()`",
+    "topic": "Mass Assignment",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How does Eloquent handle composite primary keys?",
+    "options": [
+      "Eloquent does not natively support composite primary keys out of the box",
+      "Using protected $primaryKey = ['id1', 'id2'];",
+      "Using protected $compositeKey = true;",
+      "Automatically via schema inspection"
+    ],
+    "correctAnswer": "Eloquent does not natively support composite primary keys out of the box",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the exact execution lifecycle order of Eloquent model creation events?",
+    "options": [
+      "retrieved -> saving -> creating -> created -> saved",
+      "creating -> created -> saving -> saved -> retrieved",
+      "storing -> saving -> creating -> created -> saved",
+      "saving -> creating -> created -> saved -> retrieved"
+    ],
+    "correctAnswer": "saving -> creating -> created -> saved -> retrieved",
+    "topic": "Events & Observers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you implement a custom Eloquent Collection class for a specific model?",
+    "options": [
+      "Override the `newCollection(array $models = [])` method on the model",
+      "Set protected $collectionClass = CustomCollection::class;",
+      "Implement the `HasCustomCollection` trait",
+      "Bind it in the Service Provider container"
+    ],
+    "correctAnswer": "Override the `newCollection(array $models = [])` method on the model",
+    "topic": "Collections",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the underlying mechanism when defining custom attribute casting via object classes implementing `CastsAttributes`?",
+    "options": [
+      "Must implement `get` and `set` methods matching specific signatures",
+      "Must extend `Illuminate\\Database\\Eloquent\\Casts\\Cast`",
+      "Must implement `toArray` and `toJson`",
+      "Must implement `Serializable`"
+    ],
+    "correctAnswer": "Must implement `get` and `set` methods matching specific signatures",
+    "topic": "Attribute Casting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How can you optimize a query with eager loading where you only want specific columns from the related table?",
+    "options": [
+      "with('relation:id,name')",
+      "with('relation', function($q) { $q->select('id', 'name'); })",
+      "Both methods are correct",
+      "withSelect('relation', ['id', 'name'])"
+    ],
+    "correctAnswer": "Both methods are correct",
+    "topic": "Eager Loading",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of `->toSql()` and `->getBindings()` chained on an Eloquent query builder?",
+    "options": [
+      "To inspect the generated raw SQL query string and its parameter bindings for debugging",
+      "To compile database migrations",
+      "To execute raw queries directly",
+      "To export query data into SQL dumps"
+    ],
+    "correctAnswer": "To inspect the generated raw SQL query string and its parameter bindings for debugging",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you write a subquery constraint using Eloquent where clause?",
+    "options": [
+      "whereIn('id', function($query) { $query->select('user_id')->from('orders'); })",
+      "where('id', 'IN', Subquery::make())",
+      "whereSub('id', ...)",
+      "subquery('id', function() {})"
+    ],
+    "correctAnswer": "whereIn('id', function($query) { $query->select('user_id')->from('orders'); })",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does the `getOriginal()` method on an Eloquent model return?",
+    "options": [
+      "The original attribute values fetched from the database before any modifications",
+      "The initial database schema definition",
+      "The un-cast raw attributes",
+      "The parent model prior to relationships"
+    ],
+    "correctAnswer": "The original attribute values fetched from the database before any modifications",
+    "topic": "Model Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you check if a specific attribute has been modified since the model was retrieved or saved?",
+    "options": [
+      "$model->isDirty('attribute')",
+      "$model->isChanged('attribute')",
+      "$model->wasChanged('attribute')",
+      "$model->hasModified('attribute')"
+    ],
+    "correctAnswer": "$model->isDirty('attribute')",
+    "topic": "Model Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the difference between `isDirty()` and `wasChanged()`?",
+    "options": [
+      "`isDirty()` checks unsaved changes on the current instance, while `wasChanged()` checks changes persisted in the last database save operation",
+      "`wasChanged()` is synchronous while `isDirty()` is asynchronous",
+      "There is no difference",
+      "`wasChanged()` checks original state before boot"
+    ],
+    "correctAnswer": "`isDirty()` checks unsaved changes on the current instance, while `wasChanged()` checks changes persisted in the last database save operation",
+    "topic": "Model Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you define a custom intermediate model for a many-to-many relationship?",
+    "options": [
+      "using(UserRole::class)",
+      "via(UserRole::class)",
+      "pivotModel(UserRole::class)",
+      "through(UserRole::class)"
+    ],
+    "correctAnswer": "using(UserRole::class)",
+    "topic": "Many-to-Many",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "When defining a custom intermediate model for many-to-many relationships, what class must that intermediate model extend?",
+    "options": [
+      "Illuminate\\Database\\Eloquent\\Relations\\Pivot",
+      "Illuminate\\Database\\Eloquent\\Model",
+      "Illuminate\\Database\\Eloquent\\IntermediateModel",
+      "Illuminate\\Database\\Eloquent\\Relations\\Association"
+    ],
+    "correctAnswer": "Illuminate\\Database\\Eloquent\\Relations\\Pivot",
+    "topic": "Many-to-Many",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is optimistic locking in Eloquent and how is it typically handled?",
+    "options": [
+      "Preventing concurrent overwrite conflicts using a version or timestamp column, throwing exceptions on mismatch",
+      "Locking database rows using SELECT ... FOR UPDATE",
+      "Caching query results indefinitely",
+      "Using database transactions with serializable isolation"
+    ],
+    "correctAnswer": "Preventing concurrent overwrite conflicts using a version or timestamp column, throwing exceptions on mismatch",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you acquire a pessimistic write lock on database rows using Eloquent queries?",
+    "options": [
+      "$query->lockForUpdate()",
+      "$query->exclusiveLock()",
+      "$query->writeLock()",
+      "$query->lockTables()"
+    ],
+    "correctAnswer": "$query->lockForUpdate()",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you acquire a shared read lock on database rows using Eloquent queries?",
+    "options": [
+      "$query->sharedLock()",
+      "$query->readLock()",
+      "$query->lockInShareMode()",
+      "$query->share()"
+    ],
+    "correctAnswer": "$query->sharedLock()",
+    "topic": "Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you override the default database connection resolution per model dynamically?",
+    "options": [
+      "$model->setConnection('connection_name')",
+      "$model->connection = 'name'",
+      "$model->useConnection('name')",
+      "Model::on('connection_name')"
+    ],
+    "correctAnswer": "$model->setConnection('connection_name')",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of `Model::preventSilentlyDiscardingAttributes()`?",
+    "options": [
+      "Throws an exception when attempting to mass-assign attributes that are not in $fillable and not guarded",
+      "Prevents silent database rollbacks",
+      "Prevents empty inserts",
+      "Throws errors on missing table columns"
+    ],
+    "correctAnswer": "Throws an exception when attempting to mass-assign attributes that are not in $fillable and not guarded",
+    "topic": "Mass Assignment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you write a polymorphic relationship where the related model can have multiple distinct parent types stored in separate tables (morphTo with custom mapping)?",
+    "options": [
+      "Using Relation::morphMap([...]) combined with morphTo()",
+      "Using polymorphic interfaces",
+      "Using multi-table inheritance",
+      "Using union joins"
+    ],
+    "correctAnswer": "Using Relation::morphMap([...]) combined with morphTo()",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the exact mechanism of Eloquent's `selectSub()` query builder method?",
+    "options": [
+      "Appends a subquery as a select column expression to the main query",
+      "Filters results based on subquery count",
+      "Replaces the main query select statement entirely",
+      "Performs a subquery join"
+    ],
+    "correctAnswer": "Appends a subquery as a select column expression to the main query",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you implement route model binding with custom column lookup instead of primary key?",
+    "options": [
+      "public function getRouteKeyName() { return 'slug'; }",
+      "public function resolveRouteBinding($value) { ... }",
+      "Both options are valid depending on customization needs",
+      "Route::model('user', User::class, 'slug')"
+    ],
+    "correctAnswer": "Both options are valid depending on customization needs",
+    "topic": "Route Model Binding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you scope route model binding queries to include soft-deleted models?",
+    "options": [
+      "public function resolveRouteBinding($value, $field = null) { return $this->where($field ?? $this->getRouteKeyName(), $value)->withTrashed()->first(); }",
+      "public function getRouteKeyQuery() { return parent::getRouteKeyQuery()->withTrashed(); }",
+      "Both approaches are valid",
+      "Route::withTrashedBindings()"
+    ],
+    "correctAnswer": "Both approaches are valid",
+    "topic": "Route Model Binding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the function of `Model::withoutEvents(callable $callback)`?",
+    "options": [
+      "Executes the callback while disabling all model lifecycle events during that scope",
+      "Permanently disables events on the model class",
+      "Skips soft delete events",
+      "Disables database logging"
+    ],
+    "correctAnswer": "Executes the callback while disabling all model lifecycle events during that scope",
+    "topic": "Events & Observers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you hook into model retrieval events when models are hydrated from the database?",
+    "options": [
+      "Using the `retrieved` model event or observer method",
+      "Using the `hydrated` event",
+      "Using `booted` method initialization",
+      "Using constructor hooks"
+    ],
+    "correctAnswer": "Using the `retrieved` model event or observer method",
+    "topic": "Events & Observers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the difference between `HasOneThrough` and `HasManyThrough` relationships regarding cardinality?",
+    "options": [
+      "HasOneThrough targets a single distant model instance via an intermediate model, while HasManyThrough targets a collection of distant models",
+      "HasOneThrough supports polymorphic relations, while HasManyThrough does not",
+      "There is no cardinality difference",
+      "HasOneThrough uses a many-to-many pivot table"
+    ],
+    "correctAnswer": "HasOneThrough targets a single distant model instance via an intermediate model, while HasManyThrough targets a collection of distant models",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you define custom foreign and local keys on a `belongsTo` relationship?",
+    "options": [
+      "return $this->belongsTo(Related::class, 'foreign_key', 'owner_key');",
+      "return $this->belongsTo(Related::class, 'owner_key', 'foreign_key');",
+      "return $this->belongsTo(Related::class)->keys('foreign_key', 'owner_key');",
+      "return $this->belongsTo(Related::class)->usingKeys('foreign_key');"
+    ],
+    "correctAnswer": "return $this->belongsTo(Related::class, 'foreign_key', 'owner_key');",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What happens under the hood when you execute `$model->delete()` on a model utilizing SoftDeletes?",
+    "options": [
+      "Runs an SQL UPDATE statement setting the deleted_at timestamp column",
+      "Runs an SQL DELETE statement with a cascading check",
+      "Marks the model instance as deleted in memory only",
+      "Triggers a database transaction rollback"
+    ],
+    "correctAnswer": "Runs an SQL UPDATE statement setting the deleted_at timestamp column",
+    "topic": "Soft Deletes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is dynamic relationship extension in Eloquent and how can it be achieved?",
+    "options": [
+      "Adding custom relationship methods at runtime via macros or traits",
+      "Creating database columns dynamically",
+      "Binding relationships in the service container",
+      "Using dynamic SQL joins"
+    ],
+    "correctAnswer": "Adding custom relationship methods at runtime via macros or traits",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you clear internal model relations cache on an instantiated model object?",
+    "options": [
+      "$model->unsetRelation('relation_name')",
+      "$model->clearRelations()",
+      "$model->resetRelations()",
+      "$model->relations = []"
+    ],
+    "correctAnswer": "$model->unsetRelation('relation_name')",
+    "topic": "Model Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the primary architectural purpose of the Eloquent Builder class (`Illuminate\\Database\\Eloquent\\Builder`)?",
+    "options": [
+      "To decorate the base database query builder with model-aware hydration, scopes, and relationship loading",
+      "To construct SQL syntax trees",
+      "To manage database connection pools",
+      "To compile database migrations into SQL"
+    ],
+    "correctAnswer": "To decorate the base database query builder with model-aware hydration, scopes, and relationship loading",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you write a custom Eloquent builder class for a specific model?",
+    "options": [
+      "Override `newEloquentBuilder($query)` method on the model to return your custom Builder instance",
+      "Extend ModelBuilder and bind it in config",
+      "Implement `HasCustomBuilder` interface",
+      "Register it in EloquentServiceProvider"
+    ],
+    "correctAnswer": "Override `newEloquentBuilder($query)` method on the model to return your custom Builder instance",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does `Model::observe(UserObserver::class)` do and where is it commonly registered?",
+    "options": [
+      "Registers model observer classes, commonly registered in a service provider's boot method",
+      "Registers global event listeners in HTTP middleware",
+      "Attaches observers to database connections",
+      "Registers database seeders"
+    ],
+    "correctAnswer": "Registers model observer classes, commonly registered in a service provider's boot method",
+    "topic": "Events & Observers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you perform bulk inserts with Eloquent models while ensuring timestamps are automatically populated?",
+    "options": [
+      "Eloquent models do not automatically populate timestamps on bulk `insert()`, requiring manual timestamp mapping or iterating with `create()`",
+      "User::insertGetTimestamps([...])",
+      "User::createMany([...]) handles timestamp generation automatically",
+      "User::bulkCreate([...])"
+    ],
+    "correctAnswer": "User::createMany([...]) handles timestamp generation automatically",
+    "topic": "Inserts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the difference between `Model::createMany()` and `Relation::createMany()`?",
+    "options": [
+      "`Relation::createMany()` automatically associates foreign keys from the parent relation while inserting multiple records",
+      "There is no difference",
+      "`Model::createMany()` handles transactions automatically",
+      "`Relation::createMany()` only works with polymorphic relations"
+    ],
+    "correctAnswer": "`Relation::createMany()` automatically associates foreign keys from the parent relation while inserting multiple records",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you eager load polymorphic relationships with distinct constraints per morphed model type?",
+    "options": [
+      "morphWith(['Photo' => function($q) { ... }, 'Post' => function($q) { ... }])",
+      "withMorphConstraints([...])",
+      "loadMorphWith([...])",
+      "conditionalMorphWith([...])"
+    ],
+    "correctAnswer": "morphWith(['Photo' => function($q) { ... }, 'Post' => function($q) { ... }])",
+    "topic": "Polymorphic Relations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the exact behavior of `Model::upsert()` in Eloquent/Query Builder?",
+    "options": [
+      "Inserts records or updates them if unique index constraint violations occur",
+      "Updates records if found or throws exception",
+      "Inserts records ignoring duplicate key errors",
+      "Replaces table data entirely"
+    ],
+    "correctAnswer": "Inserts records or updates them if unique index constraint violations occur",
+    "topic": "Inserts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you access attributes of a pivot model in a many-to-many relationship when using a custom Pivot class?",
+    "options": [
+      "Defined as regular model properties/accessors on the custom Pivot model class",
+      "Accessed exclusively via JSON casting",
+      "Accessed via $model->pivotTable->column",
+      "Accessed via attributes['pivot_column']"
+    ],
+    "correctAnswer": "Defined as regular model properties/accessors on the custom Pivot model class",
+    "topic": "Many-to-Many",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of the `AsCollection` attribute cast in Laravel?",
+    "options": [
+      "Casts JSON array database columns into a native Laravel `Collection` instance",
+      "Casts models into arrays",
+      "Casts database relationships into collections",
+      "Casts query results into lazy collections"
+    ],
+    "correctAnswer": "Casts JSON array database columns into a native Laravel `Collection` instance",
+    "topic": "Attribute Casting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you implement attribute casting for encrypted values in Eloquent?",
+    "options": [
+      "Using the `encrypted` cast or `AsEncryptedCollection` / `AsEncryptedArray`",
+      "Using database level encryption triggers",
+      "Using model accessors with Crypt facade",
+      "Using protected $encrypted properties"
+    ],
+    "correctAnswer": "Using the `encrypted` cast or `AsEncryptedCollection` / `AsEncryptedArray`",
+    "topic": "Attribute Casting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does the `scope` prefix method signature require in an Eloquent model query scope?",
+    "options": [
+      "Must accept an instance of `Illuminate\\Database\\Eloquent\\Builder` as its first parameter and return it or a modified query",
+      "Must accept an array of parameters and return boolean",
+      "Must be a static method returning SQL string",
+      "Must accept model instance"
+    ],
+    "correctAnswer": "Must accept an instance of `Illuminate\\Database\\Eloquent\\Builder` as its first parameter and return it or a modified query",
+    "topic": "Query Scopes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you implement strict mode for Eloquent to catch common lazy loading and mass assignment bugs during testing/development?",
+    "options": [
+      "Model::shouldBeStrict(! app()->isProduction())",
+      "Eloquent::strictMode(true)",
+      "Model::enforceStrictMode()",
+      "Config::set('database.strict', true)"
+    ],
+    "correctAnswer": "Model::shouldBeStrict(! app()->isProduction())",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What does enabling Eloquent strict mode (`Model::shouldBeStrict()`) actually enforce?",
+    "options": [
+      "Prevents lazy loading, prevents silent attribute discarding on mass assignment, and prevents accessing missing attributes",
+      "Enforces strict database foreign key checks",
+      "Enforces strict SQL types",
+      "Prevents unindexed queries"
+    ],
+    "correctAnswer": "Prevents lazy loading, prevents silent attribute discarding on mass assignment, and prevents accessing missing attributes",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you customize the name of the pivot table in a many-to-many relationship if it doesn't follow alphabetical convention?",
+    "options": [
+      "return $this->belongsToMany(Role::class, 'custom_pivot_table_name');",
+      "return $this->belongsToMany(Role::class)->table('name');",
+      "return $this->belongsToMany(Role::class)->usingTable('name');",
+      "protected $pivotTable = 'name';"
+    ],
+    "correctAnswer": "return $this->belongsToMany(Role::class, 'custom_pivot_table_name');",
+    "topic": "Many-to-Many",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the purpose of the `as()` method on a `belongsToMany` relationship definition?",
+    "options": [
+      "To customize the name of the pivot attribute access on retrieved models instead of ->pivot",
+      "To alias the table name in SQL queries",
+      "To cast pivot attributes",
+      "To rename foreign keys"
+    ],
+    "correctAnswer": "To customize the name of the pivot attribute access on retrieved models instead of ->pivot",
+    "topic": "Many-to-Many",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you execute a chunked stream of database models while modifying records inside the chunk loop without missing records?",
+    "options": [
+      "Using `chunkById()` instead of `chunk()` to prevent offset shifting issues when records are updated",
+      "Using `cursor()`",
+      "Using `batchUpdate()`",
+      "Using `streamChunks()`"
+    ],
+    "correctAnswer": "Using `chunkById()` instead of `chunk()` to prevent offset shifting issues when records are updated",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the exact mechanism of `Model::unguarded(callable $callback)`?",
+    "options": [
+      "Temporarily disables mass assignment protection for all models executed within the callback scope",
+      "Disables database logging inside callback",
+      "Disables global scopes",
+      "Disables model events"
+    ],
+    "correctAnswer": "Temporarily disables mass assignment protection for all models executed within the callback scope",
+    "topic": "Mass Assignment",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you define a cascading soft delete or hard delete behavior across relationships in Eloquent?",
+    "options": [
+      "Handling it via model event listeners (e.g., deleting related records in a `deleting` event handler) or foreign key database constraints",
+      "Using protected $cascadeDeletes = [...] property",
+      "Using onDelete('cascade') inside model property",
+      "Using Relation::cascade()"
+    ],
+    "correctAnswer": "Handling it via model event listeners (e.g., deleting related records in a `deleting` event handler) or foreign key database constraints",
+    "topic": "Soft Deletes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "What is the return value of an Eloquent `create()` method when successful?",
+    "options": [
+      "An instance of the newly created Eloquent model populated with database attributes",
+      "A boolean true/false",
+      "The primary key integer ID",
+      "A collection containing the model"
+    ],
+    "correctAnswer": "An instance of the newly created Eloquent model populated with database attributes",
+    "topic": "Inserts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Eloquent ORM",
+    "question": "How do you prevent an Eloquent model from being saved if validation fails inside the model itself?",
+    "options": [
+      "Performing validation inside a `saving` model event handler and returning false or throwing an exception",
+      "Setting protected $validate = true;",
+      "Using Model::validateOnSave()",
+      "Implementing ValidatesModels trait"
+    ],
+    "correctAnswer": "Performing validation inside a `saving` model event handler and returning false or throwing an exception",
+    "topic": "Events & Observers",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,24 @@
+node_modules/
+.next/
+out/
+dist/
+uploads/
+*.log
+.env
+.env.local
+.env*.local
+.env.development
+.env.production
+.env.test
+coverage/
+*.tsbuildinfo
+data-management/reports/*.json
+!data-management/reports/README.md
+
+# Local voice models (large binaries; restore with `npm run fetch:models`)
+models/
+# Silero VAD + onnxruntime WASM assets (copied from node_modules by
+# `npm run setup:vad`; see scripts/fetch-models.mjs)
+public/vad/
+# Voice gateway load-test output (scripts/loadtest/run.mjs)
+scripts/loadtest/report.json

@@ -1,0 +1,1864 @@
+[
+  {
+    "skillName": "RxJS",
+    "question": "What is the primary function of RxJS in web development?",
+    "options": [
+      "Managing global application state",
+      "Handling asynchronous and event-based programs using observables",
+      "Styling components with reactive CSS",
+      "Replacing native JavaScript promises entirely"
+    ],
+    "correctAnswer": "Handling asynchronous and event-based programs using observables",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which core building block of RxJS represents a collection of future values or events?",
+    "options": [
+      "Observer",
+      "Subscription",
+      "Observable",
+      "Subject"
+    ],
+    "correctAnswer": "Observable",
+    "topic": "Observables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do you start execution of an Observable in RxJS?",
+    "options": [
+      "By calling .start()",
+      "By calling .subscribe()",
+      "By calling .listen()",
+      "By calling .execute()"
+    ],
+    "correctAnswer": "By calling .subscribe()",
+    "topic": "Subscription",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which method is used on a Subscription to clean up resources and stop listening to emissions?",
+    "options": [
+      "cancel()",
+      "close()",
+      "unsubscribe()",
+      "stop()"
+    ],
+    "correctAnswer": "unsubscribe()",
+    "topic": "Subscription",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a Subject in RxJS?",
+    "options": [
+      "A special type of Observable that can multicast values to many Observers",
+      "An immutable array of values",
+      "A replacement for JavaScript Promises",
+      "A function that only accepts error callbacks"
+    ],
+    "correctAnswer": "A special type of Observable that can multicast values to many Observers",
+    "topic": "Subjects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator transforms the values emitted by an observable by applying a function to each value?",
+    "options": [
+      "filter",
+      "map",
+      "reduce",
+      "scan"
+    ],
+    "correctAnswer": "map",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator is used to restrict emitted values based on a given condition?",
+    "options": [
+      "select",
+      "filter",
+      "where",
+      "check"
+    ],
+    "correctAnswer": "filter",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does 'of' creation function do in RxJS?",
+    "options": [
+      "Converts a promise to an observable",
+      "Emits the arguments you pass, then completes",
+      "Creates an observable that never emits",
+      "Repeats an emitted value infinitely"
+    ],
+    "correctAnswer": "Emits the arguments you pass, then completes",
+    "topic": "Creation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which creation function turns an array, iterable, or promise into an Observable?",
+    "options": [
+      "from",
+      "of",
+      "bindCallback",
+      "generate"
+    ],
+    "correctAnswer": "from",
+    "topic": "Creation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "By default, are RxJS Observables cold or hot?",
+    "options": [
+      "Hot",
+      "Cold",
+      "Warm",
+      "Static"
+    ],
+    "correctAnswer": "Cold",
+    "topic": "Observables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does a 'cold' Observable do when a new observer subscribes?",
+    "options": [
+      "Shares the ongoing execution",
+      "Starts a new execution from the beginning for that observer",
+      "Fails immediately",
+      "Emits only the latest value"
+    ],
+    "correctAnswer": "Starts a new execution from the beginning for that observer",
+    "topic": "Observables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which of the following represents the consumer of values delivered by an Observable?",
+    "options": [
+      "Observer",
+      "Producer",
+      "Operator",
+      "Scheduler"
+    ],
+    "correctAnswer": "Observer",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What are the three potential notification types an Observer can receive?",
+    "options": [
+      "start, data, end",
+      "next, error, complete",
+      "success, failure, timeout",
+      "emit, catch, finish"
+    ],
+    "correctAnswer": "next, error, complete",
+    "topic": "Observers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator emits only the first `n` values emitted by the source Observable?",
+    "options": [
+      "first",
+      "take",
+      "limit",
+      "head"
+    ],
+    "correctAnswer": "take",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator skips the first `n` values emitted by the source Observable?",
+    "options": [
+      "ignore",
+      "drop",
+      "skip",
+      "slice"
+    ],
+    "correctAnswer": "skip",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which creation function creates an observable that emits sequential numbers every specified interval of time?",
+    "options": [
+      "timer",
+      "interval",
+      "delay",
+      "periodic"
+    ],
+    "correctAnswer": "interval",
+    "topic": "Creation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `delay` operator?",
+    "options": [
+      "Delays the subscription to the observable",
+      "Delays the emission of each item by a given amount of time",
+      "Throttles emissions",
+      "Pauses execution until user input"
+    ],
+    "correctAnswer": "Delays the emission of each item by a given amount of time",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which Subject variant requires an initial value and emits its current value to new subscribers?",
+    "options": [
+      "AsyncSubject",
+      "BehaviorSubject",
+      "ReplaySubject",
+      "BroadcastSubject"
+    ],
+    "correctAnswer": "BehaviorSubject",
+    "topic": "Subjects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do you retrieve the current value of a BehaviorSubject synchronously?",
+    "options": [
+      "subject.value",
+      "subject.getValue()",
+      "subject.getCurrent()",
+      "BehaviorSubjects do not allow synchronous value access"
+    ],
+    "correctAnswer": "subject.getValue()",
+    "topic": "Subjects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator is used to combine multiple observables by emitting values only when all observables have emitted at least once?",
+    "options": [
+      "combineLatest",
+      "zip",
+      "merge",
+      "concat"
+    ],
+    "correctAnswer": "combineLatest",
+    "topic": "Combination Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator merges multiple observables together without changing the emission order, waiting for each to complete before starting the next?",
+    "options": [
+      "merge",
+      "concat",
+      "join",
+      "zip"
+    ],
+    "correctAnswer": "concat",
+    "topic": "Combination Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator merges multiple observables concurrently, emitting values as they arrive from any of the sources?",
+    "options": [
+      "concat",
+      "merge",
+      "combineLatest",
+      "forkJoin"
+    ],
+    "correctAnswer": "merge",
+    "topic": "Combination Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does `forkJoin` do when given an array of observables?",
+    "options": [
+      "Emits the first value of each observable",
+      "Emits an array of the *last* values emitted by each observable once all of them complete",
+      "Merges all values concurrently",
+      "Races the observables and takes the fastest"
+    ],
+    "correctAnswer": "Emits an array of the *last* values emitted by each observable once all of them complete",
+    "topic": "Combination Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator emits only the very last value emitted by an observable before completion?",
+    "options": [
+      "endWith",
+      "last",
+      "takeLast",
+      "final"
+    ],
+    "correctAnswer": "last",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator ensures that only unique values are emitted, filtering out consecutive duplicates?",
+    "options": [
+      "distinct",
+      "unique",
+      "distinctUntilChanged",
+      "filterDuplicates"
+    ],
+    "correctAnswer": "distinctUntilChanged",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the primary role of a pipe() method on an Observable?",
+    "options": [
+      "To subscribe to multiple observables",
+      "To chain multiple operators together in a readable way",
+      "To convert observables into promises",
+      "To catch global errors"
+    ],
+    "correctAnswer": "To chain multiple operators together in a readable way",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator catches errors on the observable and allows you to return a new observable or fallback value?",
+    "options": [
+      "catchError",
+      "handleError",
+      "onErrorResumeNext",
+      "fallback"
+    ],
+    "correctAnswer": "catchError",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which function converts an RxJS Observable into a JavaScript Promise?",
+    "options": [
+      "toPromise() (deprecated in v7) / firstValueFrom / lastValueFrom",
+      "toPromise()",
+      "convertPromise()",
+      "promise()"
+    ],
+    "correctAnswer": "toPromise() (deprecated in v7) / firstValueFrom / lastValueFrom",
+    "topic": "Interop",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator invokes a callback function for every emission without modifying the stream, commonly used for debugging?",
+    "options": [
+      "inspect",
+      "tap",
+      "log",
+      "peek"
+    ],
+    "correctAnswer": "tap",
+    "topic": "Utility Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What creation function creates an observable that never emits any values and never completes?",
+    "options": [
+      "empty()",
+      "never()",
+      "pending()",
+      "void()"
+    ],
+    "correctAnswer": "never()",
+    "topic": "Creation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What creation function creates an observable that immediately emits a complete notification without emitting any values?",
+    "options": [
+      "empty()",
+      "void()",
+      "complete()",
+      "null()"
+    ],
+    "correctAnswer": "empty()",
+    "topic": "Creation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which creation function creates an observable that immediately emits an error notification?",
+    "options": [
+      "fail()",
+      "throwError()",
+      "error()",
+      "reject()"
+    ],
+    "correctAnswer": "throwError()",
+    "topic": "Creation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator suppresses all emissions from the source observable and only passes along the complete or error notification?",
+    "options": [
+      "ignoreElements",
+      "suppress",
+      "filterAll",
+      "clear"
+    ],
+    "correctAnswer": "ignoreElements",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator emits a default value if the source observable completes without emitting any values?",
+    "options": [
+      "fallback",
+      "defaultIfEmpty",
+      "orElse",
+      "orDefault"
+    ],
+    "correctAnswer": "defaultIfEmpty",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does a ReplaySubject do when a new observer subscribes?",
+    "options": [
+      "Emits only future values",
+      "Replays all or a specified number of past emissions to the new observer",
+      "Throws an error if no values were emitted yet",
+      "Resets the entire observable chain"
+    ],
+    "correctAnswer": "Replays all or a specified number of past emissions to the new observer",
+    "topic": "Subjects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which Subject variant only emits the *very last* value emitted by the source, and only when the source completes?",
+    "options": [
+      "AsyncSubject",
+      "BehaviorSubject",
+      "ReplaySubject",
+      "FinalSubject"
+    ],
+    "correctAnswer": "AsyncSubject",
+    "topic": "Subjects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do you send a value into a Subject?",
+    "options": [
+      "Call subject.emit(value)",
+      "Call subject.next(value)",
+      "Call subject.send(value)",
+      "Assign to subject.value = value"
+    ],
+    "correctAnswer": "Call subject.next(value)",
+    "topic": "Subjects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a Subscription object returned by `observable.subscribe()` primarily used for?",
+    "options": [
+      "Adding new operators",
+      "Unsubscribing to prevent memory leaks",
+      "Caching emitted values",
+      "Converting data types"
+    ],
+    "correctAnswer": "Unsubscribing to prevent memory leaks",
+    "topic": "Subscription",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Can multiple subscriptions be grouped together so they can be unsubscribed all at once?",
+    "options": [
+      "Yes, using a Subscription instance and adding child subscriptions",
+      "No, each subscription must be managed individually",
+      "Yes, using Array.forEach()",
+      "Only inside Angular components"
+    ],
+    "correctAnswer": "Yes, using a Subscription instance and adding child subscriptions",
+    "topic": "Subscription",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator takes values from the source observable until another observable emits a value?",
+    "options": [
+      "takeWhile",
+      "takeUntil",
+      "skipUntil",
+      "stopWhen"
+    ],
+    "correctAnswer": "takeUntil",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator emits values from the source observable as long as a specified condition is true, then completes?",
+    "options": [
+      "takeWhile",
+      "filter",
+      "takeUntil",
+      "skipWhile"
+    ],
+    "correctAnswer": "takeWhile",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator counts the total number of values emitted by the source observable and emits that count when the source completes?",
+    "options": [
+      "size",
+      "count",
+      "sum",
+      "total"
+    ],
+    "correctAnswer": "count",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator applies an accumulator function over the source observable and emits each intermediate result?",
+    "options": [
+      "reduce",
+      "scan",
+      "accumulate",
+      "fold"
+    ],
+    "correctAnswer": "scan",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator applies an accumulator function over the source observable and emits only the final accumulated value when the source completes?",
+    "options": [
+      "scan",
+      "reduce",
+      "aggregate",
+      "collect"
+    ],
+    "correctAnswer": "reduce",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does the `startWith` operator do?",
+    "options": [
+      "Starts the observable execution immediately",
+      "Emits given values before the source observable begins emitting",
+      "Repeats the first value",
+      "Delays emission until subscription starts"
+    ],
+    "correctAnswer": "Emits given values before the source observable begins emitting",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator allows you to check if *all* emitted values pass a given condition?",
+    "options": [
+      "every",
+      "all",
+      "checkAll",
+      "filterAll"
+    ],
+    "correctAnswer": "every",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which utility can be used to convert DOM events (like button clicks) into an RxJS Observable?",
+    "options": [
+      "fromEvent",
+      "listenTo",
+      "bindEvent",
+      "observeDOM"
+    ],
+    "correctAnswer": "fromEvent",
+    "topic": "Creation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `finalize` operator?",
+    "options": [
+      "Forces the observable to complete",
+      "Executes a specified function when the observable completes or errors",
+      "Unsubscribes all observers automatically",
+      "Removes all operators from the pipe"
+    ],
+    "correctAnswer": "Executes a specified function when the observable completes or errors",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which method on Observable allows you to pass an Observer object with next, error, and complete callbacks instead of separate callback functions?",
+    "options": [
+      "subscribe(observerObject)",
+      "observe(observerObject)",
+      "connect(observerObject)",
+      "listen(observerObject)"
+    ],
+    "correctAnswer": "subscribe(observerObject)",
+    "topic": "Subscription",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What happens if an error occurs in an Observable and it is not caught?",
+    "options": [
+      "The error is silently ignored",
+      "The observable stream halts and stops emitting values",
+      "The observable automatically restarts",
+      "The application refreshes"
+    ],
+    "correctAnswer": "The observable stream halts and stops emitting values",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the primary difference between `switchMap`, `mergeMap`, `concatMap`, and `exhaustMap`?",
+    "options": [
+      "How they handle inner observables when a new outer value arrives",
+      "How they handle errors",
+      "How they convert data types",
+      "Whether they are synchronous or asynchronous"
+    ],
+    "correctAnswer": "How they handle inner observables when a new outer value arrives",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `switchMap` behave when a new value arrives from the outer observable?",
+    "options": [
+      "It queues the new inner observable until the current one finishes",
+      "It cancels/unsubscribes from the previous inner observable and subscribes to the new one",
+      "It merges the emissions of both inner observables concurrently",
+      "It ignores the new value until the current inner observable completes"
+    ],
+    "correctAnswer": "It cancels/unsubscribes from the previous inner observable and subscribes to the new one",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `mergeMap` (also known as `flatMap`) behave when handling inner observables?",
+    "options": [
+      "Cancels previous inner observables",
+      "Queues inner observables sequentially",
+      "Subscribes to each inner observable immediately and runs them concurrently",
+      "Ignores outer values while an inner observable is active"
+    ],
+    "correctAnswer": "Subscribes to each inner observable immediately and runs them concurrently",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `concatMap` behave when handling inner observables?",
+    "options": [
+      "Runs all inner observables concurrently",
+      "Queues inner observables and processes them one by one in order",
+      "Cancels previous inner observables",
+      "Only processes the first inner observable and ignores the rest"
+    ],
+    "correctAnswer": "Queues inner observables and processes them one by one in order",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `exhaustMap` behave when new values arrive from the outer observable?",
+    "options": [
+      "Cancels the active inner observable and starts a new one",
+      "Ignores new outer values completely while the current inner observable is still executing",
+      "Queues all outer values",
+      "Merges all inner observables"
+    ],
+    "correctAnswer": "Ignores new outer values completely while the current inner observable is still executing",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `shareReplay` operator?",
+    "options": [
+      "To convert a cold observable into a hot multicast observable and replay a specified number of emissions to new subscribers",
+      "To retry failed HTTP requests a specified number of times",
+      "To share state between different JavaScript files",
+      "To cache promise results in memory"
+    ],
+    "correctAnswer": "To convert a cold observable into a hot multicast observable and replay a specified number of emissions to new subscribers",
+    "topic": "Multicasting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the difference between `debounceTime` and `throttleTime`?",
+    "options": [
+      "`debounceTime` waits for a quiet period of silence before emitting the last value, whereas `throttleTime` emits the first value immediately and ignores subsequent values for a duration",
+      "`throttleTime` waits for silence, while `debounceTime` emits periodically",
+      "There is no difference; they are aliases",
+      "`debounceTime` is used for clicks, `throttleTime` for typing"
+    ],
+    "correctAnswer": "`debounceTime` waits for a quiet period of silence before emitting the last value, whereas `throttleTime` emits the first value immediately and ignores subsequent values for a duration",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator is ideal for implementing search auto-complete functionality to prevent excessive API requests while typing?",
+    "options": [
+      "throttleTime",
+      "debounceTime",
+      "sampleTime",
+      "auditTime"
+    ],
+    "correctAnswer": "debounceTime",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How can you retry an observable stream when an error occurs using an operator?",
+    "options": [
+      "repeat()",
+      "retry()",
+      "recover()",
+      "relaunch()"
+    ],
+    "correctAnswer": "retry()",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does `retryWhen` (or `retry` with a config object in newer RxJS versions) allow you to do?",
+    "options": [
+      "Retry immediately forever",
+      "Customize retry logic, such as adding a delay or condition between retry attempts",
+      "Catch errors without retrying",
+      "Switch to a fallback URL automatically"
+    ],
+    "correctAnswer": "Customize retry logic, such as adding a delay or condition between retry attempts",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `buffer` operator?",
+    "options": [
+      "Stores all values in memory indefinitely",
+      "Collects values from the source observable and emits them as an array when another notifier observable emits",
+      "Throttles high-frequency emissions",
+      "Converts observables to buffered streams"
+    ],
+    "correctAnswer": "Collects values from the source observable and emits them as an array when another notifier observable emits",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does the `window` operator do, as opposed to `buffer`?",
+    "options": [
+      "It emits arrays of values",
+      "It emits *nested Observables* (windows) of values rather than arrays",
+      "It limits emissions to a time window",
+      "It opens a browser window on emission"
+    ],
+    "correctAnswer": "It emits *nested Observables* (windows) of values rather than arrays",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator emits the most recent value from the source observable whenever another notifier observable emits?",
+    "options": [
+      "withLatestFrom",
+      "sample",
+      "combineLatest",
+      "audit"
+    ],
+    "correctAnswer": "sample",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the difference between `combineLatest` and `withLatestFrom`?",
+    "options": [
+      "`combineLatest` emits when *any* input observable emits, whereas `withLatestFrom` only emits when the *source* observable emits",
+      "`withLatestFrom` emits when any input emits, whereas `combineLatest` only emits on source emissions",
+      "There is no functional difference",
+      "`withLatestFrom` is synchronous only"
+    ],
+    "correctAnswer": "`combineLatest` emits when *any* input observable emits, whereas `withLatestFrom` only emits when the *source* observable emits",
+    "topic": "Combination Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do you convert a callback-based API (like Node.js `fs.readFile`) into an RxJS Observable?",
+    "options": [
+      "bindCallback or bindNodeCallback",
+      "fromCallback",
+      "defer",
+      "fromEvent"
+    ],
+    "correctAnswer": "bindCallback or bindNodeCallback",
+    "topic": "Creation Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `defer` creation function?",
+    "options": [
+      "Delays the execution of the observable creation until an observer subscribes, creating a new observable for each subscriber",
+      "Delays all emissions by a set time",
+      "Converts promises to observables lazily",
+      "Caches observable results"
+    ],
+    "correctAnswer": "Delays the execution of the observable creation until an observer subscribes, creating a new observable for each subscriber",
+    "topic": "Creation Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator can be used to limit emissions to only those that are unique over a time window or key selector?",
+    "options": [
+      "distinctUntilChanged with a key selector or distinct",
+      "unique",
+      "filterUnique",
+      "distinctKey"
+    ],
+    "correctAnswer": "distinctUntilChanged with a key selector or distinct",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does the `expand` operator do?",
+    "options": [
+      "Recursively calls a function on emitted values and merges the resulting observables (useful for recursive API pagination)",
+      "Expands an array into individual values (like flatten)",
+      "Increases buffer size",
+      "Repeats the source observable infinitely"
+    ],
+    "correctAnswer": "Recursively calls a function on emitted values and merges the resulting observables (useful for recursive API pagination)",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a Scheduler in RxJS?",
+    "options": [
+      "A tool that controls when subscription starts and when notifications are delivered (concurrency/timing control)",
+      "A timer that cancels subscriptions automatically",
+      "An operator that schedules intervals",
+      "A logging utility for async events"
+    ],
+    "correctAnswer": "A tool that controls when subscription starts and when notifications are delivered (concurrency/timing control)",
+    "topic": "Schedulers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the behavior of `asapScheduler`?",
+    "options": [
+      "Executes tasks using microtasks (like Promise.resolve())",
+      "Executes tasks using setTimeout",
+      "Executes tasks synchronously right away",
+      "Executes tasks on requestAnimationFrame"
+    ],
+    "correctAnswer": "Executes tasks using microtasks (like Promise.resolve())",
+    "topic": "Schedulers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which scheduler uses `setInterval` / `setTimeout` under the hood?",
+    "options": [
+      "asyncScheduler",
+      "asapScheduler",
+      "queueScheduler",
+      "animationFrameScheduler"
+    ],
+    "correctAnswer": "asyncScheduler",
+    "topic": "Schedulers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do you pass a Scheduler to a creation function like `range` or `from`?",
+    "options": [
+      "As the final argument in the function parameters",
+      "Using a scheduler() operator inside pipe",
+      "Setting it globally via RxJS config",
+      "Schedulers cannot be passed to creation functions"
+    ],
+    "correctAnswer": "As the final argument in the function parameters",
+    "topic": "Schedulers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `observeOn` operator?",
+    "options": [
+      "Changes the scheduler used for delivering notifications to the observer",
+      "Observes the source observable for errors",
+      "Delays subscription",
+      "Logs every emission"
+    ],
+    "correctAnswer": "Changes the scheduler used for delivering notifications to the observer",
+    "topic": "Schedulers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `subscribeOn` operator?",
+    "options": [
+      "Specifies the scheduler on which the subscription action will be scheduled",
+      "Observes emissions on a specific thread",
+      "Unsubscribes automatically",
+      "Forces asynchronous subscription"
+    ],
+    "correctAnswer": "Specifies the scheduler on which the subscription action will be scheduled",
+    "topic": "Schedulers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does the `dematerialize` operator do?",
+    "options": [
+      "Converts an observable of Notification objects back into actual next, error, and complete emissions",
+      "Converts notifications into an array",
+      "Removes error handling",
+      "Cancels ongoing subscriptions"
+    ],
+    "correctAnswer": "Converts an observable of Notification objects back into actual next, error, and complete emissions",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does the `materialize` operator do?",
+    "options": [
+      "Turns all next, error, and complete notifications of the source observable into Notification objects emitted as `next` items",
+      "Converts observable streams into physical DOM elements",
+      "Caches values in memory",
+      "Transforms promises to observables"
+    ],
+    "correctAnswer": "Turns all next, error, and complete notifications of the source observable into Notification objects emitted as `next` items",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator can you use to timeout an observable if it doesn't emit within a specified time span?",
+    "options": [
+      "deadline",
+      "timeout",
+      "expire",
+      "delayFail"
+    ],
+    "correctAnswer": "timeout",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How can you catch an error inside `catchError` and rethrow it or return a different error?",
+    "options": [
+      "return throwError(() => new Error('New error'))",
+      "throw 'New error'",
+      "return error('New error')",
+      "emit.error('New error')"
+    ],
+    "correctAnswer": "return throwError(() => new Error('New error'))",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does `iif` creation function do?",
+    "options": [
+      "Decides which of two observables to instantiate and emit from based on a condition evaluated at subscription time",
+      "Filters values conditionally",
+      "Acts like a switch statement in pipe",
+      "Repeats an observable if condition is met"
+    ],
+    "correctAnswer": "Decides which of two observables to instantiate and emit from based on a condition evaluated at subscription time",
+    "topic": "Creation Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of the `partition` operator?",
+    "options": [
+      "Splits the source observable into two observables based on a predicate function (one for matches, one for non-matches)",
+      "Divides emissions into equal chunks",
+      "Buffers data into partitions",
+      "Splits strings into arrays"
+    ],
+    "correctAnswer": "Splits the source observable into two observables based on a predicate function (one for matches, one for non-matches)",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator groups the emissions from an observable into multiple child observables (Groups) based on a specified key?",
+    "options": [
+      "groupBy",
+      "clusterBy",
+      "bucket",
+      "partition"
+    ],
+    "correctAnswer": "groupBy",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a `AnonymousSubject` or base Subject internal mechanism when dealing with `asObservable()`?",
+    "options": [
+      "`asObservable()` hides the producer/Subject methods (like next, error) exposing only a pure Observable interface to consumers",
+      "It converts hot observables to cold",
+      "It encrypts emitted data",
+      "It creates a clone of the subject"
+    ],
+    "correctAnswer": "`asObservable()` hides the producer/Subject methods (like next, error) exposing only a pure Observable interface to consumers",
+    "topic": "Subjects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does `race` creation function or operator do?",
+    "options": [
+      "Emits the values of whichever of the given observables emits first, discarding all other observables",
+      "Runs observables concurrently and measures speed",
+      "Takes the fastest value from a single observable",
+      "Compares timestamps of emissions"
+    ],
+    "correctAnswer": "Emits the values of whichever of the given observables emits first, discarding all other observables",
+    "topic": "Combination Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of `firstValueFrom` in RxJS v7+?",
+    "options": [
+      "Converts an observable to a promise that resolves with the *first* emitted value, then unsubscribes",
+      "Emits the first value and completes the stream",
+      "Returns an observable of the first value",
+      "Synchronously gets the first value"
+    ],
+    "correctAnswer": "Converts an observable to a promise that resolves with the *first* emitted value, then unsubscribes",
+    "topic": "Interop",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the behavior of `lastValueFrom` in RxJS v7+?",
+    "options": [
+      "Resolves a promise with the *last* emitted value when the observable completes",
+      "Resolves with the first value",
+      "Emits an error if the stream is empty",
+      "Synchronously evaluates the last value"
+    ],
+    "correctAnswer": "Resolves a promise with the *last* emitted value when the observable completes",
+    "topic": "Interop",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `pairwise` operator transform the emission stream?",
+    "options": [
+      "Groups emissions into pairs of [previous, current]",
+      "Combines two observables pairwise",
+      "Emits items in pairs of indices",
+      "Flattens pairs of arrays"
+    ],
+    "correctAnswer": "Groups emissions into pairs of [previous, current]",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Which operator allows you to execute side effects specifically when an error occurs in the stream?",
+    "options": [
+      "catchError",
+      "tap({ error: (err) => ... }) or tap(null, err => ...)",
+      "onError",
+      "handleError"
+    ],
+    "correctAnswer": "tap({ error: (err) => ... }) or tap(null, err => ...)",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the function of `pluck` operator (deprecated in v8 in favor of `map` with optional chaining)?",
+    "options": [
+      "Extracts a nested property from each emitted object",
+      "Pulls items out of an array",
+      "Filters objects by property existence",
+      "Unsubscribes from specific properties"
+    ],
+    "correctAnswer": "Extracts a nested property from each emitted object",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does the `sequenceEqual` operator check?",
+    "options": [
+      "Whether two observables emit the exact same sequence of values in the same order and complete successfully",
+      "Whether an observable equals an array",
+      "Whether two subscriptions are identical",
+      "Whether emitted values are sorted"
+    ],
+    "correctAnswer": "Whether two observables emit the exact same sequence of values in the same order and complete successfully",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do you implement a custom RxJS operator?",
+    "options": [
+      "By writing a function that returns an OperatorFunction taking an Observable and returning an Observable",
+      "By extending the Observable class",
+      "By modifying the Observable prototype",
+      "By using the createOperator function"
+    ],
+    "correctAnswer": "By writing a function that returns an OperatorFunction taking an Observable and returning an Observable",
+    "topic": "Advanced",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a Memory Leak hazard common in RxJS subscriptions?",
+    "options": [
+      "Failing to unsubscribe from long-lived observables (like event listeners, intervals, or store subscriptions) when a component or view is destroyed",
+      "Using too many `map` operators",
+      "Using BehaviorSubjects",
+      "Calling `complete()` on a Subject"
+    ],
+    "correctAnswer": "Failing to unsubscribe from long-lived observables (like event listeners, intervals, or store subscriptions) when a component or view is destroyed",
+    "topic": "Best Practices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How can you write a custom Observable creation using `new Observable()`?",
+    "options": [
+      "Pass a subscriber function that receives a subscriber object, where you can call subscriber.next(), subscriber.error(), and subscriber.complete(), and return a teardown logic function",
+      "Pass an array of values and a callback",
+      "Extend the Observable base class and override run()",
+      "Use the Subject constructor"
+    ],
+    "correctAnswer": "Pass a subscriber function that receives a subscriber object, where you can call subscriber.next(), subscriber.error(), and subscriber.complete(), and return a teardown logic function",
+    "topic": "Observables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the exact execution model of RxJS Observables regarding laziness?",
+    "options": [
+      "Observables are lazy push collections; they do not start executing or producing values until someone subscribes to them",
+      "Observables are eager pull collections like JavaScript generators",
+      "Observables execute immediately upon creation and cache all values",
+      "Observables require an explicit trigger method like `.run()` before subscription"
+    ],
+    "correctAnswer": "Observables are lazy push collections; they do not start executing or producing values until someone subscribes to them",
+    "topic": "Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `connectable` (or the older `multicast` / `publish` pattern) alter an observable's execution?",
+    "options": [
+      "It turns a cold observable into a hot one, sharing a single underlying subscription among multiple observers and requiring an explicit `.connect()` call to start",
+      "It automatically unsubscribes all observers when one observer errors",
+      "It buffers all emissions indefinitely without subscribers",
+      "It converts multicast subjects into cold observables"
+    ],
+    "correctAnswer": "It turns a cold observable into a hot one, sharing a single underlying subscription among multiple observers and requiring an explicit `.connect()` call to start",
+    "topic": "Multicasting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the behavior of `share()` operator in RxJS?",
+    "options": [
+      "It is shorthand for `multicast(() => new Subject()), refCount()` (or equivalent modern implementation), ref-counting subscribers so the source connects when subscribers go from 0 to 1 and disconnects when back to 0",
+      "It shares values across different browser tabs",
+      "It caches the last emitted value forever without ref-counting",
+      "It forces synchronous emission across all operators"
+    ],
+    "correctAnswer": "It is shorthand for `multicast(() => new Subject()), refCount()` (or equivalent modern implementation), ref-counting subscribers so the source connects when subscribers go from 0 to 1 and disconnects when back to 0",
+    "topic": "Multicasting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a potential race condition when using `withLatestFrom` without ensuring initialization?",
+    "options": [
+      "If the secondary observable has not emitted any value yet when the source emits, `withLatestFrom` will not emit anything, potentially missing initial events",
+      "It throws an unhandled exception immediately",
+      "It causes a deadlock in the JavaScript event loop",
+      "It automatically caches default values incorrectly"
+    ],
+    "correctAnswer": "If the secondary observable has not emitted any value yet when the source emits, `withLatestFrom` will not emit anything, potentially missing initial events",
+    "topic": "Combination Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does the `animationFrameScheduler` operate?",
+    "options": [
+      "It schedules tasks to execute via `requestAnimationFrame`, making it ideal for smooth UI animations and DOM manipulations",
+      "It runs tasks on every CSS transition end event",
+      "It synchronizes with canvas refresh rates using Web Workers",
+      "It queues tasks on setTimeout with 16ms delay"
+    ],
+    "correctAnswer": "It schedules tasks to execute via `requestAnimationFrame`, making it ideal for smooth UI animations and DOM manipulations",
+    "topic": "Schedulers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What happens when an error occurs inside a custom operator if not properly wrapped or caught?",
+    "options": [
+      "It propagates up through the operator chain, invoking the subscriber's error callback and tearing down the subscription stream unless caught by `catchError`",
+      "It is automatically swallowed by the RxJS runtime",
+      "It converts the error into a completion notification",
+      "It restarts the entire operator pipe from the beginning"
+    ],
+    "correctAnswer": "It propagates up through the operator chain, invoking the subscriber's error callback and tearing down the subscription stream unless caught by `catchError`",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `ajax` creation function from `rxjs/ajax` handle HTTP errors compared to Fetch API?",
+    "options": [
+      "`ajax` treats HTTP error statuses (like 404 or 500) as errors and triggers the error notification channel, whereas Fetch resolves successfully on 404/500",
+      "`ajax` ignores status codes completely",
+      "`ajax` throws synchronous errors",
+      "`ajax` behaves identically to Fetch"
+    ],
+    "correctAnswer": "`ajax` treats HTTP error statuses (like 404 or 500) as errors and triggers the error notification channel, whereas Fetch resolves successfully on 404/500",
+    "topic": "Interop",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the exact signature and behavior of a custom operator function in RxJS?",
+    "options": [
+      "A function `(source: Observable<T>) => Observable<R>` that takes a source observable and returns a new observable",
+      "A class extending Operator",
+      "A generator function yielding values",
+      "An object with subscribe and unsubscribe methods"
+    ],
+    "correctAnswer": "A function `(source: Observable<T>) => Observable<R>` that takes a source observable and returns a new observable",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the risk of nesting subscriptions (`subscribe` inside `subscribe`)?",
+    "options": [
+      "It creates anti-pattern 'nested subscriptions' that make memory management difficult, lead to callback hell, and break reactive stream composition",
+      "It causes stack overflow errors in JavaScript engines",
+      "It runs operations synchronously",
+      "It disables error propagation"
+    ],
+    "correctAnswer": "It creates anti-pattern 'nested subscriptions' that make memory management difficult, lead to callback hell, and break reactive stream composition",
+    "topic": "Best Practices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do higher-order mapping operators like `switchMap` prevent nested subscriptions?",
+    "options": [
+      "By automatically subscribing to and unsubscribing from inner observables inside the flatten process, allowing flat declarative chaining",
+      "By executing all inner observables in web workers",
+      "By converting observables to promises",
+      "By caching inner results automatically"
+    ],
+    "correctAnswer": "By automatically subscribing to and unsubscribing from inner observables inside the flatten process, allowing flat declarative chaining",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does the `audit` operator do?",
+    "options": [
+      "Ignores source values for a duration determined by another observable (returned by a duration selector function), then emits the most recent value from the source",
+      "Audits memory usage of observables",
+      "Logs every error in the stream",
+      "Validates schema of emitted payloads"
+    ],
+    "correctAnswer": "Ignores source values for a duration determined by another observable (returned by a duration selector function), then emits the most recent value from the source",
+    "topic": "Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the difference between `auditTime` and `throttleTime` with `leading: false, trailing: true`?",
+    "options": [
+      "They are virtually identical in behavior, both emitting the trailing value after a silent time window",
+      "`auditTime` emits leading values, `throttleTime` emits trailing",
+      "`auditTime` throws errors on high frequency",
+      "`throttleTime` buffers all items"
+    ],
+    "correctAnswer": "They are virtually identical in behavior, both emitting the trailing value after a silent time window",
+    "topic": "Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `connect` operator (introduced in RxJS 7) work with share() or connectable observables?",
+    "options": [
+      "It accepts a selector function that receives the connected observable and returns another observable, automatically managing connection lifecycle",
+      "It connects multiple DOM events together",
+      "It establishes WebSocket connections",
+      "It connects subscriptions to Redux stores"
+    ],
+    "correctAnswer": "It accepts a selector function that receives the connected observable and returns another observable, automatically managing connection lifecycle",
+    "topic": "Multicasting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the behavior of `onErrorResumeNext`?",
+    "options": [
+      "When the source observable encounters an error, it transitions to and subscribes to the next provided observable instead of propagating the error",
+      "It retries the source observable infinitely",
+      "It ignores errors and continues the same observable",
+      "It pauses execution until resume is called"
+    ],
+    "correctAnswer": "When the source observable encounters an error, it transitions to and subscribes to the next provided observable instead of propagating the error",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the exact contract of an RxJS Subscriber regarding unsubscription chains?",
+    "options": [
+      "When a subscription is unsubscribed, it recursively unsubscribes all child subscriptions and executed teardown logic registered during creation",
+      "Subscriptions must be manually closed one by one in reverse order",
+      "Teardown logic only runs on complete, not unsubscribe",
+      "Unsubscribing has no effect on child inner observables"
+    ],
+    "correctAnswer": "When a subscription is unsubscribed, it recursively unsubscribes all child subscriptions and executed teardown logic registered during creation",
+    "topic": "Subscription",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `bufferWhen` differ from `buffer`?",
+    "options": [
+      "`bufferWhen` takes a factory function that returns a notifier observable every time a buffer closes and a new one opens",
+      "`bufferWhen` buffers conditionally based on value predicates",
+      "`bufferWhen` uses time intervals exclusively",
+      "`buffer` takes a factory function while `bufferWhen` takes a static observable"
+    ],
+    "correctAnswer": "`bufferWhen` takes a factory function that returns a notifier observable every time a buffer closes and a new one opens",
+    "topic": "Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the purpose of `zip` combination operator?",
+    "options": [
+      "Combines multiple observables by emitting an array of values formed from the i-th emission of each observable, waiting until all observables have emitted their i-th value",
+      "Merges observables based on zip-code filtering",
+      "Zips streams into compressed byte arrays",
+      "Takes alternating values from each stream"
+    ],
+    "correctAnswer": "Combines multiple observables by emitting an array of values formed from the i-th emission of each observable, waiting until all observables have emitted their i-th value",
+    "topic": "Combination Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a potential memory issue when using `ReplaySubject` without buffer size or time window constraints?",
+    "options": [
+      "It retains references to all emitted values indefinitely in memory, which can lead to significant memory leaks if the stream emits continuously",
+      "It crashes the browser thread due to recursion",
+      "It automatically unsubscribes all active observers",
+      "It duplicates emitted objects across subscribers"
+    ],
+    "correctAnswer": "It retains references to all emitted values indefinitely in memory, which can lead to significant memory leaks if the stream emits continuously",
+    "topic": "Subjects",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How do you implement backpressure handling in RxJS when a producer emits faster than a consumer can process?",
+    "options": [
+      "By using operators like `sample`, `throttleTime`, `debounceTime`, or `buffer` to drop or batch emissions",
+      "By calling `pause()` on the Observable instance",
+      "By throwing an out-of-memory exception automatically",
+      "By increasing the JavaScript heap size"
+    ],
+    "correctAnswer": "By using operators like `sample`, `throttleTime`, `debounceTime`, or `buffer` to drop or batch emissions",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What does `windowWhen` operator do?",
+    "options": [
+      "Branch out source observable values into nested observables using a factory function that generates closing/opening notifier observables",
+      "Opens browser windows on schedule",
+      "Limits window emissions by time",
+      "Filters windows by predicate"
+    ],
+    "correctAnswer": "Branch out source observable values into nested observables using a factory function that generates closing/opening notifier observables",
+    "topic": "Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "In RxJS, what is the significance of the `RxJS lint rules` or `eslint-plugin-rxjs`?",
+    "options": [
+      "They enforce best practices such as appending '$' to observable variable names, catching errors, managing subscriptions, and avoiding forbidden operators",
+      "They optimize runtime performance by compiling observables to native code",
+      "They format JSON payloads automatically",
+      "They replace TypeScript compiler checks"
+    ],
+    "correctAnswer": "They enforce best practices such as appending '$' to observable variable names, catching errors, managing subscriptions, and avoiding forbidden operators",
+    "topic": "Best Practices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the behavior of `defaultIfEmpty` when applied to an observable that emits an error?",
+    "options": [
+      "It does nothing and propagates the error; `defaultIfEmpty` only triggers if the stream completes without emitting any values",
+      "It replaces the error with the default value",
+      "It suppresses the error and emits the default value and completes",
+      "It retries the stream upon error"
+    ],
+    "correctAnswer": "It does nothing and propagates the error; `defaultIfEmpty` only triggers if the stream completes without emitting any values",
+    "topic": "Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `catchError` interact with the inner observable's completion and error lifecycle?",
+    "options": [
+      "If `catchError` returns a fallback observable, emissions from that fallback observable are sent to the observer, and then the stream completes normally (unless the fallback errors)",
+      "It retries the source observable indefinitely",
+      "It closes all subscriptions across the entire application",
+      "It replaces the subscriber callback entirely"
+    ],
+    "correctAnswer": "If `catchError` returns a fallback observable, emissions from that fallback observable are sent to the observer, and then the stream completes normally (unless the fallback errors)",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the role of `Notification` class in RxJS?",
+    "options": [
+      "It represents a typed push notification (next, error, complete) as an object, enabling materialization and dematerialization of streams",
+      "It triggers browser push notifications",
+      "It handles network alerts",
+      "It logs events to console"
+    ],
+    "correctAnswer": "It represents a typed push notification (next, error, complete) as an object, enabling materialization and dematerialization of streams",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Why might `zip` cause memory issues if one observable emits much faster than another?",
+    "options": [
+      "It buffers un-paired emissions from the faster observable indefinitely in internal queues until the slower observable catches up",
+      "It drops all faster emissions immediately, losing data",
+      "It causes infinite recursion",
+      "It blocks the main JavaScript thread"
+    ],
+    "correctAnswer": "It buffers un-paired emissions from the faster observable indefinitely in internal queues until the slower observable catches up",
+    "topic": "Combination Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How can you test asynchronous RxJS code cleanly using marble testing?",
+    "options": [
+      "Using `TestScheduler` with ASCII marble diagrams to assert synchronous time-based emissions and completion assertions deterministically",
+      "Using `setTimeout` inside Jest tests",
+      "Using `async/await` with promises only",
+      "Marble testing is deprecated and replaced by standard async/await"
+    ],
+    "correctAnswer": "Using `TestScheduler` with ASCII marble diagrams to assert synchronous time-based emissions and completion assertions deterministically",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What do the symbols `-`, `x`, `|`, and `#` represent in RxJS marble diagrams?",
+    "options": [
+      "`-` = time frame/frame, `x` = error or explicit signal, `|` = complete, `#` = error notification",
+      "`-` = subtraction, `x` = multiply, `|` = pipe, `#` = header",
+      "`-` = skip, `x` = take, `|` = merge, `#` = catch",
+      "`-` = delay, `x` = stop, `|` = pause, `#` = resume"
+    ],
+    "correctAnswer": "`-` = time frame/frame, `x` = error or explicit signal, `|` = complete, `#` = error notification",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `exhaustMap` differ from `switchMap` regarding concurrent triggers?",
+    "options": [
+      "`exhaustMap` ignores new outer values while an inner observable is active, whereas `switchMap` cancels the active inner observable to start the new one",
+      "`exhaustMap` queues outer values, whereas `switchMap` drops them",
+      "`exhaustMap` merges all inner observables concurrently",
+      "There is no difference"
+    ],
+    "correctAnswer": "`exhaustMap` ignores new outer values while an inner observable is active, whereas `switchMap` cancels the active inner observable to start the new one",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the behavior of `concatMap` when the source emits multiple times rapidly while the inner observable takes time to complete?",
+    "options": [
+      "It queues each inner observable sequentially, executing them one after another in strict order without overlapping",
+      "It cancels previous inner observables like `switchMap`",
+      "It runs all inner observables concurrently like `mergeMap`",
+      "It drops all subsequent emissions like `exhaustMap`"
+    ],
+    "correctAnswer": "It queues each inner observable sequentially, executing them one after another in strict order without overlapping",
+    "topic": "Higher-Order Mapping Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `shareReplay({ bufferSize: 1, refCount: true })` prevent resource waste compared to `shareReplay(1)` without refCount?",
+    "options": [
+      "With `refCount: true`, when all subscribers unsubscribe, the underlying subscription is disconnected, preventing dangling background streams (like active HTTP polls or intervals)",
+      "It disables caching entirely",
+      "It increases buffer size automatically",
+      "It converts hot observables back to cold ones permanently"
+    ],
+    "correctAnswer": "With `refCount: true`, when all subscribers unsubscribe, the underlying subscription is disconnected, preventing dangling background streams (like active HTTP polls or intervals)",
+    "topic": "Multicasting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is a common pitfall when using `shareReplay` in Angular services without `refCount: true` or proper lifecycle management?",
+    "options": [
+      "The observable never cleans up its underlying source subscription when components destroy, causing memory leaks and continuous background polling/requests",
+      "Angular throws a dependency injection error",
+      "Components cannot subscribe to the service",
+      "The cached value gets deleted on every keystroke"
+    ],
+    "correctAnswer": "The observable never cleans up its underlying source subscription when components destroy, causing memory leaks and continuous background polling/requests",
+    "topic": "Best Practices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the underlying design pattern that RxJS implements alongside the Observer pattern?",
+    "options": [
+      "Iterator pattern and Functional Programming principles (Iterable / Push model)",
+      "Singleton pattern exclusively",
+      "Factory pattern only",
+      "MVC architectural pattern"
+    ],
+    "correctAnswer": "Iterator pattern and Functional Programming principles (Iterable / Push model)",
+    "topic": "Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does an RxJS Observable differ from a JavaScript Generator function?",
+    "options": [
+      "Observables are 'push' based (producer decides when to send data), whereas Generators are 'pull' based (consumer requests data via `.next()`)",
+      "Generators are asynchronous by default, while Observables are synchronous",
+      "Generators cannot return values",
+      "Observables do not support error handling"
+    ],
+    "correctAnswer": "Observables are 'push' based (producer decides when to send data), whereas Generators are 'pull' based (consumer requests data via `.next()`)",
+    "topic": "Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the exact purpose of `scheduled` creation function in RxJS?",
+    "options": [
+      "Takes an array, promise, or iterable and converts it to an Observable while scheduling emissions using a specified Scheduler",
+      "Schedules delayed subscriptions",
+      "Runs tests with virtual time",
+      "Creates a periodic interval timer"
+    ],
+    "correctAnswer": "Takes an array, promise, or iterable and converts it to an Observable while scheduling emissions using a specified Scheduler",
+    "topic": "Creation Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How does `combineLatest` behave if one of the input observables completes without ever emitting any value?",
+    "options": [
+      "If any input observable completes without emitting any value, the resulting observable completes immediately without emitting anything",
+      "It waits infinitely for that observable to emit",
+      "It ignores that observable and combines the rest",
+      "It emits undefined for that stream"
+    ],
+    "correctAnswer": "If any input observable completes without emitting any value, the resulting observable completes immediately without emitting anything",
+    "topic": "Combination Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the difference between `iif` and `defer`?",
+    "options": [
+      "`iif` specifically evaluates a boolean condition to choose between two observables at subscription time, whereas `defer` allows executing arbitrary factory logic returning any observable",
+      "There is no difference; `iif` is an alias for `defer`",
+      "`defer` is synchronous only",
+      "`iif` evaluates condition at creation time"
+    ],
+    "correctAnswer": "`iif` specifically evaluates a boolean condition to choose between two observables at subscription time, whereas `defer` allows executing arbitrary factory logic returning any observable",
+    "topic": "Creation Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the behavior of `throwError` factory function when passed a factory function parameter (e.g., `throwError(() => new Error())`) in modern RxJS?",
+    "options": [
+      "It defers the creation of the error object until subscription time, ensuring fresh error instances for each new subscriber",
+      "It throws the error synchronously during pipe setup",
+      "It caches the error object globally",
+      "It retries the error automatically"
+    ],
+    "correctAnswer": "It defers the creation of the error object until subscription time, ensuring fresh error instances for each new subscriber",
+    "topic": "Creation Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "How can you implement custom retry strategies with exponential backoff using `retryWhen` or modern `retry` configuration?",
+    "options": [
+      "By piping error notifications through `scan` or `delay` combined with exponential multiplier logic before returning to the retry handler",
+      "By calling `setTimeout` recursively outside the stream",
+      "By setting `retry: { exponential: true }` in operator config",
+      "Exponential backoff is not supported in RxJS"
+    ],
+    "correctAnswer": "By piping error notifications through `scan` or `delay` combined with exponential multiplier logic before returning to the retry handler",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the structural contract of a Subscription's `add()` method?",
+    "options": [
+      "It adds a child subscription or teardown logic function so that when the parent subscription is unsubscribed, all added children are also unsubscribed",
+      "It appends new operators to the observable pipe",
+      "It merges two observables together",
+      "It adds observers to a Subject"
+    ],
+    "correctAnswer": "It adds a child subscription or teardown logic function so that when the parent subscription is unsubscribed, all added children are also unsubscribed",
+    "topic": "Subscription",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "Why is it discouraged to mutate objects emitted through RxJS streams?",
+    "options": [
+      "Because streams often share references among multiple operators and subscribers, leading to unpredictable side effects and hard-to-debug state mutations",
+      "Because JavaScript engines throw TypeError on object mutation in streams",
+      "Because RxJS observables are strictly frozen with Object.freeze",
+      "Because mutation breaks garbage collection"
+    ],
+    "correctAnswer": "Because streams often share references among multiple operators and subscribers, leading to unpredictable side effects and hard-to-debug state mutations",
+    "topic": "Best Practices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "RxJS",
+    "question": "What is the precise execution order when `observeOn` is placed between two operators?",
+    "options": [
+      "It shifts the execution of all subsequent operators and downstream notifications onto the specified scheduler queue",
+      "It affects upstream operators retroactively",
+      "It has no effect unless placed at the very end of the pipe",
+      "It executes operators synchronously on the main thread regardless"
+    ],
+    "correctAnswer": "It shifts the execution of all subsequent operators and downstream notifications onto the specified scheduler queue",
+    "topic": "Schedulers",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1220 @@
+[
+  {
+    "skillName": "Airflow",
+    "question": "What is Apache Airflow primarily used for?",
+    "options": [
+      "Workflow automation and orchestration",
+      "Relational database management",
+      "Real-time stream processing",
+      "Web application hosting"
+    ],
+    "correctAnswer": "Workflow automation and orchestration",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "In Apache Airflow, what does DAG stand for?",
+    "options": [
+      "Directed Acyclic Graph",
+      "Data Access Gateway",
+      "Dynamic Allocation Group",
+      "Distributed Action Generator"
+    ],
+    "correctAnswer": "Directed Acyclic Graph",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which Python decorator is used to define a task in Airflow's TaskFlow API?",
+    "options": [
+      "@task",
+      "@dag_task",
+      "@airflow_op",
+      "@operator"
+    ],
+    "correctAnswer": "@task",
+    "topic": "TaskFlow API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the name of the default user interface component in Airflow?",
+    "options": [
+      "Airflow Webserver",
+      "Airflow Dashboard",
+      "Control Panel",
+      "Task UI"
+    ],
+    "correctAnswer": "Airflow Webserver",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which component in Airflow is responsible for executing tasks?",
+    "options": [
+      "Executor",
+      "Scheduler",
+      "Webserver",
+      "Broker"
+    ],
+    "correctAnswer": "Executor",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What language are Airflow DAGs primarily written in?",
+    "options": [
+      "Python",
+      "Java",
+      "Scala",
+      "YAML"
+    ],
+    "correctAnswer": "Python",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which component continuously monitors all tasks and DAGs and triggers instances when dependencies are met?",
+    "options": [
+      "Scheduler",
+      "Worker",
+      "Executor",
+      "Metastore"
+    ],
+    "correctAnswer": "Scheduler",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the primary purpose of the Airflow metadata database?",
+    "options": [
+      "To store state, configuration, and history of DAGs and tasks",
+      "To store raw big data files",
+      "To cache web pages",
+      "To run user python code"
+    ],
+    "correctAnswer": "To store state, configuration, and history of DAGs and tasks",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which operator is commonly used to run arbitrary bash commands in Airflow?",
+    "options": [
+      "BashOperator",
+      "ShellOperator",
+      "CommandOperator",
+      "RunOperator"
+    ],
+    "correctAnswer": "BashOperator",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which operator is used to execute Python functions within a DAG?",
+    "options": [
+      "PythonOperator",
+      "FuncOperator",
+      "ExecOperator",
+      "ScriptOperator"
+    ],
+    "correctAnswer": "PythonOperator",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How do you define a dependency between two tasks `t1` and `t2` such that `t1` runs before `t2`?",
+    "options": [
+      "t1 >> t2",
+      "t1 << t2",
+      "t2 >> t1",
+      "t1.then(t2)"
+    ],
+    "correctAnswer": "t1 >> t2",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is a DAG run in Apache Airflow?",
+    "options": [
+      "An instance of a DAG executing for a specific logical date/time",
+      "The total number of tasks in a DAG",
+      "The execution time of a single task",
+      "The compilation phase of a python file"
+    ],
+    "correctAnswer": "An instance of a DAG executing for a specific logical date/time",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What does the Airflow CLI command `airflow dags list` do?",
+    "options": [
+      "Lists all available DAGs",
+      "Triggers all DAGs",
+      "Deletes all DAGs",
+      "Pauses all DAGs"
+    ],
+    "correctAnswer": "Lists all available DAGs",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which file extension must a DAG file have for Airflow to discover it?",
+    "options": [
+      ".py",
+      ".json",
+      ".yaml",
+      ".airflow"
+    ],
+    "correctAnswer": ".py",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the default folder where Airflow looks for DAG files?",
+    "options": [
+      "dags/",
+      "workflows/",
+      "airflow_dags/",
+      "scripts/dags/"
+    ],
+    "correctAnswer": "dags/",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What state does a task enter when it has completed successfully?",
+    "options": [
+      "success",
+      "completed",
+      "done",
+      "finished"
+    ],
+    "correctAnswer": "success",
+    "topic": "Task States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What state does a task enter when it exceeds its allowed retry count or fails completely?",
+    "options": [
+      "failed",
+      "error",
+      "stopped",
+      "aborted"
+    ],
+    "correctAnswer": "failed",
+    "topic": "Task States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What command initializes or upgrades the Airflow metadata database?",
+    "options": [
+      "airflow db init",
+      "airflow initdb",
+      "airflow setup database",
+      "airflow db create"
+    ],
+    "correctAnswer": "airflow db init",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which of the following is NOT a core component of Airflow architecture?",
+    "options": [
+      "Hadoop NameNode",
+      "Scheduler",
+      "Webserver",
+      "Metadata Database"
+    ],
+    "correctAnswer": "Hadoop NameNode",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How are connections and sensitive data typically stored securely in Airflow?",
+    "options": [
+      "Airflow Connections and Secrets Backend",
+      "Plain text in DAG files",
+      "Hardcoded in environment variables only",
+      "In the web browser cache"
+    ],
+    "correctAnswer": "Airflow Connections and Secrets Backend",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is an Airflow Hook?",
+    "options": [
+      "An abstraction of a client interface to external systems and databases",
+      "A python function inside a DAG",
+      "A trigger for email alerts",
+      "A scheduling interval definition"
+    ],
+    "correctAnswer": "An abstraction of a client interface to external systems and databases",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which parameter in the DAG definition specifies how often the DAG runs?",
+    "options": [
+      "schedule",
+      "interval",
+      "frequency",
+      "cron"
+    ],
+    "correctAnswer": "schedule",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What does an EmptyOperator (formerly DummyOperator) do?",
+    "options": [
+      "Does nothing, used as a placeholder or anchor in workflows",
+      "Clears database tables",
+      "Deletes empty files",
+      "Terminates failing tasks"
+    ],
+    "correctAnswer": "Does nothing, used as a placeholder or anchor in workflows",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which command starts the Airflow webserver?",
+    "options": [
+      "airflow webserver",
+      "airflow start web",
+      "airflow run webserver",
+      "airflow server"
+    ],
+    "correctAnswer": "airflow webserver",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which command starts the Airflow scheduler?",
+    "options": [
+      "airflow scheduler",
+      "airflow start scheduler",
+      "airflow run scheduler",
+      "airflow cron"
+    ],
+    "correctAnswer": "airflow scheduler",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the `retries` parameter in task configuration?",
+    "options": [
+      "To specify how many times a task should be re-attempted if it fails",
+      "To define the number of concurrent task instances",
+      "To set the number of worker nodes",
+      "To repeat the DAG run daily"
+    ],
+    "correctAnswer": "To specify how many times a task should be re-attempted if it fails",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which object is used to pass configuration parameters to a DAG run manually?",
+    "options": [
+      "dag_run.conf",
+      "airflow.cfg",
+      "task_params",
+      "env_vars"
+    ],
+    "correctAnswer": "dag_run.conf",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the status of a DAG when it is prevented from being scheduled automatically, but can still be triggered manually?",
+    "options": [
+      "Paused",
+      "Stopped",
+      "Disabled",
+      "Suspended"
+    ],
+    "correctAnswer": "Paused",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which Airflow executor runs tasks sequentially on a single machine and does not support parallel task execution?",
+    "options": [
+      "SequentialExecutor",
+      "LocalExecutor",
+      "DebugExecutor",
+      "CeleryExecutor"
+    ],
+    "correctAnswer": "SequentialExecutor",
+    "topic": "Executors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What Python library is Airflow built upon and distributed through?",
+    "options": [
+      "PyPI",
+      "Conda",
+      "RubyGems",
+      "NPM"
+    ],
+    "correctAnswer": "PyPI",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the primary purpose of Airflow's CeleryExecutor?",
+    "options": [
+      "To distribute task execution across multiple worker nodes using a message queue",
+      "To run tasks sequentially on the webserver",
+      "To execute tasks locally using Python multiprocessing",
+      "To offload tasks entirely to Kubernetes pods"
+    ],
+    "correctAnswer": "To distribute task execution across multiple worker nodes using a message queue",
+    "topic": "Executors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How does Airflow's TaskFlow API pass data between tasks automatically?",
+    "options": [
+      "Using XComs behind the scenes",
+      "By writing files to local disk",
+      "By updating global Python variables",
+      "Through direct database triggers"
+    ],
+    "correctAnswer": "Using XComs behind the scenes",
+    "topic": "TaskFlow API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What does XCom stand for in Apache Airflow?",
+    "options": [
+      "Cross-Communication",
+      "External Command",
+      "Execution Context",
+      "Extended Component"
+    ],
+    "correctAnswer": "Cross-Communication",
+    "topic": "XComs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which parameter in a DAG context manager or definition prevents backfilling for past dates when a DAG is unpaused?",
+    "options": [
+      "catchup=False",
+      "backfill=False",
+      "historical_runs=False",
+      "skip_past=True"
+    ],
+    "correctAnswer": "catchup=False",
+    "topic": "Core Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the function of the KubernetesExecutor in Airflow?",
+    "options": [
+      "It launches a dedicated Kubernetes pod for each task instance",
+      "It runs Airflow inside a single Kubernetes container",
+      "It manages Celery workers inside a cluster",
+      "It connects to external Kubernetes clusters for logging only"
+    ],
+    "correctAnswer": "It launches a dedicated Kubernetes pod for each task instance",
+    "topic": "Executors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How can you trigger another DAG from within an Airflow DAG?",
+    "options": [
+      "TriggerDagRunOperator",
+      "ExternalTaskOperator",
+      "DagTriggerOperator",
+      "RunDagTask"
+    ],
+    "correctAnswer": "TriggerDagRunOperator",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the `ExternalTaskSensor`?",
+    "options": [
+      "To wait for a task in another DAG to complete",
+      "To check if an external file exists on S3",
+      "To ping an external API endpoint",
+      "To monitor external server CPU usage"
+    ],
+    "correctAnswer": "To wait for a task in another DAG to complete",
+    "topic": "Sensors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is task resumption mode in Airflow sensors called when they stop occupying a worker slot between checks?",
+    "options": [
+      "Reschedule mode",
+      "Poke mode",
+      "Lazy mode",
+      "Asynchronous mode"
+    ],
+    "correctAnswer": "Reschedule mode",
+    "topic": "Sensors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which Airflow feature allows dynamic task generation at runtime based on upstream data?",
+    "options": [
+      "Task mapping (expand)",
+      "Dynamic DAG Loader",
+      "Runtime Operator Factory",
+      "XCom iteration"
+    ],
+    "correctAnswer": "Task mapping (expand)",
+    "topic": "Dynamic Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the main configuration file for Apache Airflow?",
+    "options": [
+      "airflow.cfg",
+      "airflow.yaml",
+      "settings.ini",
+      "config.json"
+    ],
+    "correctAnswer": "airflow.cfg",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How are environment variables prefixed to override settings in `airflow.cfg`?",
+    "options": [
+      "AIRFLOW__SECTION__KEY",
+      "AF_CONFIG_SECTION_KEY",
+      "AIRFLOW_VAR_",
+      "CONFIG__AIRFLOW__"
+    ],
+    "correctAnswer": "AIRFLOW__SECTION__KEY",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is a SubDAG in Airflow, and what is the modern recommended alternative?",
+    "options": [
+      "A DAG inside a DAG; TaskGroups are the recommended alternative",
+      "A child process; CeleryWorkers are the alternative",
+      "A database view; Hook alternative",
+      "An older operator; BashOperator alternative"
+    ],
+    "correctAnswer": "A DAG inside a DAG; TaskGroups are the recommended alternative",
+    "topic": "DAG Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of a BranchPythonOperator?",
+    "options": [
+      "To evaluate a condition and return the task_id of the next task(s) to execute",
+      "To run multiple python functions in parallel",
+      "To branch code into separate git branches",
+      "To split logs into multiple files"
+    ],
+    "correctAnswer": "To evaluate a condition and return the task_id of the next task(s) to execute",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What happens when a task fails and `trigger_rule` is set to `all_done` for downstream tasks?",
+    "options": [
+      "Downstream tasks run regardless of whether upstream tasks succeeded or failed",
+      "Downstream tasks are skipped",
+      "Downstream tasks fail immediately",
+      "Downstream tasks wait indefinitely"
+    ],
+    "correctAnswer": "Downstream tasks run regardless of whether upstream tasks succeeded or failed",
+    "topic": "Trigger Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the default trigger rule for Airflow tasks if none is specified?",
+    "options": [
+      "all_success",
+      "one_success",
+      "all_done",
+      "none_failed"
+    ],
+    "correctAnswer": "all_success",
+    "topic": "Trigger Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which Airflow component parses Python files in the DAG folder and extracts DAG structures?",
+    "options": [
+      "DAG Serialization / DAG Processor",
+      "Webserver",
+      "Celery Broker",
+      "Executor Daemon"
+    ],
+    "correctAnswer": "DAG Serialization / DAG Processor",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How can you securely store database credentials so they are not visible in plaintext in the Airflow UI or code?",
+    "options": [
+      "Using Airflow Connections with encrypted passwords or Secrets Backend",
+      "By storing them in standard python variables",
+      "By hardcoding them in bash operator commands",
+      "Airflow does not support encrypted credentials"
+    ],
+    "correctAnswer": "Using Airflow Connections with encrypted passwords or Secrets Backend",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the `max_active_runs` parameter in a DAG?",
+    "options": [
+      "To limit how many concurrent DAG runs can be active simultaneously for a single DAG",
+      "To limit the total number of tasks across all DAGs",
+      "To restrict the number of webserver user sessions",
+      "To set the maximum execution time of a task"
+    ],
+    "correctAnswer": "To limit how many concurrent DAG runs can be active simultaneously for a single DAG",
+    "topic": "Core Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the `retry_delay` parameter?",
+    "options": [
+      "To specify the time interval to wait before retrying a failed task",
+      "To delay the start of the entire DAG",
+      "To pause the webserver after errors",
+      "To sleep between task retries using random jitter"
+    ],
+    "correctAnswer": "To specify the time interval to wait before retrying a failed task",
+    "topic": "Core Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the difference between `data_interval_start` and `logical_date` (formerly execution_date) in modern Airflow?",
+    "options": [
+      "Logical_date represents the beginning of the data interval period being processed",
+      "They are completely unrelated concepts",
+      "Data interval start is always in the future",
+      "Logical_date is set by the task runner, data interval by the user"
+    ],
+    "correctAnswer": "Logical_date represents the beginning of the data interval period being processed",
+    "topic": "Core Concepts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which operator would you use to execute a SQL query against a PostgreSQL database?",
+    "options": [
+      "SQLExecuteQueryOperator (or PostgresOperator)",
+      "DatabaseRunOperator",
+      "QueryOperator",
+      "SqlScriptRunner"
+    ],
+    "correctAnswer": "SQLExecuteQueryOperator (or PostgresOperator)",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is an Airflow Pool used for?",
+    "options": [
+      "To limit the concurrency of task execution across multiple DAGs",
+      "To pool Python worker threads",
+      "To share database connections",
+      "To store intermediate files"
+    ],
+    "correctAnswer": "To limit the concurrency of task execution across multiple DAGs",
+    "topic": "Resource Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How do you define a TaskGroup in Airflow?",
+    "options": [
+      "Using the `with TaskGroup('group_id') as tg:` context manager",
+      "Using the `@task_group` decorator or TaskGroup class",
+      "By grouping tasks inside an array list",
+      "Using SubDagOperator"
+    ],
+    "correctAnswer": "Using the `with TaskGroup('group_id') as tg:` context manager",
+    "topic": "TaskGroups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the `airflow celery worker` command?",
+    "options": [
+      "To start a Celery worker daemon that picks up tasks from the message broker",
+      "To start the flower dashboard",
+      "To schedule DAG runs",
+      "To start the metadata database"
+    ],
+    "correctAnswer": "To start a Celery worker daemon that picks up tasks from the message broker",
+    "topic": "Executors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the role of Flower in an Airflow Celery deployment?",
+    "options": [
+      "A web-based tool for monitoring and administrating Celery clusters",
+      "A secret management service",
+      "A database migration tool",
+      "A log aggregation daemon"
+    ],
+    "correctAnswer": "A web-based tool for monitoring and administrating Celery clusters",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Which Airflow CLI command is used to test a single task instance without executing its dependencies?",
+    "options": [
+      "airflow tasks test",
+      "airflow run task",
+      "airflow test-task",
+      "airflow execute task"
+    ],
+    "correctAnswer": "airflow tasks test",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What does the `sla` (Service Level Agreement) parameter do in Airflow tasks?",
+    "options": [
+      "Triggers an alert if a task takes longer than the specified time to complete",
+      "Kills the task if it exceeds the SLA",
+      "Guarantees resource allocation on workers",
+      "Sets maximum execution retries"
+    ],
+    "correctAnswer": "Triggers an alert if a task takes longer than the specified time to complete",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How can you pass variables securely across tasks without filling up the metadata DB with large XCom payloads?",
+    "options": [
+      "By storing data in external object storage (like S3/GCS) and passing references via XCom",
+      "By writing to the local worker filesystem",
+      "By using global python dictionaries",
+      "XCom is the only supported method"
+    ],
+    "correctAnswer": "By storing data in external object storage (like S3/GCS) and passing references via XCom",
+    "topic": "XComs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the Airflow `Dataset` feature (introduced in Airflow 2.4)?",
+    "options": [
+      "To enable data-driven scheduling where DAGs trigger when a dataset is updated by another DAG",
+      "To create relational tables inside the metadata DB",
+      "To preview CSV files in the UI",
+      "To validate dataset schemas using Great Expectations"
+    ],
+    "correctAnswer": "To enable data-driven scheduling where DAGs trigger when a dataset is updated by another DAG",
+    "topic": "Data-Aware Scheduling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How does Airflow's internal task concurrency mechanism handle deadlocks when executing interdependent tasks across distributed workers?",
+    "options": [
+      "By utilizing transactional database locks and state transition validations in the metadata store",
+      "By locking the entire DAG file on disk",
+      "By using distributed locks via ZooKeeper",
+      "Airflow does not prevent deadlocks automatically"
+    ],
+    "correctAnswer": "By utilizing transactional database locks and state transition validations in the metadata store",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "When writing top-level code in an Airflow DAG file, why is performing heavy computations or database queries discouraged?",
+    "options": [
+      "Because the parser executes the file on every parsing interval, causing high CPU/DB load and UI lag",
+      "Because Python will throw a syntax error",
+      "Because the scheduler will delete the DAG file",
+      "Because task logs will be corrupted"
+    ],
+    "correctAnswer": "Because the parser executes the file on every parsing interval, causing high CPU/DB load and UI lag",
+    "topic": "DAG Design",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What happens when you use dynamic task mapping (`.expand()`) with a list of dictionaries, and one of the mapped tasks fails?",
+    "options": [
+      "Only the specific mapped task instance fails and can be retried or cleared independently",
+      "The entire parent task and all mapped instances fail",
+      "Airflow automatically converts the mapping to sequential execution",
+      "The DAG is paused automatically"
+    ],
+    "correctAnswer": "Only the specific mapped task instance fails and can be retried or cleared independently",
+    "topic": "Dynamic Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "In the context of the CeleryExecutor, what is the consequence of having `celery_result_backend` misconfigured or unreachable?",
+    "options": [
+      "Workers execute tasks, but the scheduler cannot track task state completion, leaving tasks in a queued or running state indefinitely",
+      "Tasks fail to be picked up by the broker",
+      "The webserver crashes on startup",
+      "DAG files fail to parse"
+    ],
+    "correctAnswer": "Workers execute tasks, but the scheduler cannot track task state completion, leaving tasks in a queued or running state indefinitely",
+    "topic": "Executors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How does Airflow handle timezone awareness, and what is the recommended best practice for `start_date` and `schedule`?",
+    "options": [
+      "Use UTC timezone globally and make datetimes timezone-aware (e.g., using pendulum)",
+      "Use local machine time without timezone offsets",
+      "Always use naive datetimes set to midnight",
+      "Airflow automatically converts all naive datetimes to EST"
+    ],
+    "correctAnswer": "Use UTC timezone globally and make datetimes timezone-aware (e.g., using pendulum)",
+    "topic": "Timezones",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the precise mechanism by which the `LocalKubernetesExecutor` operates?",
+    "options": [
+      "It runs tasks locally using LocalExecutor by default, but allows offloading specific tasks to Kubernetes pods via configuration or decorator",
+      "It runs all tasks in Kubernetes and falls back to local processes on network failure",
+      "It runs the webserver on Kubernetes and workers locally",
+      "It is a deprecated synonym for CeleryExecutor"
+    ],
+    "correctAnswer": "It runs tasks locally using LocalExecutor by default, but allows offloading specific tasks to Kubernetes pods via configuration or decorator",
+    "topic": "Executors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "When implementing a custom Airflow Operator, which method must be overridden to contain the core execution logic?",
+    "options": [
+      "execute(self, context)",
+      "run_task(self, context)",
+      "handle_execution(self)",
+      "process(self)"
+    ],
+    "correctAnswer": "execute(self, context)",
+    "topic": "Custom Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the Airflow `SerializedDagModel` table in the metadata database?",
+    "options": [
+      "To store a JSON representation of DAGs so the webserver can render them without importing Python DAG files directly",
+      "To backup historical task logs",
+      "To store encrypted user credentials",
+      "To cache XCom values across DAG runs"
+    ],
+    "correctAnswer": "To store a JSON representation of DAGs so the webserver can render them without importing Python DAG files directly",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How does the `TriggerRule.NONE_FAILED_MIN_ONE_SUCCESS` trigger rule behave?",
+    "options": [
+      "All upstream tasks must have completed, and at least one must have succeeded while none can have failed",
+      "All upstream tasks must succeed",
+      "At least one upstream task must succeed, ignoring all failures",
+      "Upstream failures are ignored entirely"
+    ],
+    "correctAnswer": "All upstream tasks must have completed, and at least one must have succeeded while none can have failed",
+    "topic": "Trigger Rules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What architectural challenge does Airflow's internal `Stale` task cleanup address in distributed executors?",
+    "options": [
+      "Heartbeat timeouts where worker nodes crash without updating task states, allowing the scheduler to re-queue or fail the tasks",
+      "Memory leaks in the webserver process",
+      "Corrupted database connection pools",
+      "Outdated Python package versions"
+    ],
+    "correctAnswer": "Heartbeat timeouts where worker nodes crash without updating task states, allowing the scheduler to re-queue or fail the tasks",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the key difference between `airflow.models.Variable` and `dag_run.conf` for configuration injection?",
+    "options": [
+      "Variables are global and persistent across DAG runs, whereas dag_run.conf is scoped to a single manual DAG run instance",
+      "Variables are ephemeral, dag_run.conf is persistent",
+      "Variables can only store integers, dag_run.conf stores JSON",
+      "There is no difference"
+    ],
+    "correctAnswer": "Variables are global and persistent across DAG runs, whereas dag_run.conf is scoped to a single manual DAG run instance",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How can you configure Airflow to use external secret managers like HashiCorp Vault or AWS Secrets Manager?",
+    "options": [
+      "By configuring the `secrets_backend_class` and backend parameters in `airflow.cfg`",
+      "By writing custom python scripts in the DAG folder",
+      "Secrets backends are only supported in commercial Airflow distributions",
+      "By exporting secrets as plain environment variables on the webserver only"
+    ],
+    "correctAnswer": "By configuring the `secrets_backend_class` and backend parameters in `airflow.cfg`",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the operational risk of setting `dag_concurrency` too high in Airflow configurations?",
+    "options": [
+      "Database connection exhaustion and excessive CPU utilization on the scheduler and metadata store",
+      "Faster task execution without any side effects",
+      "Automatic scaling of physical server RAM",
+      "Zero impact on performance"
+    ],
+    "correctAnswer": "Database connection exhaustion and excessive CPU utilization on the scheduler and metadata store",
+    "topic": "Resource Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "When using the KubernetesExecutor, how are task-level resource requests (CPU/Memory) specified in a Python DAG?",
+    "options": [
+      "By passing a `PodMutationHook` or `k8s.V1Pod` configuration via the `executor_config` parameter on tasks",
+      "By setting environment variables in `airflow.cfg`",
+      "By modifying Kubernetes YAML files directly inside the scheduler container",
+      "Resource requests cannot be customized per task"
+    ],
+    "correctAnswer": "By passing a `PodMutationHook` or `k8s.V1Pod` configuration via the `executor_config` parameter on tasks",
+    "topic": "Executors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the `airflow db clean` command introduced in recent Airflow versions?",
+    "options": [
+      "To purge old operational data (such as audit logs, old DAG runs, and XComs) from the metadata database",
+      "To drop all tables and re-initialize the database schema",
+      "To delete all local Python log files",
+      "To remove paused DAGs from disk"
+    ],
+    "correctAnswer": "To purge old operational data (such as audit logs, old DAG runs, and XComs) from the metadata database",
+    "topic": "Maintenance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How does Airflow's TaskFlow API handle custom Python objects returned by tasks?",
+    "options": [
+      "They must be JSON-serializable or handled via custom XCom backends if returning complex objects",
+      "Airflow automatically pickles all Python objects across tasks",
+      "Custom objects are prohibited in TaskFlow API",
+      "Objects are converted to strings automatically without serialization limits"
+    ],
+    "correctAnswer": "They must be JSON-serializable or handled via custom XCom backends if returning complex objects",
+    "topic": "TaskFlow API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the function of the `max_active_tasks_per_dag` setting?",
+    "options": [
+      "Limits the maximum number of task instances that can run concurrently across all active runs of a single DAG",
+      "Limits total task runs across the entire Airflow cluster",
+      "Limits the number of tasks a worker can pick up",
+      "Restricts parallel execution in TaskGroups"
+    ],
+    "correctAnswer": "Limits the maximum number of task instances that can run concurrently across all active runs of a single DAG",
+    "topic": "Resource Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "In Airflow security, what is the role of FAB (Flask-AppBuilder)?",
+    "options": [
+      "It provides the underlying web framework, authentication, role-based access control (RBAC), and user management for the Airflow UI",
+      "It builds Docker containers for workers",
+      "It compiles DAG python files into bytecode",
+      "It manages database migrations"
+    ],
+    "correctAnswer": "It provides the underlying web framework, authentication, role-based access control (RBAC), and user management for the Airflow UI",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the underlying mechanism of Airflow's Dataset-triggered scheduling?",
+    "options": [
+      "Dataset events are recorded in the metadata database when tasks explicitly declare outlets, and the scheduler evaluates dependencies to trigger consumer DAGs",
+      "File system watchers polling shared storage directories",
+      "Message queue pub/sub topics managed exclusively by Celery",
+      "Periodic HTTP polling between webservers"
+    ],
+    "correctAnswer": "Dataset events are recorded in the metadata database when tasks explicitly declare outlets, and the scheduler evaluates dependencies to trigger consumer DAGs",
+    "topic": "Data-Aware Scheduling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How can you prevent a TaskFlow API task from pushing its return value to XCom automatically?",
+    "options": [
+      "By setting `do_xcom_push=False` in the task decorator arguments",
+      "By returning `None` only",
+      "By wrapping the return value in a local variable",
+      "XCom push cannot be disabled in TaskFlow API"
+    ],
+    "correctAnswer": "By setting `do_xcom_push=False` in the task decorator arguments",
+    "topic": "TaskFlow API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the purpose of the `airflow.exceptions.AirflowSkipException`?",
+    "options": [
+      "To programmatically cause a task and its downstream skipped-dependent tasks to transition to the SKIPPED state during execution",
+      "To completely abort the DAG run with a failed status",
+      "To retry the task after a delay",
+      "To bypass database logging for that specific task"
+    ],
+    "correctAnswer": "To programmatically cause a task and its downstream skipped-dependent tasks to transition to the SKIPPED state during execution",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What does a custom XCom backend allow you to do in Airflow?",
+    "options": [
+      "Override where and how XCom data is serialized and stored (e.g., offloading large payloads to S3 instead of the metadata DB)",
+      "Change the authentication mechanism for the web UI",
+      "Customize the appearance of task logs",
+      "Write DAGs in languages other than Python"
+    ],
+    "correctAnswer": "Override where and how XCom data is serialized and stored (e.g., offloading large payloads to S3 instead of the metadata DB)",
+    "topic": "XComs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "Why might a DAG processor subprocess hang or experience high latency when parsing poorly written DAG files?",
+    "options": [
+      "Because executing blocking I/O, slow network calls, or heavy loops at the module level blocks the DAG parsing serialization loop",
+      "Because the scheduler lacks sufficient RAM",
+      "Because Celery workers are overloaded",
+      "Because the database connection pool is full"
+    ],
+    "correctAnswer": "Because executing blocking I/O, slow network calls, or heavy loops at the module level blocks the DAG parsing serialization loop",
+    "topic": "DAG Design",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the exact behavior of the `depends_on_past=True` parameter on an Airflow task?",
+    "options": [
+      "A task instance will only run if the corresponding task instance from the previous logical date successfully completed",
+      "The task runs concurrently with all historical runs",
+      "The task waits for all upstream tasks in the current run to finish",
+      "It forces tasks to execute in strict chronological order across different DAGs"
+    ],
+    "correctAnswer": "A task instance will only run if the corresponding task instance from the previous logical date successfully completed",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How does Airflow's multi-scheduler architecture (introduced in Airflow 2.0) ensure consistency and prevent race conditions?",
+    "options": [
+      "By leveraging database-level row locking (SELECT ... FOR UPDATE) when scheduling task instances",
+      "By using a centralized master scheduler node that delegates locks via Redis",
+      "Schedulers operate independently without database locking",
+      "By locking DAG files on shared network file systems"
+    ],
+    "correctAnswer": "By leveraging database-level row locking (SELECT ... FOR UPDATE) when scheduling task instances",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What is the role of the `airflow.cfg` setting `min_file_process_interval`?",
+    "options": [
+      "Defines the minimum time (in seconds) before a DAG file is re-parsed for changes by the DAG processor",
+      "Sets the timeout limit for individual task execution",
+      "Controls how often the webserver refreshes its UI cache",
+      "Sets the minimum interval between database cleanups"
+    ],
+    "correctAnswer": "Defines the minimum time (in seconds) before a DAG file is re-parsed for changes by the DAG processor",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "What occurs when a task raises an `AirflowRescheduleException`?",
+    "options": [
+      "The task instance state is set to UP_RESCHEDULED and frees up its worker slot until the specified deferred resume time",
+      "The task is permanently failed and marked for manual review",
+      "The task retries immediately on the same worker",
+      "The DAG is paused due to an exception"
+    ],
+    "correctAnswer": "The task instance state is set to UP_RESCHEDULED and frees up its worker slot until the specified deferred resume time",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Airflow",
+    "question": "How can you dynamically map tasks over outputs from multiple upstream tasks (similar to zip in Python) using Airflow's dynamic task mapping?",
+    "options": [
+      "By using `.zip()` on mapped task expansion objects",
+      "By writing a custom PythonOperator loop",
+      "By using SubDagOperator",
+      "Dynamic task mapping does not support zipping multiple outputs"
+    ],
+    "correctAnswer": "By using `.zip()` on mapped task expansion objects",
+    "topic": "Dynamic Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

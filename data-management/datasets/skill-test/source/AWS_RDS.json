@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "AWS RDS",
+    "question": "What does AWS RDS stand for?",
+    "options": [
+      "Amazon Relational Database Service",
+      "Amazon Remote Data Storage",
+      "Amazon Rapid Database System",
+      "Amazon Reliable Disk Storage"
+    ],
+    "correctAnswer": "Amazon Relational Database Service",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which of the following database engines is NOT officially supported by Amazon RDS?",
+    "options": [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "Oracle"
+    ],
+    "correctAnswer": "MongoDB",
+    "topic": "Engines",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the primary purpose of an Amazon RDS Multi-AZ deployment?",
+    "options": [
+      "To increase read performance",
+      "To provide high availability and failover support",
+      "To lower the cost of storage",
+      "To allow cross-region replication"
+    ],
+    "correctAnswer": "To provide high availability and failover support",
+    "topic": "Multi-AZ",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which AWS service can you use to monitor RDS database performance metrics such as CPU utilization?",
+    "options": [
+      "Amazon CloudWatch",
+      "AWS CloudTrail",
+      "AWS Shield",
+      "Amazon Inspector"
+    ],
+    "correctAnswer": "Amazon CloudWatch",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does Amazon RDS handle automated backups?",
+    "options": [
+      "It creates snapshots of your DB instance during a user-defined backup window",
+      "It requires manual daily scripts via cron jobs",
+      "It uses S3 Glacier tape backups exclusively",
+      "It backs up data only when the instance is stopped"
+    ],
+    "correctAnswer": "It creates snapshots of your DB instance during a user-defined backup window",
+    "topic": "Backup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the maximum retention period for Amazon RDS automated backups?",
+    "options": [
+      "7 days",
+      "14 days",
+      "30 days",
+      "35 days"
+    ],
+    "correctAnswer": "35 days",
+    "topic": "Backup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which of the following is used to securely connect to an RDS database without exposing it to the public internet?",
+    "options": [
+      "A public IP address",
+      "A Virtual Private Cloud (VPC) subnet",
+      "An S3 bucket policy",
+      "An IAM role attached to an EC2 instance"
+    ],
+    "correctAnswer": "A Virtual Private Cloud (VPC) subnet",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What are Read Replicas primarily used for?",
+    "options": [
+      "Scaling read-heavy database workloads",
+      "Providing automated failover for write operations",
+      "Encrypting database backups at rest",
+      "Archiving old log data"
+    ],
+    "correctAnswer": "Scaling read-heavy database workloads",
+    "topic": "Read Replicas",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which feature allows RDS to automatically scale storage capacity in response to growing storage requirements?",
+    "options": [
+      "RDS Storage Auto Scaling",
+      "Elastic Block Store Expansion",
+      "Dynamic Database Shrinking",
+      "Auto-Provisioned Disk Pools"
+    ],
+    "correctAnswer": "RDS Storage Auto Scaling",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Can you encrypt an existing unencrypted Amazon RDS database instance directly?",
+    "options": [
+      "Yes, by changing settings in the console",
+      "No, you must create a snapshot, copy it as encrypted, and restore a new instance",
+      "Yes, using the modify-db-instance command with --encrypted",
+      "No, database encryption can only be enabled at instance creation time"
+    ],
+    "correctAnswer": "No, you must create a snapshot, copy it as encrypted, and restore a new instance",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is an RDS DB parameter group used for?",
+    "options": [
+      "Managing database engine configuration values",
+      "Grouping multiple RDS instances into a single cluster",
+      "Controlling IAM user permissions",
+      "Setting up network firewall rules"
+    ],
+    "correctAnswer": "Managing database engine configuration values",
+    "topic": "Parameter Groups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is an RDS DB option group used for?",
+    "options": [
+      "Configuring additional features and integrations like Oracle Enterprise features or MySQL audit logging",
+      "Selecting the hardware instance class",
+      "Managing database backups and snapshots",
+      "Allocating storage volume types"
+    ],
+    "correctAnswer": "Configuring additional features and integrations like Oracle Enterprise features or MySQL audit logging",
+    "topic": "Option Groups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which storage type is the default for Amazon RDS?",
+    "options": [
+      "Magnetic storage",
+      "General Purpose SSD (gp2 or gp3)",
+      "Provisioned IOPS SSD",
+      "Cold HDD"
+    ],
+    "correctAnswer": "General Purpose SSD (gp2 or gp3)",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Where are manual snapshots stored in Amazon RDS?",
+    "options": [
+      "Amazon EBS",
+      "Amazon S3",
+      "Amazon RDS storage volume directly",
+      "Amazon Glacier Deep Archive"
+    ],
+    "correctAnswer": "Amazon S3",
+    "topic": "Backup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does Amazon RDS handle OS patching and database software patching?",
+    "options": [
+      "AWS handles it automatically during a designated maintenance window",
+      "Users must manually SSH into the server to install patches",
+      "Patches are applied automatically every hour without notice",
+      "AWS sends an engineer to your physical data center"
+    ],
+    "correctAnswer": "AWS handles it automatically during a designated maintenance window",
+    "topic": "Maintenance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the term for a user-initiated point-in-time recovery backup created by the user?",
+    "options": [
+      "DB Snapshot",
+      "Database Image",
+      "Storage Clone",
+      "Data Checkpoint"
+    ],
+    "correctAnswer": "DB Snapshot",
+    "topic": "Backup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which tool provides enhanced monitoring of OS metrics for RDS instances at a granularity of up to 1 second?",
+    "options": [
+      "Amazon CloudWatch Detailed Monitoring",
+      "RDS Enhanced Monitoring",
+      "AWS X-Ray",
+      "AWS Trusted Advisor"
+    ],
+    "correctAnswer": "RDS Enhanced Monitoring",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which network component must contain at least two subnets in different Availability Zones to support an RDS Multi-AZ deployment?",
+    "options": [
+      "An Internet Gateway",
+      "A DB Subnet Group",
+      "A Route Table",
+      "A Security Group"
+    ],
+    "correctAnswer": "A DB Subnet Group",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Can you stop an Amazon RDS instance?",
+    "options": [
+      "Yes, for up to 7 consecutive days before it automatically starts again",
+      "No, RDS instances can never be stopped, only terminated",
+      "Yes, indefinitely until you manually start it",
+      "Only if it is a Multi-AZ deployment"
+    ],
+    "correctAnswer": "Yes, for up to 7 consecutive days before it automatically starts again",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What pricing model allows you to receive a significant discount on RDS by paying upfront or committing to a 1-year or 3-year term?",
+    "options": [
+      "Reserved Instances",
+      "Spot Instances",
+      "Savings Plans for Storage",
+      "On-Demand Volume Discounts"
+    ],
+    "correctAnswer": "Reserved Instances",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which of the following database engines is fully managed as a distributed, cloud-native SQL database compatible with MySQL and PostgreSQL under RDS?",
+    "options": [
+      "Amazon Aurora",
+      "Amazon DynamoDB",
+      "Amazon Redshift",
+      "Amazon ElastiCache"
+    ],
+    "correctAnswer": "Amazon Aurora",
+    "topic": "Aurora",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the maximum allocated storage size for an RDS MySQL or PostgreSQL instance using General Purpose SSD?",
+    "options": [
+      "100 GB",
+      "1 TB",
+      "64 TB",
+      "100 TB"
+    ],
+    "correctAnswer": "64 TB",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How are RDS connections controlled at the network layer?",
+    "options": [
+      "Using VPC Security Groups and Network ACLs",
+      "Using IAM policies exclusively",
+      "Using HTTP header tokens",
+      "Using AWS WAF rules"
+    ],
+    "correctAnswer": "Using VPC Security Groups and Network ACLs",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What happens to automated backups when you delete an RDS DB instance?",
+    "options": [
+      "They are retained permanently",
+      "They are automatically deleted unless you specify otherwise",
+      "They are moved to Glacier",
+      "They are converted into manual snapshots"
+    ],
+    "correctAnswer": "They are automatically deleted unless you specify otherwise",
+    "topic": "Backup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which AWS IAM feature can be used to authenticate to an RDS MySQL or PostgreSQL database without managing database passwords?",
+    "options": [
+      "IAM Database Authentication",
+      "S3 Bucket Policies",
+      "Cognito User Pools",
+      "AWS SSO Directory Services"
+    ],
+    "correctAnswer": "IAM Database Authentication",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the primary benefit of scaling your RDS instance class (e.g., from db.m5.large to db.m5.xlarge)?",
+    "options": [
+      "Vertical scaling to increase CPU and memory",
+      "Horizontal scaling to add more nodes",
+      "Increasing storage disk size",
+      "Switching database engines"
+    ],
+    "correctAnswer": "Vertical scaling to increase CPU and memory",
+    "topic": "Scaling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is an RDS event notification?",
+    "options": [
+      "Alerts sent via SNS when database events occur, such as a failover or backup completion",
+      "Real-time query error logging",
+      "AWS support ticket creation",
+      "Billing alerts for exceeding budget"
+    ],
+    "correctAnswer": "Alerts sent via SNS when database events occur, such as a failover or backup completion",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Can an RDS Read Replica be promoted to become a standalone, master database?",
+    "options": [
+      "Yes, you can promote it at any time",
+      "No, read replicas are permanently read-only",
+      "Yes, but only after the master instance is terminated",
+      "No, you must back it up and restore it first"
+    ],
+    "correctAnswer": "Yes, you can promote it at any time",
+    "topic": "Read Replicas",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which database engine in RDS supports Transparent Data Encryption (TDE) natively managed via AWS KMS?",
+    "options": [
+      "Microsoft SQL Server and Oracle",
+      "MySQL and PostgreSQL",
+      "Aurora Serverless",
+      "MariaDB only"
+    ],
+    "correctAnswer": "Microsoft SQL Server and Oracle",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What AWS console section do you use to view recommended actions for security, cost optimization, and performance on RDS?",
+    "options": [
+      "AWS Trusted Advisor",
+      "Amazon CloudWatch Dashboards",
+      "AWS Cost Explorer",
+      "AWS IAM Access Analyzer"
+    ],
+    "correctAnswer": "AWS Trusted Advisor",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "In an Aurora MySQL multi-master cluster, how many write-enabled database instances can accept writes simultaneously?",
+    "options": [
+      "Up to 16 master instances",
+      "Only 1 master instance",
+      "Up to 4 master instances",
+      "Exactly 2 master instances"
+    ],
+    "correctAnswer": "Up to 4 master instances",
+    "topic": "Aurora",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What happens during an Amazon RDS Multi-AZ failover event?",
+    "options": [
+      "RDS automatically updates the DNS record of your DB instance to point to the standby database",
+      "You must manually reconfigure your application connection string",
+      "AWS provisions a brand new instance from an S3 snapshot",
+      "The standby instance becomes read-only until the primary recovers"
+    ],
+    "correctAnswer": "RDS automatically updates the DNS record of your DB instance to point to the standby database",
+    "topic": "Multi-AZ",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How are cross-region read replicas synchronized with the primary database instance?",
+    "options": [
+      "Asynchronous replication using engine-native replication features",
+      "Synchronous replication over AWS Direct Connect",
+      "Scheduled batch file transfers via S3",
+      "Block-level EBS snapshot replication every hour"
+    ],
+    "correctAnswer": "Asynchronous replication using engine-native replication features",
+    "topic": "Read Replicas",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the maximum number of Read Replicas you can create for a single Amazon RDS MySQL or PostgreSQL database instance?",
+    "options": [
+      "5",
+      "15",
+      "30",
+      "100"
+    ],
+    "correctAnswer": "15",
+    "topic": "Read Replicas",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which RDS database engines support IAM database authentication?",
+    "options": [
+      "MySQL and PostgreSQL",
+      "Oracle and SQL Server",
+      "MariaDB and DB2",
+      "All supported RDS engines"
+    ],
+    "correctAnswer": "MySQL and PostgreSQL",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the function of Amazon RDS Performance Insights?",
+    "options": [
+      "It simplifies diagnosing database performance issues by visualizing load, wait events, and top SQL queries",
+      "It automatically refactors slow SQL queries",
+      "It optimizes database instance storage costs",
+      "It provides real-time anti-malware scanning for database tables"
+    ],
+    "correctAnswer": "It simplifies diagnosing database performance issues by visualizing load, wait events, and top SQL queries",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "If you modify a DB parameter group that is associated with a running RDS instance, when do static parameters take effect?",
+    "options": [
+      "Immediately without restart",
+      "Only after a manual reboot of the DB instance",
+      "During the next scheduled automated backup window",
+      "After running a SQL command to reload parameters"
+    ],
+    "correctAnswer": "Only after a manual reboot of the DB instance",
+    "topic": "Parameter Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which storage volume type allows you to independently provision IOPS apart from storage capacity for RDS?",
+    "options": [
+      "Provisioned IOPS SSD (io1 or io2)",
+      "General Purpose SSD (gp2)",
+      "Magnetic (standard)",
+      "Throughput Optimized HDD (st1)"
+    ],
+    "correctAnswer": "Provisioned IOPS SSD (io1 or io2)",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How can you migrate an on-premises Microsoft SQL Server database to Amazon RDS for SQL Server with minimal downtime?",
+    "options": [
+      "Using native SQL Server backup and restore with Amazon S3 integration",
+      "Using standard RDS Read Replicas",
+      "Using Amazon DynamoDB Streams",
+      "Using AWS Database Migration Service (DMS) with full load only"
+    ],
+    "correctAnswer": "Using native SQL Server backup and restore with Amazon S3 integration",
+    "topic": "Migration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What happens to pending modifications (like instance class changes or parameter changes) if you select 'Apply Immediately'?",
+    "options": [
+      "They are applied right away, which may cause a brief outage depending on the change",
+      "They are queued until the next maintenance window",
+      "They are rejected if the database has active connections",
+      "They are applied to the standby instance first, never the primary"
+    ],
+    "correctAnswer": "They are applied right away, which may cause a brief outage depending on the change",
+    "topic": "Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the underlying storage architecture of Amazon Aurora?",
+    "options": [
+      "A distributed, self-healing, log-structured storage volume striped across multiple AZs",
+      "A standard Amazon EBS gp2 volume attached via iSCSI",
+      "An Amazon EFS network file system",
+      "An in-memory Redis cluster"
+    ],
+    "correctAnswer": "A distributed, self-healing, log-structured storage volume striped across multiple AZs",
+    "topic": "Aurora",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Can you use AWS Backup to centrally manage backups of Amazon RDS instances across multiple AWS accounts and regions?",
+    "options": [
+      "Yes, AWS Backup supports native integration with Amazon RDS",
+      "No, RDS backups must be managed solely within the RDS console",
+      "Yes, but only for Aurora databases",
+      "No, AWS Backup only supports EC2 and EBS"
+    ],
+    "correctAnswer": "Yes, AWS Backup supports native integration with Amazon RDS",
+    "topic": "Backup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the purpose of RDS Custom?",
+    "options": [
+      "It provides access to the underlying operating system and database environment for applications that require custom configurations",
+      "It lets you write custom SQL dialects",
+      "It allows you to build custom AWS Lambda functions inside the database",
+      "It allows you to use unsupported open-source software with zero AWS support"
+    ],
+    "correctAnswer": "It provides access to the underlying operating system and database environment for applications that require custom configurations",
+    "topic": "RDS Custom",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "When restoring an RDS database from a point in time, what is created?",
+    "options": [
+      "A brand new DB instance with a new endpoint",
+      "An overwrite of the existing primary DB instance",
+      "A temporary read replica that must be manually promoted",
+      "An exact clone sharing the same endpoint"
+    ],
+    "correctAnswer": "A brand new DB instance with a new endpoint",
+    "topic": "Backup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is Amazon Aurora Serverless?",
+    "options": [
+      "An on-demand, auto-scaling configuration for Amazon Aurora where the database scales compute capacity up or down based on application load",
+      "A database that runs entirely in client browsers without a server",
+      "A stateless database that does not persist data to disk",
+      "A serverless tool used only for database migration"
+    ],
+    "correctAnswer": "An on-demand, auto-scaling configuration for Amazon Aurora where the database scales compute capacity up or down based on application load",
+    "topic": "Aurora Serverless",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which log files can be exported from Amazon RDS to Amazon CloudWatch Logs for MySQL and PostgreSQL?",
+    "options": [
+      "Error, slow query, and general logs",
+      "Only the primary OS system logs",
+      "Binary logs and audit logs only",
+      "RDS does not support exporting logs to CloudWatch"
+    ],
+    "correctAnswer": "Error, slow query, and general logs",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the primary role of AWS Database Migration Service (DMS) when migrating to RDS?",
+    "options": [
+      "To migrate relational databases, data warehouses, and NoSQL databases securely and with minimal downtime",
+      "To convert application source code from Java to Python",
+      "To optimize SQL queries before migration",
+      "To provision the target RDS instances automatically without user input"
+    ],
+    "correctAnswer": "To migrate relational databases, data warehouses, and NoSQL databases securely and with minimal downtime",
+    "topic": "Migration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does Amazon RDS handle storage encryption at rest?",
+    "options": [
+      "It encrypts the underlying storage volume, snapshots, backups, and replicas using AWS KMS keys",
+      "It encrypts only individual database tables defined by the user",
+      "It uses SSL/TLS for encryption between the client and server",
+      "It relies entirely on application-level encryption"
+    ],
+    "correctAnswer": "It encrypts the underlying storage volume, snapshots, backups, and replicas using AWS KMS keys",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Can an Amazon RDS Multi-AZ deployment span across different AWS Regions?",
+    "options": [
+      "No, Multi-AZ deployments are within a single region across multiple availability zones; cross-region requires Read Replicas",
+      "Yes, Multi-AZ automatically spans across all global regions",
+      "Yes, but only for Aurora databases",
+      "No, Multi-AZ is restricted to a single Availability Zone"
+    ],
+    "correctAnswer": "No, Multi-AZ deployments are within a single region across multiple availability zones; cross-region requires Read Replicas",
+    "topic": "Multi-AZ",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the maximum backup retention period you can configure for Amazon RDS automated backups?",
+    "options": [
+      "35 days",
+      "90 days",
+      "365 days",
+      "Unlimited"
+    ],
+    "correctAnswer": "35 days",
+    "topic": "Backup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which of the following describes Amazon RDS Blue/Green Deployments?",
+    "options": [
+      "A staging environment that helps you safely, reliably, and predictably update your production database",
+      "A method to switch between AWS Regions for disaster recovery",
+      "A load-balancing strategy for read replicas",
+      "A zero-cost option for testing new database engines"
+    ],
+    "correctAnswer": "A staging environment that helps you safely, reliably, and predictably update your production database",
+    "topic": "Deployments",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What happens during an Aurora DB cluster failover if the primary writer instance fails?",
+    "options": [
+      "An Aurora replica is promoted to writer in typically under 30 seconds",
+      "The cluster becomes read-only for at least 10 minutes",
+      "You must manually create a new instance and restore from snapshot",
+      "Data written in the last 24 hours is lost"
+    ],
+    "correctAnswer": "An Aurora replica is promoted to writer in typically under 30 seconds",
+    "topic": "Aurora",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Which IAM policy condition key can be used to restrict RDS API operations based on the tags attached to the RDS resource?",
+    "options": [
+      "aws:ResourceTag/tag-key",
+      "rds:DatabaseName",
+      "ec2:VpcId",
+      "cloudwatch:MetricName"
+    ],
+    "correctAnswer": "aws:ResourceTag/tag-key",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the primary difference between RDS Multi-AZ with one standby vs Multi-AZ with two readable standbys (Aurora or RDS PostgreSQL)?",
+    "options": [
+      "Two readable standbys provide active read traffic capability and faster failover, whereas a single standby is strictly failover-only",
+      "Two standbys allow cross-continent replication only",
+      "Single standby supports writes on the standby",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Two readable standbys provide active read traffic capability and faster failover, whereas a single standby is strictly failover-only",
+    "topic": "Multi-AZ",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How are security patches for the database engine handled in Amazon RDS?",
+    "options": [
+      "AWS applies minor version patches automatically during maintenance windows or allows manual application",
+      "AWS forces updates immediately without scheduling",
+      "Users must reinstall the database software via SSH",
+      "Security patches are never applied automatically"
+    ],
+    "correctAnswer": "AWS applies minor version patches automatically during maintenance windows or allows manual application",
+    "topic": "Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Can you scale down the allocated storage volume of an Amazon RDS instance?",
+    "options": [
+      "No, RDS does not support decreasing allocated storage size directly",
+      "Yes, through the AWS Management Console storage configuration menu",
+      "Yes, by executing a SQL shrink command",
+      "Yes, but only during a scheduled maintenance window"
+    ],
+    "correctAnswer": "No, RDS does not support decreasing allocated storage size directly",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is Amazon RDS Integration with Amazon Zero-ETL (e.g., with Amazon Redshift)?",
+    "options": [
+      "It allows near real-time analytics on RDS transactional data in Amazon Redshift without building ETL pipelines",
+      "It deletes old transactional data to save space",
+      "It synchronizes RDS databases to S3 via CSV dumps",
+      "It replaces RDS with Redshift entirely"
+    ],
+    "correctAnswer": "It allows near real-time analytics on RDS transactional data in Amazon Redshift without building ETL pipelines",
+    "topic": "Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What type of IP addresses does an RDS instance use within a VPC subnet?",
+    "options": [
+      "Private IPv4 addresses (and IPv6 if enabled) from the subnet CIDR block",
+      "Public elastic IP addresses exclusively",
+      "Loopback addresses only",
+      "Static MAC addresses"
+    ],
+    "correctAnswer": "Private IPv4 addresses (and IPv6 if enabled) from the subnet CIDR block",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How can you enforce SSL/TLS connections to an Amazon RDS PostgreSQL or MySQL database?",
+    "options": [
+      "By modifying the parameter group to require SSL (e.g., rds.force_ssl=1) and enforcing it in client connection strings",
+      "By adding an ACM certificate to an S3 bucket",
+      "By opening port 443 in the Security Group",
+      "By enabling AWS Shield Advanced"
+    ],
+    "correctAnswer": "By modifying the parameter group to require SSL (e.g., rds.force_ssl=1) and enforcing it in client connection strings",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "When setting up an Amazon Aurora Global Database, what is the replication mechanism between regions?",
+    "options": [
+      "Dedicated storage-level replication managed by Aurora, resulting in typical cross-region latencies of under 1 second",
+      "Application-level database triggers",
+      "AWS DMS continuous replication tasks",
+      "Hourly EBS snapshot copies"
+    ],
+    "correctAnswer": "Dedicated storage-level replication managed by Aurora, resulting in typical cross-region latencies of under 1 second",
+    "topic": "Aurora",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "You need to perform a major engine version upgrade on a production Amazon RDS PostgreSQL instance (e.g., v11 to v15). Which strategy minimizes risk and downtime?",
+    "options": [
+      "Use RDS Blue/Green Deployments to test and switch over with minimal downtime",
+      "Run an in-place upgrade during peak business hours",
+      "Delete the instance and restore from an old backup",
+      "Downgrade the database engine first"
+    ],
+    "correctAnswer": "Use RDS Blue/Green Deployments to test and switch over with minimal downtime",
+    "topic": "Deployments",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What happens to active database connections during an Amazon RDS Multi-AZ automatic failover?",
+    "options": [
+      "Existing connections are dropped, and client applications must implement retry logic to reconnect to the new primary endpoint",
+      "Connections are seamlessly migrated without any client interruption",
+      "Connections are queued in RDS Proxy until failover completes",
+      "Connections are permanently blocked until an admin resets the security group"
+    ],
+    "correctAnswer": "Existing connections are dropped, and client applications must implement retry logic to reconnect to the new primary endpoint",
+    "topic": "Multi-AZ",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does Amazon Aurora handle storage allocation across its distributed volume?",
+    "options": [
+      "Storage automatically grows in 10-gigabyte chunks up to 128 TB without manual intervention or pre-provisioning",
+      "Storage is fixed at creation and requires manual EBS volume expansion",
+      "Storage must be partitioned across multiple S3 buckets",
+      "Storage scaling requires stopping the cluster"
+    ],
+    "correctAnswer": "Storage automatically grows in 10-gigabyte chunks up to 128 TB without manual intervention or pre-provisioning",
+    "topic": "Aurora",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "You have an RDS MySQL instance with Read Replicas, and replication lag starts increasing significantly. What is a common root cause and remediation?",
+    "options": [
+      "Heavy write workload on the primary causing disk I/O bottlenecks; scale up instance class or optimize queries on the replica",
+      "Network packet loss in the local subnet; replace the VPC",
+      "Lack of S3 bucket permissions; update IAM roles",
+      "Enabling multi-AZ on the read replica"
+    ],
+    "correctAnswer": "Heavy write workload on the primary causing disk I/O bottlenecks; scale up instance class or optimize queries on the replica",
+    "topic": "Read Replicas",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the key architectural difference between RDS Multi-AZ (standard engine) and Aurora Multi-AZ deployment?",
+    "options": [
+      "RDS Multi-AZ uses synchronous block-level storage replication to a standby instance, whereas Aurora replicates storage logs asynchronously across 6 copies in 3 AZs while compute instances remain stateless regarding storage",
+      "Aurora does not support failover, whereas RDS does",
+      "RDS uses asynchronous replication while Aurora is entirely single-AZ",
+      "There is no difference in storage architecture"
+    ],
+    "correctAnswer": "RDS Multi-AZ uses synchronous block-level storage replication to a standby instance, whereas Aurora replicates storage logs asynchronously across 6 copies in 3 AZs while compute instances remain stateless regarding storage",
+    "topic": "Aurora",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "When utilizing IAM database authentication for Amazon RDS PostgreSQL, what is actually passed as the password in the connection string?",
+    "options": [
+      "An authentication token generated by the AWS CLI or SDK using IAM credentials",
+      "Your standard AWS account root password",
+      "An MFA hardware token code",
+      "A temporary JWT generated by Cognito"
+    ],
+    "correctAnswer": "An authentication token generated by the AWS CLI or SDK using IAM credentials",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does RDS Storage Auto Scaling determine when to automatically scale your storage?",
+    "options": [
+      "It monitors free storage space against a defined threshold and low free-space duration, scaling up when free storage is low",
+      "It scales up based strictly on CPU utilization spikes",
+      "It scales storage every 24 hours regardless of usage",
+      "It reacts to memory exhaustion errors"
+    ],
+    "correctAnswer": "It monitors free storage space against a defined threshold and low free-space duration, scaling up when free storage is low",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What advanced feature does RDS Proxy provide specifically for handling database connection spikes during traffic surges?",
+    "options": [
+      "Connection pooling and multiplexing, allowing thousands of application connections to share a smaller pool of actual database connections",
+      "Automatically upgrading the underlying database engine instance size",
+      "Caching query results in memory like Redis",
+      "Dropping excess client connections without returning errors"
+    ],
+    "correctAnswer": "Connection pooling and multiplexing, allowing thousands of application connections to share a smaller pool of actual database connections",
+    "topic": "RDS Proxy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "In an Aurora Serverless v2 configuration, how rapidly can capacity scale up to handle sudden, heavy workloads?",
+    "options": [
+      "In fractions of a second, scaling capacity in fine-grained increments",
+      "Within 10 to 15 minutes per scaling event",
+      "Only during scheduled maintenance windows",
+      "It cannot scale automatically; scaling requires manual intervention"
+    ],
+    "correctAnswer": "In fractions of a second, scaling capacity in fine-grained increments",
+    "topic": "Aurora Serverless",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What happens during an Amazon RDS point-in-time recovery (PITR) operation regarding transaction logs?",
+    "options": [
+      "RDS restores the nearest automated backup snapshot and then applies transaction logs (redo logs) up to the exact requested second",
+      "RDS replays every single transaction from the database creation date",
+      "RDS restores only the transaction logs without any snapshot",
+      "PITR does not use transaction logs; it only restores full snapshots"
+    ],
+    "correctAnswer": "RDS restores the nearest automated backup snapshot and then applies transaction logs (redo logs) up to the exact requested second",
+    "topic": "Backup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "If you need to encrypt an existing unencrypted Amazon RDS MySQL instance without losing data, what is the precise multi-step procedure required?",
+    "options": [
+      "Take a snapshot of the instance, copy the snapshot and enable encryption using a KMS key, and restore a new instance from the encrypted copy",
+      "Run an ALTER DATABASE ENCRYPT command via SQL",
+      "Enable encryption in the DB parameter group and reboot",
+      "Attach an encrypted EBS volume to the running instance via AWS CLI"
+    ],
+    "correctAnswer": "Take a snapshot of the instance, copy the snapshot and enable encryption using a KMS key, and restore a new instance from the encrypted copy",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the purpose of configuring a custom DNS endpoint with Amazon RDS Custom or standard RDS?",
+    "options": [
+      "To abstract database endpoint changes during major failovers or migrations using CNAME records",
+      "To bypass VPC routing tables completely",
+      "To allow public internet access without a security group",
+      "To accelerate SQL query execution speed"
+    ],
+    "correctAnswer": "To abstract database endpoint changes during major failovers or migrations using CNAME records",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is a limitation when using cross-region Read Replicas with RDS MySQL?",
+    "options": [
+      "Replication is asynchronous, meaning replica lag can occur, and promoting the replica requires breaking replication and establishing a new master",
+      "Cross-region replicas cannot be promoted to masters under any circumstances",
+      "Cross-region replicas must use the same storage engine type as S3",
+      "Cross-region replication is synchronous and increases write latency on the master"
+    ],
+    "correctAnswer": "Replication is asynchronous, meaning replica lag can occur, and promoting the replica requires breaking replication and establishing a new master",
+    "topic": "Read Replicas",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does Amazon RDS handle deadlocks or hardware degradation on the underlying host during single-AZ deployments?",
+    "options": [
+      "RDS detects host failure, provisions a new EC2 host automatically, attaches the EBS storage volume, and recovers the database instance",
+      "The database remains down indefinitely until manual AWS Support intervention",
+      "AWS automatically promotes a read replica even if Multi-AZ is disabled",
+      "The database kernel restarts in read-only mode"
+    ],
+    "correctAnswer": "RDS detects host failure, provisions a new EC2 host automatically, attaches the EBS storage volume, and recovers the database instance",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the function of the RDS 'Master User Password' rotation using AWS Secrets Manager?",
+    "options": [
+      "It automatically rotates the database credentials on a scheduled basis and updates the secret stored in Secrets Manager without application downtime if managed correctly",
+      "It deletes the database and creates a new one with a random password",
+      "It forces all application servers to restart immediately",
+      "It changes the master username every hour for compliance"
+    ],
+    "correctAnswer": "It automatically rotates the database credentials on a scheduled basis and updates the secret stored in Secrets Manager without application downtime if managed correctly",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "In an Aurora PostgreSQL cluster, what is the role of the reader endpoint?",
+    "options": [
+      "It provides a load-balanced connection across all available Aurora Replica instances for read-only queries",
+      "It directs write operations to the primary writer instance",
+      "It manages storage backup snapshots",
+      "It routes traffic exclusively to the cross-region replica"
+    ],
+    "correctAnswer": "It provides a load-balanced connection across all available Aurora Replica instances for read-only queries",
+    "topic": "Aurora",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Why might an Amazon RDS Multi-AZ failover take longer than expected (e.g., several minutes instead of seconds)?",
+    "options": [
+      "Uncommitted large transactions on the primary that require extensive rollback processing on the standby before promotion",
+      "Network bandwidth limits on S3 buckets",
+      "Too many read replicas attached to the cluster",
+      "CloudWatch metrics reporting delay"
+    ],
+    "correctAnswer": "Uncommitted large transactions on the primary that require extensive rollback processing on the standby before promotion",
+    "topic": "Multi-AZ",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the exact replication model used by Amazon Aurora across its 6 storage copies in 3 Availability Zones?",
+    "options": [
+      "Quorum-based replication where writes require 4 out of 6 copies and reads require 3 out of 6 copies",
+      "Strict 2-phase commit synchronous replication across all 6 nodes simultaneously",
+      "Asynchronous file transfer over FTP",
+      "Master-slave binlog replication"
+    ],
+    "correctAnswer": "Quorum-based replication where writes require 4 out of 6 copies and reads require 3 out of 6 copies",
+    "topic": "Aurora",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "When configuring AWS DMS for a migration to RDS, what is 'Change Data Capture (CDC)'?",
+    "options": [
+      "Capturing ongoing changes made to the source database after the initial full load and applying them to the target RDS instance to achieve minimal downtime",
+      "Deleting data that has changed over time",
+      "Encrypting data changes in transit using SSL",
+      "Logging user login attempts"
+    ],
+    "correctAnswer": "Capturing ongoing changes made to the source database after the initial full load and applying them to the target RDS instance to achieve minimal downtime",
+    "topic": "Migration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is a major advantage of using RDS Custom over standard Amazon RDS?",
+    "options": [
+      "Full root/admin access to the underlying OS and file system, allowing installation of custom drivers, agents, or unsupported patches",
+      "Zero cost compared to standard RDS",
+      "Automatic cross-cloud replication to Azure and GCP",
+      "Infinite storage scaling without EBS limitations"
+    ],
+    "correctAnswer": "Full root/admin access to the underlying OS and file system, allowing installation of custom drivers, agents, or unsupported patches",
+    "topic": "RDS Custom",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does Amazon RDS handle temporary tables and disk I/O for database engines like MySQL?",
+    "options": [
+      "They are written to the attached EBS volume; if IOPS are exhausted, query performance degrades significantly",
+      "They are stored entirely in AWS Lambda functions",
+      "They are offloaded to Amazon S3 automatically",
+      "They are prohibited in RDS instances"
+    ],
+    "correctAnswer": "They are written to the attached EBS volume; if IOPS are exhausted, query performance degrades significantly",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What occurs when an RDS instance's allocated storage runs completely out of space?",
+    "options": [
+      "The database instance enters a storage-full state and may become unresponsive or shutdown until storage is expanded",
+      "RDS automatically destroys old tables to free space",
+      "AWS automatically doubles the storage without billing",
+      "The instance fails over to a read replica"
+    ],
+    "correctAnswer": "The database instance enters a storage-full state and may become unresponsive or shutdown until storage is expanded",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "Can you attach an AWS WAF (Web Application Firewall) directly to an Amazon RDS database endpoint?",
+    "options": [
+      "No, WAF protects HTTP/HTTPS traffic at the application layer (like ALB or API Gateway), whereas RDS operates at the database protocol layer",
+      "Yes, by configuring WAF rules in the RDS security group",
+      "Yes, for PostgreSQL and MySQL engines only",
+      "No, WAF can only protect S3 buckets"
+    ],
+    "correctAnswer": "No, WAF protects HTTP/HTTPS traffic at the application layer (like ALB or API Gateway), whereas RDS operates at the database protocol layer",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the purpose of the `rds_admin` role in Amazon RDS SQL Server or PostgreSQL?",
+    "options": [
+      "It provides elevated administrative privileges tailored for managed RDS environments where the true OS-level root/superuser account is restricted",
+      "It is used exclusively for billing management",
+      "It allows access to the AWS billing console from SQL",
+      "It resets the AWS account root password"
+    ],
+    "correctAnswer": "It provides elevated administrative privileges tailored for managed RDS environments where the true OS-level root/superuser account is restricted",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How does Amazon RDS Performance Insights retain long-term performance history?",
+    "options": [
+      "It retains free performance history for 7 days, and you can optionally purchase paid long-term retention for up to 2 years",
+      "It retains data permanently in CloudWatch for free",
+      "It stores logs in an S3 bucket that you must manage yourself",
+      "It does not store historical data beyond 1 hour"
+    ],
+    "correctAnswer": "It retains free performance history for 7 days, and you can optionally purchase paid long-term retention for up to 2 years",
+    "topic": "Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the behavior of Aurora Autohealing when a storage volume sector becomes corrupt?",
+    "options": [
+      "Aurora transparently detects the corruption via continuous checksum verification and repairs the damaged block using data from other surviving copies",
+      "The entire cluster crashes and requires a manual snapshot restore",
+      "The corrupted storage block is permanently deleted, causing data loss",
+      "Aurora switches to a secondary region automatically"
+    ],
+    "correctAnswer": "Aurora transparently detects the corruption via continuous checksum verification and repairs the damaged block using data from other surviving copies",
+    "topic": "Aurora",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "When setting up cross-region automated backup replication in Amazon RDS, what is the primary benefit?",
+    "options": [
+      "It allows you to perform disaster recovery by restoring your database in a secondary AWS Region using copied backups and transaction logs",
+      "It speeds up daily query execution for local users",
+      "It eliminates all data transfer charges within AWS",
+      "It replaces the need for Multi-AZ deployments"
+    ],
+    "correctAnswer": "It allows you to perform disaster recovery by restoring your database in a secondary AWS Region using copied backups and transaction logs",
+    "topic": "Backup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "What is the function of the RDS event subscription feature?",
+    "options": [
+      "It publishes database lifecycle and status events to an Amazon SNS topic for alerting via email, Lambda, or SQS",
+      "It subscribes to third-party database plugins",
+      "It automates SQL query optimization patches",
+      "It notifies users when database queries exceed cost limits"
+    ],
+    "correctAnswer": "It publishes database lifecycle and status events to an Amazon SNS topic for alerting via email, Lambda, or SQS",
+    "topic": "Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS RDS",
+    "question": "How do you handle scaling up Provisioned IOPS (io1/io2) on a running RDS instance without causing downtime?",
+    "options": [
+      "You can modify the IOPS value or storage size through the AWS console or CLI, and RDS applies the modification dynamically online",
+      "You must stop the database instance before modifying IOPS",
+      "You must delete the database and restore from a snapshot",
+      "Provisioned IOPS can never be modified after creation"
+    ],
+    "correctAnswer": "You can modify the IOPS value or storage size through the AWS console or CLI, and RDS applies the modification dynamically online",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

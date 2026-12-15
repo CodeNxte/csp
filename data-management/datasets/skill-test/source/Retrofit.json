@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Retrofit",
+    "question": "What is Retrofit primarily used for in Android development?",
+    "options": [
+      "Local database management",
+      "Type-safe HTTP client for Android and Java",
+      "UI layout design",
+      "Background music playback"
+    ],
+    "correctAnswer": "Type-safe HTTP client for Android and Java",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used to define a GET request in Retrofit?",
+    "options": [
+      "@Post",
+      "@Get",
+      "@GET",
+      "@Fetch"
+    ],
+    "correctAnswer": "@GET",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used to send data in the body of a POST request?",
+    "options": [
+      "@Field",
+      "@Body",
+      "@Payload",
+      "@Data"
+    ],
+    "correctAnswer": "@Body",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which class is used to build a Retrofit instance?",
+    "options": [
+      "HttpClient.Builder",
+      "Retrofit.Builder",
+      "NetworkClient.Builder",
+      "RestAdapter.Builder"
+    ],
+    "correctAnswer": "Retrofit.Builder",
+    "topic": "Client Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What method must be called on a Retrofit.Builder to set the base URL?",
+    "options": [
+      "setUrl()",
+      "setBaseUrl()",
+      "baseUrl()",
+      "address()"
+    ],
+    "correctAnswer": "baseUrl()",
+    "topic": "Client Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which library is commonly used with Retrofit to parse JSON into Java/Kotlin objects?",
+    "options": [
+      "Glide",
+      "Gson",
+      "Picasso",
+      "Room"
+    ],
+    "correctAnswer": "Gson",
+    "topic": "Converters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used to append a dynamic value to the URL path?",
+    "options": [
+      "@Query",
+      "@Path",
+      "@Param",
+      "@Url"
+    ],
+    "correctAnswer": "@Path",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used for adding query parameters to a URL?",
+    "options": [
+      "@Query",
+      "@Param",
+      "@Parameter",
+      "@Append"
+    ],
+    "correctAnswer": "@Query",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the return type of a standard synchronous Retrofit request?",
+    "options": [
+      "Call<T>",
+      "Response<T>",
+      "Observable<T>",
+      "Deferred<T>"
+    ],
+    "correctAnswer": "Call<T>",
+    "topic": "Requests",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which method is called on a Retrofit Call object to execute a request asynchronously?",
+    "options": [
+      "execute()",
+      "send()",
+      "enqueue()",
+      "start()"
+    ],
+    "correctAnswer": "enqueue()",
+    "topic": "Requests",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which method is called on a Retrofit Call object to execute a request synchronously?",
+    "options": [
+      "enqueue()",
+      "execute()",
+      "run()",
+      "fetch()"
+    ],
+    "correctAnswer": "execute()",
+    "topic": "Requests",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What underlying HTTP client does Retrofit use by default?",
+    "options": [
+      "Apache HttpClient",
+      "HttpURLConnection",
+      "OkHttp",
+      "Volley"
+    ],
+    "correctAnswer": "OkHttp",
+    "topic": "Underlying Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation defines a POST request in Retrofit?",
+    "options": [
+      "@POST",
+      "@Post",
+      "@Send",
+      "@Upload"
+    ],
+    "correctAnswer": "@POST",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation defines a PUT request in Retrofit?",
+    "options": [
+      "@Update",
+      "@PUT",
+      "@Modify",
+      "@Replace"
+    ],
+    "correctAnswer": "@PUT",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation defines a DELETE request in Retrofit?",
+    "options": [
+      "@DELETE",
+      "@Remove",
+      "@Clear",
+      "@Destroy"
+    ],
+    "correctAnswer": "@DELETE",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What mandatory rule must a Retrofit base URL follow?",
+    "options": [
+      "It must end with a trailing slash (/).",
+      "It must start with https:// only.",
+      "It cannot contain query parameters.",
+      "It must be an IP address."
+    ],
+    "correctAnswer": "It must end with a trailing slash (/).",
+    "topic": "Client Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which converter factory is used for Gson serialization?",
+    "options": [
+      "GsonConverterFactory.create()",
+      "JsonConverter.create()",
+      "RetrofitGson.create()",
+      "GsonFactory.get()"
+    ],
+    "correctAnswer": "GsonConverterFactory.create()",
+    "topic": "Converters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used to add static headers to a method?",
+    "options": [
+      "@Header",
+      "@Headers",
+      "@AddHeader",
+      "@HeaderMap"
+    ],
+    "correctAnswer": "@Headers",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used to add a dynamic header to a request parameter?",
+    "options": [
+      "@Headers",
+      "@Header",
+      "@DynamicHeader",
+      "@ParamHeader"
+    ],
+    "correctAnswer": "@Header",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of the @FormUrlEncoded annotation?",
+    "options": [
+      "To send form-urlencoded data",
+      "To encode URLs in UTF-8",
+      "To encrypt form data",
+      "To parse XML forms"
+    ],
+    "correctAnswer": "To send form-urlencoded data",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used alongside @FormUrlEncoded to specify individual key-value form fields?",
+    "options": [
+      "@Param",
+      "@Field",
+      "@Body",
+      "@Query"
+    ],
+    "correctAnswer": "@Field",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of the @Multipart annotation?",
+    "options": [
+      "To handle multi-threaded requests",
+      "To upload multiple files and/or parts",
+      "To parse multiple JSON responses",
+      "To split large queries"
+    ],
+    "correctAnswer": "To upload multiple files and/or parts",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used within a @Multipart method to designate a file or part?",
+    "options": [
+      "@Part",
+      "@File",
+      "@Body",
+      "@Attachment"
+    ],
+    "correctAnswer": "@Part",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Can Retrofit interfaces contain concrete (implemented) methods?",
+    "options": [
+      "No, all methods must be abstract",
+      "Yes, using default methods in Java/Kotlin",
+      "Yes, but only static methods",
+      "Only if annotated with @Concrete"
+    ],
+    "correctAnswer": "Yes, using default methods in Java/Kotlin",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which package do core Retrofit annotations like @GET and @POST belong to?",
+    "options": [
+      "retrofit2.http",
+      "retrofit2.annotation",
+      "com.squareup.retrofit",
+      "android.net.http"
+    ],
+    "correctAnswer": "retrofit2.http",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you create an implementation of your API interface using Retrofit?",
+    "options": [
+      "retrofit.create(MyApi::class.java)",
+      "MyApi.getInstance()",
+      "new MyApi()",
+      "retrofit.build(MyApi::class)"
+    ],
+    "correctAnswer": "retrofit.create(MyApi::class.java)",
+    "topic": "Client Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which HTTP method annotation is used to partially update a resource?",
+    "options": [
+      "@PUT",
+      "@PATCH",
+      "@UPDATE",
+      "@MODIFY"
+    ],
+    "correctAnswer": "@PATCH",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What exception is thrown if a Retrofit network request fails due to connectivity or parsing issues (when not caught)?",
+    "options": [
+      "IOException",
+      "NetworkException",
+      "RetrofitException",
+      "HttpException"
+    ],
+    "correctAnswer": "IOException",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation allows substituting the entire request URL dynamically?",
+    "options": [
+      "@Url",
+      "@Path",
+      "@DynamicUrl",
+      "@FullUrl"
+    ],
+    "correctAnswer": "@Url",
+    "topic": "Annotations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the return type for a Kotlin coroutine suspending function making a Retrofit request?",
+    "options": [
+      "Call<T>",
+      "Deferred<T>",
+      "Direct data object T (or Response<T>)",
+      "Observable<T>"
+    ],
+    "correctAnswer": "Direct data object T (or Response<T>)",
+    "topic": "Coroutines",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you add custom interceptors to modify outgoing requests in Retrofit?",
+    "options": [
+      "By adding an interceptor to the underlying OkHttpClient and passing it to Retrofit.Builder",
+      "By using @Interceptor annotation on the API interface",
+      "By passing an interceptor directly to Retrofit.Builder.addInterceptor()",
+      "Interceptors are not supported in Retrofit"
+    ],
+    "correctAnswer": "By adding an interceptor to the underlying OkHttpClient and passing it to Retrofit.Builder",
+    "topic": "Interceptors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the difference between an OkHttp Application Interceptor and a Network Interceptor?",
+    "options": [
+      "Application interceptors run once per call and can see redirected requests; Network interceptors run for every network retry and see exact wire-level data.",
+      "Network interceptors run before caching; Application interceptors run after.",
+      "There is no functional difference.",
+      "Application interceptors only run on Wi-Fi."
+    ],
+    "correctAnswer": "Application interceptors run once per call and can see redirected requests; Network interceptors run for every network retry and see exact wire-level data.",
+    "topic": "Interceptors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you handle multiple query parameters dynamically when the exact names are unknown at compile-time?",
+    "options": [
+      "@QueryMap",
+      "@QueryList",
+      "@DynamicQuery",
+      "@MapQuery"
+    ],
+    "correctAnswer": "@QueryMap",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What does a CallAdapter do in Retrofit?",
+    "options": [
+      "Converts HTTP response body into Java objects",
+      "Adapts the Retrofit Call type into another execution paradigm (like RxJava Observables or Kotlin Coroutines Deferred)",
+      "Parses JSON strings into custom models",
+      "Manages thread switching for UI updates automatically"
+    ],
+    "correctAnswer": "Adapts the Retrofit Call type into another execution paradigm (like RxJava Observables or Kotlin Coroutines Deferred)",
+    "topic": "CallAdapters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which factory must be added to Retrofit to support RxJava2 Observable return types?",
+    "options": [
+      "RxJava2CallAdapterFactory.create()",
+      "RxJavaCallAdapter.create()",
+      "ObservableAdapterFactory.get()",
+      "RxAdapter.create()"
+    ],
+    "correctAnswer": "RxJava2CallAdapterFactory.create()",
+    "topic": "CallAdapters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What happens if a method in a Retrofit interface has neither @FormUrlEncoded nor @Multipart, but uses @Field?",
+    "options": [
+      "Retrofit ignores the @Field annotation",
+      "Retrofit throws an IllegalArgumentException at runtime during interface creation",
+      "Retrofit defaults to form-urlencoded automatically",
+      "It compiles successfully but fails at runtime on the server"
+    ],
+    "correctAnswer": "Retrofit throws an IllegalArgumentException at runtime during interface creation",
+    "topic": "Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you implement a custom Converter in Retrofit?",
+    "options": [
+      "Extend Converter.Factory and implement requestBody/responseBody converters",
+      "Extend RetrofitConverter and override parse()",
+      "Implement OkHttpInterceptor",
+      "Implement JsonParser interface"
+    ],
+    "correctAnswer": "Extend Converter.Factory and implement requestBody/responseBody converters",
+    "topic": "Converters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Can you use both GsonConverterFactory and MoshiConverterFactory on the same Retrofit instance?",
+    "options": [
+      "Yes, Retrofit checks factories in order until one supports the type",
+      "No, Retrofit only allows a single converter factory",
+      "Yes, but you must annotate methods with @Converter",
+      "No, it will cause a compile-time error"
+    ],
+    "correctAnswer": "Yes, Retrofit checks factories in order until one supports the type",
+    "topic": "Converters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of the @Streaming annotation on a Retrofit method?",
+    "options": [
+      "To stream audio/video files directly",
+      "To prevent Retrofit from loading the entire response body into memory at once (useful for large files)",
+      "To enable WebSocket communication",
+      "To keep the connection alive indefinitely"
+    ],
+    "correctAnswer": "To prevent Retrofit from loading the entire response body into memory at once (useful for large files)",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you cancel an ongoing Retrofit network request?",
+    "options": [
+      "Call cancel() on the Call object",
+      "Call stop() on the Retrofit instance",
+      "Call interrupt() on the Thread",
+      "Close the OkHttpClient"
+    ],
+    "correctAnswer": "Call cancel() on the Call object",
+    "topic": "Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the return type of a Retrofit call when you want access to raw headers, status code, and error body alongside the parsed data?",
+    "options": [
+      "Call<T>",
+      "Call<Response<T>>",
+      "Response<Call<T>>",
+      "RawResponse<T>"
+    ],
+    "correctAnswer": "Call<Response<T>>",
+    "topic": "Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you handle dynamic headers when the keys and values are supplied at runtime via a map?",
+    "options": [
+      "@HeaderMap",
+      "@Headers",
+      "@DynamicHeaders",
+      "@MapHeader"
+    ],
+    "correctAnswer": "@HeaderMap",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What does the `encoded = true` parameter in a @Query annotation do?",
+    "options": [
+      "Prevents Retrofit from URL-encoding the query parameter value",
+      "Forces Base64 encoding on the value",
+      "Encrypts the query parameter",
+      "Decodes incoming query parameters"
+    ],
+    "correctAnswer": "Prevents Retrofit from URL-encoding the query parameter value",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which library provides a Kotlin-friendly alternative to Gson often used with Retrofit?",
+    "options": [
+      "Moshi or Kotlinx.serialization",
+      "Room",
+      "Glide",
+      "RxJava"
+    ],
+    "correctAnswer": "Moshi or Kotlinx.serialization",
+    "topic": "Converters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How does Retrofit behave if a suspending function annotated with @GET returns null data because the server returned a 204 No Content?",
+    "options": [
+      "It throws a NullPointerException",
+      "It returns null successfully (if the return type is nullable)",
+      "It automatically retries the request",
+      "It converts it to an empty JSON object"
+    ],
+    "correctAnswer": "It returns null successfully (if the return type is nullable)",
+    "topic": "Coroutines",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of `OkHttpClient.Builder.callTimeout()`?",
+    "options": [
+      "Sets the maximum time allowed for the complete HTTP call (connect, write, read)",
+      "Sets only the connection timeout",
+      "Sets only the read timeout",
+      "Limits the number of concurrent calls"
+    ],
+    "correctAnswer": "Sets the maximum time allowed for the complete HTTP call (connect, write, read)",
+    "topic": "Underlying Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Can a Retrofit interface inherit from another interface?",
+    "options": [
+      "Yes, Retrofit supports interface inheritance for API definitions",
+      "No, Retrofit interfaces must be standalone",
+      "Yes, but only if annotated with @Inherit",
+      "No, it causes a builder crash"
+    ],
+    "correctAnswer": "Yes, Retrofit supports interface inheritance for API definitions",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you pass optional parameters in Retrofit where null values are omitted entirely?",
+    "options": [
+      "Use Kotlin nullable types with @Query or @Field (null values are ignored by default)",
+      "Use the @Optional annotation",
+      "Use default argument values in Kotlin",
+      "Null values throw an exception by default"
+    ],
+    "correctAnswer": "Use Kotlin nullable types with @Query or @Field (null values are ignored by default)",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of `Retrofit.Builder.validateEagerly(true)`?",
+    "options": [
+      "Validates all API interface annotations and types during app startup/builder creation rather than at runtime when a method is first called",
+      "Speeds up network requests",
+      "Validates JSON response schemas eagerly",
+      "Enables strict SSL checking"
+    ],
+    "correctAnswer": "Validates all API interface annotations and types during app startup/builder creation rather than at runtime when a method is first called",
+    "topic": "Client Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Which annotation is used to supply multiple values for a single query parameter key (e.g., ?id=1&id=2)?",
+    "options": [
+      "@Query with a List or array type",
+      "@QueryList",
+      "@ArrayQuery",
+      "@MultiQuery"
+    ],
+    "correctAnswer": "@Query with a List or array type",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you handle error responses (e.g., HTTP 400 or 500) that return a JSON error body in Retrofit?",
+    "options": [
+      "Catch HttpException and use response.errorBody() to parse the error json",
+      "They are automatically caught in the onSuccess callback",
+      "Error bodies cannot be read in Retrofit",
+      "Use @ErrorBody annotation on methods"
+    ],
+    "correctAnswer": "Catch HttpException and use response.errorBody() to parse the error json",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the primary role of `HttpUrl` in OkHttp/Retrofit?",
+    "options": [
+      "Representing and parsing URLs safely according to RFC standards",
+      "Managing HTTP cache",
+      "Performing DNS lookups",
+      "Handling SSL certificates"
+    ],
+    "correctAnswer": "Representing and parsing URLs safely according to RFC standards",
+    "topic": "Underlying Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you add custom serialization/deserialization logic for a specific type when using Gson with Retrofit?",
+    "options": [
+      "Register a custom TypeAdapter or JsonSerializer/JsonDeserializer with GsonBuilder",
+      "Annotate the model class with @CustomAdapter",
+      "Use a custom OkHttp Interceptor",
+      "Implement Converter.Factory manually"
+    ],
+    "correctAnswer": "Register a custom TypeAdapter or JsonSerializer/JsonDeserializer with GsonBuilder",
+    "topic": "Converters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What happens if a Retrofit method returns `Call<Void>`?",
+    "options": [
+      "It discards the response body entirely while still providing access to headers and status code",
+      "It causes a compilation error",
+      "It throws an exception at runtime",
+      "It automatically maps to an empty JSON object"
+    ],
+    "correctAnswer": "It discards the response body entirely while still providing access to headers and status code",
+    "topic": "Requests",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you create a mock Retrofit service for unit testing without hitting a real network?",
+    "options": [
+      "Using Retrofit's MockRetrofit and BehaviorDelegate",
+      "Using Mockito to mock the interface directly",
+      "Using OkHttp's MockWebServer",
+      "Both Mockito on the interface and MockWebServer are standard approaches"
+    ],
+    "correctAnswer": "Both Mockito on the interface and MockWebServer are standard approaches",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of `@FieldMap` in Retrofit?",
+    "options": [
+      "To send a map of key-value pairs as form-urlencoded body fields",
+      "To map JSON fields to model properties",
+      "To specify query parameters via a map",
+      "To map headers dynamically"
+    ],
+    "correctAnswer": "To send a map of key-value pairs as form-urlencoded body fields",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "When uploading a file with @Multipart, what type is typically used for the file parameter along with @Part?",
+    "options": [
+      "okhttp3.MultipartBody.Part",
+      "java.io.File",
+      "android.net.Uri",
+      "String"
+    ],
+    "correctAnswer": "okhttp3.MultipartBody.Part",
+    "topic": "Annotations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How does Retrofit resolve relative URLs specified in method annotations (e.g., @GET(\"users/profile\"))?",
+    "options": [
+      "They are resolved against the base URL configured in Retrofit.Builder",
+      "They are resolved against the device's root directory",
+      "They require an absolute URL always",
+      "They are appended to the application's domain name"
+    ],
+    "correctAnswer": "They are resolved against the base URL configured in Retrofit.Builder",
+    "topic": "Client Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of the `baseUrl` trailing slash rule in Retrofit?",
+    "options": [
+      "If the base URL does not end in `/`, trailing path segments in `baseUrl()` will be considered file names and replaced entirely by relative method paths",
+      "It is merely a stylistic convention with no functional impact",
+      "It ensures SSL handshakes succeed",
+      "It prevents duplicate slashes in query parameters"
+    ],
+    "correctAnswer": "If the base URL does not end in `/`, trailing path segments in `baseUrl()` will be considered file names and replaced entirely by relative method paths",
+    "topic": "Client Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you implement certificate pinning in Retrofit?",
+    "options": [
+      "By configuring a CertificatePinner on the OkHttp client and passing it to Retrofit",
+      "By using the @PinCertificates annotation on the API interface",
+      "Certificate pinning is not supported with Retrofit",
+      "By adding a custom Converter Factory"
+    ],
+    "correctAnswer": "By configuring a CertificatePinner on the OkHttp client and passing it to Retrofit",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "When writing a custom `CallAdapter.Factory`, what method must inspect the return type and annotations to decide if it can handle a method?",
+    "options": [
+      "get(Type returnType, Annotation[] annotations, Retrofit retrofit)",
+      "create(Type type)",
+      "adapt(Call<R> call)",
+      "supports(Type type)"
+    ],
+    "correctAnswer": "get(Type returnType, Annotation[] annotations, Retrofit retrofit)",
+    "topic": "CallAdapters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you implement token refresh automatically upon receiving a 401 Unauthorized response using Retrofit/OkHttp?",
+    "options": [
+      "Implement an OkHttp Authenticator that intercepts 401 responses, synchronously refreshes the token, and retries the request",
+      "Use a Retrofit CallAdapter that catches 401 errors",
+      "Write a recursive method in the API interface",
+      "Handle it exclusively inside the UI layer using LiveData observers"
+    ],
+    "correctAnswer": "Implement an OkHttp Authenticator that intercepts 401 responses, synchronously refreshes the token, and retries the request",
+    "topic": "Interceptors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the exact distinction between an OkHttp `Interceptor` and an OkHttp `Authenticator`?",
+    "options": [
+      "Interceptors can modify requests arbitrarily and inspect responses; Authenticators are specifically triggered on 401/407 challenge responses to supply authentication headers.",
+      "Authenticators run before interceptors always.",
+      "Interceptors only handle errors.",
+      "There is no functional distinction."
+    ],
+    "correctAnswer": "Interceptors can modify requests arbitrarily and inspect responses; Authenticators are specifically triggered on 401/407 challenge responses to supply authentication headers.",
+    "topic": "Interceptors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How does Retrofit handle thread switching when executing asynchronous calls with standard `Call<T>`?",
+    "options": [
+      "Retrofit's default platform executes callbacks on the main thread for Android, whereas OkHttp executes network I/O on background dispatcher threads",
+      "Retrofit automatically forces everything onto the main thread including network I/O",
+      "All execution stays on whatever thread called enqueue()",
+      "Retrofit relies entirely on RxJavaSchedulers"
+    ],
+    "correctAnswer": "Retrofit's default platform executes callbacks on the main thread for Android, whereas OkHttp executes network I/O on background dispatcher threads",
+    "topic": "Threading",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you implement offline caching with Retrofit and OkHttp?",
+    "options": [
+      "Configure an OkHttp Cache object and an interceptor that checks network availability and sets the `Cache-Control` header accordingly",
+      "Use Retrofit's built-in @Cacheable annotation",
+      "Enable Room database syncing",
+      "Offline caching is not possible with Retrofit"
+    ],
+    "correctAnswer": "Configure an OkHttp Cache object and an interceptor that checks network availability and sets the `Cache-Control` header accordingly",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What happens if you invoke `Call.clone()` on a Retrofit Call object?",
+    "options": [
+      "It creates a new, identical Call object that can be re-enqueued or executed even if the original has already been executed or cancelled",
+      "It creates a deep copy of the network response cache",
+      "It clones the underlying OkHttpClient instance",
+      "It throws an IllegalStateException"
+    ],
+    "correctAnswer": "It creates a new, identical Call object that can be re-enqueued or executed even if the original has already been executed or cancelled",
+    "topic": "Requests",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you inspect or log outgoing request bodies and incoming response bodies in Retrofit?",
+    "options": [
+      "By adding an OkHttp `HttpLoggingInterceptor` to the OkHttpClient builder",
+      "By setting `Retrofit.Builder.setLogging(true)`",
+      "By adding `@Log` annotation to API methods",
+      "By overriding toString() in model classes"
+    ],
+    "correctAnswer": "By adding an OkHttp `HttpLoggingInterceptor` to the OkHttpClient builder",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "In a custom Converter Factory, how do you handle serialization of request bodies vs deserialization of response bodies?",
+    "options": [
+      "Implement `requestBodyConverter()` returning Converter<F, RequestBody> and `responseBodyConverter()` returning Converter<ResponseBody, T>",
+      "Implement a single `convert()` method for both directions",
+      "Override `serialize()` and `deserialize()` methods",
+      "Implement OkHttp RequestBody and ResponseBody interfaces directly"
+    ],
+    "correctAnswer": "Implement `requestBodyConverter()` returning Converter<F, RequestBody> and `responseBodyConverter()` returning Converter<ResponseBody, T>",
+    "topic": "Converters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the underlying mechanism Retrofit uses to dynamically generate implementations of API interfaces?",
+    "options": [
+      "Java Dynamic Proxies (`java.lang.reflect.Proxy`) and reflection",
+      "Annotation processing at compile-time (KAPT/KSP)",
+      "Bytecode manipulation via ByteBuddy",
+      "JNI native bindings"
+    ],
+    "correctAnswer": "Java Dynamic Proxies (`java.lang.reflect.Proxy`) and reflection",
+    "topic": "Underlying Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you support Kotlin `Result<T>` as a return type in Retrofit without external third-party libraries?",
+    "options": [
+      "Write a custom `CallAdapter.Factory` that wraps `Call<T>` into a `Call<Result<T>>` and handles exceptions/success states",
+      "Retrofit supports Kotlin `Result<T>` natively out of the box",
+      "Use @Result annotation on the method",
+      "It is impossible to use Result<T>"
+    ],
+    "correctAnswer": "Write a custom `CallAdapter.Factory` that wraps `Call<T>` into a `Call<Result<T>>` and handles exceptions/success states",
+    "topic": "CallAdapters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the role of `Platform` class detection inside Retrofit (`Platform.get()`)?",
+    "options": [
+      "It detects whether code is running on Android, Java, or JVM/GraalVM to provide appropriate default callback executors and default method invocation handling",
+      "It detects the operating system architecture (ARM vs x86)",
+      "It checks the minimum Android SDK version at runtime",
+      "It configures CPU threading affinities"
+    ],
+    "correctAnswer": "It detects whether code is running on Android, Java, or JVM/GraalVM to provide appropriate default callback executors and default method invocation handling",
+    "topic": "Underlying Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you handle polymorphic JSON serialization/deserialization (e.g., handling subclasses in a sealed hierarchy) with Gson in Retrofit?",
+    "options": [
+      "Implement a custom `JsonDeserializer` / `JsonSerializer` or use Gson's `RuntimeTypeAdapterFactory`",
+      "Annotate subclasses with @Polymorphic",
+      "Retrofit handles polymorphism automatically",
+      "Use @BodyMap instead of @Body"
+    ],
+    "correctAnswer": "Implement a custom `JsonDeserializer` / `JsonSerializer` or use Gson's `RuntimeTypeAdapterFactory`",
+    "topic": "Converters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What happens if a suspending function making a Retrofit request is cancelled (e.g., coroutine scope is cancelled)?",
+    "options": [
+      "Retrofit automatically cancels the underlying OkHttp Call, freeing network resources",
+      "The network request continues in the background until completion",
+      "It throws a CoroutineCancellationException that crashes the app",
+      "It hangs indefinitely"
+    ],
+    "correctAnswer": "Retrofit automatically cancels the underlying OkHttp Call, freeing network resources",
+    "topic": "Coroutines",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you implement request retries with exponential backoff using OkHttp/Retrofit?",
+    "options": [
+      "Write a custom OkHttp Interceptor that catches exceptions or specific responses and loops with Thread.sleep or delay",
+      "Use Retrofit's built-in @Retry(count = 3) annotation",
+      "Configure maxRetries in Retrofit.Builder",
+      "Retries are handled automatically by the operating system"
+    ],
+    "correctAnswer": "Write a custom OkHttp Interceptor that catches exceptions or specific responses and loops with Thread.sleep or delay",
+    "topic": "Interceptors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of `OkHttpClient.Builder.retryOnConnectionFailure(true)`?",
+    "options": [
+      "Allows OkHttp to recover from common connectivity failures (like routing problems or dropped connections) by retrying with a different route",
+      "Retries failed HTTP status codes like 500 or 404",
+      "Retries timed-out requests indefinitely",
+      "Enables offline mode"
+    ],
+    "correctAnswer": "Allows OkHttp to recover from common connectivity failures (like routing problems or dropped connections) by retrying with a different route",
+    "topic": "Underlying Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you mock network latency or specific error codes during unit testing with OkHttp's `MockWebServer`?",
+    "options": [
+      "Enqueue MockResponse objects with specified response codes, body, headers, and throttleBody settings onto the MockWebServer instance",
+      "Use Mockito `when().thenAnswer()` on the Retrofit interface",
+      "Configure delay in Retrofit.Builder",
+      "MockWebServer does not support latency simulation"
+    ],
+    "correctAnswer": "Enqueue MockResponse objects with specified response codes, body, headers, and throttleBody settings onto the MockWebServer instance",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the significance of the `Type` parameter in Retrofit's `Converter.Factory.responseBodyConverter(Type type, Annotation[] annotations, Retrofit retrofit)`?",
+    "options": [
+      "It represents the full generic return type (including generic arguments like `List<User>`) required for proper reflection-based deserialization",
+      "It represents only the raw class type without generics",
+      "It represents the HTTP status code type",
+      "It represents the charset encoding type"
+    ],
+    "correctAnswer": "It represents the full generic return type (including generic arguments like `List<User>`) required for proper reflection-based deserialization",
+    "topic": "Converters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How does Retrofit's `ServiceMethod` handle method annotations during interface creation?",
+    "options": [
+      "It parses and validates all annotations on the method and its parameters once during `retrofit.create()` and caches the parsed result for optimal runtime performance",
+      "It parses annotations dynamically on every single network call",
+      "It delegates annotation parsing entirely to OkHttp",
+      "It uses compile-time annotation processors exclusively"
+    ],
+    "correctAnswer": "It parses and validates all annotations on the method and its parameters once during `retrofit.create()` and caches the parsed result for optimal runtime performance",
+    "topic": "Underlying Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "Can you use OkHttp's `WebSocket` API directly through standard Retrofit method annotations?",
+    "options": [
+      "No, Retrofit is designed for HTTP request/response semantics; WebSockets are handled directly via OkHttp's `newWebSocket()` method",
+      "Yes, using the @WebSocket annotation",
+      "Yes, by returning a WebSocket interface type",
+      "Yes, using @Stream annotation"
+    ],
+    "correctAnswer": "No, Retrofit is designed for HTTP request/response semantics; WebSockets are handled directly via OkHttp's `newWebSocket()` method",
+    "topic": "Underlying Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you pass a raw JSON string as the request body without having Retrofit serialize an object via a Converter?",
+    "options": [
+      "Pass a `RequestBody` instance created via `RequestBody.create()` directly as a @Body parameter",
+      "Use @RawJson annotation",
+      "Pass a standard String with @Field",
+      "Pass a JSONObject directly"
+    ],
+    "correctAnswer": "Pass a `RequestBody` instance created via `RequestBody.create()` directly as a @Body parameter",
+    "topic": "Annotations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the purpose of `HttpException` in Retrofit?",
+    "options": [
+      "A runtime exception thrown by RxJava/Coroutines call adapter extensions when an HTTP response returns a non-2xx status code",
+      "An exception thrown when internet connection is lost",
+      "An exception thrown when JSON parsing fails",
+      "An exception thrown for malformed URLs"
+    ],
+    "correctAnswer": "A runtime exception thrown by RxJava/Coroutines call adapter extensions when an HTTP response returns a non-2xx status code",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you implement request signing (e.g., HMAC signature generation) in Retrofit?",
+    "options": [
+      "Implement an OkHttp Interceptor that reads the request payload and headers, computes the cryptographic signature, and adds it as a header",
+      "Use the @SignRequest annotation",
+      "Implement a custom Converter Factory",
+      "Configure signing in Retrofit.Builder"
+    ],
+    "correctAnswer": "Implement an OkHttp Interceptor that reads the request payload and headers, computes the cryptographic signature, and adds it as a header",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What happens if two methods in a Retrofit interface share the same HTTP method annotation and path?",
+    "options": [
+      "Retrofit allows interface method overloading as long as their parameter signatures differ, but method resolution uses signature matching",
+      "It throws a duplicate route exception at build time",
+      "The second method overwrites the first",
+      "It causes unpredictable runtime crashes"
+    ],
+    "correctAnswer": "Retrofit allows interface method overloading as long as their parameter signatures differ, but method resolution uses signature matching",
+    "topic": "Fundamentals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How do you handle custom content types (e.g., `application/vnd.api+json`) in Retrofit request bodies?",
+    "options": [
+      "Create the RequestBody with the specific MediaType using `RequestBody.create(mediaType, content)`",
+      "Use @ContentType annotation on the method",
+      "Configure content type in Retrofit.Builder",
+      "Converters handle content types automatically without configuration"
+    ],
+    "correctAnswer": "Create the RequestBody with the specific MediaType using `RequestBody.create(mediaType, content)`",
+    "topic": "Annotations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the internal purpose of `okhttp3.Call.Factory` in Retrofit?",
+    "options": [
+      "It is the abstraction interface implemented by OkHttpClient that Retrofit uses to create new HTTP calls, enabling mocking and custom HTTP clients",
+      "It builds OkHttp interceptor chains",
+      "It manages thread pools for coroutines",
+      "It caches network responses"
+    ],
+    "correctAnswer": "It is the abstraction interface implemented by OkHttpClient that Retrofit uses to create new HTTP calls, enabling mocking and custom HTTP clients",
+    "topic": "Underlying Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you bypass SSL verification (for self-signed certificates during development) with Retrofit?",
+    "options": [
+      "Configure OkHttp's SSLSocketFactory and TrustManager to trust all certificates",
+      "Pass `trustAll = true` to Retrofit.Builder",
+      "Use @BypassSSL annotation",
+      "Disable security in AndroidManifest.xml"
+    ],
+    "correctAnswer": "Configure OkHttp's SSLSocketFactory and TrustManager to trust all certificates",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the exact behavior of `OkHttpClient.Builder.followRedirects(false)`?",
+    "options": [
+      "Prevents OkHttp/Retrofit from automatically following HTTP 3xx redirection responses, returning the 3xx response directly to the caller",
+      "Throws an exception when a redirect occurs",
+      "Forces redirects to fail with a 404",
+      "Redirects requests infinitely"
+    ],
+    "correctAnswer": "Prevents OkHttp/Retrofit from automatically following HTTP 3xx redirection responses, returning the 3xx response directly to the caller",
+    "topic": "Underlying Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "How can you implement progress tracking (upload/download progress bars) with Retrofit?",
+    "options": [
+      "Wrap the OkHttp RequestBody/ResponseBody in a custom implementation that reports bytes written/read via a callback or Flow",
+      "Use Retrofit's built-in @Progress annotation",
+      "Configure progress listeners in Retrofit.Builder",
+      "Progress tracking is handled natively by Call objects"
+    ],
+    "correctAnswer": "Wrap the OkHttp RequestBody/ResponseBody in a custom implementation that reports bytes written/read via a callback or Flow",
+    "topic": "Interceptors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Retrofit",
+    "question": "What is the return type requirement when creating a custom synchronous Retrofit extension without any CallAdapters?",
+    "options": [
+      "The method must return `Call<T>`",
+      "The method must return `T` directly",
+      "The method must return `Response<T>`",
+      "The method must return `Deferred<T>`"
+    ],
+    "correctAnswer": "The method must return `Call<T>`",
+    "topic": "CallAdapters",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

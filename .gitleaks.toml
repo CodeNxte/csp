@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore fake CI placeholder values in workflow history"
+regexes = [
+  '''ci-placeholder-secret-at-least-32-chars-long''',
+  '''ci-placeholder-not-a-real-secret''',
+]

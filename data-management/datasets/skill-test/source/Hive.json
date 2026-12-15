@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Hive",
+    "question": "What is Apache Hive primarily used for?",
+    "options": [
+      "Real-time transaction processing",
+      "Data summarization, query, and analysis on large datasets",
+      "Web server hosting",
+      "Operating system virtualization"
+    ],
+    "correctAnswer": "Data summarization, query, and analysis on large datasets",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What query language does Apache Hive use?",
+    "options": [
+      "SQL",
+      "HiveQL",
+      "NoSQL",
+      "PL/SQL"
+    ],
+    "correctAnswer": "HiveQL",
+    "topic": "HiveQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which component acts as the central repository for Hive metadata?",
+    "options": [
+      "ZooKeeper",
+      "Metastore",
+      "NameNode",
+      "ResourceManager"
+    ],
+    "correctAnswer": "Metastore",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "On top of which distributed file system does Hive typically run?",
+    "options": [
+      "NFS",
+      "HDFS",
+      "NTFS",
+      "EXT4"
+    ],
+    "correctAnswer": "HDFS",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which company originally developed Apache Hive?",
+    "options": [
+      "Google",
+      "Facebook",
+      "Yahoo",
+      "Microsoft"
+    ],
+    "correctAnswer": "Facebook",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which command is used to display all tables in the current Hive database?",
+    "options": [
+      "SHOW TABLES;",
+      "LIST TABLES;",
+      "DISPLAY TABLES;",
+      "SELECT * FROM TABLES;"
+    ],
+    "correctAnswer": "SHOW TABLES;",
+    "topic": "DDL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What type of table does Hive manage completely, including both data and metadata?",
+    "options": [
+      "External table",
+      "Managed table",
+      "Temporary table",
+      "Virtual table"
+    ],
+    "correctAnswer": "Managed table",
+    "topic": "Tables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which keyword is used when creating a table where Hive does not manage the underlying data files?",
+    "options": [
+      "MANAGED",
+      "LOCAL",
+      "EXTERNAL",
+      "UNMANAGED"
+    ],
+    "correctAnswer": "EXTERNAL",
+    "topic": "DDL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which of the following is a primitive data type in Hive?",
+    "options": [
+      "MAP",
+      "STRUCT",
+      "STRING",
+      "ARRAY"
+    ],
+    "correctAnswer": "STRING",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which command is used to remove a table and its underlying data in Hive?",
+    "options": [
+      "DELETE TABLE",
+      "DROP TABLE",
+      "REMOVE TABLE",
+      "TRUNCATE TABLE"
+    ],
+    "correctAnswer": "DROP TABLE",
+    "topic": "DDL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the default file format for Hive tables if none is specified?",
+    "options": [
+      "PARQUET",
+      "ORC",
+      "TEXTFILE",
+      "SEQUENCEFILE"
+    ],
+    "correctAnswer": "TEXTFILE",
+    "topic": "File Formats",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which keyword is used to load data from a local file path into a Hive table?",
+    "options": [
+      "LOAD DATA LOCAL INPATH",
+      "IMPORT LOCAL DATA",
+      "INSERT LOCAL PATH",
+      "COPY LOCAL FILE"
+    ],
+    "correctAnswer": "LOAD DATA LOCAL INPATH",
+    "topic": "DML",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which of the following is a complex data type in Hive?",
+    "options": [
+      "INT",
+      "DOUBLE",
+      "ARRAY",
+      "BOOLEAN"
+    ],
+    "correctAnswer": "ARRAY",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How do you view the structure or schema of an existing Hive table?",
+    "options": [
+      "DESCRIBE table_name;",
+      "SHOW SCHEMA table_name;",
+      "EXPLAIN table_name;",
+      "VIEW table_name;"
+    ],
+    "correctAnswer": "DESCRIBE table_name;",
+    "topic": "DDL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which clause is used in HiveQL to filter records based on a condition?",
+    "options": [
+      "FILTER BY",
+      "WHERE",
+      "HAVING",
+      "CONDITION"
+    ],
+    "correctAnswer": "WHERE",
+    "topic": "HiveQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What does ACID stand for in the context of Hive transactional tables?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Control, Indexing, Distribution",
+      "Analysis, Compute, Integration, Deployment",
+      "Array, Column, Index, Directory"
+    ],
+    "correctAnswer": "Atomicity, Consistency, Isolation, Durability",
+    "topic": "ACID",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which tool provides a web-based UI for executing Hive queries?",
+    "options": [
+      "Hue",
+      "Ambari",
+      "Both Hue and Ambari",
+      "HDFS UI"
+    ],
+    "correctAnswer": "Both Hue and Ambari",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which statement is used to create a new database in Hive?",
+    "options": [
+      "ADD DATABASE",
+      "CREATE DATABASE",
+      "NEW DATABASE",
+      "MAKE DATABASE"
+    ],
+    "correctAnswer": "CREATE DATABASE",
+    "topic": "DDL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which command switches the current session to a specific Hive database?",
+    "options": [
+      "SWITCH DATABASE",
+      "USE database_name;",
+      "SELECT DATABASE",
+      "CHANGE database_name;"
+    ],
+    "correctAnswer": "USE database_name;",
+    "topic": "DDL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the primary function of Hive partitions?",
+    "options": [
+      "To encrypt data",
+      "To divide tables into sub-directories for faster query performance",
+      "To compress files",
+      "To index columns"
+    ],
+    "correctAnswer": "To divide tables into sub-directories for faster query performance",
+    "topic": "Partitioning",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which property in Hive is used to view table partition information?",
+    "options": [
+      "SHOW PARTITIONS table_name;",
+      "DESCRIBE PARTITIONS;",
+      "LIST PARTITIONS;",
+      "SELECT PARTITIONS;"
+    ],
+    "correctAnswer": "SHOW PARTITIONS table_name;",
+    "topic": "Partitioning",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which Hive data type stores floating-point numbers with double precision?",
+    "options": [
+      "FLOAT",
+      "DOUBLE",
+      "DECIMAL",
+      "REAL"
+    ],
+    "correctAnswer": "DOUBLE",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which command removes rows from a managed table without deleting the table structure?",
+    "options": [
+      "DELETE TABLE",
+      "DROP TABLE",
+      "TRUNCATE TABLE",
+      "CLEAR TABLE"
+    ],
+    "correctAnswer": "TRUNCATE TABLE",
+    "topic": "DML",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What type of join returns all rows when there is a match in either left or right table?",
+    "options": [
+      "INNER JOIN",
+      "LEFT OUTER JOIN",
+      "FULL OUTER JOIN",
+      "RIGHT OUTER JOIN"
+    ],
+    "correctAnswer": "FULL OUTER JOIN",
+    "topic": "Joins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which built-in Hive function returns the number of elements in an array?",
+    "options": [
+      "COUNT()",
+      "SIZE()",
+      "LENGTH()",
+      "NUM()"
+    ],
+    "correctAnswer": "SIZE()",
+    "topic": "Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the default database name in Hive if none is explicitly specified?",
+    "options": [
+      "main",
+      "default",
+      "root",
+      "hive"
+    ],
+    "correctAnswer": "default",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which Hive command lists all available databases?",
+    "options": [
+      "SHOW DATABASES;",
+      "LIST DATABASES;",
+      "DISPLAY DATABASES;",
+      "SELECT DATABASES;"
+    ],
+    "correctAnswer": "SHOW DATABASES;",
+    "topic": "DDL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which clause is used to group rows that have the same values into summary rows?",
+    "options": [
+      "ORDER BY",
+      "GROUP BY",
+      "CLUSTER BY",
+      "SORT BY"
+    ],
+    "correctAnswer": "GROUP BY",
+    "topic": "HiveQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which Hive file format is optimized for analytics and supports record batching and columnar storage?",
+    "options": [
+      "ORC",
+      "CSV",
+      "JSON",
+      "TXT"
+    ],
+    "correctAnswer": "ORC",
+    "topic": "File Formats",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What command allows you to view the execution plan of a Hive query?",
+    "options": [
+      "SHOW PLAN",
+      "EXPLAIN",
+      "DESCRIBE PLAN",
+      "ANALYZE"
+    ],
+    "correctAnswer": "EXPLAIN",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the primary role of the Hive Driver?",
+    "options": [
+      "Storing table data on disk",
+      "Managing query compilation, optimization, and execution",
+      "Providing user interface",
+      "Managing Hadoop cluster hardware"
+    ],
+    "correctAnswer": "Managing query compilation, optimization, and execution",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which metastore configuration uses an embedded Derby database and is typically used only for testing and quick experimentation?",
+    "options": [
+      "Remote Metastore",
+      "Local Metastore",
+      "Embedded Metastore",
+      "Distributed Metastore"
+    ],
+    "correctAnswer": "Embedded Metastore",
+    "topic": "Metastore",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What happens to the underlying HDFS data when you DROP an EXTERNAL table in Hive?",
+    "options": [
+      "Data is permanently deleted from HDFS",
+      "Data is moved to the HDFS trash folder",
+      "Data remains untouched in HDFS",
+      "Data is compressed into a zip file"
+    ],
+    "correctAnswer": "Data remains untouched in HDFS",
+    "topic": "Tables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which Hive feature allows you to control the exact number of reducers for a query, bypassing Hive's automatic determination?",
+    "options": [
+      "hive.exec.reducers.max",
+      "mapreduce.job.reduces",
+      "hive.optimize.skewjoin",
+      "hive.auto.convert.join"
+    ],
+    "correctAnswer": "mapreduce.job.reduces",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is Bucketing in Hive?",
+    "options": [
+      "Dividing files into sub-directories based on date",
+      "Hashing column values to distribute data into a fixed number of files",
+      "Compressing files into archive tarballs",
+      "Storing multiple databases in a single directory"
+    ],
+    "correctAnswer": "Hashing column values to distribute data into a fixed number of files",
+    "topic": "Bucketing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which of the following joins is executed entirely within memory without a reducer when one table is small enough to fit in memory?",
+    "options": [
+      "Sort-Merge-Bucket Join",
+      "Map-side Join (Broadcast Join)",
+      "Skew Join",
+      "Full Outer Join"
+    ],
+    "correctAnswer": "Map-side Join (Broadcast Join)",
+    "topic": "Joins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How do you enable automatic conversion of common joins to Map-side joins in Hive?",
+    "options": [
+      "SET hive.auto.convert.join=true;",
+      "SET hive.mapjoin.enabled=true;",
+      "SET hive.join.optimize=true;",
+      "SET hive.broadcast.join=true;"
+    ],
+    "correctAnswer": "SET hive.auto.convert.join=true;",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is dynamic partitioning in Hive?",
+    "options": [
+      "Partitions are created automatically based on column values during data insertion",
+      "Partitions are manually created before loading data",
+      "Partitions are created by an external cron job",
+      "Partitions are dropped when they become empty"
+    ],
+    "correctAnswer": "Partitions are created automatically based on column values during data insertion",
+    "topic": "Partitioning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which setting must be enabled to allow dynamic partitioning in Hive?",
+    "options": [
+      "set hive.exec.dynamic.partition=true;",
+      "set hive.partition.auto=true;",
+      "set hive.dynamic.partitions.enabled=true;",
+      "set hive.exec.dynamic.partition.mode=strict;"
+    ],
+    "correctAnswer": "set hive.exec.dynamic.partition=true;",
+    "topic": "Partitioning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the difference between SORT BY and ORDER BY in HiveQL?",
+    "options": [
+      "ORDER BY guarantees global ordering using a single reducer, while SORT BY orders data within each reducer",
+      "SORT BY guarantees global ordering, while ORDER BY does not",
+      "There is no difference between them",
+      "ORDER BY is deprecated in modern Hive versions"
+    ],
+    "correctAnswer": "ORDER BY guarantees global ordering using a single reducer, while SORT BY orders data within each reducer",
+    "topic": "HiveQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What does CLUSTER BY do in Hive?",
+    "options": [
+      "It sorts data globally",
+      "It combines partitioning and bucketing in a single step",
+      "It groups and sorts data by specified columns for reducer consumption",
+      "It creates database clusters"
+    ],
+    "correctAnswer": "It groups and sorts data by specified columns for reducer consumption",
+    "topic": "HiveQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which Hive complex data type represents a collection of key-value pairs?",
+    "options": [
+      "ARRAY",
+      "STRUCT",
+      "MAP",
+      "UNION"
+    ],
+    "correctAnswer": "MAP",
+    "topic": "Data Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which command is used to add a jar file to the Hive classpath during a session?",
+    "options": [
+      "INCLUDE JAR 'path';",
+      "ADD JAR 'path';",
+      "LOAD JAR 'path';",
+      "IMPORT JAR 'path';"
+    ],
+    "correctAnswer": "ADD JAR 'path';",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "HiveServer2 provides support for which of the following features?",
+    "options": [
+      "Multi-client concurrency and authentication",
+      "Only single-user batch queries",
+      "Direct HDFS name node operations",
+      "Running MapReduce jobs without HiveQL"
+    ],
+    "correctAnswer": "Multi-client concurrency and authentication",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the purpose of Hive views?",
+    "options": [
+      "To store physical materialized data on disk",
+      "To save a query as a virtual table for simplified access and security",
+      "To create indexes on large tables",
+      "To partition tables automatically"
+    ],
+    "correctAnswer": "To save a query as a virtual table for simplified access and security",
+    "topic": "Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which file format supports predicate pushdown and column pruning natively?",
+    "options": [
+      "CSV",
+      "ORC",
+      "PlainText",
+      "SequenceFile"
+    ],
+    "correctAnswer": "ORC",
+    "topic": "File Formats",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What does column pruning mean in Hive query optimization?",
+    "options": [
+      "Dropping unused columns from the physical table permanently",
+      "Reading only the columns required by the query from storage",
+      "Renaming columns to shorter names",
+      "Filtering rows based on column values"
+    ],
+    "correctAnswer": "Reading only the columns required by the query from storage",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How do you repair a partitioned table when partitions are added directly to HDFS without Hive's knowledge?",
+    "options": [
+      "ALTER TABLE table_name RECOVER PARTITIONS;",
+      "MSCK REPAIR TABLE table_name;",
+      "FIX TABLE table_name PARTITIONS;",
+      "REFRESH TABLE table_name;"
+    ],
+    "correctAnswer": "MSCK REPAIR TABLE table_name;",
+    "topic": "Partitioning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the purpose of the Hive SerDe (Serializer/Deserializer)?",
+    "options": [
+      "To encrypt data at rest",
+      "To interface between Hive and data formats for reading and writing rows",
+      "To manage session state",
+      "To compile HiveQL into MapReduce jobs"
+    ],
+    "correctAnswer": "To interface between Hive and data formats for reading and writing rows",
+    "topic": "SerDe",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which built-in SerDe is used in Hive for reading JSON formatted data?",
+    "options": [
+      "org.apache.hadoop.hive.serde2.JsonSerDe",
+      "org.apache.hive.hcatalog.data.JsonSerDe",
+      "org.apache.hadoop.hive.serde2.lazy.LazySimpleSerDe",
+      "org.apache.hadoop.hive.contrib.serde2.JsonSerDe"
+    ],
+    "correctAnswer": "org.apache.hive.hcatalog.data.JsonSerDe",
+    "topic": "SerDe",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is vectorization in Hive?",
+    "options": [
+      "Processing batches of 1024 rows together in memory instead of one row at a time to improve CPU efficiency",
+      "Converting tables into mathematical vector embeddings",
+      "Distributing tasks across virtual machine clusters",
+      "Using vector graphics in the Hive UI"
+    ],
+    "correctAnswer": "Processing batches of 1024 rows together in memory instead of one row at a time to improve CPU efficiency",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How do you enable vectorization execution in Hive?",
+    "options": [
+      "SET hive.vectorized.execution.enabled = true;",
+      "SET hive.vector.enabled = true;",
+      "SET mapreduce.vectorization.enabled = true;",
+      "SET hive.execution.engine = vector;"
+    ],
+    "correctAnswer": "SET hive.vectorized.execution.enabled = true;",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which of the following is true regarding Hive indexes?",
+    "options": [
+      "Traditional Hive indexes are deprecated and largely replaced by ORC file format and partitioning",
+      "Hive indexes automatically update without overhead",
+      "Hive mandatory primary keys index every table",
+      "Indexes are required for all Hive joins"
+    ],
+    "correctAnswer": "Traditional Hive indexes are deprecated and largely replaced by ORC file format and partitioning",
+    "topic": "Indexing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is a Hive UDF (User Defined Function)?",
+    "options": [
+      "A custom function written in Java (or Python via transform) to extend HiveQL capabilities",
+      "A system configuration file",
+      "A security policy definition",
+      "A metastore table schema"
+    ],
+    "correctAnswer": "A custom function written in Java (or Python via transform) to extend HiveQL capabilities",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the difference between a UDF, UDAF, and UDTF in Hive?",
+    "options": [
+      "UDF takes one row and returns one row; UDAF takes multiple rows and returns one row; UDTF takes one row and returns multiple rows",
+      "UDF is for string manipulation; UDAF is for numbers; UDTF is for dates",
+      "There is no functional difference",
+      "UDF runs on the client; UDAF and UDTF run on the metastore"
+    ],
+    "correctAnswer": "UDF takes one row and returns one row; UDAF takes multiple rows and returns one row; UDTF takes one row and returns multiple rows",
+    "topic": "Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which execution engines can Apache Hive use besides Apache Tez and MapReduce?",
+    "options": [
+      "Apache Spark",
+      "Apache Flink",
+      "Google Dataflow",
+      "Presto"
+    ],
+    "correctAnswer": "Apache Spark",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How do you set the execution engine to Tez in Hive?",
+    "options": [
+      "SET hive.execution.engine=tez;",
+      "SET execution.engine=tez;",
+      "SET hive.engine=tez;",
+      "SET tez.execution.engine=true;"
+    ],
+    "correctAnswer": "SET hive.execution.engine=tez;",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is Cost-Based Optimization (CBO) in Hive?",
+    "options": [
+      "An optimizer that uses table and column statistics to choose the most efficient query execution plan",
+      "An optimizer that minimizes cluster hardware costs",
+      "A tool for estimating cloud billing expenses",
+      "A method for reducing storage footprint"
+    ],
+    "correctAnswer": "An optimizer that uses table and column statistics to choose the most efficient query execution plan",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which command computes statistics for a table to assist the Cost-Based Optimizer?",
+    "options": [
+      "ANALYZE TABLE table_name COMPUTE STATISTICS;",
+      "UPDATE STATISTICS table_name;",
+      "COMPUTE STATS table_name;",
+      "REFRESH STATISTICS table_name;"
+    ],
+    "correctAnswer": "ANALYZE TABLE table_name COMPUTE STATISTICS;",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What does the Hive TRANSFORM clause allow users to do?",
+    "options": [
+      "Run arbitrary custom scripts (like Python or Ruby mapper/reducer scripts) inline within a HiveQL query",
+      "Transform table file formats automatically",
+      "Convert string data to numeric types",
+      "Translate HiveQL to SQL Server syntax"
+    ],
+    "correctAnswer": "Run arbitrary custom scripts (like Python or Ruby mapper/reducer scripts) inline within a HiveQL query",
+    "topic": "Advanced HiveQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How does Hive handle schema evolution when using Parquet or ORC file formats?",
+    "options": [
+      "It supports adding, dropping, or renaming columns based on field IDs or names stored in the file footer",
+      "It requires recreating the entire table and reloading data",
+      "It does not support schema evolution",
+      "It deletes all existing records upon schema change"
+    ],
+    "correctAnswer": "It supports adding, dropping, or renaming columns based on field IDs or names stored in the file footer",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the internal mechanism of a Sort-Merge-Bucket (SMB) Join in Hive?",
+    "options": [
+      "Both tables are bucketed and sorted on the join key, allowing a merge join without loading all data into memory",
+      "Tables are joined by broadcasting the smaller table to all mappers",
+      "Tables are sorted randomly and joined via cross-product",
+      "It creates an index on both tables before joining"
+    ],
+    "correctAnswer": "Both tables are bucketed and sorted on the join key, allowing a merge join without loading all data into memory",
+    "topic": "Joins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which Hive setting enables the SMB join optimization?",
+    "options": [
+      "SET hive.optimize.bucketmapjoin.sortedmerge = true;",
+      "SET hive.smb.join = true;",
+      "SET hive.join.sortmerge = true;",
+      "SET hive.auto.convert.sortmerge.join = true;"
+    ],
+    "correctAnswer": "SET hive.optimize.bucketmapjoin.sortedmerge = true;",
+    "topic": "Joins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What causes data skew in Hive joins and aggregations, and how can it be mitigated?",
+    "options": [
+      "Frequent values concentrate too many rows on a single reducer; mitigated by skew join optimization or salting",
+      "Corrupted HDFS blocks; mitigated by running fsck",
+      "Uneven table partition counts; mitigated by dropping partitions",
+      "Incorrect SerDe configuration; mitigated by changing file formats"
+    ],
+    "correctAnswer": "Frequent values concentrate too many rows on a single reducer; mitigated by skew join optimization or salting",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How does Hive's cost-based optimizer handle star-schema join optimization?",
+    "options": [
+      "By reordering joins and pushing predicates down using statistics to minimize intermediate dataset sizes",
+      "By merging all dimension tables into a single giant fact table",
+      "By disabling all map-side joins",
+      "By converting outer joins into inner joins unconditionally"
+    ],
+    "correctAnswer": "By reordering joins and pushing predicates down using statistics to minimize intermediate dataset sizes",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the role of Apache Ranger or Sentry in an enterprise Apache Hive deployment?",
+    "options": [
+      "Managing fine-grained role-based and attribute-based access control (RBAC/ABAC) at database, table, row, and column levels",
+      "Monitoring MapReduce job memory allocation",
+      "Handling HDFS disk replication factors",
+      "Compiling HiveQL queries into Tez DAGs"
+    ],
+    "correctAnswer": "Managing fine-grained role-based and attribute-based access control (RBAC/ABAC) at database, table, row, and column levels",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Explain how Acid transactions in Hive (Hive 3+) manage updates and deletes under the hood.",
+    "options": [
+      "Using delta directories containing insert, update, and delete event logs, cleaned up periodically by a compaction process",
+      "By rewriting the entire HDFS file on every single update operation",
+      "By maintaining an external relational database for all row modifications",
+      "By locking the entire HDFS file system during DML operations"
+    ],
+    "correctAnswer": "Using delta directories containing insert, update, and delete event logs, cleaned up periodically by a compaction process",
+    "topic": "ACID",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the difference between minor compaction and major compaction in Hive ACID tables?",
+    "options": [
+      "Minor compaction combines delta files within a bucket; major compaction merges base and delta files into a new base file",
+      "Minor compaction runs on external tables; major compaction runs on managed tables",
+      "Minor compaction deletes old partitions; major compaction rebuilds the metastore",
+      "Minor compaction updates statistics; major compaction rebuilds indexes"
+    ],
+    "correctAnswer": "Minor compaction combines delta files within a bucket; major compaction merges base and delta files into a new base file",
+    "topic": "ACID",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "Which table properties are required when creating a transactional ACID table in Hive 3?",
+    "options": [
+      "TBLPROPERTIES ('transactional'='true')",
+      "TBLPROPERTIES ('acid.enabled'='true')",
+      "TBLPROPERTIES ('storage.handler'='acid')",
+      "TBLPROPERTIES ('mutable'='yes')"
+    ],
+    "correctAnswer": "TBLPROPERTIES ('transactional'='true')",
+    "topic": "ACID",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How does Hive implement partition pruning during query execution?",
+    "options": [
+      "The query planner inspects the WHERE clause for partition column predicates and skips scanning directories for non-matching partitions",
+      "It reads all data files and discards rows in memory",
+      "It uses secondary indexes stored in ZooKeeper",
+      "It requires explicit partition specification in the FROM clause"
+    ],
+    "correctAnswer": "The query planner inspects the WHERE clause for partition column predicates and skips scanning directories for non-matching partitions",
+    "topic": "Partitioning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the purpose of the Hive MetaStore (HMS) Listener interface?",
+    "options": [
+      "To allow external applications and auditing tools to hook into Metastore events (like table creation, partition addition, etc.)",
+      "To listen for HDFS node failures",
+      "To broadcast HiveQL queries to worker nodes",
+      "To capture user login credentials"
+    ],
+    "correctAnswer": "To allow external applications and auditing tools to hook into Metastore events (like table creation, partition addition, etc.)",
+    "topic": "Metastore",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is a Hive Materialized View and how does it differ from a standard View?",
+    "options": [
+      "A materialized view pre-computes and stores physical query results on disk, whereas a standard view is a virtual macro expanded at query time",
+      "A materialized view can only be queried by administrators",
+      "A standard view supports updates, while a materialized view is read-only",
+      "There is no difference in storage behavior"
+    ],
+    "correctAnswer": "A materialized view pre-computes and stores physical query results on disk, whereas a standard view is a virtual macro expanded at query time",
+    "topic": "Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is Query Rewriting (Automatic Rewrite) with Hive Materialized Views?",
+    "options": [
+      "The optimizer automatically rewrites incoming user queries to read from materialized views instead of base tables when cost-effective",
+      "Users must manually rewrite their queries to use materialized views",
+      "Queries are automatically translated from HiveQL to Spark SQL",
+      "Queries are rewritten into MapReduce bytecode"
+    ],
+    "correctAnswer": "The optimizer automatically rewrites incoming user queries to read from materialized views instead of base tables when cost-effective",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How does Hive support windowing and analytic functions such as ROW_NUMBER(), RANK(), and LEAD()?",
+    "options": [
+      "Using the OVER() clause with optional PARTITION BY and ORDER BY subclauses",
+      "By running separate map-reduce jobs for every row",
+      "Through external UDFs only",
+      "Using GROUP BY extensions"
+    ],
+    "correctAnswer": "Using the OVER() clause with optional PARTITION BY and ORDER BY subclauses",
+    "topic": "Advanced HiveQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is a Lateral View in HiveQL, and when is it used?",
+    "options": [
+      "It is used in conjunction with UDTFs (like EXPLODE) to join the input table with the resulting virtual table generated by the UDTF",
+      "It provides a side-by-side comparison of two databases",
+      "It displays Hive execution logs in a terminal view",
+      "It converts columnar data into row-oriented text"
+    ],
+    "correctAnswer": "It is used in conjunction with UDTFs (like EXPLODE) to join the input table with the resulting virtual table generated by the UDTF",
+    "topic": "Advanced HiveQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the function of the `hive.cbo.enable` configuration parameter?",
+    "options": [
+      "Enables or disables the Calcite-based Cost-Based Optimizer in Hive",
+      "Controls cost tracking for HDFS storage quota",
+      "Enables cost-based reducer allocation",
+      "Manages cloud resource billing metrics"
+    ],
+    "correctAnswer": "Enables or disables the Calcite-based Cost-Based Optimizer in Hive",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How does Hive handle null values in sorting operations (ORDER BY / SORT BY)?",
+    "options": [
+      "Null values are treated as smaller than all other values (appearing first in ASC) or larger (appearing last in DESC)",
+      "Null values are automatically dropped from sorted results",
+      "Null values throw a runtime exception",
+      "Null values are always placed at the very end regardless of sort direction"
+    ],
+    "correctAnswer": "Null values are treated as smaller than all other values (appearing first in ASC) or larger (appearing last in DESC)",
+    "topic": "HiveQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the purpose of the Hive `EXPLAIN DEPENDENCY` command?",
+    "options": [
+      "It lists all input tables, partitions, and files required to satisfy a specific Hive query",
+      "It shows the Java class dependencies of custom UDFs",
+      "It displays Hadoop cluster node dependencies",
+      "It maps out metastore database relationships"
+    ],
+    "correctAnswer": "It lists all input tables, partitions, and files required to satisfy a specific Hive query",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What does `EXPLAIN EXTENDED` provide over standard `EXPLAIN` in Hive?",
+    "options": [
+      "It includes additional semantic information, operator details, and abstract syntax trees (AST)",
+      "It executes the query and provides runtime profiling metrics",
+      "It estimates monetary query execution costs",
+      "It generates graphical diagrams of the Tez DAG"
+    ],
+    "correctAnswer": "It includes additional semantic information, operator details, and abstract syntax trees (AST)",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How does Hive integrate with Apache HBase?",
+    "options": [
+      "Using the HBase Storage Handler (`org.apache.hadoop.hive.hbase.HBaseStorageHandler`), allowing Hive tables to map directly to HBase tables",
+      "By copying all HBase data into HDFS text files nightly",
+      "Through JDBC bridge drivers only",
+      "By replacing the Hive Metastore with HBase"
+    ],
+    "correctAnswer": "Using the HBase Storage Handler (`org.apache.hadoop.hive.hbase.HBaseStorageHandler`), allowing Hive tables to map directly to HBase tables",
+    "topic": "Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the Hive `EXPLAIN AUTHORIZATION` command used for?",
+    "options": [
+      "To list the authorization privileges required by a user to execute a specific query",
+      "To grant temporary admin access to a session",
+      "To authenticate user passwords against LDAP",
+      "To verify Kerberos ticket expiration times"
+    ],
+    "correctAnswer": "To list the authorization privileges required by a user to execute a specific query",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the role of Apache ZooKeeper in HiveServer2 High Availability (HA)?",
+    "options": [
+      "HiveServer2 instances register with ZooKeeper, allowing JDBC/ODBC clients to discover active servers and failover automatically",
+      "ZooKeeper stores Hive table data rows",
+      "ZooKeeper compiles HiveQL queries",
+      "ZooKeeper manages Hive partition metadata"
+    ],
+    "correctAnswer": "HiveServer2 instances register with ZooKeeper, allowing JDBC/ODBC clients to discover active servers and failover automatically",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How can you optimize a query that performs multiple aggregations over the same dataset in Hive?",
+    "options": [
+      "Using the Multi-Group-By optimization (or multi-insert syntax) to scan the source table only once",
+      "By running separate queries sequentially",
+      "By converting the table into text format",
+      "By disabling vectorization"
+    ],
+    "correctAnswer": "Using the Multi-Group-By optimization (or multi-insert syntax) to scan the source table only once",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the significance of the `hive.fetch.task.conversion` setting?",
+    "options": [
+      "It allows simple queries (like `SELECT * FROM table`) to execute directly via fetch tasks without launching a MapReduce/Tez job",
+      "It converts remote HDFS fetches into local disk reads",
+      "It fetches metastore metadata via JDBC",
+      "It converts SQL joins into map-side joins"
+    ],
+    "correctAnswer": "It allows simple queries (like `SELECT * FROM table`) to execute directly via fetch tasks without launching a MapReduce/Tez job",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What happens during a Hive query compilation phase when strict mode (`hive.mapred.mode=strict`) is enabled?",
+    "options": [
+      "Queries without a partition filter on partitioned tables, or queries with cartesian products, are rejected to protect the cluster",
+      "All queries are forced to run on a single node",
+      "Only administrator users are allowed to run queries",
+      "All tables are locked in exclusive mode"
+    ],
+    "correctAnswer": "Queries without a partition filter on partitioned tables, or queries with cartesian products, are rejected to protect the cluster",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How does ORC file format achieve high compression rates?",
+    "options": [
+      "By using run-length encoding for integers, dictionary encoding for strings, and separate stream compression per column",
+      "By compressing the entire HDFS block with standard gzip",
+      "By removing all duplicate rows automatically",
+      "By storing data exclusively in binary XML format"
+    ],
+    "correctAnswer": "By using run-length encoding for integers, dictionary encoding for strings, and separate stream compression per column",
+    "topic": "File Formats",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What are ORC file 'stripes' and 'indexes'?",
+    "options": [
+      "Stripes are large self-contained data chunks within an ORC file, and stripe footers contain row index indexes for predicate pushdown",
+      "Stripes are partition directories in HDFS; indexes are external database files",
+      "Stripes are backup copies of corrupted blocks",
+      "Stripes are column groupings for table joins"
+    ],
+    "correctAnswer": "Stripes are large self-contained data chunks within an ORC file, and stripe footers contain row index indexes for predicate pushdown",
+    "topic": "File Formats",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the purpose of Hive's `ANALYZE TABLE ... COMPUTE STATISTICS FOR COLUMNS` command?",
+    "options": [
+      "It collects column-level statistics (min, max, null count, number of distinct values) for the CBO",
+      "It indexes columns for faster keyword searching",
+      "It encrypts column data at rest",
+      "It computes column data types automatically"
+    ],
+    "correctAnswer": "It collects column-level statistics (min, max, null count, number of distinct values) for the CBO",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "How do you handle schema changes on an external table whose underlying data files are continuously appended by external streaming applications?",
+    "options": [
+      "Alter the Hive table schema to match new fields, and ensure the SerDe can gracefully handle missing or extra fields",
+      "Recreate the entire database cluster",
+      "Restart the HiveServer2 service",
+      "Run a major compaction on the external table"
+    ],
+    "correctAnswer": "Alter the Hive table schema to match new fields, and ensure the SerDe can gracefully handle missing or extra fields",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hive",
+    "question": "What is the function of the `hive.optimize.index.filter` configuration?",
+    "options": [
+      "It enables the use of Hive compact/bitmap indexes to pre-filter file blocks during query planning (in older Hive versions)",
+      "It indexes all HDFS blocks automatically",
+      "It speeds up metastore queries via SQL indexes",
+      "It optimizes table join performance"
+    ],
+    "correctAnswer": "It enables the use of Hive compact/bitmap indexes to pre-filter file blocks during query planning (in older Hive versions)",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

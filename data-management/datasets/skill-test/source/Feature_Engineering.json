@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the primary purpose of Feature Engineering in Machine Learning?",
+    "options": [
+      "To increase the raw size of the dataset",
+      "To transform raw data into a format that better represents the underlying problem to machine learning algorithms",
+      "To replace the need for hyperparameter tuning",
+      "To convert all categorical variables into target variables"
+    ],
+    "correctAnswer": "To transform raw data into a format that better represents the underlying problem to machine learning algorithms",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Which of the following is a technique used to handle missing numerical values?",
+    "options": [
+      "One-Hot Encoding",
+      "Mean Imputation",
+      "Min-Max Scaling",
+      "Log Transformation"
+    ],
+    "correctAnswer": "Mean Imputation",
+    "topic": "Missing Value Imputation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What does Min-Max scaling typically scale a feature's values into?",
+    "options": [
+      "Between -1 and 1",
+      "Between 0 and 1",
+      "Between 0 and 100",
+      "Mean of 0 and standard deviation of 1"
+    ],
+    "correctAnswer": "Between 0 and 1",
+    "topic": "Scaling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Which encoding technique converts a categorical variable with $N$ unique categories into $N$ binary columns?",
+    "options": [
+      "Label Encoding",
+      "Target Encoding",
+      "One-Hot Encoding",
+      "Ordinal Encoding"
+    ],
+    "correctAnswer": "One-Hot Encoding",
+    "topic": "Categorical Encoding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is Standardization (Z-score normalization) designed to achieve?",
+    "options": [
+      "A mean of 0 and a standard deviation of 1",
+      "A minimum of 0 and a maximum of 1",
+      "A sum equal to the number of samples",
+      "A uniform distribution of values"
+    ],
+    "correctAnswer": "A mean of 0 and a standard deviation of 1",
+    "topic": "Scaling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Which of the following is an example of extracting a date-time feature?",
+    "options": [
+      "Converting a timestamp into separate day, month, and year columns",
+      "Replacing missing dates with the median date",
+      "Scaling the timestamp values between 0 and 1",
+      "Applying PCA to the date column"
+    ],
+    "correctAnswer": "Converting a timestamp into separate day, month, and year columns",
+    "topic": "Date/Time Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Why is handling outliers important during feature engineering?",
+    "options": [
+      "Outliers always improve model accuracy",
+      "Outliers can heavily skew statistical measures and degrade model performance",
+      "Outliers reduce the memory footprint of the dataset",
+      "Outliers make categorical encoding unnecessary"
+    ],
+    "correctAnswer": "Outliers can heavily skew statistical measures and degrade model performance",
+    "topic": "Outlier Treatment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What does Label Encoding do to a categorical variable?",
+    "options": [
+      "It converts categories into unique integers from 0 to N-1",
+      "It drops the categorical column entirely",
+      "It creates binary dummy columns for each category",
+      "It replaces categories with the mean target value"
+    ],
+    "correctAnswer": "It converts categories into unique integers from 0 to N-1",
+    "topic": "Categorical Encoding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Which of these is a common text feature extraction method that counts word frequencies?",
+    "options": [
+      "CountVectorizer",
+      "StandardScaler",
+      "OneHotEncoder",
+      "LabelEncoder"
+    ],
+    "correctAnswer": "CountVectorizer",
+    "topic": "Text Features",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the main goal of dimensionality reduction techniques like PCA?",
+    "options": [
+      "To increase the number of features for better accuracy",
+      "To reduce the number of features while retaining as much variance as possible",
+      "To convert text data into numerical vectors",
+      "To impute missing values in a dataset"
+    ],
+    "correctAnswer": "To reduce the number of features while retaining as much variance as possible",
+    "topic": "Dimensionality Reduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Which transformation is commonly applied to right-skewed data to make it more normally distributed?",
+    "options": [
+      "Log transformation",
+      "Square transformation",
+      "Cubing the feature values",
+      "Multiplying by a constant"
+    ],
+    "correctAnswer": "Log transformation",
+    "topic": "Transformation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is a binning (or discretization) technique?",
+    "options": [
+      "Removing columns with missing values",
+      "Converting continuous numerical features into discrete intervals or bins",
+      "Grouping rare categorical classes into an 'Other' category",
+      "Compressing multiple image channels into one"
+    ],
+    "correctAnswer": "Converting continuous numerical features into discrete intervals or bins",
+    "topic": "Discretization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the primary risk of creating too many interaction features?",
+    "options": [
+      "Underfitting and high bias",
+      "Overfitting and the curse of dimensionality",
+      "Data leakage from the test set",
+      "Loss of all categorical data"
+    ],
+    "correctAnswer": "Overfitting and the curse of dimensionality",
+    "topic": "Feature Creation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Which of the following describes data leakage?",
+    "options": [
+      "When information from outside the training dataset is used to create the model",
+      "When a feature has missing values filled with zeros",
+      "When categorical variables are one-hot encoded",
+      "When model predictions are made public"
+    ],
+    "correctAnswer": "When information from outside the training dataset is used to create the model",
+    "topic": "Data Leakage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Why might you drop a feature with zero variance?",
+    "options": [
+      "Because it provides no useful information to distinguish between samples",
+      "Because it causes data leakage",
+      "Because it contains missing values",
+      "Because it makes the target variable continuous"
+    ],
+    "correctAnswer": "Because it provides no useful information to distinguish between samples",
+    "topic": "Feature Selection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "When performing cross-validation, at what point should feature scaling parameters (like mean and standard deviation) be computed?",
+    "options": [
+      "On the entire dataset before splitting",
+      "Only on the training fold, then applied to the validation fold",
+      "Only on the validation fold",
+      "Independently on both training and validation folds separately"
+    ],
+    "correctAnswer": "Only on the training fold, then applied to the validation fold",
+    "topic": "Data Leakage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the main advantage of TF-IDF over simple word counts in text feature engineering?",
+    "options": [
+      "It reduces the vocabulary size to a fixed number",
+      "It penalizes words that appear frequently across all documents, highlighting more informative words",
+      "It automatically translates text into multiple languages",
+      "It handles missing values in text documents"
+    ],
+    "correctAnswer": "It penalizes words that appear frequently across all documents, highlighting more informative words",
+    "topic": "Text Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Which technique transforms features to make their distribution as Gaussian-like as possible?",
+    "options": [
+      "Min-Max Scaler",
+      "Power Transformer (e.g., Yeo-Johnson or Box-Cox)",
+      "One-Hot Encoder",
+      "Frequency Encoding"
+    ],
+    "correctAnswer": "Power Transformer (e.g., Yeo-Johnson or Box-Cox)",
+    "topic": "Transformation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "How does Target Encoding (Mean Encoding) work, and what is its primary risk?",
+    "options": [
+      "Replaces categories with the mean of the target variable; risk of severe overfitting if not regularized",
+      "Replaces categories with the mode of the feature; risk of underfitting",
+      "Replaces the target variable with feature means; risk of data corruption",
+      "Encodes targets into binary flags; risk of collinearity"
+    ],
+    "correctAnswer": "Replaces categories with the mean of the target variable; risk of severe overfitting if not regularized",
+    "topic": "Categorical Encoding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the primary difference between L1 (Lasso) and L2 (Ridge) regularization regarding feature selection?",
+    "options": [
+      "L1 can shrink coefficients exactly to zero, performing automatic feature selection, while L2 shrinks them close to zero",
+      "L2 performs feature selection, while L1 only scales features",
+      "L1 requires normalized data, while L2 does not",
+      "L2 is used only for categorical features, while L1 is for numerical features"
+    ],
+    "correctAnswer": "L1 can shrink coefficients exactly to zero, performing automatic feature selection, while L2 shrinks them close to zero",
+    "topic": "Feature Selection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is frequency encoding for categorical variables?",
+    "options": [
+      "Replacing categories with the count or frequency of their occurrence in the dataset",
+      "Counting the number of missing values per category",
+      "Encoding categories based on their alphabetical frequency",
+      "Converting high-frequency words into vectors"
+    ],
+    "correctAnswer": "Replacing categories with the count or frequency of their occurrence in the dataset",
+    "topic": "Categorical Encoding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "When is it appropriate to use Median Imputation instead of Mean Imputation for missing numerical values?",
+    "options": [
+      "When the feature is normally distributed",
+      "When the feature contains significant outliers or is heavily skewed",
+      "When the dataset has fewer than 100 rows",
+      "When the feature is categorical"
+    ],
+    "correctAnswer": "When the feature contains significant outliers or is heavily skewed",
+    "topic": "Missing Value Imputation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the purpose of embedding high-cardinality categorical features using entity embeddings or neural network layers?",
+    "options": [
+      "To map categories into a low-dimensional continuous vector space that captures semantic relationships",
+      "To randomly assign integer values to categories",
+      "To convert categorical features into sparse binary matrices",
+      "To eliminate the need for a target variable"
+    ],
+    "correctAnswer": "To map categories into a low-dimensional continuous vector space that captures semantic relationships",
+    "topic": "Categorical Encoding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is a major pitfall of using standard One-Hot Encoding on high-cardinality categorical features?",
+    "options": [
+      "It causes gradient explosion during training",
+      "It creates an extremely sparse and wide feature matrix, leading to high memory usage and curse of dimensionality",
+      "It assumes an ordinal relationship between categories",
+      "It removes all rare categories automatically"
+    ],
+    "correctAnswer": "It creates an extremely sparse and wide feature matrix, leading to high memory usage and curse of dimensionality",
+    "topic": "Categorical Encoding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "How can cyclical features (like hours of the day or months of the year) be best represented for machine learning models?",
+    "options": [
+      "Using standard min-max scaling from 0 to 1",
+      "Using sine and cosine transformations based on the period",
+      "Using label encoding from 1 to 12",
+      "Dropping them because models cannot handle time"
+    ],
+    "correctAnswer": "Using sine and cosine transformations based on the period",
+    "topic": "Feature Creation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What does Recursive Feature Elimination (RFE) do?",
+    "options": [
+      "It recursively trains a model, ranks features by importance, and removes the least important features iteratively",
+      "It randomly selects a subset of features until validation error drops",
+      "It removes features with any missing values recursively",
+      "It applies PCA until only two principal components remain"
+    ],
+    "correctAnswer": "It recursively trains a model, ranks features by importance, and removes the least important features iteratively",
+    "topic": "Feature Selection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is 'Binning with Target Guidance' or optimal binning?",
+    "options": [
+      "Creating bins based on equal-width intervals",
+      "Creating bins that maximize the association or predictive power with respect to the target variable (e.g., using Decision Trees)",
+      "Binning continuous variables into exactly 10 equal-frequency bins",
+      "Removing bins that have fewer than 5 samples"
+    ],
+    "correctAnswer": "Creating bins that maximize the association or predictive power with respect to the target variable (e.g., using Decision Trees)",
+    "topic": "Discretization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Why might a RobustScaler be preferred over a StandardScaler?",
+    "options": [
+      "RobustScaler uses the median and Interquartile Range (IQR), making it resilient to outliers",
+      "RobustScaler normalizes data to have a standard deviation of exactly 1",
+      "RobustScaler works exclusively on sparse matrices",
+      "RobustScaler handles missing values automatically without imputation"
+    ],
+    "correctAnswer": "RobustScaler uses the median and Interquartile Range (IQR), making it resilient to outliers",
+    "topic": "Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the primary risk when generating polynomial features from a large set of numerical predictors?",
+    "options": [
+      "Exponential growth in the number of features, leading to severe overfitting and multicollinearity",
+      "Reduction of model interpretability to zero",
+      "Loss of linear separability",
+      "Automatic removal of all original features"
+    ],
+    "correctAnswer": "Exponential growth in the number of features, leading to severe overfitting and multicollinearity",
+    "topic": "Feature Creation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "When dealing with time-series data, how should rolling window statistics (like rolling mean or rolling standard deviation) be engineered to prevent data leakage?",
+    "options": [
+      "Include the current time step and future time steps in the window calculation",
+      "Compute statistics strictly using past and current data (lagged/backward-looking windows)",
+      "Compute statistics across the entire dataset globally",
+      "Center the rolling window around each time step"
+    ],
+    "correctAnswer": "Compute statistics strictly using past and current data (lagged/backward-looking windows)",
+    "topic": "Time Series Features",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "How does advanced iterative imputation (like MICE - Multivariate Imputation by Chained Equations) handle missing data?",
+    "options": [
+      "It replaces all missing values with a constant zero",
+      "It models each feature with missing values as a function of other features in a round-robin fashion",
+      "It drops any row that has at least one missing value",
+      "It uses simple linear interpolation along the time axis"
+    ],
+    "correctAnswer": "It models each feature with missing values as a function of other features in a round-robin fashion",
+    "topic": "Missing Value Imputation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "In the context of Target Encoding, what is 'smoothing', and why is it applied?",
+    "options": [
+      "Blending category target means with the global target mean to prevent overfitting on categories with very few samples",
+      "Smoothing the variance of continuous targets using a Gaussian filter",
+      "Removing outliers from the target variable before encoding",
+      "Applying a moving average filter to time-series target values"
+    ],
+    "correctAnswer": "Blending category target means with the global target mean to prevent overfitting on categories with very few samples",
+    "topic": "Categorical Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "How does UMAP (Uniform Manifold Approximation and Projection) differ fundamentally from PCA in feature transformation?",
+    "options": [
+      "PCA is non-linear and preserves local structure, while UMAP is linear and preserves global variance",
+      "UMAP is a non-linear technique that preserves both local and global manifold structures, whereas PCA is a linear global technique",
+      "UMAP can only be applied to categorical data, while PCA applies to numerical data",
+      "PCA retains all features, while UMAP drops 50% of them"
+    ],
+    "correctAnswer": "UMAP is a non-linear technique that preserves both local and global manifold structures, whereas PCA is a linear global technique",
+    "topic": "Dimensionality Reduction",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the mathematical mechanism behind the Box-Cox transformation, and what is its primary limitation?",
+    "options": [
+      "It applies a logarithmic function; it is limited because it can only handle strictly positive input values",
+      "It applies a square root function; it only works on negative values",
+      "It scales features between 0 and 1; it cannot be inverted",
+      "It standardizes variance; it only works on discrete categorical targets"
+    ],
+    "correctAnswer": "It applies a logarithmic function; it is limited because it can only handle strictly positive input values",
+    "topic": "Transformation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "When engineering features for tree-based models (like XGBoost or LightGBM), why is monotonic constraint enforcement useful?",
+    "options": [
+      "It speeds up training time by 10x",
+      "It ensures domain knowledge is respected by forcing the model's prediction to increase or decrease monotonically with specific features",
+      "It eliminates the need for any missing value imputation",
+      "It automatically scales all features to a 0-1 range"
+    ],
+    "correctAnswer": "It ensures domain knowledge is respected by forcing the model's prediction to increase or decrease monotonically with specific features",
+    "topic": "Feature Engineering for Tree Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is Weight of Evidence (WoE) and Information Value (IV), and in what modeling domain are they predominantly used?",
+    "options": [
+      "Methods for text sentiment analysis",
+      "Measures of feature predictive power and transformation widely used in credit risk scoring (Logistic Regression)",
+      "Techniques for image edge detection in convolutional networks",
+      "Methods for clustering high-dimensional genomic data"
+    ],
+    "correctAnswer": "Measures of feature predictive power and transformation widely used in credit risk scoring (Logistic Regression)",
+    "topic": "Categorical Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "Explain how Out-of-Fold (OOF) target encoding prevents data leakage during training.",
+    "options": [
+      "The training set is split into folds, and encoding for each fold is calculated using target values strictly from the other folds",
+      "Target encoding is calculated using the entire dataset, but noise is added to the test set",
+      "Target encoding is only applied after the model has finished training completely",
+      "Target values are shuffled randomly before calculating category means"
+    ],
+    "correctAnswer": "The training set is split into folds, and encoding for each fold is calculated using target values strictly from the other folds",
+    "topic": "Data Leakage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is Feature Hashing (the hashing trick), and what is its primary trade-off?",
+    "options": [
+      "Using a hash function to map features to a fixed-size vector; trade-off is collision risk (different features hashing to the same index)",
+      "Encrypting feature names for privacy; trade-off is slower training speed",
+      "Hashing categorical values into unique integers with zero collisions; trade-off is infinite memory usage",
+      "Sorting features alphabetically using hash maps; trade-off is loss of numerical precision"
+    ],
+    "correctAnswer": "Using a hash function to map features to a fixed-size vector; trade-off is collision risk (different features hashing to the same index)",
+    "topic": "Categorical Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "How do you handle missing values when working with tree-based gradient boosting algorithms (like XGBoost) compared to linear models?",
+    "options": [
+      "Linear models require explicit imputation, whereas advanced tree algorithms can learn optimal missingness directions during node splitting natively",
+      "Tree algorithms crash when missing values are present, while linear models ignore them",
+      "Both require identical mean imputation to function correctly",
+      "Linear models use default direction splitting, while tree models require median imputation"
+    ],
+    "correctAnswer": "Linear models require explicit imputation, whereas advanced tree algorithms can learn optimal missingness directions during node splitting natively",
+    "topic": "Missing Value Imputation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the purpose of generating interaction terms via factorization machines or automated feature interaction search?",
+    "options": [
+      "To capture non-linear relationships and multiplicative effects between pairs or triplets of features without manual specification",
+      "To reduce the number of features in linear models",
+      "To convert unstructured audio files into spectrogram features",
+      "To calculate the exact covariance matrix of the dataset"
+    ],
+    "correctAnswer": "To capture non-linear relationships and multiplicative effects between pairs or triplets of features without manual specification",
+    "topic": "Feature Creation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is the mathematical implication of multicollinearity among engineered features in Ordinary Least Squares (OLS) regression?",
+    "options": [
+      "It causes coefficient estimates to become unstable and have extremely high standard errors",
+      "It reduces the R-squared value to zero",
+      "It forces all coefficients to become exactly zero",
+      "It has no impact on OLS regression coefficients"
+    ],
+    "correctAnswer": "It causes coefficient estimates to become unstable and have extremely high standard errors",
+    "topic": "Feature Selection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "In survival analysis or time-to-event feature engineering, what is 'censoring', and how must features account for it?",
+    "options": [
+      "When the event of interest has not occurred for an observation by the end of the study; features/labels must account for duration and event status indicator",
+      "When features are deleted due to low variance",
+      "When missing values are censored using zero-imputation",
+      "When duplicate rows are removed from the training set"
+    ],
+    "correctAnswer": "When the event of interest has not occurred for an observation by the end of the study; features/labels must account for duration and event status indicator",
+    "topic": "Advanced Features",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "What is 'Target Leakage' via summary statistics, and how can it be avoided in churn prediction models?",
+    "options": [
+      "Using customer activity metrics calculated over the entire lifetime (including post-churn events) rather than strictly prior to the prediction window",
+      "Using median imputation on numerical features",
+      "Applying one-hot encoding to the target variable",
+      "Using cross-validation for hyperparameter tuning"
+    ],
+    "correctAnswer": "Using customer activity metrics calculated over the entire lifetime (including post-churn events) rather than strictly prior to the prediction window",
+    "topic": "Data Leakage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "How does Principal Component Analysis (PCA) handle non-linear feature relationships, and what advanced variant addresses this limitation?",
+    "options": [
+      "PCA fails on non-linear relationships; Kernel PCA addresses this by projecting data into a higher-dimensional space using kernel tricks",
+      "PCA automatically linearizes data using logarithmic transformations",
+      "PCA uses neural networks to handle non-linearity natively",
+      "Standard PCA is fully non-linear by default"
+    ],
+    "correctAnswer": "PCA fails on non-linear relationships; Kernel PCA addresses this by projecting data into a higher-dimensional space using kernel tricks",
+    "topic": "Dimensionality Reduction",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Feature Engineering",
+    "question": "When constructing embedding features from pre-trained language models (like BERT) for a downstream task, what is the best practice regarding fine-tuning?",
+    "options": [
+      "Always freeze the transformer weights and never update them",
+      "Fine-tune the transformer weights jointly with the downstream model or use layer-wise learning rate decay to adapt representations",
+      "Convert embeddings to sparse counts using CountVectorizer",
+      "Discard the transformer and use simple TF-IDF instead"
+    ],
+    "correctAnswer": "Fine-tune the transformer weights jointly with the downstream model or use layer-wise learning rate decay to adapt representations",
+    "topic": "Text Features",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

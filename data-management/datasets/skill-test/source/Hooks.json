@@ -1,0 +1,1990 @@
+[
+  {
+    "skillName": "Hooks",
+    "question": "What is the primary purpose of React Hooks?",
+    "options": [
+      "To replace HTML tags",
+      "To use state and other React features without writing a class",
+      "To style components faster",
+      "To route between pages"
+    ],
+    "correctAnswer": "To use state and other React features without writing a class",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is used to add local state to a functional component?",
+    "options": [
+      "useEffect",
+      "useMemo",
+      "useState",
+      "useContext"
+    ],
+    "correctAnswer": "useState",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What does the useState hook return?",
+    "options": [
+      "A boolean value",
+      "An array with the current state and a function to update it",
+      "An object containing all component methods",
+      "A single string of the state name"
+    ],
+    "correctAnswer": "An array with the current state and a function to update it",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is designed for handling side effects in functional components?",
+    "options": [
+      "useState",
+      "useEffect",
+      "useReducer",
+      "useRef"
+    ],
+    "correctAnswer": "useEffect",
+    "topic": "useEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "When does useEffect run by default if no dependency array is provided?",
+    "options": [
+      "Only on mount",
+      "Only on unmount",
+      "After every render",
+      "Never"
+    ],
+    "correctAnswer": "After every render",
+    "topic": "useEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What prefix must custom hooks start with according to React conventions?",
+    "options": [
+      "react",
+      "custom",
+      "use",
+      "hook"
+    ],
+    "correctAnswer": "use",
+    "topic": "Custom Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook allows you to access the React context API easily?",
+    "options": [
+      "useReducer",
+      "useContext",
+      "useRef",
+      "useCallback"
+    ],
+    "correctAnswer": "useContext",
+    "topic": "useContext",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can hooks be called inside loops, conditions, or nested functions?",
+    "options": [
+      "Yes, always",
+      "No, they must be called at the top level",
+      "Only in development mode",
+      "Only inside useEffect"
+    ],
+    "correctAnswer": "No, they must be called at the top level",
+    "topic": "Rules of Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook returns a mutable ref object whose .current property is initialized to the passed argument?",
+    "options": [
+      "useMemo",
+      "useRef",
+      "useState",
+      "useCallback"
+    ],
+    "correctAnswer": "useRef",
+    "topic": "useRef",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Updating a value in useRef triggers a re-render of the component. True or false?",
+    "options": [
+      "True",
+      "False",
+      "Only in class components",
+      "Only if wrapped in useEffect"
+    ],
+    "correctAnswer": "False",
+    "topic": "useRef",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is an alternative to useState for more complex state logic involving multiple sub-values?",
+    "options": [
+      "useReducer",
+      "useEffect",
+      "useMemo",
+      "useLayoutEffect"
+    ],
+    "correctAnswer": "useReducer",
+    "topic": "useReducer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is passed as the first argument to useReducer?",
+    "options": [
+      "Initial state",
+      "Reducer function",
+      "Action object",
+      "Dispatch function"
+    ],
+    "correctAnswer": "Reducer function",
+    "topic": "useReducer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is used to memoize expensive calculations?",
+    "options": [
+      "useCallback",
+      "useMemo",
+      "useEffect",
+      "useState"
+    ],
+    "correctAnswer": "useMemo",
+    "topic": "useMemo",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is used to memoize callback functions between renders?",
+    "options": [
+      "useMemo",
+      "useCallback",
+      "useRef",
+      "useEffect"
+    ],
+    "correctAnswer": "useCallback",
+    "topic": "useCallback",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "In which type of components can React Hooks be used?",
+    "options": [
+      "Class components only",
+      "Functional components only",
+      "Both class and functional components",
+      "Global scope only"
+    ],
+    "correctAnswer": "Functional components only",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the correct syntax to import useState from React?",
+    "options": [
+      "import { useState } from 'react';",
+      "import useState from 'react';",
+      "import [ useState ] from 'react';",
+      "import { useState } from 'react-hooks';"
+    ],
+    "correctAnswer": "import { useState } from 'react';",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you specify that useEffect should only run once when the component mounts?",
+    "options": [
+      "Pass an empty dependency array []",
+      "Pass null as the second argument",
+      "Do not pass a second argument",
+      "Pass [true] as the second argument"
+    ],
+    "correctAnswer": "Pass an empty dependency array []",
+    "topic": "useEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What does a cleanup function in useEffect do?",
+    "options": [
+      "Deletes the component from memory",
+      "Clears state variables",
+      "Executes code before the component unmounts or before the effect runs again",
+      "Refreshes the browser page"
+    ],
+    "correctAnswer": "Executes code before the component unmounts or before the effect runs again",
+    "topic": "useEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is identical in signature to useEffect, but fires synchronously after all DOM mutations?",
+    "options": [
+      "useLayoutEffect",
+      "useInsertionEffect",
+      "useDeferredValue",
+      "useTransition"
+    ],
+    "correctAnswer": "useLayoutEffect",
+    "topic": "useLayoutEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What does the dispatch function returned by useReducer do?",
+    "options": [
+      "Deletes the state",
+      "Sends an action object to the reducer function to update state",
+      "Triggers a network request",
+      "Updates the context provider"
+    ],
+    "correctAnswer": "Sends an action object to the reducer function to update state",
+    "topic": "useReducer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which of the following is a rule of hooks?",
+    "options": [
+      "Only call hooks from React function components",
+      "Call hooks inside try/catch blocks",
+      "Call hooks inside JavaScript loops",
+      "Hooks can be called in regular JS modules"
+    ],
+    "correctAnswer": "Only call hooks from React function components",
+    "topic": "Rules of Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is returned by useContext?",
+    "options": [
+      "A dispatch function",
+      "The current context value for the context given",
+      "A ref object",
+      "An array of consumer components"
+    ],
+    "correctAnswer": "The current context value for the context given",
+    "topic": "useContext",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you pass initial state to the useState hook?",
+    "options": [
+      "Pass it as an argument to useState()",
+      "Call state.init()",
+      "Modify component props directly",
+      "Use the constructor method"
+    ],
+    "correctAnswer": "Pass it as an argument to useState()",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook can be used to imperatively access a DOM element?",
+    "options": [
+      "useState",
+      "useRef",
+      "useMemo",
+      "useEffect"
+    ],
+    "correctAnswer": "useRef",
+    "topic": "useRef",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens if you update state with the exact same value in useState?",
+    "options": [
+      "It always triggers a re-render",
+      "React bails out and skips rendering the child components",
+      "It throws an error",
+      "It resets the state to null"
+    ],
+    "correctAnswer": "React bails out and skips rendering the child components",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook helps avoid recreating a function on every render?",
+    "options": [
+      "useMemo",
+      "useCallback",
+      "useRef",
+      "useEffect"
+    ],
+    "correctAnswer": "useCallback",
+    "topic": "useCallback",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the second element of the array returned by useState?",
+    "options": [
+      "The current state value",
+      "A setter function to update the state",
+      "A cleanup function",
+      "A reference object"
+    ],
+    "correctAnswer": "A setter function to update the state",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which tool helps lint your code for violations of the Rules of Hooks?",
+    "options": [
+      "eslint-plugin-react-hooks",
+      "babel-preset-react",
+      "prettier",
+      "webpack-cli"
+    ],
+    "correctAnswer": "eslint-plugin-react-hooks",
+    "topic": "Rules of Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can custom hooks share stateful logic?",
+    "options": [
+      "No, each custom hook has an isolated state",
+      "Yes, they share the exact same state instance across components",
+      "Only if used with Redux",
+      "Only in class components"
+    ],
+    "correctAnswer": "No, each custom hook has an isolated state",
+    "topic": "Custom Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What argument does useContext accept?",
+    "options": [
+      "A context object (created by React.createContext)",
+      "A state variable name",
+      "A reducer function",
+      "A DOM node ID"
+    ],
+    "correctAnswer": "A context object (created by React.createContext)",
+    "topic": "useContext",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is best suited for setting up a subscription to an external data source?",
+    "options": [
+      "useState",
+      "useEffect",
+      "useMemo",
+      "useRef"
+    ],
+    "correctAnswer": "useEffect",
+    "topic": "useEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the return type of useMemo?",
+    "options": [
+      "A function",
+      "The memoized value",
+      "An array of dependencies",
+      "A boolean flag"
+    ],
+    "correctAnswer": "The memoized value",
+    "topic": "useMemo",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you trigger a re-render using useRef?",
+    "options": [
+      "You cannot; useRef does not trigger re-renders",
+      "By modifying ref.current",
+      "By calling ref.forceUpdate()",
+      "By passing a callback to useRef"
+    ],
+    "correctAnswer": "You cannot; useRef does not trigger re-renders",
+    "topic": "useRef",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which React release officially introduced Hooks?",
+    "options": [
+      "React 15.0",
+      "React 16.8",
+      "React 17.0",
+      "React 18.0"
+    ],
+    "correctAnswer": "React 16.8",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the purpose of the dependency array in useEffect?",
+    "options": [
+      "To define styling dependencies",
+      "To control when the effect runs based on value changes",
+      "To import external libraries",
+      "To list all child components"
+    ],
+    "correctAnswer": "To control when the effect runs based on value changes",
+    "topic": "useEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is useful for keeping a mutable value around that doesn't trigger re-renders when changed?",
+    "options": [
+      "useState",
+      "useRef",
+      "useReducer",
+      "useCallback"
+    ],
+    "correctAnswer": "useRef",
+    "topic": "useRef",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "In useReducer, what does the reducer function calculate?",
+    "options": [
+      "The next state based on current state and action",
+      "The DOM layout",
+      "The component style object",
+      "The network latency"
+    ],
+    "correctAnswer": "The next state based on current state and action",
+    "topic": "useReducer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can you use built-in React hooks inside standard JavaScript helper functions?",
+    "options": [
+      "Yes, anywhere",
+      "No, only inside React functional components or custom hooks",
+      "Only inside asynchronous functions",
+      "Only inside class methods"
+    ],
+    "correctAnswer": "No, only inside React functional components or custom hooks",
+    "topic": "Rules of Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What does useCallback(fn, deps) return?",
+    "options": [
+      "A memoized version of the callback",
+      "The result of calling fn",
+      "A boolean indicating if fn changed",
+      "A ref pointing to fn"
+    ],
+    "correctAnswer": "A memoized version of the callback",
+    "topic": "useCallback",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook should you use if you need to perform DOM measurements before the browser paints?",
+    "options": [
+      "useEffect",
+      "useLayoutEffect",
+      "useMemo",
+      "useState"
+    ],
+    "correctAnswer": "useLayoutEffect",
+    "topic": "useLayoutEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you access props inside a functional component using hooks?",
+    "options": [
+      "By calling useProps()",
+      "By receiving props as an argument to the component function",
+      "By using useContext(props)",
+      "By accessing window.props"
+    ],
+    "correctAnswer": "By receiving props as an argument to the component function",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the default value of a useRef object if passed undefined?",
+    "options": [
+      "undefined",
+      "null",
+      "0",
+      "An empty object"
+    ],
+    "correctAnswer": "undefined",
+    "topic": "useRef",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook would you use to prevent a heavy mathematical calculation from running on every render?",
+    "options": [
+      "useMemo",
+      "useCallback",
+      "useEffect",
+      "useReducer"
+    ],
+    "correctAnswer": "useMemo",
+    "topic": "useMemo",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Are React hooks asynchronous?",
+    "options": [
+      "Yes, all hooks execute asynchronously",
+      "No, state updates via hooks are batched but hook execution itself follows React's render lifecycle",
+      "Only useEffect is synchronous",
+      "Only useState is asynchronous"
+    ],
+    "correctAnswer": "No, state updates via hooks are batched but hook execution itself follows React's render lifecycle",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens if you omit the dependency array in useEffect entirely?",
+    "options": [
+      "The effect runs only once",
+      "The effect runs after every render",
+      "The effect never runs",
+      "React throws a compilation error"
+    ],
+    "correctAnswer": "The effect runs after every render",
+    "topic": "useEffect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can you have multiple state variables in a single functional component using useState?",
+    "options": [
+      "No, only one useState is allowed per component",
+      "Yes, you can call useState as many times as needed",
+      "Only if grouped inside an object",
+      "Only if using TypeScript"
+    ],
+    "correctAnswer": "Yes, you can call useState as many times as needed",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook accepts a factory function and a dependency array?",
+    "options": [
+      "useState",
+      "useMemo",
+      "useContext",
+      "useRef"
+    ],
+    "correctAnswer": "useMemo",
+    "topic": "useMemo",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the primary benefit of custom hooks?",
+    "options": [
+      "Better CSS encapsulation",
+      "Reusing stateful logic across multiple components",
+      "Faster server-side rendering",
+      "Automatic memory leak prevention"
+    ],
+    "correctAnswer": "Reusing stateful logic across multiple components",
+    "topic": "Custom Hooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you update state based on the previous state in useState?",
+    "options": [
+      "Pass a callback function to the state setter, e.g., setCount(prev => prev + 1)",
+      "Call setState twice",
+      "Modify the state variable directly",
+      "Use useEffect"
+    ],
+    "correctAnswer": "Pass a callback function to the state setter, e.g., setCount(prev => prev + 1)",
+    "topic": "useState",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook can replace Redux for moderate local state management needs?",
+    "options": [
+      "useReducer combined with useContext",
+      "useMemo combined with useRef",
+      "useEffect combined with useCallback",
+      "useState combined with useLayoutEffect"
+    ],
+    "correctAnswer": "useReducer combined with useContext",
+    "topic": "useReducer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React internally track state for multiple useState calls in a single component?",
+    "options": [
+      "By matching variable names",
+      "By relying on the consistent order in which hooks are called during each render",
+      "Using unique IDs generated at runtime",
+      "By storing state in global window objects"
+    ],
+    "correctAnswer": "By relying on the consistent order in which hooks are called during each render",
+    "topic": "Rules of Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why might passing an object literal directly into a useEffect dependency array cause an infinite loop?",
+    "options": [
+      "Objects cannot be dependencies",
+      "Objects are reference types and get a new memory address on every render, triggering the effect",
+      "The dependency array only accepts primitive strings",
+      "Objects cause memory leaks in the garbage collector"
+    ],
+    "correctAnswer": "Objects are reference types and get a new memory address on every render, triggering the effect",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is lazy initial state in useState?",
+    "options": [
+      "State that updates slowly",
+      "Passing a function to useState that computes the initial state only once on mount",
+      "State that is initialized as null",
+      "A state variable that never changes"
+    ],
+    "correctAnswer": "Passing a function to useState that computes the initial state only once on mount",
+    "topic": "useState",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the difference in execution timing between useEffect and useLayoutEffect?",
+    "options": [
+      "useEffect runs synchronously before paint, useLayoutEffect runs asynchronously after paint",
+      "useLayoutEffect runs synchronously before paint, useEffect runs asynchronously after paint",
+      "There is no timing difference",
+      "useEffect only runs on mount while useLayoutEffect runs on every render"
+    ],
+    "correctAnswer": "useLayoutEffect runs synchronously before paint, useEffect runs asynchronously after paint",
+    "topic": "useLayoutEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does useCallback(fn, deps) compare to useMemo(() => fn, deps)?",
+    "options": [
+      "They are completely unrelated",
+      "useCallback(fn, deps) is equivalent to useMemo(() => fn, deps)",
+      "useCallback memoizes the return value of fn, while useMemo memoizes the function itself",
+      "useCallback can only be used with custom hooks"
+    ],
+    "correctAnswer": "useCallback(fn, deps) is equivalent to useMemo(() => fn, deps)",
+    "topic": "useCallback",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "If you update state inside useEffect without a dependency array, what happens?",
+    "options": [
+      "The component renders once",
+      "An infinite render loop occurs",
+      "React throws a syntax error",
+      "The state update is ignored"
+    ],
+    "correctAnswer": "An infinite render loop occurs",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can a custom hook accept another hook or return hook results?",
+    "options": [
+      "No, custom hooks cannot call other hooks",
+      "Yes, custom hooks can call any number of built-in or custom hooks",
+      "Only if wrapped in a class component",
+      "Only if the return value is a promise"
+    ],
+    "correctAnswer": "Yes, custom hooks can call any number of built-in or custom hooks",
+    "topic": "Custom Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens to cleanup functions returned by useEffect when a component re-renders (not unmounts)?",
+    "options": [
+      "The cleanup function is ignored",
+      "The cleanup function from the previous render is executed before the new effect runs",
+      "The cleanup function runs immediately after the new render",
+      "The component crashes"
+    ],
+    "correctAnswer": "The cleanup function from the previous render is executed before the new effect runs",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How can you prevent unnecessary re-renders of a child component that receives a callback prop?",
+    "options": [
+      "Wrap the child component in React.memo and the callback in useCallback",
+      "Wrap the callback in useMemo only",
+      "Use useEffect inside the child component",
+      "Pass the callback via useContext"
+    ],
+    "correctAnswer": "Wrap the child component in React.memo and the callback in useCallback",
+    "topic": "useCallback",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is a common pitfall when omitting dependencies in the useEffect dependency array?",
+    "options": [
+      "Faster rendering speeds",
+      "Stale closures where the effect captures old variable or prop values",
+      "Automatic garbage collection",
+      "Memory leaks"
+    ],
+    "correctAnswer": "Stale closures where the effect captures old variable or prop values",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Which hook is best suited for implementing a debounce or throttle mechanism inside a component?",
+    "options": [
+      "useMemo",
+      "useEffect with cleanup",
+      "useRef alone",
+      "useState alone"
+    ],
+    "correctAnswer": "useEffect with cleanup",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the signature of a reducer function in useReducer?",
+    "options": [
+      "(state, action) => newState",
+      "(action, state) => newState",
+      "() => state",
+      "(props, state) => newState"
+    ],
+    "correctAnswer": "(state, action) => newState",
+    "topic": "useReducer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why is useImperativeHandle sometimes used with forwardRef?",
+    "options": [
+      "To improve component rendering speed",
+      "To customize the instance value that is exposed to parent components when using refs",
+      "To handle asynchronous network requests",
+      "To replace useEffect entirely"
+    ],
+    "correctAnswer": "To customize the instance value that is exposed to parent components when using refs",
+    "topic": "useRef",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React batch state updates triggered inside event handlers vs. asynchronous code (like setTimeout)?",
+    "options": [
+      "Batching only occurs in asynchronous code",
+      "React automatically batches updates in event handlers and (since React 18) in async code as well",
+      "Batching is disabled when using hooks",
+      "State updates are never batched in functional components"
+    ],
+    "correctAnswer": "React automatically batches updates in event handlers and (since React 18) in async code as well",
+    "topic": "useState",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What does useTransition return?",
+    "options": [
+      "A boolean 'isPending' flag and a 'startTransition' function",
+      "An animation duration number",
+      "A ref to the transitioning DOM node",
+      "A history object"
+    ],
+    "correctAnswer": "A boolean 'isPending' flag and a 'startTransition' function",
+    "topic": "Advanced Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the purpose of useDeferredValue?",
+    "options": [
+      "To defer loading images until page load",
+      "To defer re-rendering a non-urgent part of the UI",
+      "To delay API calls",
+      "To cache expensive calculations"
+    ],
+    "correctAnswer": "To defer re-rendering a non-urgent part of the UI",
+    "topic": "Advanced Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "If you pass an initializer function to useState, when is that function executed?",
+    "options": [
+      "On every render",
+      "Only during the initial render",
+      "Whenever state changes",
+      "Whenever props change"
+    ],
+    "correctAnswer": "Only during the initial render",
+    "topic": "useState",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can useMemo guarantee that a calculation will never be re-run?",
+    "options": [
+      "Yes, memoization is permanent",
+      "No, React may occasionally 'forget' memoized values to free memory for offscreen components",
+      "Only if dependencies never change and component never unmounts",
+      "Yes, in production mode only"
+    ],
+    "correctAnswer": "No, React may occasionally 'forget' memoized values to free memory for offscreen components",
+    "topic": "useMemo",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you access the previous value of a state or prop using hooks?",
+    "options": [
+      "By using usePrevious() built-in hook",
+      "By storing the previous value in a useRef and updating it in useEffect",
+      "By calling state.previous",
+      "It is not possible in React"
+    ],
+    "correctAnswer": "By storing the previous value in a useRef and updating it in useEffect",
+    "topic": "useRef",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the primary warning when using useLayoutEffect during Server-Side Rendering (SSR)?",
+    "options": [
+      "It will throw a syntax error",
+      "React will warn about useLayoutEffect doing nothing on the server because JavaScript cannot measure layout without a browser",
+      "It causes server crashes",
+      "It leaks memory on the server node process"
+    ],
+    "correctAnswer": "React will warn about useLayoutEffect doing nothing on the server because JavaScript cannot measure layout without a browser",
+    "topic": "useLayoutEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens if a custom hook calls useState?",
+    "options": [
+      "An error is thrown",
+      "The component using the custom hook gets its own isolated state",
+      "State is shared globally across all components",
+      "State is saved to local storage automatically"
+    ],
+    "correctAnswer": "The component using the custom hook gets its own isolated state",
+    "topic": "Custom Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why might you use useReducer instead of useState when dealing with complex objects?",
+    "options": [
+      "useReducer is faster for primitive types",
+      "useReducer centralizes state transition logic in one place, making updates predictable and easier to test",
+      "useReducer automatically syncs with Redux store",
+      "useState does not support objects"
+    ],
+    "correctAnswer": "useReducer centralizes state transition logic in one place, making updates predictable and easier to test",
+    "topic": "useReducer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the effect of passing an empty dependency array `[]` to useCallback?",
+    "options": [
+      "The callback function is recreated on every render",
+      "The callback function is created once on mount and never changes, capturing initial variables (stale closure risk)",
+      "The hook throws an error",
+      "The callback runs immediately on mount"
+    ],
+    "correctAnswer": "The callback function is created once on mount and never changes, capturing initial variables (stale closure risk)",
+    "topic": "useCallback",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you handle async/await directly inside a useEffect callback function?",
+    "options": [
+      "You can mark the useEffect callback function as async directly",
+      "You cannot use async/await with useEffect",
+      "You must define an async function inside useEffect and call it immediately, or use .then()",
+      "You use useAsync hook"
+    ],
+    "correctAnswer": "You must define an async function inside useEffect and call it immediately, or use .then()",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the purpose of the third argument (initializer) in useReducer(reducer, initialArg, init)?",
+    "options": [
+      "To dispatch the first action",
+      "To lazily calculate the initial state from initialArg",
+      "To provide middleware support",
+      "To handle asynchronous actions"
+    ],
+    "correctAnswer": "To lazily calculate the initial state from initialArg",
+    "topic": "useReducer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "When building a custom hook that returns multiple values, what is the best practice for returning them?",
+    "options": [
+      "Always return as an array so they can be renamed",
+      "Always return as an object so order doesn't matter during destructuring",
+      "Return them as comma-separated values",
+      "Return them globally"
+    ],
+    "correctAnswer": "Always return as an object so order doesn't matter during destructuring",
+    "topic": "Custom Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens if you mutate state directly in React (e.g., `state.count = 5` without setter)?",
+    "options": [
+      "React updates the UI automatically",
+      "React does not detect the change and will not trigger a re-render",
+      "An error is thrown in production",
+      "State is reset to default"
+    ],
+    "correctAnswer": "React does not detect the change and will not trigger a re-render",
+    "topic": "useState",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can useContext be used without a corresponding Provider in the component tree?",
+    "options": [
+      "Yes, it returns null",
+      "No, it throws an error",
+      "Yes, it falls back to the default value specified in createContext(defaultValue)",
+      "It defaults to window object"
+    ],
+    "correctAnswer": "Yes, it falls back to the default value specified in createContext(defaultValue)",
+    "topic": "useContext",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why is it discouraged to read or write ref.current during the render phase?",
+    "options": [
+      "It causes syntax errors",
+      "It makes component behavior unpredictable and breaks concurrent rendering assumptions",
+      "It disables garbage collection",
+      "It updates the DOM instantly"
+    ],
+    "correctAnswer": "It makes component behavior unpredictable and breaks concurrent rendering assumptions",
+    "topic": "useRef",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the purpose of useId hook introduced in React 18?",
+    "options": [
+      "To generate unique IDs for HTML form elements accessible to screen readers, preventing hydration mismatches in SSR",
+      "To generate database primary keys",
+      "To uniquely identify user sessions",
+      "To track component render count"
+    ],
+    "correctAnswer": "To generate unique IDs for HTML form elements accessible to screen readers, preventing hydration mismatches in SSR",
+    "topic": "Advanced Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React determine if a dependency in useEffect has changed between renders?",
+    "options": [
+      "Deep structural equality (lodash isEqual)",
+      "Shallow reference comparison (Object.is)",
+      "Stringified JSON comparison",
+      "Index comparison"
+    ],
+    "correctAnswer": "Shallow reference comparison (Object.is)",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is a common consequence of listing a state setter function (e.g., `setCount`) in a useEffect dependency array?",
+    "options": [
+      "Infinite render loop",
+      "Nothing harmful, because React guarantees setter function identity is stable across renders",
+      "Compilation error",
+      "State reset"
+    ],
+    "correctAnswer": "Nothing harmful, because React guarantees setter function identity is stable across renders",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "When should you NOT memoize a function with useCallback?",
+    "options": [
+      "When the function is passed to a memoized child component",
+      "When the overhead of memoization and dependency array checks outweighs the cost of recreating a simple inline function",
+      "Never, you should always memoize all functions",
+      "Only when using TypeScript"
+    ],
+    "correctAnswer": "When the overhead of memoization and dependency array checks outweighs the cost of recreating a simple inline function",
+    "topic": "useCallback",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the primary role of the eslint-plugin-react-hooks rule `exhaustive-deps`?",
+    "options": [
+      "To ensure all variables used inside useEffect/useMemo/useCallback are listed in the dependency array",
+      "To prevent components from rendering too often",
+      "To enforce strict TypeScript typing",
+      "To check for unused state variables"
+    ],
+    "correctAnswer": "To ensure all variables used inside useEffect/useMemo/useCallback are listed in the dependency array",
+    "topic": "Rules of Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can you conditionally call a custom hook if that custom hook internally contains conditional hook calls?",
+    "options": [
+      "Yes, custom hooks bypass the Rules of Hooks",
+      "No, because hook calls must remain unconditional at the top level of any execution path",
+      "Only if wrapped in a try/catch block",
+      "Only in development mode"
+    ],
+    "correctAnswer": "No, because hook calls must remain unconditional at the top level of any execution path",
+    "topic": "Rules of Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you force a functional component to re-render without changing any actual state data?",
+    "options": [
+      "Call forceUpdate() hook",
+      "Use a dummy state toggle like `setTick(prev => !prev)` or useReducer with an increment action",
+      "Modify window.location",
+      "Call useEffect manually"
+    ],
+    "correctAnswer": "Use a dummy state toggle like `setTick(prev => !prev)` or useReducer with an increment action",
+    "topic": "useState",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the behavior of useContext when the context value changes?",
+    "options": [
+      "Only components that call useContext for that specific context will re-render",
+      "All components in the entire application re-render",
+      "Only the Context Provider re-renders",
+      "No components re-render unless useState is also called"
+    ],
+    "correctAnswer": "Only components that call useContext for that specific context will re-render",
+    "topic": "useContext",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why might a useRef value persist across re-renders while local variables inside the component function do not?",
+    "options": [
+      "Refs are stored in global database storage",
+      "Local variables are re-initialized on every render call of the component function, whereas ref objects are kept by React across renders for that component instance",
+      "Refs are compiled into global constants",
+      "Local variables are blocked by closures"
+    ],
+    "correctAnswer": "Local variables are re-initialized on every render call of the component function, whereas ref objects are kept by React across renders for that component instance",
+    "topic": "useRef",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the purpose of useInsertionEffect introduced in React 18?",
+    "options": [
+      "To insert items into a JavaScript array",
+      "To inject styles into the DOM before CSS-in-JS libraries trigger layout reads, preventing layout thrashing",
+      "To insert DOM nodes dynamically",
+      "To manage database insertions"
+    ],
+    "correctAnswer": "To inject styles into the DOM before CSS-in-JS libraries trigger layout reads, preventing layout thrashing",
+    "topic": "Advanced Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you handle cleanup in an asynchronous operation inside useEffect (like fetching data when a component unmounts mid-flight)?",
+    "options": [
+      "Use an AbortController and pass its signal to fetch, then call abort() in the useEffect cleanup function",
+      "Delete the fetch function",
+      "Use try/finally block with state flags",
+      "Cleanup happens automatically for fetch"
+    ],
+    "correctAnswer": "Use an AbortController and pass its signal to fetch, then call abort() in the useEffect cleanup function",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is a 'stale closure' in the context of React Hooks?",
+    "options": [
+      "A closure that has expired memory",
+      "A function that captured variables from an older render scope and does not reflect updated state or props",
+      "An unclosed HTML tag in JSX",
+      "A closed database connection"
+    ],
+    "correctAnswer": "A function that captured variables from an older render scope and does not reflect updated state or props",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can useReducer actions be asynchronous objects out of the box?",
+    "options": [
+      "Yes, reducers handle async natively",
+      "No, actions must be synchronous plain objects; asynchronous side effects must be handled outside the reducer (e.g., in event handlers or useEffect)",
+      "Only if Redux Thunk middleware is installed",
+      "Only in class components"
+    ],
+    "correctAnswer": "No, actions must be synchronous plain objects; asynchronous side effects must be handled outside the reducer (e.g., in event handlers or useEffect)",
+    "topic": "useReducer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React implement Fiber and Hooks under the hood?",
+    "options": [
+      "Using linked lists of hook nodes attached to the fiber workInProgress tree",
+      "Using global hash tables keyed by component name",
+      "Using Redux global state store",
+      "Using DOM attributes"
+    ],
+    "correctAnswer": "Using linked lists of hook nodes attached to the fiber workInProgress tree",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens when you call a state updater function multiple times synchronously with the same base state value (e.g., `setCount(count + 1); setCount(count + 1);`) without using the updater callback form?",
+    "options": [
+      "Count increments by 2",
+      "Count increments by 1 because each call references the same stale 'count' value from that render's closure",
+      "React throws a batching error",
+      "The component crashes due to recursion"
+    ],
+    "correctAnswer": "Count increments by 1 because each call references the same stale 'count' value from that render's closure",
+    "topic": "useState",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why does calling `setState` inside a render phase throw a warning or error in React?",
+    "options": [
+      "It causes infinite render loops because updating state triggers a render, which triggers another state update during render",
+      "Render functions must be pure and have no side effects",
+      "Both A and B",
+      "It has no negative consequences"
+    ],
+    "correctAnswer": "Both A and B",
+    "topic": "Rules of Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How can you implement a custom `usePrevious` hook that accurately tracks the previous value of a prop or state?",
+    "options": [
+      "Using useRef to store the value and updating it inside a useEffect (or immediately after render)",
+      "Using useState with a secondary setter",
+      "Using localStorage",
+      "Using global variables"
+    ],
+    "correctAnswer": "Using useRef to store the value and updating it inside a useEffect (or immediately after render)",
+    "topic": "Custom Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the exact mechanism by which Concurrent Mode (React 18+) impacts useEffect and useLayoutEffect execution?",
+    "options": [
+      "Effects are completely disabled in concurrent mode",
+      "Effects may be deferred, paused, or re-run when rendering is interrupted or prioritized, requiring robust cleanup and idempotent effect logic",
+      "Effects run synchronously before any DOM paint",
+      "Effects replace render functions"
+    ],
+    "correctAnswer": "Effects may be deferred, paused, or re-run when rendering is interrupted or prioritized, requiring robust cleanup and idempotent effect logic",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "When creating a custom hook that subscribes to an external store, why is `useSyncExternalStore` recommended over `useEffect` + `useState` in React 18?",
+    "options": [
+      "It prevents tearing (inconsistent UI states during concurrent rendering where parts of the UI read different store states)",
+      "It requires fewer lines of code",
+      "It automatically caches network requests",
+      "It replaces Redux entirely"
+    ],
+    "correctAnswer": "It prevents tearing (inconsistent UI states during concurrent rendering where parts of the UI read different store states)",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you solve the exhaustive-deps lint warning when a function defined inside a component needs to be placed in a useEffect dependency array, but wrapping it in useCallback causes cascading dependency updates?",
+    "options": [
+      "Disable the linter permanently",
+      "Move the function definition outside the component if it doesn't need component scope, use useCallback properly, or use useRef/useReducer to stabilize updates",
+      "Wrap the entire component in React.memo",
+      "Convert the functional component back to a class component"
+    ],
+    "correctAnswer": "Move the function definition outside the component if it doesn't need component scope, use useCallback properly, or use useRef/useReducer to stabilize updates",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the internal structure of React's Hook collection on a Fiber node during reconciliation?",
+    "options": [
+      "A hash map of hook names to values",
+      "A singly linked list where `memoizedState` points to the head hook and each hook points to `next`",
+      "An array of immutable state objects",
+      "A Redux store slice"
+    ],
+    "correctAnswer": "A singly linked list where `memoizedState` points to the head hook and each hook points to `next`",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why does breaking the Rules of Hooks (e.g., placing `useState` inside an `if` statement) corrupt React's internal state management?",
+    "options": [
+      "It causes syntax errors in Babel",
+      "It desynchronizes the hook linked list pointer index during re-renders, causing React to read state values belonging to entirely different hooks",
+      "It violates ECMAScript specifications",
+      "It overflows the call stack"
+    ],
+    "correctAnswer": "It desynchronizes the hook linked list pointer index during re-renders, causing React to read state values belonging to entirely different hooks",
+    "topic": "Rules of Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does `useTransition` achieve non-blocking rendering for heavy state updates?",
+    "options": [
+      "By running updates in a Web Worker",
+      "By marking state updates as transitions, allowing React to interrupt rendering low-priority updates to respond to high-priority user input like typing or clicking",
+      "By throttling browser CPU usage",
+      "By converting JavaScript to WebAssembly"
+    ],
+    "correctAnswer": "By marking state updates as transitions, allowing React to interrupt rendering low-priority updates to respond to high-priority user input like typing or clicking",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the technical distinction between `useMemo` and caching with a module-level variable outside the component?",
+    "options": [
+      "There is no difference",
+      "Module-level caches share data across all component instances globally and never garbage collect easily, whereas `useMemo` is scoped per component instance and subject to React's memory reclamation policies",
+      "Module-level caches are faster than useMemo",
+      "useMemo works across page reloads while module variables do not"
+    ],
+    "correctAnswer": "Module-level caches share data across all component instances globally and never garbage collect easily, whereas `useMemo` is scoped per component instance and subject to React's memory reclamation policies",
+    "topic": "useMemo",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React handle cleanup functions in `useEffect` during Strict Mode in development?",
+    "options": [
+      "Cleanup functions are never called in development",
+      "React simulates unmounting and remounting components immediately upon mount to help developers find missing cleanups and side-effect bugs",
+      "Cleanup functions run twice as fast",
+      "Strict mode disables useEffect entirely"
+    ],
+    "correctAnswer": "React simulates unmounting and remounting components immediately upon mount to help developers find missing cleanups and side-effect bugs",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Can you call `useContext` conditionally if the condition never changes during the lifetime of the component?",
+    "options": [
+      "Yes, because the hook order remains stable across all renders",
+      "No, the Rules of Hooks prohibit any conditional hook calls regardless of whether the condition changes",
+      "Only if wrapped in useCallback",
+      "Only in root components"
+    ],
+    "correctAnswer": "No, the Rules of Hooks prohibit any conditional hook calls regardless of whether the condition changes",
+    "topic": "Rules of Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the architectural problem when child components deeply nested in context update frequently, and how does `useMemo` or selector patterns mitigate it?",
+    "options": [
+      "Context causes memory leaks; useMemo deletes memory",
+      "Every consumer re-renders whenever the context object reference changes, even if the consumed slice of state didn't change; memoization and selectors prevent unnecessary subtree renders",
+      "Context causes network timeouts",
+      "Context cannot hold objects"
+    ],
+    "correctAnswer": "Every consumer re-renders whenever the context object reference changes, even if the consumed slice of state didn't change; memoization and selectors prevent unnecessary subtree renders",
+    "topic": "useContext",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you implement a custom `useDebounce` hook using `useState` and `useEffect`?",
+    "options": [
+      "By updating a debounced state value inside a useEffect with a `setTimeout` and clearing the timeout in the cleanup function",
+      "By calling debounce() directly in render",
+      "Using useRef to block execution",
+      "Using setInterval without cleanup"
+    ],
+    "correctAnswer": "By updating a debounced state value inside a useEffect with a `setTimeout` and clearing the timeout in the cleanup function",
+    "topic": "Custom Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What occurs if you pass a non-function updater to `useState` (e.g., `setState(someValue)` instead of `setState(prev => ...)` when working with asynchronous batching)?",
+    "options": [
+      "Stale state collisions can occur if multiple updates rely on queued state values before a re-render batch flushes",
+      "The app crashes immediately",
+      "React automatically converts it to a callback function",
+      "Nothing, behavior is identical"
+    ],
+    "correctAnswer": "Stale state collisions can occur if multiple updates rely on queued state values before a re-render batch flushes",
+    "topic": "useState",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why is mutating the `current` property of a `useRef` object considered safe from triggering re-renders, yet potentially dangerous for concurrent rendering?",
+    "options": [
+      "Mutation bypasses React's reconciliation engine (avoiding re-renders), but reading/writing ref during render can cause tearing and unpredictable rendering behavior in concurrent mode",
+      "Refs are stored on the server",
+      "Mutating refs causes memory corruption",
+      "It triggers infinite loops"
+    ],
+    "correctAnswer": "Mutation bypasses React's reconciliation engine (avoiding re-renders), but reading/writing ref during render can cause tearing and unpredictable rendering behavior in concurrent mode",
+    "topic": "useRef",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React's Fiber reconciler queue multiple state updates dispatched during a single event handler?",
+    "options": [
+      "Updates are placed in an update queue linked list on the hook object and processed in FIFO (first-in, first-out) order during the render phase batch",
+      "Updates are processed synchronously one by one, triggering immediate component re-renders for each call",
+      "Updates are discarded except the last one",
+      "Updates are sent to a Web Worker"
+    ],
+    "correctAnswer": "Updates are placed in an update queue linked list on the hook object and processed in FIFO (first-in, first-out) order during the render phase batch",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the purpose and correct usage of `useImperativeHandle` when combined with `forwardRef` in a design system component (e.g., a custom input)?",
+    "options": [
+      "To forward all props to child DOM nodes",
+      "To restrict and customize the methods/properties exposed by a child component to a parent ref (e.g., exposing only `focus()` and `clear()` instead of the raw DOM node)",
+      "To handle CSS animations imperatively",
+      "To manage global Redux actions"
+    ],
+    "correctAnswer": "To restrict and customize the methods/properties exposed by a child component to a parent ref (e.g., exposing only `focus()` and `clear()` instead of the raw DOM node)",
+    "topic": "useRef",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is a major architectural disadvantage of wrapping complex application logic entirely inside massive custom hooks?",
+    "options": [
+      "Custom hooks cannot use React features",
+      "It can obscure data flow, make unit testing difficult due to tight coupling with React lifecycle, and lead to 'wrapper hell' or bloated components",
+      "Custom hooks slow down network requests",
+      "Custom hooks do not support TypeScript"
+    ],
+    "correctAnswer": "It can obscure data flow, make unit testing difficult due to tight coupling with React lifecycle, and lead to 'wrapper hell' or bloated components",
+    "topic": "Custom Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does `useDeferredValue` differ from debouncing via `setTimeout`?",
+    "options": [
+      "useDeferredValue is synchronous and blocks the UI",
+      "useDeferredValue is non-blocking, integrated with React's scheduler, and lets React adjust the deferred render speed dynamically based on device performance, whereas setTimeout uses fixed arbitrary delays",
+      "setTimeout is built into React core",
+      "There is no difference"
+    ],
+    "correctAnswer": "useDeferredValue is non-blocking, integrated with React's scheduler, and lets React adjust the deferred render speed dynamically based on device performance, whereas setTimeout uses fixed arbitrary delays",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why can't you write custom hooks that execute hooks conditionally based on arguments passed to the custom hook?",
+    "options": [
+      "Because arguments can change between renders, which would violate the rule that hook call order must remain static across every render of the component",
+      "Custom hooks cannot accept arguments",
+      "Arguments are always treated as strings",
+      "It causes syntax errors in TypeScript"
+    ],
+    "correctAnswer": "Because arguments can change between renders, which would violate the rule that hook call order must remain static across every render of the component",
+    "topic": "Rules of Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the technical definition of 'memoization' as used in `useMemo` and `useCallback`?",
+    "options": [
+      "Storing the results of expensive function calls or function references and returning the cached result when the same inputs occur again",
+      "Compressing component code for production bundles",
+      "Encrypting state data in local storage",
+      "Automatically garbage collecting unused variables"
+    ],
+    "correctAnswer": "Storing the results of expensive function calls or function references and returning the cached result when the same inputs occur again",
+    "topic": "useMemo",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React's server-side rendering (SSR) handle hooks like `useState` and `useEffect`?",
+    "options": [
+      "All hooks run fully on the server",
+      "Initial state is computed on the server and rendered to HTML; `useEffect` and layout effects are skipped on the server and executed only on the client during hydration",
+      "Hooks throw errors on the server",
+      "Only useRef is allowed on the server"
+    ],
+    "correctAnswer": "Initial state is computed on the server and rendered to HTML; `useEffect` and layout effects are skipped on the server and executed only on the client during hydration",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens when you pass an unstable function reference as a dependency inside `useEffect` without wrapping it in `useCallback`?",
+    "options": [
+      "The effect never runs",
+      "The effect runs on every single render because the function gets a new reference address every time the parent component renders",
+      "The application throws a TypeError",
+      "State is automatically reset"
+    ],
+    "correctAnswer": "The effect runs on every single render because the function gets a new reference address every time the parent component renders",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why is it anti-pattern to use `useMemo` for semantic guarantees (i.e., relying on it to *never* recompute)?",
+    "options": [
+      "React makes no semantic guarantee that memoization won't be cleared; React may purge memoized caches to free up memory for offscreen components, forcing a recomputation",
+      "useMemo is deprecated",
+      "useMemo only works with primitive numbers",
+      "It causes infinite render loops"
+    ],
+    "correctAnswer": "React makes no semantic guarantee that memoization won't be cleared; React may purge memoized caches to free up memory for offscreen components, forcing a recomputation",
+    "topic": "General",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do you implement a custom `useLocalStorage` hook that syncs state with `window.localStorage` safely across tabs?",
+    "options": [
+      "Using useState with lazy initializer, useEffect to write to localStorage on change, and a 'storage' window event listener to sync cross-tab updates",
+      "Using localStorage directly in render",
+      "Using useRef alone",
+      "Using Redux persist middleware"
+    ],
+    "correctAnswer": "Using useState with lazy initializer, useEffect to write to localStorage on change, and a 'storage' window event listener to sync cross-tab updates",
+    "topic": "Custom Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why can returning functions directly from `useState` initializers be tricky if not wrapped correctly (e.g., `useState(expensiveCalculation())`)?",
+    "options": [
+      "It causes syntax errors",
+      "If passed directly without a function wrapper (`useState(() => expensiveCalculation())`), the expensive calculation will execute on *every* render even though useState discards the result after the initial mount",
+      "It leaks memory",
+      "It makes state asynchronous"
+    ],
+    "correctAnswer": "If passed directly without a function wrapper (`useState(() => expensiveCalculation())`), the expensive calculation will execute on *every* render even though useState discards the result after the initial mount",
+    "topic": "useState",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the specific danger of race conditions in `useEffect` when performing asynchronous data fetching (e.g., rapid tab switching)?",
+    "options": [
+      "Network timeouts",
+      "A slower asynchronous request resolving after a faster one and overwriting fresh state with stale data; solved using boolean ignore flags or AbortController",
+      "Memory leaks in the browser cache",
+      "Syntax errors in async/await syntax"
+    ],
+    "correctAnswer": "A slower asynchronous request resolving after a faster one and overwriting fresh state with stale data; solved using boolean ignore flags or AbortController",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does `useSyncExternalStore` solve concurrency tearing issues that standard `useEffect` + `useState` subscriptions cannot guarantee?",
+    "options": [
+      "By forcing all components to render synchronously",
+      "By synchronously mutating external store data during render",
+      "By forcing React to perform a synchronous read of the store during the render phase when an interleaved concurrent update occurs, ensuring consistent snapshots",
+      "By using WebSockets"
+    ],
+    "correctAnswer": "By forcing React to perform a synchronous read of the store during the render phase when an interleaved concurrent update occurs, ensuring consistent snapshots",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the exact sequence of lifecycle execution phases when a functional component mounts with `useState`, `useLayoutEffect`, and `useEffect`?",
+    "options": [
+      "Render -> DOM mutation -> useLayoutEffect -> Browser Paint -> useEffect",
+      "useEffect -> useLayoutEffect -> Render -> Paint",
+      "Paint -> Render -> useEffect -> useLayoutEffect",
+      "useLayoutEffect -> useEffect -> Render -> Paint"
+    ],
+    "correctAnswer": "Render -> DOM mutation -> useLayoutEffect -> Browser Paint -> useEffect",
+    "topic": "useLayoutEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why does calling `forceUpdate` in custom hooks via `useReducer` with an incrementing counter work reliably across all React versions?",
+    "options": [
+      "Because dispatching any new state object (even a primitive increment) forces React to schedule a re-render for that fiber node regardless of reducer logic",
+      "Because useReducer bypasses React batching",
+      "Because it directly mutates the DOM",
+      "Because it resets the hook linked list"
+    ],
+    "correctAnswer": "Because dispatching any new state object (even a primitive increment) forces React to schedule a re-render for that fiber node regardless of reducer logic",
+    "topic": "useReducer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is an 'effectful' reducer in `useReducer`, and why is it generally considered an anti-pattern?",
+    "options": [
+      "A reducer that performs side-effects (like API calls or localStorage writes) inside the reducer function itself, violating reducer purity and breaking time-travel debugging/concurrent rendering",
+      "A reducer that uses useEffect internally",
+      "A reducer that handles asynchronous actions natively",
+      "A reducer with no return value"
+    ],
+    "correctAnswer": "A reducer that performs side-effects (like API calls or localStorage writes) inside the reducer function itself, violating reducer purity and breaking time-travel debugging/concurrent rendering",
+    "topic": "useReducer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React ensure that custom hooks maintain independent state even if multiple components call the same custom hook simultaneously?",
+    "options": [
+      "State is scoped to the calling component's individual Fiber node instance in the virtual DOM tree, creating isolated hook linked lists per component instance",
+      "Custom hooks use global static variables",
+      "Custom hooks use Redux store slices",
+      "State is stored in browser cookies"
+    ],
+    "correctAnswer": "State is scoped to the calling component's individual Fiber node instance in the virtual DOM tree, creating isolated hook linked lists per component instance",
+    "topic": "Custom Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the underlying reason behind the ESLint rule warning against putting object or array literals directly in `useEffect` dependency arrays?",
+    "options": [
+      "Objects and arrays cannot be serialized",
+      "Literal allocation creates a new reference in memory on every render evaluation, causing `Object.is` comparison to fail and triggering infinite or unnecessary effect executions",
+      "Linter rules are arbitrary and have no technical basis",
+      "Objects cause memory leaks"
+    ],
+    "correctAnswer": "Literal allocation creates a new reference in memory on every render evaluation, causing `Object.is` comparison to fail and triggering infinite or unnecessary effect executions",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How can you optimize context re-renders when context holds both state data and dispatch/setter functions?",
+    "options": [
+      "Split them into two separate contexts (e.g., StateContext and DispatchContext) so components that only need to trigger actions don't re-render when state changes",
+      "Put everything in a single useRef",
+      "Wrap context in useMemo",
+      "Disable context updates"
+    ],
+    "correctAnswer": "Split them into two separate contexts (e.g., StateContext and DispatchContext) so components that only need to trigger actions don't re-render when state changes",
+    "topic": "useContext",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What happens to active `useEffect` cleanup functions when a parent component unmounts, taking multiple child components down with it?",
+    "options": [
+      "Only the parent cleanup runs",
+      "Child cleanup functions execute in bottom-up order (children clean up first, then parent), ensuring proper teardown of nested subscriptions and DOM listeners",
+      "Parent cleanup runs before children",
+      "Cleanups are skipped during unmount"
+    ],
+    "correctAnswer": "Child cleanup functions execute in bottom-up order (children clean up first, then parent), ensuring proper teardown of nested subscriptions and DOM listeners",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why is it dangerous to read mutable ref values (`ref.current`) during the render calculation phase when building concurrent-safe React applications?",
+    "options": [
+      "It causes syntax errors",
+      "Concurrent rendering can pause, abort, and restart renders multiple times before committing; reading mutable refs during render exposes intermediate, uncommitted, or inconsistent state snapshots",
+      "It disables browser caching",
+      "It forces synchronous layout calculations"
+    ],
+    "correctAnswer": "Concurrent rendering can pause, abort, and restart renders multiple times before committing; reading mutable refs during render exposes intermediate, uncommitted, or inconsistent state snapshots",
+    "topic": "useRef",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React's hook reconciliation algorithm detect if a hook has been added or removed conditionally during development?",
+    "options": [
+      "By checking hook count mismatches against the previous render's linked list length and throwing a descriptive invariant error ('Rendered more hooks than during the previous render')",
+      "By automatically correcting the hook index order",
+      "By ignoring the extra hooks",
+      "By resetting the entire application state"
+    ],
+    "correctAnswer": "By checking hook count mismatches against the previous render's linked list length and throwing a descriptive invariant error ('Rendered more hooks than during the previous render')",
+    "topic": "Rules of Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the technical trade-off of using `useCallback` excessively across every single function handler in a large application?",
+    "options": [
+      "Infinite rendering loops",
+      "The memory overhead of storing dependency arrays and running shallow equality checks on every render often outweighs the minor cost of recreating simple inline arrow functions",
+      "Complete breakdown of React concurrent mode",
+      "Memory leaks in garbage collection"
+    ],
+    "correctAnswer": "The memory overhead of storing dependency arrays and running shallow equality checks on every render often outweighs the minor cost of recreating simple inline arrow functions",
+    "topic": "useCallback",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How can you achieve thread-safe atomic state updates when multiple asynchronous effects attempt to update the same `useState` variable concurrently?",
+    "options": [
+      "Using the functional state updater form (`setState(prev => ...)`), which guarantees access to the latest queued state value rather than a stale closure snapshot",
+      "Using global window variables",
+      "Using setInterval",
+      "Using localStorage"
+    ],
+    "correctAnswer": "Using the functional state updater form (`setState(prev => ...)`), which guarantees access to the latest queued state value rather than a stale closure snapshot",
+    "topic": "useState",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the exact role of `useId` in generating unique HTML element IDs across server-side and client-side rendering environments?",
+    "options": [
+      "It generates random UUIDs on every render",
+      "It generates a stable string based on the component's relative tree position index, ensuring identical ID generation on both server and client during hydration to prevent mismatches",
+      "It uses browser crypto APIs",
+      "It queries the DOM for existing IDs"
+    ],
+    "correctAnswer": "It generates a stable string based on the component's relative tree position index, ensuring identical ID generation on both server and client during hydration to prevent mismatches",
+    "topic": "Advanced Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why is calling `useMemo` to skip re-rendering of entire JSX subtrees discouraged in favor of `React.memo`?",
+    "options": [
+      "useMemo does not cache JSX",
+      "useMemo caches the evaluated result (like React elements), but React.memo is specifically optimized for component definition props comparison and preventing unnecessary component mount/render cycles with cleaner syntax",
+      "React.memo is slower",
+      "useMemo throws errors with JSX"
+    ],
+    "correctAnswer": "useMemo caches the evaluated result (like React elements), but React.memo is specifically optimized for component definition props comparison and preventing unnecessary component mount/render cycles with cleaner syntax",
+    "topic": "useMemo",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How does React's Strict Mode in development assist in identifying flawed `useEffect` dependencies?",
+    "options": [
+      "By automatically fixing dependency arrays",
+      "By double-invoking effects and cleanups on mount, exposing components that fail to clean up subscriptions or rely on non-idempotent effect execution",
+      "By throwing compilation errors for missing variables",
+      "By disabling all network requests"
+    ],
+    "correctAnswer": "By double-invoking effects and cleanups on mount, exposing components that fail to clean up subscriptions or rely on non-idempotent effect execution",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the underlying mechanism that enables custom hooks to encapsulate complex stateful behaviors without sharing their underlying memory state instances?",
+    "options": [
+      "Each time a component invokes a custom hook, React instantiates a separate branch of hook nodes in that component's Fiber linked list, ensuring total isolation",
+      "Custom hooks share state via Redux",
+      "Custom hooks use global variables",
+      "Custom hooks are compiled into classes"
+    ],
+    "correctAnswer": "Each time a component invokes a custom hook, React instantiates a separate branch of hook nodes in that component's Fiber linked list, ensuring total isolation",
+    "topic": "Custom Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why does using `useLayoutEffect` instead of `useEffect` prevent visual flicker when measuring DOM bounding client rects and repositioning tooltips?",
+    "options": [
+      "useLayoutEffect runs asynchronously",
+      "useLayoutEffect fires synchronously immediately after DOM mutations but *before* the browser has painted the screen, allowing updates to happen before the user sees any layout jump",
+      "useLayoutEffect bypasses the browser rendering engine",
+      "It forces hardware GPU acceleration"
+    ],
+    "correctAnswer": "useLayoutEffect fires synchronously immediately after DOM mutations but *before* the browser has painted the screen, allowing updates to happen before the user sees any layout jump",
+    "topic": "useLayoutEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the consequence of updating a state variable inside `useLayoutEffect` synchronously before paint?",
+    "options": [
+      "It causes an infinite loop",
+      "It triggers a synchronous re-render before the browser paints, which can block visual updates and harm performance if abused",
+      "It is completely ignored by React",
+      "It crashes the JavaScript engine"
+    ],
+    "correctAnswer": "It triggers a synchronous re-render before the browser paints, which can block visual updates and harm performance if abused",
+    "topic": "useLayoutEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "How do actions in `useReducer` interact with state batches in React 18+?",
+    "options": [
+      "Actions are processed immediately one by one",
+      "Multiple dispatches within event handlers and asynchronous callbacks are automatically batched together into a single re-render cycle",
+      "Actions are queued in a Web Worker",
+      "Dispatches throw errors if batched"
+    ],
+    "correctAnswer": "Multiple dispatches within event handlers and asynchronous callbacks are automatically batched together into a single re-render cycle",
+    "topic": "useReducer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "What is the precise definition of 'idempotency' in the context of React Hook effects and cleanup functions?",
+    "options": [
+      "Effects run only once per component lifecycle",
+      "Applying an effect multiple times with the same parameters produces the exact same system state as applying it once, which is crucial for Strict Mode double-invocation safety",
+      "Effects never run on the server",
+      "Effects automatically clean up memory leaks"
+    ],
+    "correctAnswer": "Applying an effect multiple times with the same parameters produces the exact same system state as applying it once, which is crucial for Strict Mode double-invocation safety",
+    "topic": "useEffect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Hooks",
+    "question": "Why is it considered an antipattern to derive state with `useState` that can instead be calculated directly from props or existing state during render?",
+    "options": [
+      "It duplicates data sources, leading to synchronization bugs, unnecessary re-renders, and bloated component state logic",
+      "Derived state causes syntax errors",
+      "useState cannot hold calculated values",
+      "It disables TypeScript type checking"
+    ],
+    "correctAnswer": "It duplicates data sources, leading to synchronization bugs, unnecessary re-renders, and bloated component state logic",
+    "topic": "useState",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

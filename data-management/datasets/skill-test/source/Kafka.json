@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Kafka",
+    "question": "What is the primary role of Apache Kafka in a distributed system?",
+    "options": [
+      "Relational Database",
+      "Distributed Event Streaming Platform",
+      "Web Server",
+      "CSS Framework"
+    ],
+    "correctAnswer": "Distributed Event Streaming Platform",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which component in Kafka is responsible for storing records?",
+    "options": [
+      "Topic",
+      "Cluster",
+      "Broker",
+      "ZooKeeper"
+    ],
+    "correctAnswer": "Topic",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a single Kafka server instance called?",
+    "options": [
+      "Node",
+      "Broker",
+      "Daemon",
+      "Worker"
+    ],
+    "correctAnswer": "Broker",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Applications that send data to Kafka topics are known as:",
+    "options": [
+      "Consumers",
+      "Producers",
+      "Streams",
+      "Connectors"
+    ],
+    "correctAnswer": "Producers",
+    "topic": "Producers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Applications that read data from Kafka topics are known as:",
+    "options": [
+      "Producers",
+      "Consumers",
+      "Brokers",
+      "Readers"
+    ],
+    "correctAnswer": "Consumers",
+    "topic": "Consumers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a group of consumers working together to consume a topic called?",
+    "options": [
+      "Consumer Pool",
+      "Consumer Group",
+      "Consumer Cluster",
+      "Subscriber Set"
+    ],
+    "correctAnswer": "Consumer Group",
+    "topic": "Consumers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which of the following is used traditionally by Kafka for metadata management and cluster coordination?",
+    "options": [
+      "Redis",
+      "ZooKeeper",
+      "Consul",
+      "etcd"
+    ],
+    "correctAnswer": "ZooKeeper",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Within a topic, how is data ordered and partitioned?",
+    "options": [
+      "By Partitions",
+      "By Brokers",
+      "By Consumers",
+      "Alphabetically"
+    ],
+    "correctAnswer": "By Partitions",
+    "topic": "Topics and Partitions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is each message within a Kafka partition uniquely identified by?",
+    "options": [
+      "UUID",
+      "Offset",
+      "Timestamp",
+      "Sequence"
+    ],
+    "correctAnswer": "Offset",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What type of data structure does a Kafka partition fundamentally use on disk?",
+    "options": [
+      "B-Tree",
+      "Append-only log",
+      "Hash Map",
+      "LSM Tree"
+    ],
+    "correctAnswer": "Append-only log",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which protocol does Kafka use for network communication between clients and brokers?",
+    "options": [
+      "HTTP",
+      "AMQP",
+      "Binary TCP-based protocol",
+      "gRPC"
+    ],
+    "correctAnswer": "Binary TCP-based protocol",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the default port that Kafka brokers typically listen on?",
+    "options": [
+      "8080",
+      "9092",
+      "2181",
+      "5432"
+    ],
+    "correctAnswer": "9092",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the default port for Apache ZooKeeper?",
+    "options": [
+      "9092",
+      "2181",
+      "8081",
+      "6379"
+    ],
+    "correctAnswer": "2181",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Can a Kafka topic have multiple partitions?",
+    "options": [
+      "No, exactly one",
+      "Yes, zero or more",
+      "Yes, one or more",
+      "Only if configured via ZooKeeper"
+    ],
+    "correctAnswer": "Yes, one or more",
+    "topic": "Topics and Partitions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What happens to consumed messages in Kafka by default?",
+    "options": [
+      "They are immediately deleted",
+      "They are retained based on time or size configuration",
+      "They are moved to a dead letter queue",
+      "They are archived to RAM"
+    ],
+    "correctAnswer": "They are retained based on time or size configuration",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which command-line tool is used to create a new topic in Kafka?",
+    "options": [
+      "kafka-topics.sh",
+      "kafka-create.sh",
+      "kafka-broker.sh",
+      "kafka-admin.sh"
+    ],
+    "correctAnswer": "kafka-topics.sh",
+    "topic": "CLI Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which command-line tool is used to consume messages from a topic for testing?",
+    "options": [
+      "kafka-console-consumer.sh",
+      "kafka-read-messages.sh",
+      "kafka-consumer.sh",
+      "kafka-netcat.sh"
+    ],
+    "correctAnswer": "kafka-console-consumer.sh",
+    "topic": "CLI Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which command-line tool is used to produce messages to a topic for testing?",
+    "options": [
+      "kafka-console-producer.sh",
+      "kafka-write-messages.sh",
+      "kafka-producer.sh",
+      "kafka-send.sh"
+    ],
+    "correctAnswer": "kafka-console-producer.sh",
+    "topic": "CLI Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does a Kafka record consist of?",
+    "options": [
+      "Key, Value, Timestamp, Headers",
+      "Only Value",
+      "Key and Value only",
+      "Topic and Partition only"
+    ],
+    "correctAnswer": "Key, Value, Timestamp, Headers",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of a Kafka record key?",
+    "options": [
+      "To encrypt the message",
+      "To determine which partition the message goes to",
+      "To track consumer offsets",
+      "To set the message expiration"
+    ],
+    "correctAnswer": "To determine which partition the message goes to",
+    "topic": "Producers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What occurs if a producer sends a message with a null key?",
+    "options": [
+      "The message is rejected",
+      "The message goes to a random or round-robin partition",
+      "The message goes to partition 0 always",
+      "An exception is thrown"
+    ],
+    "correctAnswer": "The message goes to a random or round-robin partition",
+    "topic": "Producers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is Kafka Connect used for?",
+    "options": [
+      "Stream processing computations",
+      "Integrating Kafka with external systems like databases",
+      "Monitoring broker health",
+      "Managing ZooKeeper nodes"
+    ],
+    "correctAnswer": "Integrating Kafka with external systems like databases",
+    "topic": "Kafka Connect",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is Kafka Streams?",
+    "options": [
+      "A GUI monitoring tool",
+      "A client library for building real-time stream processing applications",
+      "A cloud hosting service",
+      "A protocol converter"
+    ],
+    "correctAnswer": "A client library for building real-time stream processing applications",
+    "topic": "Kafka Streams",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "In Kafka terminology, what is a replica?",
+    "options": [
+      "A backup copy of a consumer group",
+      "A backup copy of a partition on a broker",
+      "A duplicate topic name",
+      "A secondary cluster"
+    ],
+    "correctAnswer": "A backup copy of a partition on a broker",
+    "topic": "Replication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the broker that holds the active partition for read/write operations called?",
+    "options": [
+      "Leader",
+      "Master",
+      "Primary",
+      "Coordinator"
+    ],
+    "correctAnswer": "Leader",
+    "topic": "Replication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What are replicas that simply copy data from the leader called?",
+    "options": [
+      "Slaves",
+      "Followers",
+      "Secondary",
+      "Mirrors"
+    ],
+    "correctAnswer": "Followers",
+    "topic": "Replication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which programming language was Kafka originally written in?",
+    "options": [
+      "Python",
+      "Java and Scala",
+      "C++",
+      "Go"
+    ],
+    "correctAnswer": "Java and Scala",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a Schema Registry used for in the Kafka ecosystem?",
+    "options": [
+      "Managing user passwords",
+      "Storing and validating data serialization formats like Avro",
+      "Mapping topic names to IP addresses",
+      "Configuring broker memory limits"
+    ],
+    "correctAnswer": "Storing and validating data serialization formats like Avro",
+    "topic": "Schema Registry",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does a consumer offset represent?",
+    "options": [
+      "The time elapsed since consumption",
+      "The position of the consumer in a partition log",
+      "The network latency",
+      "The number of active consumers"
+    ],
+    "correctAnswer": "The position of the consumer in a partition log",
+    "topic": "Consumers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Can multiple consumer groups read the exact same message from a single Kafka topic partition independently?",
+    "options": [
+      "No, only one consumer group can read a partition at a time",
+      "Yes, each consumer group maintains its own independent offsets",
+      "Yes, but only if they share the same consumer ID",
+      "No, messages are deleted after the first read"
+    ],
+    "correctAnswer": "Yes, each consumer group maintains its own independent offsets",
+    "topic": "Consumers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What are the three main acks settings available for a Kafka producer?",
+    "options": [
+      "0, 1, all (-1)",
+      "true, false, auto",
+      "low, medium, high",
+      "sync, async, batch"
+    ],
+    "correctAnswer": "0, 1, all (-1)",
+    "topic": "Producers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does acks=0 mean for a Kafka producer?",
+    "options": [
+      "The producer waits for all replicas to acknowledge",
+      "The producer waits for the leader broker to write to disk",
+      "The producer considers the message sent immediately without waiting for any response",
+      "The producer waits for ZooKeeper confirmation"
+    ],
+    "correctAnswer": "The producer considers the message sent immediately without waiting for any response",
+    "topic": "Producers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does ISR stand for in Kafka replication?",
+    "options": [
+      "In-Sync Replicas",
+      "Internal Service Registry",
+      "Indexed Stream Records",
+      "Instant Storage Replication"
+    ],
+    "correctAnswer": "In-Sync Replicas",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What happens if a broker holding a partition leader fails?",
+    "options": [
+      "The topic becomes permanently unavailable",
+      "A new leader is automatically elected from the ISR",
+      "ZooKeeper takes over the partition role",
+      "All consumers in the cluster crash"
+    ],
+    "correctAnswer": "A new leader is automatically elected from the ISR",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of the Consumer Group Coordinator in Kafka?",
+    "options": [
+      "To manage partition assignments and rebalances",
+      "To compile Java streams code",
+      "To distribute broker log files",
+      "To encrypt consumer traffic"
+    ],
+    "correctAnswer": "To manage partition assignments and rebalances",
+    "topic": "Consumers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a consumer group rebalance?",
+    "options": [
+      "The process of resizing JVM heap memory",
+      "The redistribution of topic partitions among consumer group members",
+      "Flushing consumer offsets to disk",
+      "Synchronizing clocks across brokers"
+    ],
+    "correctAnswer": "The redistribution of topic partitions among consumer group members",
+    "topic": "Consumers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Which Kafka configuration parameter controls how long log segments are kept before deletion based on time?",
+    "options": [
+      "log.retention.hours",
+      "message.max.bytes",
+      "num.partitions",
+      "replica.lag.time.max.ms"
+    ],
+    "correctAnswer": "log.retention.hours",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is log compaction in Kafka?",
+    "options": [
+      "Compressing log files using gzip",
+      "Retaining only the latest message for each key in a topic partition",
+      "Merging multiple topics into one",
+      "Deleting all messages older than 24 hours"
+    ],
+    "correctAnswer": "Retaining only the latest message for each key in a topic partition",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does Kafka achieve high network performance and zero-copy data transfer?",
+    "options": [
+      "By keeping all data in GPU memory",
+      "By utilizing the sendfile system call to transfer data directly from pagecache to socket",
+      "By compressing all packets with LZ4",
+      "By avoiding TCP and using UDP instead"
+    ],
+    "correctAnswer": "By utilizing the sendfile system call to transfer data directly from pagecache to socket",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Where are consumer offsets traditionally stored in modern Kafka versions?",
+    "options": [
+      "In an internal compacted topic named __consumer_offsets",
+      "In a local SQLite database on each consumer",
+      "In ZooKeeper node znode paths",
+      "In environment variables"
+    ],
+    "correctAnswer": "In an internal compacted topic named __consumer_offsets",
+    "topic": "Consumers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the role of the Controller broker in a Kafka cluster?",
+    "options": [
+      "To handle client producer requests",
+      "To manage broker membership and partition leader elections",
+      "To execute stream joins",
+      "To balance network load balancers"
+    ],
+    "correctAnswer": "To manage broker membership and partition leader elections",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does the producer configuration `enable.idempotence=true` guarantee?",
+    "options": [
+      "Messages are sent twice for redundancy",
+      "Messages are delivered exactly once without duplicates due to network retries",
+      "Producers automatically switch to batch mode",
+      "Data is encrypted in transit"
+    ],
+    "correctAnswer": "Messages are delivered exactly once without duplicates due to network retries",
+    "topic": "Producers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a Kafka Connect 'Source Connector' responsible for?",
+    "options": [
+      "Reading data from an external system and writing it to Kafka topics",
+      "Reading data from Kafka topics and writing it to an external database",
+      "Transforming message schemas on the fly",
+      "Monitoring broker CPU usage"
+    ],
+    "correctAnswer": "Reading data from an external system and writing it to Kafka topics",
+    "topic": "Kafka Connect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a Kafka Connect 'Sink Connector' responsible for?",
+    "options": [
+      "Reading data from Kafka topics and writing it to an external system",
+      "Ingesting data from file systems into Kafka",
+      "Deleting old log segments",
+      "Balancing consumer group offsets"
+    ],
+    "correctAnswer": "Reading data from Kafka topics and writing it to an external system",
+    "topic": "Kafka Connect",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of `max.poll.interval.ms` in a Kafka consumer configuration?",
+    "options": [
+      "To set the maximum time between poll invocations before a consumer is considered dead",
+      "To control network timeout between socket connections",
+      "To set the frequency of offset commits",
+      "To limit the size of fetched records"
+    ],
+    "correctAnswer": "To set the maximum time between poll invocations before a consumer is considered dead",
+    "topic": "Consumers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the function of the Kafka MirrorMaker tool?",
+    "options": [
+      "To create exact clones of consumer code",
+      "To replicate data between two different Kafka clusters",
+      "To mirror database tables to Kafka",
+      "To backup ZooKeeper states"
+    ],
+    "correctAnswer": "To replicate data between two different Kafka clusters",
+    "topic": "Ecosystem",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does a Kafka Streams `KStream` represent?",
+    "options": [
+      "An unchanging lookup table",
+      "An unbounded stream of data where each record is an independent insert event",
+      "A materialized state store",
+      "A batched SQL query result"
+    ],
+    "correctAnswer": "An unbounded stream of data where each record is an independent insert event",
+    "topic": "Kafka Streams",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does a Kafka Streams `KTable` represent?",
+    "options": [
+      "An update stream where each record represents the latest state of a key (changelog stream)",
+      "A temporary log file for debugging",
+      "A fixed-size array of messages",
+      "A sequential file consumer"
+    ],
+    "correctAnswer": "An update stream where each record represents the latest state of a key (changelog stream)",
+    "topic": "Kafka Streams",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "Why might a consumer experience 'heartbeat failure' and get kicked out of its consumer group?",
+    "options": [
+      "It processed messages too quickly",
+      "It failed to send periodic heartbeats to the group coordinator within `session.timeout.ms`",
+      "Its consumer offsets were committed successfully",
+      "The topic was deleted"
+    ],
+    "correctAnswer": "It failed to send periodic heartbeats to the group coordinator within `session.timeout.ms`",
+    "topic": "Consumers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the role of `unclean.leader.election.enable`?",
+    "options": [
+      "Allows replicas not in the ISR to become leader, risking data loss for availability",
+      "Forces ZooKeeper to shut down",
+      "Enables automatic topic creation",
+      "Disables consumer security authentication"
+    ],
+    "correctAnswer": "Allows replicas not in the ISR to become leader, risking data loss for availability",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a log segment in Kafka?",
+    "options": [
+      "A physical file on disk representing a chunk of a partition log",
+      "A network packet sent to a consumer",
+      "A record header key-value pair",
+      "A metadata entry in ZooKeeper"
+    ],
+    "correctAnswer": "A physical file on disk representing a chunk of a partition log",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does batching work in the Kafka producer?",
+    "options": [
+      "Producers accumulate records in memory buffers and send them in batches to improve network efficiency",
+      "Producers wait until a consumer requests a batch",
+      "Producers write messages to disk in batches before sending",
+      "Producers send records one by one with strict TCP flushing"
+    ],
+    "correctAnswer": "Producers accumulate records in memory buffers and send them in batches to improve network efficiency",
+    "topic": "Producers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of `min.insync.replicas` configuration on a topic or broker?",
+    "options": [
+      "Defines the minimum number of replicas that must acknowledge a write when acks=all",
+      "Sets the minimum number of consumers in a group",
+      "Controls the minimum lag before alerts",
+      "Sets the minimum number of brokers in the cluster"
+    ],
+    "correctAnswer": "Defines the minimum number of replicas that must acknowledge a write when acks=all",
+    "topic": "Replication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is SASL used for in Kafka clusters?",
+    "options": [
+      "Stream serialization",
+      "Authentication (Simple Authentication and Security Layer)",
+      "Storage allocation",
+      "Schema validation"
+    ],
+    "correctAnswer": "Authentication (Simple Authentication and Security Layer)",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does SSL/TLS provide in a Kafka deployment?",
+    "options": [
+      "Automatic partition scaling",
+      "Encryption in transit and optional client authentication",
+      "Faster log compaction",
+      "ZooKeeper replacement"
+    ],
+    "correctAnswer": "Encryption in transit and optional client authentication",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is ACL (Access Control List) used for in Kafka?",
+    "options": [
+      "Managing read and write permissions for users and clients on topics and resources",
+      "Configuring network routing tables",
+      "Setting memory quotas for brokers",
+      "Defining partition key hashing algorithms"
+    ],
+    "correctAnswer": "Managing read and write permissions for users and clients on topics and resources",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the function of the `kafka-consumer-groups.sh` tool?",
+    "options": [
+      "To describe consumer group offsets, lag, and reset offsets",
+      "To create new consumer applications",
+      "To generate random consumer threads",
+      "To delete consumer source code"
+    ],
+    "correctAnswer": "To describe consumer group offsets, lag, and reset offsets",
+    "topic": "CLI Tools",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What does Kafka's Raft metadata mode (KRaft) replace?",
+    "options": [
+      "Kafka Connect",
+      "Apache ZooKeeper",
+      "Kafka Streams",
+      "Schema Registry"
+    ],
+    "correctAnswer": "Apache ZooKeeper",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is consumer lag?",
+    "options": [
+      "The delay in network packet delivery",
+      "The difference between the latest produced offset and the consumer's current committed offset",
+      "The time it takes to serialize a message",
+      "The time a broker takes to reboot"
+    ],
+    "correctAnswer": "The difference between the latest produced offset and the consumer's current committed offset",
+    "topic": "Consumers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "In KRaft mode, how is cluster metadata managed?",
+    "options": [
+      "Externally via etcd",
+      "Internally via a dedicated Raft quorum metadata topic managed by Kafka brokers",
+      "Via decentralized peer-to-peer gossip protocol",
+      "Manually through configuration files on each broker"
+    ],
+    "correctAnswer": "Internally via a dedicated Raft quorum metadata topic managed by Kafka brokers",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the exact mechanism of the `High Watermark` in Kafka partition replication?",
+    "options": [
+      "The offset of the last message successfully written to all replicas in the ISR",
+      "The maximum memory allowed per broker",
+      "The offset of the newest message produced",
+      "The timestamp when a log segment is rotated"
+    ],
+    "correctAnswer": "The offset of the last message successfully written to all replicas in the ISR",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the Log End Offset (LEO) in a Kafka replica?",
+    "options": [
+      "The offset of the very next record that will be written to the partition log",
+      "The offset of the last committed message",
+      "The offset where log compaction begins",
+      "The oldest offset available in the current log segment"
+    ],
+    "correctAnswer": "The offset of the very next record that will be written to the partition log",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does Kafka's tiered storage architecture function?",
+    "options": [
+      "It moves older log segments from local broker disk to cheaper remote object storage (e.g., S3)",
+      "It splits topics into primary and secondary disk drives",
+      "It shifts active messages from RAM to SSD",
+      "It compresses topics using hierarchical Huffman coding"
+    ],
+    "correctAnswer": "It moves older log segments from local broker disk to cheaper remote object storage (e.g., S3)",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of the Epoch number in Kafka's leader election protocol (KIP-101 / KRaft)?",
+    "options": [
+      "To track message expiration timestamps",
+      "To prevent split-brain scenarios and stale leaders from overwriting committed data during failovers",
+      "To synchronize system clocks across data centers",
+      "To calculate consumer throughput metrics"
+    ],
+    "correctAnswer": "To prevent split-brain scenarios and stale leaders from overwriting committed data during failovers",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What happens during a Cooperative Sticky Assignor rebalance in Kafka consumers?",
+    "options": [
+      "All consumers stop processing entirely while partitions are reassigned",
+      "Partitions are revoked and reassigned in incremental phases without stopping the entire consumer group",
+      "Consumer groups are merged into a single thread",
+      "Offsets are reset to zero automatically"
+    ],
+    "correctAnswer": "Partitions are revoked and reassigned in incremental phases without stopping the entire consumer group",
+    "topic": "Consumers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the role of `transactional.id` in Kafka's exactly-once semantics (EOS)?",
+    "options": [
+      "To uniquely identify a producer instance across restarts to recover or abort zombie transactions",
+      "To encrypt transaction logs",
+      "To track database ACID transactions",
+      "To identify consumer threads"
+    ],
+    "correctAnswer": "To uniquely identify a producer instance across restarts to recover or abort zombie transactions",
+    "topic": "Producers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does the Transaction Coordinator broker manage transaction state in Kafka?",
+    "options": [
+      "By writing transaction marker records to an internal compacted topic (`__transaction_state`)",
+      "By storing states in an external Redis cache",
+      "By maintaining locks in ZooKeeper",
+      "By keeping all states in volatile heap memory"
+    ],
+    "correctAnswer": "By writing transaction marker records to an internal compacted topic (`__transaction_state`)",
+    "topic": "Producers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the effect of setting `isolation.level=read_committed` on a Kafka consumer?",
+    "options": [
+      "The consumer only reads messages that are part of aborted transactions",
+      "The consumer ignores all transactional messages",
+      "The consumer only reads messages from successfully committed transactions and hides uncommitted ones",
+      "The consumer automatically commits offsets after every poll"
+    ],
+    "correctAnswer": "The consumer only reads messages from successfully committed transactions and hides uncommitted ones",
+    "topic": "Consumers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the function of the `producer.send()` callback when dealing with futures?",
+    "options": [
+      "It blocks the calling thread until the broker responds",
+      "It provides asynchronous handling of RecordMetadata or Exception via a callback interface",
+      "It automatically retries failed sends indefinitely",
+      "It terminates the JVM if an error occurs"
+    ],
+    "correctAnswer": "It provides asynchronous handling of RecordMetadata or Exception via a callback interface",
+    "topic": "Producers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does Kafka handle out-of-order sequence numbers when `enable.idempotence=true` is enabled?",
+    "options": [
+      "It accepts them and reorders them automatically in the broker log",
+      "It throws an OutOfOrderSequenceException and the producer fails to prevent message corruption",
+      "It drops the messages silently",
+      "It routes them to a dead letter queue"
+    ],
+    "correctAnswer": "It throws an OutOfOrderSequenceException and the producer fails to prevent message corruption",
+    "topic": "Producers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the underlying disk file format for index files (`.index`) associated with Kafka log segments?",
+    "options": [
+      "A mapping of physical byte positions to logical offsets",
+      "A JSON structure of message headers",
+      "A B-tree index of record keys",
+      "An unindexed raw binary stream"
+    ],
+    "correctAnswer": "A mapping of physical byte positions to logical offsets",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of the time index (`.timeindex`) file in Kafka segments?",
+    "options": [
+      "To map timestamps to offsets for searching records by time",
+      "To record broker uptime",
+      "To expire consumer sessions",
+      "To synchronize cluster clocks"
+    ],
+    "correctAnswer": "To map timestamps to offsets for searching records by time",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "In Kafka Streams, how does state store changelogging ensure fault tolerance?",
+    "options": [
+      "State store updates are written to a local RocksDB instance only",
+      "State store updates are simultaneously written to a Kafka compacted changelog topic",
+      "State stores are replicated across all consumer groups via HTTP",
+      "State is periodically backed up to ZooKeeper"
+    ],
+    "correctAnswer": "State store updates are simultaneously written to a Kafka compacted changelog topic",
+    "topic": "Kafka Streams",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is task re-assignment and standby replicas in Kafka Streams?",
+    "options": [
+      "Standby tasks maintain a hot backup of state stores by consuming the changelog topic to minimize failover recovery time",
+      "Standby tasks process incoming records in parallel with active tasks",
+      "Standby tasks act as producers for intermediate streams",
+      "Standby tasks monitor broker health"
+    ],
+    "correctAnswer": "Standby tasks maintain a hot backup of state stores by consuming the changelog topic to minimize failover recovery time",
+    "topic": "Kafka Streams",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of `replica.high.watermark.checkpoint.interval.ms`?",
+    "options": [
+      "To control how often the high watermark is flushed to the checkpoint file to recover after crashes",
+      "To set the maximum latency for consumer polls",
+      "To check broker disk capacity",
+      "To reset consumer offsets"
+    ],
+    "correctAnswer": "To control how often the high watermark is flushed to the checkpoint file to recover after crashes",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is dynamic broker configuration in Kafka?",
+    "options": [
+      "Configs that can be altered using `kafka-configs.sh` without requiring a broker restart",
+      "Configs that change based on network load",
+      "Configs managed exclusively through environment variables",
+      "Configs updated automatically by ZooKeeper every hour"
+    ],
+    "correctAnswer": "Configs that can be altered using `kafka-configs.sh` without requiring a broker restart",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does Kafka handle disk failures on a broker?",
+    "options": [
+      "The broker crashes immediately",
+      "The broker handles the fatal disk error, stops writing to the affected log directories, and continues operating with remaining disks",
+      "ZooKeeper automatically formats the corrupted drive",
+      "All topics hosted on that broker are deleted"
+    ],
+    "correctAnswer": "The broker handles the fatal disk error, stops writing to the affected log directories, and continues operating with remaining disks",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the significance of the `leader.imbalance.per.broker.percentage` and leader balancing?",
+    "options": [
+      "It triggers automatic preferred leader election when a broker's leadership percentage exceeds the threshold",
+      "It balances network bandwidth between consumers",
+      "It distributes consumer group members evenly",
+      "It manages disk space quotas"
+    ],
+    "correctAnswer": "It triggers automatic preferred leader election when a broker's leadership percentage exceeds the threshold",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the difference between `KafkaConsumer.poll()` returning records vs fetching in the background?",
+    "options": [
+      "Consumers use a background heartbeat and fetch thread network loop to pre-fetch records into local buffers before `poll()` is called",
+      "Poll does all network I/O synchronously",
+      "Background threads only handle offset commits",
+      "Fetch threads run exclusively on brokers"
+    ],
+    "correctAnswer": "Consumers use a background heartbeat and fetch thread network loop to pre-fetch records into local buffers before `poll()` is called",
+    "topic": "Consumers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a custom Partitionter in Kafka used for?",
+    "options": [
+      "Implementing custom logic to map record keys and values to specific partition numbers",
+      "Encrypting record values before sending",
+      "Serializing custom Java objects",
+      "Managing consumer group assignments"
+    ],
+    "correctAnswer": "Implementing custom logic to map record keys and values to specific partition numbers",
+    "topic": "Producers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What occurs during a preferred replica election?",
+    "options": [
+      "The cluster forces partition leadership back to the designated preferred replica to restore optimal replica distribution",
+      "Consumers elect a new group leader",
+      "ZooKeeper selects a new controller",
+      "Producers choose the fastest broker"
+    ],
+    "correctAnswer": "The cluster forces partition leadership back to the designated preferred replica to restore optimal replica distribution",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the function of the `fetch.min.bytes` and `fetch.max.wait.ms` consumer configurations?",
+    "options": [
+      "To tune consumer fetching behavior by waiting until minimum data accumulates or a timeout occurs, reducing CPU and network overhead",
+      "To set message size limits for producers",
+      "To control log segment compaction speed",
+      "To manage thread pool sizes in Kafka Connect"
+    ],
+    "correctAnswer": "To tune consumer fetching behavior by waiting until minimum data accumulates or a timeout occurs, reducing CPU and network overhead",
+    "topic": "Consumers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does Kafka's Log Cleaner daemon clean compacted topics?",
+    "options": [
+      "It runs background threads that scan log segments, building offset maps to remove older duplicate keys while preserving the latest value",
+      "It deletes all log files older than the retention period",
+      "It truncates the log file when it reaches maximum size",
+      "It compresses files using ZIP compression"
+    ],
+    "correctAnswer": "It runs background threads that scan log segments, building offset maps to remove older duplicate keys while preserving the latest value",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the role of the `__consumer_offsets` topic's partition count configuration (`offsets.topic.num.partitions`)?",
+    "options": [
+      "It determines the parallelism for offset commits and consumer group coordination",
+      "It sets the maximum number of topics in the cluster",
+      "It dictates the number of ZooKeeper nodes",
+      "It limits the number of active producers"
+    ],
+    "correctAnswer": "It determines the parallelism for offset commits and consumer group coordination",
+    "topic": "Consumers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the exact implication of `compression.type=producer`?",
+    "options": [
+      "The producer compresses record batches, and brokers store them without re-compressing, saving CPU cycles",
+      "Brokers compress all incoming uncompressed messages",
+      "Consumers compress data before committing offsets",
+      "ZooKeeper compresses metadata"
+    ],
+    "correctAnswer": "The producer compresses record batches, and brokers store them without re-compressing, saving CPU cycles",
+    "topic": "Producers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is a Kafka Connect Worker?",
+    "options": [
+      "A separate process instance (distributed or standalone) that executes connector and task plugins",
+      "A broker thread handling consumer requests",
+      "A stream processing task",
+      "A ZooKeeper synchronization node"
+    ],
+    "correctAnswer": "A separate process instance (distributed or standalone) that executes connector and task plugins",
+    "topic": "Kafka Connect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "How does Kafka Connect Distributed mode achieve fault tolerance and scalability?",
+    "options": [
+      "By storing connector configurations and task states in internal Kafka topics (`config.storage.topic`, `offset.storage.topic`, `status.storage.topic`)",
+      "By using an external MySQL database",
+      "By relying on ZooKeeper znodes exclusively",
+      "By using peer-to-peer UDP heartbeats"
+    ],
+    "correctAnswer": "By storing connector configurations and task states in internal Kafka topics (`config.storage.topic`, `offset.storage.topic`, `status.storage.topic`)",
+    "topic": "Kafka Connect",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the function of the `max.poll.records` configuration in a Kafka consumer?",
+    "options": [
+      "Controls the maximum number of records returned in a single call to `poll()`, helping manage processing time and prevent rebalance timeouts",
+      "Sets the maximum number of consumer groups allowed",
+      "Limits total bytes fetched across all topics",
+      "Sets the commit frequency"
+    ],
+    "correctAnswer": "Controls the maximum number of records returned in a single call to `poll()`, helping manage processing time and prevent rebalance timeouts",
+    "topic": "Consumers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kafka",
+    "question": "What is the purpose of `broker.rack` awareness in Kafka cluster deployments?",
+    "options": [
+      "To distribute partition replicas across different physical racks or availability zones for high availability and fault tolerance",
+      "To optimize CPU cooling fan speeds",
+      "To manage rack-mount server IP addresses",
+      "To prioritize low-latency consumer reading"
+    ],
+    "correctAnswer": "To distribute partition replicas across different physical racks or availability zones for high availability and fault tolerance",
+    "topic": "Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

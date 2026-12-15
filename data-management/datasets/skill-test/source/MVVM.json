@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "MVVM",
+    "question": "What does MVVM stand for?",
+    "options": [
+      "Model View ViewModel",
+      "Model View VirtualMachine",
+      "Module View ViewModel",
+      "Model Visual VectorMachine"
+    ],
+    "correctAnswer": "Model View ViewModel",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Which component in MVVM is responsible for maintaining the state of the UI?",
+    "options": [
+      "Model",
+      "View",
+      "ViewModel",
+      "Controller"
+    ],
+    "correctAnswer": "ViewModel",
+    "topic": "ViewModel",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the primary role of the Model in MVVM?",
+    "options": [
+      "Rendering UI elements",
+      "Handling business logic and data",
+      "Binding data to the view",
+      "Managing user touch events"
+    ],
+    "correctAnswer": "Handling business logic and data",
+    "topic": "Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What does the View typically represent in MVVM?",
+    "options": [
+      "The database schema",
+      "The UI components like activities, fragments, or windows",
+      "The network layer",
+      "The unit tests"
+    ],
+    "correctAnswer": "The UI components like activities, fragments, or windows",
+    "topic": "View",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Which mechanism is commonly used to connect the ViewModel to the View in MVVM?",
+    "options": [
+      "Data Binding / Observers",
+      "Direct method calls",
+      "Global variables",
+      "Static inheritance"
+    ],
+    "correctAnswer": "Data Binding / Observers",
+    "topic": "Data Binding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "In MVVM, should the View have a direct reference to the Model?",
+    "options": [
+      "Yes, always",
+      "No, it should interact primarily through the ViewModel",
+      "Only for read-only operations",
+      "Yes, to update the database directly"
+    ],
+    "correctAnswer": "No, it should interact primarily through the ViewModel",
+    "topic": "Architecture Principles",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Which of the following is a key benefit of using MVVM?",
+    "options": [
+      "Tight coupling between UI and business logic",
+      "Improved testability of UI logic",
+      "Increased code duplication",
+      "Elimination of asynchronous programming"
+    ],
+    "correctAnswer": "Improved testability of UI logic",
+    "topic": "Benefits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Which Android Architecture Component is often used to implement a ViewModel that survives configuration changes?",
+    "options": [
+      "android.arch.lifecycle.ViewModel",
+      "android.widget.ListView",
+      "android.app.IntentService",
+      "android.content.SharedPreferences"
+    ],
+    "correctAnswer": "android.arch.lifecycle.ViewModel",
+    "topic": "Android Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What happens to a standard ViewModel instance when a device rotates and the Activity is destroyed and recreated?",
+    "options": [
+      "It is destroyed and garbage collected",
+      "It survives the configuration change",
+      "It throws a NullPointerException",
+      "It resets all its variables to default"
+    ],
+    "correctAnswer": "It survives the configuration change",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Which class is typically used to hold observable data that respects the lifecycle of a View in Android MVVM?",
+    "options": [
+      "ArrayList",
+      "LiveData",
+      "HashMap",
+      "String"
+    ],
+    "correctAnswer": "LiveData",
+    "topic": "LiveData",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Can a ViewModel in Android contain references to Android context like Views or Activities?",
+    "options": [
+      "Yes, it is recommended",
+      "No, doing so can cause memory leaks",
+      "Only if it is a Fragment context",
+      "Yes, but only in release builds"
+    ],
+    "correctAnswer": "No, doing so can cause memory leaks",
+    "topic": "Memory Leaks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Which design pattern is MVVM an evolution of?",
+    "options": [
+      "MVC (Model-View-Controller)",
+      "Singleton",
+      "Factory",
+      "Adapter"
+    ],
+    "correctAnswer": "MVC (Model-View-Controller)",
+    "topic": "Architecture History",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the direction of dependency in a strict MVVM architecture?",
+    "options": [
+      "View -> ViewModel -> Model",
+      "Model -> ViewModel -> View",
+      "ViewModel -> View -> Model",
+      "View -> Model -> ViewModel"
+    ],
+    "correctAnswer": "View -> ViewModel -> Model",
+    "topic": "Dependencies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Which component handles user actions (like button clicks) by forwarding them to the appropriate logic?",
+    "options": [
+      "View passes it to ViewModel",
+      "Model processes it directly",
+      "Database intercepts it",
+      "Compiler handles it"
+    ],
+    "correctAnswer": "View passes it to ViewModel",
+    "topic": "Event Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Why is MVVM well-suited for modern reactive programming frameworks?",
+    "options": [
+      "It relies purely on callback hell",
+      "It uses streams and observables to update the UI automatically",
+      "It completely removes asynchronous code",
+      "It restricts data flow to single threads"
+    ],
+    "correctAnswer": "It uses streams and observables to update the UI automatically",
+    "topic": "Reactive Programming",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "How does LiveData differ from a standard Java/Kotlin list or variable regarding lifecycle awareness?",
+    "options": [
+      "LiveData notifies observers only when they are in an active lifecycle state",
+      "LiveData automatically deletes data from a database",
+      "LiveData runs strictly on the main thread without exception",
+      "LiveData requires manual unsubscription in every onDestroy method"
+    ],
+    "correctAnswer": "LiveData notifies observers only when they are in an active lifecycle state",
+    "topic": "LiveData",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "If an Android ViewModel needs access to the Application context (e.g., for system services), which subclass should be used?",
+    "options": [
+      "AndroidViewModel",
+      "BaseViewModel",
+      "ContextViewModel",
+      "ApplicationViewModel"
+    ],
+    "correctAnswer": "AndroidViewModel",
+    "topic": "ViewModel",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the primary purpose of Kotlin Coroutines within a ViewModel?",
+    "options": [
+      "To perform background operations without blocking the main UI thread",
+      "To replace the layout XML files",
+      "To bind UI widgets directly to SQL queries",
+      "To enforce strict encapsulation of private variables"
+    ],
+    "correctAnswer": "To perform background operations without blocking the main UI thread",
+    "topic": "Coroutines",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the recommended approach to expose mutable data from a ViewModel to the View while keeping it read-only externally?",
+    "options": [
+      "Expose a private MutableLiveData/StateFlow and a public immutable LiveData/StateFlow",
+      "Make all variables public with internal setters",
+      "Use static variables for all shared state",
+      "Avoid encapsulation entirely"
+    ],
+    "correctAnswer": "Expose a private MutableLiveData/StateFlow and a public immutable LiveData/StateFlow",
+    "topic": "Encapsulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What problem does the SingleLiveEvent or SharedFlow pattern typically solve in MVVM?",
+    "options": [
+      "Preventing UI navigation or toast events from re-triggering upon configuration changes (re-emission)",
+      "Allowing database queries to run on the main thread",
+      "Forcing fragments to share memory spaces",
+      "Disabling garbage collection in ViewModels"
+    ],
+    "correctAnswer": "Preventing UI navigation or toast events from re-triggering upon configuration changes (re-emission)",
+    "topic": "Events",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "In Jetpack Compose paired with MVVM, what typically replaces LiveData as the state holder?",
+    "options": [
+      "State<T> and SnapshotState",
+      "CursorLoader",
+      "AsyncTask",
+      "BroadcastReceiver"
+    ],
+    "correctAnswer": "State<T> and SnapshotState",
+    "topic": "Jetpack Compose",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Why should business logic reside in the ViewModel rather than the View (Activity/Fragment)?",
+    "options": [
+      "Activities and Fragments have lifecycle constraints and are tightly coupled to the UI framework, making them hard to unit test",
+      "ViewModels have infinite memory capacity",
+      "The compiler blocks business logic inside Activities",
+      "Models cannot communicate directly with Activities"
+    ],
+    "correctAnswer": "Activities and Fragments have lifecycle constraints and are tightly coupled to the UI framework, making them hard to unit test",
+    "topic": "Testability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is `viewModelScope` in Android development?",
+    "options": [
+      "A CoroutineScope bound to the ViewModel's lifecycle that automatically cancels jobs when the ViewModel is cleared",
+      "A global scope that persists across app launches",
+      "A scope used exclusively for database transactions",
+      "A debugging tool for tracking memory leaks"
+    ],
+    "correctAnswer": "A CoroutineScope bound to the ViewModel's lifecycle that automatically cancels jobs when the ViewModel is cleared",
+    "topic": "Coroutines",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "How do repositories fit into the MVVM architecture?",
+    "options": [
+      "They act as a single source of truth, abstracting data sources (network, database) away from the ViewModel",
+      "They replace the View entirely",
+      "They handle XML layout inflation",
+      "They manage UI animations"
+    ],
+    "correctAnswer": "They act as a single source of truth, abstracting data sources (network, database) away from the ViewModel",
+    "topic": "Repository Pattern",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is two-way data binding, and when should it be used cautiously?",
+    "options": [
+      "Changes in the UI update the ViewModel and vice versa; it can make debugging complex data flows difficult if overused",
+      "Data flows only from Model to View; it should be used for read-only texts",
+      "Data flows only from View to Database; it causes compile errors",
+      "It binds two separate Views to a single database"
+    ],
+    "correctAnswer": "Changes in the UI update the ViewModel and vice versa; it can make debugging complex data flows difficult if overused",
+    "topic": "Data Binding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "When unit testing a ViewModel that uses LiveData, why is `InstantTaskExecutorRule` often required in JUnit tests?",
+    "options": [
+      "It swaps the background executor with a synchronous one so LiveData updates happen instantly on the main thread during tests",
+      "It increases the test execution speed by 10x",
+      "It mocks network requests automatically",
+      "It prevents memory leaks in the test runner"
+    ],
+    "correctAnswer": "It swaps the background executor with a synchronous one so LiveData updates happen instantly on the main thread during tests",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the difference between `LiveData.setValue()` and `LiveData.postValue()`?",
+    "options": [
+      "setValue must be called from the main thread, while postValue can be called from a background thread",
+      "postValue is synchronous, while setValue is asynchronous",
+      "setValue works only in fragments, while postValue works in activities",
+      "There is no difference; they are aliases"
+    ],
+    "correctAnswer": "setValue must be called from the main thread, while postValue can be called from a background thread",
+    "topic": "LiveData",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "How does SavedStateHandle assist the ViewModel?",
+    "options": [
+      "It allows the ViewModel to retain and restore state across process death (when the OS kills the app in the background)",
+      "It saves data permanently to a local SQLite database",
+      "It handles network caching automatically",
+      "It manages fragment backstack navigation"
+    ],
+    "correctAnswer": "It allows the ViewModel to retain and restore state across process death (when the OS kills the app in the background)",
+    "topic": "SavedStateHandle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is a common architectural smell or anti-pattern in MVVM?",
+    "options": [
+      "Passing View references (like Context or UI widgets) directly into the ViewModel",
+      "Using repositories to fetch network data",
+      "Keeping LiveData private and immutable",
+      "Writing unit tests for ViewModels"
+    ],
+    "correctAnswer": "Passing View references (like Context or UI widgets) directly into the ViewModel",
+    "topic": "Anti-Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "How does StateFlow differ from LiveData?",
+    "options": [
+      "StateFlow is part of Kotlin Coroutines, requires an initial value, and is not inherently lifecycle-aware without extensions",
+      "StateFlow is exclusive to Android UI widgets and cannot be tested",
+      "LiveData supports backpressure while StateFlow does not",
+      "StateFlow automatically runs on the main thread"
+    ],
+    "correctAnswer": "StateFlow is part of Kotlin Coroutines, requires an initial value, and is not inherently lifecycle-aware without extensions",
+    "topic": "StateFlow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "When utilizing Kotlin Coroutines in a ViewModel, what is the core reason for using `withContext(Dispatchers.IO)` inside a suspending function instead of launching a new coroutine via `viewModelScope.launch(Dispatchers.IO)`?",
+    "options": [
+      "`withContext` switches the dispatcher within the current coroutine sequence and suspends until completion, preserving sequential control flow and caller safety",
+      "`withContext` creates a persistent background thread that never dies",
+      "`viewModelScope.launch` causes a memory leak if not canceled manually",
+      "`withContext` bypasses the main thread restrictions entirely without suspending"
+    ],
+    "correctAnswer": "`withContext` switches the dispatcher within the current coroutine sequence and suspends until completion, preserving sequential control flow and caller safety",
+    "topic": "Coroutines",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "How do you properly collect a Kotlin `StateFlow` or `SharedFlow` from a Lifecycle-aware Android View (Fragment/Activity) to prevent memory leaks when the app moves to the background?",
+    "options": [
+      "Using `lifecycleScope.launch` combined with `repeatOnLifecycle(Lifecycle.State.STARTED)`",
+      "Calling `flow.collect()` directly in `onCreate()`",
+      "Using global static event buses",
+      "Attaching an `Observer` object directly to the Flow"
+    ],
+    "correctAnswer": "Using `lifecycleScope.launch` combined with `repeatOnLifecycle(Lifecycle.State.STARTED)`",
+    "topic": "Lifecycle",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "In a complex MVVM application with multi-module architecture, how should feature modules communicate navigation events without creating tight coupling or circular dependencies between ViewModels?",
+    "options": [
+      "Using a shared Navigation component combined with a centralized event dispatcher orDeeplink/Router pattern",
+      "Having ViewModels hold direct references to other feature activities",
+      "Making all ViewModels inherit from a single global base class",
+      "Using static global variables in the Model layer"
+    ],
+    "correctAnswer": "Using a shared Navigation component combined with a centralized event dispatcher orDeeplink/Router pattern",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the precise underlying mechanism that allows a `ViewModel` instance to survive configuration changes like screen rotation?",
+    "options": [
+      "ViewModels are retained by a non-UI `Fragment` retained across configurations managed by the `FragmentManager` behind the scenes",
+      "The operating system serializes the ViewModel into disk storage automatically",
+      "The garbage collector is instructed to ignore ViewModel references during activity teardown",
+      "The AndroidManifest.xml file marks the ViewModel as persistent"
+    ],
+    "correctAnswer": "ViewModels are retained by a non-UI `Fragment` retained across configurations managed by the `FragmentManager` behind the scenes",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "When implementing Dependency Injection (e.g., Hilt) in an MVVM architecture, how do you provide a custom `SavedStateHandle` along with other injected dependencies to a `ViewModel`?",
+    "options": [
+      "Annotate the ViewModel constructor with `@HiltViewModel` and use `@AssistedInject` or let Hilt automatically handle `SavedStateHandle` as a constructor parameter",
+      "Pass the SavedStateHandle manually through the XML layout file",
+      "Instantiate the ViewModel using the `new` keyword inside the Activity",
+      "Use a global singleton factory provider"
+    ],
+    "correctAnswer": "Annotate the ViewModel constructor with `@HiltViewModel` and use `@AssistedInject` or let Hilt automatically handle `SavedStateHandle` as a constructor parameter",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the primary architectural drawback of placing business logic or complex data transformations (like sorting/filtering large lists) directly inside the View (Activity/Fragment) instead of the ViewModel?",
+    "options": [
+      "It tightly couples UI rendering with data manipulation, rendering the logic untestable via standard JVM unit tests and fragile during lifecycle recreation",
+      "It causes immediate compile-time errors in the Kotlin compiler",
+      "It prevents the app from utilizing XML data binding",
+      "It forces the application to run on a single CPU core"
+    ],
+    "correctAnswer": "It tightly couples UI rendering with data manipulation, rendering the logic untestable via standard JVM unit tests and fragile during lifecycle recreation",
+    "topic": "Architecture Principles",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "When writing unit tests for a ViewModel that launches coroutines on custom Dispatchers (e.g., `Dispatchers.IO`), what testing utility is essential to prevent `Module with main dispatcher not found` errors and control test execution?",
+    "options": [
+      "`Dispatchers.setMain()` and `UnconfinedTestDispatcher` / `StandardTestDispatcher` from `kotlinx-coroutines-test`",
+      "`Thread.sleep()`",
+      "`InstantTaskExecutorRule`",
+      "`Mockito.mockStatic()`"
+    ],
+    "correctAnswer": "`Dispatchers.setMain()` and `UnconfinedTestDispatcher` / `StandardTestDispatcher` from `kotlinx-coroutines-test`",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "In the context of reactive MVVM state management, what is the risk of using a `SharedFlow` with `replay = 0` for UI state representation, as opposed to a `StateFlow`?",
+    "options": [
+      "New observers (such as a View re-attaching after rotation) will miss the current state value until a new emission occurs",
+      "It will cause an infinite loop of emissions",
+      "It automatically caches all historical values causing memory bloat",
+      "It forces all emissions to run strictly on the main thread"
+    ],
+    "correctAnswer": "New observers (such as a View re-attaching after rotation) will miss the current state value until a new emission occurs",
+    "topic": "StateManagement",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "How does the Repository pattern in an advanced MVVM stack handle offline-first synchronization using Room and Retrofit?",
+    "options": [
+      "By returning a reactive stream (Flow/LiveData) sourced directly from the local database, while independently triggering network fetches to update the local database asynchronously",
+      "By throwing an exception whenever the network is unavailable",
+      "By forcing the UI to query the network directly and fallback to local storage on failure",
+      "By deleting the local database every time an API call succeeds"
+    ],
+    "correctAnswer": "By returning a reactive stream (Flow/LiveData) sourced directly from the local database, while independently triggering network fetches to update the local database asynchronously",
+    "topic": "Repository Pattern",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "What is the precise issue known as the 'Livedata double-emission bug' or event re-delivery problem during configuration changes, and how can it be mitigated?",
+    "options": [
+      "A LiveData holder retains its last emitted value upon configuration change, re-delivering UI events like Navigations; mitigated using wrapper classes like `Event` or migrating to Kotlin `Channel`/`SharedFlow` for one-off events",
+      "LiveData drops all values when rotated, requiring manual database restoration",
+      "LiveData executes duplicate network requests on every lifecycle resume",
+      "LiveData leaks the Activity context during rotation"
+    ],
+    "correctAnswer": "A LiveData holder retains its last emitted value upon configuration change, re-delivering UI events like Navigations; mitigated using wrapper classes like `Event` or migrating to Kotlin `Channel`/`SharedFlow` for one-off events",
+    "topic": "LiveData",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "When implementing pagination in an MVVM architecture using Paging 3, what is the role of `PagingData` streams exposed by the ViewModel?",
+    "options": [
+      "They provide a reactive, immutable stream of paged data that handles in-memory caching, load states, and retry mechanisms automatically for the UI",
+      "They require the ViewModel to manually calculate SQL pagination offsets and limits",
+      "They replace the RecyclerView adapter entirely",
+      "They bypass the repository layer to query remote APIs synchronously"
+    ],
+    "correctAnswer": "They provide a reactive, immutable stream of paged data that handles in-memory caching, load states, and retry mechanisms automatically for the UI",
+    "topic": "Pagination",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "Why is exposing a `MutableStateFlow` directly as a public property in a ViewModel considered an encapsulation violation?",
+    "options": [
+      "Any external class (like the View) could invoke `.value = ...` or `.emit()`, mutating the state directly and bypassing ViewModel business logic rules",
+      "It prevents the UI from observing state changes",
+      "It causes compile errors in XML data binding layouts",
+      "It prevents garbage collection of the ViewModel"
+    ],
+    "correctAnswer": "Any external class (like the View) could invoke `.value = ...` or `.emit()`, mutating the state directly and bypassing ViewModel business logic rules",
+    "topic": "Encapsulation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "In advanced reactive MVVM setups, what is the difference in handling error states between using `Result<T>` wrapper classes inside flows versus handling exceptions via `CoroutineExceptionHandler`?",
+    "options": [
+      "`Result<T>` encapsulates success and error states cleanly as domain data emitted down the stream, whereas `CoroutineExceptionHandler` only catches uncaught exceptions at the coroutine root and typically terminates the scope",
+      "`CoroutineExceptionHandler` prevents network requests from failing, while `Result<T>` cancels coroutines",
+      "There is no functional difference; they compile to the exact same bytecode",
+      "`Result<T>` causes memory leaks in ViewModels"
+    ],
+    "correctAnswer": "`Result<T>` encapsulates success and error states cleanly as domain data emitted down the stream, whereas `CoroutineExceptionHandler` only catches uncaught exceptions at the coroutine root and typically terminates the scope",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "How does `ViewModelStoreOwner` manage the lifecycle and scoping of `ViewModel` instances across Activities and Fragments?",
+    "options": [
+      "It provides a `ViewModelStore` that retains ViewModel instances during configuration changes and clears them via `onCleared()` only when the associated Activity or Fragment is permanently finished/destroyed",
+      "It stores ViewModels in a global static map that never gets cleared",
+      "It automatically destroys ViewModels whenever an app goes to the background",
+      "It links ViewModels directly to the application process lifecycle"
+    ],
+    "correctAnswer": "It provides a `ViewModelStore` that retains ViewModel instances during configuration changes and clears them via `onCleared()` only when the associated Activity or Fragment is permanently finished/destroyed",
+    "topic": "ViewModelStoreOwner",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MVVM",
+    "question": "When designing a unidirectional data flow (UDF) in MVVM (common in modern MVI/MVVM hybrids), how does the View interact with the ViewModel?",
+    "options": [
+      "The View dispatches immutable user intent/action objects to the ViewModel, which processes them and emits a new immutable UI state back",
+      "The View directly modifies private fields inside the Model",
+      "The ViewModel calls methods on the View to request data input",
+      "The View and ViewModel share a mutable data structure that both modify simultaneously"
+    ],
+    "correctAnswer": "The View dispatches immutable user intent/action objects to the ViewModel, which processes them and emits a new immutable UI state back",
+    "topic": "Unidirectional Data Flow",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

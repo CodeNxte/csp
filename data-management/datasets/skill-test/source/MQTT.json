@@ -1,0 +1,2032 @@
+[
+  {
+    "skillName": "MQTT",
+    "question": "What does MQTT stand for?",
+    "options": [
+      "Message Queue Telemetry Transport",
+      "Multicast Queue Transfer Technology",
+      "Machine Quality Text Transfer",
+      "Messaging Question Telemetry Technology"
+    ],
+    "correctAnswer": "Message Queue Telemetry Transport",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which network protocol does MQTT typically run on top of?",
+    "options": [
+      "UDP",
+      "TCP/IP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": "TCP/IP",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the default unencrypted port for MQTT?",
+    "options": [
+      "80",
+      "443",
+      "1883",
+      "8883"
+    ],
+    "correctAnswer": "1883",
+    "topic": "Ports",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the default encrypted (TLS/SSL) port for MQTT?",
+    "options": [
+      "1883",
+      "8883",
+      "8080",
+      "8443"
+    ],
+    "correctAnswer": "8883",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which design pattern is primarily used in MQTT?",
+    "options": [
+      "Request-Response",
+      "Publish-Subscribe",
+      "Peer-to-Peer",
+      "Client-Server polling"
+    ],
+    "correctAnswer": "Publish-Subscribe",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is an MQTT client that sends messages called?",
+    "options": [
+      "Publisher",
+      "Subscriber",
+      "Broker",
+      "Gateway"
+    ],
+    "correctAnswer": "Publisher",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is an MQTT client that receives messages called?",
+    "options": [
+      "Publisher",
+      "Subscriber",
+      "Broker",
+      "Listener"
+    ],
+    "correctAnswer": "Subscriber",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the central server in an MQTT network called?",
+    "options": [
+      "Router",
+      "Broker",
+      "Hub",
+      "Coordinator"
+    ],
+    "correctAnswer": "Broker",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How are MQTT topics structured?",
+    "options": [
+      "XML format",
+      "JSON objects",
+      "Hierarchical strings separated by slashes",
+      "Flat key-value pairs"
+    ],
+    "correctAnswer": "Hierarchical strings separated by slashes",
+    "topic": "Topics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which character is used as the level separator in MQTT topics?",
+    "options": [
+      ".",
+      "/",
+      "\\",
+      "-"
+    ],
+    "correctAnswer": "/",
+    "topic": "Topics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the maximum size of an MQTT fixed header?",
+    "options": [
+      "1 byte",
+      "2 bytes",
+      "5 bytes",
+      "10 bytes"
+    ],
+    "correctAnswer": "5 bytes",
+    "topic": "Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which of the following is a valid Quality of Service (QoS) level in MQTT?",
+    "options": [
+      "QoS 3",
+      "QoS 2",
+      "QoS 5",
+      "QoS 10"
+    ],
+    "correctAnswer": "QoS 2",
+    "topic": "QoS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the QoS level that guarantees delivery at least once?",
+    "options": [
+      "QoS 0",
+      "QoS 1",
+      "QoS 2",
+      "QoS 3"
+    ],
+    "correctAnswer": "QoS 1",
+    "topic": "QoS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the QoS level that guarantees delivery exactly once?",
+    "options": [
+      "QoS 0",
+      "QoS 1",
+      "QoS 2",
+      "QoS 3"
+    ],
+    "correctAnswer": "QoS 2",
+    "topic": "QoS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the QoS level known as 'at most once'?",
+    "options": [
+      "QoS 0",
+      "QoS 1",
+      "QoS 2",
+      "QoS -1"
+    ],
+    "correctAnswer": "QoS 0",
+    "topic": "QoS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which MQTT packet is sent by a client to connect to a broker?",
+    "options": [
+      "CONNACK",
+      "CONNECT",
+      "PUBLISH",
+      "SUBSCRIBE"
+    ],
+    "correctAnswer": "CONNECT",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which MQTT packet acknowledges a connection request?",
+    "options": [
+      "CONNECT",
+      "CONNACK",
+      "ACK",
+      "PUBACK"
+    ],
+    "correctAnswer": "CONNACK",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which MQTT packet does a client send to disconnect gracefully?",
+    "options": [
+      "QUIT",
+      "EXIT",
+      "DISCONNECT",
+      "CLOSE"
+    ],
+    "correctAnswer": "DISCONNECT",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which character represents the single-level wildcard in MQTT?",
+    "options": [
+      "#",
+      "+",
+      "*",
+      "?"
+    ],
+    "correctAnswer": "+",
+    "topic": "Wildcards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which character represents the multi-level wildcard in MQTT?",
+    "options": [
+      "#",
+      "+",
+      "*",
+      "..."
+    ],
+    "correctAnswer": "#",
+    "topic": "Wildcards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is a retained message in MQTT?",
+    "options": [
+      "A message stored on the client disk",
+      "The last known good message stored by the broker for a topic",
+      "A message sent with QoS 2",
+      "A message that never expires"
+    ],
+    "correctAnswer": "The last known good message stored by the broker for a topic",
+    "topic": "Retained Messages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is a Will message (Last Will and Testament) used for?",
+    "options": [
+      "To update the client firmware",
+      "To notify other clients if a client disconnects ungracefully",
+      "To store client credentials securely",
+      "To schedule future message publishing"
+    ],
+    "correctAnswer": "To notify other clients if a client disconnects ungracefully",
+    "topic": "LWT",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which MQTT version introduced properties and reason codes?",
+    "options": [
+      "MQTT 3.1",
+      "MQTT 3.1.1",
+      "MQTT 5.0",
+      "MQTT 4.0"
+    ],
+    "correctAnswer": "MQTT 5.0",
+    "topic": "Versions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the purpose of the MQTT ping mechanism (PINGREQ / PINGRESP)?",
+    "options": [
+      "To measure network bandwidth",
+      "To keep the connection alive (heartbeat)",
+      "To synchronize client clocks",
+      "To discover active brokers"
+    ],
+    "correctAnswer": "To keep the connection alive (heartbeat)",
+    "topic": "Keep Alive",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is a Client ID in MQTT?",
+    "options": [
+      "A password assigned by the broker",
+      "A unique identifier for each MQTT client connecting to a broker",
+      "The IP address of the client device",
+      "A randomly generated session token"
+    ],
+    "correctAnswer": "A unique identifier for each MQTT client connecting to a broker",
+    "topic": "Client ID",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which organization standardizes MQTT?",
+    "options": [
+      "IEEE",
+      "IETF",
+      "OASIS",
+      "W3C"
+    ],
+    "correctAnswer": "OASIS",
+    "topic": "Standardization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the primary advantage of MQTT over HTTP for IoT?",
+    "options": [
+      "Higher throughput for large files",
+      "Lower overhead and power consumption",
+      "Better encryption support",
+      "Built-in relational database storage"
+    ],
+    "correctAnswer": "Lower overhead and power consumption",
+    "topic": "Advantages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Can an MQTT topic name contain spaces?",
+    "options": [
+      "Yes, always",
+      "No, spaces are invalid in MQTT topics",
+      "Only if escaped with backslashes",
+      "Only in MQTT 5.0"
+    ],
+    "correctAnswer": "No, spaces are invalid in MQTT topics",
+    "topic": "Topics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What happens when a new subscriber connects to a topic that has a retained message?",
+    "options": [
+      "The subscriber receives an error",
+      "The subscriber immediately receives the retained message",
+      "The subscriber must wait for the next publish event",
+      "The broker drops the retained message"
+    ],
+    "correctAnswer": "The subscriber immediately receives the retained message",
+    "topic": "Retained Messages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which of these is a popular open-source MQTT broker?",
+    "options": [
+      "Apache Kafka",
+      "Mosquitto",
+      "RabbitMQ",
+      "Redis"
+    ],
+    "correctAnswer": "Mosquitto",
+    "topic": "Brokers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the minimum length of an MQTT fixed header?",
+    "options": [
+      "1 byte",
+      "2 bytes",
+      "3 bytes",
+      "4 bytes"
+    ],
+    "correctAnswer": "2 bytes",
+    "topic": "Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which MQTT control packet is sent by a subscriber to subscribe to topics?",
+    "options": [
+      "SUBACK",
+      "SUBSCRIBE",
+      "REGISTER",
+      "LISTEN"
+    ],
+    "correctAnswer": "SUBSCRIBE",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What packet does the broker return after a successful subscription request?",
+    "options": [
+      "SUBSCRIBE",
+      "SUBACK",
+      "PUBACK",
+      "CONNACK"
+    ],
+    "correctAnswer": "SUBACK",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the typical use case for MQTT?",
+    "options": [
+      "Streaming 4K video",
+      "Industrial IoT and sensor data telemetry",
+      "Relational database replication",
+      "Web browsing"
+    ],
+    "correctAnswer": "Industrial IoT and sensor data telemetry",
+    "topic": "Use Cases",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Are MQTT topics case-sensitive?",
+    "options": [
+      "No",
+      "Yes",
+      "Only on Linux brokers",
+      "Only in MQTT 3.1"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Topics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What does a Clean Session flag set to true mean?",
+    "options": [
+      "The broker deletes all subscriptions and queued messages when the client disconnects",
+      "The client clears its local cache",
+      "The broker deletes old log files",
+      "The connection is encrypted"
+    ],
+    "correctAnswer": "The broker deletes all subscriptions and queued messages when the client disconnects",
+    "topic": "Sessions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which field in the CONNECT packet specifies the maximum time a client can go without communication?",
+    "options": [
+      "Timeout Interval",
+      "Keep Alive timer",
+      "Heartbeat Period",
+      "Ping Limit"
+    ],
+    "correctAnswer": "Keep Alive timer",
+    "topic": "Keep Alive",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Can a single MQTT client be both a publisher and a subscriber?",
+    "options": [
+      "No",
+      "Yes",
+      "Only in MQTT 5.0",
+      "Only with QoS 2"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What happens if a client publishes a message to a topic with no current subscribers and retain=false?",
+    "options": [
+      "The message is queued indefinitely",
+      "The message is discarded by the broker",
+      "The broker returns an error",
+      "The broker stores it as a retained message"
+    ],
+    "correctAnswer": "The message is discarded by the broker",
+    "topic": "Publishing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which packet confirms receipt of a QoS 1 message from a publisher?",
+    "options": [
+      "PUBREC",
+      "PUBACK",
+      "PUBCOMP",
+      "PUBREL"
+    ],
+    "correctAnswer": "PUBACK",
+    "topic": "QoS",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the name of the lightweight binary encoding format often used for payload in MQTT?",
+    "options": [
+      "HTML",
+      "JSON",
+      "Protocol Buffers or plain text/JSON",
+      "SQL"
+    ],
+    "correctAnswer": "Protocol Buffers or plain text/JSON",
+    "topic": "Payload",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which flag in the PUBLISH packet indicates that the message has been sent previously?",
+    "options": [
+      "Retain flag",
+      "Dup flag",
+      "QoS flag",
+      "Will flag"
+    ],
+    "correctAnswer": "Dup flag",
+    "topic": "Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is an MQTT Bridge?",
+    "options": [
+      "A physical network cable",
+      "A mechanism to connect two or more MQTT brokers together",
+      "A web browser plugin",
+      "A hardware encryption chip"
+    ],
+    "correctAnswer": "A mechanism to connect two or more MQTT brokers together",
+    "topic": "Bridging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which of these is a valid MQTT topic filter?",
+    "options": [
+      "sensors/+/temperature",
+      "sensors/temp/#/reading",
+      "sensors/#/room1",
+      "sensors/temperature+"
+    ],
+    "correctAnswer": "sensors/+/temperature",
+    "topic": "Wildcards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the primary function of an MQTT broker?",
+    "options": [
+      "Generating sensor data",
+      "Routing and distributing messages from publishers to subscribers",
+      "Encrypting hard drives",
+      "Compiling client code"
+    ],
+    "correctAnswer": "Routing and distributing messages from publishers to subscribers",
+    "topic": "Broker",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which protocol feature allows clients to authenticate with the broker?",
+    "options": [
+      "Username and Password fields in the CONNECT packet",
+      "MAC address filtering",
+      "SSL certificates only",
+      "HTTP Basic Auth headers"
+    ],
+    "correctAnswer": "Username and Password fields in the CONNECT packet",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Can you use wildcards when publishing a message?",
+    "options": [
+      "Yes, in all levels",
+      "No, wildcards are only allowed in subscriptions",
+      "Yes, but only the # wildcard",
+      "Only in MQTT 5.0"
+    ],
+    "correctAnswer": "No, wildcards are only allowed in subscriptions",
+    "topic": "Wildcards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What does a SUBACK packet contain to indicate success or failure for each subscription?",
+    "options": [
+      "Return codes / Reason codes",
+      "HTTP status codes",
+      "Plain text error messages",
+      "SSL fingerprints"
+    ],
+    "correctAnswer": "Return codes / Reason codes",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which MQTT packet is sent by a client to request unsubscription from topics?",
+    "options": [
+      "UNSUB",
+      "UNSUBSCRIBE",
+      "DELETE",
+      "REMOVE"
+    ],
+    "correctAnswer": "UNSUBSCRIBE",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What packet is sent by the broker to acknowledge an UNSUBSCRIBE command?",
+    "options": [
+      "UNSUBACK",
+      "ACK",
+      "UNSUBSCRIBE",
+      "CONFIRM"
+    ],
+    "correctAnswer": "UNSUBACK",
+    "topic": "Control Packets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In the MQTT 4-step handshake for QoS 2, what is the second packet sent by the receiver?",
+    "options": [
+      "PUBACK",
+      "PUBREC",
+      "PUBREL",
+      "PUBCOMP"
+    ],
+    "correctAnswer": "PUBREC",
+    "topic": "QoS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In the MQTT QoS 2 handshake, what is the third packet sent by the sender?",
+    "options": [
+      "PUBACK",
+      "PUBREC",
+      "PUBREL",
+      "PUBCOMP"
+    ],
+    "correctAnswer": "PUBREL",
+    "topic": "QoS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In the MQTT QoS 2 handshake, what is the final packet sent by the receiver to complete the transaction?",
+    "options": [
+      "PUBACK",
+      "PUBREC",
+      "PUBREL",
+      "PUBCOMP"
+    ],
+    "correctAnswer": "PUBCOMP",
+    "topic": "QoS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does MQTT handle the Remaining Length field in variable byte integer encoding?",
+    "options": [
+      "Fixed 4 bytes",
+      "1 to 4 bytes using continuation bits",
+      "Always 2 bytes",
+      "Variable up to 8 bytes"
+    ],
+    "correctAnswer": "1 to 4 bytes using continuation bits",
+    "topic": "Packets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the maximum possible value of the Remaining Length field in an MQTT packet?",
+    "options": [
+      "65,535 bytes",
+      "268,435,455 bytes",
+      "4,294,967,295 bytes",
+      "1,024,102 bytes"
+    ],
+    "correctAnswer": "268,435,455 bytes",
+    "topic": "Packets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the primary purpose of MQTT Session Expiry Interval introduced in MQTT 5.0?",
+    "options": [
+      "To limit connection duration",
+      "To allow session state to be retained by the broker even after a disconnect for a specified time",
+      "To expire retained messages automatically",
+      "To force password resets"
+    ],
+    "correctAnswer": "To allow session state to be retained by the broker even after a disconnect for a specified time",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is Topic Alias in MQTT 5.0?",
+    "options": [
+      "An alternative broker address",
+      "An integer ID used to replace a long topic string to reduce header size",
+      "A wildcard representation",
+      "A security token"
+    ],
+    "correctAnswer": "An integer ID used to replace a long topic string to reduce header size",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the function of User Properties in MQTT 5.0?",
+    "options": [
+      "Storing user login credentials",
+      "Allowing custom key-value metadata pairs to be passed in control packets",
+      "Defining user permission roles",
+      "Configuring broker clustering"
+    ],
+    "correctAnswer": "Allowing custom key-value metadata pairs to be passed in control packets",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What does the 'Will Delay Interval' feature in MQTT 5.0 enable?",
+    "options": [
+      "Delaying the publication of normal messages",
+      "Delaying the sending of the LWT message to allow quick reconnects without triggering alerts",
+      "Delaying the CONNECT acknowledgment",
+      "Scheduling message expiration"
+    ],
+    "correctAnswer": "Delaying the sending of the LWT message to allow quick reconnects without triggering alerts",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What happens if a client sends a SUBSCRIBE request with a QoS level higher than what the broker supports or permits?",
+    "options": [
+      "The connection is dropped immediately",
+      "The broker grants the maximum QoS level it permits in the SUBACK",
+      "The subscription is rejected with an error reason code",
+      "The message is silently dropped"
+    ],
+    "correctAnswer": "The subscription is rejected with an error reason code",
+    "topic": "QoS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which wildcard placement is invalid according to the MQTT specification?",
+    "options": [
+      "sensors/#",
+      "sensors/+/temperature",
+      "#/sensors",
+      "sensors/room1/+"
+    ],
+    "correctAnswer": "#/sensors",
+    "topic": "Wildcards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is a Shared Subscription in MQTT 5.0?",
+    "options": [
+      "A subscription shared across multiple clients for load balancing",
+      "A subscription open to the public internet",
+      "A topic accessible by multiple brokers",
+      "A subscription with read/write permissions"
+    ],
+    "correctAnswer": "A subscription shared across multiple clients for load balancing",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the syntax prefix for a Shared Subscription topic filter?",
+    "options": [
+      "$share/<group-name>/<topic>",
+      "share://<group>/<topic>",
+      "shared/<group>/<topic>",
+      "<group>/share/<topic>"
+    ],
+    "correctAnswer": "$share/<group-name>/<topic>",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does MQTT handle message delivery when a persistent client (Clean Session = false) is offline?",
+    "options": [
+      "Messages are discarded",
+      "Messages for QoS 1 and QoS 2 are queued by the broker",
+      "All messages are sent via SMS",
+      "The broker terminates the session"
+    ],
+    "correctAnswer": "Messages for QoS 1 and QoS 2 are queued by the broker",
+    "topic": "Sessions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the purpose of the Maximum Receive Maximum property in MQTT 5.0?",
+    "options": [
+      "Limits the number of concurrent QoS 1 and QoS 2 messages the client/broker can handle in flight",
+      "Limits the maximum topic length",
+      "Limits payload size",
+      "Limits number of concurrent connections"
+    ],
+    "correctAnswer": "Limits the number of concurrent QoS 1 and QoS 2 messages the client/broker can handle in flight",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What does a return code of 0x00 (Success) in a CONNACK packet signify?",
+    "options": [
+      "Connection accepted",
+      "Connection refused, bad protocol version",
+      "Connection refused, identifier rejected",
+      "Connection refused, server unavailable"
+    ],
+    "correctAnswer": "Connection accepted",
+    "topic": "Control Packets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What happens if an MQTT client sends a packet with an invalid Packet Type?",
+    "options": [
+      "The broker ignores it",
+      "The broker closes the network connection",
+      "The broker returns a PUBACK error",
+      "The packet is buffered"
+    ],
+    "correctAnswer": "The broker closes the network connection",
+    "topic": "Protocol Compliance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which of the following is true regarding MQTT topic names starting with a dollar sign ($)?",
+    "options": [
+      "They are reserved for administrative or internal broker metrics (e.g., $SYS)",
+      "They are invalid and rejected",
+      "They have higher QoS automatically",
+      "They indicate encrypted topics"
+    ],
+    "correctAnswer": "They are reserved for administrative or internal broker metrics (e.g., $SYS)",
+    "topic": "Topics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Can $SYS topics be matched by a multi-level wildcard (#) at the root level (e.g., #)?",
+    "options": [
+      "Yes, they are included by default",
+      "No, multi-level wildcards starting at the root do not match $ topics",
+      "Only if explicitly configured",
+      "Only in MQTT 3.1.1"
+    ],
+    "correctAnswer": "No, multi-level wildcards starting at the root do not match $ topics",
+    "topic": "Topics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the function of the Response Topic property in MQTT 5.0?",
+    "options": [
+      "Specifies where a request-response client should publish its reply",
+      "Specifies the broker error log topic",
+      "Specifies the client's heartbeat topic",
+      "Specifies the LWT topic"
+    ],
+    "correctAnswer": "Specifies where a request-response client should publish its reply",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the purpose of Correlation Data in MQTT 5.0 request-response patterns?",
+    "options": [
+      "To encrypt the response payload",
+      "To allow the requester to correlate a response message with the original request",
+      "To correlate broker logs",
+      "To track packet delivery time"
+    ],
+    "correctAnswer": "To allow the requester to correlate a response message with the original request",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the recommended multiplier for the Keep Alive interval when determining when to send a PINGREQ?",
+    "options": [
+      "1.0",
+      "1.5",
+      "0.75 to 1.5",
+      "2.0"
+    ],
+    "correctAnswer": "0.75 to 1.5",
+    "topic": "Keep Alive",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does WebSocket support enhance MQTT usage?",
+    "options": [
+      "Allows MQTT to run inside web browsers over HTTP/HTTPS ports",
+      "Replaces TCP with UDP",
+      "Provides hardware acceleration",
+      "Eliminates the need for a broker"
+    ],
+    "correctAnswer": "Allows MQTT to run inside web browsers over HTTP/HTTPS ports",
+    "topic": "WebSockets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is Payload Format Indicator in MQTT 5.0?",
+    "options": [
+      "A flag indicating whether the payload is UTF-8 encoded text or opaque binary data",
+      "A compression algorithm identifier",
+      "A JSON schema validator",
+      "A cryptographic signature"
+    ],
+    "correctAnswer": "A flag indicating whether the payload is UTF-8 encoded text or opaque binary data",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the role of an MQTT client library?",
+    "options": [
+      "To manage TCP connections, packet serialization, and keep-alives for developers",
+      "To act as a standalone broker",
+      "To store IoT databases",
+      "To manage SSL certificates on the server"
+    ],
+    "correctAnswer": "To manage TCP connections, packet serialization, and keep-alives for developers",
+    "topic": "Clients",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What transport layer does MQTT-SN primarily target?",
+    "options": [
+      "TCP only",
+      "UDP (such as Zigbee, UDP-based RF networks, or Bluetooth)",
+      "HTTP",
+      "WebSockets"
+    ],
+    "correctAnswer": "UDP (such as Zigbee, UDP-based RF networks, or Bluetooth)",
+    "topic": "MQTT-SN",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is topic registration in MQTT-SN?",
+    "options": [
+      "Mapping a short 2-byte Topic ID to a full topic string to save bandwidth",
+      "Registering a client with the local police",
+      "Creating a new database table",
+      "Authenticating TLS certificates"
+    ],
+    "correctAnswer": "Mapping a short 2-byte Topic ID to a full topic string to save bandwidth",
+    "topic": "MQTT-SN",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How are retained messages cleared or deleted from a broker?",
+    "options": [
+      "By restarting the broker",
+      "By publishing an empty (zero-length) message to that topic with the retain flag set to true",
+      "By sending an UNSUBSCRIBE packet",
+      "By setting QoS to 0"
+    ],
+    "correctAnswer": "By publishing an empty (zero-length) message to that topic with the retain flag set to true",
+    "topic": "Retained Messages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the behavior of the 'No Local' option in MQTT 5.0 subscriptions?",
+    "options": [
+      "Prevents the client from receiving messages that it published itself on that subscription",
+      "Blocks local network traffic",
+      "Disables local file caching",
+      "Prevents publishing to local brokers"
+    ],
+    "correctAnswer": "Prevents the client from receiving messages that it published itself on that subscription",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What does the 'Retain As Published' option in MQTT 5.0 subscriptions determine?",
+    "options": [
+      "Whether retained flags on incoming messages are preserved or stripped when forwarded to the subscriber",
+      "Whether the message is saved to disk",
+      "Whether the publisher's IP is retained",
+      "Whether QoS is preserved"
+    ],
+    "correctAnswer": "Whether retained flags on incoming messages are preserved or stripped when forwarded to the subscriber",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the purpose of the 'Retain Handling' option in MQTT 5.0 subscription options?",
+    "options": [
+      "Controls whether retained messages are sent when the subscription is established",
+      "Controls how the broker deletes retained messages",
+      "Controls disk storage limits",
+      "Controls client-side caching"
+    ],
+    "correctAnswer": "Controls whether retained messages are sent when the subscription is established",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Which of the following is true regarding multiple subscriptions to the same topic by the same client ID?",
+    "options": [
+      "They overwrite existing subscriptions and update the QoS level",
+      "They cause a broker collision error",
+      "They duplicate incoming message delivery",
+      "They are ignored"
+    ],
+    "correctAnswer": "They overwrite existing subscriptions and update the QoS level",
+    "topic": "Subscriptions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What happens if two clients connect to the same MQTT broker using the exact same Client ID with Clean Session = true?",
+    "options": [
+      "Both clients share the session seamlessly",
+      "The broker rejects the second client connection",
+      "The broker disconnects the first client",
+      "A cluster election is triggered"
+    ],
+    "correctAnswer": "The broker disconnects the first client",
+    "topic": "Sessions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the function of an MQTT bridge with topic remapping?",
+    "options": [
+      "Translating or transforming topic names as they pass between brokers",
+      "Encrypting topic payloads",
+      "Compressing packet sizes",
+      "Converting MQTT to HTTP"
+    ],
+    "correctAnswer": "Translating or transforming topic names as they pass between brokers",
+    "topic": "Bridging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In MQTT security, what is mutual TLS (mTLS)?",
+    "options": [
+      "Authentication where both the client verifies the broker and the broker verifies the client via certificates",
+      "Encryption using two separate passwords",
+      "TLS combined with OAuth2",
+      "Encrypting payload and headers separately"
+    ],
+    "correctAnswer": "Authentication where both the client verifies the broker and the broker verifies the client via certificates",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the purpose of the 'Server Reference' property in MQTT 5.0 DISCONNECT or CONNACK packets?",
+    "options": [
+      "Directs the client to connect to a different broker (load balancing or redirection)",
+      "References the server documentation URL",
+      "Points to the TLS CA certificate",
+      "Specifies the primary database server"
+    ],
+    "correctAnswer": "Directs the client to connect to a different broker (load balancing or redirection)",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is message expiry interval in MQTT 5.0?",
+    "options": [
+      "A time limit set by the publisher specifying how long the broker should store/forward a message",
+      "The timeout for TCP connection establishment",
+      "The keep-alive ping interval",
+      "The session lifetime"
+    ],
+    "correctAnswer": "A time limit set by the publisher specifying how long the broker should store/forward a message",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does the broker handle a message whose Message Expiry Interval has elapsed while sitting in an offline client's queue?",
+    "options": [
+      "It delivers it anyway with an expired flag",
+      "It deletes the message and does not deliver it",
+      "It extends the expiration automatically",
+      "It returns an error to the publisher"
+    ],
+    "correctAnswer": "It deletes the message and does not deliver it",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the maximum length of an MQTT Client ID in the MQTT 3.1.1 specification?",
+    "options": [
+      "23 UTF-8 characters",
+      "255 bytes",
+      "65,535 bytes",
+      "There is no limit"
+    ],
+    "correctAnswer": "23 UTF-8 characters",
+    "topic": "Client ID",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How did MQTT 5.0 change the Client ID length restriction?",
+    "options": [
+      "Removed the 23-character limit, allowing brokers to support up to 65,535 bytes",
+      "Reduced it to 10 characters",
+      "Made Client IDs optional entirely",
+      "Mandated UUID format"
+    ],
+    "correctAnswer": "Removed the 23-character limit, allowing brokers to support up to 65,535 bytes",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the function of the AUTH packet introduced in MQTT 5.0?",
+    "options": [
+      "Supports extended authentication exchange (e.g., Challenge-Response, OAuth, Kerberos)",
+      "Stores username and password",
+      "Performs TLS handshake",
+      "Revokes certificates"
+    ],
+    "correctAnswer": "Supports extended authentication exchange (e.g., Challenge-Response, OAuth, Kerberos)",
+    "topic": "MQTT 5.0",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What happens when a client sends an MQTT PUBLISH packet with QoS 0?",
+    "options": [
+      "The broker stores it until acknowledged",
+      "The publisher fires the message once with no acknowledgment from the broker",
+      "The broker initiates a 4-way handshake",
+      "The message is queued if the broker is busy"
+    ],
+    "correctAnswer": "The publisher fires the message once with no acknowledgment from the broker",
+    "topic": "QoS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Why might an embedded device developer choose MQTT over HTTP/REST for sensor telemetry?",
+    "options": [
+      "MQTT eliminates HTTP header overhead, reducing radio transmission time and battery drain",
+      "HTTP does not support JSON",
+      "MQTT requires less RAM for TCP stacks",
+      "HTTP requires physical serial connections"
+    ],
+    "correctAnswer": "MQTT eliminates HTTP header overhead, reducing radio transmission time and battery drain",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the role of an MQTT Gateway?",
+    "options": [
+      "Translates proprietary or non-MQTT protocols (like BLE or Zigbee) into MQTT messages for the broker",
+      "Acts as a firewall for TCP packets",
+      "Replaces the broker entirely",
+      "Manages database backups"
+    ],
+    "correctAnswer": "Translates proprietary or non-MQTT protocols (like BLE or Zigbee) into MQTT messages for the broker",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the potential issue with having thousands of clients using empty or random Client IDs with Clean Session = true?",
+    "options": [
+      "Broker memory exhaustion due to ephemeral session state tracking",
+      "Network port collision",
+      "Rapid depletion of UDP sockets",
+      "Excessive CPU usage in TLS decryption"
+    ],
+    "correctAnswer": "Broker memory exhaustion due to ephemeral session state tracking",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In a distributed MQTT broker cluster, how is session state typically synchronized across nodes?",
+    "options": [
+      "Using internal replication protocols, distributed key-value stores, or shared databases",
+      "By broadcasting every PUBLISH packet to all clients",
+      "Using DNS round-robin",
+      "It cannot be synchronized"
+    ],
+    "correctAnswer": "Using internal replication protocols, distributed key-value stores, or shared databases",
+    "topic": "Clustering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What mechanism does MQTT use at the transport layer to detect half-open TCP connections (e.g., silent network drops)?",
+    "options": [
+      "MQTT Keep Alive timer (PINGREQ/PINGRESP) and/or TCP Keep-Alive",
+      "ICMP ping packets",
+      "DNS queries",
+      "TLS session renegotiation"
+    ],
+    "correctAnswer": "MQTT Keep Alive timer (PINGREQ/PINGRESP) and/or TCP Keep-Alive",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Explain the exact packet flow for QoS 1 delivery retry if the publisher does not receive a PUBACK within a timeout window.",
+    "options": [
+      "The publisher retransmits the PUBLISH packet with the DUP (duplicate) flag set to 1",
+      "The publisher sends a PINGREQ",
+      "The broker drops the connection",
+      "The publisher sends PUBREL"
+    ],
+    "correctAnswer": "The publisher retransmits the PUBLISH packet with the DUP (duplicate) flag set to 1",
+    "topic": "QoS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does an MQTT broker handle packet identifier (Packet ID) reuse during QoS 1 and QoS 2 flows?",
+    "options": [
+      "Packet IDs can be reused only after the corresponding acknowledgment (PUBACK/PUBCOMP) is received",
+      "Packet IDs are globally unique and never reused",
+      "Packet IDs increment infinitely without wrapping",
+      "Packet IDs are managed entirely by the operating system kernel"
+    ],
+    "correctAnswer": "Packet IDs can be reused only after the corresponding acknowledgment (PUBACK/PUBCOMP) is received",
+    "topic": "QoS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the exact binary layout of the fixed header byte 1 in an MQTT control packet?",
+    "options": [
+      "4 bits for MQTT Control Packet Type, followed by 4 flags (DUP, QoS, RETAIN)",
+      "8 bits for Packet ID",
+      "1 byte for Remaining Length",
+      "2 bits for version, 6 bits for flags"
+    ],
+    "correctAnswer": "4 bits for MQTT Control Packet Type, followed by 4 flags (DUP, QoS, RETAIN)",
+    "topic": "Packets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In MQTT 5.0, what happens if a client exceeds the broker's 'Receive Maximum' limit?",
+    "options": [
+      "It is a protocol violation; the receiving party may close the network connection",
+      "The broker drops the oldest message in the queue",
+      "The message is buffered indefinitely",
+      "The QoS is downgraded to 0"
+    ],
+    "correctAnswer": "It is a protocol violation; the receiving party may close the network connection",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does Sparkplug B specification build upon MQTT to provide industrial interoperability?",
+    "options": [
+      "By defining a strict payload data model using Google Protocol Buffers and standardized topic namespaces for edge devices",
+      "By replacing TCP with UDP",
+      "By adding relational SQL queries over MQTT",
+      "By enforcing MQTT 3.1.1 exclusively"
+    ],
+    "correctAnswer": "By defining a strict payload data model using Google Protocol Buffers and standardized topic namespaces for edge devices",
+    "topic": "Sparkplug B",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the Sparkplug B primary topic namespace structure?",
+    "options": [
+      "spbv1.0/<group_id>/<message_type>/<edge_node_id>/<device_id>",
+      "mqtt/sparkplug/<device>/data",
+      "<group>/<node>/<device>/telemetry",
+      "v1/devices/me/telemetry"
+    ],
+    "correctAnswer": "spbv1.0/<group_id>/<message_type>/<edge_node_id>/<device_id>",
+    "topic": "Sparkplug B",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In MQTT 5.0, what is the purpose of the 'Topic Alias Maximum' property exchanged during connection?",
+    "options": [
+      "Informs the remote party of the maximum number of topic aliases the sender is willing to accept",
+      "Sets the maximum string length of a topic",
+      "Defines the number of active subscriptions",
+      "Limits the maximum number of concurrent clients"
+    ],
+    "correctAnswer": "Informs the remote party of the maximum number of topic aliases the sender is willing to accept",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the behavior of QoS 2 when a network partition occurs between the sender and receiver after the receiver sends PUBREC?",
+    "options": [
+      "The sender will retry the PUBLISH packet upon reconnecting, and the receiver must recognize the DUP flag / existing state and respond with PUBREC again without re-delivering to application",
+      "The message is lost permanently",
+      "The receiver aborts the session",
+      "The broker downgrades to QoS 0"
+    ],
+    "correctAnswer": "The sender will retry the PUBLISH packet upon reconnecting, and the receiver must recognize the DUP flag / existing state and respond with PUBREC again without re-delivering to application",
+    "topic": "QoS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does MQTT 5.0 handle Flow Control compared to MQTT 3.1.1?",
+    "options": [
+      "MQTT 5.0 introduces explicit flow control via Receive Maximum and Maximum Packet Size properties, whereas MQTT 3.1.1 relies solely on TCP flow control",
+      "MQTT 3.1.1 had application-level flow control while MQTT 5.0 removed it",
+      "Both versions rely strictly on UDP sliding windows",
+      "MQTT 5.0 introduces application-layer rate limiting per user"
+    ],
+    "correctAnswer": "MQTT 5.0 introduces explicit flow control via Receive Maximum and Maximum Packet Size properties, whereas MQTT 3.1.1 relies solely on TCP flow control",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the exact encoding of Variable Byte Integers in MQTT (used for Remaining Length)?",
+    "options": [
+      "Base-128 encoding where the high bit of each byte indicates if another byte follows, and the lower 7 bits hold data",
+      "Big-endian 32-bit integer",
+      "Little-endian varint",
+      "Null-terminated ASCII string"
+    ],
+    "correctAnswer": "Base-128 encoding where the high bit of each byte indicates if another byte follows, and the lower 7 bits hold data",
+    "topic": "Packets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What security vulnerability can occur if an MQTT broker allows anonymous access with wildcards on public networks?",
+    "options": [
+      "Open data exposure and unauthorized command injection (e.g., remote control of IoT actuators)",
+      "Buffer overflow of the TCP stack",
+      "SYN flood denial of service",
+      "TLS certificate expiration"
+    ],
+    "correctAnswer": "Open data exposure and unauthorized command injection (e.g., remote control of IoT actuators)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does an MQTT broker process wildcard subscriptions that overlap for a single client (e.g., subscribing to both 'sensors/+/temp' and 'sensors/room1/#')?",
+    "options": [
+      "The broker ensures the client receives the matching message only once per publication event, delivered at the highest applicable QoS",
+      "The client receives duplicate messages for every overlap",
+      "The broker rejects the overlapping subscription",
+      "The broker drops all matching messages"
+    ],
+    "correctAnswer": "The broker ensures the client receives the matching message only once per publication event, delivered at the highest applicable QoS",
+    "topic": "Subscriptions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the function of the 'Assigned Client Identifier' property in an MQTT 5.0 CONNACK packet?",
+    "options": [
+      "Allows the broker to assign a unique Client ID to the client when the client connected with a zero-length Client ID",
+      "Assigns a temporary security token",
+      "Replaces the broker's IP address",
+      "Assigns a topic alias maximum"
+    ],
+    "correctAnswer": "Allows the broker to assign a unique Client ID to the client when the client connected with a zero-length Client ID",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Explain how MQTT bridging handles QoS propagation across broker boundaries.",
+    "options": [
+      "The bridge client connected to the remote broker maintains its own QoS state and maps incoming/outgoing publications according to bridge configuration rules",
+      "QoS is automatically dropped to 0 across bridges",
+      "Bridged messages bypass QoS entirely",
+      "Bridges only support QoS 2"
+    ],
+    "correctAnswer": "The bridge client connected to the remote broker maintains its own QoS state and maps incoming/outgoing publications according to bridge configuration rules",
+    "topic": "Bridging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the consequence of setting the Clean Start flag to 0 and Session Expiry Interval to 0 in an MQTT 5.0 CONNECT packet?",
+    "options": [
+      "It requests resumption of an existing session, but if the session does not exist or expires, a new session is created and immediately discarded upon disconnection",
+      "It causes an immediate connection refusal error",
+      "It forces persistent storage indefinitely",
+      "It disables all QoS mechanisms"
+    ],
+    "correctAnswer": "It requests resumption of an existing session, but if the session does not exist or expires, a new session is created and immediately discarded upon disconnection",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How do MQTT brokers typically implement Access Control Lists (ACLs)?",
+    "options": [
+      "By evaluating client IDs, usernames, or client certificates against rule sets that permit or deny publish/subscribe access to specific topic patterns",
+      "By filtering TCP packets at the Linux kernel iptables level",
+      "By encrypting payloads with role-based keys",
+      "By restricting TCP port numbers per client"
+    ],
+    "correctAnswer": "By evaluating client IDs, usernames, or client certificates against rule sets that permit or deny publish/subscribe access to specific topic patterns",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the significance of Reason Codes in MQTT 5.0 control packets (like PUBACK, SUBACK, DISCONNECT)?",
+    "options": [
+      "They provide granular success or failure status indicators (e.g., Not Authorized, Topic Name Invalid, Quota Exceeded)",
+      "They are used for packet compression",
+      "They indicate the round-trip latency in milliseconds",
+      "They represent TLS cipher suite identifiers"
+    ],
+    "correctAnswer": "They provide granular success or failure status indicators (e.g., Not Authorized, Topic Name Invalid, Quota Exceeded)",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "In high-throughput MQTT architectures, what is a primary bottleneck for broker performance?",
+    "options": [
+      "Disk I/O and memory overhead associated with persistent session queuing and QoS 1/2 state tracking",
+      "TCP checksum verification",
+      "DNS resolution for clients",
+      "MQTT fixed header parsing CPU cycles"
+    ],
+    "correctAnswer": "Disk I/O and memory overhead associated with persistent session queuing and QoS 1/2 state tracking",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the exact role of the PUBREL packet in the QoS 2 protocol exchange?",
+    "options": [
+      "Sent by the sender to indicate it has received PUBREC and is releasing the packet identifier, prompting the receiver to deliver the message to subscribers and respond with PUBCOMP",
+      "Sent by the receiver to acknowledge the final completion",
+      "Sent by the broker to request retransmission",
+      "Sent by the client to terminate the session"
+    ],
+    "correctAnswer": "Sent by the sender to indicate it has received PUBREC and is releasing the packet identifier, prompting the receiver to deliver the message to subscribers and respond with PUBCOMP",
+    "topic": "QoS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does MQTT 5.0 handle 'Request Information' property in the CONNECT packet?",
+    "options": [
+      "Allows the client to request whether the broker should return Response Information (like a assigned server name) in the CONNACK",
+      "Requests the server time synchronization",
+      "Requests client certificate renewal",
+      "Requests diagnostic logs"
+    ],
+    "correctAnswer": "Allows the client to request whether the broker should return Response Information (like a assigned server name) in the CONNACK",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the architectural impact of using persistent sessions (Clean Session = false) with millions of ephemeral mobile clients?",
+    "options": [
+      "Severe broker memory degradation and potential out-of-memory crashes due to orphaned session state accumulation",
+      "Improved network bandwidth utilization",
+      "Faster TCP handshake times",
+      "Automatic load balancing across brokers"
+    ],
+    "correctAnswer": "Severe broker memory degradation and potential out-of-memory crashes due to orphaned session state accumulation",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What does the 'Wildcard Support Available' server property in MQTT 5.0 indicate to the client?",
+    "options": [
+      "Whether the broker supports wildcard subscriptions (value 0 or 1)",
+      "Whether multi-level wildcards are allowed",
+      "Whether topic aliases are enabled",
+      "Whether shared subscriptions are supported"
+    ],
+    "correctAnswer": "Whether the broker supports wildcard subscriptions (value 0 or 1)",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How are binary payloads handled in MQTT relative to protocol framing?",
+    "options": [
+      "Payloads are treated as opaque binary data blocks of arbitrary length specified by the payload length field in the variable header; MQTT is agnostic to payload content",
+      "Payloads must be base64 encoded",
+      "Payloads are restricted to UTF-8 strings",
+      "Payloads must be parsed as JSON by the broker"
+    ],
+    "correctAnswer": "Payloads are treated as opaque binary data blocks of arbitrary length specified by the payload length field in the variable header; MQTT is agnostic to payload content",
+    "topic": "Payload",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the purpose of the 'Subscription Identifier' property in MQTT 5.0?",
+    "options": [
+      "Allows the client to associate an integer ID with a subscription, which the broker includes in published messages matching that subscription for efficient client-side routing",
+      "Identifies the subscriber's IP address",
+      "Tracks subscription creation timestamp",
+      "Specifies the subscription QoS level"
+    ],
+    "correctAnswer": "Allows the client to associate an integer ID with a subscription, which the broker includes in published messages matching that subscription for efficient client-side routing",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Under what condition will an MQTT broker reject a CONNECT packet with return code 0x84 (Bad User Name or Password)?",
+    "options": [
+      "When authentication credentials fail validation against the broker's auth backend",
+      "When the username exceeds 23 characters",
+      "When password hashing algorithm is SHA-1",
+      "When TLS handshake fails"
+    ],
+    "correctAnswer": "When authentication credentials fail validation against the broker's auth backend",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Explain how retained messages interact with wildcard subscriptions.",
+    "options": [
+      "When a client subscribes using a wildcard, the broker sends all currently retained messages that match the wildcard filter",
+      "Retained messages are never sent to wildcard subscribers",
+      "Only the multi-level wildcard (#) receives retained messages",
+      "Wildcards clear retained messages upon subscription"
+    ],
+    "correctAnswer": "When a client subscribes using a wildcard, the broker sends all currently retained messages that match the wildcard filter",
+    "topic": "Retained Messages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the function of the 'Maximum QoS' server property in MQTT 5.0?",
+    "options": [
+      "Informs the client of the highest QoS level the broker supports; publishing or subscribing above this level is a protocol error",
+      "Sets the QoS for system administration messages",
+      "Limits QoS for retained messages only",
+      "Forces all clients to use QoS 2"
+    ],
+    "correctAnswer": "Informs the client of the highest QoS level the broker supports; publishing or subscribing above this level is a protocol error",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What security risk is mitigated by enforcing a strict Topic naming convention and ACLs in multi-tenant MQTT deployments?",
+    "options": [
+      "Cross-tenant data eavesdropping and unauthorized data injection into other users' topics",
+      "SYN-flood network attacks",
+      "Broker CPU exhaustion",
+      "TLS certificate spoofing"
+    ],
+    "correctAnswer": "Cross-tenant data eavesdropping and unauthorized data injection into other users' topics",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does an MQTT client handle incoming packets with a Packet Identifier of 0 for QoS 1 or QoS 2?",
+    "options": [
+      "It is a protocol violation; QoS 1 and QoS 2 PUBLISH packets must have a non-zero Packet Identifier",
+      "It is treated as QoS 0",
+      "It is automatically assigned a new Packet ID by the receiver",
+      "It is buffered until reconnected"
+    ],
+    "correctAnswer": "It is a protocol violation; QoS 1 and QoS 2 PUBLISH packets must have a non-zero Packet Identifier",
+    "topic": "Protocol Compliance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the exact behavior of the Will Delay Interval when a client experiences a brief network drop and reconnects successfully within the interval?",
+    "options": [
+      "The broker suppresses the LWT message publication because the client reconnected before the interval expired",
+      "The broker publishes the LWT message anyway",
+      "The broker terminates the new connection",
+      "The interval is reset to zero"
+    ],
+    "correctAnswer": "The broker suppresses the LWT message publication because the client reconnected before the interval expired",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Why is MQTT considered less suitable than protocols like RTSP or WebRTC for real-time video streaming?",
+    "options": [
+      "MQTT lacks streaming framing, frame-rate control, and codec-specific timestamping optimized for high-bandwidth continuous media streams",
+      "MQTT does not support TCP",
+      "MQTT payloads are restricted to 1 kilobyte",
+      "MQTT requires multicast networking"
+    ],
+    "correctAnswer": "MQTT lacks streaming framing, frame-rate control, and codec-specific timestamping optimized for high-bandwidth continuous media streams",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the purpose of the 'Response Information' property in MQTT 5.0 CONNACK?",
+    "options": [
+      "Provides a string (such as a topic name or template) that the client can use to construct response topics for request-response patterns",
+      "Provides the broker IP address",
+      "Provides the TLS handshake status",
+      "Provides the authentication token"
+    ],
+    "correctAnswer": "Provides a string (such as a topic name or template) that the client can use to construct response topics for request-response patterns",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does MQTT 5.0 handle property parsing in control packets?",
+    "options": [
+      "Properties consist of a Property Identifier followed by a typed value, encoded as part of the Variable Header",
+      "Properties are stored in the Fixed Header as bitmasks",
+      "Properties use XML attribute-value pairs",
+      "Properties are appended to the payload as plain text"
+    ],
+    "correctAnswer": "Properties consist of a Property Identifier followed by a typed value, encoded as part of the Variable Header",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What occurs when a publisher sends a message with QoS 1, but the broker's persistent storage is full?",
+    "options": [
+      "The broker may reject the packet with an appropriate MQTT 5.0 reason code (e.g., 0x91 Storage Full) or drop the connection in MQTT 3.1.1",
+      "The broker silently discards the message without notifying the publisher",
+      "The broker buffers the message in CPU cache indefinitely",
+      "The broker downgrades the message to QoS 0"
+    ],
+    "correctAnswer": "The broker may reject the packet with an appropriate MQTT 5.0 reason code (e.g., 0x91 Storage Full) or drop the connection in MQTT 3.1.1",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the structural role of the Topic Filter in an MQTT SUBSCRIBE packet?",
+    "options": [
+      "A UTF-8 string that may contain wildcard characters used to match one or more topic names",
+      "A literal topic name without wildcards",
+      "A regular expression pattern",
+      "A fixed integer ID"
+    ],
+    "correctAnswer": "A UTF-8 string that may contain wildcard characters used to match one or more topic names",
+    "topic": "Topics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does an MQTT broker handle client disconnections initiated via the DISCONNECT packet with a non-zero reason code in MQTT 5.0?",
+    "options": [
+      "Allows graceful notification of error state or redirection before closing the TCP connection",
+      "Immediately terminates TCP without acknowledgment",
+      "Forces a TCP reset (RST)",
+      "Triggers an immediate LWT dispatch regardless of Will Delay Interval"
+    ],
+    "correctAnswer": "Allows graceful notification of error state or redirection before closing the TCP connection",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the precise definition of 'At least once' (QoS 1) delivery guarantee state machine persistence?",
+    "options": [
+      "The sender must store the PUBLISH packet until it receives the corresponding PUBACK packet from the receiver",
+      "The receiver must store the packet until acknowledged by the application layer",
+      "The broker must replicate the packet across all cluster nodes",
+      "The client must persist the packet to non-volatile flash memory"
+    ],
+    "correctAnswer": "The sender must store the PUBLISH packet until it receives the corresponding PUBACK packet from the receiver",
+    "topic": "QoS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the impact of a slow consumer on MQTT broker memory when using QoS 1 or QoS 2 subscriptions?",
+    "options": [
+      "The broker queues unacknowledged or undelivered messages in memory for that subscriber, potentially leading to high RAM consumption or queue dropping",
+      "The broker drops the TCP connection of the publisher",
+      "The broker pauses message publishing globally",
+      "The subscriber session is automatically converted to Clean Session = true"
+    ],
+    "correctAnswer": "The broker queues unacknowledged or undelivered messages in memory for that subscriber, potentially leading to high RAM consumption or queue dropping",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does an MQTT implementation distinguish between a malformed packet and a valid packet with invalid flags?",
+    "options": [
+      "By checking the fixed header reserved bits (e.g., bits 3-0 of PUBLISH fixed header must be 0 for QoS 0/1/2 combinations) against the MQTT specification",
+      "By verifying the TCP checksum",
+      "By inspecting the payload MIME type",
+      "By analyzing the TLS certificate signature"
+    ],
+    "correctAnswer": "By checking the fixed header reserved bits (e.g., bits 3-0 of PUBLISH fixed header must be 0 for QoS 0/1/2 combinations) against the MQTT specification",
+    "topic": "Protocol Compliance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the function of the 'User Property' mechanism in MQTT 5.0 during authentication exchanges?",
+    "options": [
+      "Enables passing arbitrary key-value authorization tokens or metadata during extended AUTH packet iterations",
+      "Stores static passwords in plain text",
+      "Defines TLS cipher suites",
+      "Configures firewall rules"
+    ],
+    "correctAnswer": "Enables passing arbitrary key-value authorization tokens or metadata during extended AUTH packet iterations",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "Why are MQTT topic names restricted from containing null characters (U+0000)?",
+    "options": [
+      "Null characters act as string terminators in many underlying systems and programming languages, which would corrupt topic parsing and security boundary checks",
+      "Null characters consume too much bandwidth",
+      "Null characters are reserved for QoS 2 flags",
+      "Null characters indicate wildcard boundaries"
+    ],
+    "correctAnswer": "Null characters act as string terminators in many underlying systems and programming languages, which would corrupt topic parsing and security boundary checks",
+    "topic": "Topics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the exact state transition required when an MQTT client receives a PUBREC packet in QoS 2 flow?",
+    "options": [
+      "It discards the original PUBLISH state, stores the PUBREC state, and sends a PUBREL packet",
+      "It immediately acknowledges with PUBACK",
+      "It terminates the TCP connection",
+      "It resets the packet identifier counter"
+    ],
+    "correctAnswer": "It discards the original PUBLISH state, stores the PUBREC state, and sends a PUBREL packet",
+    "topic": "QoS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How do MQTT brokers handle retained message storage across broker restarts?",
+    "options": [
+      "Production brokers persist retained messages to non-volatile storage (database or disk files) to restore them upon reboot",
+      "Retained messages are always kept exclusively in volatile RAM and lost on reboot",
+      "Retained messages are automatically forwarded to a backup server",
+      "Retained messages expire after 60 seconds"
+    ],
+    "correctAnswer": "Production brokers persist retained messages to non-volatile storage (database or disk files) to restore them upon reboot",
+    "topic": "Retained Messages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the primary architectural benefit of utilizing MQTT over WebSockets in web browser applications?",
+    "options": [
+      "Browsers cannot open raw TCP sockets; WebSockets provide a full-duplex TCP-based tunnel that encapsulates MQTT packets",
+      "WebSockets encrypt data automatically without TLS",
+      "WebSockets eliminate the need for an MQTT broker",
+      "WebSockets convert MQTT binaries into JSON automatically"
+    ],
+    "correctAnswer": "Browsers cannot open raw TCP sockets; WebSockets provide a full-duplex TCP-based tunnel that encapsulates MQTT packets",
+    "topic": "WebSockets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the role of the 'Maximum Packet Size' property in MQTT 5.0 CONNECT and CONNACK packets?",
+    "options": [
+      "Informs the peer of the largest packet size in bytes that the sender is willing to accept",
+      "Sets the maximum MTU of the physical network interface",
+      "Limits the maximum topic string length",
+      "Defines the payload compression threshold"
+    ],
+    "correctAnswer": "Informs the peer of the largest packet size in bytes that the sender is willing to accept",
+    "topic": "MQTT 5.0",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "How does an MQTT broker process an UNSUBSCRIBE packet containing multiple topic filters?",
+    "options": [
+      "It removes all specified subscriptions for that client and responds with a single UNSUBACK packet containing reason codes for each filter",
+      "It processes only the first filter and ignores the rest",
+      "It disconnects the client for batch unsubscription",
+      "It deletes all subscriptions for the client ID"
+    ],
+    "correctAnswer": "It removes all specified subscriptions for that client and responds with a single UNSUBACK packet containing reason codes for each filter",
+    "topic": "Control Packets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the cryptographic implication of using TLS-PSK (Pre-Shared Key) cipher suites with MQTT?",
+    "options": [
+      "It avoids computationally heavy asymmetric certificate validation, making it ideal for resource-constrained IoT devices with shared secrets",
+      "It eliminates encryption overhead entirely",
+      "It requires a public Certificate Authority",
+      "It forces MQTT to use UDP transport"
+    ],
+    "correctAnswer": "It avoids computationally heavy asymmetric certificate validation, making it ideal for resource-constrained IoT devices with shared secrets",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "MQTT",
+    "question": "What is the exact condition that triggers an MQTT broker to invoke a client's Last Will and Testament (LWT)?",
+    "options": [
+      "An ungraceful disconnection (such as Keep Alive timeout expiration or unexpected TCP drop) without receiving a proper DISCONNECT packet",
+      "Whenever a client publishes an empty message",
+      "When the client session expires",
+      "When the broker restarts"
+    ],
+    "correctAnswer": "An ungraceful disconnection (such as Keep Alive timeout expiration or unexpected TCP drop) without receiving a proper DISCONNECT packet",
+    "topic": "LWT",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

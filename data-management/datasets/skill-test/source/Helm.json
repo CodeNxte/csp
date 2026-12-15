@@ -1,0 +1,1234 @@
+[
+  {
+    "skillName": "Helm",
+    "question": "What is Helm primarily used for in the Kubernetes ecosystem?",
+    "options": [
+      "Container image building",
+      "Package management for Kubernetes",
+      "Network routing and service mesh",
+      "Cluster provisioning and scaling"
+    ],
+    "correctAnswer": "Package management for Kubernetes",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the name of a Helm package?",
+    "options": [
+      "Chart",
+      "Bundle",
+      "Module",
+      "Package"
+    ],
+    "correctAnswer": "Chart",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command is used to install a Helm chart?",
+    "options": [
+      "helm add",
+      "helm deploy",
+      "helm install",
+      "helm apply"
+    ],
+    "correctAnswer": "helm install",
+    "topic": "Basic Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which file in a Helm chart contains metadata about the chart?",
+    "options": [
+      "values.yaml",
+      "Chart.yaml",
+      "metadata.yaml",
+      "package.yaml"
+    ],
+    "correctAnswer": "Chart.yaml",
+    "topic": "Chart Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Where are default configuration values for a Helm chart typically stored?",
+    "options": [
+      "values.yaml",
+      "config.yaml",
+      "defaults.yaml",
+      "parameters.yaml"
+    ],
+    "correctAnswer": "values.yaml",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command lists all installed releases in the current Kubernetes namespace?",
+    "options": [
+      "helm list",
+      "helm show",
+      "helm status",
+      "helm get"
+    ],
+    "correctAnswer": "helm list",
+    "topic": "Basic Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is an instance of a Helm chart running in a Kubernetes cluster called?",
+    "options": [
+      "Pod",
+      "Deployment",
+      "Release",
+      "Instance"
+    ],
+    "correctAnswer": "Release",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command is used to completely remove a release from Kubernetes?",
+    "options": [
+      "helm delete",
+      "helm remove",
+      "helm uninstall",
+      "helm purge"
+    ],
+    "correctAnswer": "helm uninstall",
+    "topic": "Basic Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you search for charts in configured repositories?",
+    "options": [
+      "helm find",
+      "helm query",
+      "helm search",
+      "helm lookup"
+    ],
+    "correctAnswer": "helm search",
+    "topic": "Repositories",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command template renders a chart locally without installing it to Kubernetes?",
+    "options": [
+      "helm render",
+      "helm template",
+      "helm dry-run",
+      "helm show"
+    ],
+    "correctAnswer": "helm template",
+    "topic": "Debugging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the templating engine used by Helm?",
+    "options": [
+      "Jinja2",
+      "Go templates",
+      "Liquid",
+      "Mustache"
+    ],
+    "correctAnswer": "Go templates",
+    "topic": "Templating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command is used to add a new Helm chart repository?",
+    "options": [
+      "helm repo add",
+      "helm repository insert",
+      "helm repo register",
+      "helm chart repo"
+    ],
+    "correctAnswer": "helm repo add",
+    "topic": "Repositories",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command updates information about available charts from all added repositories?",
+    "options": [
+      "helm refresh",
+      "helm repo update",
+      "helm update repo",
+      "helm sync"
+    ],
+    "correctAnswer": "helm repo update",
+    "topic": "Repositories",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command displays the configuration values of an installed release?",
+    "options": [
+      "helm show all",
+      "helm get values",
+      "helm inspect",
+      "helm print values"
+    ],
+    "correctAnswer": "helm get values",
+    "topic": "Basic Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What subcommand is used to create a new directory structure for a Helm chart?",
+    "options": [
+      "helm init",
+      "helm create",
+      "helm new",
+      "helm generate"
+    ],
+    "correctAnswer": "helm create",
+    "topic": "Chart Development",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which flag is used with `helm install` to specify custom values from a file?",
+    "options": [
+      "-c",
+      "-v",
+      "-f",
+      "--config"
+    ],
+    "correctAnswer": "-f",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which flag is used with `helm install` to set a single value directly on the command line?",
+    "options": [
+      "--set",
+      "--value",
+      "--assign",
+      "--define"
+    ],
+    "correctAnswer": "--set",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What major version of Helm introduced the removal of Tiller?",
+    "options": [
+      "Helm v1",
+      "Helm v2",
+      "Helm v3",
+      "Helm v4"
+    ],
+    "correctAnswer": "Helm v3",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Where does Helm v3 store release metadata by default?",
+    "options": [
+      "In a dedicated Pod",
+      "In Kubernetes Secrets/ConfigMaps within the namespace",
+      "In local files on the user's machine",
+      "In an external MySQL database"
+    ],
+    "correctAnswer": "In Kubernetes Secrets/ConfigMaps within the namespace",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command packages a chart directory into a .tgz archive?",
+    "options": [
+      "helm tar",
+      "helm archive",
+      "helm package",
+      "helm zip"
+    ],
+    "correctAnswer": "helm package",
+    "topic": "Chart Development",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command is used to check a chart for potential issues?",
+    "options": [
+      "helm test",
+      "helm lint",
+      "helm check",
+      "helm verify"
+    ],
+    "correctAnswer": "helm lint",
+    "topic": "Chart Development",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you upgrade an existing Helm release?",
+    "options": [
+      "helm update",
+      "helm upgrade",
+      "helm push",
+      "helm refresh"
+    ],
+    "correctAnswer": "helm upgrade",
+    "topic": "Basic Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command rolls back a release to a previous revision?",
+    "options": [
+      "helm undo",
+      "helm revert",
+      "helm rollback",
+      "helm back"
+    ],
+    "correctAnswer": "helm rollback",
+    "topic": "Release Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command shows the revision history of a release?",
+    "options": [
+      "helm history",
+      "helm revisions",
+      "helm log",
+      "helm audit"
+    ],
+    "correctAnswer": "helm history",
+    "topic": "Release Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the standard file extension for packaged Helm charts?",
+    "options": [
+      ".helm",
+      ".tgz",
+      ".yaml",
+      ".pkg"
+    ],
+    "correctAnswer": ".tgz",
+    "topic": "Chart Development",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command displays the help documentation for a specific Helm command?",
+    "options": [
+      "helm help <command>",
+      "helm <command> --help",
+      "Both helm help <command> and helm <command> --help",
+      "helm info <command>"
+    ],
+    "correctAnswer": "Both helm help <command> and helm <command> --help",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command shows the contents of the `Chart.yaml` file of a chart?",
+    "options": [
+      "helm show chart",
+      "helm get chart",
+      "helm inspect metadata",
+      "helm view chart"
+    ],
+    "correctAnswer": "helm show chart",
+    "topic": "Chart Development",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What object in Go templates represents the values defined in `values.yaml`?",
+    "options": [
+      ".Values",
+      ".Config",
+      ".Data",
+      ".Parameters"
+    ],
+    "correctAnswer": ".Values",
+    "topic": "Templating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which object in Go templates provides information about the chart itself (from `Chart.yaml`)?",
+    "options": [
+      ".Chart",
+      ".Meta",
+      ".Info",
+      ".Release"
+    ],
+    "correctAnswer": ".Chart",
+    "topic": "Templating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command pulls a chart from a repository without installing it?",
+    "options": [
+      "helm download",
+      "helm fetch",
+      "helm pull",
+      "helm get"
+    ],
+    "correctAnswer": "helm pull",
+    "topic": "Repositories",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you access a nested value in `.Values` using Go templates, assuming `frontend` is a map containing `image`?",
+    "options": [
+      "{{ .Values.frontend.image }}",
+      "{{ .Values[frontend][image] }}",
+      "{{ frontend.image.Values }}",
+      "{{ .Values/frontend/image }}"
+    ],
+    "correctAnswer": "{{ .Values.frontend.image }}",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which built-in Helm template function is used to output a value as a quoted string?",
+    "options": [
+      "quote",
+      "string",
+      "wrap",
+      "literal"
+    ],
+    "correctAnswer": "quote",
+    "topic": "Templating Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the purpose of the `templates/NOTES.txt` file in a Helm chart?",
+    "options": [
+      "To store release notes displayed to the user after installation",
+      "To document internal developer notes for the chart source code",
+      "To store credentials for OCI chart registries",
+      "To configure post-install Kubernetes hooks"
+    ],
+    "correctAnswer": "To store release notes displayed to the user after installation",
+    "topic": "Chart Structure",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you define a chart dependency in Helm v3?",
+    "options": [
+      "In `requirements.yaml`",
+      "In the `dependencies` field of `Chart.yaml`",
+      "In `dependencies.yaml`",
+      "In `values.yaml` under `global.dependencies`"
+    ],
+    "correctAnswer": "In the `dependencies` field of `Chart.yaml`",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command downloads and updates chart dependencies based on `Chart.yaml`?",
+    "options": [
+      "helm dep update",
+      "helm chart deps-fetch",
+      "helm dependencies pull",
+      "helm fetch-deps"
+    ],
+    "correctAnswer": "helm dep update",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the purpose of the `.Files.Get` function in Helm templates?",
+    "options": [
+      "To read non-template files within the chart package",
+      "To download external files from the internet during rendering",
+      "To read Kubernetes Secrets from the cluster",
+      "To parse configuration files from local disk outside the chart"
+    ],
+    "correctAnswer": "To read non-template files within the chart package",
+    "topic": "Templating Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you define a named template (partial) in Helm?",
+    "options": [
+      "{{define \"myTemplate\"}}...{{end}}",
+      "{{template \"myTemplate\"}}...{{end}}",
+      "{{partial \"myTemplate\"}}...{{end}}",
+      "{{block \"myTemplate\"}}...{{end}}"
+    ],
+    "correctAnswer": "{{define \"myTemplate\"}}...{{end}}",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the difference between `template` and `include` functions in Helm templates?",
+    "options": [
+      "`include` returns the output as a string, allowing it to be piped to other functions, whereas `template` does not.",
+      "`template` is used for subcharts, while `include` is for local templates.",
+      "`include` is asynchronous, while `template` is synchronous.",
+      "There is no difference; they are exact aliases."
+    ],
+    "correctAnswer": "`include` returns the output as a string, allowing it to be piped to other functions, whereas `template` does not.",
+    "topic": "Templating Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which Helm feature allows charts to be stored in OCI-compliant container registries?",
+    "options": [
+      "Helm Registry Support",
+      "Helm OCI Artifacts",
+      "Container Registry Integration",
+      "Helm Plugin Docker"
+    ],
+    "correctAnswer": "Helm Registry Support",
+    "topic": "Registries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command is used to push a packaged chart to an OCI registry?",
+    "options": [
+      "helm push",
+      "helm upload",
+      "helm registry push",
+      "helm send"
+    ],
+    "correctAnswer": "helm push",
+    "topic": "Registries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What does the `.Release.IsUpgrade` template variable evaluate to?",
+    "options": [
+      "A boolean indicating if the current execution is an upgrade operation",
+      "The version number of the previous release",
+      "A timestamp of when the upgrade started",
+      "An integer counting total upgrades performed"
+    ],
+    "correctAnswer": "A boolean indicating if the current execution is an upgrade operation",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you pass the current context to a named template or subtemplate?",
+    "options": [
+      "Using the dot `.` at the end of the template call (e.g., `include \"myTpl\" .`)",
+      "Using the `self` keyword",
+      "Context is automatically inherited without passing anything",
+      "Using the `$` symbol exclusively"
+    ],
+    "correctAnswer": "Using the dot `.` at the end of the template call (e.g., `include \"myTpl\" .`)",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the function of Helm hooks?",
+    "options": [
+      "To allow developers to intervene at certain points in a release lifecycle",
+      "To trigger external webhooks when a pod crashes",
+      "To connect Helm to external CI/CD pipelines",
+      "To hook into Kubernetes container runtimes directly"
+    ],
+    "correctAnswer": "To allow developers to intervene at certain points in a release lifecycle",
+    "topic": "Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which annotation is used to define a Helm hook?",
+    "options": [
+      "helm.sh/hook",
+      "kubernetes.io/helm-hook",
+      "hook.helm.sh/type",
+      "helm.sh/lifecycle"
+    ],
+    "correctAnswer": "helm.sh/hook",
+    "topic": "Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What annotation determines the deletion policy of a Helm hook resource?",
+    "options": [
+      "helm.sh/hook-delete-policy",
+      "helm.sh/delete-policy",
+      "hook.alpha.kubernetes.io/delete",
+      "helm.sh/resource-policy"
+    ],
+    "correctAnswer": "helm.sh/hook-delete-policy",
+    "topic": "Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the default weight of a Helm hook if no `helm.sh/hook-weight` annotation is specified?",
+    "options": [
+      "-1",
+      "0",
+      "100",
+      "50"
+    ],
+    "correctAnswer": "0",
+    "topic": "Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which flag prevents Helm from waiting for resources to be ready during `helm install`?",
+    "options": [
+      "--no-wait",
+      "--wait=false",
+      "--skip-wait",
+      "--async"
+    ],
+    "correctAnswer": "--wait=false",
+    "topic": "Release Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command generates test manifests and runs tests defined in a chart?",
+    "options": [
+      "helm test",
+      "helm run-tests",
+      "helm verify",
+      "helm check"
+    ],
+    "correctAnswer": "helm test",
+    "topic": "Release Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you specify a custom namespace for a Helm release during installation?",
+    "options": [
+      "-n <namespace> --create-namespace",
+      "--namespace=<namespace>",
+      "Both -n <namespace> and --create-namespace can be combined",
+      "helm namespace set <namespace>"
+    ],
+    "correctAnswer": "Both -n <namespace> and --create-namespace can be combined",
+    "topic": "Release Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What does the `toYaml` function do in a Helm template?",
+    "options": [
+      "Converts a Go data structure into a YAML-formatted string",
+      "Parses a YAML string into a Go map",
+      "Validates whether a template conforms to YAML syntax",
+      "Minifies YAML output by removing indentation"
+    ],
+    "correctAnswer": "Converts a Go data structure into a YAML-formatted string",
+    "topic": "Templating Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the purpose of the `values` block in a subchart dependency configuration within `Chart.yaml`?",
+    "options": [
+      "To pass specific parent values down to the subchart configuration",
+      "To define global variables accessible by all charts",
+      "To override default values of the parent chart",
+      "To restrict subchart access to specific namespaces"
+    ],
+    "correctAnswer": "To pass specific parent values down to the subchart configuration",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How can you disable a subchart from being installed via the parent chart's values?",
+    "options": [
+      "By setting `<subchartName>.enabled: false` in `values.yaml`",
+      "By setting `enabled: false` inside the subchart's `Chart.yaml`",
+      "By deleting the subchart folder from `charts/`",
+      "By using the `--skip-subcharts` flag during install"
+    ],
+    "correctAnswer": "By setting `<subchartName>.enabled: false` in `values.yaml`",
+    "topic": "Dependencies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What does the `required` template function do?",
+    "options": [
+      "Fails the template rendering if a specified value is empty or unset",
+      "Ensures a Kubernetes resource has mandatory labels",
+      "Requires a dependent chart to be installed before proceeding",
+      "Validates that the Helm CLI version matches the chart's apiVersion"
+    ],
+    "correctAnswer": "Fails the template rendering if a specified value is empty or unset",
+    "topic": "Templating Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command uninstalls a release but retains the release history in storage?",
+    "options": [
+      "Helm uninstall does not retain history unless a specific flag is used, but history is kept by default in secret store unless purged (though helm uninstall removes active tracking, revision history is kept in storage for rollbacks unless `--keep-history` or similar cleanup applies - wait, helm uninstall removes the release, but history can be viewed or purged? Actually, helm uninstall removes the release, but helm rollback can access past revisions. To keep history, helm uninstall actually keeps the last status as uninstalled in storage).",
+      "helm uninstall --keep-history",
+      "helm delete --purge",
+      "helm uninstall retains history by default; use `--no-history` to delete it."
+    ],
+    "correctAnswer": "helm uninstall retains history by default; use `--no-history` to delete it.",
+    "topic": "Release Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the purpose of `.Capabilities` in Helm templates?",
+    "options": [
+      "To provide information about Kubernetes cluster capabilities (like API versions and supported features)",
+      "To check what IAM permissions the Helm runner has",
+      "To determine CPU and memory limits of the tiller/helm client",
+      "To list installed Helm plugins"
+    ],
+    "correctAnswer": "To provide information about Kubernetes cluster capabilities (like API versions and supported features)",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you write a conditional statement in a Helm template to check if a value exists?",
+    "options": [
+      "{{- if .Values.myValue }}...{{- end }}",
+      "{{- cond .Values.myValue }}...{{- end }}",
+      "{{- check .Values.myValue }}...{{- end }}",
+      "{{- if exists .Values.myValue }}...{{- end }}"
+    ],
+    "correctAnswer": "{{- if .Values.myValue }}...{{- end }}",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What does the `nindent` function do in Helm templates?",
+    "options": [
+      "Indents every line in the rendered string by a specified number of spaces and prepends a newline",
+      "Removes indentation from a multi-line string",
+      "Normalizes newline characters across operating systems",
+      "Indents only the first line of a string"
+    ],
+    "correctAnswer": "Indents every line in the rendered string by a specified number of spaces and prepends a newline",
+    "topic": "Templating Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which command is used to output a JSON-formatted list of all Helm plugins installed?",
+    "options": [
+      "helm plugin list",
+      "helm plugins",
+      "helm list plugins",
+      "helm plugin show"
+    ],
+    "correctAnswer": "helm plugin list",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you handle scope changes inside a Go template `range` loop when you need to access top-level `.Values`?",
+    "options": [
+      "By using the root context variable `$` (e.g., `$.Values.globalVar`)",
+      "By assigning `.Values` to a local variable using `$` before the loop",
+      "Scope automatically retains parent variables inside loops in Helm",
+      "By using the `parent` function"
+    ],
+    "correctAnswer": "By using the root context variable `$` (e.g., `$.Values.globalVar`)",
+    "topic": "Templating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the exact evaluation order of configuration values in Helm when multiple sources are provided?",
+    "options": [
+      "Default values.yaml < Subchart values < `--set` flags < `-f` / `--values` files (in order specified)",
+      "`--set` flags < `-f` values files < Subchart values < default values.yaml",
+      "`-f` values files < `--set` flags < default values.yaml < Subchart values",
+      "Subchart values < default values.yaml < `-f` values files < `--set` flags"
+    ],
+    "correctAnswer": "Default values.yaml < Subchart values < `--set` flags < `-f` / `--values` files (in order specified)",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do global values work across parent and subcharts in Helm?",
+    "options": [
+      "Values defined under the `global:` key in any values file are accessible by all subcharts via `.Values.global`",
+      "Global values must be explicitly declared in every subchart's `Chart.yaml` file",
+      "Subcharts cannot access parent values unless passed via the `values:` block in dependencies",
+      "Global values are automatically inherited from cluster-wide Kubernetes secrets"
+    ],
+    "correctAnswer": "Values defined under the `global:` key in any values file are accessible by all subcharts via `.Values.global`",
+    "topic": "Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What happens during a `helm upgrade --atomic` execution if the release fails to deploy successfully?",
+    "options": [
+      "Helm automatically rolls back the release to the previous successful revision and deletes newly created resources for this upgrade",
+      "Helm halts execution, leaves the cluster in a failed state, and outputs an error log",
+      "Helm forces the deployment by ignoring validation errors and retrying indefinitely",
+      "Helm uninstalls the entire release completely from the cluster"
+    ],
+    "correctAnswer": "Helm automatically rolls back the release to the previous successful revision and deletes newly created resources for this upgrade",
+    "topic": "Release Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What storage drivers does Helm v3 support for storing release metadata?",
+    "options": [
+      "Secret, ConfigMap, and Memory",
+      "PostgreSQL, MySQL, and SQLite",
+      "Etcd, Redis, and Consul",
+      "PersistentVolumeClaim and LocalFS"
+    ],
+    "correctAnswer": "Secret, ConfigMap, and Memory",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How can you change the Helm storage driver from Secrets to ConfigMaps?",
+    "options": [
+      "By setting the `HELM_DRIVER` environment variable to `configmap`",
+      "By modifying the `helm.yaml` global configuration file",
+      "By passing `--driver=configmap` to every command",
+      "Helm v3 only supports Secrets and cannot be changed"
+    ],
+    "correctAnswer": "By setting the `HELM_DRIVER` environment variable to `configmap`",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the purpose of the `helm.sh/hook-weight` annotation?",
+    "options": [
+      "To establish an execution ordering among hooks belonging to the same hook phase (lower numbers run first)",
+      "To set resource request weights for scheduling hook pods onto specific nodes",
+      "To determine how long Helm waits for a hook to complete before timing out",
+      "To prioritize which hook runs when multiple hooks have conflicting namespaces"
+    ],
+    "correctAnswer": "To establish an execution ordering among hooks belonging to the same hook phase (lower numbers run first)",
+    "topic": "Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "Which hook phases are available for `helm.sh/hook`?",
+    "options": [
+      "pre-install, post-install, pre-delete, post-delete, pre-upgrade, post-upgrade, pre-rollback, post-rollback, test",
+      "before-create, after-create, before-update, after-update, before-destroy, after-destroy",
+      "install-start, install-end, update-start, update-end, delete-start, delete-end",
+      "init, pre-sync, post-sync, complete, fail"
+    ],
+    "correctAnswer": "pre-install, post-install, pre-delete, post-delete, pre-upgrade, post-upgrade, pre-rollback, post-rollback, test",
+    "topic": "Hooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you declare a chart dependency with a specific version constraint using semantic versioning in `Chart.yaml`?",
+    "options": [
+      "version: \"^1.2.3\" in the dependency entry",
+      "constraint: \"1.2.x\" under the dependencies block",
+      "targetVersion: \">=1.2.3 <2.0.0\"",
+      "semver: \"~1.2.3\""
+    ],
+    "correctAnswer": "version: \"^1.2.3\" in the dependency entry",
+    "topic": "Dependencies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the function of `helm.sh/resource-policy: keep` annotation on a resource managed by Helm?",
+    "options": [
+      "It prevents Helm from deleting the resource during `helm uninstall`",
+      "It prevents Helm from updating the resource during `helm upgrade`",
+      "It marks the resource as read-only in the Kubernetes API server",
+      "It excludes the resource from being rendered in template dry-runs"
+    ],
+    "correctAnswer": "It prevents Helm from deleting the resource during `helm uninstall`",
+    "topic": "Release Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How does `helm template` handle `.Capabilities` when run against an offline cluster or without cluster access?",
+    "options": [
+      "It uses default mock capability values representing a standard Kubernetes version unless overridden with flags like `--kube-version`",
+      "It fails immediately with a connection refused error",
+      "It attempts to query the active kubeconfig context regardless of offline status",
+      "It disables all capability checks and ignores conditional blocks relying on them"
+    ],
+    "correctAnswer": "It uses default mock capability values representing a standard Kubernetes version unless overridden with flags like `--kube-version`",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the behavior of Helm when encountering custom Go template functions defined in plugins?",
+    "options": [
+      "Helm does not support custom template functions in plugins; only built-in Sprig and Helm functions are allowed.",
+      "Plugins can inject custom template functions into the rendering engine if loaded correctly.",
+      "Custom functions must be declared in `Chart.yaml` under `functions:`.",
+      "Helm executes them by shelling out to external binaries during template parsing."
+    ],
+    "correctAnswer": "Helm does not support custom template functions in plugins; only built-in Sprig and Helm functions are allowed.",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you construct a recursive template or process dynamic data structures using `range` and `with` in Helm?",
+    "options": [
+      "By carefully managing variable scopes and using `$` or local variables assigned with `$var :=`",
+      "Recursion is strictly prohibited in Go templates used by Helm",
+      "By using the `recurse` helper function provided by Helm core",
+      "By defining recursive functions inside `values.yaml`"
+    ],
+    "correctAnswer": "By carefully managing variable scopes and using `$` or local variables assigned with `$var :=`",
+    "topic": "Templating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the exact purpose of the `helm verify` command?",
+    "options": [
+      "To verify that a packaged chart is signed with a valid PGP/GPG key and has not been tampered with",
+      "To verify that a chart's Kubernetes manifests pass cluster admission controllers",
+      "To verify network connectivity between the Helm client and the chart registry",
+      "To verify that all template variables in `values.yaml` have corresponding definitions"
+    ],
+    "correctAnswer": "To verify that a packaged chart is signed with a valid PGP/GPG key and has not been tampered with",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How are chart signing and verification keyed in Helm?",
+    "options": [
+      "Using cryptographic signing keys managed through OpenPGP / GPG keyring integration",
+      "Using TLS certificates generated by Kubernetes cert-manager",
+      "Using OAuth2 bearer tokens issued by OCI registries",
+      "Using HMAC SHA-256 symmetric keys stored in `Chart.yaml`"
+    ],
+    "correctAnswer": "Using cryptographic signing keys managed through OpenPGP / GPG keyring integration",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What happens if a resource exists in the cluster before `helm install` is executed without adoption mechanisms?",
+    "options": [
+      "Helm fails with an error stating that the resource already exists and cannot be adopted automatically",
+      "Helm automatically adopts the existing resource and overwrites its labels",
+      "Helm skips the resource and continues installing the rest of the chart",
+      "Helm deletes the existing resource and creates a new one"
+    ],
+    "correctAnswer": "Helm fails with an error stating that the resource already exists and cannot be adopted automatically",
+    "topic": "Release Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How does server-side apply (`--server-side`) affect `helm install` or `helm upgrade` operations in Helm v3?",
+    "options": [
+      "It delegates conflict resolution and field ownership to the Kubernetes API server rather than using client-side three-way strategic merge patches.",
+      "It runs all Helm hooks on the Kubernetes control plane nodes instead of worker nodes.",
+      "It caches chart rendering on the server side to speed up subsequent upgrades.",
+      "It stores release metadata directly in etcd instead of Secrets or ConfigMaps."
+    ],
+    "correctAnswer": "It delegates conflict resolution and field ownership to the Kubernetes API server rather than using client-side three-way strategic merge patches.",
+    "topic": "Release Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the function of the `lookup` function in Helm templates?",
+    "options": [
+      "To query live resources from the running Kubernetes cluster API during the template rendering phase",
+      "To look up values from local environment variables on the user's machine",
+      "To search for chart packages in remote Helm repositories",
+      "To resolve DNS entries inside the Kubernetes cluster"
+    ],
+    "correctAnswer": "To query live resources from the running Kubernetes cluster API during the template rendering phase",
+    "topic": "Templating Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What are the security implications of using the `lookup` function in Helm charts?",
+    "options": [
+      "It executes queries against the live cluster API during `helm template` or `helm install`, which can fail if cluster access is restricted or produce unpredictable output during dry-runs.",
+      "It exposes cluster secrets in plain text inside Helm client logs automatically.",
+      "It requires administrative cluster-admin privileges on the Tiller pod.",
+      "It caches sensitive credentials in local Helm cache files permanently."
+    ],
+    "correctAnswer": "It executes queries against the live cluster API during `helm template` or `helm install`, which can fail if cluster access is restricted or produce unpredictable output during dry-runs.",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you handle conditional inclusion of resource files based on Kubernetes API availability using `lookup`?",
+    "options": [
+      "By checking if the result of `lookup` returns empty or non-empty lists of resources/API versions",
+      "By using the `--api-versions` flag exclusively",
+      "By wrapping templates in `try-catch` blocks",
+      "Go templates do not support conditional logic based on API queries"
+    ],
+    "correctAnswer": "By checking if the result of `lookup` returns empty or non-empty lists of resources/API versions",
+    "topic": "Templating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What does the `dig` function do in Helm templates?",
+    "options": [
+      "Safely traverses a nested map structure and returns a default value if any intermediate key does not exist, preventing template evaluation failures",
+      "Performs a DNS lookup for a given domain name",
+      "Searches recursively through all files in the chart directory",
+      "Extracts deep container image metadata from OCI registries"
+    ],
+    "correctAnswer": "Safely traverses a nested map structure and returns a default value if any intermediate key does not exist, preventing template evaluation failures",
+    "topic": "Templating Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How does Helm manage transaction rollback when a resource fails validation in a multi-manifest chart?",
+    "options": [
+      "Helm tracks all applied resources and attempts a three-way strategic merge rollback or deletes newly created objects depending on flags like `--atomic`",
+      "Helm automatically rolls back all Kubernetes resources by default without requiring any flags",
+      "Helm leaves the cluster in a partially applied state and requires manual intervention",
+      "Helm restarts the Kubernetes API server to revert changes"
+    ],
+    "correctAnswer": "Helm tracks all applied resources and attempts a three-way strategic merge rollback or deletes newly created objects depending on flags like `--atomic`",
+    "topic": "Release Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the exact syntax for defining a multi-line string block in `values.yaml` that preserves newlines in a template?",
+    "options": [
+      "Using YAML literal block scalar `|`",
+      "Using YAML folded block scalar `>`",
+      "Using double quotes with `\\n` escape sequences",
+      "Multi-line strings are not supported in `values.yaml`"
+    ],
+    "correctAnswer": "Using YAML literal block scalar `|`",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the purpose of the `helm plugin install` command with a Git URL?",
+    "options": [
+      "It clones the specified Git repository containing a Helm plugin into the local plugins directory (`$HELMPATH/plugins`)",
+      "It installs a Kubernetes operator stored in a Git repository",
+      "It downloads a Helm chart directly from a Git repository as a dependency",
+      "It registers a Git repository as a chart repository source"
+    ],
+    "correctAnswer": "It clones the specified Git repository containing a Helm plugin into the local plugins directory (`$HELMPATH/plugins`)",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you pass environment variables from the host running the Helm client into a template evaluation?",
+    "options": [
+      "By using the `env` function (e.g., `{{ env \"MY_VAR\" }}`)",
+      "Environment variables are automatically injected into `.Values.env`",
+      "By using the `lookup` function with local system paths",
+      "Helm prohibits accessing host environment variables for security reasons"
+    ],
+    "correctAnswer": "By using the `env` function (e.g., `{{ env \"MY_VAR\" }}`)",
+    "topic": "Templating Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the difference between `helm show values` and `helm get values`?",
+    "options": [
+      "`helm show values` inspects the default values of an uninstalled chart file/repository item, whereas `helm get values` retrieves the user-supplied values of an already installed release in the cluster.",
+      "They are identical commands used interchangeably.",
+      "`helm show values` retrieves installed values, while `helm get values` inspects remote chart templates.",
+      "`helm show values` requires cluster access, whereas `helm get values` works offline."
+    ],
+    "correctAnswer": "`helm show values` inspects the default values of an uninstalled chart file/repository item, whereas `helm get values` retrieves the user-supplied values of an already installed release in the cluster.",
+    "topic": "Basic Commands",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "How do you implement type casting in Helm templates (e.g., converting a string value to an integer)?",
+    "options": [
+      "Using Sprig conversion functions such as `int`, `float64`, or `toString`",
+      "Type casting is automatic and handled by Kubernetes API validation",
+      "Using explicit YAML type tags like `!!int` inside templates",
+      "By calling `cast.ToInt` template helper"
+    ],
+    "correctAnswer": "Using Sprig conversion functions such as `int`, `float64`, or `toString`",
+    "topic": "Templating Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What does the `fromYaml` function do when combined with `include`?",
+    "options": [
+      "Parses a YAML string (often generated by a template or file) back into a Go map/dictionary structure for further manipulation in templates",
+      "Converts a Go map into a raw YAML string",
+      "Validates YAML syntax correctness during chart linting",
+      "Imports external YAML files from cluster ConfigMaps"
+    ],
+    "correctAnswer": "Parses a YAML string (often generated by a template or file) back into a Go map/dictionary structure for further manipulation in templates",
+    "topic": "Templating Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is the significance of the `apiVersion: v2` field in `Chart.yaml`?",
+    "options": [
+      "It specifies that the chart is a Helm v3 chart supporting advanced features like library charts and improved dependency management",
+      "It indicates that the chart is compatible exclusively with Helm v2",
+      "It requires Kubernetes API version v2 to be installed on the cluster",
+      "It enables experimental OCI registry features automatically"
+    ],
+    "correctAnswer": "It specifies that the chart is a Helm v3 chart supporting advanced features like library charts and improved dependency management",
+    "topic": "Chart Structure",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Helm",
+    "question": "What is a Helm 'library chart' (`type: library` in `Chart.yaml`)?",
+    "options": [
+      "A chart that contains no deployable templates of its own, but provides helper templates and functions for other charts to import",
+      "A chart that bundles pre-compiled binary dependencies for container execution",
+      "A read-only chart stored in a public repository that cannot be modified",
+      "A chart used exclusively for defining Kubernetes Custom Resource Definitions (CRDs)"
+    ],
+    "correctAnswer": "A chart that contains no deployable templates of its own, but provides helper templates and functions for other charts to import",
+    "topic": "Chart Development",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,604 @@
+[
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the primary goal of model optimization in machine learning?",
+    "options": [
+      "To increase training dataset size",
+      "To balance performance, latency, and resource consumption",
+      "To rewrite the model in C++",
+      "To add more layers to the neural network"
+    ],
+    "correctAnswer": "To balance performance, latency, and resource consumption",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Which of the following is a technique that reduces the precision of model weights from 32-bit floating-point to 8-bit integers?",
+    "options": [
+      "Pruning",
+      "Quantization",
+      "Distillation",
+      "Hashing"
+    ],
+    "correctAnswer": "Quantization",
+    "topic": "Quantization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What does weight pruning typically remove from a neural network?",
+    "options": [
+      "Entire input datasets",
+      "Connections or weights close to zero",
+      "Output activation functions",
+      "Biases of the final layer"
+    ],
+    "correctAnswer": "Connections or weights close to zero",
+    "topic": "Pruning",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "In knowledge distillation, what is the term used for the smaller, optimized model?",
+    "options": [
+      "Teacher model",
+      "Student model",
+      "Base model",
+      "Proxy model"
+    ],
+    "correctAnswer": "Student model",
+    "topic": "Knowledge Distillation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Which hardware accelerator is commonly used for deploying optimized deep learning models at the edge?",
+    "options": [
+      "Mechanical Hard Drive",
+      "RAM Stick",
+      "TPU / NPU",
+      "Power Supply Unit"
+    ],
+    "correctAnswer": "TPU / NPU",
+    "topic": "Hardware Acceleration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What metric is most commonly evaluated alongside accuracy when optimizing a model for mobile deployment?",
+    "options": [
+      "Inference latency",
+      "Learning rate decay",
+      "Optimizer momentum",
+      "Weight initialization scheme"
+    ],
+    "correctAnswer": "Inference latency",
+    "topic": "Performance Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is ONNX (Open Neural Network Exchange) primarily used for?",
+    "options": [
+      "Data cleaning and imputation",
+      "Interoperability between different deep learning frameworks",
+      "Automated hyperparameter tuning",
+      "Generating synthetic text data"
+    ],
+    "correctAnswer": "Interoperability between different deep learning frameworks",
+    "topic": "Formats and Runtimes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Which of the following describes post-training quantization (PTQ)?",
+    "options": [
+      "Quantizing the model after it has finished training without retraining",
+      "Quantizing weights before training begins",
+      "Training the model using only integer arithmetic from scratch",
+      "Applying quantization exclusively to the loss function"
+    ],
+    "correctAnswer": "Quantizing the model after it has finished training without retraining",
+    "topic": "Quantization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the main purpose of fusing operations (like Conv2D and ReLU) in graph optimization?",
+    "options": [
+      "To increase parameter count",
+      "To reduce memory access overhead and latency",
+      "To simplify gradient backpropagation",
+      "To change the output dimensions"
+    ],
+    "correctAnswer": "To reduce memory access overhead and latency",
+    "topic": "Graph Optimization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Which framework is developed by Google specifically for deploying machine learning models on mobile and edge devices?",
+    "options": [
+      "TensorFlow Lite",
+      "Scikit-Learn",
+      "Hadoop",
+      "PyTorch Distributed"
+    ],
+    "correctAnswer": "TensorFlow Lite",
+    "topic": "Deployment Runtimes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is unrolling loops or removing unused nodes in a computational graph called?",
+    "options": [
+      "Constant folding and dead code elimination",
+      "Gradient clipping",
+      "Data augmentation",
+      "Stochastic pooling"
+    ],
+    "correctAnswer": "Constant folding and dead code elimination",
+    "topic": "Graph Optimization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Why might an optimized model experience a slight drop in accuracy?",
+    "options": [
+      "Because the dataset was shuffled",
+      "Due to loss of precision or capacity reduction",
+      "Because the learning rate was too high",
+      "Due to increased batch size"
+    ],
+    "correctAnswer": "Due to loss of precision or capacity reduction",
+    "topic": "Trade-offs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is tensorRT?",
+    "options": [
+      "A database for storing model weights",
+      "NVIDIA's SDK for high-performance deep learning inference",
+      "A Python library for web scraping",
+      "An automated feature engineering tool"
+    ],
+    "correctAnswer": "NVIDIA's SDK for high-performance deep learning inference",
+    "topic": "Hardware Acceleration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Which of these is a software tool used to convert PyTorch models into an optimized execution format?",
+    "options": [
+      "TorchScript",
+      "Pandas",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "correctAnswer": "TorchScript",
+    "topic": "Formats and Runtimes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "In the context of model deployment, what does 'footprint' refer to?",
+    "options": [
+      "The physical size of the server rack",
+      "The memory and storage space required by the model",
+      "The number of steps taken during gradient descent",
+      "The carbon emission of the data center"
+    ],
+    "correctAnswer": "The memory and storage space required by the model",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the difference between Quantization-Aware Training (QAT) and Post-Training Quantization (PTQ)?",
+    "options": [
+      "QAT simulates quantization effects during training, whereas PTQ applies it after training",
+      "PTQ requires a GPU, while QAT requires a CPU",
+      "QAT is only used for NLP, while PTQ is for computer vision",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "QAT simulates quantization effects during training, whereas PTQ applies it after training",
+    "topic": "Quantization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "How does structured pruning differ from unstructured pruning?",
+    "options": [
+      "Structured pruning removes entire channels, filters, or layers, while unstructured pruning removes individual weights",
+      "Structured pruning is done before training, unstructured after",
+      "Unstructured pruning requires specialized hardware",
+      "Structured pruning has no effect on model size"
+    ],
+    "correctAnswer": "Structured pruning removes entire channels, filters, or layers, while unstructured pruning removes individual weights",
+    "topic": "Pruning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "In knowledge distillation, what role does the temperature parameter (T) play in the softmax function?",
+    "options": [
+      "It controls the execution time of the model",
+      "It softens the probability distribution, revealing dark knowledge from the teacher",
+      "It sets the learning rate for the student model",
+      "It determines the batch size for training"
+    ],
+    "correctAnswer": "It softens the probability distribution, revealing dark knowledge from the teacher",
+    "topic": "Knowledge Distillation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is mixed-precision training?",
+    "options": [
+      "Training using both CPU and GPU simultaneously",
+      "Using both FP16 (or BF16) and FP32 formats to speed up training while maintaining accuracy",
+      "Training with both labeled and unlabeled data",
+      "Switching between different loss functions every epoch"
+    ],
+    "correctAnswer": "Using both FP16 (or BF16) and FP32 formats to speed up training while maintaining accuracy",
+    "topic": "Quantization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Why can unstructured pruning often fail to yield actual speedups on standard GPU hardware without specialized sparse libraries?",
+    "options": [
+      "GPUs only support dense matrix operations efficiently",
+      "Unstructured pruning increases model parameters",
+      "Sparse tensors require more memory bandwidth",
+      "It destroys the gradient flow completely"
+    ],
+    "correctAnswer": "GPUs only support dense matrix operations efficiently",
+    "topic": "Pruning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the primary benefit of dynamic range quantization compared to full integer quantization?",
+    "options": [
+      "It requires a complex calibration dataset",
+      "It quantizes weights to 8 bits statically and activates dynamically with minimal calibration effort",
+      "It provides higher compression than any other method",
+      "It completely eliminates quantization error"
+    ],
+    "correctAnswer": "It quantizes weights to 8 bits statically and activates dynamically with minimal calibration effort",
+    "topic": "Quantization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is operator fusion in graph optimization compilers like TensorRT or TVM?",
+    "options": [
+      "Merging multiple sequential operations into a single kernel to avoid intermediate memory round-trips",
+      "Combining two different neural network architectures into one",
+      "Splitting a large matrix multiplication into parallel threads",
+      "Averaging weights from multiple checkpoints"
+    ],
+    "correctAnswer": "Merging multiple sequential operations into a single kernel to avoid intermediate memory round-trips",
+    "topic": "Graph Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Which technique decomposes a large weight matrix into two or more smaller matrices to reduce parameter count?",
+    "options": [
+      "Low-Rank Factorization",
+      "Weight Clustering",
+      "Activation Dropping",
+      "Batch Normalization Folding"
+    ],
+    "correctAnswer": "Low-Rank Factorization",
+    "topic": "Low-Rank Approximation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the purpose of calibration datasets in Post-Training Quantization (PTQ)?",
+    "options": [
+      "To update the model's weights via backpropagation",
+      "To determine the dynamic range and activation statistics for quantization parameters",
+      "To increase the validation accuracy",
+      "To augment the training data size"
+    ],
+    "correctAnswer": "To determine the dynamic range and activation statistics for quantization parameters",
+    "topic": "Quantization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is gradient scaling used for during mixed-precision training with FP16?",
+    "options": [
+      "To prevent underflow where small gradients become zero in FP16 representation",
+      "To increase the learning rate automatically",
+      "To expand the batch size",
+      "To prevent overfitting"
+    ],
+    "correctAnswer": "To prevent underflow where small gradients become zero in FP16 representation",
+    "topic": "Quantization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "In the context of LLMs, what is KV-caching optimization?",
+    "options": [
+      "Caching key and value vectors in self-attention to avoid recomputing them during autoregressive generation",
+      "Storing quantization keys in encrypted format",
+      "Caching vocabulary tokens for faster lookup",
+      "Reducing the key-value database size"
+    ],
+    "correctAnswer": "Caching key and value vectors in self-attention to avoid recomputing them during autoregressive generation",
+    "topic": "LLM Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What does weight clustering (or weight sharing) achieve?",
+    "options": [
+      "It groups model weights into a smaller set of shared centroid values, improving compression",
+      "It clusters training data into distinct classes",
+      "It combines multiple models into an ensemble",
+      "It merges duplicate layers in the computational graph"
+    ],
+    "correctAnswer": "It groups model weights into a smaller set of shared centroid values, improving compression",
+    "topic": "Quantization and Compression",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "How does FlashAttention optimize standard transformer attention?",
+    "options": [
+      "By using tiling and recomputation to reduce slow HBM (High Bandwidth Memory) read/write bottlenecks",
+      "By replacing softmax with a linear approximation",
+      "By completely removing the attention mechanism",
+      "By training the model on multiple GPUs"
+    ],
+    "correctAnswer": "By using tiling and recomputation to reduce slow HBM (High Bandwidth Memory) read/write bottlenecks",
+    "topic": "LLM Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is speculative decoding in large language models?",
+    "options": [
+      "Using a small, fast draft model to generate token candidates, which are then verified in parallel by the large target model",
+      "Guessing the user prompt using reinforcement learning",
+      "Pruning speculative layers during inference",
+      "Training multiple models simultaneously and picking the best one"
+    ],
+    "correctAnswer": "Using a small, fast draft model to generate token candidates, which are then verified in parallel by the large target model",
+    "topic": "LLM Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is Batch Normalization Folding?",
+    "options": [
+      "Merging batch normalization parameters into the preceding convolutional or linear layer's weights during inference",
+      "Removing batch normalization layers entirely",
+      "Duplicating batch normalization layers for parallel processing",
+      "Converting batch normalization into layer normalization"
+    ],
+    "correctAnswer": "Merging batch normalization parameters into the preceding convolutional or linear layer's weights during inference",
+    "topic": "Graph Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Explain the theoretical mechanics of GPTQ (Generalized Post-Training Quantization) and how it minimizes output error compared to naive round-to-nearest quantization.",
+    "options": [
+      "It uses second-order Taylor expansion (Hessian matrix) to compensate for quantization errors by updating unquantized weights",
+      "It trains the model from scratch using integer arithmetic",
+      "It applies random weight permutations until accuracy improves",
+      "It converts the entire model to symbolic math equations"
+    ],
+    "correctAnswer": "It uses second-order Taylor expansion (Hessian matrix) to compensate for quantization errors by updating unquantized weights",
+    "topic": "Quantization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the primary architectural challenge addressed by AWQ (Activation-aware Weight Quantization)?",
+    "options": [
+      "Protecting salient weights corresponding to large activation outliers from being aggressively quantized",
+      "Reducing the number of attention heads in transformer models",
+      "Handling memory leaks in GPU runtimes",
+      "Accelerating embedding table lookups"
+    ],
+    "correctAnswer": "Protecting salient weights corresponding to large activation outliers from being aggressively quantized",
+    "topic": "Quantization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "In structured pruning, what is magnitude-based pruning's main limitation, and how do gradient-based or Hessian-based criteria improve upon it?",
+    "options": [
+      "Magnitude ignores parameter scale and loss sensitivity, whereas Hessian-based criteria evaluate the second derivative of loss to measure actual impact on error",
+      "Magnitude pruning requires too much RAM",
+      "Hessian-based pruning only works on linear models",
+      "Magnitude pruning cannot be automated"
+    ],
+    "correctAnswer": "Magnitude ignores parameter scale and loss sensitivity, whereas Hessian-based criteria evaluate the second derivative of loss to measure actual impact on error",
+    "topic": "Pruning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "How does SmoothQuant enable lossless 8-bit weight and activation (W8A8) quantization for large language models?",
+    "options": [
+      "By mathematically migrating the quantization difficulty from activations to weights via a per-channel scaling factor",
+      "By clipping all activation outliers before inference",
+      "By replacing ReLU with smooth GELU functions",
+      "By training a secondary network to smooth out gradients"
+    ],
+    "correctAnswer": "By mathematically migrating the quantization difficulty from activations to weights via a per-channel scaling factor",
+    "topic": "Quantization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the core mechanism behind SparseGPT for large language models?",
+    "options": [
+      "Solving a massive-scale optimal reconstruction problem layer-by-layer using approximate second-order inverse Hessian information to prune up to 50% of weights without retraining",
+      "Randomly zeroing out attention heads until perplexity spikes",
+      "Using distillation to transfer knowledge to a sparse architecture",
+      "Applying dynamic token dropping during generation"
+    ],
+    "correctAnswer": "Solving a massive-scale optimal reconstruction problem layer-by-layer using approximate second-order inverse Hessian information to prune up to 50% of weights without retraining",
+    "topic": "Pruning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is FP8 quantization, and what are its two primary formats standardized for modern AI accelerators like NVIDIA Hopper?",
+    "options": [
+      "E4M3 (4 exponent bits, 3 mantissa bits) for weights/activations and E5M2 (5 exponent bits, 2 mantissa bits) for gradients",
+      "E3M4 and E2M5",
+      "Float8_1 and Float8_2",
+      "FP8-Dynamic and FP8-Static"
+    ],
+    "correctAnswer": "E4M3 (4 exponent bits, 3 mantissa bits) for weights/activations and E5M2 (5 exponent bits, 2 mantissa bits) for gradients",
+    "topic": "Quantization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "In mixed-precision training, why is BF16 (Bfloat16) often preferred over IEEE FP16 on supporting hardware, despite having fewer mantissa bits?",
+    "options": [
+      "It shares the same 8-bit exponent range as FP32, eliminating the need for gradient scaling to prevent underflow",
+      "It has higher precision than FP32",
+      "It requires half the memory bandwidth of FP16",
+      "It is natively supported on CPU only"
+    ],
+    "correctAnswer": "It shares the same 8-bit exponent range as FP32, eliminating the need for gradient scaling to prevent underflow",
+    "topic": "Quantization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "How does TensorRT's layer fusion handle horizontal vs. vertical operator fusion?",
+    "options": [
+      "Vertical fusion combines sequential operations with dependent data flows into a single kernel, while horizontal fusion merges parallel operations with identical inputs and structures",
+      "Horizontal fusion combines sequential layers, while vertical combines parallel layers",
+      "Vertical fusion requires multi-GPU clusters, whereas horizontal is single-GPU",
+      "There is no distinction between horizontal and vertical fusion in TensorRT"
+    ],
+    "correctAnswer": "Vertical fusion combines sequential operations with dependent data flows into a single kernel, while horizontal fusion merges parallel operations with identical inputs and structures",
+    "topic": "Graph Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is the fundamental principle of LoRA (Low-Rank Adaptation) as a parameter-efficient fine-tuning and optimization technique?",
+    "options": [
+      "It freezes original model weights and injects trainable rank decomposition matrices into each layer, drastically reducing trainable parameter counts",
+      "It compresses the entire model into a low-rank matrix before training begins",
+      "It removes low-rank singular values from the weight matrices",
+      "It optimizes the learning rate schedule using low-rank approximations"
+    ],
+    "correctAnswer": "It freezes original model weights and injects trainable rank decomposition matrices into each layer, drastically reducing trainable parameter counts",
+    "topic": "Low-Rank Approximation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What bottleneck does PagedAttention solve in vLLM for serving large language models?",
+    "options": [
+      "Internal memory fragmentation and waste caused by pre-allocating contiguous blocks for KV caches, using virtual memory paging instead",
+      "Slow disk read speeds during model checkpoint loading",
+      "Communication overhead across tensor-parallel GPU nodes",
+      "Network latency during API request queuing"
+    ],
+    "correctAnswer": "Internal memory fragmentation and waste caused by pre-allocating contiguous blocks for KV caches, using virtual memory paging instead",
+    "topic": "LLM Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "Explain how Knowledge Distillation with intermediate feature-map matching works beyond just matching soft logits.",
+    "options": [
+      "It forces the student model's internal hidden representations to mimic the teacher's intermediate layer outputs using regression losses (e.g., MSE) alongside output distillation",
+      "It trains the student model on a subset of the teacher's dataset",
+      "It matches the gradient updates of both models at every step",
+      "It matches the optimizer momentum states of teacher and student"
+    ],
+    "correctAnswer": "It forces the student model's internal hidden representations to mimic the teacher's intermediate layer outputs using regression losses (e.g., MSE) alongside output distillation",
+    "topic": "Knowledge Distillation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What is speculative sampling's acceptance criteria formula in modern LLM acceleration?",
+    "options": [
+      "A probabilistic acceptance test based on the ratio of target model probability to draft model probability, ensuring exact sampling equivalence to the target model",
+      "A strict threshold where the draft token is accepted only if probabilities match exactly",
+      "Accepting tokens if the draft model's confidence score exceeds 95%",
+      "Greedy selection based on the highest logit value"
+    ],
+    "correctAnswer": "A probabilistic acceptance test based on the ratio of target model probability to draft model probability, ensuring exact sampling equivalence to the target model",
+    "topic": "LLM Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Model Optimization",
+    "question": "What distinguishes static quantization calibration methods like KL-divergence (Entropy) calibration from Min-Max calibration in Post-Training Quantization?",
+    "options": [
+      "KL-divergence calibration minimizes information loss between floating-point and quantized distributions by finding an optimal threshold, whereas Min-Max simply uses extreme values which can be skewed by outliers",
+      "Min-Max calibration requires GPU training, while KL-divergence does not",
+      "KL-divergence is only used for weights, while Min-Max is for activations",
+      "There is no difference in accuracy between the two"
+    ],
+    "correctAnswer": "KL-divergence calibration minimizes information loss between floating-point and quantized distributions by finding an optimal threshold, whereas Min-Max simply uses extreme values which can be skewed by outliers",
+    "topic": "Quantization",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

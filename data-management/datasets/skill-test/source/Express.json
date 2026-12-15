@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Express",
+    "question": "What is Express.js?",
+    "options": [
+      "A database management system",
+      "A fast, unopinionated minimalist web framework for Node.js",
+      "A frontend JavaScript library for building user interfaces",
+      "A CSS preprocessor"
+    ],
+    "correctAnswer": "A fast, unopinionated minimalist web framework for Node.js",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method is used to start an Express server listening for connections?",
+    "options": [
+      "app.start()",
+      "app.listen()",
+      "app.run()",
+      "app.begin()"
+    ],
+    "correctAnswer": "app.listen()",
+    "topic": "Server Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you create an instance of an Express application?",
+    "options": [
+      "const app = express();",
+      "const app = new Express();",
+      "const app = Express.create();",
+      "const app = require('express').init();"
+    ],
+    "correctAnswer": "const app = express();",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which object represents the HTTP request in Express?",
+    "options": [
+      "res",
+      "req",
+      "http",
+      "requestObj"
+    ],
+    "correctAnswer": "req",
+    "topic": "Request Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which object represents the HTTP response in Express?",
+    "options": [
+      "res",
+      "req",
+      "responseObj",
+      "out"
+    ],
+    "correctAnswer": "res",
+    "topic": "Response Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you send a simple text response in Express?",
+    "options": [
+      "res.send()",
+      "res.writeText()",
+      "res.output()",
+      "res.print()"
+    ],
+    "correctAnswer": "res.send()",
+    "topic": "Sending Responses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method is used to handle HTTP GET requests in Express?",
+    "options": [
+      "app.fetch()",
+      "app.get()",
+      "app.retrieve()",
+      "app.query()"
+    ],
+    "correctAnswer": "app.get()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method is used to handle HTTP POST requests in Express?",
+    "options": [
+      "app.create()",
+      "app.post()",
+      "app.send()",
+      "app.insert()"
+    ],
+    "correctAnswer": "app.post()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you serve static files like images, CSS files, and JavaScript files in Express?",
+    "options": [
+      "express.static()",
+      "express.files()",
+      "express.assets()",
+      "express.public()"
+    ],
+    "correctAnswer": "express.static()",
+    "topic": "Static Files",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which property of the request object is used to access route parameters?",
+    "options": [
+      "req.query",
+      "req.params",
+      "req.body",
+      "req.route"
+    ],
+    "correctAnswer": "req.params",
+    "topic": "Request Parameters",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which property of the request object is used to access query string parameters?",
+    "options": [
+      "req.params",
+      "req.query",
+      "req.search",
+      "req.urlParams"
+    ],
+    "correctAnswer": "req.query",
+    "topic": "Query Strings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the primary purpose of middleware in Express?",
+    "options": [
+      "To connect to databases",
+      "To execute code and modify request/response objects",
+      "To compile frontend code",
+      "To encrypt user passwords"
+    ],
+    "correctAnswer": "To execute code and modify request/response objects",
+    "topic": "Middleware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which function is called inside middleware to pass control to the next middleware function?",
+    "options": [
+      "done()",
+      "next()",
+      "continue()",
+      "forward()"
+    ],
+    "correctAnswer": "next()",
+    "topic": "Middleware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you send a JSON response in Express?",
+    "options": [
+      "res.sendJson()",
+      "res.json()",
+      "res.object()",
+      "res.outputJson()"
+    ],
+    "correctAnswer": "res.json()",
+    "topic": "Sending Responses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method is used to set a specific HTTP status code before sending a response?",
+    "options": [
+      "res.code()",
+      "res.status()",
+      "res.statusCode()",
+      "res.setStatusCode()"
+    ],
+    "correctAnswer": "res.status()",
+    "topic": "Response Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which module is built into Express to parse incoming JSON payloads in requests?",
+    "options": [
+      "express.json()",
+      "express.parseJson()",
+      "body-parser (external module)",
+      "express.urlencoded()"
+    ],
+    "correctAnswer": "express.json()",
+    "topic": "Body Parser",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you render a template view in Express?",
+    "options": [
+      "res.template()",
+      "res.render()",
+      "res.view()",
+      "res.display()"
+    ],
+    "correctAnswer": "res.render()",
+    "topic": "Templating",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method is used to configure application settings in Express?",
+    "options": [
+      "app.set()",
+      "app.config()",
+      "app.setting()",
+      "app.property()"
+    ],
+    "correctAnswer": "app.set()",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you retrieve an application setting value in Express?",
+    "options": [
+      "app.get()",
+      "app.fetch()",
+      "app.read()",
+      "app.setting()"
+    ],
+    "correctAnswer": "app.get()",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method handles HTTP PUT requests in Express?",
+    "options": [
+      "app.update()",
+      "app.put()",
+      "app.modify()",
+      "app.replace()"
+    ],
+    "correctAnswer": "app.put()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method handles HTTP DELETE requests in Express?",
+    "options": [
+      "app.remove()",
+      "app.delete()",
+      "app.destroy()",
+      "app.clear()"
+    ],
+    "correctAnswer": "app.delete()",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the default port commonly used for local Express applications in tutorials?",
+    "options": [
+      "80",
+      "8080",
+      "3000",
+      "5000"
+    ],
+    "correctAnswer": "3000",
+    "topic": "Server Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you redirect a request to a different URL in Express?",
+    "options": [
+      "res.redirect()",
+      "res.forward()",
+      "res.jump()",
+      "res.location()"
+    ],
+    "correctAnswer": "res.redirect()",
+    "topic": "Response Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method is used to load middleware modules globally across the Express application?",
+    "options": [
+      "app.use()",
+      "app.load()",
+      "app.apply()",
+      "app.include()"
+    ],
+    "correctAnswer": "app.use()",
+    "topic": "Middleware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which property of the request object contains the parsed body of a POST request (when using express.json)?",
+    "options": [
+      "req.data",
+      "req.payload",
+      "req.body",
+      "req.content"
+    ],
+    "correctAnswer": "req.body",
+    "topic": "Request Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method sets a response header in Express?",
+    "options": [
+      "res.header()",
+      "res.set()",
+      "res.setHeaderValue()",
+      "res.addHeader()"
+    ],
+    "correctAnswer": "res.set()",
+    "topic": "Response Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you download a file as an attachment in Express?",
+    "options": [
+      "res.download()",
+      "res.sendFile()",
+      "res.get()",
+      "res.attachment()"
+    ],
+    "correctAnswer": "res.download()",
+    "topic": "Response Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method sends a file by reading its path in Express?",
+    "options": [
+      "res.file()",
+      "res.sendFile()",
+      "res.path()",
+      "res.read()"
+    ],
+    "correctAnswer": "res.sendFile()",
+    "topic": "Response Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which HTTP method does app.all() match?",
+    "options": [
+      "Only GET and POST",
+      "All HTTP methods (GET, POST, PUT, DELETE, etc.)",
+      "Only custom HTTP methods",
+      "Only requests with no body"
+    ],
+    "correctAnswer": "All HTTP methods (GET, POST, PUT, DELETE, etc.)",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you end an Express response without sending any data?",
+    "options": [
+      "res.finish()",
+      "res.end()",
+      "res.close()",
+      "res.stop()"
+    ],
+    "correctAnswer": "res.end()",
+    "topic": "Response Object",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you create a modular, mountable route handler in Express?",
+    "options": [
+      "express.Router()",
+      "express.Route()",
+      "express.miniApp()",
+      "express.controller()"
+    ],
+    "correctAnswer": "express.Router()",
+    "topic": "Router",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the signature of an error-handling middleware function in Express?",
+    "options": [
+      "(req, res) => {}",
+      "(err, req, res, next) => {}",
+      "(req, res, next) => {}",
+      "(err, req, res) => {}"
+    ],
+    "correctAnswer": "(err, req, res, next) => {}",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you pass an error to Express's built-in error-handling mechanism from inside standard middleware?",
+    "options": [
+      "throw new Error()",
+      "next(err)",
+      "res.error(err)",
+      "return err"
+    ],
+    "correctAnswer": "next(err)",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which setting controls whether Express trusts the 'X-Forwarded-For' header (useful behind a reverse proxy)?",
+    "options": [
+      "app.set('trust proxy', true)",
+      "app.enable('proxy')",
+      "app.set('proxy header', 'X-Forwarded-For')",
+      "app.trustProxy()"
+    ],
+    "correctAnswer": "app.set('trust proxy', true)",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What does app.route() allow you to do?",
+    "options": [
+      "Create global application routes",
+      "Chain multiple HTTP method handlers for a single route path",
+      "Define router-level middleware",
+      "Redirect all unmatched routes"
+    ],
+    "correctAnswer": "Chain multiple HTTP method handlers for a single route path",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you parse URL-encoded bodies (form submissions) in Express?",
+    "options": [
+      "express.urlencoded({ extended: true })",
+      "express.form()",
+      "express.parser()",
+      "express.urlencodedParser()"
+    ],
+    "correctAnswer": "express.urlencoded({ extended: true })",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the difference between `extended: true` and `extended: false` in `express.urlencoded()`?",
+    "options": [
+      "`true` uses the qs library for rich objects/arrays, `false` uses queryString library",
+      "`true` allows unlimited body size, `false` restricts to 1MB",
+      "`true` supports JSON, `false` only supports plain text",
+      "`true` enables asynchronous parsing, `false` is synchronous"
+    ],
+    "correctAnswer": "`true` uses the qs library for rich objects/arrays, `false` uses queryString library",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you set the view engine to EJS in an Express application?",
+    "options": [
+      "app.engine('ejs')",
+      "app.set('view engine', 'ejs')",
+      "app.use(ejs)",
+      "app.setViewEngine('ejs')"
+    ],
+    "correctAnswer": "app.set('view engine', 'ejs')",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What does `app.locals` object store?",
+    "options": [
+      "Local variables available throughout the request-response lifecycle",
+      "Properties that are local to a specific middleware",
+      "Variables available to all templates rendered within the application",
+      "Environment variables from the .env file"
+    ],
+    "correctAnswer": "Variables available to all templates rendered within the application",
+    "topic": "Application Properties",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What does `res.locals` object store?",
+    "options": [
+      "Local variables available only for the request-response cycle of that specific request",
+      "Application-wide configuration settings",
+      "Client-side browser storage variables",
+      "Cache data stored in server memory"
+    ],
+    "correctAnswer": "Local variables available only for the request-response cycle of that specific request",
+    "topic": "Response Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you handle route parameters with custom regex or validation in Express routing?",
+    "options": [
+      "Using regular expressions directly in the route path string",
+      "Using `app.param()` middleware callback",
+      "Using `req.params.validate()`",
+      "Express does not support regex routes"
+    ],
+    "correctAnswer": "Using `app.param()` middleware callback",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the purpose of `app.param(name, callback)`?",
+    "options": [
+      "To validate query parameters globally",
+      "To trigger middleware whenever a specific route parameter appears in a route",
+      "To set default values for request parameters",
+      "To encrypt request parameter values"
+    ],
+    "correctAnswer": "To trigger middleware whenever a specific route parameter appears in a route",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you serve static files from multiple directories in Express?",
+    "options": [
+      "Call `express.static()` multiple times with different directories using `app.use()`",
+      "Pass an array of paths to `express.static()`",
+      "Configure multiple view engines",
+      "It is not supported natively"
+    ],
+    "correctAnswer": "Call `express.static()` multiple times with different directories using `app.use()`",
+    "topic": "Static Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How can you disable the 'X-Powered-By: Express' response header for security reasons?",
+    "options": [
+      "app.disable('x-powered-by')",
+      "app.set('powered by', false)",
+      "app.removeHeader('X-Powered-By')",
+      "res.removeHeader('X-Powered-By')"
+    ],
+    "correctAnswer": "app.disable('x-powered-by')",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What happens if you do not send a response or call `next()` inside an Express middleware function?",
+    "options": [
+      "Express automatically sends a 404 error",
+      "Express automatically sends a 200 OK response",
+      "The client request hangs until a timeout occurs",
+      "Express throws an uncaught exception"
+    ],
+    "correctAnswer": "The client request hangs until a timeout occurs",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you mount a router at a specific URL prefix?",
+    "options": [
+      "app.use('/api', apiRouter);",
+      "app.route('/api', apiRouter);",
+      "app.mount('/api', apiRouter);",
+      "apiRouter.prefix('/api');"
+    ],
+    "correctAnswer": "app.use('/api', apiRouter);",
+    "topic": "Router",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which method is used to specify sub-apps or mounted routers in Express?",
+    "options": [
+      "app.use()",
+      "app.mount()",
+      "app.sub()",
+      "router.attach()"
+    ],
+    "correctAnswer": "app.use()",
+    "topic": "Router",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the purpose of `res.format()` in Express?",
+    "options": [
+      "To format JSON response data with indentation",
+      "To perform content negotiation based on the request's Accept header",
+      "To format log strings for console output",
+      "To format date and currency values"
+    ],
+    "correctAnswer": "To perform content negotiation based on the request's Accept header",
+    "topic": "Response Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you set a cookie in an Express response?",
+    "options": [
+      "res.cookie(name, value, [options])",
+      "res.setCookie(name, value)",
+      "res.setHeader('Set-Cookie', ...)",
+      "res.session(name, value)"
+    ],
+    "correctAnswer": "res.cookie(name, value, [options])",
+    "topic": "Cookies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which middleware is typically required to parse cookies in Express requests?",
+    "options": [
+      "cookie-parser",
+      "express.cookies()",
+      "cookie-session",
+      "body-parser"
+    ],
+    "correctAnswer": "cookie-parser",
+    "topic": "Cookies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you clear a cookie in Express?",
+    "options": [
+      "res.clearCookie(name)",
+      "res.deleteCookie(name)",
+      "res.cookie(name, '')",
+      "res.removeCookie(name)"
+    ],
+    "correctAnswer": "res.clearCookie(name)",
+    "topic": "Cookies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the purpose of the `options` parameter in `express.static(root, [options])`?",
+    "options": [
+      "To configure caching, maxAge, dotfiles handling, and setters",
+      "To specify database credentials for static files",
+      "To enable compression for static assets",
+      "To automatically minify CSS and JS files"
+    ],
+    "correctAnswer": "To configure caching, maxAge, dotfiles handling, and setters",
+    "topic": "Static Files",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How can you catch asynchronous errors in Express route handlers prior to Express v5 (where unhandled rejections weren't automatically caught)?",
+    "options": [
+      "Using try/catch blocks and passing errors to `next(err)`",
+      "Using `app.catchAsync()`",
+      "Using promises with `.catch(next)`",
+      "Both try/catch and `.catch(next)`"
+    ],
+    "correctAnswer": "Both try/catch and `.catch(next)`",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What does `res.sendStatus(statusCode)` do?",
+    "options": [
+      "Sets the response HTTP status code and sends the status code string as the response body",
+      "Only sets the HTTP status code without sending a body",
+      "Sends a JSON object containing the status code",
+      "Redirects to an error page corresponding to the status code"
+    ],
+    "correctAnswer": "Sets the response HTTP status code and sends the status code string as the response body",
+    "topic": "Response Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you check if a response has already been sent to the client in Express?",
+    "options": [
+      "res.headersSent",
+      "res.sent",
+      "res.hasSent()",
+      "res.isComplete"
+    ],
+    "correctAnswer": "res.headersSent",
+    "topic": "Response Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the purpose of `app.engine(ext, callback)` in Express?",
+    "options": [
+      "Registers a template engine callback for rendering file extensions",
+      "Configures the JavaScript execution engine",
+      "Connects an external database engine",
+      "Sets up a logging engine"
+    ],
+    "correctAnswer": "Registers a template engine callback for rendering file extensions",
+    "topic": "Templating",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "Which property on `req` contains the IP address of the request?",
+    "options": [
+      "req.ip",
+      "req.address",
+      "req.clientIp",
+      "req.remoteAddress"
+    ],
+    "correctAnswer": "req.ip",
+    "topic": "Request Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you define an optional route parameter in Express?",
+    "options": [
+      "By appending a question mark `?` to the parameter name (e.g., `/users/:id?`)",
+      "By wrapping it in square brackets (e.g., `/users/[:id]`)",
+      "By using an asterisk `*`",
+      "Route parameters are always required in Express"
+    ],
+    "correctAnswer": "By appending a question mark `?` to the parameter name (e.g., `/users/:id?`)",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What does the `subdomain` property or feature in Express allow you to handle?",
+    "options": [
+      "Extracts subdomains via `req.subdomains` array",
+      "Automatically routes subdomains to different server ports",
+      "Creates DNS records programmatically",
+      "Validates SSL certificates for subdomains"
+    ],
+    "correctAnswer": "Extracts subdomains via `req.subdomains` array",
+    "topic": "Request Object",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you implement custom middleware that applies only to a specific route path?",
+    "options": [
+      "Pass the middleware function directly as an argument before the route handler function",
+      "Define it inside the route callback",
+      "Use `app.use('/path', middleware)`",
+      "Both passing it as an argument and using `app.use('/path', middleware)` work"
+    ],
+    "correctAnswer": "Both passing it as an argument and using `app.use('/path', middleware)` work",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you handle unhandled async/await errors automatically in Express 5 without manual try/catch blocks?",
+    "options": [
+      "Express 5 automatically handles rejected promises in route handlers and passes them to error-handling middleware",
+      "By using `app.useAsync()`",
+      "By wrapping routes in `asyncHandler()`",
+      "Async/await errors cannot be handled automatically in Express"
+    ],
+    "correctAnswer": "Express 5 automatically handles rejected promises in route handlers and passes them to error-handling middleware",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the precise internal order in which Express matches routing rules?",
+    "options": [
+      "In the exact order they are defined in the source code, top to bottom",
+      "Alphabetically by route path",
+      "By specificity (most specific routes first)",
+      "By HTTP method priority"
+    ],
+    "correctAnswer": "In the exact order they are defined in the source code, top to bottom",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "When building a sub-app using `express()`, how does `mergeParams: true` option in `express.Router({ mergeParams: true })` affect route parameters?",
+    "options": [
+      "It preserves the `req.params` values from the parent router/app, preventing child router parameters from overwriting parent parameters",
+      "It merges request body parameters with route parameters",
+      "It merges query string parameters into `req.params`",
+      "It combines parameters from all middleware into `req.body`"
+    ],
+    "correctAnswer": "It preserves the `req.params` values from the parent router/app, preventing child router parameters from overwriting parent parameters",
+    "topic": "Router",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What happens if an error is thrown inside an asynchronous Express middleware function when `next(err)` is NOT called and no global promise rejection handler catches it?",
+    "options": [
+      "It results in an unhandled promise rejection, which in Node.js can crash the process depending on the Node version",
+      "Express catches it and returns a 500 Internal Server Error",
+      "The request times out silently",
+      "The server continues running normally with a logged warning"
+    ],
+    "correctAnswer": "It results in an unhandled promise rejection, which in Node.js can crash the process depending on the Node version",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How does `app.router` (removed in Express 4) differ from Express 4's routing architecture?",
+    "options": [
+      "Express 4 separates routing into modular `express.Router()` instances, removing `app.router` as a built-in application-level middleware",
+      "Express 4 uses decorators instead of `app.router`",
+      "`app.router` was replaced by GraphQL in Express 4",
+      "There is no functional difference; it was only renamed"
+    ],
+    "correctAnswer": "Express 4 separates routing into modular `express.Router()` instances, removing `app.router` as a built-in application-level middleware",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the underlying routing path matching library used by Express 4?",
+    "options": [
+      "path-to-regexp",
+      "express-route-matcher",
+      "url-pattern",
+      "minimatch"
+    ],
+    "correctAnswer": "path-to-regexp",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "In Express, how can you implement graceful shutdown when receiving a SIGTERM signal?",
+    "options": [
+      "Call `server.close()` to stop accepting new connections, finish ongoing requests, then close database connections and exit process",
+      "Call `process.exit(0)` immediately",
+      "Set `app.set('shutdown', true)`",
+      "Express automatically handles graceful shutdown on SIGTERM"
+    ],
+    "correctAnswer": "Call `server.close()` to stop accepting new connections, finish ongoing requests, then close database connections and exit process",
+    "topic": "Server Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you stream a large file response to a client in Express efficiently without loading it entirely into memory?",
+    "options": [
+      "Using `fs.createReadStream()` and piping it to the response object (`stream.pipe(res)`)",
+      "Using `res.sendFile()` with streaming options enabled",
+      "Using `res.send()` with chunked encoding flag",
+      "Using `Buffer.alloc()` to chunk the file data"
+    ],
+    "correctAnswer": "Using `fs.createReadStream()` and piping it to the response object (`stream.pipe(res)`)",
+    "topic": "Response Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the purpose of the `next('route')` function call inside middleware?",
+    "options": [
+      "It bypasses the remaining middleware functions in the current route stack and jumps straight to the next route matching the path",
+      "It skips the current route entirely and goes to the error handler",
+      "It restarts the current middleware from the beginning",
+      "It redirects the client to a different route URL"
+    ],
+    "correctAnswer": "It bypasses the remaining middleware functions in the current route stack and jumps straight to the next route matching the path",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What does passing `'router'` to `next('router')` do?",
+    "options": [
+      "It exits the current `express.Router` instance and resumes execution in the parent router or application middleware stack",
+      "It reloads the router configuration",
+      "It resets all router parameters",
+      "It switches to a different router file"
+    ],
+    "correctAnswer": "It exits the current `express.Router` instance and resumes execution in the parent router or application middleware stack",
+    "topic": "Router",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How does Express handle Content-Type negotiation when using `res.send()` with an object argument?",
+    "options": [
+      "It automatically serializes the object to JSON and sets the `Content-Type` header to `application/json`",
+      "It throws a TypeError because `res.send()` only accepts strings and buffers",
+      "It converts the object to a string using `toString()`",
+      "It sends the object as XML"
+    ],
+    "correctAnswer": "It automatically serializes the object to JSON and sets the `Content-Type` header to `application/json`",
+    "topic": "Response Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the effect of setting `app.set('case sensitive routing', true)`?",
+    "options": [
+      "Routes like `/Foo` and `/foo` are treated as distinct routes",
+      "Route query parameters become case sensitive",
+      "Template variables become case sensitive",
+      "Middleware names must match case"
+    ],
+    "correctAnswer": "Routes like `/Foo` and `/foo` are treated as distinct routes",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What does setting `app.set('strict routing', true)` do in Express?",
+    "options": [
+      "Treats trailing slashes as distinct (e.g., `/foo` and `/foo/` are different)",
+      "Requires strict type checking on route parameters",
+      "Disables implicit HTTP status codes",
+      "Enforces strict Content-Type headers on all incoming requests"
+    ],
+    "correctAnswer": "Treats trailing slashes as distinct (e.g., `/foo` and `/foo/` are different)",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "In a cluster setup with Node.js `cluster` module, how do multiple worker processes handle incoming requests in an Express app sharing `app.listen(port)`?",
+    "options": [
+      "The master process listens on the port and distributes incoming TCP connections to worker processes using round-robin (on most platforms)",
+      "Each worker process binds to a different random port",
+      "Workers compete for connections, causing race conditions",
+      "Clustering is incompatible with Express applications"
+    ],
+    "correctAnswer": "The master process listens on the port and distributes incoming TCP connections to worker processes using round-robin (on most platforms)",
+    "topic": "Server Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you implement sub-domain routing directly in Express without third-party libraries?",
+    "options": [
+      "By using a vhost-style middleware or checking `req.subdomains` inside a top-level route/middleware handler",
+      "By using `app.subdomain('/sub', router)`",
+      "Express does not support subdomains",
+      "By configuring the DNS server inside `app.listen()`"
+    ],
+    "correctAnswer": "By using a vhost-style middleware or checking `req.subdomains` inside a top-level route/middleware handler",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the exact behavior of `res.jsonp()` compared to `res.json()`?",
+    "options": [
+      "It sends a JSON response wrapped in a JSONP callback function if a callback query parameter (e.g., `?callback=foo`) is present",
+      "It compresses the JSON response using JSONP compression algorithm",
+      "It parses JSONP data sent from a client",
+      "It converts JSON to XML format"
+    ],
+    "correctAnswer": "It sends a JSON response wrapped in a JSONP callback function if a callback query parameter (e.g., `?callback=foo`) is present",
+    "topic": "Response Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you write a custom view engine in Express?",
+    "options": [
+      "Define an engine function with signature `(filePath, options, callback)` using `app.engine()`",
+      "Extend the `Express.Template` class",
+      "Override `res.render()` method",
+      "Write a webpack loader plugin"
+    ],
+    "correctAnswer": "Define an engine function with signature `(filePath, options, callback)` using `app.engine()`",
+    "topic": "Templating",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What security vulnerability does failing to use `express.urlencoded({ extended: false })` or proper body-size limits expose an Express app to?",
+    "options": [
+      "Denial of Service (DoS) via large payload exhaustion and prototype pollution (if `extended: true` is misused without validation)",
+      "SQL Injection attacks on query parameters",
+      "Cross-Site Scripting (XSS) in response headers",
+      "Remote Code Execution (RCE) via template injection"
+    ],
+    "correctAnswer": "Denial of Service (DoS) via large payload exhaustion and prototype pollution (if `extended: true` is misused without validation)",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How does `req.app` reference function work inside Express middleware?",
+    "options": [
+      "It provides a reference to the Express application instance that initialized the request",
+      "It returns the parent application version string",
+      "It points to the root directory of the application",
+      "It is an alias for `req.body`"
+    ],
+    "correctAnswer": "It provides a reference to the Express application instance that initialized the request",
+    "topic": "Request Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the internal mechanism of `app.param()` callbacks in Express?",
+    "options": [
+      "They are executed only once per request-response cycle, the first time a matching route parameter is encountered during path resolution",
+      "They execute on every single middleware regardless of route",
+      "They execute once for every instance of the parameter in the URL string",
+      "They execute asynchronously after the response is sent"
+    ],
+    "correctAnswer": "They are executed only once per request-response cycle, the first time a matching route parameter is encountered during path resolution",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How can you intercept and modify outgoing response bodies globally in Express (e.g., for response logging or encryption)?",
+    "options": [
+      "By overriding or monkey-patching `res.send`, `res.json`, and `res.render` methods on the response prototype",
+      "By setting `app.use(responseInterceptor)`",
+      "By configuring `app.set('responseFilter', fn)`",
+      "Outgoing response bodies cannot be intercepted"
+    ],
+    "correctAnswer": "By overriding or monkey-patching `res.send`, `res.json`, and `res.render` methods on the response prototype",
+    "topic": "Response Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the exact purpose of the `root` option when passing options to `res.sendFile(path, [options], [fn])`?",
+    "options": [
+      "Sets the root directory for relative paths specified in the `path` parameter",
+      "Sets the root system user required to access the file",
+      "Defines the root URL path prefix for static downloads",
+      "Specifies the root database collection"
+    ],
+    "correctAnswer": "Sets the root directory for relative paths specified in the `path` parameter",
+    "topic": "Response Object",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How does Express handle HEAD requests automatically if only a GET route handler is defined for that path?",
+    "options": [
+      "Express automatically routes HEAD requests to the GET handler but strips the response body, returning only headers",
+      "Express returns a 405 Method Not Allowed error",
+      "Express ignores HEAD requests entirely",
+      "Express requires a separate `app.head()` handler to be defined"
+    ],
+    "correctAnswer": "Express automatically routes HEAD requests to the GET handler but strips the response body, returning only headers",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the default behavior of Express when handling an OPTIONS request if no explicit OPTIONS handler is defined?",
+    "options": [
+      "Express automatically responds with the `Allow` HTTP header containing a comma-separated list of supported HTTP methods for that route",
+      "Express returns a 404 Not Found error",
+      "Express returns a 200 OK with an empty body",
+      "Express returns 403 Forbidden"
+    ],
+    "correctAnswer": "Express automatically responds with the `Allow` HTTP header containing a comma-separated list of supported HTTP methods for that route",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you implement dependency injection in Express route controllers?",
+    "options": [
+      "By creating factory functions that accept dependencies and return router or middleware functions",
+      "By using `app.inject()`",
+      "Express has built-in dependency injection containers",
+      "By assigning properties to `global` object"
+    ],
+    "correctAnswer": "By creating factory functions that accept dependencies and return router or middleware functions",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What potential issue arises when mounting multiple independent routers that share middleware without proper path scoping?",
+    "options": [
+      "Middleware execution order conflicts and unintended global side effects across different routers",
+      "Memory leaks in the Node.js event loop",
+      "Automatic port reallocation",
+      "Syntax errors during router compilation"
+    ],
+    "correctAnswer": "Middleware execution order conflicts and unintended global side effects across different routers",
+    "topic": "Router",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How does Express handle cyclic dependency issues between modular route files and the main application file?",
+    "options": [
+      "Node's CommonJS/ES module caching handles circular requires by returning partially exported module objects, which can cause undefined property errors if not structured carefully",
+      "Express automatically detects and resolves circular dependencies",
+      "Express throws a fatal startup exception",
+      "Circular dependencies are impossible in Express applications"
+    ],
+    "correctAnswer": "Node's CommonJS/ES module caching handles circular requires by returning partially exported module objects, which can cause undefined property errors if not structured carefully",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the exact mechanism by which `express.static` prevents directory traversal (path traversal) attacks?",
+    "options": [
+      "It uses `path.resolve` and checks that the resolved absolute path starts with the root directory path, rejecting requests containing `..` that escape the root",
+      "It automatically encodes all file paths into base64",
+      "It strips all forward slashes from the request URL",
+      "It runs files through a virus scanner before serving"
+    ],
+    "correctAnswer": "It uses `path.resolve` and checks that the resolved absolute path starts with the root directory path, rejecting requests containing `..` that escape the root",
+    "topic": "Static Files",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "How do you configure Express to use custom JSON reviver or replacer functions when parsing or serializing JSON?",
+    "options": [
+      "By passing options to `express.json({ reviver: fn, replacer: fn })`",
+      "By setting `app.set('json replacer', fn)` and `app.set('json reviver', fn)`",
+      "Both passing options to `express.json()` and setting application properties work",
+      "JSON reviver and replacer cannot be configured in Express"
+    ],
+    "correctAnswer": "Both passing options to `express.json()` and setting application properties work",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Express",
+    "question": "What is the purpose of `app.disable(name)`?",
+    "options": [
+      "Sets the boolean setting `name` to `false`",
+      "Permanently deletes the application route `name`",
+      "Stops the Express server instance",
+      "Unloads a registered middleware module"
+    ],
+    "correctAnswer": "Sets the boolean setting `name` to `false`",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

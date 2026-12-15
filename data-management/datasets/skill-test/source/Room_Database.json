@@ -1,0 +1,618 @@
+[
+  {
+    "skillName": "Room Database",
+    "question": "What is Room in Android development?",
+    "options": [
+      "A relational database management system built on top of SQLite",
+      "An ORM framework that replaces SQLite entirely",
+      "A cloud storage solution by Google",
+      "A UI layout library"
+    ],
+    "correctAnswer": "A relational database management system built on top of SQLite",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to define a class as a database entity in Room?",
+    "options": [
+      "@Entity",
+      "@Table",
+      "@Database",
+      "@Model"
+    ],
+    "correctAnswer": "@Entity",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation defines a DAO (Data Access Object) in Room?",
+    "options": [
+      "@Dao",
+      "@DataAccess",
+      "@Repository",
+      "@QueryObject"
+    ],
+    "correctAnswer": "@Dao",
+    "topic": "DAO",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is required to mark the primary key of a Room entity?",
+    "options": [
+      "@PrimaryKey",
+      "@Id",
+      "@Key",
+      "@UniqueKey"
+    ],
+    "correctAnswer": "@PrimaryKey",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to declare the main database class in Room?",
+    "options": [
+      "@Database",
+      "@RoomDatabase",
+      "@SQLiteDatabase",
+      "@MainDatabase"
+    ],
+    "correctAnswer": "@Database",
+    "topic": "Database Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What class must the main Room database class extend?",
+    "options": [
+      "RoomDatabase",
+      "SQLiteOpenHelper",
+      "SQLiteDatabase",
+      "BaseDatabase"
+    ],
+    "correctAnswer": "RoomDatabase",
+    "topic": "Database Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to write SQL queries inside a DAO method?",
+    "options": [
+      "@Query",
+      "@Sql",
+      "@Execute",
+      "@SelectQuery"
+    ],
+    "correctAnswer": "@Query",
+    "topic": "DAO",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is shorthand for inserting items into the database?",
+    "options": [
+      "@Insert",
+      "@Add",
+      "@Save",
+      "@Put"
+    ],
+    "correctAnswer": "@Insert",
+    "topic": "DAO",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to delete records from a Room database?",
+    "options": [
+      "@Delete",
+      "@Remove",
+      "@Clear",
+      "@Drop"
+    ],
+    "correctAnswer": "@Delete",
+    "topic": "DAO",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to update existing records in a Room database?",
+    "options": [
+      "@Update",
+      "@Modify",
+      "@Refresh",
+      "@Edit"
+    ],
+    "correctAnswer": "@Update",
+    "topic": "DAO",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "By default, Room prevents database queries on which thread?",
+    "options": [
+      "Main (UI) thread",
+      "Background thread",
+      "Worker thread",
+      "RxJava thread"
+    ],
+    "correctAnswer": "Main (UI) thread",
+    "topic": "Threading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to ignore specific fields in an Entity so they are not persisted?",
+    "options": [
+      "@Ignore",
+      "@Transient",
+      "@Skip",
+      "@Exclude"
+    ],
+    "correctAnswer": "@Ignore",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How do you specify a custom column name for an entity field in Room?",
+    "options": [
+      "@ColumnInfo(name = \"custom_name\")",
+      "@Name(\"custom_name\")",
+      "@Field(\"custom_name\")",
+      "@Column(\"custom_name\")"
+    ],
+    "correctAnswer": "@ColumnInfo(name = \"custom_name\")",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which Room method is typically used to instantiate a database?",
+    "options": [
+      "Room.databaseBuilder()",
+      "Room.getInstance()",
+      "Database.builder()",
+      "SQLite.openDatabase()"
+    ],
+    "correctAnswer": "Room.databaseBuilder()",
+    "topic": "Database Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to specify a custom table name for an Entity?",
+    "options": [
+      "@Entity(tableName = \"custom_table\")",
+      "@Table(name = \"custom_table\")",
+      "@TableName(\"custom_table\")",
+      "@EntityTable(\"custom_table\")"
+    ],
+    "correctAnswer": "@Entity(tableName = \"custom_table\")",
+    "topic": "Entities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What happens if you execute a Room database query on the Android main thread by default?",
+    "options": [
+      "A IllegalStateException is thrown",
+      "The app crashes silently",
+      "The query runs asynchronously automatically",
+      "Nothing, it works fine"
+    ],
+    "correctAnswer": "A IllegalStateException is thrown",
+    "topic": "Threading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How can you explicitly allow Room queries on the main thread during database builder setup?",
+    "options": [
+      "allowMainThreadQueries()",
+      "enableMainThreadQueries()",
+      "setMainThreadAllowed(true)",
+      "runOnMainThread()"
+    ],
+    "correctAnswer": "allowMainThreadQueries()",
+    "topic": "Database Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which return type can be used in a DAO method to observe database changes reactively using Kotlin Coroutines?",
+    "options": [
+      "Flow<T>",
+      "LiveData<T>",
+      "Observable<T>",
+      "Future<T>"
+    ],
+    "correctAnswer": "Flow<T>",
+    "topic": "Reactive Streams",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What is the purpose of the @ForeignKey annotation in Room?",
+    "options": [
+      "To define a relationship between two entities and enforce referential integrity",
+      "To create a primary index on a table",
+      "To encrypt specific columns in a database",
+      "To link a DAO to a database"
+    ],
+    "correctAnswer": "To define a relationship between two entities and enforce referential integrity",
+    "topic": "Relationships",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to query a subset of columns or joined tables into a custom plain old Java/Kotlin object?",
+    "options": [
+      "@DatabaseView",
+      "@Embedded",
+      "@Relation",
+      "@Project"
+    ],
+    "correctAnswer": "@DatabaseView",
+    "topic": "Advanced Queries",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What is the function of the @Embedded annotation within an Entity?",
+    "options": [
+      "It flattens the fields of a nested object into the parent table's columns",
+      "It creates a separate child table for the nested object",
+      "It serializes the object into a JSON string",
+      "It marks the object as a foreign key"
+    ],
+    "correctAnswer": "It flattens the fields of a nested object into the parent table's columns",
+    "topic": "Entities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How do you handle database migrations in Room when schema changes occur?",
+    "options": [
+      "Implement the Migration abstract class and pass it to addMigrations()",
+      "Set fallbackToDestructiveMigration() every time",
+      "Delete the app cache automatically",
+      "Room handles all migrations automatically without code"
+    ],
+    "correctAnswer": "Implement the Migration abstract class and pass it to addMigrations()",
+    "topic": "Migrations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What does fallbackToDestructiveMigration() do when a migration path is missing?",
+    "options": [
+      "Clears and recreates the database tables, losing existing data",
+      "Throws a fatal exception and crashes the app",
+      "Ignores the schema change and keeps old data",
+      "Automatically generates a default migration script"
+    ],
+    "correctAnswer": "Clears and recreates the database tables, losing existing data",
+    "topic": "Migrations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation allows defining a transaction where multiple database operations execute atomically?",
+    "options": [
+      "@Transaction",
+      "@Atomic",
+      "@Batch",
+      "@Lock"
+    ],
+    "correctAnswer": "@Transaction",
+    "topic": "Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How does Room handle custom data types (like Date or UUID) that SQLite does not natively support?",
+    "options": [
+      "Using TypeConverters",
+      "Using custom Adapters",
+      "Using @Serializable",
+      "Using @TypeMapping"
+    ],
+    "correctAnswer": "Using TypeConverters",
+    "topic": "Type Converters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used to declare a TypeConverter method in Room?",
+    "options": [
+      "@TypeConverter",
+      "@Convert",
+      "@MapType",
+      "@Cast"
+    ],
+    "correctAnswer": "@TypeConverter",
+    "topic": "Type Converters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Can a DAO be an interface or an abstract class in Room?",
+    "options": [
+      "Yes, both interfaces and abstract classes are supported",
+      "Only interfaces are supported",
+      "Only abstract classes are supported",
+      "Only concrete classes are supported"
+    ],
+    "correctAnswer": "Yes, both interfaces and abstract classes are supported",
+    "topic": "DAO",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What happens when you annotate an insert method with conflictStrategy = OnConflictStrategy.REPLACE?",
+    "options": [
+      "It overwrites the existing row if a primary key conflict occurs",
+      "It ignores the new row and keeps the old one",
+      "It throws an exception on conflict",
+      "It merges the old and new columns"
+    ],
+    "correctAnswer": "It overwrites the existing row if a primary key conflict occurs",
+    "topic": "DAO",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which annotation is used in combination with @Entity to define composite primary keys?",
+    "options": [
+      "primaryKeys = [...] inside @Entity",
+      "@CompositeKey",
+      "@MultipleKeys",
+      "@PrimaryKeysGroup"
+    ],
+    "correctAnswer": "primaryKeys = [...] inside @Entity",
+    "topic": "Entities",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How can you instruct Room to export the database schema into a JSON file for tracking changes?",
+    "options": [
+      "Using annotationProcessorOptions { arg(\"room.schemaLocation\", \"...\") } in build.gradle",
+      "Setting exportSchema = true in the @Database annotation",
+      "Both configuring gradle schema location and exportSchema = true",
+      "Room exports schema automatically without gradle configuration"
+    ],
+    "correctAnswer": "Both configuring gradle schema location and exportSchema = true",
+    "topic": "Database Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How does Room implement Paging 3 library integration for efficient loading of large datasets?",
+    "options": [
+      "By allowing DAO queries to return a PagingSource<Key, Value>",
+      "By wrapping Flow in a Pager object manually",
+      "By using a special @PagingQuery annotation",
+      "Paging 3 is not supported natively by Room"
+    ],
+    "correctAnswer": "By allowing DAO queries to return a PagingSource<Key, Value>",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Why might a DAO method containing a @Relation annotation require the enclosing method to be annotated with @Transaction?",
+    "options": [
+      "To ensure consistency when querying parent and child tables across multiple queries",
+      "To lock the entire database during read operations",
+      "To satisfy Kotlin coroutine context requirements",
+      "To enable write-ahead logging (WAL) mode"
+    ],
+    "correctAnswer": "To ensure consistency when querying parent and child tables across multiple queries",
+    "topic": "Relationships",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What is an architectural advantage of writing Room DAOs as abstract classes instead of interfaces?",
+    "options": [
+      "An abstract DAO can contain concrete helper methods that execute queries or transactions using the DAO's own abstract methods",
+      "Abstract classes improve compilation speed significantly",
+      "Abstract classes allow Room to bypass annotation processing",
+      "Interfaces cannot use suspend functions"
+    ],
+    "correctAnswer": "An abstract DAO can contain concrete helper methods that execute queries or transactions using the DAO's own abstract methods",
+    "topic": "DAO",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How do you implement Full-Text Search (FTS3/FTS4/FTS5) tables in Room?",
+    "options": [
+      "Using the @Fts3 or @Fts4 annotations alongside @Entity",
+      "@FullTextSearch annotation on standard entities",
+      "Writing raw SQL statements in migration scripts only",
+      "FTS is not supported by Room"
+    ],
+    "correctAnswer": "Using the @Fts3 or @Fts4 annotations alongside @Entity",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What happens when you use @DatabaseView alongside an entity query that observes changes via Flow?",
+    "options": [
+      "DatabaseViews do not automatically trigger invalidation trackers unless the underlying tables change, which requires careful dependency mapping",
+      "Flow will emit new items continuously every millisecond",
+      "DatabaseViews cannot be observed with Flow",
+      "Views automatically update via trigger functions"
+    ],
+    "correctAnswer": "DatabaseViews do not automatically trigger invalidation trackers unless the underlying tables change, which requires careful dependency mapping",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "When building a multi-process Room database, what potential issue must be handled?",
+    "options": [
+      "SQLite concurrency limitations and lack of synchronized cache invalidation across process boundaries without explicit configuration",
+      "Room automatically synchronizes all processes seamlessly",
+      "Processes will throw a SecurityException",
+      "Database creation will fail permanently"
+    ],
+    "correctAnswer": "SQLite concurrency limitations and lack of synchronized cache invalidation across process boundaries without explicit configuration",
+    "topic": "Database Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What is the purpose of the createFromAsset() method in RoomDatabase.Builder?",
+    "options": [
+      "To prepopulate the Room database from a pre-packaged SQLite database file located in the assets folder",
+      "To export the database schema into assets",
+      "To load encrypted database keys from assets",
+      "To restore a backup file during runtime"
+    ],
+    "correctAnswer": "To prepopulate the Room database from a pre-packaged SQLite database file located in the assets folder",
+    "topic": "Database Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How does Room handle auto-generated primary keys when returning the inserted row ID(s) from an @Insert method?",
+    "options": [
+      "The @Insert method can return a Long (or Long[]) representing the newly inserted row ID(s)",
+      "It returns a boolean indicating success",
+      "It automatically updates the passed entity instance's ID field directly",
+      "Inserted IDs cannot be retrieved"
+    ],
+    "correctAnswer": "The @Insert method can return a Long (or Long[]) representing the newly inserted row ID(s)",
+    "topic": "DAO",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What is the behavior of Room's InvalidationTracker?",
+    "options": [
+      "It tracks table modifications to notify active observers (like LiveData or Flow) when data changes",
+      "It tracks memory leaks in DAO instances",
+      "It validates schema versions during startup",
+      "It automatically rolls back failed transactions"
+    ],
+    "correctAnswer": "It tracks table modifications to notify active observers (like LiveData or Flow) when data changes",
+    "topic": "Reactive Streams",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How can you write a custom TypeConverter for complex objects that requires access to application context or dependencies?",
+    "options": [
+      "TypeConverters in Room must be instantiated by Room, so passing dependencies requires either using dagger/hilt with type converter injection or holding static references (discouraged)",
+      "By declaring TypeConverters inside the Application class",
+      "By annotating dependencies with @InjectTypeConverter",
+      "Room does not support dependencies in TypeConverters"
+    ],
+    "correctAnswer": "TypeConverters in Room must be instantiated by Room, so passing dependencies requires either using dagger/hilt with type converter injection or holding static references (discouraged)",
+    "topic": "Type Converters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "Which encryption library is commonly used alongside Room to secure the SQLite database file?",
+    "options": [
+      "SQLCipher",
+      "CipherRoom",
+      "EncryptedSharedPreferences",
+      "AndroidKeyStore"
+    ],
+    "correctAnswer": "SQLCipher",
+    "topic": "Database Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What is the effect of annotating a DAO query method with @MapInfo or returning a Map<K, List<V>> in Room?",
+    "options": [
+      "It allows grouping query results into a Map structure based on key-value relationships",
+      "It maps JSON strings to Map objects automatically",
+      "It converts database columns into HashMap instances",
+      "It indexes columns for faster map lookups"
+    ],
+    "correctAnswer": "It allows grouping query results into a Map structure based on key-value relationships",
+    "topic": "Advanced Queries",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "How do you handle destructive migration fallback conditionally based on version numbers in Room?",
+    "options": [
+      "By overriding or combining migrations with fallback mechanisms, or implementing custom fallback logic via Callback",
+      "By setting fallbackToDestructiveMigrationFrom() with specific version ranges",
+      "Using @DestructiveMigration annotation",
+      "Conditional fallback is not supported"
+    ],
+    "correctAnswer": "By setting fallbackToDestructiveMigrationFrom() with specific version ranges",
+    "topic": "Migrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Room Database",
+    "question": "What is the underlying mechanism Room uses to parse annotations and generate implementation classes at compile time?",
+    "options": [
+      "Kotlin Symbol Processing (KSP) or Java Annotation Processing (KAPT)",
+      "Reflection at runtime",
+      "Bytecode manipulation via ASM",
+      "Dynamic proxy generation"
+    ],
+    "correctAnswer": "Kotlin Symbol Processing (KSP) or Java Annotation Processing (KAPT)",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

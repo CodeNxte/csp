@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the primary function of a vertex shader?",
+    "options": [
+      "To process individual vertices and transform their positions",
+      "To determine the final color of every pixel on the screen",
+      "To manage lighting calculations for the entire scene",
+      "To load textures into GPU memory"
+    ],
+    "correctAnswer": "To process individual vertices and transform their positions",
+    "topic": "Vertex Shaders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "Which programmable shader stage runs per-fragment or per-pixel?",
+    "options": [
+      "Vertex shader",
+      "Fragment shader",
+      "Geometry shader",
+      "Tessellation shader"
+    ],
+    "correctAnswer": "Fragment shader",
+    "topic": "Fragment Shaders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "In GLSL, what is the vector type representing a 4-component floating-point vector?",
+    "options": [
+      "vec4",
+      "float4",
+      "vector4",
+      "fvec4"
+    ],
+    "correctAnswer": "vec4",
+    "topic": "GLSL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "Which keyword is typically used in GLSL to declare a variable that remains constant across all vertices in a draw call?",
+    "options": [
+      "uniform",
+      "attribute",
+      "varying",
+      "const"
+    ],
+    "correctAnswer": "uniform",
+    "topic": "GLSL Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What does the 's' in GLSL stand for?",
+    "options": [
+      "Shading",
+      "System",
+      "Standard",
+      "Simple"
+    ],
+    "correctAnswer": "Shading",
+    "topic": "GLSL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What function is commonly used in shaders to linearly interpolate between two values?",
+    "options": [
+      "mix()",
+      "lerp()",
+      "blend()",
+      "interpolate()"
+    ],
+    "correctAnswer": "mix()",
+    "topic": "GLSL Built-in Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "Which color space is most commonly used for basic texture sampling in fragment shaders?",
+    "options": [
+      "RGB",
+      "CMYK",
+      "HSV",
+      "XYZ"
+    ],
+    "correctAnswer": "RGB",
+    "topic": "Texturing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the return type of a standard texture sampling function like texture2D in GLSL?",
+    "options": [
+      "vec4",
+      "sampler2D",
+      "float",
+      "vec3"
+    ],
+    "correctAnswer": "vec4",
+    "topic": "Texturing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "Which operator is used for component-wise multiplication of two vectors in GLSL?",
+    "options": [
+      "*",
+      "x",
+      "dot()",
+      "mult()"
+    ],
+    "correctAnswer": "*",
+    "topic": "GLSL Math",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the name of the special output variable in a vertex shader where the final transformed vertex position is stored in OpenGL?",
+    "options": [
+      "gl_Position",
+      "gl_Vertex",
+      "gl_FragCoord",
+      "gl_ModelViewProjectionMatrix"
+    ],
+    "correctAnswer": "gl_Position",
+    "topic": "Vertex Shaders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "Which built-in GLSL function restricts a value to lie between 0.0 and 1.0?",
+    "options": [
+      "clamp()",
+      "saturate()",
+      "limit()",
+      "bound()"
+    ],
+    "correctAnswer": "clamp()",
+    "topic": "GLSL Built-in Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "In a vector like `vec4 color`, what swizzle operation would return the red and green components as a `vec2`?",
+    "options": [
+      "color.rg",
+      "color.xy",
+      "color.ab",
+      "color.st"
+    ],
+    "correctAnswer": "color.rg",
+    "topic": "GLSL Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What does a Z-buffer (depth buffer) store for each pixel?",
+    "options": [
+      "Depth value relative to the camera",
+      "Surface normal vector",
+      "Light intensity",
+      "Texture coordinate"
+    ],
+    "correctAnswer": "Depth value relative to the camera",
+    "topic": "Rasterization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "Which data type represents a 2D texture sampler in GLSL?",
+    "options": [
+      "sampler2D",
+      "texture2D",
+      "image2D",
+      "map2D"
+    ],
+    "correctAnswer": "sampler2D",
+    "topic": "Texturing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the main purpose of backface culling?",
+    "options": [
+      "To improve performance by not rendering polygons facing away from the camera",
+      "To invert the normal vectors of interior geometry",
+      "To remove shadows cast by transparent objects",
+      "To compress texture memory usage"
+    ],
+    "correctAnswer": "To improve performance by not rendering polygons facing away from the camera",
+    "topic": "Rendering Pipeline",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the primary role of the geometry shader in the rendering pipeline?",
+    "options": [
+      "To generate or destroy primitive geometry on the fly between vertex and rasterization stages",
+      "To compute pixel-level lighting equations",
+      "To perform bone rigging and skeletal animation",
+      "To handle post-processing full-screen passes"
+    ],
+    "correctAnswer": "To generate or destroy primitive geometry on the fly between vertex and rasterization stages",
+    "topic": "Geometry Shaders",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the purpose of the `discard` keyword in a fragment shader?",
+    "options": [
+      "To abort the execution of the fragment shader and prevent the pixel from being written to the framebuffer",
+      "To clear the depth buffer for the current draw call",
+      "To reset all uniform variables to their default values",
+      "To free GPU memory allocated by textures"
+    ],
+    "correctAnswer": "To abort the execution of the fragment shader and prevent the pixel from being written to the framebuffer",
+    "topic": "Fragment Shaders",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "How are varying variables (or `in`/`out` in newer GLSL versions) passed from the vertex shader to the fragment shader handled during rasterization?",
+    "options": [
+      "They are interpolated across the surface of the primitive",
+      "They are averaged using a weighted sum of all vertex indices",
+      "They are duplicated without modification for every pixel",
+      "They are clamped to the nearest vertex value"
+    ],
+    "correctAnswer": "They are interpolated across the surface of the primitive",
+    "topic": "Rasterization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is normal mapping?",
+    "options": [
+      "A technique simulating high-frequency surface details using a texture that stores surface normal vectors",
+      "A method for automatically generating vertex normals from triangle strips",
+      "A technique for correcting texture distortion on curved surfaces",
+      "A process to normalize vector lengths across GPU threads"
+    ],
+    "correctAnswer": "A technique simulating high-frequency surface details using a texture that stores surface normal vectors",
+    "topic": "Lighting and Shading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the TBN matrix used for in advanced lighting calculations?",
+    "options": [
+      "Transforming vectors between tangent space and world/object space",
+      "Converting RGB colors to grayscale values",
+      "Calculating screen-space reflections",
+      "Projecting shadow maps onto complex geometry"
+    ],
+    "correctAnswer": "Transforming vectors between tangent space and world/object space",
+    "topic": "Lighting and Shading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What does shadow mapping involve?",
+    "options": [
+      "Rendering the scene from the light's point of view into a depth texture, then comparing pixel depth in the main pass",
+      "Blurring the alpha channel of textures to create soft shadows",
+      "Raytracing secondary shadow rays directly in the fragment shader",
+      "Generating stencil volumes for every light source"
+    ],
+    "correctAnswer": "Rendering the scene from the light's point of view into a depth texture, then comparing pixel depth in the main pass",
+    "topic": "Shadows",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is branch divergence in GPU execution?",
+    "options": [
+      "When threads in the same warp/wavefront take different execution paths in a conditional statement",
+      "When a shader splits its output into multiple render targets",
+      "When a uniform variable changes value mid-frame",
+      "When a fragment shader discards more pixels than it renders"
+    ],
+    "correctAnswer": "When threads in the same warp/wavefront take different execution paths in a conditional statement",
+    "topic": "GPU Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the purpose of the `smoothstep(edge0, edge1, x)` function?",
+    "options": [
+      "It returns 0.0 if x <= edge0, 1.0 if x >= edge1, and performs smooth Hermite interpolation in between",
+      "It rounds floating-point numbers to the nearest integer smoothly",
+      "It calculates the gradient of a variable across neighboring pixels",
+      "It applies a Gaussian blur filter to a texture lookup"
+    ],
+    "correctAnswer": "It returns 0.0 if x <= edge0, 1.0 if x >= edge1, and performs smooth Hermite interpolation in between",
+    "topic": "GLSL Built-in Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What are mipmaps used for in texture mapping?",
+    "options": [
+      "To reduce aliasing artifacts and improve rendering performance by pre-filtering smaller texture resolutions",
+      "To compress texture file sizes on disk",
+      "To store specular reflection data in separate channels",
+      "To add procedural noise to texture coordinates"
+    ],
+    "correctAnswer": "To reduce aliasing artifacts and improve rendering performance by pre-filtering smaller texture resolutions",
+    "topic": "Texturing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is Screen Space Ambient Occlusion (SSAO)?",
+    "options": [
+      "A post-processing fragment shader technique that approximates contact shadows in crevices based on depth buffer information",
+      "A method to calculate global illumination using voxel cones",
+      "An algorithm that simulates light bouncing off diffuse surfaces",
+      "A technique for smoothing pixel edges in screen space"
+    ],
+    "correctAnswer": "A post-processing fragment shader technique that approximates contact shadows in crevices based on depth buffer information",
+    "topic": "Post-Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the primary difference between Gouraud shading and Phong shading?",
+    "options": [
+      "Gouraud calculates lighting per-vertex and interpolates colors; Phong interpolates normal vectors and calculates lighting per-fragment",
+      "Gouraud is used in ray tracing, while Phong is used in rasterization",
+      "Phong supports textures, whereas Gouraud only supports vertex colors",
+      "Gouraud uses Phong reflection equations per-pixel"
+    ],
+    "correctAnswer": "Gouraud calculates lighting per-vertex and interpolates colors; Phong interpolates normal vectors and calculates lighting per-fragment",
+    "topic": "Lighting and Shading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What does a compute shader allow you to do that traditional graphics shaders do not?",
+    "options": [
+      "Perform arbitrary general-purpose parallel computing outside the fixed graphics pipeline stages",
+      "Render triangles directly without vertex buffers",
+      "Access CPU system RAM directly without buffer transfers",
+      "Automatically generate mipmaps for any texture format"
+    ],
+    "correctAnswer": "Perform arbitrary general-purpose parallel computing outside the fixed graphics pipeline stages",
+    "topic": "Compute Shaders",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is High Dynamic Range (HDR) rendering in the context of post-processing shaders?",
+    "options": [
+      "Rendering lighting calculations in floating-point precision beyond the 0-1 range before tone mapping to display devices",
+      "Using 16-bit color textures for all diffuse maps",
+      "Increasing monitor backlight brightness dynamically via shader uniforms",
+      "Blending multiple exposures of a texture together"
+    ],
+    "correctAnswer": "Rendering lighting calculations in floating-point precision beyond the 0-1 range before tone mapping to display devices",
+    "topic": "Post-Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the purpose of texture wrapping modes like `GL_REPEAT` or `GL_CLAMP_TO_EDGE`?",
+    "options": [
+      "To define how a texture is sampled when UV coordinates fall outside the [0, 1] range",
+      "To specify how texture memory is aligned in GPU VRAM",
+      "To determine how anisotropic filtering handles oblique angles",
+      "To control mipmap LOD selection bias"
+    ],
+    "correctAnswer": "To define how a texture is sampled when UV coordinates fall outside the [0, 1] range",
+    "topic": "Texturing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is instanced rendering (glDrawArraysInstanced, etc.) primarily used for?",
+    "options": [
+      "Rendering many identical objects with a single draw call by passing unique per-instance data",
+      "Executing compute shaders across multiple thread groups simultaneously",
+      "Caching shader compilation results across multiple GPU vendors",
+      "Switching shader programs dynamically without state validation overhead"
+    ],
+    "correctAnswer": "Rendering many identical objects with a single draw call by passing unique per-instance data",
+    "topic": "Rendering Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "Explain the mechanics and implications of cascading shadow maps (CSMs) in large open-world rendering.",
+    "options": [
+      "CSMs split the frustum into multiple depth slices, assigning higher-resolution shadow maps to regions closer to the camera to mitigate perspective aliasing.",
+      "CSMs dynamically blend multiple point light shadows into a single omnidirectional cubemap cascade.",
+      "CSMs use ray marching in screen space to cascade shadow calculations from opaque to transparent surfaces.",
+      "CSMs cascade the vertex transformation matrix down the bone hierarchy to accelerate skeletal shadow casting."
+    ],
+    "correctAnswer": "CSMs split the frustum into multiple depth slices, assigning higher-resolution shadow maps to regions closer to the camera to mitigate perspective aliasing.",
+    "topic": "Shadows",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is Physically Based Rendering (PBR) metallic-roughness workflow and how does the energy conservation law apply?",
+    "options": [
+      "It models surfaces using base color, metalness, and roughness where the sum of diffuse and specular reflected light energy cannot exceed the incident light energy.",
+      "It uses refractive indices and extinction coefficients to strictly calculate wavelength-dependent light absorption.",
+      "It blends ambient, diffuse, and specular constants additively without energy constraints to maximize visual brightness.",
+      "It relies exclusively on empirical lookup tables where roughness scales metallic reflectivity exponentially."
+    ],
+    "correctAnswer": "It models surfaces using base color, metalness, and roughness where the sum of diffuse and specular reflected light energy cannot exceed the incident light energy.",
+    "topic": "Lighting and Shading",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "How does Order-Independent Transparency (OIT) using Linked Lists function within a fragment shader?",
+    "options": [
+      "Fragments atomically append themselves to a global buffer via linked list pointers, which are then sorted per-pixel post-rasterization.",
+      "Fragment shaders execute a barrier synchronization across all warps to sort blending weights before depth testing.",
+      "Transparent fragments are sorted entirely in the vertex shader using GPU sorting networks before rasterization.",
+      "The GPU automatically re-orders draw calls based on bounding box distance without shader intervention."
+    ],
+    "correctAnswer": "Fragments atomically append themselves to a global buffer via linked list pointers, which are then sorted per-pixel post-rasterization.",
+    "topic": "Advanced Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the mathematical formulation of the GGX Normal Distribution Function (NDF) used in modern microfacet BRDFs?",
+    "options": [
+      "D(h) = alpha^2 / (pi * ((n dot h)^2 * (alpha^2 - 1) + 1)^2)",
+      "D(h) = (c + 2) * pow(max(0.0, n dot h), c) / (2 * pi)",
+      "D(h) = 1.0 / (pi * alpha^2 * pow(n dot h, 4))",
+      "D(h) = exp(-tan^2(theta) / alpha^2) / (pi * alpha^2 * cos^4(theta))"
+    ],
+    "correctAnswer": "D(h) = alpha^2 / (pi * ((n dot h)^2 * (alpha^2 - 1) + 1)^2)",
+    "topic": "Lighting and Shading",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is Ray Marching with Sphere Tracing, and how is the step size determined?",
+    "options": [
+      "A rendering technique where rays are advanced along their direction by a distance equal to the Signed Distance Function (SDF) value at the current position.",
+      "A fixed-step ray traversal method where each step checks intersection against triangle bounding volumes.",
+      "A screen-space reflection algorithm that marches along the reflection vector using mipmap pyramid levels.",
+      "A volumetric fog technique that steps through homogeneous media using exponential decay functions."
+    ],
+    "correctAnswer": "A rendering technique where rays are advanced along their direction by a distance equal to the Signed Distance Function (SDF) value at the current position.",
+    "topic": "Ray Marching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "How does Deferred Rendering decouple geometry processing from lighting calculations, and what is its main bottleneck?",
+    "options": [
+      "Geometry passes write attributes (Albedo, Normal, Position) to multiple render targets (G-buffer), and a subsequent lighting pass evaluates pixels; the bottleneck is memory bandwidth.",
+      "Lighting calculations are performed per-vertex in the geometry pass; the bottleneck is vertex shader ALU instruction limits.",
+      "Lighting is computed entirely in CPU threads while the GPU executes rasterization; the bottleneck is PCI-E bus latency.",
+      "Deferred rendering computes all reflections using ray tracing kernels; the bottleneck is hardware RT core scheduling."
+    ],
+    "correctAnswer": "Geometry passes write attributes (Albedo, Normal, Position) to multiple render targets (G-buffer), and a subsequent lighting pass evaluates pixels; the bottleneck is memory bandwidth.",
+    "topic": "Rendering Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the purpose of image load/store memory barriers (e.g., `memoryBarrierImage()` in GLSL) in compute shaders?",
+    "options": [
+      "To ensure that memory writes performed by compute shader invocations are visible to subsequent reads across different thread groups.",
+      "To synchronize execution timing so all threads finish within the same clock cycle.",
+      "To flush the L1 texture cache before sampling mipmapped image data.",
+      "To prevent race conditions during atomic addition operations on scalar variables."
+    ],
+    "correctAnswer": "To ensure that memory writes performed by compute shader invocations are visible to subsequent reads across different thread groups.",
+    "topic": "Compute Shaders",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is Spherical Harmonics (SH) lighting and how is it typically applied in real-time engines?",
+    "options": [
+      "It represents low-frequency ambient lighting environments using an orthonormal basis of spherical functions, evaluated efficiently in fragment shaders for diffuse irradiance.",
+      "It calculates exact specular highlights by decomposing glossy reflection lobes into spherical wavelets.",
+      "It encodes high-resolution shadow maps into spherical coordinate systems to compress memory footprint.",
+      "It simulates subsurface scattering by passing light through spherical harmonic volume textures."
+    ],
+    "correctAnswer": "It represents low-frequency ambient lighting environments using an orthonormal basis of spherical functions, evaluated efficiently in fragment shaders for diffuse irradiance.",
+    "topic": "Global Illumination",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is Volumetric Ray Marching and how does Physically Based Volume Rendering account for in-scattering and extinction?",
+    "options": [
+      "It marches rays through participating media accumulating light contribution (in-scattering) and applying exponential attenuation (transmittance/extinction) at each step.",
+      "It uses shadow maps to project volumetric light cones directly onto opaque G-buffer surfaces.",
+      "It relies on particle simulations in compute shaders to compute fluid density fields without lighting equations.",
+      "It approximates atmospheric scattering using precomputed lookup tables indexed solely by viewing zenith angle."
+    ],
+    "correctAnswer": "It marches rays through participating media accumulating light contribution (in-scattering) and applying exponential attenuation (transmittance/extinction) at each step.",
+    "topic": "Volumetric Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the Smith Joint Geometry-Term approximation used for in microfacet specular BRDFs?",
+    "options": [
+      "It models masking and shadowing effects simultaneously by correlating light and view direction visibility relative to surface roughness.",
+      "It calculates geometric curvature to correct normal map lighting artifacts at grazing angles.",
+      "It provides an analytical solution for inter-reflections between adjacent microfacets.",
+      "It determines the Fresnel reflectance term without evaluating complex trigonometric functions."
+    ],
+    "correctAnswer": "It models masking and shadowing effects simultaneously by correlating light and view direction visibility relative to surface roughness.",
+    "topic": "Lighting and Shading",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "How does GPU occlusion culling using Hierarchical Z-Buffer (HZB) work in compute shaders?",
+    "options": [
+      "A downsampled depth pyramid (mipmapped depth buffer) is tested against bounding boxes of objects in a compute shader to cull invisible instances before rendering.",
+      "The GPU automatically drops fragments whose depth values exceed the far-plane without shader intervention.",
+      "Compute shaders build a binary search tree of triangle vertices to determine visibility via ray-box intersection.",
+      "Occlusion queries are executed asynchronously on the CPU while the GPU processes vertex buffers."
+    ],
+    "correctAnswer": "A downsampled depth pyramid (mipmapped depth buffer) is tested against bounding boxes of objects in a compute shader to cull invisible instances before rendering.",
+    "topic": "Rendering Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is Screen Space Reflections (SSR) and what is its primary failure mode?",
+    "options": [
+      "It ray marches the depth buffer in screen space to find reflection intersections; its failure mode is missing data for objects off-screen or occluded.",
+      "It projects environment cubemaps onto screen-space geometry; its failure mode is lack of dynamic parallax.",
+      "It uses compute shaders to trace primary rays against scene voxels; its failure mode is high memory consumption.",
+      "It renders mirror planes into secondary framebuffers; its failure mode is excessive draw call overhead."
+    ],
+    "correctAnswer": "It ray marches the depth buffer in screen space to find reflection intersections; its failure mode is missing data for objects off-screen or occluded.",
+    "topic": "Post-Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is the purpose of Tessellation Control and Tessellation Evaluation shaders in the hardware tessellation pipeline?",
+    "options": [
+      "Control shaders specify outer/inner tessellation levels and patch data; Evaluation shaders compute positions and interpolated attributes for newly generated vertices on the patch domain.",
+      "Control shaders compile vertex attributes into GPU streams; Evaluation shaders execute compute kernels on tessellated primitives.",
+      "Control shaders manage GPU warp scheduling; Evaluation shaders perform pixel-level Phong shading.",
+      "Control shaders handle geometry displacement; Evaluation shaders perform hardware backface culling."
+    ],
+    "correctAnswer": "Control shaders specify outer/inner tessellation levels and patch data; Evaluation shaders compute positions and interpolated attributes for newly generated vertices on the patch domain.",
+    "topic": "Tessellation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "How does Subsurface Scattering (SSS) like Separable Subsurface Translucency approximate light diffusion beneath translucent surfaces?",
+    "options": [
+      "By applying a screen-space post-processing separable diffusion profile (weighted Gaussian blur) weighted by surface depth and normal curvature.",
+      "By calculating multi-bounce ray paths inside complex volumetric mesh hierarchies in real-time.",
+      "By modifying vertex normals during the vertex shader stage to simulate light penetration.",
+      "By evaluating exact Bidirectional Scattering-Surface Reflectance Distribution Functions (BSSRDF) per-vertex."
+    ],
+    "correctAnswer": "By applying a screen-space post-processing separable diffusion profile (weighted Gaussian blur) weighted by surface depth and normal curvature.",
+    "topic": "Advanced Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Shader Programming",
+    "question": "What is Temporal Anti-Aliasing (TAA) and how do velocity buffers (motion vectors) contribute to its operation?",
+    "options": [
+      "TAA blends current frame pixels with historically accumulated frames using motion vectors to reproject historical samples, eliminating sub-pixel aliasing and shimmering.",
+      "TAA averages multiple multisample antialiasing (MSAA) sub-samples per pixel using jittered projection matrices.",
+      "TAA applies a heavy spatial bilateral filter across neighboring pixels using velocity magnitudes.",
+      "TAA executes ray-traced primary rays over multiple frames to accumulate convergence without ghosting."
+    ],
+    "correctAnswer": "TAA blends current frame pixels with historically accumulated frames using motion vectors to reproject historical samples, eliminating sub-pixel aliasing and shimmering.",
+    "topic": "Post-Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

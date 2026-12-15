@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "AWS VPC",
+    "question": "What does VPC stand for in AWS?",
+    "options": [
+      "Virtual Private Cloud",
+      "Virtual Public Computing",
+      "Variable Private Core",
+      "Virtual Provisioning Console"
+    ],
+    "correctAnswer": "Virtual Private Cloud",
+    "topic": "VPC Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which component is required to allow resources in a public subnet to communicate with the internet?",
+    "options": [
+      "NAT Gateway",
+      "Internet Gateway",
+      "Virtual Private Gateway",
+      "Customer Gateway"
+    ],
+    "correctAnswer": "Internet Gateway",
+    "topic": "Internet Gateway",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum IPv4 CIDR block size you can assign to a VPC?",
+    "options": [
+      "/8",
+      "/16",
+      "/24",
+      "/28"
+    ],
+    "correctAnswer": "/16",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the minimum IPv4 CIDR block size you can assign to a VPC subnet?",
+    "options": [
+      "/16",
+      "/24",
+      "/28",
+      "/32"
+    ],
+    "correctAnswer": "/28",
+    "topic": "Subnets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which AWS service allows you to connect your on-premises data center to your VPC using a dedicated network connection?",
+    "options": [
+      "AWS VPN",
+      "AWS Direct Connect",
+      "AWS Transit Gateway",
+      "NAT Gateway"
+    ],
+    "correctAnswer": "AWS Direct Connect",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What acts as a virtual firewall at the subnet level to control inbound and outbound traffic?",
+    "options": [
+      "Security Group",
+      "Network ACL",
+      "Route Table",
+      "Internet Gateway"
+    ],
+    "correctAnswer": "Network ACL",
+    "topic": "Network ACLs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What acts as a virtual firewall at the instance (ENI) level to control inbound and outbound traffic?",
+    "options": [
+      "Network ACL",
+      "Security Group",
+      "Route Table",
+      "NAT Instance"
+    ],
+    "correctAnswer": "Security Group",
+    "topic": "Security Groups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Are Security Groups stateful or stateless?",
+    "options": [
+      "Stateful",
+      "Stateless",
+      "Both",
+      "Neither"
+    ],
+    "correctAnswer": "Stateful",
+    "topic": "Security Groups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Are Network ACLs stateful or stateless?",
+    "options": [
+      "Stateful",
+      "Stateless",
+      "Both",
+      "Neither"
+    ],
+    "correctAnswer": "Stateless",
+    "topic": "Network ACLs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which component contains a set of rules, called routes, that are used to determine where network traffic is directed?",
+    "options": [
+      "Route Table",
+      "Subnet",
+      "Security Group",
+      "Internet Gateway"
+    ],
+    "correctAnswer": "Route Table",
+    "topic": "Route Tables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can a subnet span across multiple Availability Zones?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in specific regions",
+      "Only with a NAT Gateway"
+    ],
+    "correctAnswer": "No",
+    "topic": "Subnets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which IP address is automatically reserved by AWS as the network address for any given subnet?",
+    "options": [
+      "The first IP address (.0)",
+      "The second IP address (.1)",
+      "The third IP address (.2)",
+      "The last IP address (.255)"
+    ],
+    "correctAnswer": "The first IP address (.0)",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How many IP addresses does AWS reserve in each subnet for its internal networking?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "5",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the primary purpose of a NAT Gateway?",
+    "options": [
+      "To allow instances in a private subnet to initiate outbound traffic to the internet",
+      "To allow internet users to access private instances directly",
+      "To peer two different VPCs",
+      "To encrypt traffic between subnets"
+    ],
+    "correctAnswer": "To allow instances in a private subnet to initiate outbound traffic to the internet",
+    "topic": "NAT Gateway",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which service enables private access to supported AWS services and VPC endpoint services powered by PrivateLink?",
+    "options": [
+      "VPC Endpoint",
+      "NAT Gateway",
+      "Internet Gateway",
+      "Egress-Only Internet Gateway"
+    ],
+    "correctAnswer": "VPC Endpoint",
+    "topic": "VPC Endpoints",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What type of VPC endpoint uses AWS PrivateLink to connect to services like Amazon S3 and DynamoDB via prefix lists?",
+    "options": [
+      "Interface Endpoint",
+      "Gateway Endpoint",
+      "NAT Endpoint",
+      "Internal Endpoint"
+    ],
+    "correctAnswer": "Gateway Endpoint",
+    "topic": "VPC Endpoints",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What type of VPC endpoint creates an Elastic Network Interface (ENI) with a private IP address in your subnet?",
+    "options": [
+      "Gateway Endpoint",
+      "Interface Endpoint",
+      "Transit Endpoint",
+      "Proxy Endpoint"
+    ],
+    "correctAnswer": "Interface Endpoint",
+    "topic": "VPC Endpoints",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is used to provide IPv6 internet access for instances in a private subnet while preventing unauthorized inbound IPv6 traffic?",
+    "options": [
+      "NAT Gateway",
+      "Egress-Only Internet Gateway",
+      "Internet Gateway",
+      "Virtual Private Gateway"
+    ],
+    "correctAnswer": "Egress-Only Internet Gateway",
+    "topic": "IPv6",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which routing entry represents the local communication within a VPC?",
+    "options": [
+      "0.0.0.0/0",
+      "The VPC's CIDR block",
+      "10.0.0.0/16",
+      "192.168.1.0/24"
+    ],
+    "correctAnswer": "The VPC's CIDR block",
+    "topic": "Route Tables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What does a default route (0.0.0.0/0) pointing to an Internet Gateway in a route table indicate?",
+    "options": [
+      "The subnet is public",
+      "The subnet is private",
+      "The subnet is isolated",
+      "The VPC is peered"
+    ],
+    "correctAnswer": "The subnet is public",
+    "topic": "Route Tables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you delete a default VPC?",
+    "options": [
+      "Yes",
+      "No",
+      "Only with AWS Support assistance",
+      "Only if it has no running instances"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "VPC Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum number of VPCs you can have per region by default (soft limit)?",
+    "options": [
+      "1",
+      "5",
+      "10",
+      "20"
+    ],
+    "correctAnswer": "5",
+    "topic": "VPC Limits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which AWS feature allows you to route traffic between two VPCs privately?",
+    "options": [
+      "VPC Peering",
+      "Internet Gateway",
+      "NAT Gateway",
+      "VPN Connection"
+    ],
+    "correctAnswer": "VPC Peering",
+    "topic": "VPC Peering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is a Flow Log used for in AWS VPC?",
+    "options": [
+      "Capturing information about IP traffic going to and from network interfaces in your VPC",
+      "Monitoring CPU utilization of EC2 instances",
+      "Tracking database query performance",
+      "Analyzing application logs"
+    ],
+    "correctAnswer": "Capturing information about IP traffic going to and from network interfaces in your VPC",
+    "topic": "VPC Flow Logs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Where can VPC Flow Log data be published?",
+    "options": [
+      "Amazon S3 and CloudWatch Logs",
+      "DynamoDB only",
+      "RDS only",
+      "Elasticache only"
+    ],
+    "correctAnswer": "Amazon S3 and CloudWatch Logs",
+    "topic": "VPC Flow Logs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the primary function of a customer gateway device on-premises?",
+    "options": [
+      "Provides the physical or software endpoint on the customer side of a VPN connection",
+      "Acts as the DHCP server for the VPC",
+      "Monitors VPC traffic",
+      "Replaces the Internet Gateway"
+    ],
+    "correctAnswer": "Provides the physical or software endpoint on the customer side of a VPN connection",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What component is attached to the VPC side of a VPN connection?",
+    "options": [
+      "Virtual Private Gateway",
+      "Customer Gateway",
+      "Internet Gateway",
+      "NAT Gateway"
+    ],
+    "correctAnswer": "Virtual Private Gateway",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "When you create a subnet, AWS automatically associates it with which route table?",
+    "options": [
+      "Main route table",
+      "Custom route table",
+      "Public route table",
+      "No route table"
+    ],
+    "correctAnswer": "Main route table",
+    "topic": "Route Tables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which of the following is a valid private IPv4 CIDR range according to RFC 1918?",
+    "options": [
+      "10.0.0.0/8",
+      "8.8.8.0/24",
+      "172.32.0.0/16",
+      "54.0.0.0/8"
+    ],
+    "correctAnswer": "10.0.0.0/8",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you change the CIDR block of an existing VPC after it has been created?",
+    "options": [
+      "No, you cannot change existing CIDR blocks, but you can add secondary CIDR blocks",
+      "Yes, you can edit the primary CIDR block anytime",
+      "Only by contacting AWS support",
+      "Only if there are no subnets attached"
+    ],
+    "correctAnswer": "No, you cannot change existing CIDR blocks, but you can add secondary CIDR blocks",
+    "topic": "IP Addressing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can a VPC peering connection span across different AWS Regions?",
+    "options": [
+      "Yes (Inter-Region VPC Peering)",
+      "No, VPC peering is strictly within the same region",
+      "Only if using a NAT Gateway",
+      "Only if using Transit Gateway"
+    ],
+    "correctAnswer": "Yes (Inter-Region VPC Peering)",
+    "topic": "VPC Peering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Do VPC peering connections support transitive routing?",
+    "options": [
+      "Yes",
+      "No",
+      "Only between three VPCs in a ring topology",
+      "Only when using IPv6"
+    ],
+    "correctAnswer": "No",
+    "topic": "VPC Peering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum number of secondary IPv4 CIDR blocks you can add to a single VPC?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "topic": "IP Addressing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which service simplifies routing management when connecting thousands of VPCs and on-premises networks into a hub-and-spoke architecture?",
+    "options": [
+      "VPC Peering",
+      "AWS Transit Gateway",
+      "NAT Gateway",
+      "Virtual Private Gateway"
+    ],
+    "correctAnswer": "AWS Transit Gateway",
+    "topic": "Transit Gateway",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "When evaluating traffic, in what order are Network ACL rules processed?",
+    "options": [
+      "Random order",
+      "Numbered order, lowest rule number evaluated first",
+      "Highest rule number evaluated first",
+      "Evaluated based on specificity (most specific first)"
+    ],
+    "correctAnswer": "Numbered order, lowest rule number evaluated first",
+    "topic": "Network ACLs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What happens when traffic does not match any explicit rule in a Network ACL?",
+    "options": [
+      "It is allowed by default",
+      "It is denied by default",
+      "It falls back to Security Group rules",
+      "It is routed to the Internet Gateway"
+    ],
+    "correctAnswer": "It is denied by default",
+    "topic": "Network ACLs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which of the following IP addresses are reserved by AWS in every subnet? (Select all that apply implicitly via the count)",
+    "options": [
+      ".0 (network), .1 (router), .2 (DNS), .3 (future use), .255 (broadcast)",
+      ".0 (network), .1 (gateway), .2 (AWS DNS), .3 (reserved for future use), .255 (network broadcast)",
+      ".0, .1, .2, .3, .4",
+      ".1, .2, .3, .4, .5"
+    ],
+    "correctAnswer": ".0 (network), .1 (gateway), .2 (AWS DNS), .3 (reserved for future use), .255 (network broadcast)",
+    "topic": "IP Addressing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is required to allow instances in private subnets across two different Availability Zones to use a single NAT Gateway for high availability?",
+    "options": [
+      "Nothing, a NAT Gateway is automatically multi-AZ",
+      "You must deploy a NAT Gateway in each AZ and configure appropriate route tables",
+      "You must use an Internet Gateway instead",
+      "You must peer the two subnets"
+    ],
+    "correctAnswer": "You must deploy a NAT Gateway in each AZ and configure appropriate route tables",
+    "topic": "NAT Gateway",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you attach multiple Security Groups to a single Elastic Network Interface (ENI)?",
+    "options": [
+      "Yes, up to a specific limit (default 5)",
+      "No, only one Security Group per ENI",
+      "Yes, unlimited",
+      "Only if the ENI is attached to a NAT instance"
+    ],
+    "correctAnswer": "Yes, up to a specific limit (default 5)",
+    "topic": "Security Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How does AWS handle overlapping IP address ranges in a VPC peering connection?",
+    "options": [
+      "Traffic is automatically translated via NAT",
+      "Overlapping CIDR blocks are not permitted in VPC peering connections",
+      "Traffic is routed using longest prefix match",
+      "AWS merges the ranges automatically"
+    ],
+    "correctAnswer": "Overlapping CIDR blocks are not permitted in VPC peering connections",
+    "topic": "VPC Peering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum MTU (Maximum Transmission Unit) size for packets sent over a standard VPC peering connection within the same region?",
+    "options": [
+      "1500 bytes",
+      "8500 bytes",
+      "9001 bytes",
+      "65535 bytes"
+    ],
+    "correctAnswer": "9001 bytes",
+    "topic": "VPC Peering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which AWS feature allows you to inspect traffic between subnets, VPCs, or on-premises networks using third-party firewall appliances?",
+    "options": [
+      "AWS Gateway Load Balancer",
+      "NAT Gateway",
+      "Elastic Load Balancer",
+      "AWS Transit Gateway Appliance mode"
+    ],
+    "correctAnswer": "AWS Gateway Load Balancer",
+    "topic": "Gateway Load Balancer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "When creating VPC Flow Logs, which traffic logging options are available?",
+    "options": [
+      "All traffic, Accepted traffic only, Rejected traffic only",
+      "Inbound traffic only, Outbound traffic only",
+      "TCP traffic only, UDP traffic only",
+      "Encrypted traffic only"
+    ],
+    "correctAnswer": "All traffic, Accepted traffic only, Rejected traffic only",
+    "topic": "VPC Flow Logs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can a VPC Flow Log be deleted and recreated with the same configuration?",
+    "options": [
+      "Yes",
+      "No, once created flow logs are permanent",
+      "Only after 30 days",
+      "Only via AWS CLI"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "VPC Flow Logs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum number of Gateway Endpoints you can create per VPC?",
+    "options": [
+      "1",
+      "5",
+      "Unlimited",
+      "Bounded only by route table limitations"
+    ],
+    "correctAnswer": "Bounded only by route table limitations",
+    "topic": "VPC Endpoints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which of the following traffic types is NOT captured by default VPC Flow Logs?",
+    "options": [
+      "Traffic generated by instances for DNS queries to the Amazon-provided DNS",
+      "Traffic to and from 169.254.169.254 for metadata",
+      "DHCP traffic",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "topic": "VPC Flow Logs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the function of the AmazonProvidedDNS server in a VPC?",
+    "options": [
+      "Resolves internal domain names and forwards external queries",
+      "Acts as a DHCP server for assigning public IPs",
+      "Provides firewall routing rules",
+      "Manages NAT translation tables"
+    ],
+    "correctAnswer": "Resolves internal domain names and forwards external queries",
+    "topic": "DNS",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How can you resolve domain names hosted in a private Route 53 hosted zone from your on-premises data center connected via VPN?",
+    "options": [
+      "Using Route 53 Resolver inbound endpoints",
+      "Using an Internet Gateway",
+      "Using VPC Peering",
+      "Using NAT Gateway"
+    ],
+    "correctAnswer": "Using Route 53 Resolver inbound endpoints",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What happens to an Elastic IP address associated with a NAT instance if the NAT instance is stopped and restarted?",
+    "options": [
+      "The Elastic IP remains associated with the NAT instance",
+      "The Elastic IP is automatically released",
+      "A new Elastic IP is assigned",
+      "The Elastic IP is attached to a random EC2 instance"
+    ],
+    "correctAnswer": "The Elastic IP remains associated with the NAT instance",
+    "topic": "NAT Instance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which setting must be disabled on a NAT instance's ENI to allow it to route traffic intended for other IP addresses?",
+    "options": [
+      "Source/Destination check",
+      "Auto-assign Public IP",
+      "DNS resolution",
+      "Enhanced networking"
+    ],
+    "correctAnswer": "Source/Destination check",
+    "topic": "NAT Instance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum bandwidth supported by a single AWS NAT Gateway?",
+    "options": [
+      "Up to 10 Gbps, scaling automatically up to 45 Gbps",
+      "1 Gbps fixed",
+      "100 Mbps",
+      "Unlimited"
+    ],
+    "correctAnswer": "Up to 10 Gbps, scaling automatically up to 45 Gbps",
+    "topic": "NAT Gateway",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you use Security Groups to reference other Security Groups within the same VPC?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if they are in different subnets",
+      "Only if they belong to different AWS accounts"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Security Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you reference Security Groups across different VPCs that are peered?",
+    "options": [
+      "Yes, for inter-region and intra-region peering",
+      "No, Security Group referencing across peered VPCs is not supported",
+      "Only when using IPv6",
+      "Only if both VPCs share the same owner ID"
+    ],
+    "correctAnswer": "Yes, for inter-region and intra-region peering",
+    "topic": "Security Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the purpose of an egress-only internet gateway?",
+    "options": [
+      "Provides IPv4 internet access for private subnets",
+      "Provides IPv6 outbound internet access while blocking inbound IPv6 connections",
+      "Encrypts all outgoing traffic",
+      "Acts as a load balancer for external requests"
+    ],
+    "correctAnswer": "Provides IPv6 outbound internet access while blocking inbound IPv6 connections",
+    "topic": "IPv6",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How are Network ACL rules evaluated when an inbound packet arrives?",
+    "options": [
+      "They are checked against inbound rules in numerical order; the first matching rule dictates allow/deny",
+      "All rules must match for traffic to be allowed",
+      "Outbound rules take precedence",
+      "Rules are evaluated in reverse numerical order"
+    ],
+    "correctAnswer": "They are checked against inbound rules in numerical order; the first matching rule dictates allow/deny",
+    "topic": "Network ACLs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the default Network ACL behavior when a new subnet is created?",
+    "options": [
+      "It is associated with the default Network ACL, which allows all inbound and outbound traffic",
+      "It denies all traffic by default",
+      "It has no Network ACL until explicitly assigned",
+      "It blocks all outbound traffic"
+    ],
+    "correctAnswer": "It is associated with the default Network ACL, which allows all inbound and outbound traffic",
+    "topic": "Network ACLs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which AWS feature provides a fully managed IP address management and monitoring tool?",
+    "options": [
+      "Amazon VPC IP Address Manager (IPAM)",
+      "AWS Config",
+      "Route 53",
+      "AWS Shield"
+    ],
+    "correctAnswer": "Amazon VPC IP Address Manager (IPAM)",
+    "topic": "IPAM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What happens when you delete a subnet that has active ENIs attached to it?",
+    "options": [
+      "The deletion fails",
+      "The ENIs are automatically deleted",
+      "The ENIs are moved to the default subnet",
+      "The VPC is deleted"
+    ],
+    "correctAnswer": "The deletion fails",
+    "topic": "Subnets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you attach a customer gateway to multiple virtual private gateways simultaneously?",
+    "options": [
+      "Yes",
+      "No, a customer gateway can only connect to one virtual private gateway at a time",
+      "Only if using Transit Gateway",
+      "Only for IPv6 traffic"
+    ],
+    "correctAnswer": "No, a customer gateway can only connect to one virtual private gateway at a time",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum number of route tables you can have per VPC (default quota)?",
+    "options": [
+      "50",
+      "200",
+      "500",
+      "Customizable up to 1000+"
+    ],
+    "correctAnswer": "Customizable up to 1000+",
+    "topic": "VPC Limits",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "When configuring a VPC peering connection, who must accept the peering request if the VPCs belong to different AWS accounts?",
+    "options": [
+      "The owner of the requester VPC",
+      "The owner of the accepter VPC",
+      "AWS Support",
+      "No acceptance is required"
+    ],
+    "correctAnswer": "The owner of the accepter VPC",
+    "topic": "VPC Peering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "You have a VPC with CIDR 10.0.0.0/16 and want to peer it with another VPC having CIDR 10.0.0.0/16. What is the outcome?",
+    "options": [
+      "The peering connection will succeed because they are in different regions",
+      "The peering connection will fail due to overlapping CIDR blocks",
+      "The peering connection will succeed, but traffic will require NAT",
+      "The peering connection will succeed only if routed through Transit Gateway"
+    ],
+    "correctAnswer": "The peering connection will fail due to overlapping CIDR blocks",
+    "topic": "VPC Peering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which advanced routing feature allows a route table entry to target a specific IP address rather than a gateway or interface?",
+    "options": [
+      "Direct route targeting",
+      "Local gateway routing",
+      "Transit Gateway Route Tables with static routes pointing to appliances",
+      "Route tables do not support targeting specific IP addresses directly except via ENI"
+    ],
+    "correctAnswer": "Route tables do not support targeting specific IP addresses directly except via ENI",
+    "topic": "Route Tables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "In a scenario with a Transit Gateway, VPC A (10.1.0.0/16) and VPC B (10.2.0.0/16) are attached. Can resources in VPC A communicate directly with resources in VPC B without attachment-to-attachment route table configuration?",
+    "options": [
+      "Yes, transit gateway routes all traffic by default",
+      "No, you must configure Transit Gateway route tables and associations",
+      "Yes, as long as Security Groups allow it",
+      "No, VPCs can never communicate through a Transit Gateway"
+    ],
+    "correctAnswer": "No, you must configure Transit Gateway route tables and associations",
+    "topic": "Transit Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What happens when an ephemeral port (e.g., 32768-65535) return traffic is evaluated against a Network ACL where the outbound rule allows all traffic, but the corresponding inbound ephemeral port rule is missing?",
+    "options": [
+      "Traffic is allowed because Network ACLs are stateful",
+      "Traffic is dropped because Network ACLs are stateless",
+      "Traffic is allowed if the Security Group permits it",
+      "Traffic is inspected by the Internet Gateway first"
+    ],
+    "correctAnswer": "Traffic is dropped because Network ACLs are stateless",
+    "topic": "Network ACLs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How does AWS handle maximum transmission unit (MTU) fragmentation for packets traversing a VPN connection over the internet?",
+    "options": [
+      "Packets larger than 1500 bytes are automatically fragmented or require MSS clamping",
+      "Packets larger than 9001 bytes are accepted",
+      "AWS drops all packets exceeding 1280 bytes",
+      "Fragmentation is handled entirely by the customer gateway without AWS involvement"
+    ],
+    "correctAnswer": "Packets larger than 1500 bytes are automatically fragmented or require MSS clamping",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which of the following describes how DNS resolution works when a custom domain name is queried from an instance with 'enableDnsHostnames' set to true and 'enableDnsSupport' set to false?",
+    "options": [
+      "AmazonProvidedDNS resolves both internal and external queries successfully",
+      "Internal domain names (like EC2 internal DNS) cannot be resolved by the AmazonProvidedDNS server",
+      "All DNS queries are forwarded to the Internet Gateway",
+      "The instance fails to boot"
+    ],
+    "correctAnswer": "Internal domain names (like EC2 internal DNS) cannot be resolved by the AmazonProvidedDNS server",
+    "topic": "DNS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the exact behavior of longest prefix matching in AWS VPC route tables when multiple routes overlap (e.g., 0.0.0.0/0 and 10.0.0.0/24)?",
+    "options": [
+      "The most specific route (highest netmask/prefix length) wins",
+      "The least specific route wins",
+      "Traffic is load-balanced between both routes",
+      "Route tables throw a conflict error"
+    ],
+    "correctAnswer": "The most specific route (highest netmask/prefix length) wins",
+    "topic": "Route Tables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you attach an Interface VPC Endpoint for a service (e.g., Systems Manager) across a VPC peering connection so that VPC B can use VPC A's endpoint?",
+    "options": [
+      "Yes, VPC endpoints support cross-VPC peering routing",
+      "No, interface endpoints cannot be accessed across classic VPC peering connections without Transit Gateway or PrivateLink forwarding",
+      "Yes, if both VPCs are in the same account",
+      "Only for Gateway Endpoints"
+    ],
+    "correctAnswer": "No, interface endpoints cannot be accessed across classic VPC peering connections without Transit Gateway or PrivateLink forwarding",
+    "topic": "VPC Endpoints",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum throughput of a single AWS Site-to-Site VPN tunnel?",
+    "options": [
+      "Up to 1.25 Gbps per tunnel",
+      "10 Gbps",
+      "100 Mbps",
+      "Unlimited"
+    ],
+    "correctAnswer": "Up to 1.25 Gbps per tunnel",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How can you achieve higher than 1.25 Gbps throughput across a Site-to-Site VPN connection to AWS?",
+    "options": [
+      "Use ECMP (Equal-Cost Multi-Path) routing with multiple VPN tunnels",
+      "Upgrade the NAT Gateway",
+      "Enable Enhanced Networking on the VPN endpoint",
+      "Increase the MTU size to 9001 bytes over the public internet"
+    ],
+    "correctAnswer": "Use ECMP (Equal-Cost Multi-Path) routing with multiple VPN tunnels",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What underlying virtualization technology does AWS use to implement Interface VPC Endpoints (AWS PrivateLink)?",
+    "options": [
+      "AWS Nitro System",
+      "Classic Xen virtualization",
+      "VMware ESXi",
+      "Hyper-V"
+    ],
+    "correctAnswer": "AWS Nitro System",
+    "topic": "VPC Endpoints",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "When troubleshooting asymmetrical routing with a stateful firewall appliance deployed on an EC2 instance inside a VPC, what is the primary cause of dropped packets?",
+    "options": [
+      "The return packet bypasses the firewall instance, so the state table tracking fails",
+      "The Security Group drops ICMP traffic",
+      "The route table has duplicate routes",
+      "The NAT Gateway drops the connection"
+    ],
+    "correctAnswer": "The return packet bypasses the firewall instance, so the state table tracking fails",
+    "topic": "Security Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which VPC Flow Log record version includes fields for TCP flags, packet source/destination ID, and traffic path?",
+    "options": [
+      "Version 2",
+      "Version 3",
+      "Version 4",
+      "Version 5"
+    ],
+    "correctAnswer": "Version 5",
+    "topic": "VPC Flow Logs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the behavior of Security Group rule evaluation when conflicting allow and deny rules exist?",
+    "options": [
+      "Deny overrides Allow",
+      "Allow overrides Deny",
+      "Security Groups only support explicit allow rules (no deny rules exist)",
+      "Rules are evaluated based on priority numbers"
+    ],
+    "correctAnswer": "Security Groups only support explicit allow rules (no deny rules exist)",
+    "topic": "Security Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "In a shared VPC scenario, what permissions does a participant account have regarding subnet creation and management?",
+    "options": [
+      "Participants can create, modify, and delete subnets in the shared VPC",
+      "Participants can create resources (like EC2 instances) in subnets shared with them, but cannot create or delete the subnets themselves",
+      "Participants have full administrator access to the VPC",
+      "Participants cannot deploy any resources"
+    ],
+    "correctAnswer": "Participants can create resources (like EC2 instances) in subnets shared with them, but cannot create or delete the subnets themselves",
+    "topic": "VPC Sharing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How does AWS Transit Gateway handle multicast traffic?",
+    "options": [
+      "Transit Gateway supports multicast for VPC-to-VPC and on-premises connections via IGMPv2/IGMPv3",
+      "Multicast is completely unsupported across all AWS networking components",
+      "Multicast is only supported through NAT Gateways",
+      "Multicast requires IPv6 to function"
+    ],
+    "correctAnswer": "Transit Gateway supports multicast for VPC-to-VPC and on-premises connections via IGMPv2/IGMPv3",
+    "topic": "Transit Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What happens to established TCP connections when you modify a Security Group rule by removing an existing inbound allow rule?",
+    "options": [
+      "Existing established connections are immediately terminated",
+      "Existing established connections are typically allowed to persist due to connection tracking, but new connection attempts are blocked",
+      "All traffic is dropped instantly",
+      "Connections remain active indefinitely until reboot"
+    ],
+    "correctAnswer": "Existing established connections are typically allowed to persist due to connection tracking, but new connection attempts are blocked",
+    "topic": "Security Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum number of rules per Network ACL allowed by default?",
+    "options": [
+      "20",
+      "40",
+      "100",
+      "200"
+    ],
+    "correctAnswer": "20",
+    "topic": "Network ACLs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Can you use AWS Direct Connect with a public virtual interface (Public VIF) to access private IP addresses inside your VPC?",
+    "options": [
+      "Yes, public VIFs route directly to private VPC IPs",
+      "No, public VIFs provide access to public AWS IP addresses, while private VIFs or Transit Gateways are used for private VPC access",
+      "Only if NAT Gateway is present",
+      "Only when using IPv6"
+    ],
+    "correctAnswer": "No, public VIFs provide access to public AWS IP addresses, while private VIFs or Transit Gateways are used for private VPC access",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which tool provided by AWS automatically analyzes reachability and configuration paths between network resources in your VPC?",
+    "options": [
+      "AWS VPC Reachability Analyzer",
+      "AWS CloudTrail",
+      "AWS Inspector",
+      "Amazon GuardDuty"
+    ],
+    "correctAnswer": "AWS VPC Reachability Analyzer",
+    "topic": "Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "When configuring AWS Site-to-Site VPN, which dynamic routing protocol is supported for propagating routes automatically?",
+    "options": [
+      "BGP (Border Gateway Protocol)",
+      "OSPF (Open Shortest Path First)",
+      "EIGRP (Enhanced Interior Gateway Routing Protocol)",
+      "RIP (Routing Information Protocol)"
+    ],
+    "correctAnswer": "BGP (Border Gateway Protocol)",
+    "topic": "Hybrid Connectivity",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum number of security groups that can be attached to a single network interface (ENI) after requesting a quota increase?",
+    "options": [
+      "5",
+      "10",
+      "50",
+      "100"
+    ],
+    "correctAnswer": "50",
+    "topic": "Security Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "How does AWS handle packet fragmentation for jumbo frames (9001 MTU) across VPC peering connections when packets transit regions?",
+    "options": [
+      "Jumbo frames are supported end-to-end for intra-region peering, but inter-region peering path MTU discovery handles standard paths",
+      "Jumbo frames are dropped immediately",
+      "Inter-region peering forces 576 byte packets",
+      "AWS automatically shards packets into 100-byte chunks"
+    ],
+    "correctAnswer": "Jumbo frames are supported end-to-end for intra-region peering, but inter-region peering path MTU discovery handles standard paths",
+    "topic": "VPC Peering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the purpose of the 'AmazonProvidedDNS' IP address (.2 of the VPC subnet range)?",
+    "options": [
+      "Provides DNS resolution using Amazon's DNS server scoped to the VPC",
+      "Resolves public internet domains only",
+      "Acts as the DHCP lease manager",
+      "Serves as the Network ACL controller"
+    ],
+    "correctAnswer": "Provides DNS resolution using Amazon's DNS server scoped to the VPC",
+    "topic": "DNS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "When you attach a secondary CIDR block to a VPC, can you create subnets from the new CIDR block that overlap with existing subnets?",
+    "options": [
+      "Yes, overlapping subnets are permitted within the same VPC",
+      "No, all subnet CIDR blocks within a VPC must be distinct and non-overlapping",
+      "Only if using Transit Gateway",
+      "Only for IPv6 ranges"
+    ],
+    "correctAnswer": "No, all subnet CIDR blocks within a VPC must be distinct and non-overlapping",
+    "topic": "IP Addressing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What occurs when a subnet route table has a route pointing traffic destined for 0.0.0.0/0 to a NAT Gateway, but the NAT Gateway's ENI has its source/destination check set to true?",
+    "options": [
+      "Traffic flows normally because NAT Gateway ENIs manage source/destination checks automatically",
+      "Traffic is dropped because NAT requires source/destination check disabled",
+      "The route table becomes invalid",
+      "The NAT Gateway instance terminates"
+    ],
+    "correctAnswer": "Traffic flows normally because NAT Gateway ENIs manage source/destination checks automatically",
+    "topic": "NAT Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "Which advanced feature allows you to control which AWS accounts can create Interface VPC Endpoints to your endpoint service?",
+    "options": [
+      "Endpoint Service Permissions (Acceptance principals)",
+      "Security Group inbound rules",
+      "Network ACL allow lists",
+      "Route Table associations"
+    ],
+    "correctAnswer": "Endpoint Service Permissions (Acceptance principals)",
+    "topic": "VPC Endpoints",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "In an AWS Transit Gateway architecture, how do appliance mode attachments affect flow symmetric inspection?",
+    "options": [
+      "Appliance mode ensures that packets for both directions of a flow use the same Availability Zone attachment, preventing asymmetrical routing issues",
+      "Appliance mode routes traffic randomly across all AZs",
+      "Appliance mode disables packet inspection",
+      "Appliance mode limits bandwidth to 100 Mbps"
+    ],
+    "correctAnswer": "Appliance mode ensures that packets for both directions of a flow use the same Availability Zone attachment, preventing asymmetrical routing issues",
+    "topic": "Transit Gateway",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS VPC",
+    "question": "What is the maximum number of customer gateways you can create per AWS Region by default?",
+    "options": [
+      "5",
+      "50",
+      "100",
+      "500"
+    ],
+    "correctAnswer": "50",
+    "topic": "VPC Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

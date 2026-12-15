@@ -1,0 +1,590 @@
+[
+  {
+    "skillName": "Async/Await",
+    "question": "What is the primary purpose of the 'async' keyword in JavaScript/C#?",
+    "options": [
+      "To declare a function that returns a Promise or Task, allowing the use of 'await'",
+      "To run code in a separate operating system thread",
+      "To make synchronous code execute faster without modifications",
+      "To automatically handle all runtime exceptions"
+    ],
+    "correctAnswer": "To declare a function that returns a Promise or Task, allowing the use of 'await'",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What does the 'await' keyword do when placed before a Promise?",
+    "options": [
+      "Pauses the execution of the async function until the Promise settles",
+      "Terminates the program immediately if the Promise fails",
+      "Converts the asynchronous operation into a synchronous blocking call",
+      "Forces the Promise to resolve immediately with a null value"
+    ],
+    "correctAnswer": "Pauses the execution of the async function until the Promise settles",
+    "topic": "Execution Flow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What type does an async function automatically return if no explicit return value is given?",
+    "options": [
+      "A resolved Promise with a value of undefined",
+      "A boolean value of true",
+      "Null",
+      "An integer zero"
+    ],
+    "correctAnswer": "A resolved Promise with a value of undefined",
+    "topic": "Return Values",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Where can the 'await' keyword be legally used in most modern JavaScript environments?",
+    "options": [
+      "Inside an async function or at the top level of a module",
+      "Inside any standard synchronous function",
+      "Only in global scope outside of any functions",
+      "Inside regular loops without any function wrapper"
+    ],
+    "correctAnswer": "Inside an async function or at the top level of a module",
+    "topic": "Syntax Rules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "How do you handle errors in async/await code?",
+    "options": [
+      "Using standard try/catch blocks",
+      "Using only .catch() callbacks exclusively",
+      "Using error goto statements",
+      "Errors are ignored automatically"
+    ],
+    "correctAnswer": "Using standard try/catch blocks",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What happens if an unhandled exception is thrown inside an async function?",
+    "options": [
+      "It returns a rejected Promise",
+      "It crashes the entire application immediately",
+      "It is silently swallowed",
+      "It converts the exception into a string"
+    ],
+    "correctAnswer": "It returns a rejected Promise",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "True or False: An async function blocks the main thread while waiting for a resolved promise.",
+    "options": [
+      "False, async/await is non-blocking",
+      "True, it blocks the main thread completely",
+      "True, but only in browser environments",
+      "False, but only if written in C#"
+    ],
+    "correctAnswer": "False, async/await is non-blocking",
+    "topic": "Concurrency",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "If an async function returns a primitive value like 5, what does the caller receive?",
+    "options": [
+      "A Promise that resolves to 5",
+      "The raw number 5 synchronously",
+      "A syntax error",
+      "A rejected Promise"
+    ],
+    "correctAnswer": "A Promise that resolves to 5",
+    "topic": "Return Values",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Which keyword is syntactically required before 'function' to use 'await' inside it?",
+    "options": [
+      "async",
+      "await",
+      "promise",
+      "defer"
+    ],
+    "correctAnswer": "async",
+    "topic": "Syntax Rules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is the primary benefit of async/await compared to raw callbacks?",
+    "options": [
+      "Cleaner syntax and avoidance of callback hell",
+      "Faster CPU execution speeds",
+      "Automatic multithreading capability",
+      "Elimination of variables"
+    ],
+    "correctAnswer": "Cleaner syntax and avoidance of callback hell",
+    "topic": "Benefits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Can you use 'await' inside a standard array .forEach() callback to execute tasks sequentially?",
+    "options": [
+      "No, .forEach() does not handle async callback execution properly; use a for...of loop instead",
+      "Yes, it works identically to a for loop",
+      "Yes, but only if the array has more than 10 elements",
+      "No, because .forEach is deprecated"
+    ],
+    "correctAnswer": "No, .forEach() does not handle async callback execution properly; use a for...of loop instead",
+    "topic": "Loops and Iteration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What does a rejected Promise evaluated with 'await' throw?",
+    "options": [
+      "The rejection reason as an exception",
+      "A generic Error object with no message",
+      "A string saying 'Promise Rejected'",
+      "Nothing, it fails silently"
+    ],
+    "correctAnswer": "The rejection reason as an exception",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Is async/await a replacement for Promises?",
+    "options": [
+      "No, it is syntactic sugar built on top of Promises",
+      "Yes, Promises are no longer supported when using async/await",
+      "Yes, async/await bypasses the Promise API entirely",
+      "No, Promises are syntactic sugar built on top of async/await"
+    ],
+    "correctAnswer": "No, it is syntactic sugar built on top of Promises",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What happens if you use 'await' on a non-promise value (e.g., await 42)?",
+    "options": [
+      "The value is automatically converted to a resolved Promise and returned",
+      "It throws a TypeError immediately",
+      "It pauses execution indefinitely",
+      "It triggers a syntax error at compile time"
+    ],
+    "correctAnswer": "The value is automatically converted to a resolved Promise and returned",
+    "topic": "Execution Flow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Consider two independent async operations, A and B. Writing 'await A(); await B();' results in:",
+    "options": [
+      "Sequential execution (B waits for A to fully complete)",
+      "Concurrent/Parallel execution",
+      "Race condition where whichever finishes first wins",
+      "A syntax error due to double await"
+    ],
+    "correctAnswer": "Sequential execution (B waits for A to fully complete)",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "How can you execute multiple independent async promises concurrently using async/await?",
+    "options": [
+      "Pass an array of promises to Promise.all([p1, p2]) and await the result",
+      "Write multiple await statements on separate consecutive lines",
+      "Use a standard for loop with individual await statements",
+      "Wrap each await in a separate try/catch block"
+    ],
+    "correctAnswer": "Pass an array of promises to Promise.all([p1, p2]) and await the result",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is the output behavior of an async function that lacks an explicit 'await' keyword inside its body?",
+    "options": [
+      "It runs synchronously up to the first return, but still returns a Promise",
+      "It throws a SyntaxError because 'async' requires 'await'",
+      "It converts itself into a standard synchronous function automatically",
+      "It fails to execute entirely"
+    ],
+    "correctAnswer": "It runs synchronously up to the first return, but still returns a Promise",
+    "topic": "Execution Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What happens if an exception occurs inside an async function *before* the first 'await' keyword?",
+    "options": [
+      "It is thrown synchronously to the caller and also returns a rejected Promise",
+      "It is automatically caught and converted to a resolved promise",
+      "It is deferred until an await is encountered",
+      "It causes an unhandled rejection event"
+    ],
+    "correctAnswer": "It is thrown synchronously to the caller and also returns a rejected Promise",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Which loop structure allows proper sequential execution with 'await' inside its body?",
+    "options": [
+      "for...of loop",
+      "Array.prototype.forEach()",
+      "Array.prototype.map() without handling promises",
+      "do...while with synchronous callback"
+    ],
+    "correctAnswer": "for...of loop",
+    "topic": "Loops and Iteration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is the key difference between Promise.all() and Promise.allSettled() when used with await?",
+    "options": [
+      "Promise.all rejects if any promise fails; Promise.allSettled waits for all and returns their statuses",
+      "Promise.allSettled stops at the first failure, while Promise.all continues",
+      "Promise.all is asynchronous, while Promise.allSettled is synchronous",
+      "There is no difference; they are aliases of each other"
+    ],
+    "correctAnswer": "Promise.all rejects if any promise fails; Promise.allSettled waits for all and returns their statuses",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "If you call an async function without using 'await' or '.then()', what happens to its execution?",
+    "options": [
+      "It starts executing immediately in the background, returning a pending promise",
+      "It does not execute at all until awaited",
+      "It freezes the event loop until it completes",
+      "It throws a missing await warning"
+    ],
+    "correctAnswer": "It starts executing immediately in the background, returning a pending promise",
+    "topic": "Execution Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "How does `Promise.race([p1, p2])` behave when used with `await`?",
+    "options": [
+      "It resolves or rejects as soon as the first of the promises settles",
+      "It waits until all promises resolve and returns an array",
+      "It races to see which promise uses less memory",
+      "It executes promises one by one in a racing format"
+    ],
+    "correctAnswer": "It resolves or rejects as soon as the first of the promises settles",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is a common pitfall when using `await` inside an `Array.map()` callback?",
+    "options": [
+      "Map returns an array of pending Promises rather than the resolved data, because map is synchronous",
+      "Map throws a syntax error when encountering async callbacks",
+      "Map executes all items in strict reverse order",
+      "Map automatically converts async functions to sync functions"
+    ],
+    "correctAnswer": "Map returns an array of pending Promises rather than the resolved data, because map is synchronous",
+    "topic": "Loops and Iteration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Can a constructor method in a JavaScript class be declared as `async`?",
+    "options": [
+      "No, constructors cannot be async because they must return an instance instance synchronously",
+      "Yes, and it returns a promise representing the instance",
+      "Yes, but only if the class extends another async class",
+      "Only in TypeScript, not in JavaScript"
+    ],
+    "correctAnswer": "No, constructors cannot be async because they must return an instance instance synchronously",
+    "topic": "Classes and Objects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What does `Promise.any([p1, p2])` resolve with when awaited?",
+    "options": [
+      "The value of the first successfully fulfilled promise, ignoring rejections unless all fail",
+      "The first settled promise regardless of success or failure",
+      "An array of all successful fulfillment values",
+      "The promise that takes the longest time to resolve"
+    ],
+    "correctAnswer": "The value of the first successfully fulfilled promise, ignoring rejections unless all fail",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "If an async function throws an error and it is not caught inside the function or by the caller, what event is emitted in Node.js?",
+    "options": [
+      "unhandledRejection",
+      "uncaughtException",
+      "asyncError",
+      "promiseFailed"
+    ],
+    "correctAnswer": "unhandledRejection",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Which statement accurately describes top-level await in JavaScript modules?",
+    "options": [
+      "It allows modules to await promises at the root level, making dependent modules wait for them to load",
+      "It blocks the entire browser tab rendering until the module finishes loading",
+      "It is only permitted inside browser extension scripts",
+      "It is deprecated in ES2022"
+    ],
+    "correctAnswer": "It allows modules to await promises at the root level, making dependent modules wait for them to load",
+    "topic": "Fundamentals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "How can you implement a timeout for an async operation using async/await and promises?",
+    "options": [
+      "By racing the async operation promise against a rejection promise created via setTimeout",
+      "By passing a timeout parameter directly into the await keyword",
+      "By setting the Node.js process timeout variable",
+      "It is not possible without external libraries"
+    ],
+    "correctAnswer": "By racing the async operation promise against a rejection promise created via setTimeout",
+    "topic": "Advanced Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is the execution order of synchronous code vs microtasks generated by async/await?",
+    "options": [
+      "Synchronous code runs completely first, then queued microtasks from resolved await continuations run",
+      "Microtasks run first, followed by synchronous code",
+      "They run concurrently on separate CPU threads",
+      "Synchronous code and microtasks interleave randomly"
+    ],
+    "correctAnswer": "Synchronous code runs completely first, then queued microtasks from resolved await continuations run",
+    "topic": "Execution Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "In the context of the JavaScript event loop, how does `await promise` process its operand?",
+    "options": [
+      "It implicitly calls `Promise.resolve(promise)`, suspends the async function, and schedules the remainder as a microtask",
+      "It spins the CPU in a tight loop until the promise settles",
+      "It converts the promise into a macrotask executed by `setTimeout`",
+      "It shifts execution to a separate worker thread"
+    ],
+    "correctAnswer": "It implicitly calls `Promise.resolve(promise)`, suspends the async function, and schedules the remainder as a microtask",
+    "topic": "Event Loop",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What happens when an async generator function (`async function*`) yields a Promise when consumed with `for await...of`?",
+    "options": [
+      "The loop waits for the yielded promise to resolve before assigning the value to the iteration variable and continuing",
+      "The promises are collected into an array and processed in reverse order",
+      "It throws a TypeError because generators cannot yield promises",
+      "It ignores the promise resolution and yields the raw promise object"
+    ],
+    "correctAnswer": "The loop waits for the yielded promise to resolve before assigning the value to the iteration variable and continuing",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is a potential memory leak risk when improperly using async functions in event listeners?",
+    "options": [
+      "Unhandled promise rejections or lingering closures referencing large scopes if errors are not caught",
+      "Memory allocations in the V8 garbage collector C++ heap backing async frames",
+      "Node.js automatically duplicating event listeners on every await",
+      "There are no memory risks associated with async event listeners"
+    ],
+    "correctAnswer": "Unhandled promise rejections or lingering closures referencing large scopes if errors are not caught",
+    "topic": "Performance & Memory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "In async/await error propagation, if a catch block inside an async function throws an error, what happens to the returned promise?",
+    "options": [
+      "The returned promise is rejected with the newly thrown error",
+      "The error is swallowed and the promise resolves with undefined",
+      "The program terminates immediately with an uncaught exception",
+      "The original error is preserved and the new error is ignored"
+    ],
+    "correctAnswer": "The returned promise is rejected with the newly thrown error",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is the precise microtask checkpoint behavior when multiple `await` expressions are chained sequentially?",
+    "options": [
+      "Each `await` incurs at least one microtask tick delay before resuming execution",
+      "Multiple sequential awaits are optimized into a single microtask tick by the JS engine",
+      "They execute synchronously without any event loop roundtrips",
+      "They are converted into macrotasks via setTimeout"
+    ],
+    "correctAnswer": "Each `await` incurs at least one microtask tick delay before resuming execution",
+    "topic": "Event Loop",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "How can you implement concurrency limiting (e.g., max 3 active promises at a time) using async/await structures?",
+    "options": [
+      "By maintaining a queue and worker pool pattern where tasks pull from the queue as slots open",
+      "By passing a concurrency flag into Promise.all()",
+      "By using a standard for...of loop with no additional logic",
+      "Concurrency limiting is natively built into the await keyword via `await(3)`"
+    ],
+    "correctAnswer": "By maintaining a queue and worker pool pattern where tasks pull from the queue as slots open",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What happens if you forget to return a Promise from a nested helper function inside an async function chain?",
+    "options": [
+      "The outer async function may resume prematurely before the inner asynchronous work actually finishes",
+      "The JavaScript engine throws a ReferenceError",
+      "The inner function is automatically converted to synchronous execution",
+      "The promise resolves with a boolean true value"
+    ],
+    "correctAnswer": "The outer async function may resume prematurely before the inner asynchronous work actually finishes",
+    "topic": "Execution Flow",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "Consider async recursion. If an async function calls itself with `await` in a recursive manner without returning the result, what happens to the call stack?",
+    "options": [
+      "Each awaited recursive step returns control to the event loop, preventing stack overflow unlike synchronous recursion",
+      "It causes a stack overflow error immediately due to deep call frames",
+      "It transforms automatically into an infinite loop that blocks the thread",
+      "It optimizes into tail-call optimization automatically"
+    ],
+    "correctAnswer": "Each awaited recursive step returns control to the event loop, preventing stack overflow unlike synchronous recursion",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "How does V8's internal generator/async function transformation handle variable scope across `await` suspension boundaries?",
+    "options": [
+      "Local variables are hoisted onto a state machine object (heap-allocated context) to preserve values across pauses",
+      "Local variables are destroyed and re-initialized upon every promise resolution",
+      "Local variables are stored in CPU registers",
+      "Variables cannot be used across await boundaries without global scope declarations"
+    ],
+    "correctAnswer": "Local variables are hoisted onto a state machine object (heap-allocated context) to preserve values across pauses",
+    "topic": "Under the Hood",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is the return value of an async generator function (`async function*`) when invoked?",
+    "options": [
+      "An AsyncGenerator object which is both an iterator and a promise-yielding construct",
+      "A standard resolved Promise containing an array",
+      "A synchronous generator iterator",
+      "A stream object connected to stdout"
+    ],
+    "correctAnswer": "An AsyncGenerator object which is both an iterator and a promise-yielding construct",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "When debugging async/await code, what is 'async stack traces' feature in modern engines (like V8)?",
+    "options": [
+      "It stitches together asynchronous async call stacks across promise boundaries so stack traces show where the async call originated",
+      "It removes all stack frames related to promises to speed up debugging",
+      "It executes async code synchronously when breakpoints are hit",
+      "It generates a visual flowchart of promise resolutions"
+    ],
+    "correctAnswer": "It stitches together asynchronous async call stacks across promise boundaries so stack traces show where the async call originated",
+    "topic": "Debugging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is a subtle bug when combining async/await with asynchronous event emitters (e.g., Node.js EventEmitter)?",
+    "options": [
+      "Synchronous errors thrown in event listeners might not be caught by try/catch blocks wrapping the event emitter trigger",
+      "Event emitters block the event loop when combined with await",
+      "Events are automatically delayed by 1 second when async listeners are attached",
+      "Event emitters cannot accept async functions as listeners"
+    ],
+    "correctAnswer": "Synchronous errors thrown in event listeners might not be caught by try/catch blocks wrapping the event emitter trigger",
+    "topic": "Advanced Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async/Await",
+    "question": "What is the behavior of `Promise.allSettled()` compared to handling individual rejections with try/catch inside a `Promise.all()` loop?",
+    "options": [
+      "Promise.allSettled ensures collection of all outcomes even if failures occur, whereas Promise.all fails fast and bypasses subsequent results",
+      "Promise.allSettled throws unhandled rejections if any promise fails",
+      "Promise.allSettled runs faster than Promise.all",
+      "There is no functional difference in error recovery"
+    ],
+    "correctAnswer": "Promise.allSettled ensures collection of all outcomes even if failures occur, whereas Promise.all fails fast and bypasses subsequent results",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

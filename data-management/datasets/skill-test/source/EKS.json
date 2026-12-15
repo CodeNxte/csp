@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "EKS",
+    "question": "What does AWS EKS stand for?",
+    "options": [
+      "Elastic Kubernetes Service",
+      "Elastic Key Store",
+      "Elastic Kernel System",
+      "Elastic Kubernetes Solution"
+    ],
+    "correctAnswer": "Elastic Kubernetes Service",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which tool is commonly used to interact with an EKS cluster from the command line?",
+    "options": [
+      "kubectl",
+      "docker",
+      "terraform",
+      "ansible"
+    ],
+    "correctAnswer": "kubectl",
+    "topic": "Cluster Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Who manages the EKS control plane?",
+    "options": [
+      "AWS",
+      "The user",
+      "Third-party vendor",
+      "Kubernetes community"
+    ],
+    "correctAnswer": "AWS",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which AWS service is commonly used for managing worker nodes in an EKS cluster?",
+    "options": [
+      "Amazon EC2",
+      "AWS Lambda",
+      "Amazon RDS",
+      "Amazon S3"
+    ],
+    "correctAnswer": "Amazon EC2",
+    "topic": "Compute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the name of the serverless compute option for EKS?",
+    "options": [
+      "AWS Fargate",
+      "AWS Lambda",
+      "Amazon ECS",
+      "AWS Batch"
+    ],
+    "correctAnswer": "AWS Fargate",
+    "topic": "Compute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which command is used to update the kubeconfig file for an EKS cluster?",
+    "options": [
+      "aws eks update-kubeconfig",
+      "aws ecs update-cluster",
+      "kubectl update-config",
+      "eksctl update-kubeconfig"
+    ],
+    "correctAnswer": "aws eks update-kubeconfig",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the CLI utility specifically created by Weaveworks and AWS for managing EKS clusters?",
+    "options": [
+      "eksctl",
+      "ekscmd",
+      "awsectl",
+      "kops"
+    ],
+    "correctAnswer": "eksctl",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which AWS resource is required to provision an EKS cluster?",
+    "options": [
+      "IAM Role",
+      "S3 Bucket",
+      "DynamoDB Table",
+      "SNS Topic"
+    ],
+    "correctAnswer": "IAM Role",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What type of storage is commonly attached to EKS worker nodes for persistent data?",
+    "options": [
+      "Amazon EBS",
+      "Amazon Glacier",
+      "AWS Snowball",
+      "Amazon CloudFront"
+    ],
+    "correctAnswer": "Amazon EBS",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which networking plugin is used by default in EKS for pod networking?",
+    "options": [
+      "Amazon VPC CNI",
+      "Flannel",
+      "Calico",
+      "Weave Net"
+    ],
+    "correctAnswer": "Amazon VPC CNI",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How can you view the status of nodes in an EKS cluster?",
+    "options": [
+      "kubectl get nodes",
+      "aws ec2 describe-nodes",
+      "eks get nodes",
+      "docker ps"
+    ],
+    "correctAnswer": "kubectl get nodes",
+    "topic": "Cluster Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which of the following is an official AWS managed Kubernetes add-on?",
+    "options": [
+      "CoreDNS",
+      "Nginx Ingress",
+      "Prometheus",
+      "Cert-Manager"
+    ],
+    "correctAnswer": "CoreDNS",
+    "topic": "Add-ons",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which AWS console section is primarily used to monitor EKS cluster health?",
+    "options": [
+      "Amazon EKS Console",
+      "Amazon EC2 Console",
+      "AWS IAM Console",
+      "Amazon S3 Console"
+    ],
+    "correctAnswer": "Amazon EKS Console",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the file format predominantly used to define Kubernetes resources in EKS?",
+    "options": [
+      "YAML",
+      "XML",
+      "CSV",
+      "JSON"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Can you run Windows-based containers on Amazon EKS?",
+    "options": [
+      "Yes",
+      "No",
+      "Only with Fargate",
+      "Only on bare metal"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Compute",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which AWS IAM feature allows pods in an EKS cluster to securely access AWS services without storing credentials?",
+    "options": [
+      "IAM roles for service accounts (IRSA)",
+      "Instance Profiles",
+      "Access Keys",
+      "Security Groups"
+    ],
+    "correctAnswer": "IAM roles for service accounts (IRSA)",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the purpose of the Amazon VPC CNI plugin in EKS?",
+    "options": [
+      "Assigns VPC IP addresses to Kubernetes pods",
+      "Manages VPC routing tables",
+      "Encrypts inter-pod traffic",
+      "Balances load across availability zones"
+    ],
+    "correctAnswer": "Assigns VPC IP addresses to Kubernetes pods",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How do Managed Node Groups differ from self-managed node groups in EKS?",
+    "options": [
+      "AWS automates updates and scaling for Managed Node Groups",
+      "Self-managed node groups run on Fargate",
+      "Managed node groups cannot use GPU instances",
+      "Self-managed groups do not require EC2 instances"
+    ],
+    "correctAnswer": "AWS automates updates and scaling for Managed Node Groups",
+    "topic": "Compute",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which command-line tool is used for installing and managing charts in an EKS cluster?",
+    "options": [
+      "Helm",
+      "Kustomize",
+      "Pip",
+      "NPM"
+    ],
+    "correctAnswer": "Helm",
+    "topic": "Package Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the maximum number of security groups that can be attached to a pod when using security groups for pods in EKS?",
+    "options": [
+      "Up to the VPC limit",
+      "1",
+      "Unlimited",
+      "10"
+    ],
+    "correctAnswer": "Up to the VPC limit",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which AWS service is integrated with EKS to provide managed log collection for cluster control plane logs?",
+    "options": [
+      "Amazon CloudWatch Logs",
+      "AWS CloudTrail",
+      "AWS Shield",
+      "Amazon S3"
+    ],
+    "correctAnswer": "Amazon CloudWatch Logs",
+    "topic": "Monitoring",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How are Kubernetes secrets encrypted at rest by default in a newly created EKS cluster?",
+    "options": [
+      "Using AWS KMS with an AWS managed key",
+      "Base64 encoded only",
+      "Using customer-provided certificates",
+      "Unencrypted in etcd"
+    ],
+    "correctAnswer": "Using AWS KMS with an AWS managed key",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the primary function of AWS Load Balancer Controller in EKS?",
+    "options": [
+      "Manages AWS ALB and NLB resources for Kubernetes services and ingresses",
+      "Replaces kube-proxy entirely",
+      "Manages internal pod-to-pod routing",
+      "Provides cluster autoscaling"
+    ],
+    "correctAnswer": "Manages AWS ALB and NLB resources for Kubernetes services and ingresses",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which open-source autoscaler is commonly used with EKS to scale EC2 worker nodes based on pending pod resource requests?",
+    "options": [
+      "Cluster Autoscaler",
+      "Horizontal Pod Autoscaler",
+      "Vertical Pod Autoscaler",
+      "KEDA"
+    ],
+    "correctAnswer": "Cluster Autoscaler",
+    "topic": "Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is Amazon EKS Distro (EKS-D)?",
+    "options": [
+      "A Kubernetes distribution based on EKS used to create reliable clusters anywhere",
+      "A cloud-only managed service",
+      "A proprietary AWS operating system",
+      "A container image registry"
+    ],
+    "correctAnswer": "A Kubernetes distribution based on EKS used to create reliable clusters anywhere",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which AWS service provides the Container Storage Interface (CSI) driver for provisioning Amazon EBS volumes in EKS?",
+    "options": [
+      "Amazon EBS CSI driver",
+      "AWS Storage Gateway",
+      "Amazon EFS CSI driver",
+      "AWS Backup"
+    ],
+    "correctAnswer": "Amazon EBS CSI driver",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How can you restrict network traffic between specific pods inside an EKS cluster?",
+    "options": [
+      "Kubernetes NetworkPolicies",
+      "AWS Security Groups",
+      "AWS WAF",
+      "VPC Route Tables"
+    ],
+    "correctAnswer": "Kubernetes NetworkPolicies",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the purpose of Karpenter in the context of EKS?",
+    "options": [
+      "A flexible, high-performance Kubernetes cluster autoscaler built by AWS",
+      "A container vulnerability scanner",
+      "A persistent storage provisioner",
+      "A service mesh implementation"
+    ],
+    "correctAnswer": "A flexible, high-performance Kubernetes cluster autoscaler built by AWS",
+    "topic": "Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which IAM entity maps Kubernetes RBAC users/groups to AWS IAM roles for authentication in EKS?",
+    "options": [
+      "aws-auth ConfigMap",
+      "kube-system Secret",
+      "cluster-role-binding",
+      "aws-iam-identity-provider"
+    ],
+    "correctAnswer": "aws-auth ConfigMap",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is an EKS Add-on?",
+    "options": [
+      "Software that provides operational capabilities like CNI, CoreDNS, and kube-proxy, managed by AWS",
+      "A third-party monitoring dashboard",
+      "An optional EC2 instance type",
+      "An external DNS provider"
+    ],
+    "correctAnswer": "Software that provides operational capabilities like CNI, CoreDNS, and kube-proxy, managed by AWS",
+    "topic": "Add-ons",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "When configuring Amazon EKS with private cluster endpoints, how does kubectl traffic reach the control plane API server?",
+    "options": [
+      "Through interface VPC endpoints (AWS PrivateLink) inside the VPC",
+      "Through a public internet gateway",
+      "Via a NAT gateway only",
+      "Through an S3 VPC endpoint"
+    ],
+    "correctAnswer": "Through interface VPC endpoints (AWS PrivateLink) inside the VPC",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What happens to the ENI (Elastic Network Interface) allocation limit per EC2 instance when increasing the number of IP addresses assigned to pods using custom networking in Amazon VPC CNI?",
+    "options": [
+      "Secondary IPs are allocated to existing ENIs or new trunking ENIs are used based on prefix delegation",
+      "ENI limits are bypassed entirely",
+      "The instance must be restarted to detach interfaces",
+      "Only primary private IPs can be used for pods"
+    ],
+    "correctAnswer": "Secondary IPs are allocated to existing ENIs or new trunking ENIs are used based on prefix delegation",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How does IAM roles for service accounts (IRSA) cryptographically prove a pod's identity to AWS STS?",
+    "options": [
+      "By injecting a projected service account token that is signed by the cluster's OIDC issuer",
+      "By passing the ec2 instance metadata token",
+      "By reading the AWS credentials file from a shared volume",
+      "By using a mutual TLS certificate signed by AWS Certificate Manager"
+    ],
+    "correctAnswer": "By injecting a projected service account token that is signed by the cluster's OIDC issuer",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which mechanism does Karpenter use to provision EC2 instances faster than the standard Kubernetes Cluster Autoscaler?",
+    "options": [
+      "Direct integration with AWS EC2 Fleet and CreateFleet APIs, bypassing node group abstractions",
+      "Pre-warming a fixed pool of EC2 instances",
+      "Using AWS Lambda functions to spin up infrastructure",
+      "Leveraging AWS Auto Scaling Groups directly with custom launch templates"
+    ],
+    "correctAnswer": "Direct integration with AWS EC2 Fleet and CreateFleet APIs, bypassing node group abstractions",
+    "topic": "Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is a prerequisite requirement when enabling envelope encryption of Kubernetes secrets with a customer-managed KMS key on an existing EKS cluster?",
+    "options": [
+      "The cluster must have an active OIDC provider and the IAM principal performing the update must have KMS permissions",
+      "The cluster must be restarted using a rolling update strategy",
+      "All existing secrets must be manually deleted and recreated",
+      "The control plane must be downgraded to version 1.15"
+    ],
+    "correctAnswer": "The cluster must have an active OIDC provider and the IAM principal performing the update must have KMS permissions",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "When troubleshooting a pod that is stuck in 'ContainerCreating' with a Multi-Attach error for an Amazon EBS volume, what is the most likely root cause?",
+    "options": [
+      "An EBS volume configured as 'RWO' (ReadWriteOnce) is requested by multiple pods scheduled across different nodes simultaneously",
+      "The EBS volume has reached its maximum IOPS limit",
+      "The AWS EBS CSI driver pod has crashed on the worker node",
+      "The underlying EC2 instance does not have IAM permissions to describe volumes"
+    ],
+    "correctAnswer": "An EBS volume configured as 'RWO' (ReadWriteOnce) is requested by multiple pods scheduled across different nodes simultaneously",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How does Amazon EKS support multi-architecture container images (e.g., AMD64 and ARM64/Graviton) within the same cluster?",
+    "options": [
+      "By using multi-architecture manifests/lists in the container registry and configuring worker node groups with different CPU architectures alongside node selectors or taints/tolerations",
+      "By automatically translating instruction sets on the fly in the EKS control plane",
+      "By using emulation layers inside the kubelet runtime",
+      "By deploying AWS Lambda extensions on x86 nodes"
+    ],
+    "correctAnswer": "By using multi-architecture manifests/lists in the container registry and configuring worker node groups with different CPU architectures alongside node selectors or taints/tolerations",
+    "topic": "Compute",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the function of the `aws-node` daemonset in an EKS cluster?",
+    "options": [
+      "Manages the assignment of AWS VPC IP addresses to Kubernetes pods via the Amazon VPC CNI plugin",
+      "Monitors node CPU and memory utilization for CloudWatch",
+      "Proxies incoming traffic to Kubernetes services",
+      "Handles DNS resolution within the cluster"
+    ],
+    "correctAnswer": "Manages the assignment of AWS VPC IP addresses to Kubernetes pods via the Amazon VPC CNI plugin",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "In an EKS cluster utilizing AWS Transit Gateway, why might cross-VPC pod communication fail when using the default Amazon VPC CNI?",
+    "options": [
+      "Because pod IPs are routable only within the local VPC CIDR unless secondary CIDRs or proper route table propagations and source destination checks are disabled",
+      "Because Transit Gateway does not support Kubernetes traffic",
+      "Because kube-proxy drops packets destined for other VPCs",
+      "Because security groups automatically block inter-VPC traffic"
+    ],
+    "correctAnswer": "Because pod IPs are routable only within the local VPC CIDR unless secondary CIDRs or proper route table propagations and source destination checks are disabled",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How do you configure EKS managed node groups to use custom AMIs built with HashiCorp Packer?",
+    "options": [
+      "By specifying a custom launch template that references the custom AMI ID when creating or updating the managed node group",
+      "By replacing the default kubelet binary on existing nodes",
+      "By uploading the AMI directly to the EKS control plane console",
+      "By modifying the aws-auth ConfigMap with AMI identifiers"
+    ],
+    "correctAnswer": "By specifying a custom launch template that references the custom AMI ID when creating or updating the managed node group",
+    "topic": "Compute",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is the purpose of the EKS Pod Identity Agent add-on compared to traditional IRSA?",
+    "options": [
+      "It simplifies credential delivery to pods using an agent running on the node, eliminating the need to manage OIDC thumbprints and trust policies for every service account",
+      "It completely replaces Kubernetes service accounts with AWS IAM users",
+      "It encrypts container root file systems using KMS",
+      "It accelerates pod startup times by caching Docker layers"
+    ],
+    "correctAnswer": "It simplifies credential delivery to pods using an agent running on the node, eliminating the need to manage OIDC thumbprints and trust policies for every service account",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "When performing an in-place Kubernetes version upgrade on an EKS cluster control plane, what happens to the worker nodes?",
+    "options": [
+      "Worker nodes continue running workloads, but they should be updated to match the control plane version following the Kubernetes skew policy",
+      "Worker nodes are automatically deleted and recreated by AWS",
+      "Worker nodes stop accepting new traffic until manually rebooted",
+      "Worker nodes automatically upgrade their kubelet version without restarting"
+    ],
+    "correctAnswer": "Worker nodes continue running workloads, but they should be updated to match the control plane version following the Kubernetes skew policy",
+    "topic": "Cluster Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "Which component is responsible for translating Kubernetes Ingress resources into AWS Application Load Balancer (ALB) rules when using the AWS Load Balancer Controller?",
+    "options": [
+      "A custom controller binary running inside a pod that watches the Kubernetes API server for Ingress objects",
+      "The Amazon EKS control plane API server natively",
+      "The AWS VPC CNI plugin",
+      "The kube-dns service"
+    ],
+    "correctAnswer": "A custom controller binary running inside a pod that watches the Kubernetes API server for Ingress objects",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "How can you ensure that critical system pods (like CoreDNS or aws-node) are never evicted during node pressure or cluster scale-in events?",
+    "options": [
+      "By setting appropriate PriorityClasses with high priority values and configuring system-cluster-critical namespaces",
+      "By adding resource limits that exceed the node capacity",
+      "By disabling the kubelet garbage collector globally",
+      "By deploying them exclusively on AWS Fargate profiles"
+    ],
+    "correctAnswer": "By setting appropriate PriorityClasses with high priority values and configuring system-cluster-critical namespaces",
+    "topic": "Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EKS",
+    "question": "What is a key architectural limitation when running stateful workloads requiring high IOPS and low latency on Amazon EBS with EKS?",
+    "options": [
+      "EBS volume performance is bound by the EBS-optimized limits and maximum attachment limits of the specific EC2 instance type hosting the pod",
+      "EBS volumes cannot be detached once attached to a pod",
+      "EBS storage is restricted to ReadOnlyMany access modes exclusively",
+      "EBS data cannot be encrypted when used with Kubernetes"
+    ],
+    "correctAnswer": "EBS volume performance is bound by the EBS-optimized limits and maximum attachment limits of the specific EC2 instance type hosting the pod",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

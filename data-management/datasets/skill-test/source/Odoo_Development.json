@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the file extension used for Odoo XML data and view files?",
+    "options": [
+      ".xml",
+      ".odoo",
+      ".view",
+      ".orm"
+    ],
+    "correctAnswer": ".xml",
+    "topic": "XML Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which Python decorator is commonly used to define a computed field in Odoo?",
+    "options": [
+      "@api.depends",
+      "@api.compute",
+      "@api.onchange",
+      "@api.constrains"
+    ],
+    "correctAnswer": "@api.depends",
+    "topic": "ORM API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the standard command to initialize a new Odoo module structure using scaffolding?",
+    "options": [
+      "odoo scaffold",
+      "odoo-bin create",
+      "python odoo.py scaffold",
+      "odoo-bin scaffold"
+    ],
+    "correctAnswer": "odoo-bin scaffold",
+    "topic": "CLI Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which file defines the metadata, dependencies, and manifest data of an Odoo module?",
+    "options": [
+      "__init__.py",
+      "__manifest__.py",
+      "setup.py",
+      "config.json"
+    ],
+    "correctAnswer": "__manifest__.py",
+    "topic": "Module Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which Odoo model type is stored as a physical table in the database?",
+    "options": [
+      "TransientModel",
+      "AbstractModel",
+      "Model",
+      "VirtualModel"
+    ],
+    "correctAnswer": "Model",
+    "topic": "ORM Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which field type is used to store binary data like images or files in Odoo?",
+    "options": [
+      "Char",
+      "Text",
+      "Binary",
+      "File"
+    ],
+    "correctAnswer": "Binary",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the base class for wizard models in Odoo?",
+    "options": [
+      "odoo.models.Model",
+      "odoo.models.TransientModel",
+      "odoo.models.AbstractModel",
+      "odoo.models.WizardModel"
+    ],
+    "correctAnswer": "odoo.models.TransientModel",
+    "topic": "ORM Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which XML tag is used to inherit and modify an existing view in Odoo?",
+    "options": [
+      "<record>",
+      "<field>",
+      "<xpath>",
+      "<inherit>"
+    ],
+    "correctAnswer": "<xpath>",
+    "topic": "XML Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which method is called when an Odoo module is installed or upgraded?",
+    "options": [
+      "init_hook",
+      "post_load",
+      "uninstall_hook",
+      "There is no hook, handled automatically"
+    ],
+    "correctAnswer": "init_hook",
+    "topic": "Module Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the primary purpose of the '__init__.py' file inside an Odoo module directory?",
+    "options": [
+      "To configure module dependencies",
+      "To import Python submodules and packages",
+      "To define database tables",
+      "To declare view inheritance"
+    ],
+    "correctAnswer": "To import Python submodules and packages",
+    "topic": "Module Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which Odoo ORM method is used to search for records matching a specific domain?",
+    "options": [
+      "search()",
+      "find()",
+      "filter()",
+      "select()"
+    ],
+    "correctAnswer": "search()",
+    "topic": "ORM Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the XML attribute used in tree/list views to make a column editable inline?",
+    "options": [
+      "editable=\"top\"",
+      "inline=\"1\"",
+      "can_edit=\"True\"",
+      "mode=\"edit\""
+    ],
+    "correctAnswer": "editable=\"top\"",
+    "topic": "XML Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which command-line option is used to update a specific Odoo module?",
+    "options": [
+      "-u",
+      "--update",
+      "-d",
+      "--database"
+    ],
+    "correctAnswer": "-u",
+    "topic": "CLI Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which field attribute is used to make a field read-only in form views?",
+    "options": [
+      "disabled=\"1\"",
+      "readonly=\"1\"",
+      "write_access=\"false\"",
+      "editable=\"false\""
+    ],
+    "correctAnswer": "readonly=\"1\"",
+    "topic": "XML Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What does ORM stand for in the context of Odoo development?",
+    "options": [
+      "Object Relational Mapping",
+      "Online Resource Management",
+      "Operational Route Model",
+      "Object Record Manager"
+    ],
+    "correctAnswer": "Object Relational Mapping",
+    "topic": "ORM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which decorator is used to trigger client-side field updates when another field changes?",
+    "options": [
+      "@api.depends",
+      "@api.onchange",
+      "@api.constrains",
+      "@api.model"
+    ],
+    "correctAnswer": "@api.onchange",
+    "topic": "ORM API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which field type is used to establish a many-to-one relationship in Odoo?",
+    "options": [
+      "fields.Many2Many",
+      "fields.One2Many",
+      "fields.Many2One",
+      "fields.ForeignKey"
+    ],
+    "correctAnswer": "fields.Many2One",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the default table name prefix for custom Odoo models unless overridden?",
+    "options": [
+      "odoo_",
+      "base_",
+      "It uses the module name combined with model name",
+      "public_"
+    ],
+    "correctAnswer": "It uses the module name combined with model name",
+    "topic": "ORM Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which configuration file parameter specifies the path to custom Odoo addons directories?",
+    "options": [
+      "addons_path",
+      "modules_dir",
+      "plugin_path",
+      "custom_path"
+    ],
+    "correctAnswer": "addons_path",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which XML element defines an action that opens a view or window in Odoo?",
+    "options": [
+      "<record id=\"...\" model=\"ir.actions.act_window\">",
+      "<action id=\"...\">",
+      "<window id=\"...\">",
+      "<menuitem id=\"...\">"
+    ],
+    "correctAnswer": "<record id=\"...\" model=\"ir.actions.act_window\">",
+    "topic": "XML Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the 'name' attribute on an Odoo model definition (e.g., _name = 'res.partner')?",
+    "options": [
+      "Defines the Python class name",
+      "Defines the unique identifier for the model in the Odoo registry",
+      "Defines the PostgreSQL table name directly without prefix",
+      "Defines the user-friendly label of the model"
+    ],
+    "correctAnswer": "Defines the unique identifier for the model in the Odoo registry",
+    "topic": "ORM Models",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which decorator is used to enforce validation constraints on model fields in Odoo?",
+    "options": [
+      "@api.validate",
+      "@api.constrains",
+      "@api.check",
+      "@api.rule"
+    ],
+    "correctAnswer": "@api.constrains",
+    "topic": "ORM API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which method is used to create a new record in an Odoo model?",
+    "options": [
+      "add()",
+      "insert()",
+      "create()",
+      "new()"
+    ],
+    "correctAnswer": "create()",
+    "topic": "ORM Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What template engine does Odoo use for rendering QWeb reports and web pages?",
+    "options": [
+      "Jinja2",
+      "QWeb",
+      "Mako",
+      "Blade"
+    ],
+    "correctAnswer": "QWeb",
+    "topic": "QWeb",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which XML tag is used to create top-level menu items or submenus in Odoo?",
+    "options": [
+      "<menu>",
+      "<menuitem>",
+      "<item>",
+      "<nav>"
+    ],
+    "correctAnswer": "<menuitem>",
+    "topic": "XML Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What does the 'self.env' object represent in Odoo Python code?",
+    "options": [
+      "The environment containing context, user, and cursor",
+      "The operating system environment variables",
+      "The current browser window session",
+      "The database connection pool only"
+    ],
+    "correctAnswer": "The environment containing context, user, and cursor",
+    "topic": "ORM API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which Odoo ORM method is used to delete records?",
+    "options": [
+      "remove()",
+      "drop()",
+      "unlink()",
+      "delete()"
+    ],
+    "correctAnswer": "unlink()",
+    "topic": "ORM Methods",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which field attribute sets a default value for a field when creating a new record?",
+    "options": [
+      "default",
+      "initial",
+      "value",
+      "fallback"
+    ],
+    "correctAnswer": "default",
+    "topic": "Field Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which log level is typically used for general informational messages in Odoo?",
+    "options": [
+      "DEBUG",
+      "INFO",
+      "WARNING",
+      "CRITICAL"
+    ],
+    "correctAnswer": "INFO",
+    "topic": "Logging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the primary tool used for testing Odoo modules via command line?",
+    "options": [
+      "pytest",
+      "unittest",
+      "odoo-bin --test-enable",
+      "odoo-test"
+    ],
+    "correctAnswer": "odoo-bin --test-enable",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you define a computed field that needs to be stored directly in the database?",
+    "options": [
+      "fields.Char(compute='_compute_val', store=True)",
+      "fields.Char(compute='_compute_val', database=True)",
+      "fields.Char(compute='_compute_val', persist=True)",
+      "fields.Char(compute='_compute_val', save=True)"
+    ],
+    "correctAnswer": "fields.Char(compute='_compute_val', store=True)",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the 'context' dictionary in Odoo ORM calls?",
+    "options": [
+      "To pass session parameters like language, timezone, and default values across method calls",
+      "To store permanent database logs",
+      "To configure server port settings",
+      "To map user permissions directly"
+    ],
+    "correctAnswer": "To pass session parameters like language, timezone, and default values across method calls",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you extend an existing Odoo model without modifying its source code (Model Delegation/Inheritance)?",
+    "options": [
+      "_inherit = ['existing.model']",
+      "_inherits = {'existing.model': 'field_id'}",
+      "_extends = 'existing.model'",
+      "_parent = 'existing.model'"
+    ],
+    "correctAnswer": "_inherit = ['existing.model']",
+    "topic": "ORM Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the correct syntax for an Odoo search domain checking if a field equals a value OR is false?",
+    "options": [
+      "['|', ('field', '=', value), ('field', '=', False)]",
+      "[('field', 'in', (value, False))]",
+      "Both A and B are valid",
+      "['&', ('field', '=', value), ('field', '=', False)]"
+    ],
+    "correctAnswer": "Both A and B are valid",
+    "topic": "ORM Methods",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which method should be overridden on a TransientModel wizard to close the wizard window and return an action?",
+    "options": [
+      "action_done()",
+      "button_close()",
+      "Any custom method returning a window action dictionary",
+      "close_dialog()"
+    ],
+    "correctAnswer": "Any custom method returning a window action dictionary",
+    "topic": "ORM Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the difference between 'sudo()' and 'with_user()' in Odoo ORM environments?",
+    "options": [
+      "sudo() bypasses security rules entirely using the Superuser (UID 1), while with_user() runs actions as a specific user ID",
+      "sudo() only changes the language, while with_user() changes permissions",
+      "There is no difference; they are aliases",
+      "sudo() runs queries asynchronously, while with_user() runs synchronously"
+    ],
+    "correctAnswer": "sudo() bypasses security rules entirely using the Superuser (UID 1), while with_user() runs actions as a specific user ID",
+    "topic": "Security & ORM",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you define a domain on a Many2one field in an XML form view to filter selectable records based on another field?",
+    "options": [
+      "domain=\"[('partner_id', '=', partner_id)]\"",
+      "filter=\"[('partner_id', '=', partner_id)]\"",
+      "attrs=\"{'domain': [('partner_id', '=', partner_id)]}\"",
+      "context=\"{'domain': [('partner_id', '=', partner_id)]}\""
+    ],
+    "correctAnswer": "domain=\"[('partner_id', '=', partner_id)]\"",
+    "topic": "XML Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What does the 'inverse' function parameter do in a computed field?",
+    "options": [
+      "Allows setting values on the computed field, writing back the values to related fields",
+      "Automatically reverses the order of records",
+      "Inverts boolean values stored in the database",
+      "Deletes records when the computed value changes"
+    ],
+    "correctAnswer": "Allows setting values on the computed field, writing back the values to related fields",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "In Odoo security access control, where are model-level access rights (Read, Write, Create, Unlink) defined?",
+    "options": [
+      "ir.model.access.csv",
+      "res.groups.xml",
+      "__manifest__.py",
+      "security.rules"
+    ],
+    "correctAnswer": "ir.model.access.csv",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you reference an XML ID from another module in your data/view XML files?",
+    "options": [
+      "module_name.xml_id",
+      "ref('module_name.xml_id')",
+      "id='module_name.xml_id'",
+      "external('module_name.xml_id')"
+    ],
+    "correctAnswer": "module_name.xml_id",
+    "topic": "XML Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the 'search' parameter in a computed field definition?",
+    "options": [
+      "To define a custom search method for finding records based on the computed field's value",
+      "To automatically index the database column",
+      "To search for related models via Many2one",
+      "To trigger re-computation on search operations"
+    ],
+    "correctAnswer": "To define a custom search method for finding records based on the computed field's value",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How can you execute raw SQL queries securely in Odoo bypassing the ORM?",
+    "options": [
+      "self.env.cr.execute(\"SELECT ...\")",
+      "self.env.db.query(\"SELECT ...\")",
+      "self.execute_sql(\"SELECT ...\")",
+      "odoo.sql.query(\"SELECT ...\")"
+    ],
+    "correctAnswer": "self.env.cr.execute(\"SELECT ...\")",
+    "topic": "Database Cursor",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the function of record rules ('ir.rule') in Odoo?",
+    "options": [
+      "To restrict record access dynamically using domains based on user groups",
+      "To validate field inputs before saving",
+      "To set default values for specific records",
+      "To automate recurring scheduled actions"
+    ],
+    "correctAnswer": "To restrict record access dynamically using domains based on user groups",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What does the 'lazy=True' parameter do when defined on a Many2one or relational field?",
+    "options": [
+      "Defers fetching field values until explicitly accessed, improving performance",
+      "Loads records asynchronously in the background",
+      "Makes the field optional in form views",
+      "Prevents lazy users from modifying the field"
+    ],
+    "correctAnswer": "Defers fetching field values until explicitly accessed, improving performance",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you write a unit test in Odoo that commits transactions or tests transactional integrity?",
+    "options": [
+      "Inherit from odoo.tests.TransactionCase",
+      "Inherit from unittest.TestCase and call self.commit()",
+      "Use the @odoo.tests.commit decorator",
+      "Inherit from odoo.tests.HttpCase"
+    ],
+    "correctAnswer": "Inherit from odoo.tests.TransactionCase",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the 'groups_id' attribute on menu items or fields?",
+    "options": [
+      "To restrict visibility of the menu or field to users belonging to specific security groups",
+      "To assign multiple models to a security group",
+      "To group records in list views",
+      "To create automatic user groups"
+    ],
+    "correctAnswer": "To restrict visibility of the menu or field to users belonging to specific security groups",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Which XML tag in view inheritance allows you to replace an entire matched element rather than modifying its children?",
+    "options": [
+      "<xpath expr=\"...\" position=\"replace\">",
+      "<xpath expr=\"...\" position=\"swap\">",
+      "<field name=\"...\" overwrite=\"1\">",
+      "<replace expr=\"...\">"
+    ],
+    "correctAnswer": "<xpath expr=\"...\" position=\"replace\">",
+    "topic": "XML Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What does the 'context' dictionary key 'active_id' represent when passed to a window action or wizard?",
+    "options": [
+      "The ID of the currently selected record where the action was invoked",
+      "The ID of the currently logged-in user",
+      "The ID of the active module",
+      "The ID of the active database table"
+    ],
+    "correctAnswer": "The ID of the currently selected record where the action was invoked",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you define a scheduled action (Cron job) in Odoo XML data files?",
+    "options": [
+      "Using model 'ir.cron'",
+      "Using model 'ir.job'",
+      "Using model 'base.cron'",
+      "Using model 'ir.schedule'"
+    ],
+    "correctAnswer": "Using model 'ir.cron'",
+    "topic": "Scheduled Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the 'ondelete' parameter in relational fields (Many2one)?",
+    "options": [
+      "Defines database behavior (cascade, set null, restrict) when the referenced record is deleted",
+      "Deletes dependent records automatically in Python",
+      "Triggers a warning message before deletion",
+      "Clears the cache when records are unlinked"
+    ],
+    "correctAnswer": "Defines database behavior (cascade, set null, restrict) when the referenced record is deleted",
+    "topic": "Field Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you retrieve a record from an XML ID programmatically in Python?",
+    "options": [
+      "self.env.ref('module.xml_id')",
+      "self.env['ir.model.data'].get_record('module.xml_id')",
+      "self.env.get_by_xml_id('module.xml_id')",
+      "self.env.browse_xml('module.xml_id')"
+    ],
+    "correctAnswer": "self.env.ref('module.xml_id')",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the difference between 'name' and 'string' attributes when defining fields in Odoo?",
+    "options": [
+      "'name' is the Python attribute name used in code, while 'string' is the human-readable label displayed in UI views",
+      "'name' is the database table name, while 'string' is the record name",
+      "They are completely interchangeable",
+      "'string' is used for translations, 'name' is internal only"
+    ],
+    "correctAnswer": "'name' is the Python attribute name used in code, while 'string' is the human-readable label displayed in UI views",
+    "topic": "Field Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you trigger an onchange method based on changes inside a One2many or Many2many line item field?",
+    "options": [
+      "Using '@api.onchange('line_ids.field_name')'",
+      "Using '@api.depends('line_ids')'",
+      "Using '@api.onchange('line_ids')'",
+      "Line items cannot trigger onchange"
+    ],
+    "correctAnswer": "Using '@api.onchange('line_ids.field_name')'",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the 'track_visibility' or 'tracking=True' attribute on model fields?",
+    "options": [
+      "Automatically logs field value changes in the chatter (mail.thread)",
+      "Tracks user GPS locations during record edits",
+      "Tracks execution time for performance monitoring",
+      "Audits database queries"
+    ],
+    "correctAnswer": "Automatically logs field value changes in the chatter (mail.thread)",
+    "topic": "Mail Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the correct way to write a multi-company record rule domain in Odoo?",
+    "options": [
+      "['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]",
+      "[('company_id', '=', user.company_id.id)]",
+      "['&', ('company_id', '!=', False)]",
+      "Multi-company is handled automatically without record rules"
+    ],
+    "correctAnswer": "['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you add custom CSS or JavaScript assets to the Odoo web backend?",
+    "options": [
+      "By registering them in the manifest under 'assets' key using bundles",
+      "By putting them in static/src folder and linking them via HTML header tags in views",
+      "By saving them in the ir.attachment model directly",
+      "By placing them in the controllers directory"
+    ],
+    "correctAnswer": "By registering them in the manifest under 'assets' key using bundles",
+    "topic": "Web Assets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the 'copy=False' parameter on a model field definition?",
+    "options": [
+      "Prevents the field value from being duplicated when a record is copied/duplicated in Odoo",
+      "Disables database replication for this column",
+      "Stops the field from being exported to CSV",
+      "Prevents data binding across companies"
+    ],
+    "correctAnswer": "Prevents the field value from being duplicated when a record is copied/duplicated in Odoo",
+    "topic": "ORM API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the role of the 'ir.actions.server' model in Odoo?",
+    "options": [
+      "To define server actions executed via UI buttons, automated actions, or rules (Python code, multi-actions, etc.)",
+      "To configure the main web server port",
+      "To manage worker processes",
+      "To restart the Odoo service remotely"
+    ],
+    "correctAnswer": "To define server actions executed via UI buttons, automated actions, or rules (Python code, multi-actions, etc.)",
+    "topic": "Server Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you handle translatable fields in Odoo models?",
+    "options": [
+      "Using fields.Char(translate=True)",
+      "Using fields.Text(multilang=True)",
+      "Using a separate translation model",
+      "Translations are handled automatically for all fields"
+    ],
+    "correctAnswer": "Using fields.Char(translate=True)",
+    "topic": "Internationalization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "Explain how Odoo's ORM method `read_group()` functions.",
+    "options": [
+      "It performs an SQL GROUP BY aggregation and returns summarized dictionary records with counts and sums",
+      "It reads records grouped by user permissions",
+      "It fetches records in batches for pagination",
+      "It groups model views by category"
+    ],
+    "correctAnswer": "It performs an SQL GROUP BY aggregation and returns summarized dictionary records with counts and sums",
+    "topic": "ORM Methods",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What mechanism does Odoo use to ensure cache consistency across multiple worker processes in a clustered environment?",
+    "options": [
+      "Registry invalidation signals through the database (NOTIFY/LISTEN or registry version checks)",
+      "Shared Redis memory store",
+      "File-based locking mechanisms",
+      "Round-robin cache synchronization"
+    ],
+    "correctAnswer": "Registry invalidation signals through the database (NOTIFY/LISTEN or registry version checks)",
+    "topic": "Architecture & Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How does model inheritance via `_inherits` (delegation) differ from `_inherit` (augmentation)?",
+    "options": [
+      "`_inherits` creates a separate table linked by a Many2one field and delegates fields transparently, whereas `_inherit` merges fields into a single table/class",
+      "`_inherits` is used for wizards while `_inherit` is for base models",
+      "`_inherits` allows multiple inheritance of views",
+      "There is no functional difference, only syntax"
+    ],
+    "correctAnswer": "`_inherits` creates a separate table linked by a Many2one field and delegates fields transparently, whereas `_inherit` merges fields into a single table/class",
+    "topic": "ORM Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "When writing an abstract model (`models.AbstractModel`), what is its primary use case in Odoo?",
+    "options": [
+      "To provide reusable mixin functionality (like mail.thread or portal.mixin) inherited by multiple models without creating its own database table",
+      "To create temporary wizard sessions",
+      "To define abstract views that cannot be rendered",
+      "To act as an interface for external REST APIs"
+    ],
+    "correctAnswer": "To provide reusable mixin functionality (like mail.thread or portal.mixin) inherited by multiple models without creating its own database table",
+    "topic": "ORM Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the `prefetch_fields` attribute or prefetching mechanism in Odoo ORM?",
+    "options": [
+      "To batch-load field values for multiple records in a single SQL query to prevent N+1 query problems",
+      "To preload images into browser memory",
+      "To cache view definitions on server startup",
+      "To precalculate computed fields asynchronously"
+    ],
+    "correctAnswer": "To batch-load field values for multiple records in a single SQL query to prevent N+1 query problems",
+    "topic": "ORM Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you implement a custom Controller in Odoo that handles JSON-RPC or REST API requests with specific CSRF protection rules?",
+    "options": [
+      "Inheriting from `http.Controller` and using `@http.route(..., type='json', auth='user', csrf=False)`",
+      "Using standard Flask/Django route decorators",
+      "Inheriting from `odoo.models.Model` with `@api.route`",
+      "Writing raw WSGI middleware in odoo-bin"
+    ],
+    "correctAnswer": "Inheriting from `http.Controller` and using `@http.route(..., type='json', auth='user', csrf=False)`",
+    "topic": "Controllers & Web",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What happens under the hood when you perform a bulk `write()` on a recordset with thousands of records?",
+    "options": [
+      "Odoo groups SQL UPDATE statements, invalidates cache for modified fields across the recordset, and triggers dependent computes/onchanges",
+      "Odoo iterates through each record calling individual SQL updates one by one without batching",
+      "Odoo drops the table index and recreates it",
+      "It raises a MemoryError if not wrapped in a batch iterator"
+    ],
+    "correctAnswer": "Odoo groups SQL UPDATE statements, invalidates cache for modified fields across the recordset, and triggers dependent computes/onchanges",
+    "topic": "ORM Methods",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the exact purpose of the `flush_model()` and `flush_recordset()` methods in Odoo ORM?",
+    "options": [
+      "To write pending in-memory ORM cache changes to the database so raw SQL queries or database views see consistent data",
+      "To clear the Redis cache completely",
+      "To delete temporary transient model records",
+      "To commit the current database transaction"
+    ],
+    "correctAnswer": "To write pending in-memory ORM cache changes to the database so raw SQL queries or database views see consistent data",
+    "topic": "ORM API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you define a custom SQL constraint (`_sql_constraints`) in an Odoo model?",
+    "options": [
+      "_sql_constraints = [('name_uniq', 'unique(name, company_id)', 'The name must be unique! ')]",
+      "sql_constraints = [('name', 'UNIQUE', 'Error')] as a standard method",
+      "Using PostgreSQL triggers inside Python init hooks",
+      "Using `@api.sql_constraint` decorator on a method"
+    ],
+    "correctAnswer": "_sql_constraints = [('name_uniq', 'unique(name, company_id)', 'The name must be unique! ')]",
+    "topic": "ORM Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the role of `ir.qweb` and how does QWeb compilation work in Odoo?",
+    "options": [
+      "Templates are parsed from XML, compiled into Python bytecode functions stored in cache, and executed for fast rendering",
+      "Templates are interpreted on the fly using regular expressions in JavaScript",
+      "Templates are compiled directly into PostgreSQL stored procedures",
+      "Templates are static HTML files served directly by Nginx"
+    ],
+    "correctAnswer": "Templates are parsed from XML, compiled into Python bytecode functions stored in cache, and executed for fast rendering",
+    "topic": "QWeb",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you write a computed field with a dependent path spanning across multiple relational models (e.g., order lines -> product -> attribute)?",
+    "options": [
+      "@api.depends('order_line_ids.product_id.attribute_ids')",
+      "@api.depends('order_line_ids')",
+      "Computed fields cannot span multiple relations",
+      "@api.depends('order_line_ids', 'product_id', 'attribute_ids')"
+    ],
+    "correctAnswer": "@api.depends('order_line_ids.product_id.attribute_ids')",
+    "topic": "ORM API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the difference between `self.env.cr` and `self.env.registry`?",
+    "options": [
+      "`cr` is the database cursor handle for executing queries, while `registry` holds the container of all models, workflows, and loaded Odoo metadata",
+      "`cr` manages user authentication, while `registry` manages database connections",
+      "They are identical objects representing the database session",
+      "`registry` is only available during module installation"
+    ],
+    "correctAnswer": "`cr` is the database cursor handle for executing queries, while `registry` holds the container of all models, workflows, and loaded Odoo metadata",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you properly override the `create()` method on a model while ensuring batch record creation compatibility?",
+    "options": [
+      "@classmethod def create(cls, vals_list): ... return super().create(vals_list)",
+      "def create(self, vals): ... return super(Model, self).create(vals)",
+      "def create(cls, vals): ... return super().create(vals)",
+      "def create(self, vals_list): ... return super().create(vals_list)"
+    ],
+    "correctAnswer": "@classmethod def create(cls, vals_list): ... return super().create(vals_list)",
+    "topic": "ORM Methods",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the `context` flag `company_dependent=True` when defining fields?",
+    "options": [
+      "It allows the field value to vary depending on the active company set in the environment context",
+      "It makes the field strictly read-only for multi-company users",
+      "It automatically restricts record access to the user's main company",
+      "It links the field to the parent company record"
+    ],
+    "correctAnswer": "It allows the field value to vary depending on the active company set in the environment context",
+    "topic": "Field Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you handle concurrency conflicts (e.g., `psycopg2.OperationalError: could not serialize access`) in Odoo custom modules?",
+    "options": [
+      "By catching the serialization error exception and retrying the transaction block",
+      "By setting database isolation level to READ UNCOMMITTED globally",
+      "By disabling multithreading in Odoo configuration",
+      "Concurrency errors cannot happen in Odoo ORM"
+    ],
+    "correctAnswer": "By catching the serialization error exception and retrying the transaction block",
+    "topic": "Database & Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the function of `ir.property` in Odoo architecture?",
+    "options": [
+      "To store global or company-specific configuration properties and fallback values dynamically linked to fields",
+      "To define CSS properties for QWeb reports",
+      "To validate model field types at runtime",
+      "To manage user session properties"
+    ],
+    "correctAnswer": "To store global or company-specific configuration properties and fallback values dynamically linked to fields",
+    "topic": "ORM",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you extend an existing JavaScript widget or component in Odoo Web (Owl framework)?",
+    "options": [
+      "By patching or extending the component using `patch` from `@web/core/utils/patch`",
+      "By overriding XML templates only",
+      "By subclassing ES5 prototypes",
+      "By modifying Odoo core JS files directly"
+    ],
+    "correctAnswer": "By patching or extending the component using `patch` from `@web/core/utils/patch`",
+    "topic": "Owl Framework",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What does the `groups` attribute on a field definition in Python (e.g., `fields.Char(groups='base.group_system')`) do?",
+    "options": [
+      "Restricts read and write access to the field at the ORM level, hiding it from unauthorized users",
+      "Assigns the field to a user group automatically",
+      "Groups the field values in list views",
+      "Defines access control lists for tables"
+    ],
+    "correctAnswer": "Restricts read and write access to the field at the ORM level, hiding it from unauthorized users",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you execute asynchronous tasks or background jobs in Odoo?",
+    "options": [
+      "Using Odoo queue job frameworks or cron jobs (`ir.cron`), as Odoo does not have a native built-in background worker queue out of the box without modules",
+      "Using Python's `asyncio` event loop directly inside Odoo controllers",
+      "Using Celery integrated natively in core Odoo",
+      "Using `threading.Thread` directly in ORM methods"
+    ],
+    "correctAnswer": "Using Odoo queue job frameworks or cron jobs (`ir.cron`), as Odoo does not have a native built-in background worker queue out of the box without modules",
+    "topic": "Background Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the significance of the `_table` attribute when defined on an Odoo Model?",
+    "options": [
+      "It explicitly specifies the custom database table name for the model instead of the default auto-generated one",
+      "It defines the HTML table structure for list views",
+      "It links the model to an external database view",
+      "It sets the primary key column name"
+    ],
+    "correctAnswer": "It explicitly specifies the custom database table name for the model instead of the default auto-generated one",
+    "topic": "ORM Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you write a Python test case that simulates HTTP requests and web controller testing in Odoo?",
+    "options": [
+      "Inherit from `odoo.tests.HttpCase` and use `self.url_open(...)`",
+      "Inherit from `unittest.TestCase` and use `requests.get(...)`",
+      "Inherit from `odoo.tests.TransactionCase` with `@api.http`",
+      "Use Selenium WebDriver exclusively"
+    ],
+    "correctAnswer": "Inherit from `odoo.tests.HttpCase` and use `self.url_open(...)`",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the exact behavior of `search_read()` in Odoo ORM?",
+    "options": [
+      "It combines `search()` and `read()` in a single optimized RPC call, returning a list of dictionaries with field values",
+      "It reads records and searches for duplicates",
+      "It searches database logs and reads system metrics",
+      "It executes a SQL SELECT query returning recordset objects"
+    ],
+    "correctAnswer": "It combines `search()` and `read()` in a single optimized RPC call, returning a list of dictionaries with field values",
+    "topic": "ORM Methods",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do `inverse` and `compute` interact when a user modifies a computed field value in the user interface?",
+    "options": [
+      "The inverse function is executed, allowing developer code to update the underlying stored fields that drive the computation",
+      "An error is raised unless `store=True` is set",
+      "The ORM automatically recalculates dependencies in reverse order",
+      "The value is saved directly to a temporary table"
+    ],
+    "correctAnswer": "The inverse function is executed, allowing developer code to update the underlying stored fields that drive the computation",
+    "topic": "ORM API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the `odoo.tools.mute_logger` decorator in Odoo unit tests?",
+    "options": [
+      "To suppress expected error or warning log output during test execution, keeping test results clean",
+      "To mute audio output in web client tests",
+      "To disable database logging for performance",
+      "To hide SQL queries from the console"
+    ],
+    "correctAnswer": "To suppress expected error or warning log output during test execution, keeping test results clean",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How does Odoo handle polymorphic relations (relations that can point to multiple different models, like `res.users` or `res.partner`)?",
+    "options": [
+      "Using Reference fields (`fields.Reference`) or Generic Relations (`res.id` + `res.model` pattern)",
+      "Using Many2many fields with multiple tables",
+      "Polymorphic relations are not supported in Odoo",
+      "Using standard Many2one with inheritance"
+    ],
+    "correctAnswer": "Using Reference fields (`fields.Reference`) or Generic Relations (`res.id` + `res.model` pattern)",
+    "topic": "Field Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the role of the `ir.attachment` model in Odoo?",
+    "options": [
+      "To store files, binary data, documents, and web assets either in the databasefilestore or on disk",
+      "To attach email templates to outgoing messages",
+      "To link modules together in the manifest",
+      "To store view inheritance attachments"
+    ],
+    "correctAnswer": "To store files, binary data, documents, and web assets either in the databasefilestore or on disk",
+    "topic": "ORM Models",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you implement custom record-level filtering using `domain` methods in Odoo models instead of static domain tuples?",
+    "options": [
+      "Defining a model method named `_compute_domain_...` or using dynamic domain methods in field definitions",
+      "Using SQL views exclusively",
+      "Writing custom JavaScript filters",
+      "Using `@api.domain` decorator"
+    ],
+    "correctAnswer": "Defining a model method named `_compute_domain_...` or using dynamic domain methods in field definitions",
+    "topic": "ORM API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the difference between `unlink()` and database cascade deletion in Odoo?",
+    "options": [
+      "`unlink()` runs Python override methods, triggers relational cleanups, and checks constraints, whereas a pure SQL CASCADE bypasses Odoo ORM logic",
+      "They are identical in execution and performance",
+      "`unlink()` only deletes records from cache",
+      "SQL CASCADE is faster and runs all Odoo business logic"
+    ],
+    "correctAnswer": "`unlink()` runs Python override methods, triggers relational cleanups, and checks constraints, whereas a pure SQL CASCADE bypasses Odoo ORM logic",
+    "topic": "ORM Methods",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "How do you optimize performance when writing a complex report or data export script iterating over thousands of records?",
+    "options": [
+      "Using `iterator` or batching with `browse()` / `search()` combined with prefetching and avoiding N+1 queries",
+      "Loading all records into memory at once using `search([])`",
+      "Using raw SQL queries without cursor management",
+      "Disabling ORM cache entirely"
+    ],
+    "correctAnswer": "Using `iterator` or batching with `browse()` / `search()` combined with prefetching and avoiding N+1 queries",
+    "topic": "ORM Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Odoo Development",
+    "question": "What is the purpose of the `context['allowed_company_ids']` list in Odoo multi-company environments?",
+    "options": [
+      "It specifies the list of companies the current user has selected and is actively working across for data filtering",
+      "It lists companies owned by the superuser",
+      "It defines parent-subsidiary company hierarchies for accounting",
+      "It restricts user login access to specific IP ranges"
+    ],
+    "correctAnswer": "It specifies the list of companies the current user has selected and is actively working across for data filtering",
+    "topic": "Multi-Company",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

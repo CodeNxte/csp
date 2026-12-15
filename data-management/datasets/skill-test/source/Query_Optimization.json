@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Query Optimization",
+    "question": "What does an index primarily help a database management system do?",
+    "options": [
+      "Increase storage capacity",
+      "Speed up data retrieval operations",
+      "Encrypt sensitive data",
+      "Automatically back up tables"
+    ],
+    "correctAnswer": "Speed up data retrieval operations",
+    "topic": "Indexing Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which SQL clause is used to filter rows before any groupings are performed?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "GROUP BY",
+      "ORDER BY"
+    ],
+    "correctAnswer": "WHERE",
+    "topic": "Logical Query Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "In a relational database, what is a sequential scan (or full table scan)?",
+    "options": [
+      "Reading every row in a table sequentially",
+      "Reading rows using a B-Tree index",
+      "Scanning only the primary key column",
+      "A backup process for tables"
+    ],
+    "correctAnswer": "Reading every row in a table sequentially",
+    "topic": "Access Paths",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which of the following operations generally benefits the most from an index on the join column?",
+    "options": [
+      "Cartesian product",
+      "Nested Loop Join",
+      "Full outer join without predicates",
+      "Union all"
+    ],
+    "correctAnswer": "Nested Loop Join",
+    "topic": "Join Strategies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is the primary purpose of database statistics in query optimization?",
+    "options": [
+      "To track user login history",
+      "To help the cost-based optimizer estimate execution costs",
+      "To measure network latency",
+      "To compress unused columns"
+    ],
+    "correctAnswer": "To help the cost-based optimizer estimate execution costs",
+    "topic": "Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which clause is used to filter aggregated data after a GROUP BY operation?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "FILTER",
+      "LIMIT"
+    ],
+    "correctAnswer": "HAVING",
+    "topic": "Logical Query Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What does a UNIQUE index enforce in addition to improving search performance?",
+    "options": [
+      "Foreign key constraints",
+      "No duplicate values in the indexed column(s)",
+      "Encryption of the column data",
+      "Automatic null suppression"
+    ],
+    "correctAnswer": "No duplicate values in the indexed column(s)",
+    "topic": "Indexing Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which tool do most relational databases provide to view the execution plan of a query?",
+    "options": [
+      "EXPLAIN",
+      "ANALYZE TABLE",
+      "SHOW CONFIG",
+      "TRACE SQL"
+    ],
+    "correctAnswer": "EXPLAIN",
+    "topic": "Execution Plans",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is the primary drawback of having too many indexes on a single table?",
+    "options": [
+      "SELECT queries become slower",
+      "INSERT, UPDATE, and DELETE operations become slower",
+      "Tables cannot be joined anymore",
+      "Database files are automatically deleted"
+    ],
+    "correctAnswer": "INSERT, UPDATE, and DELETE operations become slower",
+    "topic": "Index Maintenance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which of the following keywords removes duplicate rows from the result set?",
+    "options": [
+      "UNIQUE",
+      "DISTINCT",
+      "DIFFERENT",
+      "FILTER"
+    ],
+    "correctAnswer": "DISTINCT",
+    "topic": "Query Constructs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is a composite index?",
+    "options": [
+      "An index created on multiple columns",
+      "An index that combines two different databases",
+      "An index made of encrypted data",
+      "An index that only stores NULL values"
+    ],
+    "correctAnswer": "An index created on multiple columns",
+    "topic": "Indexing Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Why might a query with a LIMIT clause execute faster than one without it?",
+    "options": [
+      "It sorts the entire table automatically",
+      "It can stop processing once the required number of rows is found",
+      "It bypasses the query parser",
+      "It disables all locks on the table"
+    ],
+    "correctAnswer": "It can stop processing once the required number of rows is found",
+    "topic": "Query Constructs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What does 'SARGable' stand for in database terminology?",
+    "options": [
+      "Search Argument Able",
+      "Storage Aggregation Routine",
+      "Sequential Access Record Group",
+      "Structured Analysis Reportable"
+    ],
+    "correctAnswer": "Search Argument Able",
+    "topic": "SARGability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which type of join returns all records when there is a match in either the left or the right table?",
+    "options": [
+      "INNER JOIN",
+      "LEFT JOIN",
+      "FULL OUTER JOIN",
+      "CROSS JOIN"
+    ],
+    "correctAnswer": "FULL OUTER JOIN",
+    "topic": "Join Strategies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is a query execution plan?",
+    "options": [
+      "A business document detailing database costs",
+      "A step-by-step roadmap the database uses to execute a query",
+      "A schedule for running nightly maintenance scripts",
+      "A list of user permissions"
+    ],
+    "correctAnswer": "A step-by-step roadmap the database uses to execute a query",
+    "topic": "Execution Plans",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Why does wrapping an indexed column in a function (e.g., `WHERE UPPER(col) = 'ABC'`) usually prevent the use of a standard B-Tree index?",
+    "options": [
+      "The database cannot evaluate functions on strings",
+      "The function transforms the stored column values, rendering pre-computed index order inapplicable",
+      "Functions require a table lock",
+      "Indexes cannot be used with text columns"
+    ],
+    "correctAnswer": "The function transforms the stored column values, rendering pre-computed index order inapplicable",
+    "topic": "SARGability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is a covering index?",
+    "options": [
+      "An index that covers the entire physical hard drive",
+      "An index that includes all the columns requested by the query, avoiding table lookups",
+      "An index that encrypts all table columns",
+      "An index used exclusively for table backups"
+    ],
+    "correctAnswer": "An index that includes all the columns requested by the query, avoiding table lookups",
+    "topic": "Indexing Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "In a composite index on columns (A, B, C), which of the following query conditions can effectively utilize the index?",
+    "options": [
+      "WHERE B = 2 AND C = 3",
+      "WHERE C = 3",
+      "WHERE A = 1 AND C = 3",
+      "WHERE A = 1 AND B = 2"
+    ],
+    "correctAnswer": "WHERE A = 1 AND B = 2",
+    "topic": "Composite Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which join algorithm is generally most efficient for joining two extremely large tables when both tables are already sorted on the join key?",
+    "options": [
+      "Nested Loop Join",
+      "Hash Join",
+      "Merge Join (Sort-Merge Join)",
+      "Cartesian Join"
+    ],
+    "correctAnswer": "Merge Join (Sort-Merge Join)",
+    "topic": "Join Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is 'parameter sniffing' in database query optimization?",
+    "options": [
+      "Intercepting network packets to steal queries",
+      "The optimizer building an execution plan based on the first parameter value passed and reusing it for subsequent calls",
+      "A security vulnerability involving SQL injection",
+      "Sniffing disk I/O bottlenecks"
+    ],
+    "correctAnswer": "The optimizer building an execution plan based on the first parameter value passed and reusing it for subsequent calls",
+    "topic": "Execution Plans",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "How does a Hash Join typically process two tables (Build input and Probe input)?",
+    "options": [
+      "It sorts both tables in memory",
+      "It builds an in-memory hash table from the smaller table and probes it with the larger table",
+      "It performs a sequential scan for every row",
+      "It creates a temporary B-tree index on the fly"
+    ],
+    "correctAnswer": "It builds an in-memory hash table from the smaller table and probes it with the larger table",
+    "topic": "Join Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is the primary purpose of running `ANALYZE` or `UPDATE STATISTICS` commands?",
+    "options": [
+      "To rebuild fragmented indexes",
+      "To refresh distribution statistics so the cost-based optimizer makes informed choices",
+      "To clean up query cache",
+      "To drop unused indexes"
+    ],
+    "correctAnswer": "To refresh distribution statistics so the cost-based optimizer makes informed choices",
+    "topic": "Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which subquery type can execute once for every row processed by the outer query?",
+    "options": [
+      "Correlated subquery",
+      "Derived table",
+      "Common Table Expression (CTE)",
+      "Scalar subquery constant"
+    ],
+    "correctAnswer": "Correlated subquery",
+    "topic": "Subquery Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is index fragmentation, and why is it detrimental?",
+    "options": [
+      "When an index is spread across different databases, causing network lag",
+      "When logical order does not match physical order, leading to extra disk I/O",
+      "When duplicate keys exist in a unique index",
+      "When statistics become outdated"
+    ],
+    "correctAnswer": "When logical order does not match physical order, leading to extra disk I/O",
+    "topic": "Index Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Which of the following is a key advantage of using a Common Table Expression (CTE) over a standard subquery?",
+    "options": [
+      "CTEs always bypass indexes",
+      "CTEs can be referenced multiple times within the main query or used recursively",
+      "CTEs require less memory than any join",
+      "CTEs automatically cache query results permanently"
+    ],
+    "correctAnswer": "CTEs can be referenced multiple times within the main query or used recursively",
+    "topic": "Query Constructs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is a bitmap index best suited for?",
+    "options": [
+      "Columns with a very high cardinality (e.g., unique timestamps)",
+      "Columns with a very low cardinality (e.g., gender, status flags)",
+      "Primary key columns in massive tables",
+      "Storing binary large objects (BLOBs)"
+    ],
+    "correctAnswer": "Columns with a very low cardinality (e.g., gender, status flags)",
+    "topic": "Indexing Strategies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "When converting an OR condition across different columns into a UNION ALL, what is the primary optimization benefit?",
+    "options": [
+      "It reduces total network bandwidth",
+      "It allows each branch of the UNION ALL to potentially use an independent index scan instead of a full table scan",
+      "It eliminates the need for any indexes",
+      "It automatically sorts the final output"
+    ],
+    "correctAnswer": "It allows each branch of the UNION ALL to potentially use an independent index scan instead of a full table scan",
+    "topic": "Query Transformation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What does a cost-based optimizer (CBO) use to calculate the estimated cost of different execution plans?",
+    "options": [
+      "Random number generation",
+      "System CPU speed only",
+      "Table statistics, index metadata, and hardware cost models",
+      "User-defined query hints exclusively"
+    ],
+    "correctAnswer": "Table statistics, index metadata, and hardware cost models",
+    "topic": "Optimizer Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "How does a materialized view differ from a standard database view?",
+    "options": [
+      "A materialized view is just a macro for a query string",
+      "A materialized view physically stores the result set and requires refreshing",
+      "A materialized view cannot be indexed",
+      "A materialized view is read-only and never updated"
+    ],
+    "correctAnswer": "A materialized view physically stores the result set and requires refreshing",
+    "topic": "Materialized Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Why can `SELECT *` be harmful to query performance in large production tables?",
+    "options": [
+      "It causes syntax errors in modern databases",
+      "It prevents the use of covering indexes and retrieves unnecessary I/O overhead for unneeded columns",
+      "It forces the database to use a nested loop join",
+      "It locks the entire database instance"
+    ],
+    "correctAnswer": "It prevents the use of covering indexes and retrieves unnecessary I/O overhead for unneeded columns",
+    "topic": "Query Antipatterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "In cost-based query optimization, what is 'late row lookups' (or bookmark lookups / RID lookups), and how can they impact performance?",
+    "options": [
+      "Looking up rows after midnight; causes scheduling delays",
+      "Retrieving full table rows via secondary index pointers when the index is not covering, causing random disk I/O for each matching row",
+      "Searching for deleted records in the transaction log",
+      "Verifying foreign key constraints during insertion"
+    ],
+    "correctAnswer": "Retrieving full table rows via secondary index pointers when the index is not covering, causing random disk I/O for each matching row",
+    "topic": "Advanced Execution Plans",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is 'predicate pushdown' optimization?",
+    "options": [
+      "Moving filtering conditions as close to the data source as possible to reduce the volume of intermediate data",
+      "Pushing aggregation functions to the client application",
+      "Sorting data in memory before writing to disk",
+      "Executing subqueries before the outer query finishes parsing"
+    ],
+    "correctAnswer": "Moving filtering conditions as close to the data source as possible to reduce the volume of intermediate data",
+    "topic": "Query Transformation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "How do database optimizers typically handle 'subquery unnesting'?",
+    "options": [
+      "They convert correlated subqueries into equivalent joins to allow better join order permutations",
+      "They remove subqueries entirely, causing syntax failures",
+      "They execute subqueries recursively until stack overflow",
+      "They convert all joins into nested loops"
+    ],
+    "correctAnswer": "They convert correlated subqueries into equivalent joins to allow better join order permutations",
+    "topic": "Subquery Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is the primary algorithmic complexity challenge faced by query optimizers when determining the optimal join order for a query with many tables (e.g., 15+ joins)?",
+    "options": [
+      "Linear time complexity O(n)",
+      "Exponential search space growth factorial to the number of tables",
+      "Polynomial time complexity O(n^3)",
+      "Constant time complexity O(1)"
+    ],
+    "correctAnswer": "Exponential search space growth factorial to the number of tables",
+    "topic": "Optimizer Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is a 'star schema transformation' or 'star join query optimization' technique?",
+    "options": [
+      "Encrypting tables in a star pattern",
+      "Rewriting queries against a star schema by converting dimension table filters into bitmap index operations before probing the fact table",
+      "Joining all tables using a Cartesian product",
+      "Sorting fact tables by date"
+    ],
+    "correctAnswer": "Rewriting queries against a star schema by converting dimension table filters into bitmap index operations before probing the fact table",
+    "topic": "Data Warehouse Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "Explain how 'skewed data' can severely degrade hash join performance.",
+    "options": [
+      "It causes the database to crash",
+      "If a few join keys contain a disproportionately high number of rows, the hash bucket for that key overflows into memory/disk partitions, causing severe memory pressure and fallback algorithms",
+      "It forces the optimizer to use sequential scans exclusively",
+      "It prevents indexes from being created"
+    ],
+    "correctAnswer": "If a few join keys contain a disproportionately high number of rows, the hash bucket for that key overflows into memory/disk partitions, causing severe memory pressure and fallback algorithms",
+    "topic": "Advanced Join Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is the purpose of maintaining multicolumn histograms (such as multivariate statistics) in advanced database systems?",
+    "options": [
+      "To color-code query execution graphs",
+      "To capture correlation and dependency between multiple columns, preventing severe cardinality misestimation",
+      "To track user session durations",
+      "To compress string columns efficiently"
+    ],
+    "correctAnswer": "To capture correlation and dependency between multiple columns, preventing severe cardinality misestimation",
+    "topic": "Statistics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is 'index intersection' (or index merge optimization)?",
+    "options": [
+      "Combining two separate B-tree indexes using bitmap operations (AND/OR) to satisfy a query when no single multi-column index exists",
+      "Merging two tables into a single index structure",
+      "Deleting overlapping index entries",
+      "Creating a foreign key constraint"
+    ],
+    "correctAnswer": "Combining two separate B-tree indexes using bitmap operations (AND/OR) to satisfy a query when no single multi-column index exists",
+    "topic": "Access Paths",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "How does 'magic decorrelation' function in database query processing?",
+    "options": [
+      "It uses machine learning to predict query results",
+      "It transforms correlated subqueries into a join-like structure using a temporary table or relation (magic table) to avoid redundant per-row subquery executions",
+      "It removes encryption from sensitive columns",
+      "It automatically decrypts password hashes"
+    ],
+    "correctAnswer": "It transforms correlated subqueries into a join-like structure using a temporary table or relation (magic table) to avoid redundant per-row subquery executions",
+    "topic": "Subquery Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is a 'grace hash join' algorithm designed to handle?",
+    "options": [
+      "Graceful error handling during syntax faults",
+      "Joins where the hash table of the build input is too large to fit entirely in available memory, requiring recursive partitioning to disk",
+      "Joins across distributed cloud databases with zero latency",
+      "Automatic index rebuilding"
+    ],
+    "correctAnswer": "Joins where the hash table of the build input is too large to fit entirely in available memory, requiring recursive partitioning to disk",
+    "topic": "Advanced Join Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "In the context of query optimization, what is the 'Halloween Problem'?",
+    "options": [
+      "A bug where queries fail on October 31st due to timezones",
+      "An anomaly where an update statement modifies a row's index position such that a sequential scan encounters and updates the same row multiple times during execution",
+      "A security flaw allowing SQL injection during holidays",
+      "A deadlock caused by concurrent batch jobs"
+    ],
+    "correctAnswer": "An anomaly where an update statement modifies a row's index position such that a sequential scan encounters and updates the same row multiple times during execution",
+    "topic": "Concurrency and Updates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is a 'bushy tree' execution plan in join tree optimization, and when is it preferred over left-deep or right-deep trees?",
+    "options": [
+      "A plan styled like a tree data structure; preferred for aesthetic console output",
+      "A join tree where both left and right inputs to a join can be intermediate results from other joins, allowing parallel execution of independent sub-plans",
+      "A plan used exclusively for querying tree-structured XML data",
+      "A plan that optimizes disk space by pruning dead branches"
+    ],
+    "correctAnswer": "A join tree where both left and right inputs to a join can be intermediate results from other joins, allowing parallel execution of independent sub-plans",
+    "topic": "Optimizer Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "How do database cost-based optimizers handle non-linear cost functions when estimating CPU vs. I/O costs?",
+    "options": [
+      "They ignore CPU costs entirely",
+      "They use weighted cost formulas combining estimated page reads (I/O) and tuple evaluations (CPU) based on system calibration factors",
+      "They always prefer disk reads over memory caching",
+      "They execute the query twice to measure actual time"
+    ],
+    "correctAnswer": "They use weighted cost formulas combining estimated page reads (I/O) and tuple evaluations (CPU) based on system calibration factors",
+    "topic": "Optimizer Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is 'projection pushdown' in columnar storage formats?",
+    "options": [
+      "Pushing arithmetic operations to the storage disk",
+      "Reading only the physical column blocks requested by the query, completely ignoring unreferenced columns on disk",
+      "Projecting future query performance trends",
+      "Transforming rows into columns via PIVOT operations"
+    ],
+    "correctAnswer": "Reading only the physical column blocks requested by the query, completely ignoring unreferenced columns on disk",
+    "topic": "Columnar Databases",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Query Optimization",
+    "question": "What is 'adaptive query processing' (AQP), such as adaptive joins?",
+    "options": [
+      "Queries that rewrite themselves based on user sentiment",
+      "The ability of the database engine to alter execution strategies dynamically at runtime (e.g., switching from nested loop to hash join) based on actual row counts",
+      "Automatically upgrading database hardware during heavy load",
+      "Adjusting database connection pool sizes dynamically"
+    ],
+    "correctAnswer": "The ability of the database engine to alter execution strategies dynamically at runtime (e.g., switching from nested loop to hash join) based on actual row counts",
+    "topic": "Advanced Execution Plans",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "WebXR",
+    "question": "What does the 'XR' in WebXR stand for?",
+    "options": [
+      "Extended Reality",
+      "X-Ray Reality",
+      "External Routing",
+      "XML Rendering"
+    ],
+    "correctAnswer": "Extended Reality",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which JavaScript API is the predecessor to the WebXR Device API?",
+    "options": [
+      "WebVR API",
+      "WebGL API",
+      "WebAudio API",
+      "Canvas API"
+    ],
+    "correctAnswer": "WebVR API",
+    "topic": "History",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which method is commonly used to request an XRSession in WebXR?",
+    "options": [
+      "navigator.xr.requestSession()",
+      "window.requestXR()",
+      "document.createXRSession()",
+      "navigator.xr.getSession()"
+    ],
+    "correctAnswer": "navigator.xr.requestSession()",
+    "topic": "Session Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which reference space type represents a stationary user that cannot move around much?",
+    "options": [
+      "stationary",
+      "viewer",
+      "local",
+      "unbounded"
+    ],
+    "correctAnswer": "viewer",
+    "topic": "Reference Spaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which session mode is primarily used for Virtual Reality experiences?",
+    "options": [
+      "immersive-vr",
+      "immersive-ar",
+      "inline",
+      "inline-vr"
+    ],
+    "correctAnswer": "immersive-vr",
+    "topic": "Session Modes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which session mode is primarily used for Augmented Reality experiences?",
+    "options": [
+      "immersive-ar",
+      "immersive-vr",
+      "inline-ar",
+      "overlay"
+    ],
+    "correctAnswer": "immersive-ar",
+    "topic": "Session Modes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the default session mode for standard web page embedding?",
+    "options": [
+      "inline",
+      "immersive-vr",
+      "immersive-ar",
+      "embedded"
+    ],
+    "correctAnswer": "inline",
+    "topic": "Session Modes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which WebXR feature allows rendering to a WebGL context?",
+    "options": [
+      "XRWebGLLayer",
+      "WebGLContext",
+      "XRCanvasLayer",
+      "XRContext"
+    ],
+    "correctAnswer": "XRWebGLLayer",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What method is called repeatedly to render frames in a WebXR session?",
+    "options": [
+      "requestAnimationFrame",
+      "requestXRSessionFrame",
+      "setTimeout",
+      "setInterval"
+    ],
+    "correctAnswer": "requestAnimationFrame",
+    "topic": "Rendering Loop",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which interface represents the physical controllers or hands in WebXR?",
+    "options": [
+      "XRInputSource",
+      "XRController",
+      "XRSessionDevice",
+      "XRHand"
+    ],
+    "correctAnswer": "XRInputSource",
+    "topic": "Inputs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which property of an XRInputSource indicates whether it is held in the hand, gazed at, or a screen touch?",
+    "options": [
+      "targetRayMode",
+      "handedness",
+      "rayType",
+      "inputMode"
+    ],
+    "correctAnswer": "targetRayMode",
+    "topic": "Inputs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which property describes whether an XRInputSource is 'left', 'right', or 'none'?",
+    "options": [
+      "handedness",
+      "side",
+      "orientation",
+      "position"
+    ],
+    "correctAnswer": "handedness",
+    "topic": "Inputs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What object provides the poses of the viewer's head and controllers during a frame?",
+    "options": [
+      "XRFrame",
+      "XRViewerPose",
+      "XRPosition",
+      "XRState"
+    ],
+    "correctAnswer": "XRFrame",
+    "topic": "Frames and Poses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which method on an XRFrame gets the pose of a space relative to another space?",
+    "options": [
+      "getViewerPose()",
+      "getPose()",
+      "getPosition()",
+      "getTransform()"
+    ],
+    "correctAnswer": "getPose()",
+    "topic": "Frames and Poses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the name of the top-level interface for accessing WebXR functionality in the browser?",
+    "options": [
+      "navigator.xr",
+      "window.webxr",
+      "document.xr",
+      "navigator.deviceXR"
+    ],
+    "correctAnswer": "navigator.xr",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which event is fired when a WebXR session ends?",
+    "options": [
+      "end",
+      "close",
+      "exit",
+      "terminate"
+    ],
+    "correctAnswer": "end",
+    "topic": "Session Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which JavaScript library is most commonly used by developers to build 3D graphics for WebXR applications?",
+    "options": [
+      "Three.js",
+      "jQuery",
+      "Lodash",
+      "React DOM"
+    ],
+    "correctAnswer": "Three.js",
+    "topic": "Ecosystem",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which reference space type tracks a user's position and orientation on the floor at ground level?",
+    "options": [
+      "local-floor",
+      "viewer",
+      "unbounded",
+      "ground-space"
+    ],
+    "correctAnswer": "local-floor",
+    "topic": "Reference Spaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the return type of `navigator.xr.isSessionSupported('immersive-vr')`?",
+    "options": [
+      "Promise<boolean>",
+      "boolean",
+      "Promise<string>",
+      "void"
+    ],
+    "correctAnswer": "Promise<boolean>",
+    "topic": "Session Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which event is triggered on an XRSession when a new input source is added?",
+    "options": [
+      "inputsourceschange",
+      "inputadd",
+      "controllerconnect",
+      "sourcechange"
+    ],
+    "correctAnswer": "inputsourceschange",
+    "topic": "Inputs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What object represents the spatial relationship between the viewer and the virtual world?",
+    "options": [
+      "XRReferenceSpace",
+      "XRSpace",
+      "XRSessionMatrix",
+      "XRCoordinateSystem"
+    ],
+    "correctAnswer": "XRReferenceSpace",
+    "topic": "Reference Spaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Can WebXR be used without a headset (e.g., using 'inline' mode on a mobile or desktop screen)?",
+    "options": [
+      "Yes",
+      "No",
+      "Only on mobile devices",
+      "Only with specific polyfills"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which WebGL extension is typically used alongside WebXR to update the WebGL context for XR rendering?",
+    "options": [
+      "XRWebGLBinding",
+      "WEBGL_lose_context",
+      "OES_texture_float",
+      "EXT_blend_minmax"
+    ],
+    "correctAnswer": "XRWebGLBinding",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which property on an XRFrame gives access to the viewer's pose in immersive sessions?",
+    "options": [
+      "getViewerPose()",
+      "viewerPose",
+      "cameraPose",
+      "headPose"
+    ],
+    "correctAnswer": "getViewerPose()",
+    "topic": "Frames and Poses",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What does API stand for in WebXR API?",
+    "options": [
+      "Application Programming Interface",
+      "Advanced Protocol Integration",
+      "Automated Program Interaction",
+      "App Processing Integration"
+    ],
+    "correctAnswer": "Application Programming Interface",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which method cleanly closes an active XRSession?",
+    "options": [
+      "session.end()",
+      "session.close()",
+      "session.stop()",
+      "navigator.xr.endSession()"
+    ],
+    "correctAnswer": "session.end()",
+    "topic": "Session Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which protocol or secure context requirement is mandatory for using WebXR in modern browsers?",
+    "options": [
+      "HTTPS",
+      "FTP",
+      "HTTP only",
+      "WebSocket"
+    ],
+    "correctAnswer": "HTTPS",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which Three.js helper class manages the WebXR rendering loop and session requests automatically?",
+    "options": [
+      "renderer.xr",
+      "VRManager",
+      "WebXRManager",
+      "XRRenderer"
+    ],
+    "correctAnswer": "renderer.xr",
+    "topic": "Ecosystem",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the primary purpose of the 'inline' WebXR session mode?",
+    "options": [
+      "Displaying 3D content directly within a standard HTML webpage flow",
+      "Rendering full-screen stereoscopic VR",
+      "Passing depth data to native applications",
+      "Debugging lighting models"
+    ],
+    "correctAnswer": "Displaying 3D content directly within a standard HTML webpage flow",
+    "topic": "Session Modes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which array property on an XRFrame provides the views (such as left and right eye) to render?",
+    "options": [
+      "frame.getViewerPose().views",
+      "frame.views",
+      "session.views",
+      "renderState.views"
+    ],
+    "correctAnswer": "frame.getViewerPose().views",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you check if the WebXR API is supported in the current browser environment?",
+    "options": [
+      "if ('xr' in navigator)",
+      "if (window.WebXR)",
+      "if (navigator.hasXR)",
+      "if (window.hasVR)"
+    ],
+    "correctAnswer": "if ('xr' in navigator)",
+    "topic": "Session Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which reference space is designed for room-scale experiences where the user can walk freely around a bounded physical area?",
+    "options": [
+      "unbounded",
+      "local",
+      "local-floor",
+      "bounded-floor"
+    ],
+    "correctAnswer": "bounded-floor",
+    "topic": "Reference Spaces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which component of an XRInputSource provides access to thumbsticks, buttons, and trigger states?",
+    "options": [
+      "gamepad",
+      "controllerState",
+      "buttons",
+      "inputState"
+    ],
+    "correctAnswer": "gamepad",
+    "topic": "Inputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which optional feature request string is required when requesting an AR session that supports placing virtual objects on real-world surfaces?",
+    "options": [
+      "hit-test",
+      "dom-overlay",
+      "anchors",
+      "light-estimation"
+    ],
+    "correctAnswer": "hit-test",
+    "topic": "Augmented Reality",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which interface allows HTML elements to be rendered as an overlay on top of an immersive WebXR session?",
+    "options": [
+      "XRDOMOverlayInit",
+      "XRHTMLOverlay",
+      "XROverlayLayer",
+      "XRWebLayer"
+    ],
+    "correctAnswer": "XRDOMOverlayInit",
+    "topic": "UI Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the purpose of the `XRWebGLLayer.抗锯齿 (antialias)` or similar configuration property when creating a layer?",
+    "options": [
+      "To control multisample anti-aliasing for the rendering target",
+      "To compress texture memory",
+      "To enable high dynamic range lighting",
+      "To speed up vertex shader compilation"
+    ],
+    "correctAnswer": "To control multisample anti-aliasing for the rendering target",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "When requesting an XR session, what are the two main configuration properties passed to `requestSession()`?",
+    "options": [
+      "requiredFeatures and optionalFeatures",
+      "features and modes",
+      "mode and spaceType",
+      "layers and context"
+    ],
+    "correctAnswer": "requiredFeatures and optionalFeatures",
+    "topic": "Session Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What happens if a user agent does not support a feature listed in `requiredFeatures` during `requestSession()`?",
+    "options": [
+      "The promise rejects with a NotSupportedError",
+      "It ignores the missing feature and continues",
+      "It falls back to inline mode automatically",
+      "It throws a TypeError synchronously"
+    ],
+    "correctAnswer": "The promise rejects with a NotSupportedError",
+    "topic": "Session Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which WebXR feature allows applications to query real-world lighting conditions to match virtual object shading?",
+    "options": [
+      "light-estimation",
+      "reflection-probe",
+      "environment-lighting",
+      "shading-probe"
+    ],
+    "correctAnswer": "light-estimation",
+    "topic": "Augmented Reality",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you obtain the transformation matrix of an XRPose relative to its reference space?",
+    "options": [
+      "pose.transform.matrix",
+      "pose.matrix",
+      "pose.getMatrix()",
+      "pose.transform.getMatrix()"
+    ],
+    "correctAnswer": "pose.transform.matrix",
+    "topic": "Frames and Poses",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which method on an XRReferenceSpace creates a new reference space offset by a given position and orientation?",
+    "options": [
+      "getOffsetReferenceSpace()",
+      "createOffsetSpace()",
+      "transformReferenceSpace()",
+      "offsetReferenceSpace()"
+    ],
+    "correctAnswer": "getOffsetReferenceSpace()",
+    "topic": "Reference Spaces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the primary use of the `select` event on an XRSession?",
+    "options": [
+      "To detect when a user completes a primary action like a trigger pull or screen tap",
+      "To select which camera view to render",
+      "To choose an XR reference space type",
+      "To change the DOM overlay element"
+    ],
+    "correctAnswer": "To detect when a user completes a primary action like a trigger pull or screen tap",
+    "topic": "Inputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which interface represents joint-level tracking data for hand-tracking capabilities in WebXR?",
+    "options": [
+      "XRHand",
+      "XRJointSpace",
+      "XRJointPose",
+      "All of the above work together"
+    ],
+    "correctAnswer": "All of the above work together",
+    "topic": "Hand Tracking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the function of `XRSession.updateRenderState()`?",
+    "options": [
+      "To update rendering parameters like depthNear, depthFar, and baseLayer",
+      "To force a redraw of the WebGL canvas",
+      "To clear the current frame buffer",
+      "To change the active session mode from VR to AR"
+    ],
+    "correctAnswer": "To update rendering parameters like depthNear, depthFar, and baseLayer",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which targetRayMode indicates that the input ray originates from the user's hand or controller model?",
+    "options": [
+      "tracked-pointer",
+      "gaze",
+      "screen",
+      "controller"
+    ],
+    "correctAnswer": "tracked-pointer",
+    "topic": "Inputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which targetRayMode indicates that the input ray is cast from the center of the user's head/gaze direction?",
+    "options": [
+      "gaze",
+      "tracked-pointer",
+      "screen",
+      "head-pointer"
+    ],
+    "correctAnswer": "gaze",
+    "topic": "Inputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is an `XRAnchor` used for in WebXR augmented reality?",
+    "options": [
+      "To persist a specific point or pose in the real world across multiple frames",
+      "To anchor the HTML canvas to the DOM viewport",
+      "To lock the browser orientation to landscape",
+      "To anchor controller rays to virtual UI buttons"
+    ],
+    "correctAnswer": "To persist a specific point or pose in the real world across multiple frames",
+    "topic": "Augmented Reality",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which property on an XRView provides the projection matrix for rendering the scene correctly for that eye?",
+    "options": [
+      "projectionMatrix",
+      "viewMatrix",
+      "transform",
+      "cameraMatrix"
+    ],
+    "correctAnswer": "projectionMatrix",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the standard unit of measurement in WebXR spatial coordinates?",
+    "options": [
+      "Meters",
+      "Centimeters",
+      "Millimeters",
+      "Feet"
+    ],
+    "correctAnswer": "Meters",
+    "topic": "Reference Spaces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "When does `XRSession.requestAnimationFrame()` callback execute?",
+    "options": [
+      "Synchronized with the headset's display refresh rate",
+      "Every 16 milliseconds regardless of display",
+      "Synchronized with the browser's window refresh rate",
+      "Whenever WebGL finishes rendering a draw call"
+    ],
+    "correctAnswer": "Synchronized with the headset's display refresh rate",
+    "topic": "Rendering Loop",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which interface handles cylindrical, equirectangular, or cubemap projection layers in WebXR?",
+    "options": [
+      "XRLayer subtypes (e.g., XRMediaBinding)",
+      "XRTextureLayer",
+      "XRCubeLayer",
+      "XRProjectionLayer"
+    ],
+    "correctAnswer": "XRLayer subtypes (e.g., XRMediaBinding)",
+    "topic": "Advanced Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which WebXR event fires when the visibility state of the session changes (e.g., user takes off the headset)?",
+    "options": [
+      "visibilitychange",
+      "blur",
+      "focus",
+      "sessionstatechange"
+    ],
+    "correctAnswer": "visibilitychange",
+    "topic": "Session Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How can an application access the grip space of a controller (the physical center of the hand/controller) versus its pointer space?",
+    "options": [
+      "Using inputSource.gripSpace",
+      "Using inputSource.pointerSpace",
+      "Using frame.getPose(inputSource.gripSpace, referenceSpace)",
+      "Both A and C"
+    ],
+    "correctAnswer": "Both A and C",
+    "topic": "Inputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the role of `XRRay` in the WebXR API?",
+    "options": [
+      "To define a ray with an origin and direction for hit testing and intersection queries",
+      "To emit laser light from controllers",
+      "To calculate lighting angles for AR shadows",
+      "To measure raycast performance"
+    ],
+    "correctAnswer": "To define a ray with an origin and direction for hit testing and intersection queries",
+    "topic": "Augmented Reality",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which error is typically thrown if `navigator.xr.requestSession()` is called without a user activation gesture (like a button click)?",
+    "options": [
+      "SecurityError",
+      "InvalidStateError",
+      "NotAllowedError",
+      "AbortError"
+    ],
+    "correctAnswer": "SecurityError",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the purpose of `XRHitTestSource`?",
+    "options": [
+      "To continuously perform raycasts against real-world surfaces in an AR session",
+      "To test if controller buttons are pressed",
+      "To check hit boxes for virtual collision detection",
+      "To test browser compatibility for XR"
+    ],
+    "correctAnswer": "To continuously perform raycasts against real-world surfaces in an AR session",
+    "topic": "Augmented Reality",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which XRInputSource event fires when the primary action (like pressing a trigger) begins?",
+    "options": [
+      "selectstart",
+      "select",
+      "selectend",
+      "squeeze"
+    ],
+    "correctAnswer": "selectstart",
+    "topic": "Inputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Which XRInputSource event fires when a secondary action (like squeezing a controller grip) starts?",
+    "options": [
+      "squeezestart",
+      "squeezebegin",
+      "gripstart",
+      "squeeze"
+    ],
+    "correctAnswer": "squeezestart",
+    "topic": "Inputs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the primary advantage of using WebXR Layers over standard WebGL framebuffers for text or video rendering?",
+    "options": [
+      "Compositor-level reprojection for sharper text and lower performance overhead",
+      "Automatic shader compilation",
+      "Easier CSS styling of 3D objects",
+      "Built-in video compression"
+    ],
+    "correctAnswer": "Compositor-level reprojection for sharper text and lower performance overhead",
+    "topic": "Advanced Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How does asynchronous reprojection in WebXR runtimes affect the WebXR rendering loop?",
+    "options": [
+      "It re-projects rendered frames to match the latest head pose right before display, reducing motion-to-photon latency",
+      "It speeds up JavaScript garbage collection",
+      "It asynchronously loads 3D models in the background",
+      "It drops frame rates when the CPU is overloaded"
+    ],
+    "correctAnswer": "It re-projects rendered frames to match the latest head pose right before display, reducing motion-to-photon latency",
+    "topic": "Advanced Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "When implementing custom WebXR hit testing without high-level libraries, how do you construct an `XRRay` from a controller's grip pose?",
+    "options": [
+      "By extracting the orientation quaternion and translation vector from the grip pose matrix to define ray origin and direction",
+      "By calling session.createRay(controller)",
+      "By passing the WebGL context to navigator.xr",
+      "By using document.elementFromPoint() on the controller position"
+    ],
+    "correctAnswer": "By extracting the orientation quaternion and translation vector from the grip pose matrix to define ray origin and direction",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the exact mechanism by which `XRWebGLBinding` enables multi-layer rendering?",
+    "options": [
+      "It allows creating layers like XRSubImage and XRProjectionLayer backed by WebGL textures and multiview extensions",
+      "It replaces WebGL with WebGPU for all XR operations",
+      "It forces the browser to run on a separate GPU thread",
+      "It automatically batches draw calls across multiple canvases"
+    ],
+    "correctAnswer": "It allows creating layers like XRSubImage and XRProjectionLayer backed by WebGL textures and multiview extensions",
+    "topic": "Advanced Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you handle WebXR depth sensing (e.g., `XRDepthInformation`) to achieve occlusion of virtual objects by real-world geometry?",
+    "options": [
+      "By requesting the 'depth-sensing' feature, fetching CPU or GPU depth maps in the animation frame, and sampling depth values in the fragment shader",
+      "By using standard CSS depth-buffer properties",
+      "By calling session.enableOcclusion()",
+      "By using Three.js Raycaster against DOM elements"
+    ],
+    "correctAnswer": "By requesting the 'depth-sensing' feature, fetching CPU or GPU depth maps in the animation frame, and sampling depth values in the fragment shader",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the significance of the `XRCPUDepthInformation` vs `XRWebGLDepthInformation` distinction?",
+    "options": [
+      "CPU depth provides a Float32Array accessible directly in JavaScript, whereas GPU depth provides a WebGLTexture for efficient shader-based sampling",
+      "CPU depth runs on WebAssembly, GPU depth runs on WebGL 1.0",
+      "CPU depth is for VR, GPU depth is for AR",
+      "There is no functional difference in performance"
+    ],
+    "correctAnswer": "CPU depth provides a Float32Array accessible directly in JavaScript, whereas GPU depth provides a WebGLTexture for efficient shader-based sampling",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "In an unbounded reference space (`unbounded`), how should an application handle large-scale coordinate drift or user relocation?",
+    "options": [
+      "By listening for `reset` events on the reference space and updating virtual world offsets relative to new origin anchors",
+      "By restarting the WebXR session automatically",
+      "By locking the user's position programmatically",
+      "By recalibrating the WebGL viewport dimensions"
+    ],
+    "correctAnswer": "By listening for `reset` events on the reference space and updating virtual world offsets relative to new origin anchors",
+    "topic": "Reference Spaces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How does the `OVR_multiview2` WebGL extension optimize WebXR rendering performance in stereo?",
+    "options": [
+      "It allows rendering both left and right eye views in a single rendering pass by rendering to texture arrays, reducing CPU draw call overhead",
+      "It splits the CPU processing across two separate CPU cores",
+      "It renders each eye at half resolution and doubles it via AI upscaling",
+      "It disables depth testing for the secondary eye"
+    ],
+    "correctAnswer": "It allows rendering both left and right eye views in a single rendering pass by rendering to texture arrays, reducing CPU draw call overhead",
+    "topic": "Advanced Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "When utilizing hand tracking (`XRHand`), how do you calculate the bounding box or collision of a fingertip like the index tip (`index-finger-tip`)?",
+    "options": [
+      "By obtaining the joint space via `hand.get('index-finger-tip')` and querying its pose relative to the reference space in the current frame",
+      "By reading the CSS transform of the DOM hand overlay",
+      "By calling inputSource.getFingerBox('index')",
+      "By listening for `fingerintersection` events"
+    ],
+    "correctAnswer": "By obtaining the joint space via `hand.get('index-finger-tip')` and querying its pose relative to the reference space in the current frame",
+    "topic": "Hand Tracking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the precise lifecycle difference between creating a transient input source (like a screen touch in AR) versus a tracked controller?",
+    "options": [
+      "Transient input sources exist only for the duration of an interaction event (e.g., touchstart to touchend), while tracked controllers persist as input sources while connected",
+      "Transient input sources run on the GPU while controllers run on the CPU",
+      "Transient input sources cannot trigger select events",
+      "There is no architectural difference"
+    ],
+    "correctAnswer": "Transient input sources exist only for the duration of an interaction event (e.g., touchstart to touchend), while tracked controllers persist as input sources while connected",
+    "topic": "Inputs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you implement haptic feedback on a WebXR gamepad controller?",
+    "options": [
+      "By accessing `inputSource.gamepad.hapticActuators[0].pulse(intensity, duration)`",
+      "By calling `session.triggerHaptics(inputSource, intensity)`",
+      "By calling `navigator.xr.vibrate()`",
+      "By setting `controller.haptics = true`"
+    ],
+    "correctAnswer": "By accessing `inputSource.gamepad.hapticActuators[0].pulse(intensity, duration)`",
+    "topic": "Inputs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the purpose of `XRRigidTransform` in the WebXR API?",
+    "options": [
+      "To represent a spatial transformation defined by position (DOMPointReadOnly) and orientation (DOMPointReadOnly quaternion)",
+      "To lock the WebGL canvas rigidity against resizing",
+      "To rigidify 3D physics colliders in WebXR",
+      "To manage matrix multiplication caches"
+    ],
+    "correctAnswer": "To represent a spatial transformation defined by position (DOMPointReadOnly) and orientation (DOMPointReadOnly quaternion)",
+    "topic": "Frames and Poses",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "When requesting an anchor via `XRFrame.createAnchor()`, under what conditions might the promise reject?",
+    "options": [
+      "If the underlying platform tracking system cannot anchor the pose securely or tracking is lost",
+      "If the session is running in inline mode",
+      "If the anchor position is within 1 meter of the origin",
+      "If WebGL anti-aliasing is disabled"
+    ],
+    "correctAnswer": "If the underlying platform tracking system cannot anchor the pose securely or tracking is lost",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How does `XRLightEstimate` provide spherical harmonics data for realistic lighting?",
+    "options": [
+      "Through the `sphericalHarmonics` property, providing an array of coefficients simulating diffuse and ambient lighting environments",
+      "Through a cubemap texture rendered in real time",
+      "By measuring directional sunlight angles only",
+      "By returning raw RGB values of the camera feed"
+    ],
+    "correctAnswer": "Through the `sphericalHarmonics` property, providing an array of coefficients simulating diffuse and ambient lighting environments",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the primary challenge solved by dynamic foveated rendering in WebXR?",
+    "options": [
+      "Reducing GPU fragment shader workload by rendering peripheral vision at a lower resolution while keeping the center fovea at full resolution",
+      "Eliminating motion blur during rapid head rotations",
+      "Synchronizing audio latency with head movement",
+      "Preventing memory leaks in long WebXR sessions"
+    ],
+    "correctAnswer": "Reducing GPU fragment shader workload by rendering peripheral vision at a lower resolution while keeping the center fovea at full resolution",
+    "topic": "Advanced Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you correctly manage context loss and restoration in a WebXR-enabled WebGL application?",
+    "options": [
+      "Listen for `webglcontextlost` and `webglcontextrestored` on the canvas, stop the XR animation loop during loss, and re-initialize shaders and textures upon restoration",
+      "Call `navigator.xr.restartContext()` automatically",
+      "Reload the entire browser page when context is lost",
+      "WebGL contexts never fail in WebXR sessions"
+    ],
+    "correctAnswer": "Listen for `webglcontextlost` and `webglcontextrestored` on the canvas, stop the XR animation loop during loss, and re-initialize shaders and textures upon restoration",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the functional difference between `viewer` reference space and `local` reference space when querying poses?",
+    "options": [
+      "Viewer origin moves continuously with the user's head position, whereas local origin is fixed at the initial starting point where the session began",
+      "Viewer is used for AR, local is used for VR",
+      "Viewer uses meters, local uses feet",
+      "There is no difference; they are aliases"
+    ],
+    "correctAnswer": "Viewer origin moves continuously with the user's head position, whereas local origin is fixed at the initial starting point where the session began",
+    "topic": "Reference Spaces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How can a WebXR application detect the user's physical floor level if running in an environment that only supports `local` reference space?",
+    "options": [
+      "It cannot directly; it must prompt the user to calibrate or request `local-floor` (which may fail if unsupported)",
+      "By raycasting downward from the viewer until intersection",
+      "By assuming the floor is always 1.7 meters below the viewer pose",
+      "By querying navigator.xr.floorHeight"
+    ],
+    "correctAnswer": "It cannot directly; it must prompt the user to calibrate or request `local-floor` (which may fail if unsupported)",
+    "topic": "Reference Spaces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the exact purpose of the `DOMOverlayState` interface when using `dom-overlay`?",
+    "options": [
+      "It provides properties like `root` to inspect the root DOM element designated as the overlay layer",
+      "It manages touch event propagation from DOM to WebGL",
+      "It handles CSS media queries for XR headsets",
+      "It tracks the opacity of HTML overlays"
+    ],
+    "correctAnswer": "It provides properties like `root` to inspect the root DOM element designated as the overlay layer",
+    "topic": "UI Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "In WebXR mesh detection (e.g., room meshing for AR), what does an `XRMesh` object represent?",
+    "options": [
+      "A polygon mesh representing real-world walls, floors, and furniture detected by the device's LiDAR or spatial scanner",
+      "A wireframe mesh used for debugging WebGL shaders",
+      "A pre-loaded 3D asset from a server",
+      "A collision boundary for controller rays"
+    ],
+    "correctAnswer": "A polygon mesh representing real-world walls, floors, and furniture detected by the device's LiDAR or spatial scanner",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you optimize garbage collection pauses inside the high-frequency WebXR `requestAnimationFrame` loop?",
+    "options": [
+      "Pre-allocate reusable math objects (like vectors, matrices, and quaternions) outside the loop and avoid creating new object allocations per frame",
+      "Use `setInterval` instead of `requestAnimationFrame`",
+      "Disable JavaScript garbage collection entirely via browser flags",
+      "Use synchronous XMLHttpRequest inside the loop"
+    ],
+    "correctAnswer": "Pre-allocate reusable math objects (like vectors, matrices, and quaternions) outside the loop and avoid creating new object allocations per frame",
+    "topic": "Performance Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the role of `XRPlane` in WebXR augmented reality features?",
+    "options": [
+      "To detect and track planar surfaces in the real environment, categorizing them as horizontal or vertical (e.g., floors, tables, walls)",
+      "To define clipping planes for WebGL rendering",
+      "To project shadows onto real-world objects",
+      "To align the stereo camera projection matrices"
+    ],
+    "correctAnswer": "To detect and track planar surfaces in the real environment, categorizing them as horizontal or vertical (e.g., floors, tables, walls)",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "When a WebXR session's visibility state becomes 'visible-blurred', how should the application typically respond?",
+    "options": [
+      "Pause non-essential animations, reduce rendering fidelity, or mute audio because the user's attention is partially obscured (e.g., system menu is open)",
+      "Terminate the session immediately",
+      "Double the frame rate to compensate",
+      "Switch from VR to inline mode automatically"
+    ],
+    "correctAnswer": "Pause non-essential animations, reduce rendering fidelity, or mute audio because the user's attention is partially obscured (e.g., system menu is open)",
+    "topic": "Session Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How does `XRWebGLLayer` handle framebuffer scaling via `framebufferScaleFactor`?",
+    "options": [
+      "It multiplies the native device resolution by the factor to dynamically adjust render target resolution for performance tuning",
+      "It scales the physical size of the DOM canvas element",
+      "It scales the field of view angle of the projection matrix",
+      "It adjusts the CSS pixel density of the page"
+    ],
+    "correctAnswer": "It multiplies the native device resolution by the factor to dynamically adjust render target resolution for performance tuning",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the structural relationship between `XRSession`, `XRFrame`, and `XRSpace` during a pose query?",
+    "options": [
+      "`frame.getPose(space, baseSpace)` uses the session's tracked state encapsulated in the `XRFrame` to compute the transform between two `XRSpace` objects",
+      "`XRSpace` creates the session, which then generates frames",
+      "`XRFrame` modifies the `XRSpace` coordinates directly",
+      "There is no relation; they operate independently"
+    ],
+    "correctAnswer": "`frame.getPose(space, baseSpace)` uses the session's tracked state encapsulated in the `XRFrame` to compute the transform between two `XRSpace` objects",
+    "topic": "Frames and Poses",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "Why is strict adherence to the WebXR security model (requiring secure contexts and user activation) critical for XR applications?",
+    "options": [
+      "Because spatial tracking data, camera feeds, and immersive control access represent sensitive privacy vectors that could expose physical environments if compromised",
+      "To prevent unauthorized JavaScript execution on standard web pages",
+      "To ensure WebGL shaders run without compiling errors",
+      "To restrict WebXR usage to paid browser extensions"
+    ],
+    "correctAnswer": "Because spatial tracking data, camera feeds, and immersive control access represent sensitive privacy vectors that could expose physical environments if compromised",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you implement image tracking (detecting physical 2D markers/images in AR) using WebXR?",
+    "options": [
+      "By requesting the 'image-tracking' optional feature and querying tracked image states from the XRFrame",
+      "By using regular HTML image tags and CSS media queries",
+      "By running OpenCV.js inside a Web Worker",
+      "By capturing video frames and comparing pixel hashes"
+    ],
+    "correctAnswer": "By requesting the 'image-tracking' optional feature and querying tracked image states from the XRFrame",
+    "topic": "Augmented Reality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the function of `XRProjectionLayer` when utilizing advanced WebXR compositor layers?",
+    "options": [
+      "It represents a layer where the application renders stereoscopic 3D scenes intended for direct compositing by the XR runtime",
+      "It projects HTML DOM elements onto 3D spheres",
+      "It handles shadow map projections for real-time lighting",
+      "It renders monoscopic fallback views for desktop screens"
+    ],
+    "correctAnswer": "It represents a layer where the application renders stereoscopic 3D scenes intended for direct compositing by the XR runtime",
+    "topic": "Advanced Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "When building a multi-user collaborative WebXR experience, how should head and controller transforms be serialized and transmitted over WebSockets?",
+    "options": [
+      "Extract position vectors and quaternion rotations from pose matrices into compact binary or JSON formats, transmit across the network, and interpolate on remote clients",
+      "Send raw WebGL framebuffers as video streams",
+      "Serialize entire Three.js scene graphs including textures on every frame",
+      "Transmit raw DOM events across peer-to-peer WebRTC connections"
+    ],
+    "correctAnswer": "Extract position vectors and quaternion rotations from pose matrices into compact binary or JSON formats, transmit across the network, and interpolate on remote clients",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What potential issue arises if an application performs heavy synchronous CPU computations inside the WebXR `requestAnimationFrame` callback?",
+    "options": [
+      "Frame drops lead to increased motion-to-photon latency, causing severe simulator sickness and disorientation for the user",
+      "The browser automatically upgrades the CPU thread priority",
+      "The WebGL context is permanently lost",
+      "The WebXR session ends with a TimeoutError"
+    ],
+    "correctAnswer": "Frame drops lead to increased motion-to-photon latency, causing severe simulator sickness and disorientation for the user",
+    "topic": "Performance Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "How do you handle controller button mapping variations across different XR hardware (e.g., Oculus Touch vs. Valve Index controllers) in WebXR?",
+    "options": [
+      "By inspecting `inputSource.gamepad.buttons` and `axes` indices or utilizing standard gamepad mapping profiles exposed by the WebXR Gamepad API extension",
+      "By hardcoding button indices for every known device model",
+      "By forcing users to remap buttons via HTML forms",
+      "By ignoring controller input differences and using gaze only"
+    ],
+    "correctAnswer": "By inspecting `inputSource.gamepad.buttons` and `axes` indices or utilizing standard gamepad mapping profiles exposed by the WebXR Gamepad API extension",
+    "topic": "Inputs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "WebXR",
+    "question": "What is the precise role of `XRViewerPose.views` in rendering a stereoscopic frame?",
+    "options": [
+      "It contains an array of `XRView` objects (typically two for left and right eyes), each providing distinct view matrices and projection matrices required for correct binocular rendering",
+      "It provides a list of cameras available in the physical room",
+      "It stores debugging viewports for developer overlays",
+      "It manages video streaming views for remote spectators"
+    ],
+    "correctAnswer": "It contains an array of `XRView` objects (typically two for left and right eyes), each providing distinct view matrices and projection matrices required for correct binocular rendering",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

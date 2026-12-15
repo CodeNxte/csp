@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Ansible",
+    "question": "What is the primary configuration file for Ansible called?",
+    "options": [
+      "ansible.cfg",
+      "hosts.ini",
+      "settings.yml",
+      "config.json"
+    ],
+    "correctAnswer": "ansible.cfg",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which language is used to write Ansible playbooks?",
+    "options": [
+      "JSON",
+      "YAML",
+      "XML",
+      "Python"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Playbooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What protocol does Ansible use by default to communicate with Linux remote hosts?",
+    "options": [
+      "SSH",
+      "Telnet",
+      "WinRM",
+      "HTTPS"
+    ],
+    "correctAnswer": "SSH",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which command-line tool is used to execute ad-hoc commands in Ansible?",
+    "options": [
+      "ansible-playbook",
+      "ansible",
+      "ansible-vault",
+      "ansible-galaxy"
+    ],
+    "correctAnswer": "ansible",
+    "topic": "Ad-hoc Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the default filename for the Ansible inventory?",
+    "options": [
+      "inventory.yml",
+      "hosts",
+      "servers.cfg",
+      "nodes.txt"
+    ],
+    "correctAnswer": "hosts",
+    "topic": "Inventory",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which keyword is used in a playbook to define a list of tasks?",
+    "options": [
+      "steps",
+      "actions",
+      "tasks",
+      "commands"
+    ],
+    "correctAnswer": "tasks",
+    "topic": "Playbooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which command is used to run an Ansible playbook?",
+    "options": [
+      "ansible-run",
+      "ansible-playbook",
+      "ansible-execute",
+      "ansible-apply"
+    ],
+    "correctAnswer": "ansible-playbook",
+    "topic": "Playbooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the name of the built-in module used to manage software packages on Red Hat-based systems?",
+    "options": [
+      "apt",
+      "yum",
+      "package",
+      "dpkg"
+    ],
+    "correctAnswer": "yum",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the name of the built-in module used to manage software packages on Debian-based systems?",
+    "options": [
+      "yum",
+      "apt",
+      "pkg",
+      "rpm"
+    ],
+    "correctAnswer": "apt",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which built-in module is used to copy files from the control node to remote hosts?",
+    "options": [
+      "transfer",
+      "copy",
+      "fetch",
+      "push"
+    ],
+    "correctAnswer": "copy",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What characteristic describes Ansible's execution model regarding state?",
+    "options": [
+      "Imperative",
+      "Procedural",
+      "Idempotent",
+      "Transient"
+    ],
+    "correctAnswer": "Idempotent",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which tool is used to share and download Ansible roles and collections?",
+    "options": [
+      "Ansible Store",
+      "Ansible Hub",
+      "Ansible Galaxy",
+      "Ansible Registry"
+    ],
+    "correctAnswer": "Ansible Galaxy",
+    "topic": "Galaxy",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What command is used to encrypt sensitive data such as passwords in Ansible?",
+    "options": [
+      "ansible-encrypt",
+      "ansible-secure",
+      "ansible-vault",
+      "ansible-crypt"
+    ],
+    "correctAnswer": "ansible-vault",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module is used to ensure a service is running and enabled on boot?",
+    "options": [
+      "daemon",
+      "process",
+      "service",
+      "systemd_unit"
+    ],
+    "correctAnswer": "service",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What keyword is used in a playbook to define variables?",
+    "options": [
+      "data",
+      "vars",
+      "parameters",
+      "arguments"
+    ],
+    "correctAnswer": "vars",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module can be used to execute arbitrary shell commands?",
+    "options": [
+      "command",
+      "shell",
+      "exec",
+      "run"
+    ],
+    "correctAnswer": "shell",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the default user that Ansible attempts to connect as, if not specified?",
+    "options": [
+      "root",
+      "admin",
+      "ansible",
+      "Current logged-in user"
+    ],
+    "correctAnswer": "Current logged-in user",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which file extension is commonly used for Ansible inventory files written in YAML?",
+    "options": [
+      ".ansible",
+      ".inv",
+      ".yaml or .yml",
+      ".hosts"
+    ],
+    "correctAnswer": ".yaml or .yml",
+    "topic": "Inventory",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What command displays documentation for a specific Ansible module?",
+    "options": [
+      "ansible-help",
+      "ansible-doc",
+      "ansible-man",
+      "ansible-info"
+    ],
+    "correctAnswer": "ansible-doc",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which section in a playbook defines which hosts the tasks will run against?",
+    "options": [
+      "targets",
+      "hosts",
+      "servers",
+      "nodes"
+    ],
+    "correctAnswer": "hosts",
+    "topic": "Playbooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the directory structure for organizing Ansible roles called?",
+    "options": [
+      "Ansible skeleton",
+      "Role layout",
+      "Standard role structure",
+      "Ansible tree"
+    ],
+    "correctAnswer": "Standard role structure",
+    "topic": "Roles",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module is used to create directories and files?",
+    "options": [
+      "file",
+      "path",
+      "folder",
+      "directory"
+    ],
+    "correctAnswer": "file",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you check a playbook for syntax errors without running it?",
+    "options": [
+      "ansible-playbook --check playbook.yml",
+      "ansible-playbook --syntax-check playbook.yml",
+      "ansible-playbook --test playbook.yml",
+      "ansible-playbook --dry-run playbook.yml"
+    ],
+    "correctAnswer": "ansible-playbook --syntax-check playbook.yml",
+    "topic": "Playbooks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module is used to ping remote hosts to verify connectivity?",
+    "options": [
+      "ping",
+      "connection_test",
+      "icmp",
+      "win_ping"
+    ],
+    "correctAnswer": "ping",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the term for variables that are automatically gathered about remote hosts at the start of a play?",
+    "options": [
+      "System facts",
+      "Builtins",
+      "Auto-vars",
+      "Environment variables"
+    ],
+    "correctAnswer": "System facts",
+    "topic": "Facts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module is used to manage user accounts on Unix systems?",
+    "options": [
+      "account",
+      "user",
+      "group",
+      "passwd"
+    ],
+    "correctAnswer": "user",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What file format is primarily used for Ansible collections metadata?",
+    "options": [
+      "galaxy.yml",
+      "collection.yml",
+      "meta.yml",
+      "ansible.yml"
+    ],
+    "correctAnswer": "galaxy.yml",
+    "topic": "Collections",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which Ansible command checks if managed nodes are reachable using configured credentials?",
+    "options": [
+      "ansible all -m ping",
+      "ansible-playbook check.yml",
+      "ansible-connection test",
+      "ansible-ping all"
+    ],
+    "correctAnswer": "ansible all -m ping",
+    "topic": "Ad-hoc Commands",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What does 'gather_facts: no' do in a playbook?",
+    "options": [
+      "Disables SSH connections",
+      "Prevents Ansible from collecting system information",
+      "Speeds up playbook syntax checking",
+      "Deletes temporary files"
+    ],
+    "correctAnswer": "Prevents Ansible from collecting system information",
+    "topic": "Facts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module is used to fetch files from remote hosts to the control node?",
+    "options": [
+      "download",
+      "retrieve",
+      "fetch",
+      "pull"
+    ],
+    "correctAnswer": "fetch",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you pass extra variables to an ansible-playbook command from the CLI?",
+    "options": [
+      "-v",
+      "-e",
+      "-p",
+      "-x"
+    ],
+    "correctAnswer": "-e",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which directive allows a task to continue executing even if it fails?",
+    "options": [
+      "ignore_errors: yes",
+      "continue_on_failure: true",
+      "force: yes",
+      "fail_safe: true"
+    ],
+    "correctAnswer": "ignore_errors: yes",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of the 'ansible_managed' string in configuration templates?",
+    "options": [
+      "To track user logins",
+      "To automatically add a warning header that a file is managed by Ansible",
+      "To version control the template",
+      "To check syntax"
+    ],
+    "correctAnswer": "To automatically add a warning header that a file is managed by Ansible",
+    "topic": "Templates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which section inside an inventory file is used to define variables that apply to all hosts?",
+    "options": [
+      "all:vars",
+      "global:vars",
+      "defaults:vars",
+      "ungrouped:vars"
+    ],
+    "correctAnswer": "all:vars",
+    "topic": "Inventory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you write a conditional statement in an Ansible task?",
+    "options": [
+      "when: ansible_os_family == 'RedHat'",
+      "if: ansible_os_family == 'RedHat'",
+      "condition: ansible_os_family == 'RedHat'",
+      "check: ansible_os_family == 'RedHat'"
+    ],
+    "correctAnswer": "when: ansible_os_family == 'RedHat'",
+    "topic": "Conditionals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which keyword is used to loop over a list of items in an Ansible task?",
+    "options": [
+      "repeat",
+      "loop",
+      "iterate",
+      "foreach"
+    ],
+    "correctAnswer": "loop",
+    "topic": "Loops",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What templating engine does Ansible use for configuration files and variable evaluation?",
+    "options": [
+      "Jinja2",
+      "Liquid",
+      "Mustache",
+      "Mako"
+    ],
+    "correctAnswer": "Jinja2",
+    "topic": "Templates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module is used for rendering Jinja2 templates on remote hosts?",
+    "options": [
+      "template",
+      "jinja",
+      "render",
+      "file"
+    ],
+    "correctAnswer": "template",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you register the output of a task into a variable for later use?",
+    "options": [
+      "store:",
+      "save:",
+      "register:",
+      "output:"
+    ],
+    "correctAnswer": "register:",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of handlers in Ansible?",
+    "options": [
+      "To handle error conditions",
+      "To run tasks only when notified by another task that a change occurred",
+      "To handle SSH connections",
+      "To manage vault passwords"
+    ],
+    "correctAnswer": "To run tasks only when notified by another task that a change occurred",
+    "topic": "Handlers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which command allows you to view or edit an encrypted Ansible Vault file without permanently decrypting it on disk?",
+    "options": [
+      "ansible-vault view",
+      "ansible-vault edit",
+      "ansible-vault open",
+      "Both ansible-vault view and ansible-vault edit"
+    ],
+    "correctAnswer": "Both ansible-vault view and ansible-vault edit",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you specify a different inventory file when running 'ansible-playbook'?",
+    "options": [
+      "-i <path>",
+      "-inv <path>",
+      "-f <path>",
+      "-host <path>"
+    ],
+    "correctAnswer": "-i <path>",
+    "topic": "Inventory",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the role of the 'ansible_python_interpreter' variable?",
+    "options": [
+      "Defines the Python version used for Ansible controller scripts",
+      "Points to the Python executable path on the managed host",
+      "Specifies the version of Jinja2",
+      "Sets the default shell"
+    ],
+    "correctAnswer": "Points to the Python executable path on the managed host",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which filter can be used to convert a JSON string back into a data structure in Jinja2?",
+    "options": [
+      "to_json",
+      "from_json",
+      "parse_json",
+      "json_loads"
+    ],
+    "correctAnswer": "from_json",
+    "topic": "Templates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you include tasks from an external file into a playbook?",
+    "options": [
+      "import_playbook",
+      "include_tasks",
+      "load_tasks",
+      "run_tasks"
+    ],
+    "correctAnswer": "include_tasks",
+    "topic": "Playbooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the difference between 'import_tasks' and 'include_tasks'?",
+    "options": [
+      "import_tasks is static (processed at parse time); include_tasks is dynamic (processed at runtime)",
+      "import_tasks is dynamic; include_tasks is static",
+      "There is no difference",
+      "import_tasks only works inside roles"
+    ],
+    "correctAnswer": "import_tasks is static (processed at parse time); include_tasks is dynamic (processed at runtime)",
+    "topic": "Playbooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which parameter in a play allows you to run tasks as a different user (privilege escalation)?",
+    "options": [
+      "sudo: yes",
+      "become: yes",
+      "elevate: true",
+      "run_as_root: true"
+    ],
+    "correctAnswer": "become: yes",
+    "topic": "Privilege Escalation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you restrict a playbook execution to a subset of hosts from the inventory?",
+    "options": [
+      "--limit",
+      "--subset",
+      "--filter",
+      "--hosts"
+    ],
+    "correctAnswer": "--limit",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which directory inside a standard Ansible role stores default variable values?",
+    "options": [
+      "vars/",
+      "defaults/",
+      "parameters/",
+      "settings/"
+    ],
+    "correctAnswer": "defaults/",
+    "topic": "Roles",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the command to install an Ansible collection from Galaxy?",
+    "options": [
+      "ansible-galaxy install collection",
+      "ansible-galaxy collection install",
+      "ansible-collection install",
+      "ansible-install collection"
+    ],
+    "correctAnswer": "ansible-galaxy collection install",
+    "topic": "Collections",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which keyword can be used to pause playbook execution for a set amount of time or until user input?",
+    "options": [
+      "wait",
+      "sleep",
+      "pause",
+      "halt"
+    ],
+    "correctAnswer": "pause",
+    "topic": "Playbooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you access a host's fact variable named 'ansible_hostname' within a template?",
+    "options": [
+      "{{ ansible_hostname }}",
+      "<%= ansible_hostname %>",
+      "${ansible_hostname}",
+      "{{ hostvars.ansible_hostname }}"
+    ],
+    "correctAnswer": "{{ ansible_hostname }}",
+    "topic": "Templates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What does the '--check' flag do when running ansible-playbook?",
+    "options": [
+      "Performs a syntax check",
+      "Runs a dry-run to report potential changes without applying them",
+      "Tests SSH connectivity",
+      "Validates vault passwords"
+    ],
+    "correctAnswer": "Runs a dry-run to report potential changes without applying them",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which block structure allows you to implement try/catch/rescue exception handling in Ansible playbooks?",
+    "options": [
+      "try / except",
+      "block / rescue / always",
+      "trap / catch",
+      "attempt / recover"
+    ],
+    "correctAnswer": "block / rescue / always",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you set a default value for an undefined variable in Jinja2?",
+    "options": [
+      "{{ my_var | default('fallback') }}",
+      "{{ my_var ?? 'fallback' }}",
+      "{{ my_var | or('fallback') }}",
+      "{{ my_var.default('fallback') }}"
+    ],
+    "correctAnswer": "{{ my_var | default('fallback') }}",
+    "topic": "Templates",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which configuration setting controls the number of parallel connections Ansible makes to remote hosts?",
+    "options": [
+      "threads",
+      "forks",
+      "workers",
+      "concurrency"
+    ],
+    "correctAnswer": "forks",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of the 'tags' attribute in Ansible?",
+    "options": [
+      "To categorize hosts in inventory",
+      "To allow running or skipping specific tasks or plays",
+      "To label vault files",
+      "To version control roles"
+    ],
+    "correctAnswer": "To allow running or skipping specific tasks or plays",
+    "topic": "Playbooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you reference a variable defined in another host's scope?",
+    "options": [
+      "{{ hostvars['other_host']['my_var'] }}",
+      "{{ remote_host.my_var }}",
+      "{{ other_host:my_var }}",
+      "{{ get_host('other_host').my_var }}"
+    ],
+    "correctAnswer": "{{ hostvars['other_host']['my_var'] }}",
+    "topic": "Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "Which module is used to manipulate lines in a file, such as configuration files?",
+    "options": [
+      "file_editor",
+      "lineinfile",
+      "text_edit",
+      "replace_line"
+    ],
+    "correctAnswer": "lineinfile",
+    "topic": "Modules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What environment variable can be used to pass the Ansible Vault password file path automatically?",
+    "options": [
+      "ANSIBLE_VAULT_PASSWORD_FILE",
+      "VAULT_PASS_PATH",
+      "ANSIBLE_VAULT_PASS",
+      "ANSIBLE_PASSWORD_FILE"
+    ],
+    "correctAnswer": "ANSIBLE_VAULT_PASSWORD_FILE",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How does Ansible handle SSH pipelining, and what is its primary benefit?",
+    "options": [
+      "It increases security by disabling SSH keys",
+      "It executes commands without copying scripts to the remote host, reducing SSH operations and speeding up execution",
+      "It pipes output directly to a log file",
+      "It compresses inventory files"
+    ],
+    "correctAnswer": "It executes commands without copying scripts to the remote host, reducing SSH operations and speeding up execution",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the difference between 'ansible_local' facts and standard gathered facts?",
+    "options": [
+      "ansible_local facts are custom facts placed in /etc/ansible/facts.d/ on the managed node, while standard facts are gathered automatically by modules.",
+      "ansible_local facts are stored on the controller only.",
+      "ansible_local facts are deprecated.",
+      "There is no difference."
+    ],
+    "correctAnswer": "ansible_local facts are custom facts placed in /etc/ansible/facts.d/ on the managed node, while standard facts are gathered automatically by modules.",
+    "topic": "Facts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you delegate a task to run on the localhost while executing a play targeting a remote server group?",
+    "options": [
+      "delegate_to: localhost",
+      "run_locally: true",
+      "target: localhost",
+      "local_execution: yes"
+    ],
+    "correctAnswer": "delegate_to: localhost",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of the 'run_once: true' directive?",
+    "options": [
+      "Runs the task only on the first host in the inventory, regardless of batch size",
+      "Runs the task only once per playbook execution across all hosts",
+      "Ensures the task is idempotent",
+      "Prevents task retries on failure"
+    ],
+    "correctAnswer": "Runs the task only on the first host in the inventory, regardless of batch size",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do Ansible strategies (e.g., linear vs. free) affect playbook execution?",
+    "options": [
+      "Linear executes tasks step-by-step across all hosts; Free allows hosts to run tasks independently without waiting for other hosts.",
+      "Linear runs tasks sequentially on one host at a time; Free runs them concurrently.",
+      "Linear is for cloud hosts; Free is for bare metal.",
+      "They define how vault passwords are loaded."
+    ],
+    "correctAnswer": "Linear executes tasks step-by-step across all hosts; Free allows hosts to run tasks independently without waiting for other hosts.",
+    "topic": "Strategies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the function of the 'throttle' keyword in a task?",
+    "options": [
+      "Limits the maximum bandwidth for file transfers",
+      "Limits the number of parallel hosts executing that specific task concurrently",
+      "Delays task execution by a set number of seconds",
+      "Throttles CPU usage on remote nodes"
+    ],
+    "correctAnswer": "Limits the number of parallel hosts executing that specific task concurrently",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you write a custom Ansible module, and what language must it be written in?",
+    "options": [
+      "Must be written in Python or Bash and output JSON to stdout",
+      "Must be written in Python only and use special decorators",
+      "Can be written in any language as long as it parses YAML",
+      "Must be written in Jinja2"
+    ],
+    "correctAnswer": "Must be written in Python or Bash and output JSON to stdout",
+    "topic": "Custom Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What does the 'serial' keyword in a play control?",
+    "options": [
+      "The serial number of the Ansible license",
+      "The batch size of hosts processed through the play at one time",
+      "The order of tasks in a role",
+      "The retry count for failed tasks"
+    ],
+    "correctAnswer": "The batch size of hosts processed through the play at one time",
+    "topic": "Advanced Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How does Ansible's variable precedence order prioritize 'role defaults' versus 'extra vars' (-e)?",
+    "options": [
+      "Role defaults have the lowest precedence, while extra vars have the absolute highest precedence.",
+      "Extra vars have the lowest precedence, role defaults have the highest.",
+      "They have equal precedence.",
+      "Role defaults override extra vars."
+    ],
+    "correctAnswer": "Role defaults have the lowest precedence, while extra vars have the absolute highest precedence.",
+    "topic": "Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of the 'ansible_connection: local' setting on a host definition?",
+    "options": [
+      "Forces Ansible to run SSH locally",
+      "Tells Ansible to execute modules locally on the control node without making an SSH connection",
+      "Runs the playbook without an inventory",
+      "Disables fact gathering"
+    ],
+    "correctAnswer": "Tells Ansible to execute modules locally on the control node without making an SSH connection",
+    "topic": "Connections",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you implement asynchronous task execution in Ansible so tasks run in the background?",
+    "options": [
+      "Using 'async' and 'poll' keywords on a task",
+      "Using the 'background: yes' directive",
+      "Setting 'forks' to maximum",
+      "Using threads"
+    ],
+    "correctAnswer": "Using 'async' and 'poll' keywords on a task",
+    "topic": "Asynchronous Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What happens when 'poll: 0' is used with an asynchronous task?",
+    "options": [
+      "Ansible polls every 0 seconds in an infinite loop",
+      "Ansible fires the task in the background and immediately moves to the next task without waiting for results",
+      "The task fails immediately",
+      "Ansible waits synchronously"
+    ],
+    "correctAnswer": "Ansible fires the task in the background and immediately moves to the next task without waiting for results",
+    "topic": "Asynchronous Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is a dynamic inventory plugin in Ansible, and how is it configured?",
+    "options": [
+      "A Python script or YAML configuration file ending in .aws_ec2.yml or similar that queries external APIs at runtime",
+      "An inventory file that updates automatically via cron",
+      "A static file generated by a shell script",
+      "A database table mapped via ODBC"
+    ],
+    "correctAnswer": "A Python script or YAML configuration file ending in .aws_ec2.yml or similar that queries external APIs at runtime",
+    "topic": "Inventory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you handle multiple Ansible Vault password IDs and encrypted files using a password client script?",
+    "options": [
+      "By specifying --vault-id label@prompt or path and configuring vault_identity_list in ansible.cfg",
+      "By combining all passwords into a single string in hosts.ini",
+      "By setting environment variables for each password",
+      "Ansible does not support multiple vault IDs"
+    ],
+    "correctAnswer": "By specifying --vault-id label@prompt or path and configuring vault_identity_list in ansible.cfg",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the difference between 'meta: flush_handlers' and regular handler execution?",
+    "options": [
+      "flush_handlers forces triggered handlers to execute immediately at that point in the playbook rather than waiting until the end of the play",
+      "flush_handlers deletes all queued handlers",
+      "flush_handlers restarts SSH",
+      "There is no difference"
+    ],
+    "correctAnswer": "flush_handlers forces triggered handlers to execute immediately at that point in the playbook rather than waiting until the end of the play",
+    "topic": "Handlers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you write a custom filter plugin for Ansible?",
+    "options": [
+      "By creating a Python file inside a 'filter_plugins' directory in the collection or role containing a FilterModule class",
+      "By defining Jinja macros in a vars file",
+      "By adding python functions to ansible.cfg",
+      "By using shell scripts"
+    ],
+    "correctAnswer": "By creating a Python file inside a 'filter_plugins' directory in the collection or role containing a FilterModule class",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What does the 'any_errors_fatal: true' setting accomplish in a play or block?",
+    "options": [
+      "Causes the entire playbook to fail immediately on any host if any task fails on any host",
+      "Ignores all errors",
+      "Kills the SSH connection",
+      "Marks only the failing host as failed"
+    ],
+    "correctAnswer": "Causes the entire playbook to fail immediately on any host if any task fails on any host",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How does the 'ansible_run_tags' and 'ansible_skip_tags' magic variables function?",
+    "options": [
+      "They allow inspecting or modifying tags currently being executed from within a running task or template",
+      "They disable tagging entirely",
+      "They define new tags dynamically",
+      "They log skipped tasks"
+    ],
+    "correctAnswer": "They allow inspecting or modifying tags currently being executed from within a running task or template",
+    "topic": "Playbooks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of the '--export' flag in ansible-vault?",
+    "options": [
+      "It is not a valid Ansible Vault flag; vault files are plain text when decrypted",
+      "To export keys to a keyring",
+      "To convert vault files to JSON",
+      "To back up encrypted files"
+    ],
+    "correctAnswer": "It is not a valid Ansible Vault flag; vault files are plain text when decrypted",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you access the previous task's failure message within a 'rescue' block?",
+    "options": [
+      "{{ ansible_failed_result }}",
+      "{{ ansible_nested_error }}",
+      "{{ failed_task.msg }}",
+      "{{ error_message }}"
+    ],
+    "correctAnswer": "{{ ansible_failed_result }}",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the function of the 'add_host' module during playbook execution?",
+    "options": [
+      "Permanently edits the inventory file on disk",
+      "Dynamically adds a new host to the in-memory inventory for subsequent plays or tasks",
+      "Adds a host to SSH known_hosts",
+      "Registers a host fact"
+    ],
+    "correctAnswer": "Dynamically adds a new host to the in-memory inventory for subsequent plays or tasks",
+    "topic": "Dynamic Inventory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How does the 'group_by' module work in a playbook?",
+    "options": [
+      "Creates dynamic inventory groups at runtime based on task results or host facts",
+      "Sorts the inventory alphabetically",
+      "Groups tasks into blocks",
+      "Groups log outputs"
+    ],
+    "correctAnswer": "Creates dynamic inventory groups at runtime based on task results or host facts",
+    "topic": "Inventory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of the 'ansible_port' connection variable?",
+    "options": [
+      "Sets the non-standard SSH port for connecting to a specific managed node",
+      "Defines the port for Ansible Galaxy downloads",
+      "Configures the API port for AWX",
+      "Sets the WinRM port only"
+    ],
+    "correctAnswer": "Sets the non-standard SSH port for connecting to a specific managed node",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do you write a lookup plugin in Ansible?",
+    "options": [
+      "As a Python class inheriting from LookupBase in the lookup_plugins directory",
+      "As a Jinja macro",
+      "As a shell script in files/",
+      "As a YAML manifest"
+    ],
+    "correctAnswer": "As a Python class inheriting from LookupBase in the lookup_plugins directory",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the role of the 'ansible-connection' command-line utility?",
+    "options": [
+      "Manages persistent SSH connection background processes (ControlPersist)",
+      "Tests network latency",
+      "Encrypts SSH keys",
+      "Installs remote connections"
+    ],
+    "correctAnswer": "Manages persistent SSH connection background processes (ControlPersist)",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How does Ansible ensure idempotency when using shell or command modules?",
+    "options": [
+      "It doesn't; shell and command modules are inherently non-idempotent unless paired with 'creates' or 'removes' parameters",
+      "Ansible automatically analyzes shell script syntax and simulates execution",
+      "It wraps commands in transactions",
+      "It caches command outputs"
+    ],
+    "correctAnswer": "It doesn't; shell and command modules are inherently non-idempotent unless paired with 'creates' or 'removes' parameters",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What is the purpose of the 'statically imported' versus 'dynamically included' distinction for roles and tasks?",
+    "options": [
+      "Static imports (import_role) are processed before playbook execution begins (affecting loops and tags), while dynamic includes (include_role) are processed as encountered at runtime.",
+      "Dynamic imports are faster.",
+      "Static imports cannot use variables.",
+      "There is no functional difference."
+    ],
+    "correctAnswer": "Static imports (import_role) are processed before playbook execution begins (affecting loops and tags), while dynamic includes (include_role) are processed as encountered at runtime.",
+    "topic": "Roles",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How can you pass a password securely from a pipeline or secret manager without storing vault passwords in files?",
+    "options": [
+      "Using stdin with --vault-password-file - or environment variables",
+      "By hardcoding it in ansible.cfg",
+      "By printing it to stdout",
+      "Vault passwords must always be stored in files"
+    ],
+    "correctAnswer": "Using stdin with --vault-password-file - or environment variables",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "What does the 'ansible_delegated_vars' magic variable contain?",
+    "options": [
+      "Variables specific to hosts that a task was delegated to",
+      "All variables from the control node",
+      "Vault credentials",
+      "Connection timeout settings"
+    ],
+    "correctAnswer": "Variables specific to hosts that a task was delegated to",
+    "topic": "Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Ansible",
+    "question": "How do callback plugins function in Ansible, and what can they be used for?",
+    "options": [
+      "They intercept Ansible events (like playbook start, task failure) to customize output logging, send notifications, or integrate with external monitoring systems.",
+      "They handle callback functions in Jinja templates.",
+      "They manage asynchronous task polling.",
+      "They process SSH authentication callbacks."
+    ],
+    "correctAnswer": "They intercept Ansible events (like playbook start, task failure) to customize output logging, send notifications, or integrate with external monitoring systems.",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

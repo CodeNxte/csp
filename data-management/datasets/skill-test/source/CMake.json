@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "CMake",
+    "question": "What is the name of the primary configuration file used by CMake?",
+    "options": [
+      "CMakeLists.txt",
+      "Makefile.cmake",
+      "build.cmake",
+      "config.txt"
+    ],
+    "correctAnswer": "CMakeLists.txt",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command is used to define the minimum required version of CMake?",
+    "options": [
+      "cmake_minimum_required",
+      "cmake_version",
+      "require_cmake",
+      "set_cmake_version"
+    ],
+    "correctAnswer": "cmake_minimum_required",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command is used to add an executable target in CMake?",
+    "options": [
+      "add_executable",
+      "create_target",
+      "make_executable",
+      "build_exe"
+    ],
+    "correctAnswer": "add_executable",
+    "topic": "Targets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do you reference the value of a variable named 'MY_VAR' in CMake?",
+    "options": [
+      "${MY_VAR}",
+      "$MY_VAR",
+      "$(MY_VAR)",
+      "%MY_VAR%"
+    ],
+    "correctAnswer": "${MY_VAR}",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command is used to define a static or shared library target?",
+    "options": [
+      "add_library",
+      "create_library",
+      "make_library",
+      "build_lib"
+    ],
+    "correctAnswer": "add_library",
+    "topic": "Targets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What command is used to specify include directories for a target?",
+    "options": [
+      "target_include_directories",
+      "include_directories",
+      "set_include_path",
+      "add_include_dirs"
+    ],
+    "correctAnswer": "target_include_directories",
+    "topic": "Include Directories",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command links libraries to a target?",
+    "options": [
+      "target_link_libraries",
+      "link_libraries",
+      "add_dependencies",
+      "use_libraries"
+    ],
+    "correctAnswer": "target_link_libraries",
+    "topic": "Linking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which generator expression or variable is commonly used to check if the build type is Release?",
+    "options": [
+      "CMAKE_BUILD_TYPE",
+      "IS_RELEASE",
+      "BUILD_MODE",
+      "CMAKE_RELEASE_MODE"
+    ],
+    "correctAnswer": "CMAKE_BUILD_TYPE",
+    "topic": "Build Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What command is used to print a message to the user during configuration?",
+    "options": [
+      "message",
+      "print",
+      "echo",
+      "log"
+    ],
+    "correctAnswer": "message",
+    "topic": "Logging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command is used to include another CMake file or subdirectory?",
+    "options": [
+      "add_subdirectory",
+      "include_file",
+      "import_dir",
+      "load_subdirectory"
+    ],
+    "correctAnswer": "add_subdirectory",
+    "topic": "Subdirectories",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the standard command to set a normal variable in CMake?",
+    "options": [
+      "set",
+      "define",
+      "assign",
+      "let"
+    ],
+    "correctAnswer": "set",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command defines a project name and its supported languages?",
+    "options": [
+      "project",
+      "init_project",
+      "cmake_project",
+      "define_project"
+    ],
+    "correctAnswer": "project",
+    "topic": "Project Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do you write a line comment in a CMakeLists.txt file?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "/* This is a comment */",
+      "-- This is a comment"
+    ],
+    "correctAnswer": "# This is a comment",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which tool is typically used to run the generated build files on Unix-like systems after running cmake?",
+    "options": [
+      "make",
+      "compile",
+      "execute",
+      "build"
+    ],
+    "correctAnswer": "make",
+    "topic": "Build Process",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the command to clear or unset a variable in CMake?",
+    "options": [
+      "unset",
+      "clear",
+      "delete",
+      "remove"
+    ],
+    "correctAnswer": "unset",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the primary advantage of using target-based commands (e.g., target_compile_definitions) over global commands?",
+    "options": [
+      "Properties propagate correctly through dependency trees via usage requirements",
+      "They run faster during the build phase",
+      "They automatically format the source code",
+      "They bypass the need for a compiler"
+    ],
+    "correctAnswer": "Properties propagate correctly through dependency trees via usage requirements",
+    "topic": "Targets & Properties",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the purpose of the `PRIVATE`, `PUBLIC`, and `INTERFACE` keywords in target-linking and include commands?",
+    "options": [
+      "To control the scope and propagation of usage requirements to dependent targets",
+      "To set access control modifiers like in C++ classes",
+      "To determine file system permissions for output binaries",
+      "To optimize multi-threaded compilation"
+    ],
+    "correctAnswer": "To control the scope and propagation of usage requirements to dependent targets",
+    "topic": "Scope Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do you find and use an external package that provides a CMake config file (e.g., FooConfig.cmake)?",
+    "options": [
+      "find_package(Foo REQUIRED)",
+      "include_package(Foo)",
+      "use_external(Foo)",
+      "import_package(Foo)"
+    ],
+    "correctAnswer": "find_package(Foo REQUIRED)",
+    "topic": "Packages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the purpose of `CMAKE_CURRENT_SOURCE_DIR`?",
+    "options": [
+      "It represents the directory containing the CMakeLists.txt currently being processed",
+      "It represents the root directory of the entire build tree",
+      "It represents the user's home directory",
+      "It represents the directory where the compiler binary resides"
+    ],
+    "correctAnswer": "It represents the directory containing the CMakeLists.txt currently being processed",
+    "topic": "Variables & Paths",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command allows you to execute external programs during the CMake *configuration* step?",
+    "options": [
+      "execute_process",
+      "add_custom_command",
+      "add_custom_target",
+      "run_command"
+    ],
+    "correctAnswer": "execute_process",
+    "topic": "Scripting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the difference between `add_custom_command` and `add_custom_target`?",
+    "options": [
+      "add_custom_command generates output files tied to dependency rules, whereas add_custom_target builds a target that always runs when invoked",
+      "add_custom_command is for shell scripts, add_custom_target is for C++ files",
+      "There is no difference; they are aliases",
+      "add_custom_command only works at configure time"
+    ],
+    "correctAnswer": "add_custom_command generates output files tied to dependency rules, whereas add_custom_target builds a target that always runs when invoked",
+    "topic": "Custom Commands",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do you conditionally check if a target exists in CMake?",
+    "options": [
+      "if(TARGET my_target)",
+      "if(EXISTS target my_target)",
+      "if(DEFINED_TARGET my_target)",
+      "if(IS_TARGET my_target)"
+    ],
+    "correctAnswer": "if(TARGET my_target)",
+    "topic": "Control Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What command is used to configure a template file (like config.h.in) by replacing variables?",
+    "options": [
+      "configure_file",
+      "generate_file",
+      "parse_template",
+      "expand_file"
+    ],
+    "correctAnswer": "configure_file",
+    "topic": "File Generation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is an OBJECT library in CMake (`add_library(... OBJECT ...)`)?",
+    "options": [
+      "A collection of object files compiled from source files, without archiving them into a static or shared library file",
+      "A library written in an object-oriented language like Java",
+      "A pre-compiled binary library imported from a third party",
+      "A header-only library wrapper"
+    ],
+    "correctAnswer": "A collection of object files compiled from source files, without archiving them into a static or shared library file",
+    "topic": "Targets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do you enable testing in a CMake project?",
+    "options": [
+      "enable_testing()",
+      "add_testing()",
+      "set(BUILD_TESTING ON)",
+      "include(CTest)"
+    ],
+    "correctAnswer": "enable_testing()",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Which command is used to add a test to be run by CTest?",
+    "options": [
+      "add_test",
+      "register_test",
+      "create_test",
+      "cmake_test"
+    ],
+    "correctAnswer": "add_test",
+    "topic": "Testing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the purpose of `cmake_policy()`?",
+    "options": [
+      "To manage compatibility and behavior changes between different CMake versions",
+      "To enforce coding style guidelines on source files",
+      "To set security policies for external package downloads",
+      "To restrict compiler warnings"
+    ],
+    "correctAnswer": "To manage compatibility and behavior changes between different CMake versions",
+    "topic": "Policies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How can you append elements to an existing list variable in CMake?",
+    "options": [
+      "list(APPEND my_list item)",
+      "set(my_list ${my_list} item)",
+      "push(my_list item)",
+      "Both list(APPEND...) and set(...) work"
+    ],
+    "correctAnswer": "Both list(APPEND...) and set(...) work",
+    "topic": "Lists",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What does the generator expression $<CONFIG:Debug> evaluate to?",
+    "options": [
+      "1 if the build configuration is Debug, else 0",
+      "The string \"Debug\"",
+      "True or False",
+      "The path to the debug executable"
+    ],
+    "correctAnswer": "1 if the build configuration is Debug, else 0",
+    "topic": "Generator Expressions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do you export targets so that other projects can easily find and use them via `find_package`?",
+    "options": [
+      "Using export() and install(EXPORT ...)",
+      "Using make_public()",
+      "Using share_target()",
+      "Using publish_package()"
+    ],
+    "correctAnswer": "Using export() and install(EXPORT ...)",
+    "topic": "Installation & Exporting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the precise mechanism by which FetchContent downloads and makes dependencies available in modern CMake?",
+    "options": [
+      "It populates the content at configure time using ExternalProject under the hood, allowing subdirectories to be included directly",
+      "It downloads packages during the build phase via a Makefile rule",
+      "It installs packages globally on the host operating system's package manager",
+      "It compiles packages remotely on a CMake cloud server"
+    ],
+    "correctAnswer": "It populates the content at configure time using ExternalProject under the hood, allowing subdirectories to be included directly",
+    "topic": "FetchContent",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "Explain how target property evaluation differs between build-time and configure-time for generator expressions.",
+    "options": [
+      "Configure-time variables are evaluated once when CMake runs; generator expressions are evaluated during build-generation/build-time per-configuration",
+      "Generator expressions are evaluated at configure-time, while standard variables are evaluated at link-time",
+      "There is no difference; all expressions are resolved before any targets are created",
+      "Generator expressions can only be evaluated when using Ninja, whereas configure-time variables work everywhere"
+    ],
+    "correctAnswer": "Configure-time variables are evaluated once when CMake runs; generator expressions are evaluated during build-generation/build-time per-configuration",
+    "topic": "Generator Expressions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "When writing a find-module (FindFoo.cmake), what variable should be set to indicate success to `find_package`?",
+    "options": [
+      "Foo_FOUND",
+      "Foo_SUCCESS",
+      "FIND_FOO_STATUS",
+      "Foo_AVAILABLE"
+    ],
+    "correctAnswer": "Foo_FOUND",
+    "topic": "Find Modules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the purpose of an INTERFACE library (`add_library(... INTERFACE)`)?",
+    "options": [
+      "To bundle header-only libraries or usage requirements without producing any compiled output files",
+      "To create a graphical user interface binding for CMake",
+      "To interface with legacy makefiles via an external wrapper",
+      "To define abstract virtual classes in C++ through CMake"
+    ],
+    "correctAnswer": "To bundle header-only libraries or usage requirements without producing any compiled output files",
+    "topic": "Targets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do CMake toolchain files (`CMAKE_TOOLCHAIN_FILE`) modify the configuration behavior?",
+    "options": [
+      "They set up cross-compilation variables, system name, compilers, and target environments before the project command initializes",
+      "They override the compiler optimization flags globally during the link phase",
+      "They specify custom unit testing frameworks for CTest",
+      "They automatically generate IDE workspace files for Visual Studio"
+    ],
+    "correctAnswer": "They set up cross-compilation variables, system name, compilers, and target environments before the project command initializes",
+    "topic": "Cross-Compiling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the primary difference between `find_package(<Package> REQUIRED)` in CONFIG mode vs MODULE mode?",
+    "options": [
+      "CONFIG mode looks for package-provided config files (<Package>Config.cmake), whereas MODULE mode looks for Find<Package>.cmake scripts supplied by CMake or the project",
+      "MODULE mode is faster because it compiles source code directly",
+      "CONFIG mode is only available for header-only libraries",
+      "MODULE mode requires an active internet connection to download files"
+    ],
+    "correctAnswer": "CONFIG mode looks for package-provided config files (<Package>Config.cmake), whereas MODULE mode looks for Find<Package>.cmake scripts supplied by CMake or the project",
+    "topic": "Packages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How does `cmake --preset` work, introduced in CMake 3.19?",
+    "options": [
+      "It reads configuration presets from CMakePresets.json or CMakeUserPresets.json to simplify building with predefined configurations",
+      "It presets environment variables on the operating system registry",
+      "It generates preset unit tests for CTest execution",
+      "It compiles pre-compiled headers faster"
+    ],
+    "correctAnswer": "It reads configuration presets from CMakePresets.json or CMakeUserPresets.json to simplify building with predefined configurations",
+    "topic": "Presets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is a major limitation of using standard `include_directories()` instead of `target_include_directories()` in modern CMake?",
+    "options": [
+      "include_directories() has directory scope and leaks include paths globally to all subsequent subdirectories and targets",
+      "include_directories() only works for C files, not C++ files",
+      "include_directories() cannot accept absolute paths",
+      "include_directories() is deprecated and causes CMake to throw a fatal error"
+    ],
+    "correctAnswer": "include_directories() has directory scope and leaks include paths globally to all subsequent subdirectories and targets",
+    "topic": "Scope Control",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How can you implement function overloading or check for optional arguments inside a custom CMake function?",
+    "options": [
+      "Using the `cmake_parse_arguments` command",
+      "Using standard C++ parameter unpacking syntax",
+      "CMake does not support functions with variable arguments",
+      "Checking `ARGC` and `ARGV` manually with if statements only"
+    ],
+    "correctAnswer": "Using the `cmake_parse_arguments` command",
+    "topic": "Scripting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What does the generator expression `$<$<BOOL:${FOO}>:bar>` evaluate to?",
+    "options": [
+      "\"bar\" if the variable FOO evaluates to true, otherwise empty string",
+      "1 if FOO is true and bar is defined, otherwise 0",
+      "A syntax error because generator expressions cannot contain variables",
+      "True if FOO equals bar"
+    ],
+    "correctAnswer": "\"bar\" if the variable FOO evaluates to true, otherwise empty string",
+    "topic": "Generator Expressions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the purpose of `CMAKE_POSITION_INDEPENDENT_CODE`?",
+    "options": [
+      "To globally enable Position Independent Code (-fPIC), which is required when compiling static libraries to be linked into shared libraries",
+      "To ensure source code paths are relative rather than absolute in binaries",
+      "To make CMake scripts independent of the host operating system",
+      "To allow multi-architecture fat binaries on macOS"
+    ],
+    "correctAnswer": "To globally enable Position Independent Code (-fPIC), which is required when compiling static libraries to be linked into shared libraries",
+    "topic": "Compiler Flags",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How do imported targets (`add_library(Foo IMPORTED)`) behave in CMake?",
+    "options": [
+      "They allow referencing pre-existing third-party libraries outside the build tree with properties likeIMPORTED_LOCATION",
+      "They import source files from remote git repositories into the local source tree",
+      "They automatically build external projects from source during the install phase",
+      "They convert shared libraries into static libraries automatically"
+    ],
+    "correctAnswer": "They allow referencing pre-existing third-party libraries outside the build tree with properties likeIMPORTED_LOCATION",
+    "topic": "Imported Targets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the function of `add_custom_command` with the `BYPRODUCTS` option?",
+    "options": [
+      "It specifies files generated by the custom command that are not explicitly listed as outputs, helping parallel build tools track dependencies correctly",
+      "It defines secondary executable targets to be built after the main target",
+      "It cleans up temporary files generated during the compile phase",
+      "It specifies log files for build failure diagnostics"
+    ],
+    "correctAnswer": "It specifies files generated by the custom command that are not explicitly listed as outputs, helping parallel build tools track dependencies correctly",
+    "topic": "Custom Commands",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "How does `ExternalProject_Add` differ from `FetchContent`?",
+    "options": [
+      "ExternalProject_Add downloads and builds external projects during the *build* phase, whereas FetchContent populates them during the *configure* phase",
+      "ExternalProject_Add is obsolete and has been entirely removed from modern CMake",
+      "FetchContent only works for header-only libraries, while ExternalProject_Add works for binaries",
+      "ExternalProject_Add runs entirely inside the CMake GUI"
+    ],
+    "correctAnswer": "ExternalProject_Add downloads and builds external projects during the *build* phase, whereas FetchContent populates them during the *configure* phase",
+    "topic": "External Projects",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "CMake",
+    "question": "What is the behavior of variable scoping when invoking a `macro()` versus a `function()` in CMake?",
+    "options": [
+      "A macro evaluates in the caller's variable scope (no new scope is created), whereas a function creates a new variable scope",
+      "A macro creates a new local scope, while a function modifies global variables",
+      "There is no difference; both create local function scopes",
+      "Macros cannot access variables defined outside their definition block"
+    ],
+    "correctAnswer": "A macro evaluates in the caller's variable scope (no new scope is created), whereas a function creates a new variable scope",
+    "topic": "Scope Control",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

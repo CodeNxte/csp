@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the primary default communication channel between the Kubernetes API server and worker nodes?",
+    "options": [
+      "HTTP unencrypted",
+      "HTTPS (TLS)",
+      "SSH tunnel",
+      "gRPC plain text"
+    ],
+    "correctAnswer": "HTTPS (TLS)",
+    "topic": "Cluster Communication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which Kubernetes resource is used to inject sensitive data, such as passwords or tokens, into pods?",
+    "options": [
+      "ConfigMap",
+      "Secret",
+      "Volume",
+      "Deployment"
+    ],
+    "correctAnswer": "Secret",
+    "topic": "Secrets Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which component in the Kubernetes control plane is responsible for authenticating and authorizing API requests?",
+    "options": [
+      "Kubelet",
+      "Kube-proxy",
+      "API Server",
+      "Controller Manager"
+    ],
+    "correctAnswer": "API Server",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "By default, what type of namespace does Kubernetes create automatically upon cluster installation to hold core cluster components?",
+    "options": [
+      "default",
+      "kube-system",
+      "kube-public",
+      "kube-node-lease"
+    ],
+    "correctAnswer": "kube-system",
+    "topic": "Namespaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What does RBAC stand for in the context of Kubernetes security?",
+    "options": [
+      "Role-Based Access Control",
+      "Resource-Based Allocation Cluster",
+      "Route Buffer Access Control",
+      "Remote Binding and Certificate"
+    ],
+    "correctAnswer": "Role-Based Access Control",
+    "topic": "RBAC",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which field in a Pod specification determines the security context settings for an individual container?",
+    "options": [
+      "securityContext",
+      "rbacContext",
+      "podPolicy",
+      "accessControl"
+    ],
+    "correctAnswer": "securityContext",
+    "topic": "Pod Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which network policy default behavior is standard for Kubernetes when no network policies are applied to a namespace?",
+    "options": [
+      "Deny all ingress and egress",
+      "Allow all ingress and egress",
+      "Allow only egress",
+      "Deny only cross-namespace traffic"
+    ],
+    "correctAnswer": "Allow all ingress and egress",
+    "topic": "Network Policies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What kind of file does kubeadm use to store the cluster's client certificates and keys by default?",
+    "options": [
+      "PEM files in /etc/kubernetes/pki",
+      "JSON files in /var/lib/kubelet",
+      "Plain text in /root/certs",
+      "Binary blobs in etcd"
+    ],
+    "correctAnswer": "PEM files in /etc/kubernetes/pki",
+    "topic": "Certificates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which tool is commonly used to scan container images for known vulnerabilities before deploying them to Kubernetes?",
+    "options": [
+      "Trivy",
+      "Kube-proxy",
+      "CoreDNS",
+      "Kubectl"
+    ],
+    "correctAnswer": "Trivy",
+    "topic": "Container Scanning",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What command is used to inspect the logs of a specific container in a pod to check for security anomalies?",
+    "options": [
+      "kubectl logs",
+      "kubectl describe",
+      "kubectl get",
+      "kubectl exec"
+    ],
+    "correctAnswer": "kubectl logs",
+    "topic": "Auditing and Logging",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which service account is automatically mounted into pods if no specific service account is referenced?",
+    "options": [
+      "admin",
+      "default",
+      "system:node",
+      "kube-dns"
+    ],
+    "correctAnswer": "default",
+    "topic": "Service Accounts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What port does the secure HTTPS API server listen on by default in a Kubernetes cluster?",
+    "options": [
+      "8080",
+      "6443",
+      "10250",
+      "2379"
+    ],
+    "correctAnswer": "6443",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which mechanism ensures that pods cannot run as the root user by default in restricted Pod Security Standards?",
+    "options": [
+      "runAsNonRoot: true",
+      "rootAccess: false",
+      "privileged: false",
+      "user: 1000"
+    ],
+    "correctAnswer": "runAsNonRoot: true",
+    "topic": "Pod Security Standards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What object type is used to grant cluster-wide permissions in Kubernetes RBAC?",
+    "options": [
+      "Role",
+      "ClusterRole",
+      "RoleBinding",
+      "SecurityContext"
+    ],
+    "correctAnswer": "ClusterRole",
+    "topic": "RBAC",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which command allows an administrator to quickly check if a specific action is allowed for the current user?",
+    "options": [
+      "kubectl auth can-i",
+      "kubectl check-permission",
+      "kubectl verify",
+      "kubectl test-rbac"
+    ],
+    "correctAnswer": "kubectl auth can-i",
+    "topic": "RBAC",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "How are Kubernetes Secrets stored by default in etcd?",
+    "options": [
+      "Encrypted with AES-256",
+      "Encrypted with RSA-4096",
+      "Base64 encoded (unencrypted at rest)",
+      "Plain text hashes"
+    ],
+    "correctAnswer": "Base64 encoded (unencrypted at rest)",
+    "topic": "Secrets Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which admission controller is responsible for enforcing Pod Security Standards across namespaces via labels?",
+    "options": [
+      "PodSecurity",
+      "ResourceQuota",
+      "NamespaceLifecycle",
+      "AlwaysAdmit"
+    ],
+    "correctAnswer": "PodSecurity",
+    "topic": "Admission Controllers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the primary purpose of configuring an admission webhook in Kubernetes?",
+    "options": [
+      "To load balance incoming pod traffic",
+      "To mutate or validate API requests before persistence",
+      "To encrypt cluster backups",
+      "To manage node autoscaling"
+    ],
+    "correctAnswer": "To mutate or validate API requests before persistence",
+    "topic": "Admission Controllers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which component directly communicates with the container runtime on a worker node and enforces node-level security?",
+    "options": [
+      "Kube-apiserver",
+      "Kubelet",
+      "Kube-scheduler",
+      "CoreDNS"
+    ],
+    "correctAnswer": "Kubelet",
+    "topic": "Node Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the function of the `automountServiceAccountToken: false` setting in a Pod spec?",
+    "options": [
+      "Disables automatic token mounting to prevent API credential theft",
+      "Blocks all network traffic from the pod",
+      "Prevents the pod from writing to local volumes",
+      "Disables container logging"
+    ],
+    "correctAnswer": "Disables automatic token mounting to prevent API credential theft",
+    "topic": "Service Accounts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which of the following describes a RoleBinding versus a ClusterRoleBinding?",
+    "options": [
+      "RoleBinding grants permissions within a specific namespace, whereas ClusterRoleBinding grants cluster-wide permissions.",
+      "RoleBinding applies only to nodes, ClusterRoleBinding applies to pods.",
+      "RoleBinding is deprecated in favor of ClusterRoleBinding.",
+      "RoleBinding requires root privileges to create."
+    ],
+    "correctAnswer": "RoleBinding grants permissions within a specific namespace, whereas ClusterRoleBinding grants cluster-wide permissions.",
+    "topic": "RBAC",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which protocol is used for encrypted communication between the Kubelet and the API server?",
+    "options": [
+      "HTTPS with mutual TLS (mTLS)",
+      "Plain HTTP over port 10250",
+      "SSH public key authentication",
+      "IPSec tunneling"
+    ],
+    "correctAnswer": "HTTPS with mutual TLS (mTLS)",
+    "topic": "Cluster Communication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the function of the Kubernetes Audit Log feature?",
+    "options": [
+      "Records all incoming API requests with timestamps, user info, and actions taken",
+      "Monitors CPU and memory usage of containers",
+      "Tracks network packet drops between nodes",
+      "Analyzes container image layers for vulnerabilities"
+    ],
+    "correctAnswer": "Records all incoming API requests with timestamps, user info, and actions taken",
+    "topic": "Auditing and Logging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which setting in `securityContext` prevents a container from gaining new privileges, such as through setuid binaries?",
+    "options": [
+      "allowPrivilegeEscalation: false",
+      "privileged: false",
+      "readOnlyRootFilesystem: true",
+      "runAsNonRoot: true"
+    ],
+    "correctAnswer": "allowPrivilegeEscalation: false",
+    "topic": "Pod Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which tool provides runtime security and threat detection for Kubernetes by monitoring system calls using eBPF?",
+    "options": [
+      "Falco",
+      "Fluentd",
+      "Prometheus",
+      "Helm"
+    ],
+    "correctAnswer": "Falco",
+    "topic": "Runtime Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the purpose of enabling encryption at rest for etcd?",
+    "options": [
+      "Protects sensitive data like Secrets from being read if etcd backup files or storage are compromised",
+      "Speeds up queries to the Kubernetes database",
+      "Encrypts inter-pod network communications",
+      "Secures container image registries"
+    ],
+    "correctAnswer": "Protects sensitive data like Secrets from being read if etcd backup files or storage are compromised",
+    "topic": "Secrets Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "How does a NetworkPolicy determine which pods are targeted for traffic restriction?",
+    "options": [
+      "Using pod selector labels (`podSelector`)",
+      "Using node IP addresses",
+      "Using container image names",
+      "Using persistent volume claims"
+    ],
+    "correctAnswer": "Using pod selector labels (`podSelector`)",
+    "topic": "Network Policies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the primary role of OpenID Connect (OIDC) integration in Kubernetes?",
+    "options": [
+      "External token-based user authentication",
+      "Internal pod-to-pod encryption",
+      "Node bootstrapping",
+      "Storage encryption"
+    ],
+    "correctAnswer": "External token-based user authentication",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which Pod Security Standard level allows for known privilege escalations and broad container configurations while offering baseline checks?",
+    "options": [
+      "Baseline",
+      "Privileged",
+      "Restricted",
+      "Custom"
+    ],
+    "correctAnswer": "Baseline",
+    "topic": "Pod Security Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the purpose of the `NodeRestriction` admission plugin?",
+    "options": [
+      "Prevents Kubelets from modifying resources they shouldn't, such as pods belonging to other nodes",
+      "Limits the maximum number of pods per node",
+      "Restricts CPU and memory allocation per namespace",
+      "Blocks untrusted container registries"
+    ],
+    "correctAnswer": "Prevents Kubelets from modifying resources they shouldn't, such as pods belonging to other nodes",
+    "topic": "Admission Controllers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "In a hardened Kubernetes environment, how should API server anonymous authentication (`--anonymous-auth`) typically be configured?",
+    "options": [
+      "Set to false",
+      "Set to true",
+      "Set to permissive",
+      "Configured via a ServiceAccount"
+    ],
+    "correctAnswer": "Set to false",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "When configuring encryption-at-rest for etcd using an `EncryptionConfiguration` file, which provider type is recommended for maximum security?",
+    "options": [
+      "aescbc",
+      "secretbox",
+      "identity",
+      "aesgcm"
+    ],
+    "correctAnswer": "aesgcm",
+    "topic": "Secrets Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which mechanism does Kubernetes use to validate ServiceAccount tokens securely without making continuous API calls for every request?",
+    "options": [
+      "JSON Web Tokens (JWT) with cryptographic signature verification via public keys",
+      "Symmetric shared secrets stored in kube-system",
+      "Kerberos tickets cached in etcd",
+      "Basic authentication token tables"
+    ],
+    "correctAnswer": "JSON Web Tokens (JWT) with cryptographic signature verification via public keys",
+    "topic": "Service Accounts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the security implication of binding a ClusterRole to the `system:authenticated` group?",
+    "options": [
+      "Any authenticated user in the cluster gains those elevated permissions",
+      "Only cluster administrators gain access",
+      "Only service accounts in the default namespace gain access",
+      "It restricts access exclusively to anonymous users"
+    ],
+    "correctAnswer": "Any authenticated user in the cluster gains those elevated permissions",
+    "topic": "RBAC",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "How does the Kubernetes API server handle incoming requests when multiple ValidatingWebhooks return conflicting decisions?",
+    "options": [
+      "If any validating webhook denies the request, the entire request is denied (fail-closed)",
+      "The request is allowed if at least one webhook approves",
+      "Webhooks are executed randomly until an approval is found",
+      "Conflicts cause the API server to panic and restart"
+    ],
+    "correctAnswer": "If any validating webhook denies the request, the entire request is denied (fail-closed)",
+    "topic": "Admission Controllers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which kernel capability should be explicitly dropped in a hardened pod security context to prevent raw socket creation and packet sniffing?",
+    "options": [
+      "NET_RAW",
+      "SYS_ADMIN",
+      "NET_ADMIN",
+      "SYS_PTRACE"
+    ],
+    "correctAnswer": "NET_RAW",
+    "topic": "Pod Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the security risk of leaving the Kubelet's `--read-only-port` (typically port 10255) enabled?",
+    "options": [
+      "It allows unauthenticated reading of pod specs, container logs, and cluster metrics",
+      "It permits remote root code execution without authentication",
+      "It exposes etcd database contents directly",
+      "It bypasses all network policies"
+    ],
+    "correctAnswer": "It allows unauthenticated reading of pod specs, container logs, and cluster metrics",
+    "topic": "Node Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "In a Kubernetes audit policy file, what does the `RequestResponse` audit level record?",
+    "options": [
+      "Metadata, request event data, and response body for API calls",
+      "Only the metadata of the request",
+      "Only the request body, omitting responses",
+      "Errors and authentication failures only"
+    ],
+    "correctAnswer": "Metadata, request event data, and response body for API calls",
+    "topic": "Auditing and Logging",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Which component manages the issuance and rotation of certificates for Kubelets when using TLS bootstrapping?",
+    "options": [
+      "Kube-controller-manager (CSR Approver and Certificate Controller)",
+      "Kube-scheduler",
+      "CoreDNS",
+      "Etcd raft leader"
+    ],
+    "correctAnswer": "Kube-controller-manager (CSR Approver and Certificate Controller)",
+    "topic": "Certificates",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the primary security benefit of using Ephemeral Containers for debugging running pods?",
+    "options": [
+      "They allow troubleshooting production pods without requiring persistent debugging tools or root shells inside the main application container image",
+      "They encrypt all container storage volumes automatically",
+      "They bypass network policies for administrative access",
+      "They automatically patch container vulnerabilities"
+    ],
+    "correctAnswer": "They allow troubleshooting production pods without requiring persistent debugging tools or root shells inside the main application container image",
+    "topic": "Runtime Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "Why is setting `hostNetwork: true` on a Pod considered a high-security risk?",
+    "options": [
+      "It allows the container to bypass network policies and access the node's network namespace and local services",
+      "It grants the container root access to etcd",
+      "It exposes the Kubernetes control plane ports to the public internet",
+      "It disables all TLS encryption on the node"
+    ],
+    "correctAnswer": "It allows the container to bypass network policies and access the node's network namespace and local services",
+    "topic": "Pod Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "How can an administrator prevent cross-namespace attacks via Services when a NetworkPolicy is not in place?",
+    "options": [
+      "Network policies are strictly required because default Kubernetes networking permits all cross-namespace pod and service traffic",
+      "Using strict RBAC RoleBindings across namespaces",
+      "Enabling encryption at rest in etcd",
+      "Setting `allowPrivilegeEscalation: false`"
+    ],
+    "correctAnswer": "Network policies are strictly required because default Kubernetes networking permits all cross-namespace pod and service traffic",
+    "topic": "Network Policies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the function of the `seccompProfile` set to `RuntimeDefault` in a pod's security context?",
+    "options": [
+      "Applies the default container runtime security profile that restricts syscalls",
+      "Disables all system calls for maximum isolation",
+      "Allows unrestricted access to all host system calls",
+      "Enables kernel debugging mode"
+    ],
+    "correctAnswer": "Applies the default container runtime security profile that restricts syscalls",
+    "topic": "Pod Security Standards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "When configuring admission webhooks (`ValidatingWebhookConfiguration`), what is the purpose of the `failurePolicy: Fail` setting?",
+    "options": [
+      "If the webhook is unreachable or errors out, the API request is rejected",
+      "If the webhook fails, the API request is allowed to proceed",
+      "It restarts the API server upon webhook failure",
+      "It logs the error and ignores the webhook for 5 minutes"
+    ],
+    "correctAnswer": "If the webhook is unreachable or errors out, the API request is rejected",
+    "topic": "Admission Controllers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Kubernetes Security",
+    "question": "What is the security impact of granting `impersonate` verb permissions in a Kubernetes RBAC ClusterRole?",
+    "options": [
+      "It allows a user or service account to act as other users or service accounts, potentially escalating privileges to cluster admin",
+      "It enables container process impersonation during runtime execution",
+      "It allows pods to mimic other nodes in the cluster",
+      "It permits user password resets across namespaces"
+    ],
+    "correctAnswer": "It allows a user or service account to act as other users or service accounts, potentially escalating privileges to cluster admin",
+    "topic": "RBAC",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

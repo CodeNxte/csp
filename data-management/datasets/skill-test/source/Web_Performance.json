@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Web Performance",
+    "question": "What does the acronym LCP stand for in Core Web Vitals?",
+    "options": [
+      "Largest Contentful Paint",
+      "Latest Contentful Pixel",
+      "Loading Control Performance",
+      "Local Cache Policy"
+    ],
+    "correctAnswer": "Largest Contentful Paint",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which of the following is considered a good LCP score for a web page?",
+    "options": [
+      "Under 2.5 seconds",
+      "Under 4.0 seconds",
+      "Under 1.0 second",
+      "Under 5.0 seconds"
+    ],
+    "correctAnswer": "Under 2.5 seconds",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does FID stand for in performance metrics?",
+    "options": [
+      "First Input Delay",
+      "Fast Interaction Data",
+      "Frame Initialization Duration",
+      "Fetch Image Data"
+    ],
+    "correctAnswer": "First Input Delay",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What metric has largely superseded FID in modern Core Web Vitals?",
+    "options": [
+      "INP (Interaction to Next Paint)",
+      "CLS (Cumulative Layout Shift)",
+      "FCP (First Contentful Paint)",
+      "TTFB (Time to First Byte)"
+    ],
+    "correctAnswer": "INP (Interaction to Next Paint)",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does CLS measure?",
+    "options": [
+      "Visual stability and unexpected layout shifts",
+      "Color loading speed",
+      "Cache lifetime security",
+      "Client-side latency"
+    ],
+    "correctAnswer": "Visual stability and unexpected layout shifts",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which image format typically offers the best compression and quality for modern web usage?",
+    "options": [
+      "WebP",
+      "BMP",
+      "GIF",
+      "TIFF"
+    ],
+    "correctAnswer": "WebP",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Why is specifying 'width' and 'height' attributes on image tags important for performance?",
+    "options": [
+      "It prevents layout shifts by reserving space",
+      "It forces the browser to download them faster",
+      "It compresses the image automatically",
+      "It enables lazy loading by default"
+    ],
+    "correctAnswer": "It prevents layout shifts by reserving space",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the primary benefit of lazy loading images?",
+    "options": [
+      "It defers loading of off-screen images to save initial bandwidth",
+      "It converts all images to SVG format",
+      "It increases image resolution",
+      "It bypasses browser cache policies"
+    ],
+    "correctAnswer": "It defers loading of off-screen images to save initial bandwidth",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which HTTP header is commonly used to enable browser caching for static assets?",
+    "options": [
+      "Cache-Control",
+      "User-Agent",
+      "Content-Type",
+      "Allow"
+    ],
+    "correctAnswer": "Cache-Control",
+    "topic": "Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does CDN stand for?",
+    "options": [
+      "Content Delivery Network",
+      "Central Data Node",
+      "Cascading Design Namespace",
+      "Code Distribution Network"
+    ],
+    "correctAnswer": "Content Delivery Network",
+    "topic": "Network",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How do CDNs improve website performance?",
+    "options": [
+      "By caching content on servers closer to the user geographically",
+      "By compressing JavaScript into binary files",
+      "By disabling HTTPS overhead",
+      "By removing unused HTML tags"
+    ],
+    "correctAnswer": "By caching content on servers closer to the user geographically",
+    "topic": "Network",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does TTFB stand for?",
+    "options": [
+      "Time to First Byte",
+      "Total Time For Build",
+      "Transfer Time For Browsers",
+      "Text To File Buffer"
+    ],
+    "correctAnswer": "Time to First Byte",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does minification involve in the context of CSS and JavaScript?",
+    "options": [
+      "Removing whitespace, comments, and shorting variable names without changing functionality",
+      "Compressing files using a ZIP algorithm",
+      "Converting code into images",
+      "Translating code into machine language"
+    ],
+    "correctAnswer": "Removing whitespace, comments, and shorting variable names without changing functionality",
+    "topic": "Code Optimization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Why is CSS typically placed in the <head> of an HTML document?",
+    "options": [
+      "To allow the browser to render the page as quickly as possible without unstyled content",
+      "To block JavaScript execution completely",
+      "To hide the source code from users",
+      "To ensure images load first"
+    ],
+    "correctAnswer": "To allow the browser to render the page as quickly as possible without unstyled content",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the main drawback of placing all JavaScript at the very top of the HTML document in the <head> without attributes?",
+    "options": [
+      "It blocks HTML parsing and delays page rendering",
+      "It increases server response time",
+      "It prevents CSS from loading",
+      "It causes syntax errors in the browser"
+    ],
+    "correctAnswer": "It blocks HTML parsing and delays page rendering",
+    "topic": "JavaScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does the HTML 'async' attribute on a script tag do?",
+    "options": [
+      "Downloads the script asynchronously while parsing HTML and executes it as soon as it's ready",
+      "Downloads the script after the entire HTML document is parsed",
+      "Disables JavaScript execution entirely",
+      "Runs the script on a separate web worker thread"
+    ],
+    "correctAnswer": "Downloads the script asynchronously while parsing HTML and executes it as soon as it's ready",
+    "topic": "JavaScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does the HTML 'defer' attribute on a script tag do?",
+    "options": [
+      "Downloads the script in parallel and executes it after HTML parsing is complete",
+      "Blocks HTML parsing until the script is fully downloaded and executed",
+      "Prevents the script from running on mobile devices",
+      "Delays downloading the script until the user clicks the page"
+    ],
+    "correctAnswer": "Downloads the script in parallel and executes it after HTML parsing is complete",
+    "topic": "JavaScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which tool built into Chrome is primarily used for auditing and debugging web performance?",
+    "options": [
+      "Lighthouse / DevTools Performance panel",
+      "Console log viewer",
+      "Network security analyzer",
+      "DOM tree inspector"
+    ],
+    "correctAnswer": "Lighthouse / DevTools Performance panel",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is Gzip or Brotli used for on a web server?",
+    "options": [
+      "Compressing text-based assets (HTML, CSS, JS) before sending them over the network",
+      "Encrypting passwords",
+      "Optimizing database queries",
+      "Hosting high-resolution videos"
+    ],
+    "correctAnswer": "Compressing text-based assets (HTML, CSS, JS) before sending them over the network",
+    "topic": "Network",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does FCP stand for?",
+    "options": [
+      "First Contentful Paint",
+      "Fast Client Process",
+      "Final Cache Protocol",
+      "Font Color Palette"
+    ],
+    "correctAnswer": "First Contentful Paint",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which of these is a render-blocking resource by default?",
+    "options": [
+      "Synchronous stylesheet link in the <head>",
+      "An image with loading=\"lazy\"",
+      "An async JavaScript file",
+      "A footer anchor link"
+    ],
+    "correctAnswer": "Synchronous stylesheet link in the <head>",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the primary purpose of a web font preloaded via <link rel=\"preload\">?",
+    "options": [
+      "To tell the browser to fetch the font earlier in the page lifecycle",
+      "To convert the font to WOFF2 format automatically",
+      "To delete unused font characters",
+      "To cache the font indefinitely on the user's desktop"
+    ],
+    "correctAnswer": "To tell the browser to fetch the font earlier in the page lifecycle",
+    "topic": "Fonts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does HTTP/2 provide over HTTP/1.1 to improve performance?",
+    "options": [
+      "Multiplexing multiple requests over a single TCP connection",
+      "Larger packet sizes for images",
+      "Automatic minification of JavaScript",
+      "Elimination of SSL/TLS certificates"
+    ],
+    "correctAnswer": "Multiplexing multiple requests over a single TCP connection",
+    "topic": "Network",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'Tree Shaking' in modern JavaScript bundlers?",
+    "options": [
+      "Removing unused code/modules from the final bundle",
+      "Minifying variable names",
+      "Shaking the DOM tree to trigger reflows",
+      "Converting ES6 code to ES5"
+    ],
+    "correctAnswer": "Removing unused code/modules from the final bundle",
+    "topic": "Code Optimization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which format is generally recommended for vector graphics on the web?",
+    "options": [
+      "SVG",
+      "JPEG",
+      "PNG",
+      "BMP"
+    ],
+    "correctAnswer": "SVG",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is code splitting?",
+    "options": [
+      "Breaking JavaScript code into smaller chunks loaded on demand",
+      "Splitting CSS files across different screen resolutions",
+      "Dividing HTML pages into multiple tabs",
+      "Separating server-side and client-side logic"
+    ],
+    "correctAnswer": "Breaking JavaScript code into smaller chunks loaded on demand",
+    "topic": "JavaScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does a high Cumulative Layout Shift (CLS) score typically cause for users?",
+    "options": [
+      "Frustration when buttons or text move unexpectedly while reading or clicking",
+      "Slower network download speeds",
+      "Blurry images and distorted fonts",
+      "Frequent server crashes"
+    ],
+    "correctAnswer": "Frustration when buttons or text move unexpectedly while reading or clicking",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the purpose of the 'font-display: swap;' CSS property?",
+    "options": [
+      "To show fallback text immediately using system fonts until the custom web font loads",
+      "To disable custom fonts entirely on slow connections",
+      "To swap font weights randomly",
+      "To animate font size changes"
+    ],
+    "correctAnswer": "To show fallback text immediately using system fonts until the custom web font loads",
+    "topic": "Fonts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which metric measures the time from when a user first interacts with a page to when the browser is able to respond to that interaction?",
+    "options": [
+      "First Input Delay (FID)",
+      "Time to First Byte (TTFB)",
+      "Cumulative Layout Shift (CLS)",
+      "Largest Contentful Paint (LCP)"
+    ],
+    "correctAnswer": "First Input Delay (FID)",
+    "topic": "Core Web Vitals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'responsive images' using srcset intended to achieve?",
+    "options": [
+      "Serving appropriately sized image resolutions depending on the user's screen size and pixel density",
+      "Automatically cropping images into square shapes",
+      "Converting raster images into audio files",
+      "Accelerating server response times for database queries"
+    ],
+    "correctAnswer": "Serving appropriately sized image resolutions depending on the user's screen size and pixel density",
+    "topic": "Images",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "In HTTP caching, what does 'stale-while-revalidate' directive allow a cache to do?",
+    "options": [
+      "Serve stale content immediately while asynchronously fetching an updated version in the background",
+      "Reject all requests if the cache is older than 1 hour",
+      "Delete the cache permanently on every request",
+      "Block the user until the server revalidates the token"
+    ],
+    "correctAnswer": "Serve stale content immediately while asynchronously fetching an updated version in the background",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the primary performance bottleneck associated with CSS-in-JS libraries at runtime?",
+    "options": [
+      "Dynamic injection of styles into the DOM and style recalculation overhead",
+      "Increased image payload sizes",
+      "Lack of support for HTTP/2 multiplexing",
+      "Incompatibility with service workers"
+    ],
+    "correctAnswer": "Dynamic injection of styles into the DOM and style recalculation overhead",
+    "topic": "Code Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does HTTP/3 differ fundamentally from HTTP/2 at the transport layer?",
+    "options": [
+      "It uses QUIC over UDP instead of TCP, reducing connection establishment latency",
+      "It uses WebSockets for all static resource delivery",
+      "It replaces TLS encryption with plain text streaming",
+      "It requires a separate handshake for every individual asset"
+    ],
+    "correctAnswer": "It uses QUIC over UDP instead of TCP, reducing connection establishment latency",
+    "topic": "Network",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'Long Task' in browser performance terminology?",
+    "options": [
+      "Any script execution that monopolizes the main thread for more than 50 milliseconds",
+      "Any network request taking longer than 1 second",
+      "An image download exceeding 5MB",
+      "A DOM tree containing more than 10,000 nodes"
+    ],
+    "correctAnswer": "Any script execution that monopolizes the main thread for more than 50 milliseconds",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which mechanism allows browsers to pre-establish a connection (DNS lookup, TCP handshake, TLS negotiation) to a server before requests are sent?",
+    "options": [
+      "<link rel=\"preconnect\">",
+      "<link rel=\"preload\">",
+      "<link rel=\"prefetch\">",
+      "<link rel=\"dns-prefetch\">"
+    ],
+    "correctAnswer": "<link rel=\"preconnect\">",
+    "topic": "Resource Hints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the difference between <link rel=\"preload\"> and <link rel=\"prefetch\">?",
+    "options": [
+      "Preload fetches resources needed for the current navigation; prefetch fetches resources for likely future navigations",
+      "Preload is for images only; prefetch is for scripts only",
+      "Preload has lower priority than prefetch",
+      "Prefetch blocks rendering until complete while preload does not"
+    ],
+    "correctAnswer": "Preload fetches resources needed for the current navigation; prefetch fetches resources for likely future navigations",
+    "topic": "Resource Hints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What causes layout thrashing (or forced synchronous layout) in web browsers?",
+    "options": [
+      "Interleaving DOM reads and writes in JavaScript code, causing repeated style recalculations",
+      "Loading too many stylesheets in the <head>",
+      "Using CSS Grid instead of Flexbox",
+      "High memory consumption by image buffers"
+    ],
+    "correctAnswer": "Interleaving DOM reads and writes in JavaScript code, causing repeated style recalculations",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the purpose of Service Workers in Progressive Web Apps regarding performance?",
+    "options": [
+      "To act as a programmable network proxy, enabling offline caching and fast asset delivery",
+      "To compile TypeScript into WebAssembly",
+      "To compress JPEG images on the fly",
+      "To run heavy cryptographic calculations off the main thread"
+    ],
+    "correctAnswer": "To act as a programmable network proxy, enabling offline caching and fast asset delivery",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "In the context of Interaction to Next Paint (INP), what does a poor score indicate?",
+    "options": [
+      "Interactions take too long to present visual feedback on screen, making the page feel sluggish",
+      "The server takes more than 3 seconds to respond to initial requests",
+      "Images are shifting layout unexpectedly during load",
+      "Fonts are loading with a flash of unstyled text"
+    ],
+    "correctAnswer": "Interactions take too long to present visual feedback on screen, making the page feel sluggish",
+    "topic": "Core Web Vitals",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is hydration in Server-Side Rendered (SSR) JavaScript applications?",
+    "options": [
+      "The process where client-side JavaScript attaches event listeners and state to server-rendered HTML",
+      "Injecting watermarks into dynamic images",
+      "Loading web fonts into browser cache",
+      "Compressing state payloads with Gzip"
+    ],
+    "correctAnswer": "The process where client-side JavaScript attaches event listeners and state to server-rendered HTML",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the performance drawback of excessive client-side hydration in large JavaScript frameworks?",
+    "options": [
+      "It keeps the main thread busy parsing and executing JS, delaying interactivity",
+      "It prevents CSS stylesheets from applying correctly",
+      "It increases TTFB due to database queries",
+      "It disables browser caching entirely"
+    ],
+    "correctAnswer": "It keeps the main thread busy parsing and executing JS, delaying interactivity",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'Critical CSS' extraction?",
+    "options": [
+      "Inline styling required for above-the-fold content directly in the HTML <head> to speed up FCP",
+      "Removing all unused CSS from the stylesheet",
+      "Minifying CSS variables for faster parsing",
+      "Converting CSS into WebAssembly modules"
+    ],
+    "correctAnswer": "Inline styling required for above-the-fold content directly in the HTML <head> to speed up FCP",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which cache-control directive instructs the browser and intermediary caches that a response is public and can be cached by anyone?",
+    "options": [
+      "public",
+      "private",
+      "no-store",
+      "immutable"
+    ],
+    "correctAnswer": "public",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does the 'immutable' directive in Cache-Control header signify?",
+    "options": [
+      "The resource will never change over its lifetime, so browsers should never send conditional validation requests",
+      "The resource cannot be cached under any circumstances",
+      "The resource is encrypted using AES-256",
+      "The resource is read-only on the server"
+    ],
+    "correctAnswer": "The resource will never change over its lifetime, so browsers should never send conditional validation requests",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does DNS prefetching (<link rel=\"dns-prefetch\">) help performance?",
+    "options": [
+      "It resolves domain names before a user clicks a link or requests a resource, saving milliseconds",
+      "It bypasses the need for an SSL certificate",
+      "It compresses DNS records into Gzip format",
+      "It caches HTML responses on the local DNS server"
+    ],
+    "correctAnswer": "It resolves domain names before a user clicks a link or requests a resource, saving milliseconds",
+    "topic": "Resource Hints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the primary performance benefit of using WebAssembly (Wasm) over JavaScript for compute-heavy tasks?",
+    "options": [
+      "Wasm is a low-level bytecode format that executes at near-native speed with minimal parsing overhead",
+      "Wasm eliminates the need for HTTP/2",
+      "Wasm automatically compresses DOM nodes",
+      "Wasm runs directly on the GPU without CPU involvement"
+    ],
+    "correctAnswer": "Wasm is a low-level bytecode format that executes at near-native speed with minimal parsing overhead",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'DOM bloat' and how does it affect performance?",
+    "options": [
+      "An excessively deep or large DOM tree that increases memory usage and slows down layout calculations",
+      "A buildup of temporary cache files in local storage",
+      "Large bundle sizes caused by excessive images",
+      "High server CPU usage due to database indexing"
+    ],
+    "correctAnswer": "An excessively deep or large DOM tree that increases memory usage and slows down layout calculations",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Which of the following describes 'partial hydration' or 'islands architecture'?",
+    "options": [
+      "Only interactive components are hydrated on the client, while non-interactive parts remain static HTML",
+      "Hydrating the entire page twice to ensure state consistency",
+      "Rendering images only when they enter the viewport",
+      "Splitting CSS files by device breakpoint"
+    ],
+    "correctAnswer": "Only interactive components are hydrated on the client, while non-interactive parts remain static HTML",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the purpose of the PerformanceObserver API in JavaScript?",
+    "options": [
+      "To collect performance metrics programmatically in real-time (RUM)",
+      "To animate DOM elements at 60 frames per second",
+      "To observe network packet loss during TCP handshakes",
+      "To monitor memory leaks in Node.js backends"
+    ],
+    "correctAnswer": "To collect performance metrics programmatically in real-time (RUM)",
+    "topic": "Tooling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is asset hashing (e.g., app.abc1234.js) used for in web deployments?",
+    "options": [
+      "Cache busting: ensuring browsers download new versions of files when their content changes",
+      "Encrypting source code from malicious users",
+      "Reducing file size through advanced compression algorithms",
+      "Verifying file checksums against hardware failures"
+    ],
+    "correctAnswer": "Cache busting: ensuring browsers download new versions of files when their content changes",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the primary disadvantage of domain sharding (spreading assets across multiple subdomains) in the HTTP/2 era?",
+    "options": [
+      "It defeats connection reuse and forces unnecessary extra DNS lookups and TLS handshakes",
+      "It blocks CSS parsing completely",
+      "It causes high Cumulative Layout Shift",
+      "It violates CORS security policies"
+    ],
+    "correctAnswer": "It defeats connection reuse and forces unnecessary extra DNS lookups and TLS handshakes",
+    "topic": "Network",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'content negotiation' in HTTP web servers?",
+    "options": [
+      "A mechanism where the client and server negotiate formats like Brotli compression or WebP images based on request headers",
+      "Negotiating pricing plans for CDN bandwidth",
+      "Translating HTML content into different languages automatically",
+      "Compressing database query results"
+    ],
+    "correctAnswer": "A mechanism where the client and server negotiate formats like Brotli compression or WebP images based on request headers",
+    "topic": "Network",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does 'request idle callback' (requestIdleCallback API) help improve page responsiveness?",
+    "options": [
+      "It queues low-priority background tasks to run during the browser's idle periods, preventing main thread blockage",
+      "It pauses all network requests until user stops scrolling",
+      "It cancels high-priority scripts automatically",
+      "It forces the browser to redraw the screen at 120 FPS"
+    ],
+    "correctAnswer": "It queues low-priority background tasks to run during the browser's idle periods, preventing main thread blockage",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the impact of unoptimized third-party scripts (e.g., analytics, ads, trackers) on web performance?",
+    "options": [
+      "They frequently block the main thread, delay LCP, and degrade INP and FID scores",
+      "They automatically optimize first-party code",
+      "They reduce network latency through CDN mirroring",
+      "They prevent Cumulative Layout Shift"
+    ],
+    "correctAnswer": "They frequently block the main thread, delay LCP, and degrade INP and FID scores",
+    "topic": "JavaScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What does a high Total Blocking Time (TBT) metric indicate?",
+    "options": [
+      "The main thread was blocked by long tasks for a significant duration between FCP and Time to Interactive",
+      "The server's response time is too high",
+      "The CDN cache hit ratio is below 50%",
+      "The website has excessive Cumulative Layout Shift"
+    ],
+    "correctAnswer": "The main thread was blocked by long tasks for a significant duration between FCP and Time to Interactive",
+    "topic": "Metrics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Why can loading too many custom web fonts hurt performance?",
+    "options": [
+      "Each font file is an extra network request and can block text rendering (FOIT/FOUT)",
+      "Fonts automatically increase JavaScript execution time",
+      "Web fonts corrupt CSS parser rules",
+      "Fonts disable browser caching"
+    ],
+    "correctAnswer": "Each font file is an extra network request and can block text rendering (FOIT/FOUT)",
+    "topic": "Fonts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the role of a reverse proxy like Nginx or Varnish in web performance architecture?",
+    "options": [
+      "Caching full page responses at the edge/server layer to relieve application server load and speed up TTFB",
+      "Compiling JavaScript bundles into smaller chunks",
+      "Running client-side unit tests automatically",
+      "Generating responsive image variations"
+    ],
+    "correctAnswer": "Caching full page responses at the edge/server layer to relieve application server load and speed up TTFB",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'speculative loading' or 'speculation rules' in modern browsers?",
+    "options": [
+      "Pre-fetching or pre-rendering pages a user is likely to navigate to next based on heuristics or rules",
+      "Guessing user passwords to speed up login flows",
+      "Randomizing CSS rules to test rendering speed",
+      "Simulating high network latency in DevTools"
+    ],
+    "correctAnswer": "Pre-fetching or pre-rendering pages a user is likely to navigate to next based on heuristics or rules",
+    "topic": "Resource Hints",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How do CSS contain properties (e.g., `contain: layout style paint;`) improve rendering performance?",
+    "options": [
+      "They isolate a DOM subtree from the rest of the page, limiting the scope of browser reflows and repaints",
+      "They compress CSS file sizes by 50%",
+      "They automatically minify JavaScript variables",
+      "They force the browser to use GPU hardware acceleration for text"
+    ],
+    "correctAnswer": "They isolate a DOM subtree from the rest of the page, limiting the scope of browser reflows and repaints",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "When designing a high-performance web application, what is the 'PRPL' pattern proposed by Google?",
+    "options": [
+      "Push critical resources, Render initial route, Pre-cache remaining routes, Lazy-load lazy routes",
+      "Parse Rust, Render Pixels, Preload Layout, Load scripts",
+      "Prioritize Requests, Reduce Payload, Cache Locally, Parse Less",
+      "Ping Router, Run Processes, Push Logs, Load assets"
+    ],
+    "correctAnswer": "Push critical resources, Render initial route, Pre-cache remaining routes, Lazy-load lazy routes",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Explain the mechanics and performance implications of HTTP/2 HPACK header compression compared to raw HTTP/1.1 headers.",
+    "options": [
+      "HPACK uses a static and dynamic Huffman-encoded index table to compress redundant header fields across requests, drastically reducing overhead on high-latency connections",
+      "HPACK compresses headers by deleting all user-agent and cookie information entirely",
+      "HPACK converts headers into binary images that are cached by the browser",
+      "HPACK relies on server-side gzip compression applied exclusively to the response body, ignoring headers"
+    ],
+    "correctAnswer": "HPACK uses a static and dynamic Huffman-encoded index table to compress redundant header fields across requests, drastically reducing overhead on high-latency connections",
+    "topic": "Network",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How do Web Workers differ from Service Workers in terms of architecture and performance lifecycle?",
+    "options": [
+      "Web Workers handle heavy computational tasks off the main thread for a specific page instance, whereas Service Workers act as persistent background proxy scripts intercepting network requests across multiple pages",
+      "Web Workers handle caching while Service Workers execute UI rendering loops",
+      "Service Workers only run when the main thread is idle, while Web Workers block UI rendering",
+      "Web Workers operate globally across domains, whereas Service Workers are restricted to single-origin iframes"
+    ],
+    "correctAnswer": "Web Workers handle heavy computational tasks off the main thread for a specific page instance, whereas Service Workers act as persistent background proxy scripts intercepting network requests across multiple pages",
+    "topic": "JavaScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the precise mechanism behind 'forced synchronous layout' (layout thrashing) and how does the browser event loop contribute to it?",
+    "options": [
+      "Writing to the DOM invalidates layout properties; immediately reading a layout property (like offsetHeight) forces the browser to flush the layout queue synchronously within the same task before the next animation frame, causing severe frame drops",
+      "The browser waits for all network sockets to close before triggering a single global reflow",
+      "JavaScript async/await blocks the compositor thread until style recalculations finish",
+      "CSS animations running on the main thread override the V8 garbage collector schedule"
+    ],
+    "correctAnswer": "Writing to the DOM invalidates layout properties; immediately reading a layout property (like offsetHeight) forces the browser to flush the layout queue synchronously within the same task before the next animation frame, causing severe frame drops",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Analyze the performance tradeoffs between Server-Side Rendering (SSR), Client-Side Rendering (CSR), Incremental Static Regeneration (ISR), and Islands Architecture.",
+    "options": [
+      "SSR provides fast TTFB/FCP but high server load; CSR offloads rendering to client at the cost of high TBT/INP; ISR combines static speed with background revalidation; Islands restricts JS execution to isolated interactive components",
+      "SSR guarantees 0ms LCP; CSR eliminates JavaScript entirely; ISR requires manual server restarts; Islands forces full hydration of every component",
+      "SSR slows down network requests; CSR improves SEO instantly; ISR disables browser caching; Islands increases bundle sizes exponentially",
+      "SSR, CSR, ISR, and Islands all yield identical Core Web Vitals if bundled with Webpack"
+    ],
+    "correctAnswer": "SSR provides fast TTFB/FCP but high server load; CSR offloads rendering to client at the cost of high TBT/INP; ISR combines static speed with background revalidation; Islands restricts JS execution to isolated interactive components",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does TCP slow start impact the Time to First Byte (TTFB) and initial asset delivery on high round-trip time (RTT) networks?",
+    "options": [
+      "TCP slow start limits the congestion window size (initially typically 10 packets), requiring multiple round trips to ramp up transmission speed, which delays the delivery of payloads exceeding initial window thresholds",
+      "TCP slow start immediately floods the network with maximum bandwidth, causing packet drops that delay TTFB",
+      "TCP slow start encrypts headers using asymmetrical keys, adding 500ms of CPU overhead per request",
+      "TCP slow start disables multiplexing, forcing sequential file downloads"
+    ],
+    "correctAnswer": "TCP slow start limits the congestion window size (initially typically 10 packets), requiring multiple round trips to ramp up transmission speed, which delays the delivery of payloads exceeding initial window thresholds",
+    "topic": "Network",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the exact definition of Interaction to Next Paint (INP) and how is its final representative score calculated for a page load?",
+    "options": [
+      "INP observes all click, tap, and keyboard interactions throughout the page lifecycle, taking the latency from input down to the next rendered frame, and reports the highest observed value (ignoring outliers on high-traffic pages) as the representative score",
+      "INP measures only the first user tap within 1 second of page load and averages it across all sessions",
+      "INP calculates the median delay of all network requests triggered by user interaction",
+      "INP measures the time it takes for the JavaScript execution queue to clear after DOMContentLoaded"
+    ],
+    "correctAnswer": "INP observes all click, tap, and keyboard interactions throughout the page lifecycle, taking the latency from input down to the next rendered frame, and reports the highest observed value (ignoring outliers on high-traffic pages) as the representative score",
+    "topic": "Core Web Vitals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How do memory leaks in Single Page Applications (SPAs) degrade long-term runtime performance, and what are common profiling techniques in Chrome DevTools?",
+    "options": [
+      "Unreleased object references prevent garbage collection, leading to growing heap sizes, frequent GC pauses, and eventual jank; memory snapshots and allocation timelines help isolate detached DOM nodes and retained closures",
+      "Memory leaks cause DNS lookups to fail, resulting in 504 Gateway Timeout errors",
+      "Memory leaks increase network payload sizes by duplicating HTTP headers",
+      "Memory leaks force the browser to downgrade HTTP/3 connections to HTTP/1.1"
+    ],
+    "correctAnswer": "Unreleased object references prevent garbage collection, leading to growing heap sizes, frequent GC pauses, and eventual jank; memory snapshots and allocation timelines help isolate detached DOM nodes and retained closures",
+    "topic": "JavaScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What role do compositor threads and GPU acceleration play in maintaining 60 FPS animations, and what triggers main-thread fallback?",
+    "options": [
+      "The compositor thread handles scrolling and transform/opacity animations independently of the main thread on the GPU; animating layout properties (like width, top, or flex) forces main-thread layout recalculations per frame, causing jank",
+      "The GPU handles all JavaScript execution, while the main thread manages image decoding",
+      "Compositor threads only activate when WebAssembly is running",
+      "Main-thread fallback is triggered by enabling HTTP/2 server push"
+    ],
+    "correctAnswer": "The compositor thread handles scrolling and transform/opacity animations independently of the main thread on the GPU; animating layout properties (like width, top, or flex) forces main-thread layout recalculations per frame, causing jank",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does HTTP/3 (QUIC) solve head-of-line blocking compared to HTTP/2?",
+    "options": [
+      "While HTTP/2 multiplexes streams over a single TCP connection where packet loss on TCP blocks all streams, HTTP/3 uses UDP with independent streams, ensuring packet loss on one stream does not stall others",
+      "HTTP/3 eliminates all encryption handshakes, whereas HTTP/2 requires 3 round trips",
+      "HTTP/3 compresses all files into monolithic ZIP archives before transport",
+      "HTTP/3 runs exclusively inside web workers, bypassing network stacks"
+    ],
+    "correctAnswer": "While HTTP/2 multiplexes streams over a single TCP connection where packet loss on TCP blocks all streams, HTTP/3 uses UDP with independent streams, ensuring packet loss on one stream does not stall others",
+    "topic": "Network",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What are the performance implications of utilizing client-side routing vs. multi-page application (MPA) full navigations on Core Web Vitals?",
+    "options": [
+      "Client-side routing avoids full document reloads and can feel instant, but often suffers from accumulation of memory leaks, stale state, and delayed INP due to heavy JS execution on transition; MPAs guarantee fresh DOM states but incur network and TTFB overhead per navigation",
+      "Client-side routing eliminates Largest Contentful Paint entirely",
+      "MPAs bypass all browser caching mechanisms",
+      "Client-side routing prevents JavaScript bundle splitting"
+    ],
+    "correctAnswer": "Client-side routing avoids full document reloads and can feel instant, but often suffers from accumulation of memory leaks, stale state, and delayed INP due to heavy JS execution on transition; MPAs guarantee fresh DOM states but incur network and TTFB overhead per navigation",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does resource prioritization via HTML `<link rel=\"priority\">` or fetchpriority attribute alter browser request scheduling?",
+    "options": [
+      "fetchpriority=\"high\" or \"low\" hints to the browser's internal resource scheduler to adjust download priority queues, ensuring critical LCP images or scripts are fetched ahead of lower-priority assets",
+      "fetchpriority forces the server to compress assets using Brotli level 11",
+      "fetchpriority disables CORS validation for third-party scripts",
+      "fetchpriority automatically moves scripts to the end of the HTML body"
+    ],
+    "correctAnswer": "fetchpriority=\"high\" or \"low\" hints to the browser's internal resource scheduler to adjust download priority queues, ensuring critical LCP images or scripts are fetched ahead of lower-priority assets",
+    "topic": "Resource Hints",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is tree-shaking granularity limitation in CommonJS vs. ES Modules (ESM)?",
+    "options": [
+      "ESM has static import/export syntax allowing bundlers to statically analyze and eliminate dead code paths, whereas CommonJS dynamic `require()` statements make static analysis virtually impossible, preventing effective tree-shaking",
+      "CommonJS natively compresses code better than ESM",
+      "ESM requires runtime type checking which slows down parsing",
+      "CommonJS supports multi-threading while ESM is single-threaded"
+    ],
+    "correctAnswer": "ESM has static import/export syntax allowing bundlers to statically analyze and eliminate dead code paths, whereas CommonJS dynamic `require()` statements make static analysis virtually impossible, preventing effective tree-shaking",
+    "topic": "Code Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Explain how font loading strategies (FOIT vs. FOUT) affect Cumulative Layout Shift (CLS) and First Contentful Paint (FCP).",
+    "options": [
+      "FOIT hides text until the font loads (risking invisible text delays), while FOUT renders fallback text immediately; if fallback and web font metrics (like line-height, ascent, descent) mismatch, swapping fonts causes abrupt layout shifts (high CLS)",
+      "FOIT guarantees zero layout shift by blocking rendering indefinitely",
+      "FOUT increases server TTFB by 200ms",
+      "Font loading strategies have no impact on Core Web Vitals"
+    ],
+    "correctAnswer": "FOIT hides text until the font loads (risking invisible text delays), while FOUT renders fallback text immediately; if fallback and web font metrics (like line-height, ascent, descent) mismatch, swapping fonts causes abrupt layout shifts (high CLS)",
+    "topic": "Fonts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the cost of JavaScript parsing and compilation (V8 bytecode generation) on low-end mobile devices?",
+    "options": [
+      "Parsing, compiling, and evaluating massive JS bundles consumes CPU cycles, blocking the main thread and extending TBT and Time to Interactive significantly even after network transfer completes",
+      "JS parsing only occurs on server-side Node.js runtimes",
+      "Compilation overhead is completely eliminated by HTTP/2 multiplexing",
+      "V8 bytecode generation runs entirely on the GPU without CPU impact"
+    ],
+    "correctAnswer": "Parsing, compiling, and evaluating massive JS bundles consumes CPU cycles, blocking the main thread and extending TBT and Time to Interactive significantly even after network transfer completes",
+    "topic": "JavaScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How do Service Worker caching strategies (Cache First, Network First, Stale-While-Revalidate, Network Only) behave under intermittent offline conditions?",
+    "options": [
+      "Cache First serves local cache instantly falling back to network; Network First tries network with cache fallback; Stale-While-Revalidate serves cache immediately while updating in background; Network Only fails completely offline",
+      "All strategies automatically convert into offline PWA installation prompts",
+      "Network First prevents all cache storage writes",
+      "Cache First bypasses the Service Worker lifecycle"
+    ],
+    "correctAnswer": "Cache First serves local cache instantly falling back to network; Network First tries network with cache fallback; Stale-While-Revalidate serves cache immediately while updating in background; Network Only fails completely offline",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the mechanics of Speculative Rules API (`<script type=\"speculationrules\">`) for pre-rendering pages in modern Chromium browsers?",
+    "options": [
+      "It instructs the browser to silently fetch, parse, and pre-render entire HTML documents in a background tab based on JSON-defined criteria, enabling near-instantaneous page transitions upon user click",
+      "It uses machine learning to predict user keystrokes in input forms",
+      "It pre-compiles all client-side JavaScript into WebAssembly",
+      "It forces the CDN edge servers to execute server-side React components"
+    ],
+    "correctAnswer": "It instructs the browser to silently fetch, parse, and pre-render entire HTML documents in a background tab based on JSON-defined criteria, enabling near-instantaneous page transitions upon user click",
+    "topic": "Resource Hints",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does CSS containment (`contain-intrinsic-size`) prevent layout shifts in elements with lazy-loaded dimensions or dynamic sizing?",
+    "options": [
+      "It provides a placeholder size for layout calculations before the element's actual content is rendered or measured, preventing sudden reflows when the content loads",
+      "It forces the element to adopt a fixed 100vh size permanently",
+      "It disables JavaScript execution inside the container",
+      "It converts the element into an SVG vector graphic"
+    ],
+    "correctAnswer": "It provides a placeholder size for layout calculations before the element's actual content is rendered or measured, preventing sudden reflows when the content loads",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "Analyze the performance impact of large DOM depth and width on CSS selector matching and style recalculation times.",
+    "options": [
+      "Browsers evaluate CSS selectors from right to left (key selector to ancestor); deep and wide DOM trees exponentially increase the number of candidate nodes checked during style recalculation and layout passes",
+      "Large DOM trees speed up CSS parsing by caching selectors in V8 memory",
+      "DOM size has zero impact on style recalculation, which is handled exclusively by the GPU",
+      "Wide DOM trees eliminate the need for flexbox algorithms"
+    ],
+    "correctAnswer": "Browsers evaluate CSS selectors from right to left (key selector to ancestor); deep and wide DOM trees exponentially increase the number of candidate nodes checked during style recalculation and layout passes",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is origin trials in web platform performance engineering, and how are they utilized?",
+    "options": [
+      "A mechanism allowing developers to test experimental web APIs (like new performance metrics or loading optimizations) in production on participating origins before standardisation",
+      "A security protocol replacing TLS 1.3 certificates",
+      "A benchmarking suite run by Google to penalize slow websites",
+      "A pricing tier for CDN bandwidth allocation"
+    ],
+    "correctAnswer": "A mechanism allowing developers to test experimental web APIs (like new performance metrics or loading optimizations) in production on participating origins before standardisation",
+    "topic": "Tooling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does the Task Attribution API help diagnose complex main-thread performance bottlenecks?",
+    "options": [
+      "It links long tasks back to their causal UI events, network callbacks, or script executions, providing granular attribution for what triggered main-thread blocking",
+      "It attributes network bandwidth consumption to specific user IP addresses",
+      "It measures GPU memory allocation per CSS style rule",
+      "It tracks database query execution times in backend microservices"
+    ],
+    "correctAnswer": "It links long tasks back to their causal UI events, network callbacks, or script executions, providing granular attribution for what triggered main-thread blocking",
+    "topic": "Tooling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What are the nuances of setting up proper CORS headers (`Access-Control-Allow-Origin`) for performance-sensitive cross-origin resource fetching?",
+    "options": [
+      "Incorrect CORS configuration forces browsers to discard preflight OPTIONS requests or fail resource fetches, adding latency and requiring extra round trips before asset loading can proceed",
+      "CORS headers directly compress asset byte size using Brotli algorithms",
+      "CORS headers bypass CDN edge caching layers automatically",
+      "CORS headers encrypt static CSS and JavaScript files against sniffing"
+    ],
+    "correctAnswer": "Incorrect CORS configuration forces browsers to discard preflight OPTIONS requests or fail resource fetches, adding latency and requiring extra round trips before asset loading can proceed",
+    "topic": "Network",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How do Web Vitals Field Data (CrUX) and Lab Data differ, and why might they show conflicting results for the same URL?",
+    "options": [
+      "Lab data represents simulated conditions on standardized hardware (Lighthouse), whereas Field data (CrUX) aggregates real-world user metrics across diverse devices, networks, and geographies",
+      "Lab data measures server CPU usage, while Field data measures client database queries",
+      "Field data is generated entirely by automated bots, while lab data is collected from actual humans",
+      "Lab data accounts for 100% of user interactions, while Field data only measures TTFB"
+    ],
+    "correctAnswer": "Lab data represents simulated conditions on standardized hardware (Lighthouse), whereas Field data (CrUX) aggregates real-world user metrics across diverse devices, networks, and geographies",
+    "topic": "Metrics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is 'Streaming SSR' (e.g., React 18 renderToPipeableStream) and how does it improve Time to First Byte and First Contentful Paint?",
+    "options": [
+      "It allows the server to send HTML chunks to the browser progressively as they are rendered, rather than waiting for the entire React component tree to complete before sending the response headers and body",
+      "It streams video files directly into HTML canvas elements without buffering",
+      "It streams client-side JavaScript logs back to the server in real time",
+      "It compresses HTML output streams using dynamic Huffman coding"
+    ],
+    "correctAnswer": "It allows the server to send HTML chunks to the browser progressively as they are rendered, rather than waiting for the entire React component tree to complete before sending the response headers and body",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the performance impact of CSS `@import` rules inside stylesheets?",
+    "options": [
+      "`@import` prevents parallel downloading of stylesheets by forcing serial round trips, as the browser cannot discover the imported stylesheet until it downloads and parses the parent stylesheet",
+      "`@import` automatically compresses CSS files using Gzip",
+      "`@import` enables HTTP/2 multiplexing for CSS assets",
+      "`@import` converts CSS rules into inline JavaScript variables"
+    ],
+    "correctAnswer": "`@import` prevents parallel downloading of stylesheets by forcing serial round trips, as the browser cannot discover the imported stylesheet until it downloads and parses the parent stylesheet",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does aggressive polyfilling for older JavaScript features affect modern browser performance?",
+    "options": [
+      "Modern browsers execute native features significantly faster than bloated polyfill implementations, which add unnecessary bundle weight and parse/execution overhead",
+      "Polyfills reduce memory consumption by replacing V8 native objects",
+      "Polyfills are executed on the GPU, freeing up the main thread",
+      "Polyfills automatically enable HTTP/3 QUIC transport protocols"
+    ],
+    "correctAnswer": "Modern browsers execute native features significantly faster than bloated polyfill implementations, which add unnecessary bundle weight and parse/execution overhead",
+    "topic": "JavaScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the purpose and mechanism of `IntersectionObserver` API in optimizing heavy web applications?",
+    "options": [
+      "It asynchronously observes changes in the intersection of a target element with an ancestor element or viewport, replacing inefficient scroll event listeners for lazy loading and visibility tracking",
+      "It synchronizes animations across multiple browser tabs",
+      "It measures network packet latency during DOM mutations",
+      "It forces immediate layout recalculation for off-screen elements"
+    ],
+    "correctAnswer": "It asynchronously observes changes in the intersection of a target element with an ancestor element or viewport, replacing inefficient scroll event listeners for lazy loading and visibility tracking",
+    "topic": "Tooling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How do conditional requests (`If-None-Match` / `ETag`) optimize network bandwidth and caching?",
+    "options": [
+      "The client sends a hash of its cached version via `If-None-Match`; if the server's resource hasn't changed, it returns a 304 Not Modified response with an empty body, saving bandwidth",
+      "They force the server to regenerate the entire response body on every request",
+      "They encrypt cache tokens using SHA-256",
+      "They automatically purge CDN edge caches upon file update"
+    ],
+    "correctAnswer": "The client sends a hash of its cached version via `If-None-Match`; if the server's resource hasn't changed, it returns a 304 Not Modified response with an empty body, saving bandwidth",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the performance tradeoff of using client-side image resizing via CSS vs. server-side/CDN image optimization?",
+    "options": [
+      "CSS resizing downloads the full-resolution image and scales it down in the browser (wasting bandwidth and CPU), whereas CDN optimization delivers properly cropped, scaled, and compressed binary assets",
+      "CSS resizing is faster because it bypasses server processing completely",
+      "CDN optimization increases First Contentful Paint times by 3 seconds",
+      "There is no performance difference between client and server image scaling"
+    ],
+    "correctAnswer": "CSS resizing downloads the full-resolution image and scales it down in the browser (wasting bandwidth and CPU), whereas CDN optimization delivers properly cropped, scaled, and compressed binary assets",
+    "topic": "Images",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "How does the `Vary` HTTP header affect CDN and browser caching efficiency?",
+    "options": [
+      "The `Vary` header tells caches which request headers (e.g., Accept-Encoding, User-Agent) were used to generate the response; if too many variations exist, it can fragment the cache and drastically lower cache hit ratios",
+      "`Vary` compresses response bodies using Brotli algorithm",
+      "`Vary` disables caching entirely for static assets",
+      "`Vary` forces the browser to re-authenticate users on every navigation"
+    ],
+    "correctAnswer": "The `Vary` header tells caches which request headers (e.g., Accept-Encoding, User-Agent) were used to generate the response; if too many variations exist, it can fragment the cache and drastically lower cache hit ratios",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Web Performance",
+    "question": "What is the architectural bottleneck of CSS render-blocking behavior, and how do modern engines mitigate it?",
+    "options": [
+      "Browsers block rendering until all stylesheets are downloaded and parsed to prevent unstyled content flashes; engines mitigate this by parsing CSS asynchronously where possible, extracting critical CSS, or using media queries on link tags (`media=\"print\"` onload changes)",
+      "Browsers block JavaScript execution until CSS parsing fails",
+      "Render-blocking is caused entirely by image metadata parsing",
+      "Modern browsers ignore stylesheets completely during initial paint"
+    ],
+    "correctAnswer": "Browsers block rendering until all stylesheets are downloaded and parsed to prevent unstyled content flashes; engines mitigate this by parsing CSS asynchronously where possible, extracting critical CSS, or using media queries on link tags (`media=\"print\"` onload changes)",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

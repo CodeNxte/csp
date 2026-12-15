@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the primary package name for Redux Toolkit?",
+    "options": [
+      "redux",
+      "@reduxjs/toolkit",
+      "react-redux",
+      "redux-toolkit"
+    ],
+    "correctAnswer": "@reduxjs/toolkit",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which function is used to create a Redux store with Redux Toolkit easily?",
+    "options": [
+      "createStore",
+      "configureStore",
+      "setupStore",
+      "initStore"
+    ],
+    "correctAnswer": "configureStore",
+    "topic": "Store Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which function replaces the traditional Redux reducer creation and allows writing mutable logic?",
+    "options": [
+      "createReducer",
+      "createSlice",
+      "createAction",
+      "createStore"
+    ],
+    "correctAnswer": "createSlice",
+    "topic": "Slices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What library is bundled inside Redux Toolkit to allow writing immutable update logic with 'mutating' syntax?",
+    "options": [
+      "Immutable.js",
+      "Immer",
+      "Lodash",
+      "Ramda"
+    ],
+    "correctAnswer": "Immer",
+    "topic": "Immutability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What hook from 'react-redux' is typically used to dispatch actions in a functional component?",
+    "options": [
+      "useDispatch",
+      "useStore",
+      "useActions",
+      "useRedux"
+    ],
+    "correctAnswer": "useDispatch",
+    "topic": "React Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What hook from 'react-redux' is used to read data from the Redux store?",
+    "options": [
+      "useSelector",
+      "useStore",
+      "useGetState",
+      "useReduxState"
+    ],
+    "correctAnswer": "useSelector",
+    "topic": "React Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which property inside a slice object automatically generates action creators?",
+    "options": [
+      "actions",
+      "reducers",
+      "initialState",
+      "name"
+    ],
+    "correctAnswer": "reducers",
+    "topic": "Slices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What function is used to create a standalone action creator in Redux Toolkit?",
+    "options": [
+      "createAction",
+      "makeAction",
+      "defineAction",
+      "actionCreator"
+    ],
+    "correctAnswer": "createAction",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which middleware is automatically included by default in 'configureStore'?",
+    "options": [
+      "redux-thunk",
+      "redux-saga",
+      "redux-logger",
+      "redux-promise"
+    ],
+    "correctAnswer": "redux-thunk",
+    "topic": "Middleware",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the name of the Redux DevTools extension integration built into 'configureStore'?",
+    "options": [
+      "devTools",
+      "enableDevTools",
+      "devtoolsEnhancer",
+      "reduxDevTools"
+    ],
+    "correctAnswer": "devTools",
+    "topic": "DevTools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which utility should be wrapped around React root components to provide the Redux store?",
+    "options": [
+      "StoreProvider",
+      "Provider",
+      "ReduxProvider",
+      "AppContext"
+    ],
+    "correctAnswer": "Provider",
+    "topic": "React Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What package provides bindings between React and Redux?",
+    "options": [
+      "react-redux",
+      "@redux/react",
+      "redux-react",
+      "react-toolkit"
+    ],
+    "correctAnswer": "react-redux",
+    "topic": "React Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When defining a slice, what property gives the slice a prefix for generated action types?",
+    "options": [
+      "prefix",
+      "name",
+      "namespace",
+      "id"
+    ],
+    "correctAnswer": "name",
+    "topic": "Slices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you access the action creator function for a reducer defined in a slice named 'counter' with a reducer named 'increment'?",
+    "options": [
+      "counter.actions.increment",
+      "counter.increment()",
+      "actions.counter.increment",
+      "increment.action"
+    ],
+    "correctAnswer": "counter.actions.increment",
+    "topic": "Slices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which method is used to extract the reducer function from a created slice?",
+    "options": [
+      "slice.reducer",
+      "slice.getReducer()",
+      "slice.extractReducer()",
+      "slice.reducers"
+    ],
+    "correctAnswer": "slice.reducer",
+    "topic": "Slices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the initial state value required to be passed into a slice?",
+    "options": [
+      "An object or any valid initial state value",
+      "Must be a plain JavaScript object",
+      "Must be an array",
+      "Must be undefined"
+    ],
+    "correctAnswer": "An object or any valid initial state value",
+    "topic": "Slices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What function does Redux Toolkit provide to handle asynchronous operations easily?",
+    "options": [
+      "createAsyncThunk",
+      "createFetch",
+      "createPromise",
+      "createThunk"
+    ],
+    "correctAnswer": "createAsyncThunk",
+    "topic": "Async Thunks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which of the following lifecycle action types is NOT generated by 'createAsyncThunk'?",
+    "options": [
+      "pending",
+      "fulfilled",
+      "rejected",
+      "cancelled"
+    ],
+    "correctAnswer": "cancelled",
+    "topic": "Async Thunks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What type of function is returned by 'createAction' when called?",
+    "options": [
+      "An action creator function",
+      "A reducer function",
+      "A dispatch function",
+      "A selector function"
+    ],
+    "correctAnswer": "An action creator function",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "In 'configureStore', what is the name of the option used to pass individual slice reducers?",
+    "options": [
+      "reducer",
+      "reducers",
+      "store",
+      "map"
+    ],
+    "correctAnswer": "reducer",
+    "topic": "Store Setup",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What does a selector function typically take as its primary argument?",
+    "options": [
+      "The root state",
+      "The dispatch function",
+      "The action object",
+      "The component props"
+    ],
+    "correctAnswer": "The root state",
+    "topic": "Selectors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Can you mutate state directly inside a Redux Toolkit slice reducer?",
+    "options": [
+      "Yes, thanks to Immer",
+      "No, it will throw a runtime error",
+      "Only in development mode",
+      "Only for arrays, not objects"
+    ],
+    "correctAnswer": "Yes, thanks to Immer",
+    "topic": "Immutability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which function allows creating a lookup table of case reducers, similar to a switch statement without the switch?",
+    "options": [
+      "createReducer",
+      "createSlice",
+      "createAction",
+      "configureStore"
+    ],
+    "correctAnswer": "createReducer",
+    "topic": "Reducers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the return type of the 'useDispatch' hook?",
+    "options": [
+      "The store's dispatch function",
+      "The current state",
+      "An action creator",
+      "A boolean indicating dispatch status"
+    ],
+    "correctAnswer": "The store's dispatch function",
+    "topic": "React Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you pass data along with an action in Redux?",
+    "options": [
+      "Using the 'payload' property",
+      "Using the 'data' property",
+      "Using the 'params' property",
+      "Using the 'value' property"
+    ],
+    "correctAnswer": "Using the 'payload' property",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which property of a returned action object contains the action type string?",
+    "options": [
+      "type",
+      "name",
+      "id",
+      "actionType"
+    ],
+    "correctAnswer": "type",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What does RTK stand for in the context of Redux?",
+    "options": [
+      "Redux Toolkit",
+      "React Toolkit",
+      "Redux Testing Kit",
+      "Reducer Thunk Kernel"
+    ],
+    "correctAnswer": "Redux Toolkit",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Which helper function can generate normalized state for a collection of records?",
+    "options": [
+      "createEntityAdapter",
+      "createNormalizer",
+      "createCollection",
+      "createAdapter"
+    ],
+    "correctAnswer": "createEntityAdapter",
+    "topic": "Entity Adapter",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When using TypeScript with Redux Toolkit, what type represents the entire application state?",
+    "options": [
+      "RootState",
+      "AppState",
+      "StoreState",
+      "ReduxState"
+    ],
+    "correctAnswer": "RootState",
+    "topic": "TypeScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When using TypeScript with Redux Toolkit, what type represents the store's dispatch function?",
+    "options": [
+      "AppDispatch",
+      "StoreDispatch",
+      "DispatchType",
+      "RootDispatch"
+    ],
+    "correctAnswer": "AppDispatch",
+    "topic": "TypeScript",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you customize or add custom middleware alongside the default middleware in 'configureStore'?",
+    "options": [
+      "Using the 'middleware' callback function",
+      "Using an array passed to 'customMiddleware'",
+      "By overriding store.dispatch",
+      "By passing them in the reducer object"
+    ],
+    "correctAnswer": "Using the 'middleware' callback function",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the purpose of the 'prepare' callback in 'createSlice' or 'createAction'?",
+    "options": [
+      "To customize the payload or add metadata before the action is dispatched",
+      "To prepare the initial state of the slice",
+      "To fetch async data before reducer execution",
+      "To sanitize the store before serialization"
+    ],
+    "correctAnswer": "To customize the payload or add metadata before the action is dispatched",
+    "topic": "Actions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "In 'createAsyncThunk', how can you prevent the thunk payload creator from running if a condition is met?",
+    "options": [
+      "Using the 'condition' option in the thunk configuration",
+      "Returning null from the payload creator",
+      "Throwing a SkipError",
+      "Using middleware filters"
+    ],
+    "correctAnswer": "Using the 'condition' option in the thunk configuration",
+    "topic": "Async Thunks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What happens if you return a new state object from a Redux Toolkit slice reducer instead of mutating the existing draft state?",
+    "options": [
+      "It works fine; returning a new value replaces the state entirely",
+      "It throws an Immer mutation error",
+      "It merges the returned object with the old state",
+      "It causes an infinite loop"
+    ],
+    "correctAnswer": "It works fine; returning a new value replaces the state entirely",
+    "topic": "Immutability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you handle extra actions generated outside of a slice (like 'createAsyncThunk' or actions from other slices) inside a slice?",
+    "options": [
+      "Using the 'extraReducers' builder callback",
+      "Using the 'externalReducers' object property",
+      "Declaring them inside the 'reducers' object with a special prefix",
+      "Using store.subscribe"
+    ],
+    "correctAnswer": "Using the 'extraReducers' builder callback",
+    "topic": "Slices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the primary benefit of using 'createEntityAdapter'?",
+    "options": [
+      "Standardized CRUD operations and normalized state structure for datasets",
+      "Automatic local storage synchronization",
+      "Server-side rendering optimization",
+      "Automatic creation of React components"
+    ],
+    "correctAnswer": "Standardized CRUD operations and normalized state structure for datasets",
+    "topic": "Entity Adapter",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What methods does an entity adapter object generated by 'createEntityAdapter()' typically provide?",
+    "options": [
+      "addOne, addMany, removeOne, updateOne, setAll, etc.",
+      "insert, delete, modify, fetch",
+      "create, read, update, destroy",
+      "push, pop, shift, unshift"
+    ],
+    "correctAnswer": "addOne, addMany, removeOne, updateOne, setAll, etc.",
+    "topic": "Entity Adapter",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you generate CRUD selectors (like 'selectAll' or 'selectById') from an entity adapter?",
+    "options": [
+      "adapter.getSelectors()",
+      "adapter.createSelectors()",
+      "selectors(adapter)",
+      "adapter.selectors"
+    ],
+    "correctAnswer": "adapter.getSelectors()",
+    "topic": "Entity Adapter",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What package is integrated into RTK for powerful data fetching and caching, often called RTK Query?",
+    "options": [
+      "@reduxjs/toolkit/query",
+      "redux-query",
+      "rtk-query",
+      "react-query-redux"
+    ],
+    "correctAnswer": "@reduxjs/toolkit/query",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "In RTK Query, what function is used to define an API service endpoint collection?",
+    "options": [
+      "createApi",
+      "createEndpoint",
+      "defineApi",
+      "fetchApi"
+    ],
+    "correctAnswer": "createApi",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "In RTK Query, what base query utility is commonly used to make standard HTTP requests via fetch?",
+    "options": [
+      "fetchBaseQuery",
+      "axiosBaseQuery",
+      "httpBaseQuery",
+      "fetchAdapter"
+    ],
+    "correctAnswer": "fetchBaseQuery",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When defining endpoints in RTK Query using 'createApi', what are the two main endpoint types?",
+    "options": [
+      "query and mutation",
+      "get and post",
+      "read and write",
+      "fetch and send"
+    ],
+    "correctAnswer": "query and mutation",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you clear or reset a slice's state back to its initial state in Redux Toolkit without writing custom reset logic?",
+    "options": [
+      "There is no automatic reset; you typically handle it via an extraReducer or resetting state in a reducer",
+      "By setting state = initialState",
+      "By calling slice.reset()",
+      "By dispatching slice.actions.reset()"
+    ],
+    "correctAnswer": "There is no automatic reset; you typically handle it via an extraReducer or resetting state in a reducer",
+    "topic": "Slices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What does the 'thunk' argument passed to the async thunk payload creator provide access to?",
+    "options": [
+      "dispatch, getState, extra, requestId, signal, rejectWithValue, fulfillWithValue",
+      "only dispatch and getState",
+      "store, action, and history",
+      "req, res, and next"
+    ],
+    "correctAnswer": "dispatch, getState, extra, requestId, signal, rejectWithValue, fulfillWithValue",
+    "topic": "Async Thunks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you handle custom error payloads when an async thunk fails?",
+    "options": [
+      "Return rejectWithValue(customError)",
+      "Throw new Error(customError)",
+      "Set thunk.error = customError",
+      "Dispatch an error action manually"
+    ],
+    "correctAnswer": "Return rejectWithValue(customError)",
+    "topic": "Async Thunks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the purpose of 'createListenerMiddleware' in Redux Toolkit?",
+    "options": [
+      "To run side effects in response to dispatched actions, replacing many use cases for complex middleware or sagas",
+      "To listen to WebSocket events and forward them to the store",
+      "To listen to React component mount/unmount lifecycles",
+      "To log actions to the browser console"
+    ],
+    "correctAnswer": "To run side effects in response to dispatched actions, replacing many use cases for complex middleware or sagas",
+    "topic": "Listener Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you type the return value of 'useSelector' in TypeScript when using a RootState?",
+    "options": [
+      "useSelector((state: RootState) => state.counter)",
+      "useSelector<RootState>(state => state.counter)",
+      "Both of the above options",
+      "useTypedSelector((state) => state.counter)"
+    ],
+    "correctAnswer": "Both of the above options",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the recommended approach for creating a pre-typed version of 'useDispatch' and 'useSelector' in TypeScript?",
+    "options": [
+      "Using useDispatch.withTypes() or creating custom hooks like useAppDispatch and useAppSelector",
+      "Casting every dispatch call with 'as AppDispatch'",
+      "Extending the Window interface",
+      "Using type assertions in every component"
+    ],
+    "correctAnswer": "Using useDispatch.withTypes() or creating custom hooks like useAppDispatch and useAppSelector",
+    "topic": "TypeScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How does RTK Query prevent duplicate network requests for the same data?",
+    "options": [
+      "By automatic caching, deduplication, and reference counting based on query parameters",
+      "By storing data in localStorage",
+      "By disabling the button during fetch",
+      "By locking the Redux store"
+    ],
+    "correctAnswer": "By automatic caching, deduplication, and reference counting based on query parameters",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What hook does RTK Query automatically generate for a query endpoint named 'getPosts'?",
+    "options": [
+      "useGetPostsQuery",
+      "useQueryGetPosts",
+      "usePostsQuery",
+      "useGetPosts"
+    ],
+    "correctAnswer": "useGetPostsQuery",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What hook does RTK Query automatically generate for a mutation endpoint named 'updatePost'?",
+    "options": [
+      "useUpdatePostMutation",
+      "useMutationUpdatePost",
+      "usePostMutation",
+      "useUpdatePost"
+    ],
+    "correctAnswer": "useUpdatePostMutation",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you force RTK Query to refetch data when a mutation occurs or when tags are invalidated?",
+    "options": [
+      "Using 'providesTags' on queries and 'invalidatesTags' on mutations",
+      "Calling forceRefetch() on the query hook",
+      "Disptaching a clearCache action",
+      "Using store.reload()"
+    ],
+    "correctAnswer": "Using 'providesTags' on queries and 'invalidatesTags' on mutations",
+    "topic": "RTK Query",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What default middleware check does Redux Toolkit run to ensure state and actions are serializable?",
+    "options": [
+      "serializableCheck",
+      "immutabilityCheck",
+      "actionTypeCheck",
+      "payloadCheck"
+    ],
+    "correctAnswer": "serializableCheck",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What default middleware check detects if state or actions are being mutated?",
+    "options": [
+      "immutableCheck",
+      "mutationCheck",
+      "freezeCheck",
+      "draftCheck"
+    ],
+    "correctAnswer": "immutableCheck",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How can you disable the serializableCheck middleware if you need to store non-serializable values (like Promises or class instances) in the Redux store?",
+    "options": [
+      "Customize middleware by passing serializableCheck: false or configuring ignoredActions / ignoredPaths",
+      "Set window.__REDUX_SERIALIZABLE__ = false",
+      "Pass nonSerializable: true to createSlice",
+      "Wrap values in JSON.stringify before storing"
+    ],
+    "correctAnswer": "Customize middleware by passing serializableCheck: false or configuring ignoredActions / ignoredPaths",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the return value of an async thunk dispatch call when awaited?",
+    "options": [
+      "A promise that resolves to a fulfilled or rejected action object",
+      "The raw payload data directly",
+      "A boolean indicating success",
+      "The updated slice state"
+    ],
+    "correctAnswer": "A promise that resolves to a fulfilled or rejected action object",
+    "topic": "Async Thunks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How can you unwrap the result of an async thunk directly to get the payload or throw an error if rejected?",
+    "options": [
+      "By calling .unwrap() on the dispatched thunk promise",
+      "By using the .unwrapResult() utility function",
+      "Both of the above methods (though .unwrap() is the modern standard method on the promise)",
+      "By calling await dispatch(...).payload"
+    ],
+    "correctAnswer": "Both of the above methods (though .unwrap() is the modern standard method on the promise)",
+    "topic": "Async Thunks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the purpose of 'matchers' (like 'isPending', 'isFulfilled', 'isRejected') in 'extraReducers' builder syntax?",
+    "options": [
+      "To match multiple action types that meet a specific condition (e.g., all pending thunks) in a single case handler",
+      "To validate action payloads against a JSON schema",
+      "To match component props with Redux state",
+      "To match URL routes with router state"
+    ],
+    "correctAnswer": "To match multiple action types that meet a specific condition (e.g., all pending thunks) in a single case handler",
+    "topic": "Slices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When defining selectors with 'createSelector' from Reselect (bundled in RTK), what is the main benefit?",
+    "options": [
+      "Memoization to prevent recalculating derived data unless inputs change",
+      "Automatic type inference for TypeScript",
+      "Synchronous logging of state changes",
+      "Automatic caching in IndexedDB"
+    ],
+    "correctAnswer": "Memoization to prevent recalculating derived data unless inputs change",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you pass arguments into a memoized selector created with 'createSelector' when called in a component?",
+    "options": [
+      "Pass the state as the first argument and any additional arguments subsequently: selector(state, props.id)",
+      "Pass all arguments inside an options object as the first parameter",
+      "Memoized selectors cannot accept additional arguments",
+      "Wrap the selector in a curried function"
+    ],
+    "correctAnswer": "Pass the state as the first argument and any additional arguments subsequently: selector(state, props.id)",
+    "topic": "Selectors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "In RTK Query, what does the 'pollingInterval' option in a query hook do?",
+    "options": [
+      "Automatically refetches the query data at a specified millisecond interval",
+      "Polls the Redux store for state changes",
+      "Retries failed requests after a timeout",
+      "Debounces rapid user input actions"
+    ],
+    "correctAnswer": "Automatically refetches the query data at a specified millisecond interval",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you implement optimistic updates in RTK Query when executing a mutation?",
+    "options": [
+      "Using the 'onQueryStarted' lifecycle method, updating the cache optimistically, and rolling back if the query fails using 'queryFulfilled'",
+      "Setting 'optimistic: true' in the mutation options configuration",
+      "By manually dispatching slice actions before the network request",
+      "RTK Query does not support optimistic updates"
+    ],
+    "correctAnswer": "Using the 'onQueryStarted' lifecycle method, updating the cache optimistically, and rolling back if the query fails using 'queryFulfilled'",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the AbortController integration mechanism used in 'createAsyncThunk'?",
+    "options": [
+      "The thunk provides a 'signal' property in the thunk API object that can be passed to fetch requests to automatically cancel them if the thunk is aborted",
+      "It automatically aborts slow network requests after 5 seconds",
+      "It aborts component rendering when state changes",
+      "It cancels concurrent reducer executions"
+    ],
+    "correctAnswer": "The thunk provides a 'signal' property in the thunk API object that can be passed to fetch requests to automatically cancel them if the thunk is aborted",
+    "topic": "Async Thunks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you cancel a running async thunk from a React component or action?",
+    "options": [
+      "By calling the 'abort()' method returned by the dispatched thunk promise",
+      "By dispatching an action with type 'CANCEL'",
+      "By throwing an AbortError inside the component",
+      "By setting thunk.cancelled = true in the store"
+    ],
+    "correctAnswer": "By calling the 'abort()' method returned by the dispatched thunk promise",
+    "topic": "Async Thunks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When building a reusable entity adapter selector for a specific entity slice state, how do you handle cases where the state itself is nested inside another reducer property?",
+    "options": [
+      "Pass a custom selectState function to adapter.getSelectors() that extracts the entity state slice from the root state",
+      "Entity selectors cannot be used with nested state",
+      "Manually map over every entity in the component",
+      "Override the root state object structure"
+    ],
+    "correctAnswer": "Pass a custom selectState function to adapter.getSelectors() that extracts the entity state slice from the root state",
+    "topic": "Entity Adapter",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the internal mechanism Immer uses to track mutations in Redux Toolkit reducers?",
+    "options": [
+      "JavaScript Proxies (with fallback to ES5 state freezing/proxying in older environments)",
+      "Getter and setter properties on plain objects",
+      "Deep cloning every action dispatch",
+      "Dirty checking via setInterval"
+    ],
+    "correctAnswer": "JavaScript Proxies (with fallback to ES5 state freezing/proxying in older environments)",
+    "topic": "Immutability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "Why might you get a 'Proxy-related' or 'A non-serializable value was detected in the state' error when putting a complex class instance or Map/Set into Redux state?",
+    "options": [
+      "Because Immer's Proxy wraps the object and serializableCheck middleware flags non-plain JavaScript objects",
+      "Because Redux reducers are strictly synchronous",
+      "Because classes cannot have methods in Redux",
+      "Because Map and Set are deprecated in JavaScript"
+    ],
+    "correctAnswer": "Because Immer's Proxy wraps the object and serializableCheck middleware flags non-plain JavaScript objects",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you share cache data or invalidate cache across multiple different API slices in RTK Query?",
+    "options": [
+      "Using shared tag types ('tagTypes') defined across the API definitions or invalidating tags that match",
+      "By merging the API slices into a single giant endpoint file",
+      "By manually dispatching resetApiState across slices",
+      "RTK Query does not allow sharing cache between API slices"
+    ],
+    "correctAnswer": "Using shared tag types ('tagTypes') defined across the API definitions or invalidating tags that match",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the purpose of the 'keepUnusedDataFor' configuration option in RTK Query endpoints?",
+    "options": [
+      "Specifies how many seconds cache data should be kept in memory after all subscribing components unmount",
+      "Determines how long network requests wait before timing out",
+      "Sets the token expiration time for authentication",
+      "Controls how often background polling occurs"
+    ],
+    "correctAnswer": "Specifies how many seconds cache data should be kept in memory after all subscribing components unmount",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How can you prefetch query data in RTK Query before a component renders or before a route change occurs?",
+    "options": [
+      "Using the 'usePrefetch' hook or dispatching endpoint.prefetch('endpointName', arg) imperatively",
+      "Calling the query endpoint function inside a useEffect hook",
+      "Setting 'prefetch: true' in the component props",
+      "Using React Router loaders exclusively"
+    ],
+    "correctAnswer": "Using the 'usePrefetch' hook or dispatching endpoint.prefetch('endpointName', arg) imperatively",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When using 'createListenerMiddleware', how do you start, stop, or clear listener entries dynamically?",
+    "options": [
+      "Using the listenerMiddleware API instance methods like startListening, stopListening, and clearListeners",
+      "By dispatching removeListener action creators",
+      "Listeners cannot be modified after store creation",
+      "By calling store.replaceReducer()"
+    ],
+    "correctAnswer": "Using the listenerMiddleware API instance methods like startListening, stopListening, and clearListeners",
+    "topic": "Listener Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you handle debounce or cancel previous tasks inside 'createListenerMiddleware'?",
+    "options": [
+      "Using the 'takeLatest', 'takeLeading', or 'fork' / 'cancel' task primitives provided in the listener effect context",
+      "Using Lodash debounce inside the reducer function",
+      "By setting timeout IDs manually in slice state",
+      "Listeners automatically debounce all dispatched actions by default"
+    ],
+    "correctAnswer": "Using the 'takeLatest', 'takeLeading', or 'fork' / 'cancel' task primitives provided in the listener effect context",
+    "topic": "Listener Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the exact TypeScript return type of an entity adapter's 'getSelectors()' method when called with a state selector?",
+    "options": [
+      "An object containing strongly typed selector functions like selectAll, selectById, selectIds, selectEntities, selectTotal",
+      "A single memoized selector function returning all entities",
+      "An array of entity objects",
+      "A dictionary mapping IDs to entity adapters"
+    ],
+    "correctAnswer": "An object containing strongly typed selector functions like selectAll, selectById, selectIds, selectEntities, selectTotal",
+    "topic": "Entity Adapter",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you write a reusable type helper in TypeScript for async thunk argument and return types with Redux Toolkit?",
+    "options": [
+      "Using Parameters<typeof myAsyncThunk>[0] or extracting types from AsyncThunk types like AsyncThunkConfig",
+      "Using 'any' for all async thunk payloads",
+      "Extending the ThunkAction interface manually every time",
+      "TypeScript infers everything automatically without needing helper types"
+    ],
+    "correctAnswer": "Using Parameters<typeof myAsyncThunk>[0] or extracting types from AsyncThunk types like AsyncThunkConfig",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you transform response data coming from an API before it gets stored in the RTK Query cache?",
+    "options": [
+      "Using the 'transformResponse' property in the query endpoint configuration",
+      "By mapping over the data inside every component using the query",
+      "By writing a custom middleware that intercepts responses",
+      "Using an async thunk wrapper around the query"
+    ],
+    "correctAnswer": "Using the 'transformResponse' property in the query endpoint configuration",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the purpose of the 'transformErrorResponse' option in RTK Query endpoint definitions?",
+    "options": [
+      "To normalize or modify error objects returned by the server before passing them to the query result error state",
+      "To automatically retry failed requests with transformed headers",
+      "To log errors to an external monitoring service like Sentry",
+      "To suppress error notifications in the UI"
+    ],
+    "correctAnswer": "To normalize or modify error objects returned by the server before passing them to the query result error state",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you implement pagination in RTK Query using 'serializeQueryArgs' and 'merge'?",
+    "options": [
+      "By customizing 'serializeQueryArgs' to ignore page numbers when caching keys, and using 'merge' to combine incoming page data with existing cached data",
+      "By creating a separate API slice endpoint for every single page number",
+      "By clearing the cache on every page click",
+      "Pagination cannot be achieved in RTK Query without external libraries"
+    ],
+    "correctAnswer": "By customizing 'serializeQueryArgs' to ignore page numbers when caching keys, and using 'merge' to combine incoming page data with existing cached data",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you test a Redux Toolkit slice reducer in isolation without setting up a full Redux store?",
+    "options": [
+      "Importing the slice reducer function directly and passing initial state and an action object: sliceReducer(initialState, action)",
+      "Using renderHook from testing-library",
+      "Calling createStore with only that slice reducer",
+      "Slices cannot be tested without configureStore"
+    ],
+    "correctAnswer": "Importing the slice reducer function directly and passing initial state and an action object: sliceReducer(initialState, action)",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you test an async thunk created with 'createAsyncThunk' in Jest or Vitest?",
+    "options": [
+      "Dispatching the thunk with mock dispatch, getState, and extra arguments, or using thunk(dispatch, getState, extra)",
+      "Mocking the global fetch function and calling thunk.run()",
+      "Async thunks cannot be unit tested independently",
+      "Wrapping the thunk in a React component test"
+    ],
+    "correctAnswer": "Dispatching the thunk with mock dispatch, getState, and extra arguments, or using thunk(dispatch, getState, extra)",
+    "topic": "Testing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you reset the entire RTK Query cache and reset all API state (e.g., on user logout)?",
+    "options": [
+      "Dispatching api.util.resetApiState() action",
+      "Calling api.clearCache()",
+      "Deleting localStorage and refreshing the browser page",
+      "Iterating over all endpoint subscriptions and unsubscribing"
+    ],
+    "correctAnswer": "Dispatching api.util.resetApiState() action",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the purpose of the 'skipToken' constant in RTK Query?",
+    "options": [
+      "To conditionally skip executing a query hook when certain parameters (like an ID) are undefined or not yet available",
+      "To bypass authentication headers for public API requests",
+      "To skip cache lookups and force network fetching",
+      "To ignore specific error status codes"
+    ],
+    "correctAnswer": "To conditionally skip executing a query hook when certain parameters (like an ID) are undefined or not yet available",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "When combining multiple slice reducers in 'configureStore', what happens if two slices listen to the exact same action type in their 'extraReducers'?",
+    "options": [
+      "Both slice reducers will execute and update their respective state slices independently",
+      "Redux Toolkit throws a duplicate action type error at startup",
+      "Only the first registered slice processes the action",
+      "The action is ignored entirely to prevent conflicts"
+    ],
+    "correctAnswer": "Both slice reducers will execute and update their respective state slices independently",
+    "topic": "Store Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the underlying utility library that Redux Toolkit uses for creating memoized selectors (Reselect), and how does it handle dependency tracking?",
+    "options": [
+      "Reselect; it tracks input selector reference equality and recalculates only when inputs change",
+      "Lodash memoize; it caches based on stringified arguments",
+      "Immutable.js; it compares deep structural trees",
+      "React useMemo; it ties memoization to React fiber tree lifecycle"
+    ],
+    "correctAnswer": "Reselect; it tracks input selector reference equality and recalculates only when inputs change",
+    "topic": "Selectors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you implement code-splitting / dynamic reducer injection with Redux Toolkit's 'configureStore'?",
+    "options": [
+      "By maintaining a reducer manager that calls store.replaceReducer() when new lazy slices are loaded",
+      "By importing new slices directly inside component render methods",
+      "Redux Toolkit store structure cannot be modified after initial creation",
+      "By using React.lazy combined with configureStore"
+    ],
+    "correctAnswer": "By maintaining a reducer manager that calls store.replaceReducer() when new lazy slices are loaded",
+    "topic": "Store Setup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the specific TypeScript type definition required when typing the 'extra' argument passed to an async thunk via 'configureStore' middleware configuration?",
+    "options": [
+      "Defining 'thunk: { extraArgument: MyExtraType }' in the middleware options and specifying the third type parameter in createAsyncThunk<Returned, ThunkArg, { extra: MyExtraType }>",
+      "Casting extra inside the payload creator using 'as MyExtraType'",
+      "Declaring global augmentation on the Redux Toolkit module",
+      "Passing extra arguments directly to dispatch"
+    ],
+    "correctAnswer": "Defining 'thunk: { extraArgument: MyExtraType }' in the middleware options and specifying the third type parameter in createAsyncThunk<Returned, ThunkArg, { extra: MyExtraType }>",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How does RTK Query handle React Native environment persistence or automatic cache rehydration?",
+    "options": [
+      "Using 'setupListeners' with AppState listeners to trigger refetchOnFocus and refetchOnReconnect events",
+      "It automatically serializes to AsyncStorage without configuration",
+      "By integrating Redux Persist with the api reducer path",
+      "React Native is not supported by RTK Query"
+    ],
+    "correctAnswer": "Using 'setupListeners' with AppState listeners to trigger refetchOnFocus and refetchOnReconnect events",
+    "topic": "RTK Query",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What happens if you attempt to perform asynchronous logic (like a setTimeout or fetch request) directly inside a standard Redux Toolkit slice reducer function?",
+    "options": [
+      "It violates reducer pure function rules and can cause unpredictable state updates, race conditions, and DevTools time-travel bugs",
+      "It works perfectly fine because Redux Toolkit supports async reducers",
+      "Immer automatically awaits the promise before saving state",
+      "JavaScript throws a syntax error"
+    ],
+    "correctAnswer": "It violates reducer pure function rules and can cause unpredictable state updates, race conditions, and DevTools time-travel bugs",
+    "topic": "Reducers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How can you ensure type safety when creating a generic entity adapter helper or wrapper utility in TypeScript with Redux Toolkit?",
+    "options": [
+      "Using generic type parameters constrained by EntityState<T> and passing entity adapter instance methods with explicit type annotations",
+      "Using 'any' for all entity records",
+      "Disabling TypeScript strict mode for Redux files",
+      "Using type casting on every adapter output selector"
+    ],
+    "correctAnswer": "Using generic type parameters constrained by EntityState<T> and passing entity adapter instance methods with explicit type annotations",
+    "topic": "TypeScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "What is the exact order in which default middleware are placed when 'configureStore' runs?",
+    "options": [
+      "thunk, immutableStateInvariant, serializableStateInvariant (plus actionCreatorInvariant in development)",
+      "serializableStateInvariant, thunk, immutableStateInvariant",
+      "immutableStateInvariant, serializableStateInvariant, thunk",
+      "All middleware execute in random concurrent order"
+    ],
+    "correctAnswer": "thunk, immutableStateInvariant, serializableStateInvariant (plus actionCreatorInvariant in development)",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Redux Toolkit",
+    "question": "How do you implement unidirectional data flow validation or custom logging across all actions using Redux Toolkit middleware?",
+    "options": [
+      "Writing a custom curried middleware function `store => next => action => { ... }` and passing it to the 'middleware' callback in configureStore",
+      "Attaching an event listener directly to window.document",
+      "Overriding store.dispatch globally in index.js",
+      "Using slice extraReducers with a wildcard matcher"
+    ],
+    "correctAnswer": "Writing a custom curried middleware function `store => next => action => { ... }` and passing it to the 'middleware' callback in configureStore",
+    "topic": "Middleware",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

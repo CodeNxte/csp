@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Symfony",
+    "question": "What is the name of the default command-line tool in Symfony used for development tasks?",
+    "options": [
+      "artisan",
+      "console",
+      "symfony-cli",
+      "bin-console"
+    ],
+    "correctAnswer": "console",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which component is primarily responsible for handling HTTP requests and responses in Symfony?",
+    "options": [
+      "HttpFoundation",
+      "HttpKernel",
+      "Routing",
+      "EventDispatcher"
+    ],
+    "correctAnswer": "HttpFoundation",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the default template engine used in Symfony?",
+    "options": [
+      "Blade",
+      "Smarty",
+      "Twig",
+      "PHPTAL"
+    ],
+    "correctAnswer": "Twig",
+    "topic": "Templates",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which command is used to clear the Symfony cache in the dev environment?",
+    "options": [
+      "php bin/console cache:clear",
+      "php bin/console clear:cache",
+      "php bin/console cache:flush",
+      "php bin/console app:clear-cache"
+    ],
+    "correctAnswer": "php bin/console cache:clear",
+    "topic": "Cache",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Where are global application configuration parameters typically stored in a modern Symfony project?",
+    "options": [
+      "config/services.yaml",
+      "app/config.php",
+      "src/Kernel.php",
+      "public/index.php"
+    ],
+    "correctAnswer": "config/services.yaml",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which file is the front controller for a standard Symfony web application?",
+    "options": [
+      "public/index.php",
+      "src/Kernel.php",
+      "bin/console",
+      "config/bundles.php"
+    ],
+    "correctAnswer": "public/index.php",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What bundle is commonly used in Symfony for database interactions via ORM?",
+    "options": [
+      "DoctrineBundle",
+      "EloquentBundle",
+      "PropelBundle",
+      "DatabaseBundle"
+    ],
+    "correctAnswer": "DoctrineBundle",
+    "topic": "Doctrine",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you generate a new controller using the Symfony CLI maker bundle?",
+    "options": [
+      "php bin/console make:controller",
+      "php bin/console create:controller",
+      "php bin/console new:controller",
+      "php bin/console generate:controller"
+    ],
+    "correctAnswer": "php bin/console make:controller",
+    "topic": "Maker",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which method on an AbstractController redirects to another route?",
+    "options": [
+      "$this->redirect()",
+      "$this->redirectToRoute()",
+      "$this->routeTo()",
+      "$this->forwardTo()"
+    ],
+    "correctAnswer": "$this->redirectToRoute()",
+    "topic": "Controller",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What annotation or attribute is used to define a route above a controller action?",
+    "options": [
+      "@Route",
+      "#Route",
+      "@Path",
+      "#Path"
+    ],
+    "correctAnswer": "@Route",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which environment is intended for running automated tests in Symfony by default?",
+    "options": [
+      "test",
+      "dev",
+      "prod",
+      "qa"
+    ],
+    "correctAnswer": "test",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the name of the class that represents an incoming HTTP request in Symfony?",
+    "options": [
+      "Request",
+      "HttpRequest",
+      "Input",
+      "Query"
+    ],
+    "correctAnswer": "Request",
+    "topic": "HttpFoundation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which Symfony component handles form creation, rendering, and validation?",
+    "options": [
+      "Form",
+      "Validator",
+      "HtmlBuilder",
+      "InputFilter"
+    ],
+    "correctAnswer": "Form",
+    "topic": "Forms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you inspect all registered routes in a Symfony application via CLI?",
+    "options": [
+      "php bin/console debug:router",
+      "php bin/console show:routes",
+      "php bin/console router:list",
+      "php bin/console list:routes"
+    ],
+    "correctAnswer": "php bin/console debug:router",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What tool does Symfony use to automatically manage recipes for packages?",
+    "options": [
+      "Composer",
+      "Symfony Flex",
+      "npm",
+      "Yarn"
+    ],
+    "correctAnswer": "Symfony Flex",
+    "topic": "Flex",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How can you bypass autowiring and explicitly inject a specific service into a service constructor in services.yaml?",
+    "options": [
+      "Using the arguments key with service IDs",
+      "Using the inject tag",
+      "Using the @autowire(false) attribute",
+      "Using parameters exclusively"
+    ],
+    "correctAnswer": "Using the arguments key with service IDs",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which event listener or subscriber method is typically used to modify the response before it is sent back to the client?",
+    "options": [
+      "kernel.response",
+      "kernel.request",
+      "kernel.controller",
+      "kernel.terminate"
+    ],
+    "correctAnswer": "kernel.response",
+    "topic": "Event Dispatcher",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the purpose of the 'autoconfigure: true' setting in services.yaml?",
+    "options": [
+      "It automatically registers tagged services based on their interfaces",
+      "It automatically runs composer update",
+      "It automatically generates database migrations",
+      "It automatically clears the cache on every request"
+    ],
+    "correctAnswer": "It automatically registers tagged services based on their interfaces",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you define a compiler pass in a Symfony bundle?",
+    "options": [
+      "By implementing CompilerPassInterface and adding it to the container in the Bundle class",
+      "By creating a compiler.yaml file",
+      "By using the @CompilerPass annotation",
+      "By registering it in composer.json"
+    ],
+    "correctAnswer": "By implementing CompilerPassInterface and adding it to the container in the Bundle class",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which Doctrine fetch mode prevents the N+1 query problem when fetching related entities?",
+    "options": [
+      "JOIN FETCH / eager loading",
+      "Lazy loading",
+      "Partial loading",
+      "Detached loading"
+    ],
+    "correctAnswer": "JOIN FETCH / eager loading",
+    "topic": "Doctrine",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the purpose of the Symfony Security Voter class?",
+    "options": [
+      "To vote on complex authorization decisions for specific objects",
+      "To handle user registration ballots",
+      "To validate incoming form data",
+      "To manage routing priorities"
+    ],
+    "correctAnswer": "To vote on complex authorization decisions for specific objects",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you pass parameters from a service configuration file into a controller method automatically?",
+    "options": [
+      "By typehinting them or using #[Autowire] attribute",
+      "It is not possible",
+      "By using global $_ENV variables",
+      "By defining them in routes.yaml"
+    ],
+    "correctAnswer": "By typehinting them or using #[Autowire] attribute",
+    "topic": "Dependency Injection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "Which interface must a class implement to serve as a user entity in the Symfony Security component?",
+    "options": [
+      "UserInterface",
+      "SecurityUserInterface",
+      "AuthenticatableInterface",
+      "AccountInterface"
+    ],
+    "correctAnswer": "UserInterface",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the role of Messenger component in Symfony?",
+    "options": [
+      "To send and handle messages/tasks through message queues or buses",
+      "To send emails via SMTP",
+      "To flash session messages to the user",
+      "To handle WebSockets"
+    ],
+    "correctAnswer": "To send and handle messages/tasks through message queues or buses",
+    "topic": "Messenger",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How can you create a custom validation constraint in Symfony?",
+    "options": [
+      "By creating a Constraint class and a corresponding ConstraintValidator class",
+      "By writing custom SQL queries",
+      "By adding a custom Twig filter",
+      "By overriding the Request class"
+    ],
+    "correctAnswer": "By creating a Constraint class and a corresponding ConstraintValidator class",
+    "topic": "Validation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What does the '#[AsAuthenticated]' or similar security attributes allow you to do in Symfony controllers?",
+    "options": [
+      "Restrict access to controllers or actions based on roles/attributes",
+      "Automatically log in users",
+      "Hash user passwords",
+      "Generate CSRF tokens"
+    ],
+    "correctAnswer": "Restrict access to controllers or actions based on roles/attributes",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you enable translation for a specific domain in Twig?",
+    "options": [
+      "Using the |trans filter with the translation domain parameter",
+      "Using the |translate filter",
+      "By writing {% translate domain %}",
+      "It is enabled globally only"
+    ],
+    "correctAnswer": "Using the |trans filter with the translation domain parameter",
+    "topic": "Translation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the function of the Symfony HttpKernel component during a request lifecycle?",
+    "options": [
+      "It converts a Request into a Response by dispatching kernel events and executing controllers",
+      "It boots the database connection",
+      "It compiles Twig templates into PHP files",
+      "It manages Composer dependencies"
+    ],
+    "correctAnswer": "It converts a Request into a Response by dispatching kernel events and executing controllers",
+    "topic": "HttpKernel",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How can you profile database queries and performance in a development environment?",
+    "options": [
+      "Using the Symfony Web Profiler Toolbar",
+      "Using var_dump()",
+      "Using the error log",
+      "Using phpinfo()"
+    ],
+    "correctAnswer": "Using the Symfony Web Profiler Toolbar",
+    "topic": "Profiler",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the purpose of doctrine migrations in Symfony?",
+    "options": [
+      "To manage database schema changes programmatically and version-control them",
+      "To migrate data from MySQL to PostgreSQL",
+      "To seed test data into the database",
+      "To optimize SQL queries"
+    ],
+    "correctAnswer": "To manage database schema changes programmatically and version-control them",
+    "topic": "Doctrine",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you configure a service as private or public in modern Symfony (v6/v7) dependency injection?",
+    "options": [
+      "Services are private by default; public services must be explicitly configured with public: true",
+      "Services are public by default",
+      "All services must be public",
+      "Visibility is determined entirely by namespace"
+    ],
+    "correctAnswer": "Services are private by default; public services must be explicitly configured with public: true",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "When writing a custom Dependency Injection Extension class, what naming convention does Symfony automatically expect for the configuration file prefix?",
+    "options": [
+      "The snake_case or alias derived from the extension class name (e.g., AcmeFooExtension -> acme_foo)",
+      "The exact PascalCase class name",
+      "Whatever is specified in composer.json",
+      "Config prefix is always 'symfony'"
+    ],
+    "correctAnswer": "The snake_case or alias derived from the extension class name (e.g., AcmeFooExtension -> acme_foo)",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "In the Symfony Messenger component, how can you route specific message classes to specific transports?",
+    "options": [
+      "By configuring routing rules in config/packages/messenger.yaml under framework.messenger.routing",
+      "By implementing TransportInterface on the message itself",
+      "By tagging the message with #[RouteMessage]",
+      "Messages cannot be routed to specific transports"
+    ],
+    "correctAnswer": "By configuring routing rules in config/packages/messenger.yaml under framework.messenger.routing",
+    "topic": "Messenger",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How does the Symfony Serializer component handle circular references during normalization?",
+    "options": [
+      "By throwing a CircularReferenceException or handling them via context normalizer flags like CIRCULAR_REFERENCE_HANDLER",
+      "By automatically ignoring all related objects",
+      "By crashing the PHP process",
+      "Circular references are silently ignored by default"
+    ],
+    "correctAnswer": "By throwing a CircularReferenceException or handling them via context normalizer flags like CIRCULAR_REFERENCE_HANDLER",
+    "topic": "Serializer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the primary difference between an Event Listener and an Event Subscriber in Symfony?",
+    "options": [
+      "Subscribers return the events they listen to via a static method, whereas Listeners must be explicitly tagged in configuration",
+      "Listeners are executed before Subscribers always",
+      "Subscribers only work for kernel events",
+      "There is no functional difference, it is purely an alias"
+    ],
+    "correctAnswer": "Subscribers return the events they listen to via a static method, whereas Listeners must be explicitly tagged in configuration",
+    "topic": "Event Dispatcher",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How can you implement a custom ParamConverter before it was deprecated, or a value resolver in Symfony 6/7?",
+    "options": [
+      "By implementing ArgumentValueResolverInterface and adding controller argument resolvers",
+      "By writing a custom Doctrine listener",
+      "By overriding the Kernel class",
+      "By defining a custom routing loader"
+    ],
+    "correctAnswer": "By implementing ArgumentValueResolverInterface and adding controller argument resolvers",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the purpose of a Doctrine EntityListener when dealing with lifecycle events?",
+    "options": [
+      "To isolate lifecycle callback logic into a dedicated service class rather than cluttering the entity",
+      "To listen to HTTP request events inside entities",
+      "To handle database connection failures",
+      "To automatically generate database schemas"
+    ],
+    "correctAnswer": "To isolate lifecycle callback logic into a dedicated service class rather than cluttering the entity",
+    "topic": "Doctrine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you perform batch processing or batch updates efficiently in Doctrine with Symfony to avoid memory exhaustion?",
+    "options": [
+      "By using clear() on the EntityManager periodically during iteration",
+      "By fetching all records into a single array",
+      "By disabling garbage collection",
+      "By executing raw SQL without transactions"
+    ],
+    "correctAnswer": "By using clear() on the EntityManager periodically during iteration",
+    "topic": "Doctrine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What happens under the hood when a Symfony application cache is warmed up (`cache:warmup`)?",
+    "options": [
+      "Services, routing, and container configurations are compiled into optimized PHP files before the first user request",
+      "All database tables are indexed",
+      "All assets are minified",
+      "All unit tests are executed"
+    ],
+    "correctAnswer": "Services, routing, and container configurations are compiled into optimized PHP files before the first user request",
+    "topic": "Cache",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How can you intercept and modify the container definition during the compilation phase using tags?",
+    "options": [
+      "By creating a CompilerPass that finds tagged services using ContainerBuilder::findTaggedServiceIds",
+      "By writing a Twig extension",
+      "By modifying services.yaml at runtime",
+      "By using a Kernel event subscriber"
+    ],
+    "correctAnswer": "By creating a CompilerPass that finds tagged services using ContainerBuilder::findTaggedServiceIds",
+    "topic": "Dependency Injection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the purpose of the Symfony Lock component?",
+    "options": [
+      "To provide a locking mechanism to serialize access to shared resources across processes or threads",
+      "To encrypt sensitive configuration parameters",
+      "To secure user sessions against session fixation",
+      "To lock user accounts after failed login attempts"
+    ],
+    "correctAnswer": "To provide a locking mechanism to serialize access to shared resources across processes or threads",
+    "topic": "Lock",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How do you configure multiple security firewalls with entirely different authentication mechanisms in security.yaml?",
+    "options": [
+      "By defining distinct firewall blocks under the 'firewalls' key with unique matchers and entry points",
+      "By creating multiple Kernel classes",
+      "By using multiple routers",
+      "Firewalls cannot have different authentication mechanisms"
+    ],
+    "correctAnswer": "By defining distinct firewall blocks under the 'firewalls' key with unique matchers and entry points",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the function of the Symfony RateLimiter component?",
+    "options": [
+      "To control the rate at which actions can be performed, protecting APIs and forms against abuse",
+      "Profiling CPU execution time per route",
+      "Limiting the number of concurrent database connections",
+      "Throttling Composer package downloads"
+    ],
+    "correctAnswer": "To control the rate at which actions can be performed, protecting APIs and forms against abuse",
+    "topic": "RateLimiter",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "How can you implement a custom Doctrine DBAL Type in a Symfony application?",
+    "options": [
+      "By extending Type class, registering it in doctrine.yaml under dbal.types, and mapping it to a database column type",
+      "By writing a custom Twig filter",
+      "By implementing CustomTypeInterface on your entity",
+      "DBAL types cannot be customized"
+    ],
+    "correctAnswer": "By extending Type class, registering it in doctrine.yaml under dbal.types, and mapping it to a database column type",
+    "topic": "Doctrine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Symfony",
+    "question": "What is the architectural role of the Symfony Workflow component?",
+    "options": [
+      "To manage complex state machine transitions and business process rules for objects",
+      "To orchestrate background queue jobs",
+      "To manage HTTP request redirection flows",
+      "To handle database replication workflows"
+    ],
+    "correctAnswer": "To manage complex state machine transitions and business process rules for objects",
+    "topic": "Workflow",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

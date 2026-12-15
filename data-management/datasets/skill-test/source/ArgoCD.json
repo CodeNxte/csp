@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "ArgoCD",
+    "question": "What is Argo CD primarily used for?",
+    "options": [
+      "Continuous Integration",
+      "Continuous Delivery and GitOps",
+      "Container Registry management",
+      "Infrastructure provisioning only"
+    ],
+    "correctAnswer": "Continuous Delivery and GitOps",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which component of Argo CD is responsible for monitoring target clusters and comparing them to the desired state?",
+    "options": [
+      "Application Controller",
+      "API Server",
+      "Repo Server",
+      "Dex"
+    ],
+    "correctAnswer": "Application Controller",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which Argo CD component generates Kubernetes manifests from Helm, Kustomize, or plain YAML templates?",
+    "options": [
+      "Repo Server",
+      "Application Controller",
+      "Redis",
+      "Argo CD CLI"
+    ],
+    "correctAnswer": "Repo Server",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What command-line tool is used to interact with Argo CD?",
+    "options": [
+      "kubectl",
+      "argocd",
+      "helm",
+      "kustomize"
+    ],
+    "correctAnswer": "argocd",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "In Argo CD, what is the custom resource definition (CRD) used to define a deployment target called?",
+    "options": [
+      "Application",
+      "Deployment",
+      "Cluster",
+      "Project"
+    ],
+    "correctAnswer": "Application",
+    "topic": "CRDs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which Argo CD sync policy automatically applies changes detected in Git to the cluster?",
+    "options": [
+      "Manual",
+      "Automated",
+      "Scheduled",
+      "Triggered"
+    ],
+    "correctAnswer": "Automated",
+    "topic": "Sync Policies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What does the 'Prune' option in an Argo CD sync policy do?",
+    "options": [
+      "Deletes resources from the cluster that are no longer present in Git",
+      "Clears the Argo CD cache",
+      "Deletes old pods",
+      "Removes failed sync history"
+    ],
+    "correctAnswer": "Deletes resources from the cluster that are no longer present in Git",
+    "topic": "Sync Policies",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which UI feature allows users to view the live health and status of deployed Kubernetes resources?",
+    "options": [
+      "Application Details Tree View",
+      "Logs Viewer",
+      "Metrics Dashboard",
+      "Terminal"
+    ],
+    "correctAnswer": "Application Details Tree View",
+    "topic": "UI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the default initial username for logging into Argo CD?",
+    "options": [
+      "admin",
+      "root",
+      "user",
+      "system"
+    ],
+    "correctAnswer": "admin",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which command is used to log in to an Argo CD server via the CLI?",
+    "options": [
+      "argocd login <server>",
+      "argocd connect <server>",
+      "kubectl argocd login",
+      "argocd auth login"
+    ],
+    "correctAnswer": "argocd login <server>",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What kind of repositories can Argo CD connect to in order to fetch manifests?",
+    "options": [
+      "Git repositories only",
+      "Helm chart repositories only",
+      "Both Git and Helm repositories",
+      "OCI registries only"
+    ],
+    "correctAnswer": "Both Git and Helm repositories",
+    "topic": "Repositories",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which Kubernetes namespace does Argo CD typically install itself into by default?",
+    "options": [
+      "argocd",
+      "kube-system",
+      "default",
+      "argo"
+    ],
+    "correctAnswer": "argocd",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the primary function of the Argo CD ApplicationSet controller?",
+    "options": [
+      "Automating the generation and management of multiple Argo CD Applications",
+      "Managing Kubernetes node pools",
+      "Scaling pods automatically",
+      "Managing cluster secrets"
+    ],
+    "correctAnswer": "Automating the generation and management of multiple Argo CD Applications",
+    "topic": "ApplicationSets",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which Argo CD feature allows grouping of applications for multi-tenancy and access control?",
+    "options": [
+      "AppProjects",
+      "AppSets",
+      "AppGroups",
+      "Namespaces"
+    ],
+    "correctAnswer": "AppProjects",
+    "topic": "Projects",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD determine if an application is out of sync?",
+    "options": [
+      "By comparing the Git repository state with the live cluster state",
+      "By checking CPU usage",
+      "By listening to webhook events from GitHub",
+      "By checking container image tags in Docker Hub"
+    ],
+    "correctAnswer": "By comparing the Git repository state with the live cluster state",
+    "topic": "Sync",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which Argo CD component handles user authentication using OIDC providers like GitHub or Google?",
+    "options": [
+      "Dex",
+      "Redis",
+      "Repo Server",
+      "Application Controller"
+    ],
+    "correctAnswer": "Dex",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What command is used to manually trigger a sync for an application via the CLI?",
+    "options": [
+      "argocd app sync <app-name>",
+      "argocd apply <app-name>",
+      "kubectl sync <app-name>",
+      "argocd app deploy <app-name>"
+    ],
+    "correctAnswer": "argocd app sync <app-name>",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which file format is primarily used to define Argo CD Application manifests?",
+    "options": [
+      "YAML",
+      "JSON",
+      "TOML",
+      "XML"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What does 'OutOfSync' status mean in Argo CD?",
+    "options": [
+      "The live cluster state differs from the desired state in Git",
+      "The Argo CD server is offline",
+      "The Git repository is unreachable",
+      "The Helm chart failed to download"
+    ],
+    "correctAnswer": "The live cluster state differs from the desired state in Git",
+    "topic": "Sync Status",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What does 'Healthy' status mean for a resource in Argo CD?",
+    "options": [
+      "The resource has successfully started and meets health criteria",
+      "The pod has high CPU availability",
+      "The node is running without errors",
+      "The Git commit passed unit tests"
+    ],
+    "correctAnswer": "The resource has successfully started and meets health criteria",
+    "topic": "Health Status",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which tool out of the box is supported by Argo CD for manifest generation without plugins?",
+    "options": [
+      "Kustomize, Helm, and plain YAML",
+      "Terraform and Ansible",
+      "Docker Compose",
+      "Pulumi"
+    ],
+    "correctAnswer": "Kustomize, Helm, and plain YAML",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you restart the Argo CD server or components if needed?",
+    "options": [
+      "By restarting the respective Kubernetes deployments in the argocd namespace",
+      "By running argocd restart",
+      "By rebooting the cluster nodes",
+      "By reinstalling the CLI"
+    ],
+    "correctAnswer": "By restarting the respective Kubernetes deployments in the argocd namespace",
+    "topic": "Administration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the Argo CD `argocd-notifications` controller?",
+    "options": [
+      "To send alerts to Slack, webhook, email, etc., based on application events",
+      "To notify users when a new Git commit is made",
+      "To send alerts when cluster nodes fail",
+      "To push notifications to mobile devices"
+    ],
+    "correctAnswer": "To send alerts to Slack, webhook, email, etc., based on application events",
+    "topic": "Notifications",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which command deletes an Argo CD application and its resources (if configured)?",
+    "options": [
+      "argocd app delete <app-name>",
+      "argocd app remove <app-name>",
+      "kubectl delete app <app-name>",
+      "argocd app destroy <app-name>"
+    ],
+    "correctAnswer": "argocd app delete <app-name>",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Where are Argo CD application states and configurations primarily stored?",
+    "options": [
+      "Kubernetes Custom Resources (etcd)",
+      "A standalone MySQL database",
+      "Local filesystem on the repo-server",
+      "Redis cache only"
+    ],
+    "correctAnswer": "Kubernetes Custom Resources (etcd)",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the default port for the Argo CD UI/API server HTTPS service inside the cluster?",
+    "options": [
+      "443",
+      "8080",
+      "8443",
+      "9090"
+    ],
+    "correctAnswer": "443",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Can Argo CD manage applications in clusters other than the one where Argo CD is installed?",
+    "options": [
+      "Yes, by adding external clusters to Argo CD",
+      "No, it can only manage the local cluster",
+      "Only if running in cluster-admin mode",
+      "Only via external webhook proxies"
+    ],
+    "correctAnswer": "Yes, by adding external clusters to Argo CD",
+    "topic": "Multi-Cluster",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which Argo CD feature allows you to ignore specific differences between Git and live cluster states?",
+    "options": [
+      "ignoreDifferences",
+      "skipDiff",
+      "excludePath",
+      "overrideDiff"
+    ],
+    "correctAnswer": "ignoreDifferences",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What does `argocd app list` command do?",
+    "options": [
+      "Lists all Argo CD applications",
+      "Lists all clusters",
+      "Lists all Git repositories",
+      "Lists all sync policies"
+    ],
+    "correctAnswer": "Lists all Argo CD applications",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What role does Redis play in Argo CD architecture?",
+    "options": [
+      "Caches application states and manifests to reduce load on Kubernetes API and Git",
+      "Stores user passwords and tokens permanently",
+      "Acts as the Git server proxy",
+      "Manages webhook delivery"
+    ],
+    "correctAnswer": "Caches application states and manifests to reduce load on Kubernetes API and Git",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD handle webhook events from GitHub or GitLab?",
+    "options": [
+      "It triggers an immediate refresh and reconciliation of the affected application",
+      "It rebuilds the Argo CD container",
+      "It commits changes back to Git",
+      "It restarts the target cluster pods"
+    ],
+    "correctAnswer": "It triggers an immediate refresh and reconciliation of the affected application",
+    "topic": "Webhooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of Argo CD Self-Heal sync option?",
+    "options": [
+      "Automatically synchronizes the cluster when manual changes (drift) are made directly to live resources",
+      "Restarts pods when they crash",
+      "Updates Git repository automatically",
+      "Recreates corrupted persistent volumes"
+    ],
+    "correctAnswer": "Automatically synchronizes the cluster when manual changes (drift) are made directly to live resources",
+    "topic": "Sync Policies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What are Argo CD ConfigManagementPlugins (CMP) used for?",
+    "options": [
+      "To integrate custom tools for generating Kubernetes manifests from non-standard formats",
+      "To connect to external authentication providers",
+      "To extend the UI with custom React components",
+      "To encrypt secrets in Git"
+    ],
+    "correctAnswer": "To integrate custom tools for generating Kubernetes manifests from non-standard formats",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which ApplicationSet generator allows targeting multiple clusters defined in secrets or configmaps within the Argo CD namespace?",
+    "options": [
+      "Clusters Generator",
+      "Git Generator",
+      "Matrix Generator",
+      "List Generator"
+    ],
+    "correctAnswer": "Clusters Generator",
+    "topic": "ApplicationSets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the function of the Argo CD `AppProject` resource?",
+    "options": [
+      "To restrict which repositories, clusters, and resources can be used by a set of applications",
+      "To group container images in a registry",
+      "To define CI/CD pipelines",
+      "To manage project billing and resource quotas in cloud providers"
+    ],
+    "correctAnswer": "To restrict which repositories, clusters, and resources can be used by a set of applications",
+    "topic": "Projects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the primary role of Argo CD Image Updater?",
+    "options": [
+      "Automatically updates container image tags in Git repositories based on new registry releases",
+      "Updates Argo CD CRDs",
+      "Builds container images from source code",
+      "Scans images for vulnerabilities"
+    ],
+    "correctAnswer": "Automatically updates container image tags in Git repositories based on new registry releases",
+    "topic": "Image Updater",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you securely store sensitive data (like database passwords) in Git for Argo CD to deploy?",
+    "options": [
+      "Using solutions like Sealed Secrets, SOPS, or Vault integration",
+      "Base64 encoding them directly in plain manifests",
+      "Storing them in plain text with a .gitignore exception",
+      "Writing them directly to the Argo CD database"
+    ],
+    "correctAnswer": "Using solutions like Sealed Secrets, SOPS, or Vault integration",
+    "topic": "Secrets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is a Sync Wave in Argo CD?",
+    "options": [
+      "An integer-based ordering mechanism to determine the sequence in which resources are applied",
+      "A wave of automated notifications sent to Slack",
+      "A timeout limit for syncing large manifests",
+      "A rollback mechanism for failed syncs"
+    ],
+    "correctAnswer": "An integer-based ordering mechanism to determine the sequence in which resources are applied",
+    "topic": "Sync Waves",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the default order of execution for Sync Waves in Argo CD?",
+    "options": [
+      "From lowest integer wave (e.g., -2) to highest integer wave (e.g., 2)",
+      "From highest integer wave to lowest integer wave",
+      "Random order",
+      "Alphabetical order of resource kinds"
+    ],
+    "correctAnswer": "From lowest integer wave (e.g., -2) to highest integer wave (e.g., 2)",
+    "topic": "Sync Waves",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What are Argo CD Resource Hooks used for?",
+    "options": [
+      "Executing custom actions (like database migrations or tests) at specific points in the sync lifecycle",
+      "Capturing webhook events from external Git providers",
+      "Triggering external CI pipelines",
+      "Monitoring pod restart counts"
+    ],
+    "correctAnswer": "Executing custom actions (like database migrations or tests) at specific points in the sync lifecycle",
+    "topic": "Resource Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which hook phase annotation determines when an Argo CD hook should run (e.g., before sync, during sync, post sync)?",
+    "options": [
+      "argocd.argoproj.io/hook",
+      "argocd.argoproj.io/sync-wave",
+      "argocd.argoproj.io/hook-delete-policy",
+      "argocd.argoproj.io/phase"
+    ],
+    "correctAnswer": "argocd.argoproj.io/hook",
+    "topic": "Resource Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What does the `HookDeletePolicy` value `HookSucceeded` do?",
+    "options": [
+      "Deletes the hook resource automatically after it successfully completes",
+      "Deletes the hook only when it fails",
+      "Keeps the hook resource indefinitely",
+      "Rolls back the deployment if the hook succeeds"
+    ],
+    "correctAnswer": "Deletes the hook resource automatically after it successfully completes",
+    "topic": "Resource Hooks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you configure RBAC (Role-Based Access Control) in Argo CD?",
+    "options": [
+      "By editing the `argocd-rbac-cm` ConfigMap and defining policies",
+      "By modifying Kubernetes RBAC ClusterRoles",
+      "By editing the Argo CD Helm chart values only",
+      "By using the `argocd rbac` CLI command"
+    ],
+    "correctAnswer": "By editing the `argocd-rbac-cm` ConfigMap and defining policies",
+    "topic": "RBAC",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the ApplicationSet `Matrix` generator?",
+    "options": [
+      "Combines parameters from two other generators, creating applications for every combination",
+      "Generates single applications sequentially",
+      "Matrixes logs across multiple pods",
+      "Scales cluster nodes based on matrix calculations"
+    ],
+    "correctAnswer": "Combines parameters from two other generators, creating applications for every combination",
+    "topic": "ApplicationSets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Which ApplicationSet generator allows fetching configuration data directly from a Git repository file?",
+    "options": [
+      "Git Generator",
+      "Matrix Generator",
+      "Cluster Generator",
+      "List Generator"
+    ],
+    "correctAnswer": "Git Generator",
+    "topic": "ApplicationSets",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What command is used to add an external Kubernetes cluster to Argo CD via CLI?",
+    "options": [
+      "argocd cluster add <context-name>",
+      "argocd cluster connect <context-name>",
+      "kubectl argocd add-cluster",
+      "argocd cluster register <context-name>"
+    ],
+    "correctAnswer": "argocd cluster add <context-name>",
+    "topic": "Multi-Cluster",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD communicate with managed external clusters?",
+    "options": [
+      "Using a service account created on the target cluster and stored in Argo CD secrets",
+      "Via direct SSH tunnel",
+      "Using an agent installed on the target cluster",
+      "Via plain HTTP requests"
+    ],
+    "correctAnswer": "Using a service account created on the target cluster and stored in Argo CD secrets",
+    "topic": "Multi-Cluster",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the effect of setting `spec.syncPolicy.automated.prune: true` alongside `selfHeal: true`?",
+    "options": [
+      "Resources removed from Git are pruned, and manual cluster modifications are automatically reverted",
+      "Resources are deleted when pods crash",
+      "Manual edits in Git are ignored",
+      "Syncs occur every 3 seconds"
+    ],
+    "correctAnswer": "Resources removed from Git are pruned, and manual cluster modifications are automatically reverted",
+    "topic": "Sync Policies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What does the Argo CD command `argocd app rollback <app-name> <revision>` accomplish?",
+    "options": [
+      "Rolls back an application to a previously deployed sync revision/history",
+      "Reverts the last commit in the Git repository",
+      "Deletes the application history entirely",
+      "Restarts all pods in the application"
+    ],
+    "correctAnswer": "Rolls back an application to a previously deployed sync revision/history",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "Why might an Argo CD application remain in a 'Progressing' state indefinitely?",
+    "options": [
+      "A resource (like a Deployment) fails to reach its desired replica count or a custom health check hangs",
+      "The Redis cache is cleared",
+      "The Git repository URL is invalid",
+      "The admin password has expired"
+    ],
+    "correctAnswer": "A resource (like a Deployment) fails to reach its desired replica count or a custom health check hangs",
+    "topic": "Troubleshooting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you configure custom health checks for Kubernetes custom resources in Argo CD?",
+    "options": [
+      "By adding a Lua script under `resource.customizations.health` in the `argocd-cm` ConfigMap",
+      "By writing a Go plugin and recompiling the repo-server",
+      "By setting annotations on the CRD manifest",
+      "By creating a Helm chart for health checks"
+    ],
+    "correctAnswer": "By adding a Lua script under `resource.customizations.health` in the `argocd-cm` ConfigMap",
+    "topic": "Customization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the Argo CD `argocd-cmd-params-cm` ConfigMap?",
+    "options": [
+      "To configure command-line flags and parameters for Argo CD controllers and servers without modifying deployments",
+      "To store user login sessions",
+      "To configure notification webhooks",
+      "To store application sync history"
+    ],
+    "correctAnswer": "To configure command-line flags and parameters for Argo CD controllers and servers without modifying deployments",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD handle multiple applications pointing to the same Kubernetes namespace?",
+    "options": [
+      "It can cause resource ownership conflicts unless managed carefully with sync options like `ServerSideApply` or `RespectIgnoreDifferences`",
+      "It is strictly forbidden and causes an instant crash",
+      "It automatically merges the manifests into a single deployment",
+      "It creates isolated sub-namespaces"
+    ],
+    "correctAnswer": "It can cause resource ownership conflicts unless managed carefully with sync options like `ServerSideApply` or `RespectIgnoreDifferences`",
+    "topic": "Best Practices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the function of the `argocd repo add` command?",
+    "options": [
+      "Registers a Git or Helm repository URL and authentication credentials with Argo CD",
+      "Clones a repository locally",
+      "Creates a new Git repository",
+      "Adds a repository to the Kubernetes cluster"
+    ],
+    "correctAnswer": "Registers a Git or Helm repository URL and authentication credentials with Argo CD",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the Argo CD `AppProject` spec field `clusterResourceWhitelist`?",
+    "options": [
+      "To specify which cluster-scoped resource kinds (e.g., Namespace, ClusterRole) applications in this project are allowed to deploy",
+      "To whitelist IP addresses of cluster nodes",
+      "To whitelist Git commit authors",
+      "To allow specific container registries"
+    ],
+    "correctAnswer": "To specify which cluster-scoped resource kinds (e.g., Namespace, ClusterRole) applications in this project are allowed to deploy",
+    "topic": "Projects",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What happens when you enable the `ServerSideApply` sync option in an Argo CD application?",
+    "options": [
+      "Argo CD uses Kubernetes Server-Side Apply to manage resources, mitigating issues with large manifests and field ownership",
+      "Argo CD moves all processing to the Git server",
+      "It disables client-side validation completely",
+      "It runs syncs on the remote server via SSH"
+    ],
+    "correctAnswer": "Argo CD uses Kubernetes Server-Side Apply to manage resources, mitigating issues with large manifests and field ownership",
+    "topic": "Sync Options",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you restrict an Argo CD user to read-only access for a specific AppProject?",
+    "options": [
+      "By defining a policy rule in `argocd-rbac-cm` with `p, role:readonly, projects, get, <project-name>/*, allow`",
+      "By setting `role: readonly` in the user's browser settings",
+      "By removing their account after login",
+      "By marking the AppProject as locked"
+    ],
+    "correctAnswer": "By defining a policy rule in `argocd-rbac-cm` with `p, role:readonly, projects, get, <project-name>/*, allow`",
+    "topic": "RBAC",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the role of the `argocd-dex-server` component when SSO is not used?",
+    "options": [
+      "It still runs by default, but local users are authenticated via built-in password hashes stored in `argocd-secret`",
+      "It completely shuts down automatically",
+      "It acts as a secondary Redis cache",
+      "It processes Helm charts"
+    ],
+    "correctAnswer": "It still runs by default, but local users are authenticated via built-in password hashes stored in `argocd-secret`",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD handle large Helm charts or repositories that cause performance bottlenecks?",
+    "options": [
+      "By using manifest generation caching, adjusting repo-server concurrency, or pre-rendering manifests",
+      "By doubling the Kubernetes node count",
+      "By switching to plain JSON format",
+      "By disabling the application controller"
+    ],
+    "correctAnswer": "By using manifest generation caching, adjusting repo-server concurrency, or pre-rendering manifests",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "In a highly available (HA) Argo CD installation, how are multiple Application Controller replicas coordinated to prevent duplicate sync operations?",
+    "options": [
+      "Using Kubernetes leader election via leases",
+      "Using a distributed Redis locking mechanism",
+      "By dividing applications alphabetically among replicas",
+      "They all sync simultaneously and let Kubernetes etcd handle conflicts"
+    ],
+    "correctAnswer": "Using Kubernetes leader election via leases",
+    "topic": "High Availability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "When writing a Custom Health Check in Lua for Argo CD, what status object structure must the script return?",
+    "options": [
+      "A table with fields `status` (e.g., Healthy, Progressing, Degraded) and optional `message`",
+      "A boolean value (true or false)",
+      "A JSON string containing error codes",
+      "An exit code integer (0 for success)"
+    ],
+    "correctAnswer": "A table with fields `status` (e.g., Healthy, Progressing, Degraded) and optional `message`",
+    "topic": "Custom Health Checks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How do you configure a ConfigManagementPlugin (CMP) sidecar container in the Argo CD `repo-server` deployment?",
+    "options": [
+      "By mounting the plugin configuration file to `/etc/argocd/vimrc` or plugin directory and adding a sidecar container that executes the plugin binary",
+      "By adding plugin annotations to the ArgoCD CRD",
+      "By registering the plugin via `argocd plugin register` CLI command only",
+      "By modifying the redis deployment"
+    ],
+    "correctAnswer": "By mounting the plugin configuration file to `/etc/argocd/vimrc` or plugin directory and adding a sidecar container that executes the plugin binary",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the Argo CD `ignoreDifferences` property `jsonPointers`?",
+    "options": [
+      "To target specific JSON path locations within resource manifests to ignore during diff comparisons",
+      "To point to external JSON REST APIs for health checking",
+      "To format audit logs in JSON format",
+      "To extract JSON Web Tokens for authentication"
+    ],
+    "correctAnswer": "To target specific JSON path locations within resource manifests to ignore during diff comparisons",
+    "topic": "Diffing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What low-level issue can occur when using `ServerSideApply` with Argo CD and third-party controllers that also modify resource fields?",
+    "options": [
+      "Field ownership conflicts (managedFields churn) causing perpetual OutOfSync states if not configured with proper ignoreDifferences or managedFields tracking",
+      "Complete cluster crash due to etcd deadlock",
+      "Automatic deletion of the third-party controller",
+      "Corrupted Redis cache"
+    ],
+    "correctAnswer": "Field ownership conflicts (managedFields churn) causing perpetual OutOfSync states if not configured with proper ignoreDifferences or managedFields tracking",
+    "topic": "Advanced Sync",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you securely inject secrets stored in HashiCorp Vault directly into Kubernetes manifests using Argo CD without committing plain secrets to Git?",
+    "options": [
+      "By using the Argo CD Vault Plugin (AVP) as a ConfigManagementPlugin or sidecar",
+      "By writing a bash script in the Dockerfile",
+      "By storing Vault root tokens in the ArgoCD ConfigMap",
+      "Vault integration is not possible with Argo CD"
+    ],
+    "correctAnswer": "By using the Argo CD Vault Plugin (AVP) as a ConfigManagementPlugin or sidecar",
+    "topic": "Secrets Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the internal mechanism Argo CD uses to track resource ownership and lineage across syncs?",
+    "options": [
+      "Annotations (`argocd.argoproj.io/tracking-id`) and/or labels added to deployed resources",
+      "Kubernetes finalizers exclusively",
+      "External database mapping table",
+      "DNS TXT records"
+    ],
+    "correctAnswer": "Annotations (`argocd.argoproj.io/tracking-id`) and/or labels added to deployed resources",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD handle SSH known_hosts management for private Git repositories when deployed in strict security environments?",
+    "options": [
+      "By populating the `argocd-ssh-known-hosts-cm` ConfigMap with repository SSH public keys",
+      "By disabling SSH authentication entirely",
+      "By trusting all host keys automatically",
+      "By storing SSH private keys in plaintext ConfigMaps"
+    ],
+    "correctAnswer": "By populating the `argocd-ssh-known-hosts-cm` ConfigMap with repository SSH public keys",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What happens during an Argo CD sync operation if a resource fails validation in a Sync Wave, and `failFast` is set to true (default)?",
+    "options": [
+      "Remaining resources in the current wave and subsequent waves are aborted, stopping the sync process",
+      "All subsequent waves continue deploying regardless",
+      "The application automatically rolls back to the previous revision",
+      "The Argo CD controller restarts"
+    ],
+    "correctAnswer": "Remaining resources in the current wave and subsequent waves are aborted, stopping the sync process",
+    "topic": "Sync Waves",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you implement progressive delivery (e.g., Canary deployments) using Argo CD alongside other tools?",
+    "options": [
+      "By integrating Argo CD with Argo Rollouts using standard Kubernetes Custom Resources",
+      "By modifying replica counts manually in Git every hour",
+      "By using Argo CD built-in traffic splitting weights in Application specs",
+      "Progressive delivery is natively unsupported by Argo CD ecosystem"
+    ],
+    "correctAnswer": "By integrating Argo CD with Argo Rollouts using standard Kubernetes Custom Resources",
+    "topic": "Progressive Delivery",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the `argocd-notifications` trigger template condition `app.status.sync.status == 'OutOfSync'` combined with cooldown periods?",
+    "options": [
+      "To prevent notification spam by ensuring alerts are only sent after an application remains OutOfSync for a specified duration",
+      "To automatically sync the application after a cooldown",
+      "To restart the notification pod",
+      "To clear the Redis cache"
+    ],
+    "correctAnswer": "To prevent notification spam by ensuring alerts are only sent after an application remains OutOfSync for a specified duration",
+    "topic": "Notifications",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "When configuring OIDC authentication in ArgoCD via Dex, what parameter in `argocd-secret` or `argocd-cm` maps OIDC claims to Argo CD RBAC roles?",
+    "options": [
+      "`oidc.config` block defining `claims.groups` mapping to Argo CD roles in `argocd-rbac-cm`",
+      "`rbac.oidc.mapping`",
+      "`dex.role.bind`",
+      "`auth.claims.roles`"
+    ],
+    "correctAnswer": "`oidc.config` block defining `claims.groups` mapping to Argo CD roles in `argocd-rbac-cm`",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the function of the `argocd repo add` flag `--upsert`?",
+    "options": [
+      "Overwrites the repository configuration if it already exists, or creates it if it does not",
+      "Updates the repository password only",
+      "Upscales the repo-server replicas",
+      "Deletes and recreates the repository cache"
+    ],
+    "correctAnswer": "Overwrites the repository configuration if it already exists, or creates it if it does not",
+    "topic": "CLI",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What security risk is mitigated by restricting `destinations` in Argo CD `AppProjects`?",
+    "options": [
+      "Preventing developers from deploying workloads to unauthorized clusters or production namespaces",
+      "Preventing SQL injection in webhooks",
+      "Stopping unauthorized Git commits",
+      "Blocking malicious container image pulls"
+    ],
+    "correctAnswer": "Preventing developers from deploying workloads to unauthorized clusters or production namespaces",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What does the Argo CD sync option `Replace=true` do instead of the default `Apply` behavior?",
+    "options": [
+      "Deletes (`kubectl delete`) the existing resource and recreates it (`kubectl create`), rather than patching it",
+      "Replaces the Argo CD controller pod",
+      "Replaces the Git repository URL",
+      "Replaces the Helm chart version with the latest"
+    ],
+    "correctAnswer": "Deletes (`kubectl delete`) the existing resource and recreates it (`kubectl create`), rather than patching it",
+    "topic": "Sync Options",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD handle multitenancy isolation between different teams sharing the same Argo CD control plane?",
+    "options": [
+      "Through strict AppProject boundaries, RBAC role mappings, and destination restrictions",
+      "By running separate Kubernetes clusters for every user",
+      "Using Linux kernel namespaces inside pods",
+      "By isolating Redis cache keys per user"
+    ],
+    "correctAnswer": "Through strict AppProject boundaries, RBAC role mappings, and destination restrictions",
+    "topic": "Multitenancy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the `argocd admin settings` command group?",
+    "options": [
+      "To perform administrative tasks such as generating or managing TLS certificates, initial passwords, and audit configurations",
+      "To edit user profile settings",
+      "To configure notification webhooks",
+      "To manage Git repository webhooks"
+    ],
+    "correctAnswer": "To perform administrative tasks such as generating or managing TLS certificates, initial passwords, and audit configurations",
+    "topic": "Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "When troubleshooting a failing Helm chart deployment in Argo CD, where can you inspect the exact generated Kubernetes manifests before they are applied to the cluster?",
+    "options": [
+      "In the Argo CD UI 'Manifests' tab of the application, or by running `argocd app manifests <app-name>`",
+      "In the Kubernetes kube-system logs",
+      "In the local /tmp directory of the cluster node",
+      "In the Redis cache dump"
+    ],
+    "correctAnswer": "In the Argo CD UI 'Manifests' tab of the application, or by running `argocd app manifests <app-name>`",
+    "topic": "Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the function of the Argo CD ApplicationSet `PullRequest` generator?",
+    "options": [
+      "Generates ephemeral preview environments by dynamically creating applications for open pull requests in a Git repository",
+      "Pulls changes from remote Git repositories automatically",
+      "Creates pull requests when sync fails",
+      "Pulls container images from private registries"
+    ],
+    "correctAnswer": "Generates ephemeral preview environments by dynamically creating applications for open pull requests in a Git repository",
+    "topic": "ApplicationSets",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD manage credentials for accessing private OCI-based Helm registries?",
+    "options": [
+      "Stored as Kubernetes secrets in the Argo CD namespace labeled with `argocd.argoproj.io/secret-type: repository`",
+      "Injected via environment variables in the cluster nodes",
+      "Saved in plain text in the Application manifest spec",
+      "Managed exclusively through Dex SSO"
+    ],
+    "correctAnswer": "Stored as Kubernetes secrets in the Argo CD namespace labeled with `argocd.argoproj.io/secret-type: repository`",
+    "topic": "Repositories",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the significance of the `argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true` annotation?",
+    "options": [
+      "Allows ArgoCD to skip dry-run validation for custom resources whose CRDs are not yet present in the cluster during the same sync wave",
+      "Skips health checks for missing pods",
+      "Skips dry-run for Helm charts",
+      "Speeds up Git polling"
+    ],
+    "correctAnswer": "Allows ArgoCD to skip dry-run validation for custom resources whose CRDs are not yet present in the cluster during the same sync wave",
+    "topic": "Sync Options",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What advanced feature does Argo CD provide for auditing user actions and state changes?",
+    "options": [
+      "Structured audit logs emitted by the API server to stdout, capturing who performed actions like syncs, deletes, or logins",
+      "An internal SQL audit table queryable via UI",
+      "Recording video sessions of user UI interactions",
+      "Emailing audit summaries hourly"
+    ],
+    "correctAnswer": "Structured audit logs emitted by the API server to stdout, capturing who performed actions like syncs, deletes, or logins",
+    "topic": "Auditing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you prevent Argo CD from managing specific sub-resources or fields that are dynamically mutated by admission webhooks (like mutating webhook injectors)?",
+    "options": [
+      "Using `ignoreDifferences` with appropriate `jsonPointers` or `jqPathExpressions`",
+      "Disabling all mutating webhooks in the cluster",
+      "Setting application sync policy to manual",
+      "Deleting the admission webhook configuration"
+    ],
+    "correctAnswer": "Using `ignoreDifferences` with appropriate `jsonPointers` or `jqPathExpressions`",
+    "topic": "Diffing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the `argocd-application-controller` flag `--status-processors`?",
+    "options": [
+      "Controls the number of worker threads processing application status reconciliation concurrently",
+      "Sets the number of Redis connections",
+      "Defines how many Git repos can be cloned simultaneously",
+      "Configures webhook worker threads"
+    ],
+    "correctAnswer": "Controls the number of worker threads processing application status reconciliation concurrently",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "In Argo CD, what is the role of `jqPathExpressions` under `ignoreDifferences`?",
+    "options": [
+      "Allows selecting fields to ignore using jq syntax, useful for complex array elements or unordered lists",
+      "Executes arbitrary shell scripts during sync",
+      "Queries the Prometheus metrics server",
+      "Parses JSON Web Tokens"
+    ],
+    "correctAnswer": "Allows selecting fields to ignore using jq syntax, useful for complex array elements or unordered lists",
+    "topic": "Diffing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What happens when an Argo CD application encounters a persistent sync error during an automated sync loop?",
+    "options": [
+      "Argo CD backs off exponentially according to retry limits to prevent hammering the cluster or Git repository",
+      "Argo CD deletes the application immediately",
+      "Argo CD stops the application controller permanently",
+      "Argo CD disables automated sync permanently"
+    ],
+    "correctAnswer": "Argo CD backs off exponentially according to retry limits to prevent hammering the cluster or Git repository",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How can you upgrade Argo CD safely in a production Kubernetes cluster?",
+    "options": [
+      "By applying the official release manifests or updating the Helm chart while reviewing breaking changes in upgrade notes",
+      "By deleting the argocd namespace and reinstalling",
+      "By running `argocd upgrade` via CLI",
+      "By restarting the master nodes"
+    ],
+    "correctAnswer": "By applying the official release manifests or updating the Helm chart while reviewing breaking changes in upgrade notes",
+    "topic": "Lifecycle Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the function of the `argocd app diff <app-name>` command?",
+    "options": [
+      "Shows the exact line-by-line differences between the Git repository and the live cluster state",
+      "Shows the diff between two Git commits",
+      "Compares two different Argo CD applications",
+      "Shows cluster node differences"
+    ],
+    "correctAnswer": "Shows the exact line-by-line differences between the Git repository and the live cluster state",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the purpose of the `argocd cert add` command?",
+    "options": [
+      "Adds custom TLS certificates to Argo CD trust store for self-signed Git or OIDC server connections",
+      "Generates SSL certificates for ingress",
+      "Adds client certificates for user login",
+      "Renews Argo CD server certificates"
+    ],
+    "correctAnswer": "Adds custom TLS certificates to Argo CD trust store for self-signed Git or OIDC server connections",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "How does Argo CD handle multi-source applications (introduced in recent versions)?",
+    "options": [
+      "Allows an Application to pull manifests from multiple Git and/or Helm sources simultaneously",
+      "Requires separate applications for every source file",
+      "Merges multiple Git repositories into a single bare repo",
+      "Only supports multiple sources for Kustomize bases"
+    ],
+    "correctAnswer": "Allows an Application to pull manifests from multiple Git and/or Helm sources simultaneously",
+    "topic": "Advanced Features",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ArgoCD",
+    "question": "What is the architectural implication of setting `resourceTrackingMethod: annotation+label` in Argo CD configuration?",
+    "options": [
+      "Argo CD uses both annotations and labels to track resources, which helps overcome annotation length limitations in large objects",
+      "Argo CD stores tracking state in an external SQL database",
+      "It disables tracking entirely",
+      "It tracks resources using cluster IP addresses"
+    ],
+    "correctAnswer": "Argo CD uses both annotations and labels to track resources, which helps overcome annotation length limitations in large objects",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

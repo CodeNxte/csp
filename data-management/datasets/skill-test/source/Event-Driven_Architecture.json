@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is a primary characteristic of Event-Driven Architecture (EDA)?",
+    "options": [
+      "Tight coupling between services",
+      "Synchronous request-response communication",
+      "Asynchronous production and consumption of events",
+      "Centralized database management"
+    ],
+    "correctAnswer": "Asynchronous production and consumption of events",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "Which component is responsible for publishing events in an EDA system?",
+    "options": [
+      "Event Consumer",
+      "Event Producer",
+      "Event Router",
+      "Event Database"
+    ],
+    "correctAnswer": "Event Producer",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the role of an Event Consumer?",
+    "options": [
+      "To generate and emit events",
+      "To store raw logs",
+      "To process and react to received events",
+      "To manage network routing"
+    ],
+    "correctAnswer": "To process and react to received events",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "Which protocol is commonly used for lightweight event messaging in IoT and EDA?",
+    "options": [
+      "HTTP",
+      "FTP",
+      "MQTT",
+      "SMTP"
+    ],
+    "correctAnswer": "MQTT",
+    "topic": "Protocols",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is an event stream?",
+    "options": [
+      "A static file containing logs",
+      "An infinite sequence of immutable events ordered by time",
+      "A synchronous API call batch",
+      "A relational database table"
+    ],
+    "correctAnswer": "An infinite sequence of immutable events ordered by time",
+    "topic": "Event Streaming",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "Which of the following is a popular distributed event streaming platform?",
+    "options": [
+      "Apache Kafka",
+      "MySQL",
+      "Redis Cache",
+      "Nginx"
+    ],
+    "correctAnswer": "Apache Kafka",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What does 'pub/sub' stand for in messaging patterns?",
+    "options": [
+      "Public/Subscriber",
+      "Publish/Subscribe",
+      "Publish/Subnet",
+      "Pull/Submit"
+    ],
+    "correctAnswer": "Publish/Subscribe",
+    "topic": "Messaging Patterns",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "Why is loose coupling beneficial in an Event-Driven Architecture?",
+    "options": [
+      "It forces services to know each other's database schemas",
+      "It allows components to evolve independently without breaking others",
+      "It ensures all services execute in a strict sequential order",
+      "It eliminates the need for network connectivity"
+    ],
+    "correctAnswer": "It allows components to evolve independently without breaking others",
+    "topic": "Architecture Benefits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is an 'Event Notification' pattern?",
+    "options": [
+      "Sending the entire state of an entity with the event",
+      "Sending a lightweight notification that something happened, requiring consumers to fetch details",
+      "Directly invoking a remote procedure call",
+      "Writing directly to a shared database"
+    ],
+    "correctAnswer": "Sending a lightweight notification that something happened, requiring consumers to fetch details",
+    "topic": "Patterns",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "Which AWS service is commonly used for serverless event-driven routing?",
+    "options": [
+      "Amazon S3",
+      "AWS Lambda",
+      "Amazon EventBridge",
+      "Amazon EBS"
+    ],
+    "correctAnswer": "Amazon EventBridge",
+    "topic": "Cloud Services",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is a dead-letter queue (DLQ)?",
+    "options": [
+      "A queue for messages that cannot be successfully processed",
+      "A high-priority queue for critical events",
+      "A queue that has been deleted",
+      "An archive for old log files"
+    ],
+    "correctAnswer": "A queue for messages that cannot be successfully processed",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What does an event payload typically contain?",
+    "options": [
+      "Only the IP address of the sender",
+      "Data describing what happened, including metadata and state changes",
+      "Compiled binary code of the consumer",
+      "Operating system logs"
+    ],
+    "correctAnswer": "Data describing what happened, including metadata and state changes",
+    "topic": "Event Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "Which architectural style is EDA often paired with to achieve microservices scalability?",
+    "options": [
+      "Monolithic Architecture",
+      "Mainframe Architecture",
+      "Microservices Architecture",
+      "Layered Architecture"
+    ],
+    "correctAnswer": "Microservices Architecture",
+    "topic": "Architecture Styles",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the primary role of an event broker?",
+    "options": [
+      "To compile code",
+      "To route and intermediate messages between producers and consumers",
+      "To act as a persistent relational database",
+      "To provide frontend UI rendering"
+    ],
+    "correctAnswer": "To route and intermediate messages between producers and consumers",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is an event?",
+    "options": [
+      "A synchronous request for data",
+      "A significant change in state or a fact about something that happened",
+      "A scheduled cron job",
+      "An HTTP GET request"
+    ],
+    "correctAnswer": "A significant change in state or a fact about something that happened",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is Event Sourcing?",
+    "options": [
+      "Storing only the current state of an application in a database",
+      "Storing all changes to application state as a sequence of immutable events",
+      "Sourcing event data from external APIs via HTTP polling",
+      "Backing up log files daily"
+    ],
+    "correctAnswer": "Storing all changes to application state as a sequence of immutable events",
+    "topic": "Event Sourcing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is CQRS (Command Query Responsibility Segregation)?",
+    "options": [
+      "Using a single database for reads and writes",
+      "Separating read operations from write operations into different models or data stores",
+      "Combining all business logic into a single microservice",
+      "Encrypting all network traffic"
+    ],
+    "correctAnswer": "Separating read operations from write operations into different models or data stores",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "How do you typically handle duplicate event processing in an event-driven system?",
+    "options": [
+      "By ignoring the issue entirely",
+      "By implementing idempotent consumers",
+      "By forcing synchronous processing",
+      "By increasing network bandwidth"
+    ],
+    "correctAnswer": "By implementing idempotent consumers",
+    "topic": "Reliability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is a major challenge regarding data consistency in distributed event-driven systems?",
+    "options": [
+      "Achieving immediate ACID consistency across multiple microservices",
+      "Ensuring events are written in uppercase",
+      "Preventing network latency",
+      "Managing CPU utilization"
+    ],
+    "correctAnswer": "Achieving immediate ACID consistency across multiple microservices",
+    "topic": "Consistency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the purpose of the Saga pattern in EDA?",
+    "options": [
+      "To encrypt event payloads",
+      "To manage distributed transactions across multiple services using a sequence of local transactions and compensating actions",
+      "To compress event logs for storage",
+      "To load balance HTTP requests"
+    ],
+    "correctAnswer": "To manage distributed transactions across multiple services using a sequence of local transactions and compensating actions",
+    "topic": "Distributed Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the difference between an Event Notification and Event-Carried State Transfer?",
+    "options": [
+      "Notification sends state; State Transfer sends IDs",
+      "Notification sends a lightweight signal; State Transfer sends enough data so consumers don't need to query the producer back",
+      "There is no difference",
+      "State Transfer is synchronous, Notification is asynchronous"
+    ],
+    "correctAnswer": "Notification sends a lightweight signal; State Transfer sends enough data so consumers don't need to query the producer back",
+    "topic": "Patterns",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is event ordering and why does it matter?",
+    "options": [
+      "Processing events in the exact sequence they occurred to maintain correct business state",
+      "Sorting events alphabetically by topic name",
+      "Arranging servers in a rack",
+      "Ordering cloud infrastructure purchases"
+    ],
+    "correctAnswer": "Processing events in the exact sequence they occurred to maintain correct business state",
+    "topic": "Ordering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "In Apache Kafka, what is a consumer group?",
+    "options": [
+      "A group of servers hosting Kafka brokers",
+      "A set of consumers that cooperate to consume data from a topic, ensuring each partition is processed by only one consumer in the group",
+      "A collection of log files",
+      "A security permission group"
+    ],
+    "correctAnswer": "A set of consumers that cooperate to consume data from a topic, ensuring each partition is processed by only one consumer in the group",
+    "topic": "Kafka",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is backpressure in event-driven streaming systems?",
+    "options": [
+      "A mechanism to slow down event producers when consumers cannot keep up with the processing load",
+      "A network error caused by firewall rules",
+      "A cooling system for server racks",
+      "Reversing the flow of database backups"
+    ],
+    "correctAnswer": "A mechanism to slow down event producers when consumers cannot keep up with the processing load",
+    "topic": "Streaming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the primary purpose of an Event Schema Registry?",
+    "options": [
+      "To store passwords of event producers",
+      "To manage and validate event schemas over time, ensuring compatibility between producers and consumers",
+      "To compile Java code for events",
+      "To monitor CPU metrics"
+    ],
+    "correctAnswer": "To manage and validate event schemas over time, ensuring compatibility between producers and consumers",
+    "topic": "Governance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What does 'At-Least-Once' delivery semantics mean?",
+    "options": [
+      "Messages are never delivered",
+      "Messages are guaranteed to be delivered at least once, but duplicates may occur",
+      "Messages are delivered exactly once without fail",
+      "Messages are lost if network drops"
+    ],
+    "correctAnswer": "Messages are guaranteed to be delivered at least once, but duplicates may occur",
+    "topic": "Delivery Semantics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the role of a compensating transaction in a Saga pattern?",
+    "options": [
+      "To pay developers overtime",
+      "To undo the effects of a previously completed local transaction when a downstream failure occurs",
+      "To increase database read speed",
+      "To log errors into a text file"
+    ],
+    "correctAnswer": "To undo the effects of a previously completed local transaction when a downstream failure occurs",
+    "topic": "Distributed Transactions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is Event Replay?",
+    "options": [
+      "Deleting old events from storage",
+      "Reprocessing historical events from a stored log to rebuild state or debug issues",
+      "Forwarding events to an external API",
+      "Testing network latency"
+    ],
+    "correctAnswer": "Reprocessing historical events from a stored log to rebuild state or debug issues",
+    "topic": "Event Sourcing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the difference between a message queue and an event stream (like Kafka)?",
+    "options": [
+      "Queues delete messages after consumption, whereas event streams retain messages for a configured retention period allowing multiple reads",
+      "Queues are synchronous, streams are asynchronous",
+      "Streams only support one consumer per topic",
+      "There is no technical difference"
+    ],
+    "correctAnswer": "Queues delete messages after consumption, whereas event streams retain messages for a configured retention period allowing multiple reads",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "Why is distributed tracing important in an Event-Driven Architecture?",
+    "options": [
+      "It tracks the execution path and causality of events across asynchronous microservices for debugging and monitoring",
+      "It tracks the GPS location of physical servers",
+      "It encrypts event payloads",
+      "It replaces the need for unit tests"
+    ],
+    "correctAnswer": "It tracks the execution path and causality of events across asynchronous microservices for debugging and monitoring",
+    "topic": "Observability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "In Event Sourcing, how is the current state of an aggregate typically obtained when there are millions of historical events?",
+    "options": [
+      "By scanning all events from the beginning of time on every read request",
+      "By using snapshots combined with replaying only the events that occurred after the snapshot",
+      "By querying a relational database directly",
+      "By deleting old events automatically"
+    ],
+    "correctAnswer": "By using snapshots combined with replaying only the events that occurred after the snapshot",
+    "topic": "Event Sourcing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is 'Exactly-Once Processing' (EOP) and what is its main limitation in distributed messaging?",
+    "options": [
+      "It guarantees messages are processed once; its limitation is that it only works on single-core CPUs",
+      "It is an illusion in end-to-end distributed systems because state transitions outside the messaging boundary (like database writes) cannot be atomically bundled without distributed transactions or idempotency",
+      "It guarantees zero latency; its limitation is high cost",
+      "It requires all microservices to use the same programming language"
+    ],
+    "correctAnswer": "It is an illusion in end-to-end distributed systems because state transitions outside the messaging boundary (like database writes) cannot be atomically bundled without distributed transactions or idempotency",
+    "topic": "Reliability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "How does the Transactional Outbox Pattern solve dual-write problems in microservices?",
+    "options": [
+      "By writing events to a message broker before saving to the local database",
+      "By writing business data and outbox events to the same local database within a single ACID transaction, which a separate process then publishes to the broker",
+      "By using distributed two-phase commit (2PC) protocols across all services",
+      "By ignoring database consistency and relying solely on event retries"
+    ],
+    "correctAnswer": "By writing business data and outbox events to the same local database within a single ACID transaction, which a separate process then publishes to the broker",
+    "topic": "Patterns",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the primary trade-off between Choreography-based Sagas and Orchestration-based Sagas?",
+    "options": [
+      "Choreography has a central coordinator; Orchestration is decentralized",
+      "Choreography is decentralized with services reacting to events, leading to complex tracking; Orchestration uses a central coordinator, making workflow explicit but introducing a single point of failure/bottleneck",
+      "Choreography requires synchronous HTTP calls; Orchestration is purely asynchronous",
+      "There are no architectural trade-offs between them"
+    ],
+    "correctAnswer": "Choreography is decentralized with services reacting to events, leading to complex tracking; Orchestration uses a central coordinator, making workflow explicit but introducing a single point of failure/bottleneck",
+    "topic": "Distributed Transactions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "In Apache Kafka, what happens when consumer rebalancing occurs, and how can cooperative sticky assignors mitigate issues during this phase?",
+    "options": [
+      "All consumers stop processing permanently; cooperative sticky assignors restart the cluster",
+      "Consumers temporarily pause processing partitions; cooperative sticky assignors minimize partition revocation by reassigning only a subset of partitions incrementally",
+      "Network bandwidth doubles; cooperative sticky assignors compress messages",
+      "Brokers drop messages; cooperative sticky assignors recover them"
+    ],
+    "correctAnswer": "Consumers temporarily pause processing partitions; cooperative sticky assignors minimize partition revocation by reassigning only a subset of partitions incrementally",
+    "topic": "Kafka Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is 'Event Storming' and how does it assist software architects?",
+    "options": [
+      "A stress-testing technique for message brokers under high load",
+      "A rapid, interactive modeling workshop method that brings domain experts and developers together to discover domain events and build an EDA model",
+      "A method for automatically generating microservice boilerplate code",
+      "A debugging tool for tracking lost event payloads"
+    ],
+    "correctAnswer": "A rapid, interactive modeling workshop method that brings domain experts and developers together to discover domain events and build an EDA model",
+    "topic": "Domain-Driven Design",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "How do you manage schema evolution (e.g., backward and forward compatibility) in an event-driven ecosystem?",
+    "options": [
+      "By deleting and recreating the entire event topic whenever a field changes",
+      "By enforcing schema compatibility rules (such as Avro or Protobuf schemas in a Schema Registry) where new fields must have default values or be optional",
+      "By converting all event payloads to plain strings",
+      "By forcing all consumers to update their code simultaneously"
+    ],
+    "correctAnswer": "By enforcing schema compatibility rules (such as Avro or Protobuf schemas in a Schema Registry) where new fields must have default values or be optional",
+    "topic": "Governance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the role of the 'Log Compaction' feature in systems like Apache Kafka?",
+    "options": [
+      "To compress log file sizes on disk using gzip",
+      "To ensure that for a given key, the log retains at least the last known value, effectively turning the log into a changelog/key-value store",
+      "To delete all logs older than 24 hours",
+      "To encrypt message payloads for security"
+    ],
+    "correctAnswer": "To ensure that for a given key, the log retains at least the last known value, effectively turning the log into a changelog/key-value store",
+    "topic": "Kafka Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is 'Temporal Coupling' and how does Event-Driven Architecture eliminate it?",
+    "options": [
+      "Coupling based on database table schemas; EDA eliminates it by using shared databases",
+      "Coupling where both producer and consumer must be available at the same time; EDA eliminates it by introducing asynchronous messaging brokers that store and forward events",
+      "Coupling based on system clock synchronization; EDA eliminates it by using NTP",
+      "Coupling based on API versioning; EDA eliminates it by using JSON-RPC"
+    ],
+    "correctAnswer": "Coupling where both producer and consumer must be available at the same time; EDA eliminates it by introducing asynchronous messaging brokers that store and forward events",
+    "topic": "Architecture Theory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the CQRS read-model synchronization challenge known as 'Eventual Consistency Lag', and how can it be mitigated on the UI side?",
+    "options": [
+      "The UI updates instantly while the database fails; mitigated by disabling the UI",
+      "The delay between a write command being emitted and the read model being updated by event consumers; mitigated by techniques like optimistic UI updates, command correlation IDs, or polling/WebSockets for state updates",
+      "Network packets arriving out of order; mitigated by disabling TCP",
+      "Memory leaks in read databases; mitigated by restarting services"
+    ],
+    "correctAnswer": "The delay between a write command being emitted and the read model being updated by event consumers; mitigated by techniques like optimistic UI updates, command correlation IDs, or polling/WebSockets for state updates",
+    "topic": "Consistency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "In a high-throughput event-streaming architecture, what is 'Poison Pill' handling and what is the danger of improper handling?",
+    "options": [
+      "A message containing corrupted data that repeatedly causes a consumer to crash or fail parsing; improper handling (like infinite retry loops without a DLQ) can block consumer partitions and halt processing",
+      "A security breach via malicious payloads; improper handling leads to data leaks",
+      "A network timeout error; improper handling causes database locks",
+      "An event with an expired timestamp; improper handling causes clock drift"
+    ],
+    "correctAnswer": "A message containing corrupted data that repeatedly causes a consumer to crash or fail parsing; improper handling (like infinite retry loops without a DLQ) can block consumer partitions and halt processing",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "How does event sourcing interact with GDPR's 'Right to be Forgotten' (data erasure requirements)?",
+    "options": [
+      "It is impossible to comply because event logs are immutable append-only structures; solved by using cryptographic erasure (encryption keys for user data are destroyed, rendering stored event payloads unreadable)",
+      "Events are automatically deleted after 30 days",
+      "GDPR does not apply to event-driven architectures",
+      "Users are required to sign a waiver before their data is processed"
+    ],
+    "correctAnswer": "It is impossible to comply because event logs are immutable append-only structures; solved by using cryptographic erasure (encryption keys for user data are destroyed, rendering stored event payloads unreadable)",
+    "topic": "Compliance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the purpose of partitioning in distributed event streaming, and what is the primary constraint regarding partition keys?",
+    "options": [
+      "Partitioning balances storage across disks; the constraint is that partition keys must be integers",
+      "Partitioning enables horizontal scalability and parallel processing of streams; the constraint is that all events with the same partition key are guaranteed to go to the same partition, meaning a hot key can create a severe bottleneck",
+      "Partitioning encrypts data; the constraint is slower network speeds",
+      "Partitioning organizes logs by date; the constraint is read-only access"
+    ],
+    "correctAnswer": "Partitioning enables horizontal scalability and parallel processing of streams; the constraint is that all events with the same partition key are guaranteed to go to the same partition, meaning a hot key can create a severe bottleneck",
+    "topic": "Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the 'Debezium' tool used for in modern Event-Driven Architectures?",
+    "options": [
+      "Generating frontend React components from events",
+      "Implementing Change Data Capture (CDC) by monitoring database transaction logs and streaming row-level changes as events to a broker like Kafka",
+      "Performing load testing on event brokers",
+      "Validating JSON schemas"
+    ],
+    "correctAnswer": "Implementing Change Data Capture (CDC) by monitoring database transaction logs and streaming row-level changes as events to a broker like Kafka",
+    "topic": "Change Data Capture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Event-Driven Architecture",
+    "question": "What is the architectural significance of 'Idempotency Keys' in distributed event processing?",
+    "options": [
+      "They encrypt message headers",
+      "They provide a unique identifier for a command or event, allowing consumers to track processed states and safely discard duplicate deliveries without side effects",
+      "They determine the routing priority of events in a mesh",
+      "They are passwords used by event producers to authenticate with brokers"
+    ],
+    "correctAnswer": "They provide a unique identifier for a command or event, allowing consumers to track processed states and safely discard duplicate deliveries without side effects",
+    "topic": "Reliability",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1976 @@
+[
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the primary purpose of the `@State` property wrapper in SwiftUI?",
+    "options": [
+      "To manage global application state",
+      "To hold view-local mutable state that drives UI updates",
+      "To inject dependencies from a parent view",
+      "To persist data to disk"
+    ],
+    "correctAnswer": "To hold view-local mutable state that drives UI updates",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier is used to add padding around a SwiftUI view?",
+    "options": [
+      "margin()",
+      "spacing()",
+      "padding()",
+      "inset()"
+    ],
+    "correctAnswer": "padding()",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you arrange views horizontally in SwiftUI?",
+    "options": [
+      "VStack",
+      "HStack",
+      "ZStack",
+      "List"
+    ],
+    "correctAnswer": "HStack",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view allows layering views on top of each other along the z-axis?",
+    "options": [
+      "VStack",
+      "HStack",
+      "ZStack",
+      "LayerStack"
+    ],
+    "correctAnswer": "ZStack",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the entry point for a SwiftUI application?",
+    "options": [
+      "AppDelegate",
+      "SceneDelegate",
+      "A struct conforming to the App protocol",
+      "main.swift"
+    ],
+    "correctAnswer": "A struct conforming to the App protocol",
+    "topic": "App Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which protocol must a SwiftUI custom view conform to?",
+    "options": [
+      "UIViewProtocol",
+      "View",
+      "UIContent",
+      "Widget"
+    ],
+    "correctAnswer": "View",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you create a vertical scrolling list of static data in SwiftUI?",
+    "options": [
+      "ScrollView with VStack",
+      "UITableView",
+      "UICollectionView",
+      "LazyVGrid only"
+    ],
+    "correctAnswer": "ScrollView with VStack",
+    "topic": "Lists & Grids",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier changes the background color of a view?",
+    "options": [
+      "backgroundColor()",
+      "background()",
+      "colorBackground()",
+      "fillColor()"
+    ],
+    "correctAnswer": "background()",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What property wrapper is used to pass a read-write binding to a value from a parent view to a child view?",
+    "options": [
+      "@State",
+      "@Binding",
+      "@ObservedObject",
+      "@Environment"
+    ],
+    "correctAnswer": "@Binding",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier makes a view take up all available space in its container?",
+    "options": [
+      "expand()",
+      "fill()",
+      "frame(maxWidth: .infinity, maxHeight: .infinity)",
+      "maximize()"
+    ],
+    "correctAnswer": "frame(maxWidth: .infinity, maxHeight: .infinity)",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you display an image from your asset catalog in SwiftUI?",
+    "options": [
+      "UIImageView(named:)",
+      "Image(\"name\")",
+      "Picture(name:)",
+      "AssetImage(named:)"
+    ],
+    "correctAnswer": "Image(\"name\")",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier is used to present a sheet modal view?",
+    "options": [
+      "presentSheet",
+      "sheet(isPresented:content:)",
+      "modal(isPresented:)",
+      "showSheet()"
+    ],
+    "correctAnswer": "sheet(isPresented:content:)",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the default alignment for a standard `VStack`?",
+    "options": [
+      "Leading",
+      "Trailing",
+      "Center",
+      "Top"
+    ],
+    "correctAnswer": "Center",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier adds a tap gesture recognizer to a SwiftUI view?",
+    "options": [
+      "onClick()",
+      "onTapGesture()",
+      "tapHandler()",
+      "addTapGesture()"
+    ],
+    "correctAnswer": "onTapGesture()",
+    "topic": "Gestures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you create a text field with a placeholder in SwiftUI?",
+    "options": [
+      "TextField(\"Placeholder\", text: $text)",
+      "UITextField(placeholder:)",
+      "InputBox(placeholder:)",
+      "Field(title:text:)"
+    ],
+    "correctAnswer": "TextField(\"Placeholder\", text: $text)",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which property wrapper is used to subscribe to an external reference type that conforms to `ObservableObject`?",
+    "options": [
+      "@State",
+      "@Binding",
+      "@ObservedObject",
+      "@EnvironmentObject"
+    ],
+    "correctAnswer": "@ObservedObject",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier applies a corner radius to a view?",
+    "options": [
+      "cornerRadius()",
+      "borderRadius()",
+      "roundCorners()",
+      "curve()"
+    ],
+    "correctAnswer": "cornerRadius()",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you preview a SwiftUI view inside Xcode?",
+    "options": [
+      "Using a PreviewProvider struct",
+      "Using a UIViewControllerPreview",
+      "Using #preview macro",
+      "Both PreviewProvider and #preview macro"
+    ],
+    "correctAnswer": "Both PreviewProvider and #preview macro",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier is used to hide a view conditionally?",
+    "options": [
+      "hidden()",
+      "opacity()",
+      "Both hidden() and opacity() can affect visibility",
+      "isHidden()"
+    ],
+    "correctAnswer": "Both hidden() and opacity() can affect visibility",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What type is returned by the `body` property of a SwiftUI View?",
+    "options": [
+      "AnyView",
+      "Some View",
+      "UIView",
+      "Void"
+    ],
+    "correctAnswer": "Some View",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which control is used to toggle a boolean state in SwiftUI?",
+    "options": [
+      "UISwitch",
+      "Toggle",
+      "SwitchView",
+      "CheckBox"
+    ],
+    "correctAnswer": "Toggle",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you set the font of a Text view in SwiftUI?",
+    "options": [
+      "textFont()",
+      "font()",
+      "fontSize()",
+      "textStyle()"
+    ],
+    "correctAnswer": "font()",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which container view dynamically loads views only as they appear on screen for performance?",
+    "options": [
+      "VStack",
+      "List / LazyVStack",
+      "ScrollView",
+      "ZStack"
+    ],
+    "correctAnswer": "List / LazyVStack",
+    "topic": "Lists & Grids",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of the `@Environment` property wrapper?",
+    "options": [
+      "To read system values like color scheme or size class",
+      "To store local view state",
+      "To create network connections",
+      "To manage core data contexts"
+    ],
+    "correctAnswer": "To read system values like color scheme or size class",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier adds a shadow to a SwiftUI view?",
+    "options": [
+      "dropShadow()",
+      "shadow()",
+      "elevation()",
+      "boxShadow()"
+    ],
+    "correctAnswer": "shadow()",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you add a navigation title to a view inside a `NavigationView` or `NavigationStack`?",
+    "options": [
+      "title()",
+      "navigationTitle()",
+      "navBarTitle()",
+      "headerTitle()"
+    ],
+    "correctAnswer": "navigationTitle()",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which built-in shape draws a rectangle with rounded corners?",
+    "options": [
+      "RoundedRectangle",
+      "CurveRect",
+      "Box",
+      "Circle"
+    ],
+    "correctAnswer": "RoundedRectangle",
+    "topic": "Shapes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you add spacing between elements in an `HStack` or `VStack`?",
+    "options": [
+      "padding()",
+      "Pass a `spacing` parameter in the stack initializer",
+      "spacer() only",
+      "margin()"
+    ],
+    "correctAnswer": "Pass a `spacing` parameter in the stack initializer",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier changes the foreground color (like text color) of a view?",
+    "options": [
+      "textColor()",
+      "foregroundColor() / tint()",
+      "color()",
+      "fontColor()"
+    ],
+    "correctAnswer": "foregroundColor() / tint()",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of a `Spacer()` view?",
+    "options": [
+      "To add a fixed line",
+      "To expand and push surrounding views apart",
+      "To create a delay",
+      "To add vertical scrolling"
+    ],
+    "correctAnswer": "To expand and push surrounding views apart",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier is used to handle when a view appears on screen?",
+    "options": [
+      "onLoad()",
+      "onAppear()",
+      "viewDidAppear()",
+      "onInit()"
+    ],
+    "correctAnswer": "onAppear()",
+    "topic": "View Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you create a slider control in SwiftUI?",
+    "options": [
+      "UISlider",
+      "Slider(value:in:)",
+      "RangeSlider",
+      "BarSlider"
+    ],
+    "correctAnswer": "Slider(value:in:)",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier allows a view to respond to a long press gesture?",
+    "options": [
+      "onLongPressGesture()",
+      "longPress()",
+      "pressAndHold()",
+      "gesture(LongPress())"
+    ],
+    "correctAnswer": "onLongPressGesture()",
+    "topic": "Gestures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What does the `@EnvironmentObject` wrapper require from ancestor views?",
+    "options": [
+      "An environment object injected via `.environmentObject(_:)`",
+      "A `@State` variable",
+      "A `@Binding` variable",
+      "Nothing"
+    ],
+    "correctAnswer": "An environment object injected via `.environmentObject(_:)`",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view is used to display web content in SwiftUI?",
+    "options": [
+      "UIWebView",
+      "WKWebViewWrapper",
+      "WebView",
+      "SafariView or WKWebView via UIViewRepresentable"
+    ],
+    "correctAnswer": "SafariView or WKWebView via UIViewRepresentable",
+    "topic": "Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you scale an image to fit its bounding box while maintaining its aspect ratio in SwiftUI?",
+    "options": [
+      "aspectRatio(contentMode: .fit)",
+      "scaleToFit()",
+      "resizeMode(.fit)",
+      "fitImage()"
+    ],
+    "correctAnswer": "aspectRatio(contentMode: .fit)",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier adds a border to a SwiftUI view?",
+    "options": [
+      "border(_:width:)",
+      "stroke()",
+      "outline()",
+      "edgeBorder()"
+    ],
+    "correctAnswer": "border(_:width:)",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the main advantage of SwiftUI over UIKit?",
+    "options": [
+      "Declarative syntax and automatic UI updates",
+      "Imperative control over view hierarchies",
+      "Older and more mature",
+      "Direct memory management control"
+    ],
+    "correctAnswer": "Declarative syntax and automatic UI updates",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier specifies an accessibility label for screen readers?",
+    "options": [
+      "accessibility(label:)",
+      "accessibilityLabel(_:)",
+      "screenReaderText()",
+      "voiceOverLabel()"
+    ],
+    "correctAnswer": "accessibilityLabel(_:)",
+    "topic": "Accessibility",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you create a button with a custom label view in SwiftUI?",
+    "options": [
+      "Button(action:label:)",
+      "CustomButton(action:)",
+      "UIButton(label:)",
+      "ActionView(action:)"
+    ],
+    "correctAnswer": "Button(action:label:)",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier runs a closure when a view disappears from the screen?",
+    "options": [
+      "onDisappear()",
+      "onRemove()",
+      "viewDidDisappear()",
+      "onDestroy()"
+    ],
+    "correctAnswer": "onDisappear()",
+    "topic": "View Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which container presents items in a multi-column grid layout with fixed or adaptive columns?",
+    "options": [
+      "LazyVGrid / LazyHGrid",
+      "GridStack",
+      "MatrixView",
+      "TableView"
+    ],
+    "correctAnswer": "LazyVGrid / LazyHGrid",
+    "topic": "Lists & Grids",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you align text within a Text view to the center?",
+    "options": [
+      "multilineTextAlignment(.center)",
+      "textAlign(.center)",
+      "alignment(.center)",
+      "centerText()"
+    ],
+    "correctAnswer": "multilineTextAlignment(.center)",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier allows a view to be clipped to its shape or bounds?",
+    "options": [
+      "clipShape()",
+      "maskToBound()",
+      "overflowHidden()",
+      "crop()"
+    ],
+    "correctAnswer": "clipShape()",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of the `@FocusState` property wrapper?",
+    "options": [
+      "To manage keyboard focus on input fields",
+      "To blur background views",
+      "To highlight active cells in a list",
+      "To track app active state"
+    ],
+    "correctAnswer": "To manage keyboard focus on input fields",
+    "topic": "State Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier is used to apply a linear gradient to a view?",
+    "options": [
+      "linearGradient(colors:startPoint:endPoint:)",
+      "background(LinearGradient(...))",
+      "gradientStyle()",
+      "colorGradient()"
+    ],
+    "correctAnswer": "background(LinearGradient(...))",
+    "topic": "Styling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you create a secure text entry field (like for passwords) in SwiftUI?",
+    "options": [
+      "SecureField(\"Password\", text: $password)",
+      "PasswordField(text:)",
+      "TextField(secure:true)",
+      "HiddenTextField()"
+    ],
+    "correctAnswer": "SecureField(\"Password\", text: $password)",
+    "topic": "Controls",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier is used to set the maximum width or height of a view?",
+    "options": [
+      "frame(maxWidth: maxHeight:)",
+      "size(max:)",
+      "bounds(max:)",
+      "limitSize()"
+    ],
+    "correctAnswer": "frame(maxWidth: maxHeight:)",
+    "topic": "Layout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you add a system icon (SF Symbol) in SwiftUI?",
+    "options": [
+      "Image(systemName: \"star.fill\")",
+      "Icon(name: \"star\")",
+      "SFImage(\"star\")",
+      "Symbol(\"star\")"
+    ],
+    "correctAnswer": "Image(systemName: \"star.fill\")",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier is used to present an alert dialog in SwiftUI?",
+    "options": [
+      "showAlert()",
+      "alert(isPresented:content:)",
+      "popupAlert()",
+      "dialog()"
+    ],
+    "correctAnswer": "alert(isPresented:content:)",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the primary function of `@StateObject`?",
+    "options": [
+      "To instantiate and own an observable object within a view",
+      "To observe a passed-in object",
+      "To share global data across apps",
+      "To store simple integers"
+    ],
+    "correctAnswer": "To instantiate and own an observable object within a view",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you bridge an existing UIKit `UIViewController` into SwiftUI?",
+    "options": [
+      "UIViewControllerRepresentable",
+      "UIViewRepresentable",
+      "UIKitBridge",
+      "HostingController"
+    ],
+    "correctAnswer": "UIViewControllerRepresentable",
+    "topic": "Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the difference between `@StateObject` and `@ObservedObject`?",
+    "options": [
+      "`@StateObject` is used for creating and owning the object, while `@ObservedObject` is used for observing an object passed from elsewhere.",
+      "`@ObservedObject` creates the object, `@StateObject` observes it.",
+      "There is no difference.",
+      "`@StateObject` is deprecated in favor of `@ObservedObject`."
+    ],
+    "correctAnswer": "`@StateObject` is used for creating and owning the object, while `@ObservedObject` is used for observing an object passed from elsewhere.",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which protocol replaces `ObservableObject` in modern Swift (iOS 17+) with observation macros?",
+    "options": [
+      "@Observable",
+      "@Observed",
+      "@Publishable",
+      "@Stateful"
+    ],
+    "correctAnswer": "@Observable",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you coordinate animations between two different views in SwiftUI with matched geometry?",
+    "options": [
+      "matchedGeometryEffect(id:in:)",
+      "geometryTransition(id:)",
+      "syncGeometry(id:)",
+      "animateGeometry(id:)"
+    ],
+    "correctAnswer": "matchedGeometryEffect(id:in:)",
+    "topic": "Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What does the `AnyView` type erasure wrapper do, and why should it be used sparingly?",
+    "options": [
+      "It allows returning different view types from a single property, but incurs performance overhead and strips type information.",
+      "It speeds up view rendering significantly.",
+      "It automatically handles state management.",
+      "It converts UIKit views to SwiftUI views."
+    ],
+    "correctAnswer": "It allows returning different view types from a single property, but incurs performance overhead and strips type information.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement pull-to-refresh functionality in a SwiftUI `List` or `ScrollView`?",
+    "options": [
+      ".refreshable { await loadData() }",
+      ".pullToRefresh { loadData() }",
+      "RefreshControl(action:)",
+      ".onRefresh { }"
+    ],
+    "correctAnswer": ".refreshable { await loadData() }",
+    "topic": "Lists & Grids",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of `GeometryReader`?",
+    "options": [
+      "To read the size and coordinate space of its parent container",
+      "To draw complex vector graphics",
+      "To read device orientation",
+      "To animate view transitions"
+    ],
+    "correctAnswer": "To read the size and coordinate space of its parent container",
+    "topic": "Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you define a custom view modifier in SwiftUI?",
+    "options": [
+      "By creating a struct conforming to the `ViewModifier` protocol",
+      "By writing a Swift extension on `View`",
+      "By subclassing `Modifier`",
+      "By using the `@Modifier` macro"
+    ],
+    "correctAnswer": "By creating a struct conforming to the `ViewModifier` protocol",
+    "topic": "Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which container type represents a hierarchical navigation path in modern SwiftUI (iOS 16+)?",
+    "options": [
+      "NavigationView",
+      "NavigationStack",
+      "NavigationSplitView",
+      "NavigationController"
+    ],
+    "correctAnswer": "NavigationStack",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you pass a binding down through the environment rather than explicit initializers?",
+    "options": [
+      "@Environment(\\.myValue)",
+      "@EnvironmentObject",
+      "@Published",
+      "@SceneStorage"
+    ],
+    "correctAnswer": "@Environment(\\.myValue)",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the function of `.transaction { transaction in ... }` in SwiftUI animations?",
+    "options": [
+      "To inspect or modify the animation transaction context",
+      "To handle database transactions",
+      "To manage network request transactions",
+      "To rollback view state changes"
+    ],
+    "correctAnswer": "To inspect or modify the animation transaction context",
+    "topic": "Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view can be used to build master-detail or multi-column layouts on iPadOS and macOS?",
+    "options": [
+      "NavigationSplitView",
+      "NavigationStack",
+      "TabView",
+      "HSplitView"
+    ],
+    "correctAnswer": "NavigationSplitView",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you persist simple key-value data tied to a scene lifecycle in SwiftUI?",
+    "options": [
+      "@SceneStorage",
+      "@AppStorage",
+      "@State",
+      "@Published"
+    ],
+    "correctAnswer": "@SceneStorage",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of the `task(id:priority:_:)` modifier?",
+    "options": [
+      "To run an asynchronous task when a view appears or when a specified value changes",
+      "To schedule background tasks for the app",
+      "To execute synchronous unit tests",
+      "To manage dispatch queues"
+    ],
+    "correctAnswer": "To run an asynchronous task when a view appears or when a specified value changes",
+    "topic": "View Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you persist user defaults data in SwiftUI with automatic view updating?",
+    "options": [
+      "@AppStorage",
+      "@SceneStorage",
+      "@UserDefault",
+      "@StateStorage"
+    ],
+    "correctAnswer": "@AppStorage",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the behavior of `.animation(_:value:)` in modern SwiftUI compared to deprecated `.animation(_:)`?",
+    "options": [
+      "It animates only when the specified tracked value changes, preventing unintended animations.",
+      "It animates every view property change automatically.",
+      "It disables all animations.",
+      "It requires a completion handler."
+    ],
+    "correctAnswer": "It animates only when the specified tracked value changes, preventing unintended animations.",
+    "topic": "Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement swipe actions (like delete or archive) on rows inside a SwiftUI `List`?",
+    "options": [
+      ".swipeActions(edge:content:)",
+      ".onDelete()",
+      ".contextMenu()",
+      ".rowActions()"
+    ],
+    "correctAnswer": ".swipeActions(edge:content:)",
+    "topic": "Lists & Grids",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What does a custom layout conforming to the `Layout` protocol require you to implement?",
+    "options": [
+      "`sizeThatFits(proposal:subviews:cache:)` and `placeSubviews(in:proposal:subviews:cache:)`",
+      "`body(content:)`",
+      "`layoutSubviews()`",
+      "`updateUIView()`"
+    ],
+    "correctAnswer": "`sizeThatFits(proposal:subviews:cache:)` and `placeSubviews(in:proposal:subviews:cache:)`",
+    "topic": "Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you present a context menu when a user long-presses or right-clicks a view?",
+    "options": [
+      ".contextMenu(menuItems:)",
+      ".longPressMenu()",
+      ".popup(menu:)",
+      ".sheet(menu:)"
+    ],
+    "correctAnswer": ".contextMenu(menuItems:)",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the role of `_` (underscore) when declaring a property wrapper like `@State private var count = 0` inside an initializer?",
+    "options": [
+      "It allows initializing the underlying `State<Int>` wrapper instance directly.",
+      "It makes the property private to the file.",
+      "It indicates a syntax error.",
+      "It converts the variable to a publisher."
+    ],
+    "correctAnswer": "It allows initializing the underlying `State<Int>` wrapper instance directly.",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How can you debug layout issues or view sizing in SwiftUI?",
+    "options": [
+      "Using `.border(Color.red)` or Xcode's View Debugger",
+      "Using `print()` statements inside `body`",
+      "Using `lldb` break commands",
+      "SwiftUI does not support debugging layout"
+    ],
+    "correctAnswer": "Using `.border(Color.red)` or Xcode's View Debugger",
+    "topic": "Tooling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier is used to apply a custom blend mode or compositing effect to a view?",
+    "options": [
+      ".blendMode(_:)",
+      ".compositeEffect()",
+      ".colorBlend()",
+      ".layerEffect()"
+    ],
+    "correctAnswer": ".blendMode(_:)",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you extract a subview to improve performance or readability without breaking state flow?",
+    "options": [
+      "By creating a separate struct conforming to `View` and passing required bindings/values",
+      "By using a helper function that returns `some View`",
+      "By using `AnyView`",
+      "By wrapping in a `Group`"
+    ],
+    "correctAnswer": "By creating a separate struct conforming to `View` and passing required bindings/values",
+    "topic": "Performance & Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of `TimelineView` in SwiftUI?",
+    "options": [
+      "To update its content based on a recurring schedule or timeline (e.g., clocks, animations)",
+      "To display a list of chronological events",
+      "To manage app lifecycle states",
+      "To profile app CPU usage"
+    ],
+    "correctAnswer": "To update its content based on a recurring schedule or timeline (e.g., clocks, animations)",
+    "topic": "Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you create a searchable interface inside a `NavigationStack` or `List`?",
+    "options": [
+      ".searchable(text: $searchText)",
+      ".searchBar(text:)",
+      ".filter(by:)",
+      ".find(text:)"
+    ],
+    "correctAnswer": ".searchable(text: $searchText)",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What happens when you use `@Environment(\\.dismiss)`?",
+    "options": [
+      "It provides an action closure to dismiss the current presentation (sheet, popover, navigation stack push).",
+      "It terminates the entire iOS application.",
+      "It hides the software keyboard.",
+      "It clears all user defaults."
+    ],
+    "correctAnswer": "It provides an action closure to dismiss the current presentation (sheet, popover, navigation stack push).",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you apply a custom drawing path using SwiftUI's `Path` API?",
+    "options": [
+      "By using the `Path` struct inside a `Canvas` or custom shape",
+      "By using CoreGraphics context directly in `body`",
+      "By importing UIKit UIBezierPath",
+      "By using SVG strings"
+    ],
+    "correctAnswer": "By using the `Path` struct inside a `Canvas` or custom shape",
+    "topic": "Shapes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of the `Canvas` view in SwiftUI?",
+    "options": [
+      "To provide an immediate-mode 2D drawing canvas using graphics context operations",
+      "To render HTML content",
+      "To act as a container for UIKit collection views",
+      "To manage gesture recognition"
+    ],
+    "correctAnswer": "To provide an immediate-mode 2D drawing canvas using graphics context operations",
+    "topic": "Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you customize the appearance of a `List` separator in SwiftUI across iOS versions?",
+    "options": [
+      "Using `.listRowSeparator(_:edges:)`",
+      "Using `UITableView.appearance()`",
+      "Using `.separatorStyle()`",
+      "Using `.border()`"
+    ],
+    "correctAnswer": "Using `.listRowSeparator(_:edges:)`",
+    "topic": "Lists & Grids",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the function of the `@Namespace` property wrapper?",
+    "options": [
+      "To create an identifier space for animations like `matchedGeometryEffect`",
+      "To avoid naming collisions in swift modules",
+      "To namespace CoreData entities",
+      "To manage localization keys"
+    ],
+    "correctAnswer": "To create an identifier space for animations like `matchedGeometryEffect`",
+    "topic": "Animation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you handle keyboard dismissal when tapping outside a text field in SwiftUI?",
+    "options": [
+      "Using `.onTapGesture { hideKeyboard() }` or resigning first responder via `@FocusState`",
+      "It happens automatically in all cases",
+      "Using `UIApplication.shared.sendAction(...)`",
+      "Using `.dismissKeyboard()` modifier"
+    ],
+    "correctAnswer": "Using `.onTapGesture { hideKeyboard() }` or resigning first responder via `@FocusState`",
+    "topic": "Controls",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier allows intercepting or handling deep links and universal links in SwiftUI apps?",
+    "options": [
+      ".onOpenURL(perform:)",
+      ".handleURL()",
+      ".deepLink(perform:)",
+      ".urlHandler()"
+    ],
+    "correctAnswer": ".onOpenURL(perform:)",
+    "topic": "App Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you group multiple views together in a container without applying any layout styling or padding?",
+    "options": [
+      "Group",
+      "VStack",
+      "ZStack",
+      "Stack"
+    ],
+    "correctAnswer": "Group",
+    "topic": "Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What does the `.clipped()` modifier do?",
+    "options": [
+      "It cuts off any content that overflows the view's bounding frame",
+      "It rounds the corners of the view",
+      "It hides the view completely",
+      "It reduces image file size"
+    ],
+    "correctAnswer": "It cuts off any content that overflows the view's bounding frame",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement programmatic navigation in a `NavigationStack` (iOS 16+)?",
+    "options": [
+      "By passing a binding to a data collection or path array into `NavigationStack(path: $path)`",
+      "By calling `navigationController.pushViewController`",
+      "By using `NavigationLink(destination:isActive:)` exclusively",
+      "Programmatic navigation is not possible"
+    ],
+    "correctAnswer": "By passing a binding to a data collection or path array into `NavigationStack(path: $path)`",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of the `.id(_:)` modifier?",
+    "options": [
+      "To explicitly assign an identity to a view, forcing recreation or re-evaluation when the ID changes",
+      "To set a accessibility identifier for UI testing",
+      "To bind a database primary key",
+      "To set a CSS style ID"
+    ],
+    "correctAnswer": "To explicitly assign an identity to a view, forcing recreation or re-evaluation when the ID changes",
+    "topic": "Performance & Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you add an action when a `TextField` submission (pressing return) occurs?",
+    "options": [
+      ".onSubmit { ... }",
+      ".onReturn { ... }",
+      ".submitLabel()",
+      ".onCommit { ... }"
+    ],
+    "correctAnswer": ".onSubmit { ... }",
+    "topic": "Controls",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which view modifier allows you to apply different styles depending on whether a view is pressed?",
+    "options": [
+      "ButtonStyle conforming struct with `makeBody(configuration:)`",
+      "PressStyle",
+      "TapStyle",
+      "TouchHandler"
+    ],
+    "correctAnswer": "ButtonStyle conforming struct with `makeBody(configuration:)`",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you create a custom environment key in SwiftUI?",
+    "options": [
+      "By conforming a new struct to `EnvironmentKey` and extending `EnvironmentValues`",
+      "By using `@objc dynamic` properties",
+      "By calling `UserDefaults.register`",
+      "By subclassing `EnvironmentObject`"
+    ],
+    "correctAnswer": "By conforming a new struct to `EnvironmentKey` and extending `EnvironmentValues`",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of `.preferredColorScheme(_:)`?",
+    "options": [
+      "To force light or dark mode on a specific view hierarchy",
+      "To set user accent colors",
+      "To configure accessibility font scaling",
+      "To set high contrast display modes"
+    ],
+    "correctAnswer": "To force light or dark mode on a specific view hierarchy",
+    "topic": "Styling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you bridge an existing UIKit `UIView` into SwiftUI?",
+    "options": [
+      "UIViewRepresentable",
+      "UIViewControllerRepresentable",
+      "UIHostingController",
+      "UIViewBridge"
+    ],
+    "correctAnswer": "UIViewRepresentable",
+    "topic": "Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Which modifier allows you to overlay one view on top of another with precise alignment?",
+    "options": [
+      ".overlay(alignment:content:)",
+      ".stackOn()",
+      ".layerOver()",
+      ".superview()"
+    ],
+    "correctAnswer": ".overlay(alignment:content:)",
+    "topic": "Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of `ViewThatFits`?",
+    "options": [
+      "To evaluate a list of child views and automatically pick the first one that fits in the available space",
+      "To truncate text that overflows",
+      "To scale images proportionally",
+      "To fit views into a ScrollView"
+    ],
+    "correctAnswer": "To evaluate a list of child views and automatically pick the first one that fits in the available space",
+    "topic": "Layout",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you handle view lifecycle changes in response to scene phase changes (active, background, inactive)?",
+    "options": [
+      "By using `@Environment(\\.scenePhase)`",
+      "By using AppDelegate callbacks only",
+      "By observing `UIApplicationDidBecomeActiveNotification`",
+      "By overriding `viewDidBecomeActive`"
+    ],
+    "correctAnswer": "By using `@Environment(\\.scenePhase)`",
+    "topic": "App Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Explain the exact mechanics of SwiftUI's layout protocol (the three-step layout process).",
+    "options": [
+      "1. Parent proposes a size to child. 2. Child chooses its own size within that proposal. 3. Parent places the child in its coordinate space.",
+      "1. Child asks parent for size. 2. Parent renders view. 3. Child displays layout.",
+      "1. AutoLayout constraints are calculated. 2. Cassowary solver runs. 3. Views are drawn.",
+      "1. SwiftUI measures screen bounds. 2. Views layout sequentially. 3. Animation ticks."
+    ],
+    "correctAnswer": "1. Parent proposes a size to child. 2. Child chooses its own size within that proposal. 3. Parent places the child in its coordinate space.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do view identity and structural identity interact to determine when SwiftUI preserves view state?",
+    "options": [
+      "SwiftUI uses structural identity (derived from code position and conditional branches) and explicit identity (`.id()`) to track view persistence across updates.",
+      "State is preserved solely based on the view's memory address.",
+      "View identity is determined exclusively by the view's string title.",
+      "State is destroyed on every render pass regardless of identity."
+    ],
+    "correctAnswer": "SwiftUI uses structural identity (derived from code position and conditional branches) and explicit identity (`.id()`) to track view persistence across updates.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the underlying mechanism of Swift's `@Observable` macro (Observation framework) introduced in iOS 17?",
+    "options": [
+      "It uses compile-time transformation to generate access tracking and observation points, replacing Combine's publisher emission overhead.",
+      "It swizzles `objc` runtime setters to trigger notifications.",
+      "It polls property values on a background thread using Timer.",
+      "It relies on Key-Value Observing (KVO)."
+    ],
+    "correctAnswer": "It uses compile-time transformation to generate access tracking and observation points, replacing Combine's publisher emission overhead.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How does transaction propagation work during an explicit animation block like `withAnimation`?",
+    "options": [
+      "The transaction environment value is updated with the animation, and descendant views inherit this transaction unless explicitly disabled with `.transaction` or `.animation(nil)`.",
+      "It animates every property globally across the entire application thread.",
+      "It creates a separate thread for rendering animated frames.",
+      "Transactions only apply to UIKit interoperability layers."
+    ],
+    "correctAnswer": "The transaction environment value is updated with the animation, and descendant views inherit this transaction unless explicitly disabled with `.transaction` or `.animation(nil)`.",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Why can passing a complex view hierarchy into a closure property cause excessive view invalidation, and how do you fix it?",
+    "options": [
+      "Because evaluated subviews lose type stability or re-evaluate parent state; fixing it involves using `@ViewBuilder` and careful view extraction into distinct structs.",
+      "Because closures cannot execute on the main thread.",
+      "Because SwiftUI caches all closures globally.",
+      "Closures never cause view invalidation."
+    ],
+    "correctAnswer": "Because evaluated subviews lose type stability or re-evaluate parent state; fixing it involves using `@ViewBuilder` and careful view extraction into distinct structs.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "In a custom layout conforming to the `Layout` protocol, how do you handle subviews that require flexible vs fixed sizing proposals?",
+    "options": [
+      "By inspecting the subviews collection, computing proposal dimensions using `.sizeThatFits(_:)` for multiple conditional sizes, and placing them accordingly.",
+      "By assigning UIKit layout priorities.",
+      "By calling `layoutIfNeeded()` inside `body`.",
+      "Custom layouts cannot handle flexible sizing."
+    ],
+    "correctAnswer": "By inspecting the subviews collection, computing proposal dimensions using `.sizeThatFits(_:)` for multiple conditional sizes, and placing them accordingly.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How does `UIHostingController` manage the bridging lifecycle when embedded within a complex UIKit navigation stack?",
+    "options": [
+      "It bridges SwiftUI view updates into UIKit view lifecycle methods (`viewWillAppear`, etc.), but requires careful sizing and constraint handling when used inside scrollable UIKit containers.",
+      "It automatically replaces the entire UIKit window hierarchy.",
+      "It converts SwiftUI views into CALayers directly.",
+      "It runs SwiftUI on a separate background thread without UIKit integration."
+    ],
+    "correctAnswer": "It bridges SwiftUI view updates into UIKit view lifecycle methods (`viewWillAppear`, etc.), but requires careful sizing and constraint handling when used inside scrollable UIKit containers.",
+    "topic": "Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What causes a \"Publishing changes from within view updates is not allowed\" runtime warning in SwiftUI, and how do you resolve it?",
+    "options": [
+      "Modifying an `@Published` property of an observable object during view evaluation (`body`); resolve by dispatching state changes asynchronously or outside `body` (e.g., in `.task` or event handlers).",
+      "Calling `print()` inside `body`.",
+      "Using `@State` inside a helper struct.",
+      "Returning `AnyView` from `body`."
+    ],
+    "correctAnswer": "Modifying an `@Published` property of an observable object during view evaluation (`body`); resolve by dispatching state changes asynchronously or outside `body` (e.g., in `.task` or event handlers).",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do custom animatable modifiers work when implementing `Animatable` protocol alongside `ViewModifier`?",
+    "options": [
+      "You implement an `animatableData` property (such as `CGFloat`), allowing SwiftUI to interpolate intermediate values during an animation frame loop.",
+      "You must override `draw(_:)` using CoreGraphics.",
+      "You use CADisplayLink manually inside `onAppear`.",
+      "Animatable modifiers are deprecated in modern SwiftUI."
+    ],
+    "correctAnswer": "You implement an `animatableData` property (such as `CGFloat`), allowing SwiftUI to interpolate intermediate values during an animation frame loop.",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the technical difference in how SwiftUI computes identity for `ForEach` data collections compared to static views?",
+    "options": [
+      "`ForEach` relies on data items conforming to `Identifiable` or an explicit `id` keypath, whereas static views derive identity from their static source code position.",
+      "`ForEach` uses random UUID generation on every render pass.",
+      "Static views do not have identity.",
+      "`ForEach` ignores identity entirely."
+    ],
+    "correctAnswer": "`ForEach` relies on data items conforming to `Identifiable` or an explicit `id` keypath, whereas static views derive identity from their static source code position.",
+    "topic": "Lists & Grids",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do coordinate spaces work with `.coordinateSpace(name:)` and geometry readers?",
+    "options": [
+      "They allow `GeometryProxy` to evaluate a view's frame relative to a named ancestor container rather than its immediate parent.",
+      "They convert local points into global screen coordinates automatically.",
+      "They establish multi-threading dispatch queues.",
+      "They manage accessibility coordinate mapping."
+    ],
+    "correctAnswer": "They allow `GeometryProxy` to evaluate a view's frame relative to a named ancestor container rather than its immediate parent.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Why might heavy use of `AnyView` degrade rendering performance in a deep SwiftUI view hierarchy?",
+    "options": [
+      "It erases concrete type information, preventing SwiftUI from optimizing view diffing and structural identity comparisons.",
+      "It allocates excessive memory on the GPU.",
+      "It forces the application to run on a single CPU core.",
+      "It disables automatic layout calculations."
+    ],
+    "correctAnswer": "It erases concrete type information, preventing SwiftUI from optimizing view diffing and structural identity comparisons.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How does SwiftUI's preference key system (`PreferenceKey`) propagate data upward through a view hierarchy?",
+    "options": [
+      "Child views write values to a `PreferenceKey`, and ancestor views read the accumulated results using `.onPreferenceChange`.",
+      "Parent views inject values downward into children.",
+      "It uses global NSNotificationCenter broadcasts.",
+      "It relies on Combine publishers exclusively."
+    ],
+    "correctAnswer": "Child views write values to a `PreferenceKey`, and ancestor views read the accumulated results using `.onPreferenceChange`.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of `AnimatablePair` when creating custom animatable modifiers with multiple properties?",
+    "options": [
+      "It combines two animatable values into a single `Animatable` type so SwiftUI can interpolate both simultaneously during animations.",
+      "It pairs a view with its underlying UIKit counterpart.",
+      "It manages dual-screen foldable device layouts.",
+      "It links two state variables together."
+    ],
+    "correctAnswer": "It combines two animatable values into a single `Animatable` type so SwiftUI can interpolate both simultaneously during animations.",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement a custom `DynamicProperty` struct in SwiftUI?",
+    "options": [
+      "By conforming a struct to `DynamicProperty` and implementing an `update()` method if state interaction is needed.",
+      "By subclassing `ObservableObject`.",
+      "By using the `@Dynamic` macro.",
+      "By wrapping `UIViewRepresentable`."
+    ],
+    "correctAnswer": "By conforming a struct to `DynamicProperty` and implementing an `update()` method if state interaction is needed.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the exact rendering difference between `LazyVStack` and standard `VStack` regarding off-screen view creation?",
+    "options": [
+      "`LazyVStack` instantiates child views only when they approach the viewport, whereas `VStack` eagerly instantiates all child views immediately.",
+      "`VStack` is lazy while `LazyVStack` is eager.",
+      "There is no difference in instantiation timing.",
+      "`LazyVStack` renders all views on a background thread."
+    ],
+    "correctAnswer": "`LazyVStack` instantiates child views only when they approach the viewport, whereas `VStack` eagerly instantiates all child views immediately.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do custom container views handle `@ViewBuilder` closures during initialization?",
+    "options": [
+      "They accept closures annotated with `@ViewBuilder`, which uses result builders to assemble multiple child views into a single heterogeneous tuple view type.",
+      "They convert closures into JSON strings.",
+      "They require all child views to be wrapped in `AnyView`.",
+      "They execute child views on separate threads."
+    ],
+    "correctAnswer": "They accept closures annotated with `@ViewBuilder`, which uses result builders to assemble multiple child views into a single heterogeneous tuple view type.",
+    "topic": "Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the underlying engine SwiftUI uses for rendering on Apple platforms?",
+    "options": [
+      "Metal",
+      "OpenGL ES",
+      "CoreAnimation software rendering",
+      "DirectX"
+    ],
+    "correctAnswer": "Metal",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement a custom transition using `AnyTransition` and `GeometryEffect` or `ViewModifier`?",
+    "options": [
+      "By defining custom active, insertion, and removal modifiers and combining them via `AnyTransition.modifier(active:identity:)`.",
+      "By writing UIKit transition delegates.",
+      "By overriding `UIViewControllerAnimatedTransitioning`.",
+      "Custom transitions are unsupported in SwiftUI."
+    ],
+    "correctAnswer": "By defining custom active, insertion, and removal modifiers and combining them via `AnyTransition.modifier(active:identity:)`.",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Why can improper placement of `GeometryReader` cause sibling views to collapse or expand unexpectedly?",
+    "options": [
+      "Because `GeometryReader` proposes a flexible maximum size to its parent and expands to fill all available space, altering the parent layout proposal.",
+      "Because it runs computations on the main thread blocking layout.",
+      "Because it destroys all sibling view state.",
+      "It has no impact on sibling views."
+    ],
+    "correctAnswer": "Because `GeometryReader` proposes a flexible maximum size to its parent and expands to fill all available space, altering the parent layout proposal.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How does SwiftUI's diffing engine determine whether a view needs to be redrawn during state mutation?",
+    "options": [
+      "It compares the old and new view graph node structures and property values using value semantics and structural identity.",
+      "It checks memory addresses of UIViews.",
+      "It relies on manual `setNeedsDisplay()` calls.",
+      "It re-renders the entire application on every state change."
+    ],
+    "correctAnswer": "It compares the old and new view graph node structures and property values using value semantics and structural identity.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the technical significance of `Codable` navigation paths in `NavigationStack(path:)`?",
+    "options": [
+      "It allows automatic serialization and restoration of the entire navigation stack state for app state restoration and deep linking.",
+      "It encrypts navigation data for security.",
+      "It converts navigation paths into JSON network payloads.",
+      "It speeds up stack push and pop animations."
+    ],
+    "correctAnswer": "It allows automatic serialization and restoration of the entire navigation stack state for app state restoration and deep linking.",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you manage complex gesture composition (simultaneous, sequenced, or exclusive) in SwiftUI?",
+    "options": [
+      "By using gesture modifiers like `.simultaneousGesture()`, `.sequenced(before:)`, and `.exclusive(before:)`.",
+      "By writing custom gesture recognizers in UIKit.",
+      "Gestures cannot be combined in SwiftUI.",
+      "By using Combine merge operators."
+    ],
+    "correctAnswer": "By using gesture modifiers like `.simultaneousGesture()`, `.sequenced(before:)`, and `.exclusive(before:)`.",
+    "topic": "Gestures",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What happens when you use `@State` with reference types (`class`) instead of value types (`struct`)?",
+    "options": [
+      "SwiftUI will not track mutations to the class properties unless the class conforms to `ObservableObject` or uses `@Observable`, because `@State` only monitors value mutation or reference replacement.",
+      "It causes a compilation error immediately.",
+      "It automatically makes the class thread-safe.",
+      "It improves performance significantly."
+    ],
+    "correctAnswer": "SwiftUI will not track mutations to the class properties unless the class conforms to `ObservableObject` or uses `@Observable`, because `@State` only monitors value mutation or reference replacement.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How can you optimize a large `List` with complex custom cells to avoid stuttering during fast scrolling?",
+    "options": [
+      "Ensure view structs are small, avoid expensive computations inside `body`, use `.id()` correctly, and minimize layout pass complexity.",
+      "Wrap every cell in an `AnyView`.",
+      "Disable view recycling entirely.",
+      "Use standard UIKit `UITableView` instead."
+    ],
+    "correctAnswer": "Ensure view structs are small, avoid expensive computations inside `body`, use `.id()` correctly, and minimize layout pass complexity.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the purpose of `Transaction` parameter in SwiftUI animation closures?",
+    "options": [
+      "It encapsulates animation settings (like duration, curve, and disablement flags) as they flow down the view hierarchy.",
+      "It handles database ACID transactions.",
+      "It tracks network request packets.",
+      "It stores persistent user settings."
+    ],
+    "correctAnswer": "It encapsulates animation settings (like duration, curve, and disablement flags) as they flow down the view hierarchy.",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement a custom `ViewModifier` that depends on dynamic state or environment values?",
+    "options": [
+      "By accessing `@Environment` properties inside the modifier struct or observing an object within `body(content:)`.",
+      "Modifiers cannot access environment values.",
+      "By passing closures to every modifier.",
+      "By subclassing `UIModifier`."
+    ],
+    "correctAnswer": "By accessing `@Environment` properties inside the modifier struct or observing an object within `body(content:)`.",
+    "topic": "Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the difference between `.background()` and `.overlay()` regarding view Z-ordering and layout proposals?",
+    "options": [
+      "`.background()` places the modifier view behind the primary view using the primary view's size proposal, while `.overlay()` places it in front.",
+      "There is no difference in layout behavior.",
+      "`.overlay()` places views behind while `.background()` places them in front.",
+      "Only `.overlay()` affects layout proposals."
+    ],
+    "correctAnswer": "`.background()` places the modifier view behind the primary view using the primary view's size proposal, while `.overlay()` places it in front.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you write unit tests for SwiftUI view logic and state bindings?",
+    "options": [
+      "By inspecting the view's backing state directly, testing ViewModels independently, or using ViewInspector/XCUITest for UI interactions.",
+      "Unit testing SwiftUI views is impossible.",
+      "By calling `view.body()` directly in XCTest.",
+      "By mocking the Metal rendering pipeline."
+    ],
+    "correctAnswer": "By inspecting the view's backing state directly, testing ViewModels independently, or using ViewInspector/XCUITest for UI interactions.",
+    "topic": "Tooling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the internal mechanism of SwiftUI's `@EnvironmentObject` crash when an object is missing from the environment?",
+    "options": [
+      "A fatal precondition failure (`fatalError`) triggered during view evaluation when the environment lookup fails to find the registered object type.",
+      "It returns a nil optional safely.",
+      "It creates a default empty instance automatically.",
+      "It falls back to global app state."
+    ],
+    "correctAnswer": "A fatal precondition failure (`fatalError`) triggered during view evaluation when the environment lookup fails to find the registered object type.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you achieve bidirectional communication between a `UIViewRepresentable` and its parent SwiftUI view without breaking data flow?",
+    "options": [
+      "By implementing a `Coordinator` class that acts as a delegate/target-action receiver and updates a `Binding` passed from SwiftUI.",
+      "By using global static variables.",
+      "By posting `NotificationCenter` events.",
+      "Bidirectional communication is unsupported."
+    ],
+    "correctAnswer": "By implementing a `Coordinator` class that acts as a delegate/target-action receiver and updates a `Binding` passed from SwiftUI.",
+    "topic": "Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What role do anchor preferences (`AnchorPreference`) play in SwiftUI layout calculations?",
+    "options": [
+      "They allow child views to export geometry-dependent anchor points (like bounds or points) to ancestors across layout coordinate spaces.",
+      "They anchor views to the screen edges like AutoLayout constraints.",
+      "They manage scroll offset persistence.",
+      "They handle URL anchor routing."
+    ],
+    "correctAnswer": "They allow child views to export geometry-dependent anchor points (like bounds or points) to ancestors across layout coordinate spaces.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Why does modifying a `@State` variable inside a `View` struct's `body` property lead to infinite evaluation loops?",
+    "options": [
+      "Because mutating state triggers a view re-render, which re-evaluates `body`, causing another state mutation and infinite recursion.",
+      "Because `body` is executed on a background thread.",
+      "Because `@State` is read-only inside `body`.",
+      "It does not cause loops; SwiftUI optimizes it out."
+    ],
+    "correctAnswer": "Because mutating state triggers a view re-render, which re-evaluates `body`, causing another state mutation and infinite recursion.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement custom layout containers that can measure and wrap items dynamically (like a Tag Cloud or Flow Layout)?",
+    "options": [
+      "By conforming to the `Layout` protocol, calculating row wraps in `sizeThatFits`, and returning explicit subview coordinates in `placeSubviews`.",
+      "By using a nested `HStack` inside a `VStack` with fixed frames.",
+      "By embedding a UICollectionView via `UIViewRepresentable`.",
+      "Flow layouts are natively built into VStack."
+    ],
+    "correctAnswer": "By conforming to the `Layout` protocol, calculating row wraps in `sizeThatFits`, and returning explicit subview coordinates in `placeSubviews`.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the technical impact of using `.id()` on a view during stateful transitions?",
+    "options": [
+      "It tears down the existing view instance and instantiates a brand new view (destroying and recreating all internal `@State`), which can be used to reset view state or trigger entry animations.",
+      "It caches the view permanently in memory.",
+      "It prevents the view from receiving layout updates.",
+      "It has no impact on view lifecycle."
+    ],
+    "correctAnswer": "It tears down the existing view instance and instantiates a brand new view (destroying and recreating all internal `@State`), which can be used to reset view state or trigger entry animations.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How does SwiftUI handle accessibility focus and reading order in complex custom layout containers?",
+    "options": [
+      "By default, it follows the subview iteration order, which can be customized using accessibility sorting modifiers like `.accessibilitySortPriority(_:)`.",
+      "It reads views strictly from top-left to bottom-right by pixel coordinates.",
+      "Accessibility is fully automatic and cannot be customized.",
+      "It requires UIKit accessibility delegates."
+    ],
+    "correctAnswer": "By default, it follows the subview iteration order, which can be customized using accessibility sorting modifiers like `.accessibilitySortPriority(_:)`.",
+    "topic": "Accessibility",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the difference between `animation(_:value:)` and wrapping state mutations in `withAnimation`?",
+    "options": [
+      "`.animation(_:value:)` reacts to specific value changes declaratively anywhere in the view tree, while `withAnimation` imperatively wraps state changes in an animation transaction context.",
+      "There is no functional difference.",
+      "`withAnimation` is deprecated.",
+      "`.animation(_:value:)` only works on images."
+    ],
+    "correctAnswer": "`.animation(_:value:)` reacts to specific value changes declaratively anywhere in the view tree, while `withAnimation` imperatively wraps state changes in an animation transaction context.",
+    "topic": "Animation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement data flow from a child view back to a parent view using closures versus `@Binding`?",
+    "options": [
+      "`@Binding` establishes a two-way connection to a mutable property source, whereas closures allow executing a callback action or mutation function defined by the parent.",
+      "Closures are compiled into bindings automatically by the compiler.",
+      "Bindings can only be used with primitive types.",
+      "There is no structural difference."
+    ],
+    "correctAnswer": "`@Binding` establishes a two-way connection to a mutable property source, whereas closures allow executing a callback action or mutation function defined by the parent.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Why might a `ScrollViewReader` fail to scroll to a target view ID if placed incorrectly?",
+    "options": [
+      "Because the `ScrollViewReader` proxy `scrollTo` method requires the target view to be within the same `ScrollViewReader` scope and already rendered in the hierarchy.",
+      "Because scrolling requires UIKit `UIScrollViewDelegate`.",
+      "Because view IDs must be integer values only.",
+      "Because `ScrollViewReader` only works vertically."
+    ],
+    "correctAnswer": "Because the `ScrollViewReader` proxy `scrollTo` method requires the target view to be within the same `ScrollViewReader` scope and already rendered in the hierarchy.",
+    "topic": "Lists & Grids",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the role of `_modify` accessors and property wrappers in SwiftUI's performance optimization?",
+    "options": [
+      "They allow property wrappers to expose mutable accessors directly to the storage system, reducing unnecessary copy operations during state reads and writes.",
+      "They encrypt user state data in memory.",
+      "They manage asynchronous database connections.",
+      "They are used exclusively for SwiftUI previews."
+    ],
+    "correctAnswer": "They allow property wrappers to expose mutable accessors directly to the storage system, reducing unnecessary copy operations during state reads and writes.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you handle safe area insets manipulation and custom edge ignoring in SwiftUI layouts?",
+    "options": [
+      "By using `.ignoresSafeArea(_:edges:)` to expand content into safe areas, or `.safeAreaInset(edge:content:)` to add custom floating bars.",
+      "By adjusting UIKit window safe area margins directly.",
+      "Safe area insets cannot be modified in SwiftUI.",
+      "By using negative padding modifiers."
+    ],
+    "correctAnswer": "By using `.ignoresSafeArea(_:edges:)` to expand content into safe areas, or `.safeAreaInset(edge:content:)` to add custom floating bars.",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the exact behavior of `@Environment(\\.dismiss)` inside a sheet presented by a view that is not part of a `NavigationStack`?",
+    "options": [
+      "It successfully dismisses the presented sheet because presentation dismissal is managed through environment presentation values regardless of navigation stacks.",
+      "It throws a runtime exception.",
+      "It does nothing.",
+      "It dismisses the parent view instead."
+    ],
+    "correctAnswer": "It successfully dismisses the presented sheet because presentation dismissal is managed through environment presentation values regardless of navigation stacks.",
+    "topic": "Navigation & Presentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How does SwiftUI's type system handle conditional view builders (e.g., `if-else` statements inside `body`)?",
+    "options": [
+      "It wraps conditional branches into an `_ConditionalContent` generic type, maintaining static view identity and type safety at compile time.",
+      "It automatically erases types using `AnyView` under the hood.",
+      "It crashes if types in `if` and `else` branches differ.",
+      "It evaluates branches on separate runtime threads."
+    ],
+    "correctAnswer": "It wraps conditional branches into an `_ConditionalContent` generic type, maintaining static view identity and type safety at compile time.",
+    "topic": "Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "What is the function of `.drawingGroup()` modifier, and when should it be used?",
+    "options": [
+      "It flattens a complex view hierarchy into an offscreen Metal texture (bitmap rendering), useful for performance-heavy vector or animation rendering.",
+      "It groups views into a stack for layout calculations.",
+      "It enables automatic dark mode conversion.",
+      "It exports views to PDF format."
+    ],
+    "correctAnswer": "It flattens a complex view hierarchy into an offscreen Metal texture (bitmap rendering), useful for performance-heavy vector or animation rendering.",
+    "topic": "Performance & Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "How do you implement a custom property wrapper that participates in SwiftUI's view update cycle like `@State` or `@Binding`?",
+    "options": [
+      "By conforming to `DynamicProperty` protocol and wrapping a storage mechanism or referencing other dynamic properties.",
+      "By subclassing `UIPropertyWrapper`.",
+      "By using the `@Observable` macro exclusively.",
+      "Property wrappers cannot participate in view updates."
+    ],
+    "correctAnswer": "By conforming to `DynamicProperty` protocol and wrapping a storage mechanism or referencing other dynamic properties.",
+    "topic": "State Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "SwiftUI",
+    "question": "Explain how `@Bindable` macro works with `@Observable` classes in SwiftUI views.",
+    "options": [
+      "It creates temporary bindings to properties of an `@Observable` object so they can be passed to controls like `TextField` or `Toggle`.",
+      "It binds the view to a UIKit view controller.",
+      "It persists data to disk automatically.",
+      "It replaces `@StateObject`."
+    ],
+    "correctAnswer": "It creates temporary bindings to properties of an `@Observable` object so they can be passed to controls like `TextField` or `Toggle`.",
+    "topic": "State Management",
+    "difficulty": "Medium",
+    "status": "active"
+  }
+]

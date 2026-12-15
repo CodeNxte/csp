@@ -1,0 +1,1262 @@
+[
+  {
+    "skillName": "PyTorch",
+    "question": "Which of the following functions is used to create a PyTorch tensor filled with uninitialized data?",
+    "options": [
+      "torch.tensor()",
+      "torch.empty()",
+      "torch.zeros()",
+      "torch.rand()"
+    ],
+    "correctAnswer": "torch.empty()",
+    "topic": "Tensors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the primary library used in PyTorch for building neural networks?",
+    "options": [
+      "torch.nn",
+      "torch.optim",
+      "torch.autograd",
+      "torch.utils"
+    ],
+    "correctAnswer": "torch.nn",
+    "topic": "Neural Networks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you move a PyTorch tensor to a GPU device?",
+    "options": [
+      "tensor.gpu()",
+      "tensor.cuda()",
+      "tensor.to_device('gpu')",
+      "torch.to_cuda(tensor)"
+    ],
+    "correctAnswer": "tensor.cuda()",
+    "topic": "Device Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which method is used to clear accumulated gradients in an optimizer?",
+    "options": [
+      "optimizer.clear()",
+      "optimizer.reset()",
+      "optimizer.zero_grad()",
+      "model.zero_grad()"
+    ],
+    "correctAnswer": "optimizer.zero_grad()",
+    "topic": "Optimization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What function is used to load a saved PyTorch model state dictionary?",
+    "options": [
+      "torch.load()",
+      "torch.read()",
+      "torch.open()",
+      "torch.restore()"
+    ],
+    "correctAnswer": "torch.load()",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which module contains common image transformation functions in PyTorch?",
+    "options": [
+      "torchvision.transforms",
+      "torch.image",
+      "torch.transforms",
+      "torchvision.utils"
+    ],
+    "correctAnswer": "torchvision.transforms",
+    "topic": "Torchvision",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you check the size or shape of a PyTorch tensor?",
+    "options": [
+      "tensor.length",
+      "tensor.size()",
+      "tensor.dimension()",
+      "tensor.shape_val"
+    ],
+    "correctAnswer": "tensor.size()",
+    "topic": "Tensors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function creates a 1D tensor with values spanning a specified interval with a common difference?",
+    "options": [
+      "torch.range()",
+      "torch.linspace()",
+      "torch.arange()",
+      "torch.steps()"
+    ],
+    "correctAnswer": "torch.arange()",
+    "topic": "Tensors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What class serves as the abstract base class for all neural network modules in PyTorch?",
+    "options": [
+      "torch.nn.Model",
+      "torch.nn.Module",
+      "torch.nn.Layer",
+      "torch.nn.Base"
+    ],
+    "correctAnswer": "torch.nn.Module",
+    "topic": "Neural Networks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which activation function outputs values strictly between 0 and 1?",
+    "options": [
+      "ReLU",
+      "Tanh",
+      "Sigmoid",
+      "LeakyReLU"
+    ],
+    "correctAnswer": "Sigmoid",
+    "topic": "Activation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you convert a PyTorch tensor on CPU to a NumPy array?",
+    "options": [
+      "tensor.to_numpy()",
+      "tensor.numpy()",
+      "np.array(tensor)",
+      "tensor.as_numpy()"
+    ],
+    "correctAnswer": "tensor.numpy()",
+    "topic": "Interoperability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the standard loss function used for multi-class classification in PyTorch?",
+    "options": [
+      "MSELoss",
+      "BCELoss",
+      "CrossEntropyLoss",
+      "L1Loss"
+    ],
+    "correctAnswer": "CrossEntropyLoss",
+    "topic": "Loss Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function is used to compute gradients automatically in PyTorch?",
+    "options": [
+      "tensor.backward()",
+      "torch.grad()",
+      "torch.autograd.compute()",
+      "tensor.compute_grad()"
+    ],
+    "correctAnswer": "tensor.backward()",
+    "topic": "Autograd",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which class represents a dataset in PyTorch that can be iterated over using a DataLoader?",
+    "options": [
+      "torch.utils.data.Dataset",
+      "torch.Dataset",
+      "torch.data.Iterable",
+      "torch.nn.Dataset"
+    ],
+    "correctAnswer": "torch.utils.data.Dataset",
+    "topic": "Data Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you reshape a tensor in PyTorch without copying memory if possible?",
+    "options": [
+      "tensor.reshape()",
+      "tensor.view()",
+      "tensor.change_shape()",
+      "tensor.alt()"
+    ],
+    "correctAnswer": "tensor.view()",
+    "topic": "Tensors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function sets the manual seed for generating random numbers to ensure reproducibility?",
+    "options": [
+      "torch.seed()",
+      "torch.manual_seed()",
+      "torch.set_seed()",
+      "torch.random.seed()"
+    ],
+    "correctAnswer": "torch.manual_seed()",
+    "topic": "Utilities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the default data type for floating-point tensors created in PyTorch?",
+    "options": [
+      "torch.float16",
+      "torch.float32",
+      "torch.float64",
+      "torch.double"
+    ],
+    "correctAnswer": "torch.float32",
+    "topic": "Tensors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which optimizer implements the Adam algorithm in PyTorch?",
+    "options": [
+      "torch.optim.SGD",
+      "torch.optim.Adam",
+      "torch.optim.RMSprop",
+      "torch.optim.Adagrad"
+    ],
+    "correctAnswer": "torch.optim.Adam",
+    "topic": "Optimization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function creates a tensor filled with all zeros?",
+    "options": [
+      "torch.empty()",
+      "torch.zeros()",
+      "torch.ones()",
+      "torch.NullTensor()"
+    ],
+    "correctAnswer": "torch.zeros()",
+    "topic": "Tensors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you put a PyTorch model into evaluation mode?",
+    "options": [
+      "model.eval()",
+      "model.test()",
+      "model.set_eval()",
+      "model.mode('eval')"
+    ],
+    "correctAnswer": "model.eval()",
+    "topic": "Neural Networks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function computes the element-wise exponential of a tensor?",
+    "options": [
+      "torch.pow()",
+      "torch.exp()",
+      "torch.log()",
+      "torch.sqrt()"
+    ],
+    "correctAnswer": "torch.exp()",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the name of the built-in dataset package for computer vision in PyTorch?",
+    "options": [
+      "torchtext",
+      "torchaudio",
+      "torchvision",
+      "torchvision.datasets"
+    ],
+    "correctAnswer": "torchvision",
+    "topic": "Torchvision",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which method is used to update model parameters after calculating gradients?",
+    "options": [
+      "optimizer.step()",
+      "model.update()",
+      "optimizer.update()",
+      "tensor.step()"
+    ],
+    "correctAnswer": "optimizer.step()",
+    "topic": "Optimization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you permanently disable gradient calculation context globally or locally?",
+    "options": [
+      "torch.no_grad()",
+      "torch.nograd()",
+      "tensor.detach_grad()",
+      "torch.stop_gradient()"
+    ],
+    "correctAnswer": "torch.no_grad()",
+    "topic": "Autograd",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function returns a tensor with the same dimensions as the input, filled with ones?",
+    "options": [
+      "torch.ones_like()",
+      "torch.ones()",
+      "torch.clone_ones()",
+      "torch.fill_ones()"
+    ],
+    "correctAnswer": "torch.ones_like()",
+    "topic": "Tensors",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the file extension commonly used to save PyTorch model weights?",
+    "options": [
+      ".pt or .pth",
+      ".model",
+      ".tor",
+      ".weights"
+    ],
+    "correctAnswer": ".pt or .pth",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which class is used to batch, shuffle, and load data in parallel using worker processes?",
+    "options": [
+      "torch.utils.data.DataLoader",
+      "torch.DataLoader",
+      "torch.BatchLoader",
+      "torch.DatasetLoader"
+    ],
+    "correctAnswer": "torch.utils.data.DataLoader",
+    "topic": "Data Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function returns the maximum value of all elements in a tensor?",
+    "options": [
+      "torch.max()",
+      "tensor.max_val()",
+      "torch.maximum()",
+      "tensor.peak()"
+    ],
+    "correctAnswer": "torch.max()",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you send a model's parameters to the GPU?",
+    "options": [
+      "model.gpu()",
+      "model.cuda()",
+      "model.to('cuda')",
+      "Both model.cuda() and model.to('cuda')"
+    ],
+    "correctAnswer": "Both model.cuda() and model.to('cuda')",
+    "topic": "Device Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which activation function returns the element-wise maximum of 0 and the input tensor?",
+    "options": [
+      "Sigmoid",
+      "ReLU",
+      "Tanh",
+      "Softmax"
+    ],
+    "correctAnswer": "ReLU",
+    "topic": "Activation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What happens if you perform an in-place operation on a tensor involved in the computation graph without detaching?",
+    "options": [
+      "PyTorch automatically handles it",
+      "RuntimeError due to version counter increments",
+      "Gradient becomes zero",
+      "Nothing, it's encouraged"
+    ],
+    "correctAnswer": "RuntimeError due to version counter increments",
+    "topic": "Autograd",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does `torch.nn.BatchNorm2d` compute normalization during training versus evaluation mode?",
+    "options": [
+      "Uses batch statistics in both modes",
+      "Uses running statistics in training, batch statistics in eval",
+      "Uses batch statistics in training, running statistics in eval",
+      "Uses running statistics in both modes"
+    ],
+    "correctAnswer": "Uses batch statistics in training, running statistics in eval",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the difference between `tensor.data` and `tensor.detach()`?",
+    "options": [
+      "They are completely identical",
+      "`detach()` returns a new tensor sharing storage detached from the graph with version tracking; `tensor.data` is unsafe and bypasses autograd tracking",
+      "`tensor.data` is safe, `detach()` is deprecated",
+      "`detach()` copies underlying memory immediately"
+    ],
+    "correctAnswer": "`detach()` returns a new tensor sharing storage detached from the graph with version tracking; `tensor.data` is unsafe and bypasses autograd tracking",
+    "topic": "Autograd",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function is used to combine a list of tensors along a new dimension?",
+    "options": [
+      "torch.cat()",
+      "torch.stack()",
+      "torch.join()",
+      "torch.bind()"
+    ],
+    "correctAnswer": "torch.stack()",
+    "topic": "Tensors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "When writing a custom autograd Function, what two methods must be implemented as static methods?",
+    "options": [
+      "forward and backward",
+      "calc and grad",
+      "execute and derivative",
+      "run and update"
+    ],
+    "correctAnswer": "forward and backward",
+    "topic": "Autograd",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the purpose of `pin_memory=True` in a PyTorch DataLoader?",
+    "options": [
+      "Saves tensors to disk to save RAM",
+      "Allocates the tensors in pinned (page-locked) host memory, speeding up host-to-GPU transfers",
+      "Encrypts data during batching",
+      "Prevents tensors from being garbage collected"
+    ],
+    "correctAnswer": "Allocates the tensors in pinned (page-locked) host memory, speeding up host-to-GPU transfers",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you register a persistent buffer in a custom `nn.Module` that is not a trainable parameter?",
+    "options": [
+      "self.register_buffer()",
+      "self.buffer = ...",
+      "self.register_parameter() with requires_grad=False",
+      "self.buffers.append(...)"
+    ],
+    "correctAnswer": "self.register_buffer()",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What does `torch.nn.Embedding` typically take as input and return as output?",
+    "options": [
+      "Input: floats, Output: probabilities",
+      "Input: LongTensor of indices, Output: dense embedding vectors",
+      "Input: One-hot vectors, Output: sparse vectors",
+      "Input: Images, Output: feature maps"
+    ],
+    "correctAnswer": "Input: LongTensor of indices, Output: dense embedding vectors",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Why might you use `torch.nn.CrossEntropyLoss` instead of manual Softmax followed by NLLLoss?",
+    "options": [
+      "It is slower but more readable",
+      "Numerically stable combination utilizing LogSumExp trick to prevent underflow/overflow",
+      "It allows multi-label classification automatically",
+      "It computes accuracy metrics automatically"
+    ],
+    "correctAnswer": "Numerically stable combination utilizing LogSumExp trick to prevent underflow/overflow",
+    "topic": "Loss Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What does `torch.nn.utils.clip_grad_norm_` do?",
+    "options": [
+      "Clips gradient values to a specific min/max range",
+      "Scales down gradients so their global L2 norm does not exceed a maximum value",
+      "Zeroes out gradients below a threshold",
+      "Normalizes gradients to unit variance"
+    ],
+    "correctAnswer": "Scales down gradients so their global L2 norm does not exceed a maximum value",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you perform batched matrix multiplication in PyTorch?",
+    "options": [
+      "torch.matmul() or tensor @ tensor",
+      "torch.bmm()",
+      "torch.dot()",
+      "Both torch.matmul() and torch.bmm() handle batched inputs"
+    ],
+    "correctAnswer": "Both torch.matmul() and torch.bmm() handle batched inputs",
+    "topic": "Mathematical Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the effect of setting `requires_grad=True` on a tensor?",
+    "options": [
+      "It moves the tensor to GPU memory",
+      "It tells autograd to record all operations on it to compute gradients later",
+      "It makes the tensor read-only",
+      "It converts the tensor to a model parameter"
+    ],
+    "correctAnswer": "It tells autograd to record all operations on it to compute gradients later",
+    "topic": "Autograd",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the primary role of `torch.nn.Parameter`?",
+    "options": [
+      "A wrapper that automatically registers tensors as module parameters when assigned as attributes",
+      "A function to parse command-line arguments",
+      "A data structure for storing hyperparameters",
+      "A wrapper to enforce constant weights"
+    ],
+    "correctAnswer": "A wrapper that automatically registers tensors as module parameters when assigned as attributes",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What function allows you to change the layout of dimensions (e.g., swapping channels and width in images)?",
+    "options": [
+      "tensor.transpose() or tensor.permute()",
+      "tensor.reshape()",
+      "tensor.view()",
+      "tensor.swap()"
+    ],
+    "correctAnswer": "tensor.transpose() or tensor.permute()",
+    "topic": "Tensors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does `torch.nn.Sequential` work?",
+    "options": [
+      "Executes models in parallel across multiple GPUs",
+      "Chains modules together sequentially, passing the output of one as input to the next",
+      "Automatically tunes hyperparameters sequentially",
+      "Runs multiple dataloaders sequentially"
+    ],
+    "correctAnswer": "Chains modules together sequentially, passing the output of one as input to the next",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the purpose of `torch.cuda.empty_cache()`?",
+    "options": [
+      "Deletes all saved model checkpoints on disk",
+      "Releases all unoccupied cached memory held by the caching allocator so other apps can use it",
+      "Resets the GPU clock speed",
+      "Clears model weights from GPU"
+    ],
+    "correctAnswer": "Releases all unoccupied cached memory held by the caching allocator so other apps can use it",
+    "topic": "Device Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the main difference between `torch.nn.Dropout` and training without it?",
+    "options": [
+      "Dropout scales weights during evaluation",
+      "Dropout randomly zeroes out elements of the input tensor with probability p during training to prevent overfitting",
+      "Dropout adds Gaussian noise to inputs",
+      "Dropout increases network depth"
+    ],
+    "correctAnswer": "Dropout randomly zeroes out elements of the input tensor with probability p during training to prevent overfitting",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How can you inspect the computation graph generated during a forward pass in PyTorch?",
+    "options": [
+      "tensor.grad_fn",
+      "model.graph",
+      "torch.inspect()",
+      "tensor.history()"
+    ],
+    "correctAnswer": "tensor.grad_fn",
+    "topic": "Autograd",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What does `collate_fn` in a PyTorch DataLoader do?",
+    "options": [
+      "Transforms individual images before loading",
+      "Merges a list of samples to form a mini-batch",
+      "Handles missing data values in CSV files",
+      "Shuffles the dataset indices"
+    ],
+    "correctAnswer": "Merges a list of samples to form a mini-batch",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function allows broadcasting or expanding a tensor to a new shape without allocating new memory?",
+    "options": [
+      "tensor.expand()",
+      "tensor.repeat()",
+      "tensor.tile()",
+      "tensor.broadcast()"
+    ],
+    "correctAnswer": "tensor.expand()",
+    "topic": "Tensors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the purpose of `torch.jit.script`?",
+    "options": [
+      "Converts a Python script to a Jupyter notebook",
+      "Compiles PyTorch code using TorchScript for optimization and deployment outside Python",
+      "Translates PyTorch code to TensorFlow",
+      "Writes training logs to a file"
+    ],
+    "correctAnswer": "Compiles PyTorch code using TorchScript for optimization and deployment outside Python",
+    "topic": "TorchScript",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you retrieve the indices of the maximum values along a specific dimension of a tensor?",
+    "options": [
+      "torch.max()",
+      "torch.argmax()",
+      "torch.topk()",
+      "torch.maximum_index()"
+    ],
+    "correctAnswer": "torch.argmax()",
+    "topic": "Mathematical Operations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What does `tensor.contiguous()` do?",
+    "options": [
+      "Copies tensor data so that its memory layout is contiguous in memory, often required before `view()`",
+      "Sorts tensor elements in contiguous order",
+      "Merges fragmented GPU memory blocks",
+      "Flattens a multi-dimensional tensor to 1D"
+    ],
+    "correctAnswer": "Copies tensor data so that its memory layout is contiguous in memory, often required before `view()`",
+    "topic": "Tensors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which module would you use to implement a recurrent neural network cell in PyTorch?",
+    "options": [
+      "torch.nn.RNN",
+      "torch.nn.RNNCell",
+      "torch.nn.Recurrent",
+      "Both RNN and RNNCell depending on whether you want single-step or multi-step"
+    ],
+    "correctAnswer": "Both RNN and RNNCell depending on whether you want single-step or multi-step",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is mixed precision training in PyTorch primarily used for?",
+    "options": [
+      "Increasing model parameter count",
+      "Using FP16 and FP32 together to reduce memory usage and speed up training on tensor cores",
+      "Training models on CPU and GPU simultaneously",
+      "Mixing different loss functions"
+    ],
+    "correctAnswer": "Using FP16 and FP32 together to reduce memory usage and speed up training on tensor cores",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you save only the model's learned parameters rather than the entire model object?",
+    "options": [
+      "torch.save(model, path)",
+      "torch.save(model.state_dict(), path)",
+      "torch.save_weights(model, path)",
+      "model.save_state()"
+    ],
+    "correctAnswer": "torch.save(model.state_dict(), path)",
+    "topic": "Serialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the effect of `torch.autograd.set_detect_anomaly(True)`?",
+    "options": [
+      "Speeds up training by skipping anomaly checks",
+      "Helps debug NaN or Inf gradients by printing the stack trace of the operation that created them",
+      "Detects dead neurons in neural networks",
+      "Automatically clips exploding gradients"
+    ],
+    "correctAnswer": "Helps debug NaN or Inf gradients by printing the stack trace of the operation that created them",
+    "topic": "Autograd",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Which function can be used to index a tensor using integer tensor indices?",
+    "options": [
+      "torch.index_select()",
+      "torch.gather()",
+      "torch.take()",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "topic": "Tensors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the main purpose of `torch.optim.lr_scheduler` classes?",
+    "options": [
+      "To adjust learning rates dynamically during training according to a schedule",
+      "To schedule worker threads in DataLoader",
+      "To control GPU clock speeds",
+      "To determine batch size schedules"
+    ],
+    "correctAnswer": "To adjust learning rates dynamically during training according to a schedule",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Under what circumstance does `torch.nn.DataParallel` replicate the model across multiple GPUs?",
+    "options": [
+      "Only during the backward pass",
+      "During every forward pass",
+      "Only once when the model is initialized",
+      "Only during model serialization"
+    ],
+    "correctAnswer": "During every forward pass",
+    "topic": "Distributed Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does `torch.cuda.amp.GradScaler` prevent underflow when using FP16 mixed precision training?",
+    "options": [
+      "It converts all weights to FP64",
+      "It multiplies the loss by a scale factor before backward pass, then unscales gradients before optimizer step",
+      "It disables gradient clipping",
+      "It adds random noise to small gradients"
+    ],
+    "correctAnswer": "It multiplies the loss by a scale factor before backward pass, then unscales gradients before optimizer step",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is a primary architectural limitation of `torch.nn.DataParallel` (DP) compared to `torch.nn.parallel.DistributedDataParallel` (DDP)?",
+    "options": [
+      "DDP cannot run on multiple nodes",
+      "DP uses a single-process multi-thread model which causes GIL contention and communicates parameters across GPUs on every iteration inefficiently",
+      "DDP requires manual gradient zeroing",
+      "DP supports gradient accumulation while DDP does not"
+    ],
+    "correctAnswer": "DP uses a single-process multi-thread model which causes GIL contention and communicates parameters across GPUs on every iteration inefficiently",
+    "topic": "Distributed Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "In TorchScript, what is the difference between `@torch.jit.script` and `@torch.jit.trace`?",
+    "options": [
+      "Script parses Python source code directly supporting control flow; Trace executes the code with sample inputs, recording operations and missing dynamic control flow",
+      "Trace is faster and supports all Python constructs, while Script is deprecated",
+      "Script records operations, while Trace parses Python AST",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Script parses Python source code directly supporting control flow; Trace executes the code with sample inputs, recording operations and missing dynamic control flow",
+    "topic": "TorchScript",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do you implement gradient checkpointing in PyTorch to save memory during backpropagation for deep models?",
+    "options": [
+      "torch.utils.checkpoint.checkpoint",
+      "torch.autograd.checkpoint",
+      "model.enable_checkpointing()",
+      "optimizer.checkpoint()"
+    ],
+    "correctAnswer": "torch.utils.checkpoint.checkpoint",
+    "topic": "Autograd",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the underlying mechanism of PyTorch's C++ backend dispatcher?",
+    "options": [
+      "A static lookup table generated at compile time",
+      "A dynamic dispatch mechanism that routes tensor operations to the correct backend (CPU, CUDA, MPS) and data type implementation",
+      "A Python-to-C++ bridge using ctypes",
+      "An automatic differentiation engine"
+    ],
+    "correctAnswer": "A dynamic dispatch mechanism that routes tensor operations to the correct backend (CPU, CUDA, MPS) and data type implementation",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "When creating a custom `torch.autograd.Function`, why must intermediate tensors needed for the backward pass be saved using `ctx.save_for_backward()` rather than as arbitrary attributes on `ctx`?",
+    "options": [
+      "To check tensor shapes automatically",
+      "To enable PyTorch's backward-pass safety checks regarding in-place mutation and memory aliasing",
+      "It is just a convention; saving as attributes works identically",
+      "To automatically move them to CPU"
+    ],
+    "correctAnswer": "To enable PyTorch's backward-pass safety checks regarding in-place mutation and memory aliasing",
+    "topic": "Autograd",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is `torch.vmap` used for?",
+    "options": [
+      "Vectorized map that automatically adds batch dimensions by transforming functions to operate over batches without writing explicit batch loops",
+      "Mapping tensors to GPU memory blocks",
+      "Visualizing computation graphs in web browsers",
+      "Parallelizing data loading across CPU cores"
+    ],
+    "correctAnswer": "Vectorized map that automatically adds batch dimensions by transforming functions to operate over batches without writing explicit batch loops",
+    "topic": "Advanced Transforms",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does FSDP (Fully Sharded Data Parallel) differ from standard DDP?",
+    "options": [
+      "FSDP shards model parameters, gradients, and optimizer states across data-parallel ranks, whereas DDP replicates all of them on every rank",
+      "FSDP only works on TPUs, while DDP works on GPUs",
+      "FSDP does not support mixed precision",
+      "FSDP replicates model parameters but shards gradients"
+    ],
+    "correctAnswer": "FSDP shards model parameters, gradients, and optimizer states across data-parallel ranks, whereas DDP replicates all of them on every rank",
+    "topic": "Distributed Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the function of `torch.compiler.optimize` (or `torch.compile` introduced in PyTorch 2.0)?",
+    "options": [
+      "It transpiles PyTorch code into C++ source files manually",
+      "It uses Python frame evaluation and TorchInductor to generate optimized Triton kernels for fused GPU execution",
+      "It compresses model weights using quantization",
+      "It converts PyTorch models into ONNX format"
+    ],
+    "correctAnswer": "It uses Python frame evaluation and TorchInductor to generate optimized Triton kernels for fused GPU execution",
+    "topic": "Compilation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What does a non-blocking tensor transfer (e.g., `tensor.to('cuda', non_blocking=True)`) require to operate asynchronously?",
+    "options": [
+      "The tensor must be created with `torch.empty`",
+      "The host tensor must reside in pinned (page-locked) memory",
+      "The model must be wrapped in DataParallel",
+      "The optimizer must use weight decay"
+    ],
+    "correctAnswer": "The host tensor must reside in pinned (page-locked) memory",
+    "topic": "Device Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "In DistributedDataParallel, what is `find_unused_parameters=True` used for?",
+    "options": [
+      "To speed up training by deleting unused layers",
+      "To allow the autograd engine to traverse the graph and find parameters that did not participate in the forward pass of a specific iteration",
+      "To automatically initialize weights that weren't set",
+      "To prevent memory leaks in multi-GPU setups"
+    ],
+    "correctAnswer": "To allow the autograd engine to traverse the graph and find parameters that did not participate in the forward pass of a specific iteration",
+    "topic": "Distributed Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the primary purpose of `torch.fx`?",
+    "options": [
+      "A framework for neural network pruning and quantization",
+      "A Python-to-Python program transformation toolkit for symbolic tracing and transformation of PyTorch modules",
+      "A specialized GPU acceleration library",
+      "A tool for loading audio datasets"
+    ],
+    "correctAnswer": "A Python-to-Python program transformation toolkit for symbolic tracing and transformation of PyTorch modules",
+    "topic": "TorchFX",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is tensor quantization-aware training (QAT) in PyTorch?",
+    "options": [
+      "Quantizing weights after training is complete",
+      "Simulating quantization effects (like lower bit-widths) during the forward pass of training using fake-quantization modules so weights adapt",
+      "Converting floating-point tensors to integers without training",
+      "Fine-tuning a model on quantized hardware"
+    ],
+    "correctAnswer": "Simulating quantization effects (like lower bit-widths) during the forward pass of training using fake-quantization modules so weights adapt",
+    "topic": "Quantization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What happens when you call `tensor.register_hook()`?",
+    "options": [
+      "It registers a callback function that is executed whenever the gradient for that tensor is computed during backward propagation",
+      "It hooks the tensor to a GPU stream",
+      "It saves the tensor to disk automatically",
+      "It prevents the tensor from being garbage collected"
+    ],
+    "correctAnswer": "It registers a callback function that is executed whenever the gradient for that tensor is computed during backward propagation",
+    "topic": "Autograd",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does `torch.nn.MultiheadAttention` handle masking for padding or causal attention?",
+    "options": [
+      "By automatically detecting zeros in the input tensor",
+      "By accepting `attn_mask` and `key_padding_mask` parameters that add or set attention scores to negative infinity before softmax",
+      "By pruning weights dynamically",
+      "By reducing sequence length"
+    ],
+    "correctAnswer": "By accepting `attn_mask` and `key_padding_mask` parameters that add or set attention scores to negative infinity before softmax",
+    "topic": "Neural Networks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the role of `torch.nn.ParameterList` and `torch.nn.ParameterDict`?",
+    "options": [
+      "To hold lists or dictionaries of parameters such that PyTorch's module machinery correctly registers them as subparameters",
+      "To optimize dictionary lookups in neural networks",
+      "To serialize parameters into JSON format",
+      "To store hyperparameters during training"
+    ],
+    "correctAnswer": "To hold lists or dictionaries of parameters such that PyTorch's module machinery correctly registers them as subparameters",
+    "topic": "Neural Networks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the underlying mechanism of PyTorch's C++ custom operator extension (`TORCH_LIBRARY`)?",
+    "options": [
+      "It allows registering custom C++ operators and kernels directly into PyTorch's dispatcher so they work seamlessly with autograd, TorchScript, and `torch.compile`",
+      "It translates Python code into C++ headers",
+      "It compiles Python models into standalone executables",
+      "It manages GPU memory allocation"
+    ],
+    "correctAnswer": "It allows registering custom C++ operators and kernels directly into PyTorch's dispatcher so they work seamlessly with autograd, TorchScript, and `torch.compile`",
+    "topic": "C++ Extension",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Why might `torch.bfloat16` be preferred over `torch.float16` in deep learning training?",
+    "options": [
+      "It has higher precision for numbers close to zero",
+      "It maintains the same exponent range as `float32` (8 bits), reducing the risk of overflow/underflow compared to `float16`'s 5-bit exponent",
+      "It requires half the memory of float16",
+      "It is natively supported on all CPU architectures"
+    ],
+    "correctAnswer": "It maintains the same exponent range as `float32` (8 bits), reducing the risk of overflow/underflow compared to `float16`'s 5-bit exponent",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the purpose of `torch.autograd.grad(outputs, inputs)` instead of `outputs.backward()`?",
+    "options": [
+      "It computes gradients and returns them as a tuple, rather than accumulating them into `.grad` attributes of the leaves, useful for higher-order derivatives",
+      "It is faster than backward()",
+      "It only works on CPU tensors",
+      "It automatically clears optimizer gradients"
+    ],
+    "correctAnswer": "It computes gradients and returns them as a tuple, rather than accumulating them into `.grad` attributes of the leaves, useful for higher-order derivatives",
+    "topic": "Autograd",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does `torch.nn.functional.grid_sample` work?",
+    "options": [
+      "It creates a grid of synthetic data points",
+      "It performs bilinear or nearest-neighbor sampling of an input tensor based on a given flow field grid, fundamental for spatial transformer networks",
+      "It initializes neural network weights on a grid",
+      "It computes spatial convolutions efficiently"
+    ],
+    "correctAnswer": "It performs bilinear or nearest-neighbor sampling of an input tensor based on a given flow field grid, fundamental for spatial transformer networks",
+    "topic": "Neural Networks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What does `torch.distributed.all_reduce` do in a distributed training setup?",
+    "options": [
+      "Gathers all tensors to rank 0 and deletes them",
+      "Performs an arithmetic reduction (e.g., sum, mean) across all processes/GPUs and distributes the identical result back to all processes",
+      "Reduces batch size dynamically",
+      "Sends tensors from CPU to GPU"
+    ],
+    "correctAnswer": "Performs an arithmetic reduction (e.g., sum, mean) across all processes/GPUs and distributes the identical result back to all processes",
+    "topic": "Distributed Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the function of `torch.nan_to_num()`?",
+    "options": [
+      "Replaces NaN, positive infinity, and negative infinity values with specified numbers in a tensor",
+      "Deletes rows containing NaN values",
+      "Counts the number of NaN values in a tensor",
+      "Converts strings to numbers"
+    ],
+    "correctAnswer": "Replaces NaN, positive infinity, and negative infinity values with specified numbers in a tensor",
+    "topic": "Mathematical Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "Why is it important to call `model.zero_grad()` or `optimizer.zero_grad()` when implementing gradient accumulation?",
+    "options": [
+      "To prevent gradients from accumulating indefinitely across steps when you don't want them to",
+      "To clear GPU cache memory",
+      "To reset learning rate schedules",
+      "It is not necessary when accumulating gradients"
+    ],
+    "correctAnswer": "To prevent gradients from accumulating indefinitely across steps when you don't want them to",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What does `torch.nn.functional.unfold` (im2col) achieve?",
+    "options": [
+      "Flattens a multi-layer perceptron",
+      "Extracts sliding local blocks (patches) from a batched input tensor, commonly used in custom convolution implementations",
+      "Unpacks compressed model checkpoints",
+      "Converts recurrent cells to feed-forward layers"
+    ],
+    "correctAnswer": "Extracts sliding local blocks (patches) from a batched input tensor, commonly used in custom convolution implementations",
+    "topic": "Neural Networks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does PyTorch's custom `DataLoader` worker process initialization (`worker_init_fn`) prevent identical random augmentations across different dataloader workers?",
+    "options": [
+      "By forcing workers to run sequentially",
+      "By allowing custom logic using worker_id to seed random number generators (like NumPy or Python random) differently per worker",
+      "It happens automatically without any function",
+      "By sharing a single random state across processes"
+    ],
+    "correctAnswer": "By allowing custom logic using worker_id to seed random number generators (like NumPy or Python random) differently per worker",
+    "topic": "Data Loading",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the primary purpose of `torch.fx.Interpreter`?",
+    "options": [
+      "To interpret Python source code into bytecode",
+      "To execute a `torch.fx.Graph` node by node, allowing custom evaluation semantics, profiling, or interpretation passes",
+      "To translate PyTorch models to JavaScript",
+      "To execute CUDA kernels on CPU"
+    ],
+    "correctAnswer": "To execute a `torch.fx.Graph` node by node, allowing custom evaluation semantics, profiling, or interpretation passes",
+    "topic": "TorchFX",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is torch.compile's `mode` parameter option 'max-autotune' designed to do?",
+    "options": [
+      "Minimize compilation time",
+      "Spend significantly more time during compilation benchmarking various Triton kernel configurations to find the absolute fastest execution speed",
+      "Run the model exclusively on CPU",
+      "Automatically quantize the model to INT8"
+    ],
+    "correctAnswer": "Spend significantly more time during compilation benchmarking various Triton kernel configurations to find the absolute fastest execution speed",
+    "topic": "Compilation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How do activation checkpoints (`torch.utils.checkpoint.checkpoint`) affect computational complexity and memory?",
+    "options": [
+      "Reduces memory by discarding intermediate activations during forward pass and recomputing them during backward pass, increasing total compute time",
+      "Decreases compute time and increases memory",
+      "Has no effect on memory or compute",
+      "Eliminates backpropagation entirely"
+    ],
+    "correctAnswer": "Reduces memory by discarding intermediate activations during forward pass and recomputing them during backward pass, increasing total compute time",
+    "topic": "Autograd",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "What is the significance of the `__torch_function__` protocol in PyTorch?",
+    "options": [
+      "It allows overriding torch API functions for custom tensor-like objects, enabling domain-specific libraries (like sparse tensors or distributed arrays) to mimic PyTorch tensors",
+      "It speeds up Python function execution",
+      "It translates PyTorch functions to C++",
+      "It logs function calls for debugging"
+    ],
+    "correctAnswer": "It allows overriding torch API functions for custom tensor-like objects, enabling domain-specific libraries (like sparse tensors or distributed arrays) to mimic PyTorch tensors",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "PyTorch",
+    "question": "How does `torch.nn.Parameter` interact with `model.parameters()`?",
+    "options": [
+      "It is excluded from `model.parameters()`",
+      "It is automatically discovered and included in `model.parameters()` iterator",
+      "It must be explicitly added to `model.parameters()` list",
+      "It only appears in `model.named_parameters()` if given a specific name"
+    ],
+    "correctAnswer": "It is automatically discovered and included in `model.parameters()` iterator",
+    "topic": "Neural Networks",
+    "difficulty": "Medium",
+    "status": "active"
+  }
+]

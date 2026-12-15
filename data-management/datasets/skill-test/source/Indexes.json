@@ -1,0 +1,1976 @@
+[
+  {
+    "skillName": "Indexes",
+    "question": "What is the primary purpose of a database index?",
+    "options": [
+      "To speed up data retrieval operations",
+      "To encrypt sensitive user data",
+      "To compress the database size",
+      "To automatically back up tables"
+    ],
+    "correctAnswer": "To speed up data retrieval operations",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which data structure is most commonly used for database indexing?",
+    "options": [
+      "B-Tree",
+      "Queue",
+      "Stack",
+      "Linked List"
+    ],
+    "correctAnswer": "B-Tree",
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which SQL command is used to create an index?",
+    "options": [
+      "CREATE INDEX",
+      "MAKE INDEX",
+      "ADD INDEX",
+      "NEW INDEX"
+    ],
+    "correctAnswer": "CREATE INDEX",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What happens to the performance of INSERT and UPDATE statements when many indexes are present on a table?",
+    "options": [
+      "Performance typically decreases",
+      "Performance improves significantly",
+      "Performance remains completely unaffected",
+      "It disables the statements entirely"
+    ],
+    "correctAnswer": "Performance typically decreases",
+    "topic": "Performance Trade-offs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a clustered index?",
+    "options": [
+      "An index that defines the physical order of data rows in a table",
+      "An index stored on a separate physical server",
+      "An index that only contains null values",
+      "A temporary index used during sorting"
+    ],
+    "correctAnswer": "An index that defines the physical order of data rows in a table",
+    "topic": "Clustered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How many clustered indexes can a single database table typically have?",
+    "options": [
+      "One",
+      "Two",
+      "Unlimited",
+      "Zero"
+    ],
+    "correctAnswer": "One",
+    "topic": "Clustered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a non-clustered index?",
+    "options": [
+      "An index structure separate from the data rows that points to the data location",
+      "An index that stores the actual table data",
+      "An index that cannot be searched",
+      "An index that only applies to text files"
+    ],
+    "correctAnswer": "An index structure separate from the data rows that points to the data location",
+    "topic": "Non-Clustered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which constraint automatically creates a unique index on a column?",
+    "options": [
+      "PRIMARY KEY",
+      "FOREIGN KEY",
+      "CHECK",
+      "DEFAULT"
+    ],
+    "correctAnswer": "PRIMARY KEY",
+    "topic": "Constraints",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What does a unique index ensure?",
+    "options": [
+      "All values in the indexed column are distinct",
+      "The table cannot be deleted",
+      "The index size is always zero",
+      "Data is encrypted"
+    ],
+    "correctAnswer": "All values in the indexed column are distinct",
+    "topic": "Unique Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which command is used to remove an index from a database?",
+    "options": [
+      "DROP INDEX",
+      "DELETE INDEX",
+      "REMOVE INDEX",
+      "CLEAR INDEX"
+    ],
+    "correctAnswer": "DROP INDEX",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why might a query NOT use an index even if one exists?",
+    "options": [
+      "The table has very few rows, making a full table scan faster",
+      "The database is turned off",
+      "The index is uppercase",
+      "Indexes only work on weekends"
+    ],
+    "correctAnswer": "The table has very few rows, making a full table scan faster",
+    "topic": "Query Optimizer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a composite index?",
+    "options": [
+      "An index created on two or more columns",
+      "An index made of composite materials",
+      "An index that combines text and images",
+      "An index generated automatically by the OS"
+    ],
+    "correctAnswer": "An index created on two or more columns",
+    "topic": "Composite Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which of the following is a disadvantage of having too many indexes?",
+    "options": [
+      "Increased storage space consumption",
+      "Faster delete operations",
+      "Lower CPU usage",
+      "Simplified database design"
+    ],
+    "correctAnswer": "Increased storage space consumption",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Can a table have multiple non-clustered indexes?",
+    "options": [
+      "Yes",
+      "No",
+      "Only if the table is empty",
+      "Only in specific database engines"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Non-Clustered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What part of the database management system decides whether to use an index for a query?",
+    "options": [
+      "Query Optimizer",
+      "Storage Engine",
+      "Network Protocol",
+      "Backup Daemon"
+    ],
+    "correctAnswer": "Query Optimizer",
+    "topic": "Query Optimizer",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which of these columns is the best candidate for indexing?",
+    "options": [
+      "A foreign key column frequently used in JOIN conditions",
+      "A column containing long blobs of text rarely queried",
+      "A column with only two distinct values (e.g., True/False)",
+      "A column with very high update frequency and no read queries"
+    ],
+    "correctAnswer": "A foreign key column frequently used in JOIN conditions",
+    "topic": "Best Practices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an index scan?",
+    "options": [
+      "Traversing the index tree to find requested data",
+      "Scanning every row in the table",
+      "Checking the index for virus infections",
+      "Defragmenting the index file"
+    ],
+    "correctAnswer": "Traversing the index tree to find requested data",
+    "topic": "Execution Plans",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a full table scan?",
+    "options": [
+      "Reading every row in a table sequentially without using an index",
+      "Reading only the first row of a table",
+      "Using a primary key index to find a row",
+      "Reading the database error logs"
+    ],
+    "correctAnswer": "Reading every row in a table sequentially without using an index",
+    "topic": "Execution Plans",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which index type is best suited for searching text patterns using wildcards like 'Smith%'?",
+    "options": [
+      "B-Tree Index",
+      "Hash Index",
+      "Bitmap Index",
+      "Spatial Index"
+    ],
+    "correctAnswer": "B-Tree Index",
+    "topic": "Index Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What does a hash index use to locate values quickly?",
+    "options": [
+      "A hash function",
+      "A sorted linked list",
+      "A binary search tree",
+      "A sequential scan"
+    ],
+    "correctAnswer": "A hash function",
+    "topic": "Hash Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Can hash indexes support range queries (e.g., WHERE age > 30)?",
+    "options": [
+      "No",
+      "Yes",
+      "Only for integers",
+      "Only for dates"
+    ],
+    "correctAnswer": "No",
+    "topic": "Hash Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a covering index?",
+    "options": [
+      "An index that contains all the columns requested by a query",
+      "An index that covers the entire physical hard drive",
+      "An index that deletes duplicate rows",
+      "An index that encrypts data"
+    ],
+    "correctAnswer": "An index that contains all the columns requested by a query",
+    "topic": "Covering Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is index fragmentation?",
+    "options": [
+      "When logical ordering of index pages does not match physical ordering",
+      "When an index is split across multiple servers",
+      "When an index contains null values",
+      "When index columns are dropped"
+    ],
+    "correctAnswer": "When logical ordering of index pages does not match physical ordering",
+    "topic": "Maintenance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How can index fragmentation typically be resolved?",
+    "options": [
+      "Rebuilding or reorganizing the index",
+      "Deleting the database",
+      "Increasing RAM",
+      "Adding more non-clustered indexes"
+    ],
+    "correctAnswer": "Rebuilding or reorganizing the index",
+    "topic": "Maintenance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a bitmap index primarily used for?",
+    "options": [
+      "Columns with low cardinality (few distinct values)",
+      "Columns with high cardinality (many unique values like UUIDs)",
+      "Storing images and graphics",
+      "Full-text search"
+    ],
+    "correctAnswer": "Columns with low cardinality (few distinct values)",
+    "topic": "Bitmap Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What does 'cardinality' mean in the context of database columns?",
+    "options": [
+      "The number of unique values in a column",
+      "The total number of rows in a table",
+      "The length of a string in bytes",
+      "The number of indexes on a table"
+    ],
+    "correctAnswer": "The number of unique values in a column",
+    "topic": "Cardinality",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which of the following has high cardinality?",
+    "options": [
+      "A Social Security Number (SSN) column",
+      "A Gender column (Male/Female)",
+      "An Active/Inactive status column",
+      "A Yes/No flag column"
+    ],
+    "correctAnswer": "A Social Security Number (SSN) column",
+    "topic": "Cardinality",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a spatial index used for?",
+    "options": [
+      "Geographic and geometric data (maps, coordinates)",
+      "Text documents and search terms",
+      "Financial transactions",
+      "Log files"
+    ],
+    "correctAnswer": "Geographic and geometric data (maps, coordinates)",
+    "topic": "Spatial Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a filtered index (or partial index)?",
+    "options": [
+      "An index created with a WHERE clause to index a subset of rows",
+      "An index that filters out swear words",
+      "An index that only works on weekends",
+      "An index created without any columns"
+    ],
+    "correctAnswer": "An index created with a WHERE clause to index a subset of rows",
+    "topic": "Filtered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an index-organized table (IOT)?",
+    "options": [
+      "A table stored entirely in the structure of its primary key index",
+      "A table without any indexes",
+      "A table ordered randomly",
+      "A temporary holding table"
+    ],
+    "correctAnswer": "A table stored entirely in the structure of its primary key index",
+    "topic": "Index-Organized Tables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which statement about indexes and NULL values is generally true for B-Tree indexes?",
+    "options": [
+      "NULL values are included in B-Tree indexes",
+      "NULL values cause the database to crash",
+      "NULL values are ignored and never indexed",
+      "NULL values are converted to strings"
+    ],
+    "correctAnswer": "NULL values are included in B-Tree indexes",
+    "topic": "Nulls in Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do indexes affect the speed of SELECT statements?",
+    "options": [
+      "They generally make SELECT statements faster",
+      "They slow down SELECT statements",
+      "They have no effect on SELECT statements",
+      "They prevent SELECT statements from executing"
+    ],
+    "correctAnswer": "They generally make SELECT statements faster",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the leaf node of a B-Tree index?",
+    "options": [
+      "The bottom-level nodes containing index keys and pointers to data rows",
+      "The top root node",
+      "An intermediate search node",
+      "The table definition file"
+    ],
+    "correctAnswer": "The bottom-level nodes containing index keys and pointers to data rows",
+    "topic": "B-Tree Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the root node of a B-Tree index?",
+    "options": [
+      "The topmost node of the index tree structure",
+      "The bottom data row",
+      "An unindexed column",
+      "A temporary backup file"
+    ],
+    "correctAnswer": "The topmost node of the index tree structure",
+    "topic": "B-Tree Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which of the following describes an implicit index?",
+    "options": [
+      "An index automatically created by the database for primary keys or unique constraints",
+      "An index created manually by an administrator",
+      "An index that is hidden from the user",
+      "An index that gets deleted automatically every night"
+    ],
+    "correctAnswer": "An index automatically created by the database for primary keys or unique constraints",
+    "topic": "Implicit Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What tool can developers use to inspect how a database executes a query involving indexes?",
+    "options": [
+      "Execution Plan (or Explain Plan)",
+      "Hex Editor",
+      "Text Editor",
+      "Network Packet Analyzer"
+    ],
+    "correctAnswer": "Execution Plan (or Explain Plan)",
+    "topic": "Diagnostics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "If a query searches for a specific ID using an equality operator (=) and an index exists on ID, what search algorithm does a B-Tree use?",
+    "options": [
+      "Binary search",
+      "Linear search",
+      "Random search",
+      "Bubble search"
+    ],
+    "correctAnswer": "Binary search",
+    "topic": "Search Algorithms",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why is sorting data (ORDER BY) potentially faster when an appropriate index exists?",
+    "options": [
+      "The index is already stored in sorted order",
+      "The database sorts the entire hard drive",
+      "Sorting is done by the CPU cache",
+      "Indexes disable sorting"
+    ],
+    "correctAnswer": "The index is already stored in sorted order",
+    "topic": "Sorting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an index hint?",
+    "options": [
+      "A directive given to the query optimizer to force the use of a specific index",
+      "A pop-up tip in the database IDE",
+      "An error message about missing indexes",
+      "A compression setting"
+    ],
+    "correctAnswer": "A directive given to the query optimizer to force the use of a specific index",
+    "topic": "Index Hints",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a clustered index key typically based on in most transactional systems?",
+    "options": [
+      "An auto-incrementing integer or sequential UUID",
+      "A random string of text",
+      "An image file",
+      "A boolean flag"
+    ],
+    "correctAnswer": "An auto-incrementing integer or sequential UUID",
+    "topic": "Clustered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What happens to a non-clustered index when rows in a heap table (no clustered index) are modified?",
+    "options": [
+      "Index pointers to row locations must be updated",
+      "Nothing happens",
+      "The table is dropped",
+      "The database restarts"
+    ],
+    "correctAnswer": "Index pointers to row locations must be updated",
+    "topic": "Non-Clustered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which database object stores statistics about index distribution used by the optimizer?",
+    "options": [
+      "Statistics objects",
+      "Error logs",
+      "User profiles",
+      "Trigger tables"
+    ],
+    "correctAnswer": "Statistics objects",
+    "topic": "Optimizer Statistics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What does a UNIQUE constraint prevent in a table?",
+    "options": [
+      "Duplicate values in the specified column(s)",
+      "Null values in any column",
+      "Table deletion",
+      "Fast queries"
+    ],
+    "correctAnswer": "Duplicate values in the specified column(s)",
+    "topic": "Constraints",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which of the following operations benefits most from a clustered index?",
+    "options": [
+      "Range queries (e.g., BETWEEN x AND y)",
+      "Random updates to unindexed columns",
+      "Bulk inserts",
+      "Full-text searching"
+    ],
+    "correctAnswer": "Range queries (e.g., BETWEEN x AND y)",
+    "topic": "Clustered Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an expression-based index (or functional index)?",
+    "options": [
+      "An index built on the result of a function or expression of columns",
+      "An index that calculates math equations",
+      "An index that only works on numeric data",
+      "An index created with programming code"
+    ],
+    "correctAnswer": "An index built on the result of a function or expression of columns",
+    "topic": "Functional Indexes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Can an index be created on a view in many relational databases?",
+    "options": [
+      "Yes (Indexed Views / Materialized Views)",
+      "No, views cannot have indexes",
+      "Only if the view is empty",
+      "Only in text format"
+    ],
+    "correctAnswer": "Yes (Indexed Views / Materialized Views)",
+    "topic": "Indexed Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why might an administrator drop an unused index?",
+    "options": [
+      "To reduce overhead on INSERT, UPDATE, and DELETE operations and save disk space",
+      "To make SELECT queries slower",
+      "To increase database fragmentation",
+      "To disable foreign keys"
+    ],
+    "correctAnswer": "To reduce overhead on INSERT, UPDATE, and DELETE operations and save disk space",
+    "topic": "Best Practices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What does the term 'B+ Tree' commonly refer to in modern databases?",
+    "options": [
+      "A variation of B-Tree where values/pointers are stored only in leaf nodes",
+      "A tree made of wooden blocks",
+      "A tree that only grows upward",
+      "An index for binary files"
+    ],
+    "correctAnswer": "A variation of B-Tree where values/pointers are stored only in leaf nodes",
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the typical time complexity of a search in a balanced B-Tree index?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(1)"
+    ],
+    "correctAnswer": "O(log n)",
+    "topic": "Time Complexity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which of the following is true about indexes and primary keys?",
+    "options": [
+      "Every primary key is backed by an index",
+      "Indexes cannot be created on primary keys",
+      "Primary keys require no storage",
+      "Primary keys slow down all queries"
+    ],
+    "correctAnswer": "Every primary key is backed by an index",
+    "topic": "Primary Keys",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "In a composite index on columns (A, B, C), which column's values are sorted first?",
+    "options": [
+      "Column A",
+      "Column B",
+      "Column C",
+      "They are not sorted"
+    ],
+    "correctAnswer": "Column A",
+    "topic": "Composite Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Given a composite index on (col1, col2, col3), which of the following queries can effectively utilize this index?",
+    "options": [
+      "WHERE col1 = 5 AND col2 = 10",
+      "WHERE col2 = 10 AND col3 = 20",
+      "WHERE col2 = 10",
+      "WHERE col3 = 20"
+    ],
+    "correctAnswer": "WHERE col1 = 5 AND col2 = 10",
+    "topic": "Leftmost Prefix Rule",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is index page splitting?",
+    "options": [
+      "The process where a full index page is divided into two pages to accommodate new insertions",
+      "Deleting an index in half",
+      "Splitting an index across two different servers",
+      "Corrupting index data structures"
+    ],
+    "correctAnswer": "The process where a full index page is divided into two pages to accommodate new insertions",
+    "topic": "B-Tree Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a primary drawback of frequent index page splits?",
+    "options": [
+      "Increased fragmentation and CPU/IO overhead during writes",
+      "Reduced storage capacity of the hard drive",
+      "Loss of table data",
+      "Inability to run SELECT queries"
+    ],
+    "correctAnswer": "Increased fragmentation and CPU/IO overhead during writes",
+    "topic": "Performance Trade-offs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is fill factor in database indexing?",
+    "options": [
+      "A percentage setting that determines how full index pages should be filled during creation or rebuild",
+      "The percentage of rows containing null values",
+      "The ratio of indexes to tables",
+      "The amount of RAM allocated to cache indexes"
+    ],
+    "correctAnswer": "A percentage setting that determines how full index pages should be filled during creation or rebuild",
+    "topic": "Fill Factor",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why would a DBA set a fill factor of 80% on a high-insert table?",
+    "options": [
+      "To leave free space on index pages, reducing page splits for future insertions",
+      "To save 20% disk space",
+      "To speed up reads by 20%",
+      "To prevent table locks"
+    ],
+    "correctAnswer": "To leave free space on index pages, reducing page splits for future insertions",
+    "topic": "Fill Factor",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a covering index, and why is it efficient?",
+    "options": [
+      "It contains all columns needed by the query, eliminating the need to look up data rows",
+      "It covers the table so no one else can read it",
+      "It compresses the table data automatically",
+      "It prevents deadlocks entirely"
+    ],
+    "correctAnswer": "It contains all columns needed by the query, eliminating the need to look up data rows",
+    "topic": "Covering Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do non-clustered indexes in InnoDB (MySQL) reference data rows?",
+    "options": [
+      "By storing the primary key value of the row",
+      "By storing the exact physical memory address",
+      "By storing a row number (RNO)",
+      "By storing a random hash"
+    ],
+    "correctAnswer": "By storing the primary key value of the row",
+    "topic": "Storage Engines",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do non-clustered indexes in MyISAM or SQL Server (heap tables) typically reference data rows?",
+    "options": [
+      "By storing a physical row locator (RID) or heap address",
+      "By storing the primary key",
+      "By storing a GUID",
+      "By storing the table name"
+    ],
+    "correctAnswer": "By storing a physical row locator (RID) or heap address",
+    "topic": "Storage Engines",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the impact of wrapping an indexed column in a function (e.g., WHERE UPPER(name) = 'JOHN')?",
+    "options": [
+      "It can prevent the query optimizer from using the standard index on 'name'",
+      "It speeds up the index lookup",
+      "It automatically creates a temporary index",
+      "It converts the table to a clustered index"
+    ],
+    "correctAnswer": "It can prevent the query optimizer from using the standard index on 'name'",
+    "topic": "Query Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a filtered index used for in databases like SQL Server?",
+    "options": [
+      "Indexing a subset of rows that meet a specific condition to save space and improve performance",
+      "Filtering out spam data",
+      "Hiding columns from users",
+      "Encrypting filtered records"
+    ],
+    "correctAnswer": "Indexing a subset of rows that meet a specific condition to save space and improve performance",
+    "topic": "Filtered Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Which of the following scenarios is ideal for a filtered index?",
+    "options": [
+      "Indexing only active users where Status = 'Active' in a table where 95% are inactive",
+      "Indexing every row in a small table",
+      "Indexing a column with all unique values",
+      "Indexing a column that is never queried"
+    ],
+    "correctAnswer": "Indexing only active users where Status = 'Active' in a table where 95% are inactive",
+    "topic": "Filtered Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an index intersection?",
+    "options": [
+      "When the database engine uses multiple indexes on the same table for a single query and combines their results",
+      "When two indexes collide and crash",
+      "When a foreign key links two tables",
+      "When an index is split in half"
+    ],
+    "correctAnswer": "When the database engine uses multiple indexes on the same table for a single query and combines their results",
+    "topic": "Execution Plans",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index selectivity'?",
+    "options": [
+      "The measure of how unique the values in an indexed column are relative to the total number of rows",
+      "The choice of which database engine to use",
+      "The physical size of an index file",
+      "The number of queries using an index"
+    ],
+    "correctAnswer": "The measure of how unique the values in an indexed column are relative to the total number of rows",
+    "topic": "Selectivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why is low selectivity index often ignored by the query optimizer?",
+    "options": [
+      "Because a full table scan is faster if a large percentage of rows need to be retrieved",
+      "Because low selectivity indexes take up zero bytes",
+      "Because low selectivity indexes are illegal",
+      "Because it causes immediate deadlocks"
+    ],
+    "correctAnswer": "Because a full table scan is faster if a large percentage of rows need to be retrieved",
+    "topic": "Selectivity",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the difference between reorganizing and rebuilding an index?",
+    "options": [
+      "Reorganizing defragments leaf level with minimal resource usage; rebuilding recreates the entire index from scratch",
+      "Reorganizing deletes the index; rebuilding backs it up",
+      "Rebuilding is done offline only; reorganizing is impossible",
+      "There is no difference"
+    ],
+    "correctAnswer": "Reorganizing defragments leaf level with minimal resource usage; rebuilding recreates the entire index from scratch",
+    "topic": "Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does implicit type conversion (data type mismatch in query) affect index usage?",
+    "options": [
+      "It can prevent index utilization because the database must convert values before comparing",
+      "It speeds up the index lookup",
+      "It automatically optimizes the index",
+      "It has zero impact"
+    ],
+    "correctAnswer": "It can prevent index utilization because the database must convert values before comparing",
+    "topic": "Query Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a hash collision in the context of hash indexes?",
+    "options": [
+      "When two different keys hash to the same hash value or bucket",
+      "When two indexes crash into each other",
+      "When a primary key matches a foreign key",
+      "When the index is successfully loaded into RAM"
+    ],
+    "correctAnswer": "When two different keys hash to the same hash value or bucket",
+    "topic": "Hash Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "In PostgreSQL, what is a GiST index used for?",
+    "options": [
+      "Generalized Search Tree, used for complex data types like geometric shapes and full-text search",
+      "General indexing of standard integers only",
+      "Guaranteed secure transactions",
+      "Global index storage across servers"
+    ],
+    "correctAnswer": "Generalized Search Tree, used for complex data types like geometric shapes and full-text search",
+    "topic": "PostgreSQL Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "In PostgreSQL, what is a GIN index primarily used for?",
+    "options": [
+      "Generalized Inverted Index, excellent for indexing composite data types like arrays, JSONB, and full-text search",
+      "Storing graphical images",
+      "Global index networking",
+      "Getting index numbers"
+    ],
+    "correctAnswer": "Generalized Inverted Index, excellent for indexing composite data types like arrays, JSONB, and full-text search",
+    "topic": "PostgreSQL Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why can leading wildcard searches (e.g., WHERE name LIKE '%son') fail to use a standard B-Tree index?",
+    "options": [
+      "Because the tree is sorted by the beginning of the string, making wildcard prefix matching impossible to index-seek",
+      "Because wildcards are prohibited in SQL",
+      "Because the database server lacks RAM",
+      "Because string length is unlimited"
+    ],
+    "correctAnswer": "Because the tree is sorted by the beginning of the string, making wildcard prefix matching impossible to index-seek",
+    "topic": "Query Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is index-only scan?",
+    "options": [
+      "A query execution plan where all required data is retrieved directly from the index without accessing the table rows",
+      "An error where only indexes exist and no tables remain",
+      "A scan that deletes all indexes",
+      "A maintenance operation"
+    ],
+    "correctAnswer": "A query execution plan where all required data is retrieved directly from the index without accessing the table rows",
+    "topic": "Execution Plans",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a clustered columnstore index?",
+    "options": [
+      "An index that stores data in a column-wise format rather than row-wise, optimized for data warehousing and analytics",
+      "An index that clusters multiple servers together",
+      "An index for storing spreadsheet files",
+      "A temporary index for sorting"
+    ],
+    "correctAnswer": "An index that stores data in a column-wise format rather than row-wise, optimized for data warehousing and analytics",
+    "topic": "Columnstore Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do columnstore indexes differ from traditional B-Tree rowstore indexes?",
+    "options": [
+      "They compress data vertically by columns, drastically improving analytical query performance",
+      "They store rows physically next to each other",
+      "They only work on text columns",
+      "They cannot be updated"
+    ],
+    "correctAnswer": "They compress data vertically by columns, drastically improving analytical query performance",
+    "topic": "Columnstore Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the purpose of updating statistics (e.g., ANALYZE or UPDATE STATISTICS)?",
+    "options": [
+      "To provide the query optimizer with accurate data distribution info for optimal index selection",
+      "To clean up index fragmentation",
+      "To encrypt database statistics",
+      "To delete unused tables"
+    ],
+    "correctAnswer": "To provide the query optimizer with accurate data distribution info for optimal index selection",
+    "topic": "Optimizer Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a covering index INCLUDE clause (in databases like SQL Server)?",
+    "options": [
+      "A feature allowing non-key columns to be added to the leaf level of a non-clustered index without increasing key size",
+      "A way to include entire tables inside an index",
+      "A command to include error logs",
+      "A backup option"
+    ],
+    "correctAnswer": "A feature allowing non-key columns to be added to the leaf level of a non-clustered index without increasing key size",
+    "topic": "Covering Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What happens when you create a unique index on a table that already contains duplicate values in that column?",
+    "options": [
+      "The index creation fails with an error",
+      "Duplicates are automatically deleted",
+      "Duplicates are merged into one",
+      "The database ignores the duplicates and creates the index"
+    ],
+    "correctAnswer": "The index creation fails with an error",
+    "topic": "Unique Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "In a composite index (A, B), how does a query with `WHERE B = 5` behave regarding index usage?",
+    "options": [
+      "It generally cannot use the index effectively because column A is skipped (violates leftmost prefix rule)",
+      "It uses the index at maximum speed",
+      "It automatically promotes B to column A",
+      "It performs an index-only scan"
+    ],
+    "correctAnswer": "It generally cannot use the index effectively because column A is skipped (violates leftmost prefix rule)",
+    "topic": "Leftmost Prefix Rule",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a phantom read in relation to indexing and concurrency?",
+    "options": [
+      "A situation where a query retrieves a different set of rows due to concurrent inserts/deletes, often managed by index locking / gap locks",
+      "A ghost sighting in the server room",
+      "An index that appears and disappears",
+      "A read operation from a deleted index"
+    ],
+    "correctAnswer": "A situation where a query retrieves a different set of rows due to concurrent inserts/deletes, often managed by index locking / gap locks",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is index bloat?",
+    "options": [
+      "Excessive space consumption caused by dead tuples/pages in an index after many updates and deletes",
+      "When an index file becomes too large to fit in the database name",
+      "An error in index syntax",
+      "An automatic indexing feature"
+    ],
+    "correctAnswer": "Excessive space consumption caused by dead tuples/pages in an index after many updates and deletes",
+    "topic": "Maintenance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why can an index on a frequently updated boolean (flag) column be counterproductive?",
+    "options": [
+      "Low cardinality and high write contention make the index overhead outweigh any read benefit",
+      "Booleans cannot be indexed",
+      "It causes infinite loops",
+      "It doubles table size"
+    ],
+    "correctAnswer": "Low cardinality and high write contention make the index overhead outweigh any read benefit",
+    "topic": "Best Practices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the role of the index root node during a search operation?",
+    "options": [
+      "It holds entry-level pointers and threshold keys to guide the search down to intermediate or leaf nodes",
+      "It stores the actual table rows",
+      "It performs write operations",
+      "It tracks transaction logs"
+    ],
+    "correctAnswer": "It holds entry-level pointers and threshold keys to guide the search down to intermediate or leaf nodes",
+    "topic": "B-Tree Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does sorting in a query (`ORDER BY col1, col2`) benefit from a composite index on `(col1, col2)`?",
+    "options": [
+      "The database avoids a separate sort operation because the index is already stored in that exact order",
+      "It forces a full table scan",
+      "It slows down the sort",
+      "It randomizes the output"
+    ],
+    "correctAnswer": "The database avoids a separate sort operation because the index is already stored in that exact order",
+    "topic": "Sorting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a reverse key index?",
+    "options": [
+      "An index that reverses the bytes of the index key before storing it to distribute hot spots across multiple blocks",
+      "An index sorted in Z to A order",
+      "An index that reads backward",
+      "An index for rollback logs"
+    ],
+    "correctAnswer": "An index that reverses the bytes of the index key before storing it to distribute hot spots across multiple blocks",
+    "topic": "Specialized Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What problem does a reverse key index typically solve?",
+    "options": [
+      "Last-page insert contention on sequential keys in high-concurrency OLTP systems",
+      "Index fragmentation caused by updates",
+      "Slow full table scans",
+      "Lack of storage space"
+    ],
+    "correctAnswer": "Last-page insert contention on sequential keys in high-concurrency OLTP systems",
+    "topic": "Specialized Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an index monitor or index usage stats collector?",
+    "options": [
+      "A built-in database feature that tracks how often an index is scanned, sought, or updated",
+      "A tool that monitors server room temperature",
+      "An antivirus for indexes",
+      "A backup scheduler"
+    ],
+    "correctAnswer": "A built-in database feature that tracks how often an index is scanned, sought, or updated",
+    "topic": "Diagnostics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why might a query use a table scan instead of a non-clustered index when selecting 40% of a large table's rows?",
+    "options": [
+      "Random bookmark lookups for 40% of the rows are slower than reading sequential pages in a table scan",
+      "The index is corrupted",
+      "Non-clustered indexes cannot return more than 10 rows",
+      "The database engine is misconfigured"
+    ],
+    "correctAnswer": "Random bookmark lookups for 40% of the rows are slower than reading sequential pages in a table scan",
+    "topic": "Query Optimizer",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the effect of an index on a foreign key column when performing JOIN operations?",
+    "options": [
+      "It significantly speeds up the JOIN by enabling fast lookups from the child table to the parent table",
+      "It prevents JOIN operations from executing",
+      "It doubles the size of the parent table",
+      "It has no performance impact"
+    ],
+    "correctAnswer": "It significantly speeds up the JOIN by enabling fast lookups from the child table to the parent table",
+    "topic": "Foreign Keys & Joins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a multi-version concurrency control (MVCC) interaction with indexes?",
+    "options": [
+      "Indexes may point to multiple versions of rows, requiring the engine to check visibility rules for transactions",
+      "Indexes are disabled during MVCC",
+      "MVCC deletes old indexes automatically",
+      "Indexes store transaction IDs directly"
+    ],
+    "correctAnswer": "Indexes may point to multiple versions of rows, requiring the engine to check visibility rules for transactions",
+    "topic": "MVCC & Indexes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a functional dependency in database schema design regarding indexing?",
+    "options": [
+      "When column B is uniquely determined by column A, making index strategies predictable",
+      "When indexes depend on electricity",
+      "When functions cannot be indexed",
+      "When tables depend on views"
+    ],
+    "correctAnswer": "When column B is uniquely determined by column A, making index strategies predictable",
+    "topic": "Schema Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does index compression affect performance and storage?",
+    "options": [
+      "It reduces disk space and memory footprint while potentially increasing CPU overhead for decompression",
+      "It increases disk space and speeds up writes",
+      "It destroys the index structure",
+      "It converts the index into a heap"
+    ],
+    "correctAnswer": "It reduces disk space and memory footprint while potentially increasing CPU overhead for decompression",
+    "topic": "Index Compression",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a persistent stats sample rate in index statistics maintenance?",
+    "options": [
+      "The percentage of table rows sampled when generating optimizer statistics",
+      "The rate at which indexes are backed up",
+      "The frequency of index defragmentation",
+      "The speed of index scanning"
+    ],
+    "correctAnswer": "The percentage of table rows sampled when generating optimizer statistics",
+    "topic": "Optimizer Statistics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "In a B-Tree index, what is the significance of sibling pointers at the leaf level?",
+    "options": [
+      "They link adjacent leaf pages together, enabling rapid forward and backward range scans without returning to parent nodes",
+      "They link root nodes to the database kernel",
+      "They allow parent nodes to communicate with tables",
+      "They store backup copies of leaf data"
+    ],
+    "correctAnswer": "They link adjacent leaf pages together, enabling rapid forward and backward range scans without returning to parent nodes",
+    "topic": "B-Tree Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Explain how database engines handle 'lock escalation' on heavily updated indexed tables.",
+    "options": [
+      "Many row/key locks on index pages are converted to a single table-level lock to reduce memory overhead",
+      "Locks are escalated to the cloud server",
+      "Indexes are locked out of memory entirely",
+      "Exclusive locks are downgraded to shared locks"
+    ],
+    "correctAnswer": "Many row/key locks on index pages are converted to a single table-level lock to reduce memory overhead",
+    "topic": "Concurrency & Locking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the primary architectural difference between an ISAM (Indexed Sequential Access Method) and a modern B-Tree index?",
+    "options": [
+      "ISAM uses static index structure files with overflow areas for insertions, whereas B-Tree dynamically self-balances",
+      "ISAM is faster for writes",
+      "B-Tree is obsolete compared to ISAM",
+      "ISAM does not support keys"
+    ],
+    "correctAnswer": "ISAM uses static index structure files with overflow areas for insertions, whereas B-Tree dynamically self-balances",
+    "topic": "Advanced Data Structures",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do LSM-Trees (Log-Structured Merge-Trees) handle indexing differently than B-Trees in write-heavy NoSQL databases?",
+    "options": [
+      "LSM-Trees buffer writes in memory (MemTable) and flush sequentially to immutable disk files (SSTables), optimizing write throughput at the cost of read amplification",
+      "LSM-Trees use clustered indexes exclusively",
+      "LSM-Trees do not use memory buffers",
+      "LSM-Trees eliminate index files entirely"
+    ],
+    "correctAnswer": "LSM-Trees buffer writes in memory (MemTable) and flush sequentially to immutable disk files (SSTables), optimizing write throughput at the cost of read amplification",
+    "topic": "LSM-Trees vs B-Trees",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'write amplification' in the context of LSM-Tree storage engines and indexing?",
+    "options": [
+      "The ratio of data bytes written to storage compared to the logical bytes written by the user due to compactions and background writes",
+      "The increase in writing speed when indexes are present",
+      "The duplication of write logs across network nodes",
+      "The overhead of updating B-Tree root nodes"
+    ],
+    "correctAnswer": "The ratio of data bytes written to storage compared to the logical bytes written by the user due to compactions and background writes",
+    "topic": "Storage Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a Bloom filter and how is it used alongside database indexes (especially in LSM-Trees)?",
+    "options": [
+      "A space-efficient probabilistic data structure used to test whether an element is definitely not in a set, avoiding costly disk/index lookups",
+      "An optical filter used in database hardware",
+      "A filter that removes duplicate index keys",
+      "An encryption algorithm for index nodes"
+    ],
+    "correctAnswer": "A space-efficient probabilistic data structure used to test whether an element is definitely not in a set, avoiding costly disk/index lookups",
+    "topic": "Probabilistic Data Structures",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index indirection' in Oracle databases?",
+    "options": [
+      "A mechanism where non-clustered indexes point to a logical rowid or surrogate identifier rather than a direct physical address, protecting indexes from physical row movement",
+      "Redirecting queries to a replica server",
+      "A method of hiding indexes from users",
+      "Routing network packets through an index server"
+    ],
+    "correctAnswer": "A mechanism where non-clustered indexes point to a logical rowid or surrogate identifier rather than a direct physical address, protecting indexes from physical row movement",
+    "topic": "Advanced Database Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does the choice of clustered index key length impact secondary (non-clustered) index size in engines like InnoDB?",
+    "options": [
+      "Since secondary indexes store the clustered index key as their data pointer, a longer clustered key significantly inflates the size of all secondary indexes",
+      "It has no impact on secondary indexes",
+      "It reduces secondary index size",
+      "It converts secondary indexes to hash tables"
+    ],
+    "correctAnswer": "Since secondary indexes store the clustered index key as their data pointer, a longer clustered key significantly inflates the size of all secondary indexes",
+    "topic": "Clustered Index Design",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index skip scan' optimization?",
+    "options": [
+      "An execution method where the optimizer skips the leading column of a composite index if the leading column has low cardinality and the query filters on subsequent columns",
+      "Skipping index maintenance entirely",
+      "Deleting an index during a query",
+      "Ignoring all indexes in the database"
+    ],
+    "correctAnswer": "An execution method where the optimizer skips the leading column of a composite index if the leading column has low cardinality and the query filters on subsequent columns",
+    "topic": "Query Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What are 'gap locks' and 'next-key locks' in InnoDB regarding index ranges?",
+    "options": [
+      "Locks that prevent other transactions from inserting new rows into the gap between index records, preventing phantom reads",
+      "Locks that occur when an index has physical gaps",
+      "Locks applied when rebuilding an index",
+      "Locks that secure the root node of an index"
+    ],
+    "correctAnswer": "Locks that prevent other transactions from inserting new rows into the gap between index records, preventing phantom reads",
+    "topic": "Concurrency Control",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a GiST (Generalized Search Tree) index capable of indexing that standard B-Trees cannot?",
+    "options": [
+      "Arbitrary, overlapping, or hierarchical data types (e.g., bounding boxes, polygons, ranges) using extensible operator classes",
+      "Only simple integers",
+      "Only strings",
+      "Only encrypted text"
+    ],
+    "correctAnswer": "Arbitrary, overlapping, or hierarchical data types (e.g., bounding boxes, polygons, ranges) using extensible operator classes",
+    "topic": "Advanced Index Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Explain the internal mechanics of a R-Tree index.",
+    "options": [
+      "A tree data structure designed for spatial access methods, grouping nearby multi-dimensional objects using minimum bounding boxes (MBBs)",
+      "A tree structure that reverses index keys",
+      "A tree that stores rows in random order",
+      "A tree built exclusively for relational primary keys"
+    ],
+    "correctAnswer": "A tree data structure designed for spatial access methods, grouping nearby multi-dimensional objects using minimum bounding boxes (MBBs)",
+    "topic": "Spatial Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index consolidation' or background compaction in database storage engines?",
+    "options": [
+      "Merging multiple underlying index or SSTable files in the background to reclaim disk space and remove deleted/overwritten entries",
+      "Backing up index files to tape",
+      "Defragmenting RAM caches",
+      "Combining two tables into one"
+    ],
+    "correctAnswer": "Merging multiple underlying index or SSTable files in the background to reclaim disk space and remove deleted/overwritten entries",
+    "topic": "Storage Engine Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do functional dependencies and expression indexes interact with collation settings in databases?",
+    "options": [
+      "Expression indexes must account for string collation rules (e.g., case-sensitivity, accent-sensitivity) to ensure query matching",
+      "Collations have no effect on indexes",
+      "Indexes override collation rules entirely",
+      "Collations only apply to unindexed columns"
+    ],
+    "correctAnswer": "Expression indexes must account for string collation rules (e.g., case-sensitivity, accent-sensitivity) to ensure query matching",
+    "topic": "Collations and Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a 'covering index with included columns' trade-off regarding buffer pool pollution?",
+    "options": [
+      "Adding too many included columns bloats index pages, reducing the number of pages that fit in RAM (buffer pool) and increasing disk I/O",
+      "It increases CPU cache hit rates infinitely",
+      "It prevents buffer pools from operating",
+      "It eliminates all disk I/O"
+    ],
+    "correctAnswer": "Adding too many included columns bloats index pages, reducing the number of pages that fit in RAM (buffer pool) and increasing disk I/O",
+    "topic": "Buffer Pool Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index lookup cost estimation' based on in cost-based query optimizers?",
+    "options": [
+      "Mathematical formulas factoring in B-Tree depth, clustering factor, selectivity, and page fetch I/O cost",
+      "Random guesswork by the database engine",
+      "The physical weight of the server hardware",
+      "The number of lines of SQL code"
+    ],
+    "correctAnswer": "Mathematical formulas factoring in B-Tree depth, clustering factor, selectivity, and page fetch I/O cost",
+    "topic": "Cost-Based Optimizer",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Why can an index on a column with highly skewed data distribution cause suboptimal query plans?",
+    "options": [
+      "If statistics are stale or inadequate, the optimizer may assume uniform distribution and choose an index seek when a table scan is actually cheaper for frequent values",
+      "Skewed data makes indexes invalid",
+      "The database automatically crashes on skewed data",
+      "Indexes cannot be built on skewed data"
+    ],
+    "correctAnswer": "If statistics are stale or inadequate, the optimizer may assume uniform distribution and choose an index seek when a table scan is actually cheaper for frequent values",
+    "topic": "Data Skew",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index pinning' or keeping index nodes in memory?",
+    "options": [
+      "A technique or configuration to lock frequently accessed index root/intermediate pages in the buffer pool to prevent cache eviction",
+      "Physical pins holding CPU chips down",
+      "Encrypting index pages in RAM",
+      "Deleting old index nodes"
+    ],
+    "correctAnswer": "A technique or configuration to lock frequently accessed index root/intermediate pages in the buffer pool to prevent cache eviction",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a 'partial sort' optimization made possible by B-Tree index ordering?",
+    "options": [
+      "Leveraging index order to return sorted rows with LIMIT/TOP clauses without performing a full sort across all matching rows",
+      "Sorting only half of the table",
+      "Randomizing row order",
+      "Skipping the ORDER BY clause"
+    ],
+    "correctAnswer": "Leveraging index order to return sorted rows with LIMIT/TOP clauses without performing a full sort across all matching rows",
+    "topic": "Query Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does optimistic concurrency control (OCC) handle index validation during transaction commit?",
+    "options": [
+      "It checks whether any index keys read or written during the transaction were modified by another concurrent transaction",
+      "It locks all index pages permanently",
+      "It ignores index modifications",
+      "It restarts the database server"
+    ],
+    "correctAnswer": "It checks whether any index keys read or written during the transaction were modified by another concurrent transaction",
+    "topic": "OCC & Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an 'index organized table' (IOT) secondary index design challenge?",
+    "options": [
+      "Secondary indexes must reference logical physical identifiers or primary key chains, making secondary lookups potentially require traversing two index structures",
+      "IOTs cannot have secondary indexes",
+      "Secondary indexes are stored on external hard drives",
+      "Secondary indexes become clustered automatically"
+    ],
+    "correctAnswer": "Secondary indexes must reference logical physical identifiers or primary key chains, making secondary lookups potentially require traversing two index structures",
+    "topic": "Index-Organized Tables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a 'hash join' and how does it relate to indexes?",
+    "options": [
+      "A join algorithm that builds an in-memory hash table from one relation and probes it with another, operating independently of pre-existing indexes",
+      "A join that requires every column to be indexed",
+      "A join performed entirely via B-Tree index seeks",
+      "A cryptographic join method"
+    ],
+    "correctAnswer": "A join algorithm that builds an in-memory hash table from one relation and probes it with another, operating independently of pre-existing indexes",
+    "topic": "Join Algorithms",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the role of a 'bitmap join index' in data warehousing?",
+    "options": [
+      "An index that stores the bitmap of a dimension table's column keyed by the fact table's foreign key, pre-joining tables for aggregation queries",
+      "An index for storing JPEG images",
+      "A bitmap of table row IDs",
+      "An index that joins two database servers"
+    ],
+    "correctAnswer": "An index that stores the bitmap of a dimension table's column keyed by the fact table's foreign key, pre-joining tables for aggregation queries",
+    "topic": "Bitmap Join Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do concurrent B-Tree latch-crabbing (lock coupling) algorithms maintain thread safety during tree traversal?",
+    "options": [
+      "A thread acquires a child latch before releasing the parent latch, ensuring safe concurrent traversal without structural corruption",
+      "Threads lock the entire table during traversal",
+      "Latches are completely disabled for performance",
+      "Parent latches are released before child latches are checked"
+    ],
+    "correctAnswer": "A thread acquires a child latch before releasing the parent latch, ensuring safe concurrent traversal without structural corruption",
+    "topic": "Concurrency & Latching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a 'forwarding stub' or 'row forwarding' in heap tables with non-clustered indexes when a row grows in size?",
+    "options": [
+      "When an updated row no longer fits in its page, it leaves a forwarding pointer (stub) at the original location so non-clustered index RIDs remain valid",
+      "The index is deleted and recreated",
+      "The row is moved to the top of the table",
+      "The table schema is altered"
+    ],
+    "correctAnswer": "When an updated row no longer fits in its page, it leaves a forwarding pointer (stub) at the original location so non-clustered index RIDs remain valid",
+    "topic": "Heap Table Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the impact of high index depth (B-Tree height) on query performance?",
+    "options": [
+      "Greater tree height requires more disk page reads (I/O operations) to traverse from root to leaf, increasing lookup latency",
+      "It speeds up index lookups exponentially",
+      "It has zero impact on performance",
+      "It converts the B-Tree into a hash index"
+    ],
+    "correctAnswer": "Greater tree height requires more disk page reads (I/O operations) to traverse from root to leaf, increasing lookup latency",
+    "topic": "B-Tree Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index-based nested loops join' optimization?",
+    "options": [
+      "A join strategy where for each row found in the outer table, an index lookup (seek) is performed on the inner table",
+      "Nested loops that sort index files",
+      "A join that avoids all indexes",
+      "Looping through all table rows sequentially"
+    ],
+    "correctAnswer": "A join strategy where for each row found in the outer table, an index lookup (seek) is performed on the inner table",
+    "topic": "Join Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do BRIN (Block Range Index) indexes work in PostgreSQL?",
+    "options": [
+      "They store minimum and maximum summary values for contiguous ranges of physical disk blocks, highly efficient for naturally ordered massive tables",
+      "They index every individual row in the database",
+      "They store hash values of table names",
+      "They index binary files exclusively"
+    ],
+    "correctAnswer": "They store minimum and maximum summary values for contiguous ranges of physical disk blocks, highly efficient for naturally ordered massive tables",
+    "topic": "PostgreSQL BRIN",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a 'covering index write penalty'?",
+    "options": [
+      "The increased cost of maintaining additional included columns in every non-clustered index leaf node during DML operations",
+      "The fee charged by database vendors for covering indexes",
+      "The time required to run index backups",
+      "The memory cost of caching root nodes"
+    ],
+    "correctAnswer": "The increased cost of maintaining additional included columns in every non-clustered index leaf node during DML operations",
+    "topic": "Performance Trade-offs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the role of 'differential files' in columnar/index storage systems?",
+    "options": [
+      "A temporary write buffer capturing inserts and updates before they are merged into compressed read-optimized index structures",
+      "Files that store database error differences",
+      "Backup differential logs",
+      "Files containing index deletion lists"
+    ],
+    "correctAnswer": "A temporary write buffer capturing inserts and updates before they are merged into compressed read-optimized index structures",
+    "topic": "Columnar Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does an optimizer handle 'OR' conditions across different columns when deciding index usage?",
+    "options": [
+      "It may use index union (concatenation) operations if separate indexes exist on each column, or fall back to a full table scan",
+      "It always crashes the query",
+      "It automatically creates a composite index",
+      "It ignores all indexes"
+    ],
+    "correctAnswer": "It may use index union (concatenation) operations if separate indexes exist on each column, or fall back to a full table scan",
+    "topic": "Query Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index prefix compression' (prefix truncation) in B-Tree indexes?",
+    "options": [
+      "Compressing index keys by prefix-sharing common leading bytes across consecutive keys on the same page to save space",
+      "Shortening table names in index files",
+      "Deleting index prefixes",
+      "Compressing the entire database file"
+    ],
+    "correctAnswer": "Compressing index keys by prefix-sharing common leading bytes across consecutive keys on the same page to save space",
+    "topic": "Index Compression",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the underlying algorithmic challenge when indexing high-dimensional vector data for AI/similarity search (e.g., HNSW)?",
+    "options": [
+      "The 'curse of dimensionality' where exact nearest-neighbor search degrades to linear scans, requiring approximate nearest neighbor (ANN) graph indexes",
+      "Lack of integer support",
+      "Excessive disk fragmentation",
+      "B-Tree height limitations"
+    ],
+    "correctAnswer": "The 'curse of dimensionality' where exact nearest-neighbor search degrades to linear scans, requiring approximate nearest neighbor (ANN) graph indexes",
+    "topic": "Vector Indexes (HNSW)",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Explain how HNSW (Hierarchical Navigable Small World) graph indexes facilitate fast vector similarity search.",
+    "options": [
+      "By constructing multi-layer proximity graphs where top layers allow rapid long-range navigation and bottom layers provide fine-grained local search",
+      "By organizing vectors into a strict B-Tree structure",
+      "By hashing vector coordinates into buckets",
+      "By scanning every vector sequentially in RAM"
+    ],
+    "correctAnswer": "By constructing multi-layer proximity graphs where top layers allow rapid long-range navigation and bottom layers provide fine-grained local search",
+    "topic": "Vector Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index merge collision resolution' in database engines supporting index intersection?",
+    "options": [
+      "Intersecting sorted Row ID lists retrieved from multiple indexes using efficient bitmap or merge-sort algorithms",
+      "Resolving deadlocks between two index rebuild tasks",
+      "Merging two distinct database tables",
+      "Resolving hash collisions in hash indexes"
+    ],
+    "correctAnswer": "Intersecting sorted Row ID lists retrieved from multiple indexes using efficient bitmap or merge-sort algorithms",
+    "topic": "Execution Plans",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does an inverted index handle tokenization and stemming during full-text search indexing?",
+    "options": [
+      "It breaks text streams into individual tokens (words), normalizes them via stemming/lemmatization, and maps each term to posting lists of document IDs",
+      "It stores raw documents as binary large objects",
+      "It indexes tables row by row using clustered keys",
+      "It compresses text into fixed-size hash codes"
+    ],
+    "correctAnswer": "It breaks text streams into individual tokens (words), normalizes them via stemming/lemmatization, and maps each term to posting lists of document IDs",
+    "topic": "Full-Text Search",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a 'posting list' in an inverted index structure?",
+    "options": [
+      "A list of document/row identifiers and positions where a specific search term occurs",
+      "A log of index modification statements",
+      "A list of table columns awaiting indexing",
+      "A network routing table for database queries"
+    ],
+    "correctAnswer": "A list of document/row identifiers and positions where a specific search term occurs",
+    "topic": "Inverted Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the primary trade-off of using synchronous index updates in distributed databases (e.g., two-phase commit across shards)?",
+    "options": [
+      "High write latency and reduced availability due to distributed locking and consensus overhead across index partitions",
+      "Zero data consistency",
+      "Instantaneous write performance",
+      "Elimination of network traffic"
+    ],
+    "correctAnswer": "High write latency and reduced availability due to distributed locking and consensus overhead across index partitions",
+    "topic": "Distributed Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is an asynchronous global index in distributed sharded databases?",
+    "options": [
+      "An index spanning all shards updated asynchronously via eventual consistency mechanisms, risking temporary stale reads",
+      "An index that updates only at midnight",
+      "An index stored on the client machine",
+      "An index without any consistency guarantees"
+    ],
+    "correctAnswer": "An index spanning all shards updated asynchronously via eventual consistency mechanisms, risking temporary stale reads",
+    "topic": "Distributed Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does query re-writing affect indexed view utilization?",
+    "options": [
+      "The optimizer transparently rewrites standard user queries to target pre-computed indexed views if cost-effective",
+      "It rewrites SQL syntax into errors",
+      "It disables all underlying table indexes",
+      "It converts indexes into heaps"
+    ],
+    "correctAnswer": "The optimizer transparently rewrites standard user queries to target pre-computed indexed views if cost-effective",
+    "topic": "Indexed Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index garbage collection' in storage engines using MVCC?",
+    "options": [
+      "Background processes that sweep index pages to remove dead index entries pointing to expired row versions no longer needed by any active transaction",
+      "Deleting entire indexes that are old",
+      "Clearing database error logs",
+      "Defragmenting physical hard drives"
+    ],
+    "correctAnswer": "Background processes that sweep index pages to remove dead index entries pointing to expired row versions no longer needed by any active transaction",
+    "topic": "MVCC Maintenance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the impact of user-defined functions (UDFs) within index expressions on query performance?",
+    "options": [
+      "Non-deterministic or complex UDFs prevent the optimizer from evaluating expression indexes effectively, often causing full table scans",
+      "They guarantee sub-millisecond query execution",
+      "They automatically optimize index structures",
+      "They convert queries into hash joins"
+    ],
+    "correctAnswer": "Non-deterministic or complex UDFs prevent the optimizer from evaluating expression indexes effectively, often causing full table scans",
+    "topic": "Functional Indexes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "Explain 'index scan vs. index seek' in terms of disk page traversal cost.",
+    "options": [
+      "An index seek navigates directly down the B-Tree branches for specific keys, while an index scan traverses leaf-level sibling pages sequentially",
+      "An index scan is always faster than an index seek",
+      "An index seek reads every row in the table",
+      "There is no difference in traversal cost"
+    ],
+    "correctAnswer": "An index seek navigates directly down the B-Tree branches for specific keys, while an index scan traverses leaf-level sibling pages sequentially",
+    "topic": "Execution Plans",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is a 'clustered columnstore delete bitmap'?",
+    "options": [
+      "A bitmap structure tracking which rows in a compressed columnstore rowgroup have been deleted, avoiding immediate physical data rewriting",
+      "A map of deleted index files",
+      "An error log for columnstore tables",
+      "A backup bitmap of table schemas"
+    ],
+    "correctAnswer": "A bitmap structure tracking which rows in a compressed columnstore rowgroup have been deleted, avoiding immediate physical data rewriting",
+    "topic": "Columnstore Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How do database engines handle 'index corruption' recovery without losing data?",
+    "options": [
+      "Dropping and rebuilding the corrupted non-clustered index from the base table data, or restoring clustered indexes from transaction logs/backups",
+      "Restarting the computer",
+      "Running a virus scan",
+      "Running a SELECT query"
+    ],
+    "correctAnswer": "Dropping and rebuilding the corrupted non-clustered index from the base table data, or restoring clustered indexes from transaction logs/backups",
+    "topic": "Disaster Recovery",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is 'index hint deadlock' or optimization failure?",
+    "options": [
+      "When forced index hints compel the optimizer to use a suboptimal index, leading to poor plans or execution stalls",
+      "A lock on index creation",
+      "A network timeout during indexing",
+      "A hardware failure in RAM"
+    ],
+    "correctAnswer": "When forced index hints compel the optimizer to use a suboptimal index, leading to poor plans or execution stalls",
+    "topic": "Index Hints",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the structural characteristic of a Patricia Trie (Radix Tree) used in specialized string indexing?",
+    "options": [
+      "A space-optimized trie where nodes that are the only children are merged with their parents, highly efficient for prefix and pattern matching",
+      "A balanced B-Tree for integers",
+      "A hash-based index structure",
+      "An inverted index for documents"
+    ],
+    "correctAnswer": "A space-optimized trie where nodes that are the only children are merged with their parents, highly efficient for prefix and pattern matching",
+    "topic": "Advanced String Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "How does 'parallel index build' utilize multi-core CPU architectures?",
+    "options": [
+      "By partitioning index sorting and page generation tasks across multiple worker threads simultaneously before merging",
+      "By running multiple identical queries",
+      "By splitting database storage across servers",
+      "By duplicating table rows"
+    ],
+    "correctAnswer": "By partitioning index sorting and page generation tasks across multiple worker threads simultaneously before merging",
+    "topic": "Parallel Processing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Indexes",
+    "question": "What is the theoretical implication of the 'Aleph Null' or balancing invariant in self-balancing search trees?",
+    "options": [
+      "Maintaining strict height balance guarantees logarithmic search and update time bounds regardless of insertion order",
+      "It ensures indexes never take up disk space",
+      "It allows O(1) table scans",
+      "It eliminates the need for primary keys"
+    ],
+    "correctAnswer": "Maintaining strict height balance guarantees logarithmic search and update time bounds regardless of insertion order",
+    "topic": "Tree Theory",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

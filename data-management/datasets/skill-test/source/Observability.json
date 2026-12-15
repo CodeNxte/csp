@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Observability",
+    "question": "Which of the following are traditionally considered the three pillars of observability?",
+    "options": [
+      "Metrics, Logs, and Traces",
+      "CPU, Memory, and Disk",
+      "Requests, Latency, and Errors",
+      "Alerts, Dashboards, and Reports"
+    ],
+    "correctAnswer": "Metrics, Logs, and Traces",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What does a log event typically represent?",
+    "options": [
+      "A timestamped record of a discrete event that happened",
+      "A continuous numerical measurement over time",
+      "The end-to-end journey of a request across services",
+      "A predefined threshold breach notification"
+    ],
+    "correctAnswer": "A timestamped record of a discrete event that happened",
+    "topic": "Logs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is a metric in the context of observability?",
+    "options": [
+      "A numerical value measured over intervals of time",
+      "A block of text detailing an error message",
+      "A unique identifier for a user session",
+      "A distributed trace span ID"
+    ],
+    "correctAnswer": "A numerical value measured over intervals of time",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the primary purpose of a distributed trace?",
+    "options": [
+      "To track the path of a request as it flows through multiple services",
+      "To monitor CPU utilization of a single server",
+      "To store application debug logs centrally",
+      "To automatically restart crashed containers"
+    ],
+    "correctAnswer": "To track the path of a request as it flows through multiple services",
+    "topic": "Traces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What does the acronym APM stand for?",
+    "options": [
+      "Application Performance Monitoring",
+      "Automated Policy Management",
+      "Advanced Packet Metering",
+      "Application Provisioning Mechanism"
+    ],
+    "correctAnswer": "Application Performance Monitoring",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "Which term describes the ability to infer the internal state of a system based solely on its external outputs?",
+    "options": [
+      "Observability",
+      "Scalability",
+      "Resilience",
+      "Redundancy"
+    ],
+    "correctAnswer": "Observability",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is a dashboard in monitoring and observability tools used for?",
+    "options": [
+      "Visualizing metrics and system health at a glance",
+      "Writing and compiling microservice source code",
+      "Deploying infrastructure updates to production",
+      "Managing user authentication credentials"
+    ],
+    "correctAnswer": "Visualizing metrics and system health at a glance",
+    "topic": "Visualization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the main function of an alerting system?",
+    "options": [
+      "To notify operators when a metric crosses a specific threshold or anomaly is detected",
+      "To automatically rewrite buggy code in production",
+      "To compress old log files for long-term storage",
+      "To load-test web applications before launch"
+    ],
+    "correctAnswer": "To notify operators when a metric crosses a specific threshold or anomaly is detected",
+    "topic": "Alerting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "Which data format is commonly used to send structured logs?",
+    "options": [
+      "JSON",
+      "HTML",
+      "PNG",
+      "CSV"
+    ],
+    "correctAnswer": "JSON",
+    "topic": "Logs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What does a counter metric typically do?",
+    "options": [
+      "Only increases monotonically over time (except upon restarts)",
+      "Fluctuates up and down freely like current memory usage",
+      "Measures the duration of a specific function call",
+      "Stores text strings for auditing purposes"
+    ],
+    "correctAnswer": "Only increases monotonically over time (except upon restarts)",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is a gauge metric used to represent?",
+    "options": [
+      "A value that can go up and down, such as current temperature or active connections",
+      "A running total that only increments",
+      "The execution time of a specific API endpoint",
+      "An immutable audit trail of security events"
+    ],
+    "correctAnswer": "A value that can go up and down, such as current temperature or active connections",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is an agent in the context of observability collection?",
+    "options": [
+      "A lightweight daemon running on hosts to collect and forward telemetry data",
+      "A human engineer on-call during the weekend",
+      "A customer browsing the e-commerce website",
+      "A firewall rule blocking malicious traffic"
+    ],
+    "correctAnswer": "A lightweight daemon running on hosts to collect and forward telemetry data",
+    "topic": "Collection",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "Which of the following is an open-source standard for collecting metrics, logs, and traces?",
+    "options": [
+      "OpenTelemetry",
+      "OpenSSH",
+      "OpenSSL",
+      "OpenVPN"
+    ],
+    "correctAnswer": "OpenTelemetry",
+    "topic": "Standards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What does 'cardinality' refer to in time-series metrics?",
+    "options": [
+      "The uniqueness of values in a set of metric labels or dimensions",
+      "The total number of servers in a cluster",
+      "The frequency at which metrics are scraped",
+      "The retention period of log data"
+    ],
+    "correctAnswer": "The uniqueness of values in a set of metric labels or dimensions",
+    "topic": "Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "Why are timestamps important in log aggregation?",
+    "options": [
+      "To correctly order events chronologically across distributed systems",
+      "To encrypt log payloads during transit",
+      "To reduce the overall file size of the log",
+      "To determine which user triggered the event"
+    ],
+    "correctAnswer": "To correctly order events chronologically across distributed systems",
+    "topic": "Logs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is a span in distributed tracing?",
+    "options": [
+      "A single continuous unit of work representing a timed operation within a trace",
+      "The entire lifecycle of a user request from gateway to database",
+      "The physical network cable connecting two server racks",
+      "The time gap between two consecutive log entries"
+    ],
+    "correctAnswer": "A single continuous unit of work representing a timed operation within a trace",
+    "topic": "Traces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "In OpenTelemetry, what is the purpose of a Trace Context (such as W3C Trace Context)?",
+    "options": [
+      "To propagate correlation IDs across process and network boundaries",
+      "To encrypt log data before sending it to storage",
+      "To define retention policies for time-series databases",
+      "To automatically generate dashboard templates"
+    ],
+    "correctAnswer": "To propagate correlation IDs across process and network boundaries",
+    "topic": "Traces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the primary risk of high-cardinality labels in time-series metric databases?",
+    "options": [
+      "Exponential growth in index size and memory consumption",
+      "Increased network latency during log shipping",
+      "Loss of distributed trace context propagation",
+      "Inability to use structured JSON logging formats"
+    ],
+    "correctAnswer": "Exponential growth in index size and memory consumption",
+    "topic": "Metrics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the difference between a pull-based (scraping) and push-based metric collection model?",
+    "options": [
+      "Pull models have the monitoring server fetch metrics from targets; push models have targets send metrics to a collector",
+      "Pull models only work for logs; push models only work for traces",
+      "Pull models require agents on every node; push models are completely agentless",
+      "There is no functional difference in modern architectures"
+    ],
+    "correctAnswer": "Pull models have the monitoring server fetch metrics from targets; push models have targets send metrics to a collector",
+    "topic": "Collection",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What does an SLO (Service Level Objective) define?",
+    "options": [
+      "A target reliability or performance level for a service, agreed upon by stakeholders",
+      "The absolute maximum capacity a server can handle before crashing",
+      "The legal penalty for breaching a customer contract",
+      "The minimum number of engineers required on an on-call rotation"
+    ],
+    "correctAnswer": "A target reliability or performance level for a service, agreed upon by stakeholders",
+    "topic": "SLOs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is an Error Budget in Site Reliability Engineering (SRE)?",
+    "options": [
+      "The allowable amount of unreliability or downtime a service can experience over a period",
+      "The financial cost allocated for purchasing monitoring software licenses",
+      "The number of unhandled exceptions permitted in the codebase per release",
+      "The amount of time developers spend debugging production errors"
+    ],
+    "correctAnswer": "The allowable amount of unreliability or downtime a service can experience over a period",
+    "topic": "SLOs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "How do histograms differ from simple counters in metrics collection?",
+    "options": [
+      "Histograms track distributions of values (like latency buckets), whereas counters track single cumulative values",
+      "Histograms only measure CPU load, while counters measure memory",
+      "Histograms require push-based protocols, while counters use pull-based",
+      "Histograms do not support labels or dimensions"
+    ],
+    "correctAnswer": "Histograms track distributions of values (like latency buckets), whereas counters track single cumulative values",
+    "topic": "Metrics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is log parsing/normalization?",
+    "options": [
+      "Extracting unstructured text fields into structured key-value pairs for easier querying",
+      "Translating logs from one human language to another",
+      "Deleting logs older than 30 days to save disk space",
+      "Encrypting log files at rest using AES-256"
+    ],
+    "correctAnswer": "Extracting unstructured text fields into structured key-value pairs for easier querying",
+    "topic": "Logs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is head-based sampling in distributed tracing?",
+    "options": [
+      "Deciding whether to record a trace at the very beginning of the request lifecycle",
+      "Sampling traces only when an error occurs at the end of execution",
+      "Randomly discarding 90% of log files to save bandwidth",
+      "Aggregating traces based on the IP address of the client"
+    ],
+    "correctAnswer": "Deciding whether to record a trace at the very beginning of the request lifecycle",
+    "topic": "Traces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is tail-based sampling in distributed tracing?",
+    "options": [
+      "Making the sampling decision after the entire trace has completed, allowing capture of errors or slow requests",
+      "Discarding all spans except the last database query in a chain",
+      "Sampling traces only from the database layer upward",
+      "Using machine learning to predict future CPU bottlenecks"
+    ],
+    "correctAnswer": "Making the sampling decision after the entire trace has completed, allowing capture of errors or slow requests",
+    "topic": "Traces",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the primary benefit of correlation across observability pillars?",
+    "options": [
+      "Allowing engineers to jump from a metric anomaly to related logs and traces for rapid root cause analysis",
+      "Reducing the total storage volume required for telemetry data",
+      "Eliminating the need for automated alerting rules",
+      "Automatically fixing bugs found in microservices"
+    ],
+    "correctAnswer": "Allowing engineers to jump from a metric anomaly to related logs and traces for rapid root cause analysis",
+    "topic": "Correlation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is an SLA (Service Level Agreement)?",
+    "options": [
+      "A business contract with customers defining penalties if service level objectives are not met",
+      "An internal engineering guideline for writing unit tests",
+      "A technical specification for OpenTelemetry collectors",
+      "A protocol for secure log transmission over TLS"
+    ],
+    "correctAnswer": "A business contract with customers defining penalties if service level objectives are not met",
+    "topic": "SLOs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What does RED methodology (Rate, Errors, Duration) focus on primarily?",
+    "options": [
+      "Microservices and request-driven services",
+      "Batch processing and offline data pipelines",
+      "Hardware disk health and motherboard temperatures",
+      "Network switch packet drops and bandwidth utilization"
+    ],
+    "correctAnswer": "Microservices and request-driven services",
+    "topic": "Methodologies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What does USE methodology (Utilization, Saturation, Errors) focus on primarily?",
+    "options": [
+      "Resources (hardware, infrastructure, capacity)",
+      "End-user request latency and throughput",
+      "Distributed trace span propagation",
+      "Log aggregation and regex parsing rules"
+    ],
+    "correctAnswer": "Resources (hardware, infrastructure, capacity)",
+    "topic": "Methodologies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is metric roll-up or downsampling?",
+    "options": [
+      "Aggregating high-resolution time-series data into lower-resolution summaries over longer time windows to save storage",
+      "Increasing the scraping frequency of metrics during peak traffic hours",
+      "Converting counter metrics into gauge metrics automatically",
+      "Multiplying metric values by a constant factor for scaling"
+    ],
+    "correctAnswer": "Aggregating high-resolution time-series data into lower-resolution summaries over longer time windows to save storage",
+    "topic": "Metrics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "In OpenTelemetry, what is the role of the Collector?",
+    "options": [
+      "A vendor-agnostic proxy that receives, processes, and exports telemetry data to various backends",
+      "A proprietary database designed exclusively for storing logs",
+      "An automated script that deploys agents to Kubernetes pods",
+      "A UI dashboard builder for visualizing traces"
+    ],
+    "correctAnswer": "A vendor-agnostic proxy that receives, processes, and exports telemetry data to various backends",
+    "topic": "Collection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "How does context propagation function across asynchronous boundaries in distributed tracing?",
+    "options": [
+      "By capturing the execution context (trace ID, span ID) at task creation and injecting it into the async task payload to be restored upon execution",
+      "By relying solely on the local thread ID which remains constant across thread pools",
+      "By querying a centralized database every time an async promise is resolved",
+      "By increasing the log level to DEBUG during asynchronous operations"
+    ],
+    "correctAnswer": "By capturing the execution context (trace ID, span ID) at task creation and injecting it into the async task payload to be restored upon execution",
+    "topic": "Traces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is an exemplars feature in metrics systems?",
+    "options": [
+      "A link connecting a specific metric data point (such as a spike in latency or error rate) to a representative trace ID",
+      "A mathematical proof that an alerting rule will never generate false positives",
+      "A master template for building executive dashboards",
+      "An automated test suite for validating log parsing regex"
+    ],
+    "correctAnswer": "A link connecting a specific metric data point (such as a spike in latency or error rate) to a representative trace ID",
+    "topic": "Correlation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "Why can calculating high-percentile latency (e.g., p99) over pre-aggregated metrics lead to inaccuracy?",
+    "options": [
+      "Because percentiles cannot be accurately combined across multiple time series or nodes without raw distribution data (like histograms)",
+      "Because p99 latency only applies to counter metrics, not gauges",
+      "Because time-series databases compress p99 values into negative integers",
+      "Because high percentiles are unaffected by network jitter"
+    ],
+    "correctAnswer": "Because percentiles cannot be accurately combined across multiple time series or nodes without raw distribution data (like histograms)",
+    "topic": "Metrics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is a major architectural challenge when implementing tail-based sampling in large-scale distributed systems?",
+    "options": [
+      "Spans belonging to the same trace must be routed to the same collector instance, requiring intelligent load balancing or collector-to-collector coordination",
+      "Tail-based sampling requires all logs to be encrypted with asymmetric keys",
+      "It eliminates the ability to collect CPU and memory metrics",
+      "It reduces log retention to less than one hour globally"
+    ],
+    "correctAnswer": "Spans belonging to the same trace must be routed to the same collector instance, requiring intelligent load balancing or collector-to-collector coordination",
+    "topic": "Traces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the purpose of Prometheus's 'rate()' function versus 'increase()'",
+    "options": [
+      "'rate()' calculates the per-second average rate of counter increase over a time window, while 'increase()' calculates the total absolute increase over that window",
+      "'rate()' only works on gauges, while 'increase()' only works on histograms",
+      "'rate()' extrapolates missing data points, whereas 'increase()' deletes them",
+      "There is no difference; they are aliases for the same operation"
+    ],
+    "correctAnswer": "'rate()' calculates the per-second average rate of counter increase over a time window, while 'increase()' calculates the total absolute increase over that window",
+    "topic": "Metrics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "How do eBPF (Extended Berkeley Packet Filter) programs revolutionize infrastructure observability?",
+    "options": [
+      "By safely running sandboxed programs in the Linux kernel kernel space to collect metrics, logs, and traces without modifying application code",
+      "By replacing TCP/IP networking protocols with proprietary telemetry streams",
+      "By automatically writing unit tests for compiled C binaries",
+      "By compressing log files on disk using hardware acceleration"
+    ],
+    "correctAnswer": "By safely running sandboxed programs in the Linux kernel kernel space to collect metrics, logs, and traces without modifying application code",
+    "topic": "Instrumentation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is 'blackbox' monitoring compared to 'whitebox' monitoring?",
+    "options": [
+      "Blackbox monitoring tests system behavior from the outside (e.g., synthetic probing), while whitebox monitoring inspects internal metrics and logs",
+      "Blackbox monitoring only works for encrypted traffic; whitebox is for plaintext",
+      "Blackbox monitoring is done by machines; whitebox is done manually by humans",
+      "Blackbox monitoring requires full source code access"
+    ],
+    "correctAnswer": "Blackbox monitoring tests system behavior from the outside (e.g., synthetic probing), while whitebox monitoring inspects internal metrics and logs",
+    "topic": "Methodologies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is cardinality explosion mitigation through metric relabeling?",
+    "options": [
+      "Dropping, aggregating, or hashing high-cardinality label values (like user IDs or UUIDs) before they are stored in the time-series database",
+      "Increasing the RAM allocation of the Prometheus server indefinitely",
+      "Converting all metrics into unstructured text logs",
+      "Disabling all alerting rules containing regex expressions"
+    ],
+    "correctAnswer": "Dropping, aggregating, or hashing high-cardinality label values (like user IDs or UUIDs) before they are stored in the time-series database",
+    "topic": "Metrics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the significance of span links in OpenTelemetry distributed tracing?",
+    "options": [
+      "To relate a span to one or more causal parent spans that are not direct hierarchical ancestors (e.g., batch processing or fan-in/fan-out scenarios)",
+      "To create a physical hyperlink in HTML log outputs",
+      "To link metric alerts directly to pagerduty notifications",
+      "To establish database foreign key constraints for traces"
+    ],
+    "correctAnswer": "To relate a span to one or more causal parent spans that are not direct hierarchical ancestors (e.g., batch processing or fan-in/fan-out scenarios)",
+    "topic": "Traces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "In log management, what is the trade-off between index-based search and scan-based search (e.g., grep-based object storage query engines like S3Select/Athena)?",
+    "options": [
+      "Index-based search offers fast query performance at high storage/indexing cost; scan-based search minimizes storage costs but incurs higher query latency",
+      "Index-based search only supports numerical logs, while scan-based search supports JSON",
+      "Scan-based search requires pre-parsed schemas, whereas index-based does not",
+      "There are no performance differences at petabyte scale"
+    ],
+    "correctAnswer": "Index-based search offers fast query performance at high storage/indexing cost; scan-based search minimizes storage costs but incurs higher query latency",
+    "topic": "Logs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "How does distributed context propagation handle security concerns regarding untrusted incoming trace headers?",
+    "options": [
+      "By validating, sanitizing, or dropping untrusted headers at ingress proxies (like API gateways) to prevent spoofing or injection attacks",
+      "By encrypting trace headers with rotating passwords known only to clients",
+      "By rejecting all requests that contain trace context headers",
+      "By storing trace headers in plain text inside database audit tables"
+    ],
+    "correctAnswer": "By validating, sanitizing, or dropping untrusted headers at ingress proxies (like API gateways) to prevent spoofing or injection attacks",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is an SLO burn rate alert?",
+    "options": [
+      "An alert triggered when the rate of error budget consumption exceeds a specified threshold, indicating imminent SLO exhaustion",
+      "A notification sent when cloud infrastructure spending exceeds budget limits",
+      "An alarm indicating CPU temperature is too high",
+      "A warning that log storage disk capacity is 90% full"
+    ],
+    "correctAnswer": "An alert triggered when the rate of error budget consumption exceeds a specified threshold, indicating imminent SLO exhaustion",
+    "topic": "SLOs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is OpenTelemetry's baggage feature used for?",
+    "options": [
+      "Propagating arbitrary key-value pairs across the entire distributed context of a request path for operational metadata or routing",
+      "Storing large binary payloads within log files",
+      "Compressing trace data before network transmission",
+      "Caching database query results in memory"
+    ],
+    "correctAnswer": "Propagating arbitrary key-value pairs across the entire distributed context of a request path for operational metadata or routing",
+    "topic": "Traces",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Observability",
+    "question": "What is the primary architectural limitation of synchronous logging in high-throughput applications?",
+    "options": [
+      "Application threads block on I/O operations when writing to disk or network sinks, severely degrading overall throughput and latency",
+      "It causes metrics to lose their timestamp precision",
+      "It prevents distributed trace spans from linking properly",
+      "It automatically disables auto-scaling groups"
+    ],
+    "correctAnswer": "Application threads block on I/O operations when writing to disk or network sinks, severely degrading overall throughput and latency",
+    "topic": "Logs",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

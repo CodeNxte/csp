@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Coroutines",
+    "question": "What is a Kotlin coroutine primarily used for?",
+    "options": [
+      "Blocking system threads",
+      "Asynchronous and non-blocking programming",
+      "Direct hardware manipulation",
+      "Strict object-oriented encapsulation"
+    ],
+    "correctAnswer": "Asynchronous and non-blocking programming",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Which builder is used to start a new coroutine without blocking the current thread?",
+    "options": [
+      "runBlocking",
+      "launch",
+      "Thread()",
+      "execute()"
+    ],
+    "correctAnswer": "launch",
+    "topic": "Builders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What keyword is used to define a function that can be suspended and resumed?",
+    "options": [
+      "async",
+      "await",
+      "suspend",
+      "routine"
+    ],
+    "correctAnswer": "suspend",
+    "topic": "Suspend Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Which dispatcher is optimized for disk and network I/O operations?",
+    "options": [
+      "Dispatchers.Main",
+      "Dispatchers.Default",
+      "Dispatchers.IO",
+      "Dispatchers.Unconfined"
+    ],
+    "correctAnswer": "Dispatchers.IO",
+    "topic": "Dispatchers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the main purpose of `Dispatchers.Main` in Android development?",
+    "options": [
+      "Performing heavy CPU calculations",
+      "Interacting with the UI thread",
+      "Reading and writing files",
+      "Network API requests"
+    ],
+    "correctAnswer": "Interacting with the UI thread",
+    "topic": "Dispatchers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Which coroutine builder returns a `Deferred<T>` object?",
+    "options": [
+      "launch",
+      "runBlocking",
+      "async",
+      "job"
+    ],
+    "correctAnswer": "async",
+    "topic": "Builders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What function is used to retrieve the result from a `Deferred` object?",
+    "options": [
+      "get()",
+      "await()",
+      "join()",
+      "result()"
+    ],
+    "correctAnswer": "await()",
+    "topic": "Async/Await",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Which interface represents the lifecycle and hierarchical relationship of a coroutine?",
+    "options": [
+      "CoroutineScope",
+      "Job",
+      "Dispatcher",
+      "SuspendFunction"
+    ],
+    "correctAnswer": "Job",
+    "topic": "Job & Scope",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the primary purpose of `runBlocking`?",
+    "options": [
+      "To build UI components",
+      "To bridge blocking code to suspending code, often in tests",
+      "To perform background network calls",
+      "To handle exceptions asynchronously"
+    ],
+    "correctAnswer": "To bridge blocking code to suspending code, often in tests",
+    "topic": "Builders",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Which dispatcher is best suited for CPU-intensive tasks like sorting large lists or JSON parsing?",
+    "options": [
+      "Dispatchers.Main",
+      "Dispatchers.IO",
+      "Dispatchers.Default",
+      "Dispatchers.Unconfined"
+    ],
+    "correctAnswer": "Dispatchers.Default",
+    "topic": "Dispatchers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What does a `Job`'s `join()` function do?",
+    "options": [
+      "Cancels the job",
+      "Suspends the coroutine until the job is complete",
+      "Restarts the job",
+      "Switches the dispatcher"
+    ],
+    "correctAnswer": "Suspends the coroutine until the job is complete",
+    "topic": "Job & Scope",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "How do you cancel a running coroutine job?",
+    "options": [
+      "job.stop()",
+      "job.cancel()",
+      "job.destroy()",
+      "job.kill()"
+    ],
+    "correctAnswer": "job.cancel()",
+    "topic": "Cancellation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What does `GlobalScope` mean in Kotlin coroutines?",
+    "options": [
+      "Tied to the Activity lifecycle",
+      "Tied to the Application lifecycle, lives as long as the process",
+      "Automatically canceled when out of view",
+      "Runs only on the main thread"
+    ],
+    "correctAnswer": "Tied to the Application lifecycle, lives as long as the process",
+    "topic": "Scopes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Which function is used to create a custom coroutine scope?",
+    "options": [
+      "CoroutineScope()",
+      "createScope()",
+      "newScope()",
+      "scopeBuilder()"
+    ],
+    "correctAnswer": "CoroutineScope()",
+    "topic": "Scopes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is a Cold Stream in Kotlin called?",
+    "options": [
+      "Channel",
+      "StateFlow",
+      "Flow",
+      "Deferred"
+    ],
+    "correctAnswer": "Flow",
+    "topic": "Flow",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What happens when a coroutine throws an exception inside a standard `launch` builder?",
+    "options": [
+      "It is ignored silently",
+      "It propagates up the job hierarchy, cancelling parent and siblings",
+      "It returns the exception as a result",
+      "It restarts the coroutine automatically"
+    ],
+    "correctAnswer": "It propagates up the job hierarchy, cancelling parent and siblings",
+    "topic": "Exception Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the purpose of `withContext`?",
+    "options": [
+      "To create a new global scope",
+      "To switch the dispatcher within a coroutine without cancelling it",
+      "To catch exceptions in flows",
+      "To terminate a coroutine immediately"
+    ],
+    "correctAnswer": "To switch the dispatcher within a coroutine without cancelling it",
+    "topic": "Context Switching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "How does `Dispatchers.Unconfined` behave?",
+    "options": [
+      "It always runs on the main thread",
+      "It starts in the current thread and resumes in whatever thread the suspending function resumed on",
+      "It creates a new thread for every resumption",
+      "It is deprecated and throws an error"
+    ],
+    "correctAnswer": "It starts in the current thread and resumes in whatever thread the suspending function resumed on",
+    "topic": "Dispatchers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Which builder should you use if you want uncaught exceptions to be handled by a custom `CoroutineExceptionHandler`?",
+    "options": [
+      "async",
+      "launch",
+      "runBlocking",
+      "produce"
+    ],
+    "correctAnswer": "launch",
+    "topic": "Exception Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is a `SupervisorJob` used for?",
+    "options": [
+      "To stop all child coroutines when one fails",
+      "To prevent child failures from propagating upward, allowing siblings to continue running",
+      "To enforce strict thread confinement",
+      "To track memory leaks in coroutines"
+    ],
+    "correctAnswer": "To prevent child failures from propagating upward, allowing siblings to continue running",
+    "topic": "Supervision",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is `coroutineScope` builder used for?",
+    "options": [
+      "Creating a parallel computation scope that fails fast",
+      "A suspending function that declares a parallel decomposition scope, waiting for all children to complete",
+      "Replacing GlobalScope entirely",
+      "Switching threads globally"
+    ],
+    "correctAnswer": "A suspending function that declares a parallel decomposition scope, waiting for all children to complete",
+    "topic": "Structured Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Why might a cancellable coroutine loop fail to stop upon `job.cancel()`?",
+    "options": [
+      "The job is already completed",
+      "The loop does not contain any cooperative cancellation points (like `ensureActive()` or `yield()`)",
+      "Dispatchers.Main cannot be canceled",
+      "Exceptions are not handled"
+    ],
+    "correctAnswer": "The loop does not contain any cooperative cancellation points (like `ensureActive()` or `yield()`)",
+    "topic": "Cancellation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What does `withTimeout` throw if the code block exceeds the given time limit?",
+    "options": [
+      "TimeoutException",
+      "CancellationException",
+      "TimeoutCancellationException",
+      "JobAbortedException"
+    ],
+    "correctAnswer": "TimeoutCancellationException",
+    "topic": "Timeouts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the difference between `Flow` and `StateFlow`?",
+    "options": [
+      "Flow is hot, StateFlow is cold",
+      "Flow is cold and stateless, StateFlow is hot, holds a single mutable value, and replays the latest value to new collectors",
+      "StateFlow can only run on the main thread",
+      "There is no difference"
+    ],
+    "correctAnswer": "Flow is cold and stateless, StateFlow is hot, holds a single mutable value, and replays the latest value to new collectors",
+    "topic": "Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "How do you convert a cold `Flow` into a hot sharing flow backed by a coroutine scope?",
+    "options": [
+      "stateIn() or shareIn()",
+      "asHot()",
+      "flowOn()",
+      "buffer()"
+    ],
+    "correctAnswer": "stateIn() or shareIn()",
+    "topic": "Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What does the `flowOn()` operator do?",
+    "options": [
+      "Switches the thread/dispatcher for the upstream flow emissions",
+      "Switches the thread for downstream collectors",
+      "Cancels the flow collection",
+      "Buffers flow emissions"
+    ],
+    "correctAnswer": "Switches the thread/dispatcher for the upstream flow emissions",
+    "topic": "Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the function of `callbackFlow`?",
+    "options": [
+      "To convert callback-based APIs into Kotlin flows",
+      "To handle asynchronous UI callbacks safely",
+      "To block threads until a callback fires",
+      "To create a bidirectional network socket"
+    ],
+    "correctAnswer": "To convert callback-based APIs into Kotlin flows",
+    "topic": "Flow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is a `Channel` in Kotlin coroutines?",
+    "options": [
+      "A communication primitive to transfer values between coroutines safely",
+      "A network streaming protocol",
+      "A wrapper around Android BroadcastReceivers",
+      "An alternative to Dispatchers"
+    ],
+    "correctAnswer": "A communication primitive to transfer values between coroutines safely",
+    "topic": "Channels",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What happens when you call `cancelAndJoin()` on a job?",
+    "options": [
+      "It cancels the job and immediately throws an exception",
+      "It cancels the job and suspends until the coroutine is fully completed",
+      "It restarts the job",
+      "It suppresses all cancellation exceptions"
+    ],
+    "correctAnswer": "It cancels the job and suspends until the coroutine is fully completed",
+    "topic": "Cancellation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the purpose of `Mutex` in coroutines?",
+    "options": [
+      "To replace traditional threads",
+      "To provide mutual exclusion for critical sections without blocking threads using `withLock`",
+      "To manage multiple coroutine scopes",
+      "To prioritize high-priority tasks"
+    ],
+    "correctAnswer": "To provide mutual exclusion for critical sections without blocking threads using `withLock`",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "How does `withContext(NonCancellable)` behave when the parent coroutine is cancelled?",
+    "options": [
+      "It cancels immediately",
+      "It prevents the block from being cancelled, allowing cleanup operations to run",
+      "It throws an IllegalStateException",
+      "It switches execution to the main thread"
+    ],
+    "correctAnswer": "It prevents the block from being cancelled, allowing cleanup operations to run",
+    "topic": "Cancellation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Why does an exception thrown inside an `async` builder behave differently regarding propagation compared to `launch`?",
+    "options": [
+      "`async` suppresses all exceptions",
+      "`async` stores the exception inside the `Deferred` object and rethrows it only when `await()` is called",
+      "`async` crashes the application immediately",
+      "`async` converts the exception into a Flow"
+    ],
+    "correctAnswer": "`async` stores the exception inside the `Deferred` object and rethrows it only when `await()` is called",
+    "topic": "Exception Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is Structured Concurrency and what problem does it solve?",
+    "options": [
+      "It allows global coroutines to run forever without memory leaks",
+      "It ensures child coroutines are bound to a specific scope, preventing untracked background work and resource leaks",
+      "It forces all coroutines to run sequentially on a single thread",
+      "It automatically optimizes database queries"
+    ],
+    "correctAnswer": "It ensures child coroutines are bound to a specific scope, preventing untracked background work and resource leaks",
+    "topic": "Structured Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "How does `suspendCancellableCoroutine` handle cleanup when the enclosing coroutine is cancelled?",
+    "options": [
+      "It automatically closes database connections",
+      "It invokes the `invokeOnCancellation` handler registered within the builder block",
+      "It throws a CancellationException which cannot be caught",
+      "It restarts the coroutine on another thread"
+    ],
+    "correctAnswer": "It invokes the `invokeOnCancellation` handler registered within the builder block",
+    "topic": "Advanced Interop",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the internal mechanism by which Kotlin implements suspending functions?",
+    "options": [
+      "Operating system hardware interrupts",
+      "State machine transformation using continuation-passing style (CPS)",
+      "Heavy bytecode injection via JVM class loaders",
+      "Spin-locks on underlying thread pools"
+    ],
+    "correctAnswer": "State machine transformation using continuation-passing style (CPS)",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the difference in exception propagation between a supervisor scope and a standard coroutine scope?",
+    "options": [
+      "Supervisor scope cancels sibling coroutines on failure, standard scope does not",
+      "Standard scope propagates failure to parents and siblings; supervisor scope confines failures so that child failures do not propagate upward to cancel siblings",
+      "Supervisor scope ignores all exceptions completely",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Standard scope propagates failure to parents and siblings; supervisor scope confines failures so that child failures do not propagate upward to cancel siblings",
+    "topic": "Supervision",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What happens if a `CoroutineExceptionHandler` is placed inside a child coroutine launched under a standard (non-supervisor) parent scope?",
+    "options": [
+      "It catches the exception successfully",
+      "It is ignored because the exception propagates directly to the parent scope before reaching the child's handler",
+      "It throws a configuration exception",
+      "It forces the parent scope to become a supervisor scope"
+    ],
+    "correctAnswer": "It is ignored because the exception propagates directly to the parent scope before reaching the child's handler",
+    "topic": "Exception Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "How do `SharedFlow` replay and buffer capacities interact when new subscribers collect?",
+    "options": [
+      "Replay values are emitted from the replay cache, while buffer handles excess emissions beyond subscriber consumption speed",
+      "Buffer values are replayed automatically",
+      "Replay cache overrides buffer capacity entirely",
+      "New subscribers only receive emissions after subscription time, ignoring replay"
+    ],
+    "correctAnswer": "Replay values are emitted from the replay cache, while buffer handles excess emissions beyond subscriber consumption speed",
+    "topic": "Flow",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the role of `Continuation<T>` in coroutine signatures?",
+    "options": [
+      "It holds the reference to the UI context",
+      "It represents a callback interface containing the resume result and context, passed implicitly to every suspending function",
+      "It is a thread pool manager",
+      "It handles coroutine cancellation signals only"
+    ],
+    "correctAnswer": "It represents a callback interface containing the resume result and context, passed implicitly to every suspending function",
+    "topic": "Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "Why can calling `Mutex.lock()` directly without `withLock` lead to deadlocks or leaked locks in coroutines?",
+    "options": [
+      "Mutex cannot be used in coroutines",
+      "If an exception occurs between `lock()` and `unlock()`, the mutex remains locked indefinitely unless explicitly unlocked in a `finally` block",
+      "Mutex automatically unlocks after 5 seconds",
+      "Mutex requires thread interruption"
+    ],
+    "correctAnswer": "If an exception occurs between `lock()` and `unlock()`, the mutex remains locked indefinitely unless explicitly unlocked in a `finally` block",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the behavior of `Flow.conflate()`?",
+    "options": [
+      "It buffers all emitted values without dropping any",
+      "It skips intermediate values if the collector is too slow, always delivering only the latest emitted value",
+      "It throws an error if collection is slow",
+      "It runs the flow on multiple threads simultaneously"
+    ],
+    "correctAnswer": "It skips intermediate values if the collector is too slow, always delivering only the latest emitted value",
+    "topic": "Flow",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "How does `produce` coroutine builder differ from `launch`?",
+    "options": [
+      "`produce` returns a `ReceiveChannel` to stream values, whereas `launch` returns a `Job`",
+      "`produce` is synchronous, whereas `launch` is asynchronous",
+      "`produce` cannot handle exceptions",
+      "`produce` can only be used with `Dispatchers.Main`"
+    ],
+    "correctAnswer": "`produce` returns a `ReceiveChannel` to stream values, whereas `launch` returns a `Job`",
+    "topic": "Channels",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is the exact purpose of `select` expression in Kotlin coroutines?",
+    "options": [
+      "To query a SQL database asynchronously",
+      "To await multiple suspending functions (like channel receives or deferred values) simultaneously and select the first one that becomes ready",
+      "To choose a dispatcher dynamically",
+      "To filter items in a Flow"
+    ],
+    "correctAnswer": "To await multiple suspending functions (like channel receives or deferred values) simultaneously and select the first one that becomes ready",
+    "topic": "Advanced",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What is `ThreadContextElement` used for in coroutine context customization?",
+    "options": [
+      "To wrap custom thread-local data so it is correctly preserved and updated across coroutine suspension and resumption points",
+      "To change the OS thread priority",
+      "To bind a coroutine to a specific CPU core",
+      "To log thread stack traces"
+    ],
+    "correctAnswer": "To wrap custom thread-local data so it is correctly preserved and updated across coroutine suspension and resumption points",
+    "topic": "Coroutine Context",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Coroutines",
+    "question": "What happens when you invoke `flowOn` multiple times on the same upstream Flow chain?",
+    "options": [
+      "The last `flowOn` takes precedence for the entire flow",
+      "Each `flowOn` changes the context for the upstream part of the flow chain that precedes it",
+      "It results in a compilation error",
+      "It merges all contexts into Dispatchers.Default"
+    ],
+    "correctAnswer": "Each `flowOn` changes the context for the upstream part of the flow chain that precedes it",
+    "topic": "Flow",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

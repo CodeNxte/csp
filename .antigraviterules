@@ -1,0 +1,23 @@
+# AI SYSTEM DESIGN MASTER FILE — CAREERSPHERE AI STANDING RULES
+
+See `AI_SYSTEM_DESIGN.md` for the full comprehensive specification.
+
+## Core Directives for this Workspace:
+1. **Architecture before code**: State design first, then implement. Keep code modular, human-readable, and simple.
+2. **Stack**: Next.js 16 (App Router), TypeScript, Tailwind CSS (Editorial Luxury theme: `#2563EB`, `#FFFFFF`, `#8B5CF6`, `#F8FAFC`), Prisma ORM 6.19 (`@prisma/adapter-pg` with Supabase PostgreSQL connection pooling).
+3. **Data Isolation (Crucial)**: Every query on user data MUST enforce `userId: session.id` (prevent IDOR). Never trust client IDs.
+4. **Theme & Palette**: Strictly use `#2563EB` (Primary Accent), `#FFFFFF` (Surface), `#8B5CF6` (Secondary Violet), `#F8FAFC` (Canvas).
+5. **Ad Monetization**: Ads allowed ONLY in sidebars, analytics dashboards, and history pages. ZERO ads inside active tests, aptitude quizzes, skill assessments, or live AI interviews.
+6. **Strict Domain Rules**:
+   - Zero "Portfolio" concepts, routes, schema, or UI anywhere in the codebase.
+   - Skill test evaluations and roadmaps strictly run on `mustHave`, `goodToHave`, and `coreTopics` only.
+   - Aptitude practice must support difficulty selection and switching between Mixed Topics (50 questions) and Individual Topic -> Subtopic selection (30 questions).
+7. **AI Routing**: Puter.js 3-provider whitelist (Gemini 3.8 Flash, OpenAI GPT-5.4 Nano, Claude Sonnet 5) + Google Gemini API with timeouts and fallbacks.
+8. **Testing Rule**: Skip writing or running unit/integration test files. Run `npm run typecheck` and `npm run lint` for verification.
+
+## Project Memory (Elephant / Goldfish)
+
+Read `PROJECT_MEMORY.md` before any task. It is the canonical architecture memory and
+defines the execution protocol: read first, touch only task-scoped files, never refactor
+unrelated features, verify with typecheck + lint, then update the memory and end cleanly.
+

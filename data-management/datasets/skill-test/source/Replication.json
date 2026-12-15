@@ -1,0 +1,618 @@
+[
+  {
+    "skillName": "Replication",
+    "question": "What is the primary purpose of data replication in database systems?",
+    "options": [
+      "To compress data",
+      "To improve availability and fault tolerance",
+      "To encrypt stored records",
+      "To automatically index tables"
+    ],
+    "correctAnswer": "To improve availability and fault tolerance",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In a single-leader (master-slave) replication setup, where are write operations typically directed?",
+    "options": [
+      "To any replica node",
+      "To the follower nodes",
+      "To the leader node",
+      "To the caching layer"
+    ],
+    "correctAnswer": "To the leader node",
+    "topic": "Architectures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What does a follower node do in asynchronous replication?",
+    "options": [
+      "Waits for write confirmation from all nodes",
+      "Applies changes locally without blocking the leader's response",
+      "Locks the leader database during updates",
+      "Performs only read-only schema changes"
+    ],
+    "correctAnswer": "Applies changes locally without blocking the leader's response",
+    "topic": "Replication Modes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "Which of the following is a common benefit of read replicas?",
+    "options": [
+      "Faster write throughput",
+      "Reduced read load on the primary database",
+      "Automatic sharding of large tables",
+      "Elimination of network latency"
+    ],
+    "correctAnswer": "Reduced read load on the primary database",
+    "topic": "Read Scalability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is 'replication lag'?",
+    "options": [
+      "The time it takes to backup the database to tape",
+      "The delay between a write on the leader and its appearance on a follower",
+      "The time required to boot up a new replica",
+      "The network latency between client and server"
+    ],
+    "correctAnswer": "The delay between a write on the leader and its appearance on a follower",
+    "topic": "Performance Metrics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In synchronous replication, when is a write transaction considered successfully committed?",
+    "options": [
+      "As soon as the leader writes to its local disk",
+      "After the follower acknowledges the write",
+      "Only after a daily backup is completed",
+      "When the client disconnects"
+    ],
+    "correctAnswer": "After the follower acknowledges the write",
+    "topic": "Replication Modes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is multi-leader replication?",
+    "options": [
+      "A setup where multiple nodes can accept write operations",
+      "A configuration with zero followers",
+      "A system that uses multiple cloud providers only",
+      "A read-only clustering method"
+    ],
+    "correctAnswer": "A setup where multiple nodes can accept write operations",
+    "topic": "Architectures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "Which component typically records database changes to be sent to replicas?",
+    "options": [
+      "The query optimizer",
+      "The write-ahead log (WAL) or binary log",
+      "The garbage collector",
+      "The connection pool"
+    ],
+    "correctAnswer": "The write-ahead log (WAL) or binary log",
+    "topic": "Implementation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is leaderless replication?",
+    "options": [
+      "An architecture where clients send writes to multiple replicas directly",
+      "A system where no data is ever stored permanently",
+      "Replication without network cables",
+      "A database that does not support queries"
+    ],
+    "correctAnswer": "An architecture where clients send writes to multiple replicas directly",
+    "topic": "Architectures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "Why might a system choose asynchronous replication over synchronous replication?",
+    "options": [
+      "To guarantee zero data loss",
+      "To achieve lower write latency and higher availability",
+      "To prevent replication lag entirely",
+      "To simplify client-side code"
+    ],
+    "correctAnswer": "To achieve lower write latency and higher availability",
+    "topic": "Trade-offs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is failover in the context of database replication?",
+    "options": [
+      "The process of deleting old log files",
+      "Promoting a follower node to become the new leader",
+      "The failure of a network switch",
+      "A rollback of a failed transaction"
+    ],
+    "correctAnswer": "Promoting a follower node to become the new leader",
+    "topic": "High Availability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is a snapshot in database replication often used for?",
+    "options": [
+      "To boost CPU speed",
+      "To provision a new replica with an initial copy of the data",
+      "To encrypt network traffic",
+      "To replace write-ahead logs"
+    ],
+    "correctAnswer": "To provision a new replica with an initial copy of the data",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "Which of the following is a primary challenge in multi-leader replication?",
+    "options": [
+      "Write amplification",
+      "Write conflicts",
+      "Lack of read scalability",
+      "Inability to use indexes"
+    ],
+    "correctAnswer": "Write conflicts",
+    "topic": "Challenges",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What does 'geo-replication' refer to?",
+    "options": [
+      "Replicating data across servers located in different geographic regions",
+      "Replicating only spatial and map data",
+      "Using GPS to track database servers",
+      "Backing up data to local USB drives"
+    ],
+    "correctAnswer": "Replicating data across servers located in different geographic regions",
+    "topic": "Distributed Systems",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is read-after-write consistency (also known as read-your-writes consistency)?",
+    "options": [
+      "Ensuring all replicas have identical data at all times",
+      "Guarantying that a user always sees their own updates immediately",
+      "Reading data only after the database is shut down",
+      "Reading from the leader for every single query"
+    ],
+    "correctAnswer": "Guarantying that a user always sees their own updates immediately",
+    "topic": "Consistency Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "How do quorum systems in leaderless replication typically determine if a read or write is successful?",
+    "options": [
+      "By checking if a single random node responds",
+      "Using the formula $W + R > N$",
+      "By requiring 100% node availability",
+      "Through sequential token passing"
+    ],
+    "correctAnswer": "Using the formula $W + R > N$",
+    "topic": "Quorums",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is 'split-brain' in a database cluster?",
+    "options": [
+      "When a table is partitioned horizontally",
+      "When two nodes both believe they are the active leader due to network partition",
+      "When a query is split into multiple execution threads",
+      "When storage is divided between SSD and HDD"
+    ],
+    "correctAnswer": "When two nodes both believe they are the active leader due to network partition",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is the purpose of Last Write Wins (LWW) in conflict resolution?",
+    "options": [
+      "To ensure writes are processed in strict chronological order",
+      "To discard concurrent updates based on timestamps",
+      "To prioritize reads over writes",
+      "To lock the database during peak hours"
+    ],
+    "correctAnswer": "To discard concurrent updates based on timestamps",
+    "topic": "Conflict Resolution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In row-based replication, what is sent from the leader to the followers?",
+    "options": [
+      "The text of the SQL queries",
+      "The serialized changes made to individual rows",
+      "The entire database dump",
+      "Only the primary key values"
+    ],
+    "correctAnswer": "The serialized changes made to individual rows",
+    "topic": "Replication Formats",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is 'monotonic reads' consistency?",
+    "options": [
+      "A guarantee that reads always return the same value forever",
+      "A guarantee that if a user sees data at time T1, they will never see older data at time T2",
+      "A requirement that all nodes read from the same physical disk",
+      "A replication mode that uses only one thread"
+    ],
+    "correctAnswer": "A guarantee that if a user sees data at time T1, they will never see older data at time T2",
+    "topic": "Consistency Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What problem does 'sloppy quorum' introduce in leaderless replication systems?",
+    "options": [
+      "Increased write latency",
+      "Temporary loss of strict durability guarantees during network partitions",
+      "Immediate consistency across all nodes",
+      "Elimination of read repair mechanisms"
+    ],
+    "correctAnswer": "Temporary loss of strict durability guarantees during network partitions",
+    "topic": "Quorums",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "How does 'read repair' function in a leaderless replicated datastore?",
+    "options": [
+      "Replicas automatically fix themselves during backup cycles",
+      "When a client reads stale data from a node, it writes back the updated value",
+      "The database administrator manually updates corrupted pages",
+      "A background daemon scans all disks continuously"
+    ],
+    "correctAnswer": "When a client reads stale data from a node, it writes back the updated value",
+    "topic": "Anti-Entropy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is the primary drawback of statement-based replication when dealing with non-deterministic functions like `NOW()` or `RAND()`?",
+    "options": [
+      "It increases network bandwidth usage",
+      "It can cause data divergence between the leader and followers",
+      "It prevents the use of indexes",
+      "It requires synchronous disk writes"
+    ],
+    "correctAnswer": "It can cause data divergence between the leader and followers",
+    "topic": "Replication Formats",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What does an anti-entropy process do in leaderless replication?",
+    "options": [
+      "It handles incoming client write requests",
+      "It uses background processes to sync data differences between replicas",
+      "It prevents write conflicts by locking tables",
+      "It accelerates read queries using caching"
+    ],
+    "correctAnswer": "It uses background processes to sync data differences between replicas",
+    "topic": "Anti-Entropy",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In multi-leader replication topologies, what is a star topology prone to?",
+    "options": [
+      "Network loops and high latency across hops",
+      "Instantaneous data synchronization",
+      "Zero conflict rates",
+      "Infinite storage scaling without overhead"
+    ],
+    "correctAnswer": "Network loops and high latency across hops",
+    "topic": "Topologies",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is 'consistent prefix reads' consistency?",
+    "options": [
+      "Ensuring writes appear in a causal order if updates are causally related",
+      "Requiring all read queries to have the same prefix",
+      "Reading data only from the primary node",
+      "Compressing replication logs using prefix trees"
+    ],
+    "correctAnswer": "Ensuring writes appear in a causal order if updates are causally related",
+    "topic": "Consistency Models",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "Why can asynchronous replication lead to data loss during a leader failover?",
+    "options": [
+      "Followers reject all writes permanently",
+      "Some committed writes on the old leader may not have been replicated to the promoted follower",
+      "The new leader deletes the binary logs automatically",
+      "Clients lose their network connections"
+    ],
+    "correctAnswer": "Some committed writes on the old leader may not have been replicated to the promoted follower",
+    "topic": "High Availability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is the function of a consensus algorithm (like Raft or Paxos) in replicated systems?",
+    "options": [
+      "To compress replication payloads",
+      "To agree on values and safely elect leaders in distributed systems",
+      "To speed up local SQL execution",
+      "To encrypt log streams"
+    ],
+    "correctAnswer": "To agree on values and safely elect leaders in distributed systems",
+    "topic": "Consensus",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is a 'hinted handoff' in leaderless replication?",
+    "options": [
+      "Passing a query to a human operator for review",
+      "Temporarily storing a write on an available node when the target node is down",
+      "Manually transferring files via USB",
+      "Redirecting read requests to cache"
+    ],
+    "correctAnswer": "Temporarily storing a write on an available node when the target node is down",
+    "topic": "Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "How do CRDTs (Conflict-free Replicated Data Types) resolve concurrent updates in distributed systems without coordination?",
+    "options": [
+      "By locking the items until a consensus is reached",
+      "By using mathematical properties ensuring operations commute and converge deterministically",
+      "By rejecting all conflicting updates",
+      "By relying strictly on physical clock synchronization"
+    ],
+    "correctAnswer": "By using mathematical properties ensuring operations commute and converge deterministically",
+    "topic": "Advanced Conflict Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In the context of the CAP theorem, what does a system choose when it prioritizes Partition Tolerance during a network split?",
+    "options": [
+      "It must choose between Consistency (C) and Availability (A)",
+      "It stops accepting all reads and writes entirely",
+      "It guarantees zero replication lag",
+      "It automatically heals the network hardware"
+    ],
+    "correctAnswer": "It must choose between Consistency (C) and Availability (A)",
+    "topic": "Distributed Systems Theory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is the primary vulnerability of relying on physical wall-clock time (e.g., NTP) for ordering events in distributed multi-leader replication?",
+    "options": [
+      "Network bandwidth consumption",
+      "Clock skew and drift making causal ordering unreliable",
+      "Excessive CPU usage during serialization",
+      "Incompatibility with relational schemas"
+    ],
+    "correctAnswer": "Clock skew and drift making causal ordering unreliable",
+    "topic": "Time and Ordering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is a major limitation of Last Write Wins (LWW) conflict resolution algorithms in distributed databases?",
+    "options": [
+      "They require high network bandwidth",
+      "They can silently drop concurrent updates even if the writes are not logically conflicting",
+      "They prevent multi-leader setups entirely",
+      "They cannot be used with asynchronous replication"
+    ],
+    "correctAnswer": "They can silently drop concurrent updates even if the writes are not logically conflicting",
+    "topic": "Conflict Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "How do Vector Clocks track causality in distributed data stores?",
+    "options": [
+      "By recording absolute timestamps from an atomic clock",
+      "By maintaining a mapping of node IDs to sequence numbers for each piece of data",
+      "By counting the total number of network packets sent",
+      "By using centralized sequence generators"
+    ],
+    "correctAnswer": "By maintaining a mapping of node IDs to sequence numbers for each piece of data",
+    "topic": "Causality",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In a Raft consensus cluster, what happens if a candidate node fails to receive a majority of votes during an election timeout?",
+    "options": [
+      "The cluster permanently shuts down",
+      "It transitions back to a follower state, increments the term, and starts a new election",
+      "It automatically promotes itself as leader anyway",
+      "It switches to synchronous replication mode"
+    ],
+    "correctAnswer": "It transitions back to a follower state, increments the term, and starts a new election",
+    "topic": "Consensus",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is the specific anomaly that can occur in read-committed isolation levels when reading from asynchronous read replicas with replication lag?",
+    "options": [
+      "Dirty reads",
+      "Monotonic read violations (e.g., seeing data then seeing an older version)",
+      "Phantom deadlocks",
+      "Serialization failure"
+    ],
+    "correctAnswer": "Monotonic read violations (e.g., seeing data then seeing an older version)",
+    "topic": "Consistency Anomalies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is 'hybrid logical clocks' (HLC) designed to achieve in distributed replication?",
+    "options": [
+      "Absolute hardware precision synchronization",
+      "Combining physical time with logical counters to bound clock drift while tracking causality",
+      "Eliminating the need for write-ahead logs",
+      "Replacing database transactions with file-system operations"
+    ],
+    "correctAnswer": "Combining physical time with logical counters to bound clock drift while tracking causality",
+    "topic": "Time and Ordering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "Under PACELC theorem, if there is NO partition (P), what must a distributed replicated system choose between?",
+    "options": [
+      "Availability (A) and Consistency (C)",
+      "Latency (L) and Consistency (C)",
+      "Throughput (T) and Durability (D)",
+      "Replication (R) and Sharding (S)"
+    ],
+    "correctAnswer": "Latency (L) and Consistency (C)",
+    "topic": "Distributed Systems Theory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In multi-leader replication, what is 'write skew'?",
+    "options": [
+      "When network packets arrive out of order",
+      "An anomaly where two transactions read overlapping data, make decisions based on it, and update mutually exclusive subsets, violating an invariant",
+      "When one leader handles 90% of the traffic",
+      "A failure in log shipping compression"
+    ],
+    "correctAnswer": "An anomaly where two transactions read overlapping data, make decisions based on it, and update mutually exclusive subsets, violating an invariant",
+    "topic": "Transactions and Replication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "How do Merkle trees optimize the anti-entropy sync process in distributed storage systems?",
+    "options": [
+      "By compressing all database records into a single hash",
+      "By allowing nodes to compare large ranges of data hierarchically with minimal network transfer",
+      "By encrypting replication streams using asymmetric keys",
+      "By prioritizing read requests over write requests"
+    ],
+    "correctAnswer": "By allowing nodes to compare large ranges of data hierarchically with minimal network transfer",
+    "topic": "Anti-Entropy",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What does a strict quorum condition ($W + R > N$) guarantee in a key-value store?",
+    "options": [
+      "Zero replication lag across the entire cluster",
+      "That the read set and write set will overlap on at least one node, preventing stale reads",
+      "That network partitions cannot occur",
+      "Infinite write throughput scaling"
+    ],
+    "correctAnswer": "That the read set and write set will overlap on at least one node, preventing stale reads",
+    "topic": "Quorums",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "What is the primary danger of cascading failovers in complex multi-tier replication topologies?",
+    "options": [
+      "Increased disk space consumption",
+      "Propagating corrupted or incomplete state changes down the replica chain",
+      "Eliminating read scalability",
+      "Reducing the size of the binary log"
+    ],
+    "correctAnswer": "Propagating corrupted or incomplete state changes down the replica chain",
+    "topic": "High Availability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "In leader-follower replication, what is 'epoch number' (or term) used for during failover recovery?",
+    "options": [
+      "To track the age of the hardware",
+      "To detect stale leaders that partition-healed but were replaced, preventing split-brain corruption",
+      "To determine database license expiration",
+      "To schedule automatic maintenance windows"
+    ],
+    "correctAnswer": "To detect stale leaders that partition-healed but were replaced, preventing split-brain corruption",
+    "topic": "Consensus",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Replication",
+    "question": "Why are Operation-based CRDTs (CvRDTs) generally more network-intensive or complex than State-based CRDTs (CmRDTs)?",
+    "options": [
+      "State-based CRDTs require reliable, exactly-once delivery channels",
+      "Operation-based CRDTs require causal delivery guarantees and often reliable transport layers to prevent dropped updates",
+      "Operation-based CRDTs store entire database states in memory",
+      "State-based CRDTs cannot be merged automatically"
+    ],
+    "correctAnswer": "Operation-based CRDTs require causal delivery guarantees and often reliable transport layers to prevent dropped updates",
+    "topic": "Advanced Conflict Resolution",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

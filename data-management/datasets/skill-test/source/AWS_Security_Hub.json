@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the primary function of AWS Security Hub?",
+    "options": [
+      "To manage DNS records globally",
+      "To provide a comprehensive view of your security state across AWS resources",
+      "To encrypt data at rest in S3 buckets",
+      "To provision IAM users and roles automatically"
+    ],
+    "correctAnswer": "To provide a comprehensive view of your security state across AWS resources",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which of the following standards is natively supported by AWS Security Hub for compliance checks?",
+    "options": [
+      "CIS AWS Foundations Benchmark",
+      "PCI-DSS Level 5",
+      "ISO 27002:2025",
+      "SOC 4 Type II"
+    ],
+    "correctAnswer": "CIS AWS Foundations Benchmark",
+    "topic": "Security Standards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What format does AWS Security Hub use to represent findings?",
+    "options": [
+      "AWS Security Finding Format (ASFF)",
+      "JSON-WSS",
+      "Common Event Format (CEF)",
+      "XML Security Schema"
+    ],
+    "correctAnswer": "AWS Security Finding Format (ASFF)",
+    "topic": "Findings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which AWS service integrates with Security Hub to aggregate findings from multiple member accounts?",
+    "options": [
+      "AWS Organizations",
+      "AWS CloudTrail",
+      "Amazon Route 53",
+      "AWS Elastic Beanstalk"
+    ],
+    "correctAnswer": "AWS Organizations",
+    "topic": "Multi-Account Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How can you automate responses to Security Hub findings?",
+    "options": [
+      "Using Amazon EventBridge and AWS Lambda",
+      "Using Amazon S3 lifecycle rules",
+      "Using Amazon DynamoDB streams",
+      "Using Amazon CloudFront functions"
+    ],
+    "correctAnswer": "Using Amazon EventBridge and AWS Lambda",
+    "topic": "Automation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is a Security Hub 'Administrator account'?",
+    "options": [
+      "The root account of the AWS organization",
+      "The account that can view and manage findings from all member accounts",
+      "An IAM user with billing access",
+      "The account responsible for EC2 instance scheduling"
+    ],
+    "correctAnswer": "The account that can view and manage findings from all member accounts",
+    "topic": "Multi-Account Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which AWS service is required to be enabled for Security Hub to perform automated security checks against best practices?",
+    "options": [
+      "AWS Config",
+      "AWS CloudTrail",
+      "Amazon Inspector",
+      "AWS Shield"
+    ],
+    "correctAnswer": "AWS Config",
+    "topic": "Security Standards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What does the 'Severity' attribute in a Security Hub finding indicate?",
+    "options": [
+      "The cost impact of the resource",
+      "The importance and potential impact of the security issue",
+      "The region in which the finding occurred",
+      "The type of EC2 instance family affected"
+    ],
+    "correctAnswer": "The importance and potential impact of the security issue",
+    "topic": "Findings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Can you ingest findings from third-party partner products into AWS Security Hub?",
+    "options": [
+      "No, only AWS native services are supported",
+      "Yes, via integration with the AWS Security Finding Format (ASFF)",
+      "Yes, but only by writing custom parsing scripts in S3",
+      "No, third-party integration is deprecated"
+    ],
+    "correctAnswer": "Yes, via integration with the AWS Security Finding Format (ASFF)",
+    "topic": "Integrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is a Security Hub 'Member account'?",
+    "options": [
+      "An account associated with an administrator account to share security findings",
+      "A deactivated IAM role",
+      "An account used exclusively for billing",
+      "A sandbox account with no permissions"
+    ],
+    "correctAnswer": "An account associated with an administrator account to share security findings",
+    "topic": "Multi-Account Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Where do you go in the AWS Management Console to enable Security Hub for the first time?",
+    "options": [
+      "IAM Dashboard",
+      "Security Hub Console",
+      "CloudWatch Console",
+      "Trusted Advisor Console"
+    ],
+    "correctAnswer": "Security Hub Console",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which of the following is NOT a valid severity label in Security Hub?",
+    "options": [
+      "CRITICAL",
+      "MEDIUM",
+      "LOW",
+      "MODERATE"
+    ],
+    "correctAnswer": "MODERATE",
+    "topic": "Findings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which service provides vulnerability scan findings that can be automatically sent to Security Hub?",
+    "options": [
+      "Amazon Inspector",
+      "Amazon Polly",
+      "Amazon Rekognition",
+      "Amazon Lex"
+    ],
+    "correctAnswer": "Amazon Inspector",
+    "topic": "Integrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the purpose of custom actions in AWS Security Hub?",
+    "options": [
+      "To trigger Amazon EventBridge rules for specific findings",
+      "To create custom IAM policies",
+      "To automatically terminate non-compliant EC2 instances",
+      "To generate monthly billing reports"
+    ],
+    "correctAnswer": "To trigger Amazon EventBridge rules for specific findings",
+    "topic": "Automation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How are Security Hub insights used?",
+    "options": [
+      "To group related findings into a single actionable overview",
+      "To analyze network traffic packets",
+      "To optimize AWS billing and reserved instances",
+      "To test application performance under load"
+    ],
+    "correctAnswer": "To group related findings into a single actionable overview",
+    "topic": "Insights",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which standard focuses on payment card industry data security and is supported by Security Hub?",
+    "options": [
+      "PCI DSS",
+      "HIPAA",
+      "GDPR",
+      "FERPA"
+    ],
+    "correctAnswer": "PCI DSS",
+    "topic": "Security Standards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which feature allows you to suppress specific findings so they no longer appear as active in Security Hub?",
+    "options": [
+      "Finding workflow status and suppression rules",
+      "IAM Deny policies",
+      "S3 object locks",
+      "CloudTrail filters"
+    ],
+    "correctAnswer": "Finding workflow status and suppression rules",
+    "topic": "Findings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Is AWS Security Hub a regional or global service?",
+    "options": [
+      "Global service",
+      "Regional service",
+      "Available only in us-east-1",
+      "A hybrid service with no region restriction"
+    ],
+    "correctAnswer": "Regional service",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which AWS service checks for exposed access keys and is integrated with Security Hub?",
+    "options": [
+      "AWS IAM Access Analyzer",
+      "Amazon SNS",
+      "Amazon SQS",
+      "AWS Artifact"
+    ],
+    "correctAnswer": "AWS IAM Access Analyzer",
+    "topic": "Integrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What action does disabling Security Hub take on your existing findings?",
+    "options": [
+      "Deletes all findings and turns off standards",
+      "Archives findings to Glacier",
+      "Sends findings to your personal email",
+      "Keeps findings in the root account only"
+    ],
+    "correctAnswer": "Deletes all findings and turns off standards",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What does the workflow status 'NEW' mean for a finding?",
+    "options": [
+      "The finding has just been imported and has not been evaluated or acted upon",
+      "The finding has been resolved",
+      "The finding has been suppressed",
+      "The finding is currently being remediated by a Lambda function"
+    ],
+    "correctAnswer": "The finding has just been imported and has not been evaluated or acted upon",
+    "topic": "Findings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which command-line tool can be used to manage AWS Security Hub resources?",
+    "options": [
+      "AWS CLI",
+      "Git CLI",
+      "Docker CLI",
+      "Kubectl"
+    ],
+    "correctAnswer": "AWS CLI",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which service helps detect threats to your AWS accounts and workloads, feeding findings into Security Hub?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS WAF",
+      "Amazon CloudFront",
+      "AWS Direct Connect"
+    ],
+    "correctAnswer": "Amazon GuardDuty",
+    "topic": "Integrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the purpose of the AWS Security Hub console dashboard?",
+    "options": [
+      "To provide a high-level summary of security scores and critical findings",
+      "To configure VPC peering connections",
+      "To monitor EC2 CPU utilization",
+      "To deploy serverless applications"
+    ],
+    "correctAnswer": "To provide a high-level summary of security scores and critical findings",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which compliance standard evaluates resources against healthcare data privacy regulations in Security Hub?",
+    "options": [
+      "HIPAA",
+      "PCI DSS",
+      "CIS Benchmark",
+      "NIST CSF"
+    ],
+    "correctAnswer": "HIPAA",
+    "topic": "Security Standards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How can you export Security Hub findings for long-term storage or analysis?",
+    "options": [
+      "By streaming findings to Amazon S3 using EventBridge",
+      "By printing them via AWS CLI to a local printer",
+      "By storing them in an EBS volume",
+      "By emailing them via Route 53"
+    ],
+    "correctAnswer": "By streaming findings to Amazon S3 using EventBridge",
+    "topic": "Automation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What does a security score in Security Hub measure?",
+    "options": [
+      "The percentage of enabled security checks that passed",
+      "The speed at which your EC2 instances run",
+      "The cost efficiency of your architecture",
+      "The latency of your database queries"
+    ],
+    "correctAnswer": "The percentage of enabled security checks that passed",
+    "topic": "Security Standards",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which AWS service provides web application firewall protection and integrates with Security Hub?",
+    "options": [
+      "AWS WAF",
+      "AWS KMS",
+      "AWS Secrets Manager",
+      "AWS CloudHSM"
+    ],
+    "correctAnswer": "AWS WAF",
+    "topic": "Integrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Can you filter findings in Security Hub by resource type (e.g., AWS::S3::Bucket)?",
+    "options": [
+      "Yes",
+      "No",
+      "Only via third-party tools",
+      "Only through AWS Support"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Findings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the primary role of Amazon Macie when integrated with Security Hub?",
+    "options": [
+      "Discovering and protecting sensitive data like PII",
+      "Monitoring DNS queries",
+      "Balancing web traffic",
+      "Managing SSL/TLS certificates"
+    ],
+    "correctAnswer": "Discovering and protecting sensitive data like PII",
+    "topic": "Integrations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How does AWS Security Hub calculate the compliance status of a security control?",
+    "options": [
+      "By evaluating the results of AWS Config rule evaluations mapped to that control",
+      "By sending ping requests to all EC2 instances",
+      "By measuring CPU throttling rates",
+      "By checking IAM user passwords manually"
+    ],
+    "correctAnswer": "By evaluating the results of AWS Config rule evaluations mapped to that control",
+    "topic": "Security Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When configuring cross-account aggregation in Security Hub, what is the maximum number of linked regions you can aggregate into a single region?",
+    "options": [
+      "All enabled regions in the partition",
+      "Up to 3 regions",
+      "Up to 5 regions",
+      "Only 1 region at a time"
+    ],
+    "correctAnswer": "All enabled regions in the partition",
+    "topic": "Multi-Account Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which ASFF (AWS Security Finding Format) field indicates whether a finding is active, suppressed, or resolved?",
+    "options": [
+      "Workflow.Status",
+      "Severity.Label",
+      "RecordState",
+      "Compliance.Status"
+    ],
+    "correctAnswer": "Workflow.Status",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What happens when you enable central configuration in AWS Security Hub via AWS Organizations?",
+    "options": [
+      "The administrator account can centrally manage standards, controls, and parameters across member accounts",
+      "Member accounts lose all permissions to view their own findings",
+      "Security Hub automatically disables AWS Config in member accounts",
+      "All findings are permanently deleted from member accounts"
+    ],
+    "correctAnswer": "The administrator account can centrally manage standards, controls, and parameters across member accounts",
+    "topic": "Multi-Account Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How can you customize the severity of an existing finding generated by Security Hub controls?",
+    "options": [
+      "You cannot directly modify AWS-generated control findings severity; you must use suppression or custom insights",
+      "Using the UpdateFinding API to overwrite the severity level",
+      "By modifying the AWS Config rule JSON configuration",
+      "By changing the IAM role policy for Security Hub"
+    ],
+    "correctAnswer": "You cannot directly modify AWS-generated control findings severity; you must use suppression or custom insights",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which event pattern in Amazon EventBridge should you use to capture all new Security Hub findings?",
+    "options": [
+      "Source: aws.securityhub, Detail-type: Security Hub Findings - Imported",
+      "Source: aws.config, Detail-type: Config Configuration Item Change",
+      "Source: aws.guardduty, Detail-type: GuardDuty Finding",
+      "Source: aws.inspector, Detail-type: Inspector Finding"
+    ],
+    "correctAnswer": "Source: aws.securityhub, Detail-type: Security Hub Findings - Imported",
+    "topic": "Automation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the purpose of Security Hub composite controls?",
+    "options": [
+      "To group multiple related checks into a single logical evaluation",
+      "To combine findings from multiple cloud providers",
+      "To merge multiple IAM users into a single role",
+      "To aggregate billing costs across accounts"
+    ],
+    "correctAnswer": "To group multiple related checks into a single logical evaluation",
+    "topic": "Security Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "If you disable an individual control within a security standard in Security Hub, what occurs?",
+    "options": [
+      "Security Hub stops evaluating that specific control, and it no longer affects your security score",
+      "The underlying AWS Config rule is permanently deleted",
+      "All findings associated with that control are deleted immediately",
+      "The entire security standard is automatically disabled"
+    ],
+    "correctAnswer": "Security Hub stops evaluating that specific control, and it no longer affects your security score",
+    "topic": "Security Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which API operation is used by external tools to push custom findings into AWS Security Hub?",
+    "options": [
+      "BatchImportFindings",
+      "PutSecurityFindings",
+      "SendFindingData",
+      "UploadCustomFindings"
+    ],
+    "correctAnswer": "BatchImportFindings",
+    "topic": "Integrations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How does Security Hub handle finding deduplication when multiple integrated services report the same issue?",
+    "options": [
+      "Services maintain their own finding IDs unless correlated via custom automation; Security Hub ingests all unique finding records",
+      "Security Hub automatically merges them into a single finding based on IP address",
+      "Security Hub drops duplicate findings from third-party tools",
+      "AWS Config overrides all other partner findings"
+    ],
+    "correctAnswer": "Services maintain their own finding IDs unless correlated via custom automation; Security Hub ingests all unique finding records",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the function of the `RecordState` field in the ASFF?",
+    "options": [
+      "Indicates whether the finding is ACTIVE or ARCHIVED",
+      "Shows whether the AWS resource is running or stopped",
+      "Tracks if the IAM user is active or suspended",
+      "Defines the billing status of the finding"
+    ],
+    "correctAnswer": "Indicates whether the finding is ACTIVE or ARCHIVED",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Can you apply automated remediation to Security Hub findings across all member accounts from the administrator account?",
+    "options": [
+      "Yes, by deploying EventBridge rules and Lambda functions via AWS Organizations or StackSets",
+      "No, remediation must be manually executed in each individual member account",
+      "Only if member accounts share the same VPC",
+      "No, AWS Organizations does not support automation"
+    ],
+    "correctAnswer": "Yes, by deploying EventBridge rules and Lambda functions via AWS Organizations or StackSets",
+    "topic": "Automation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What does a compliance status of 'WARNING' mean for a Security Hub standard control?",
+    "options": [
+      "Security Hub could not evaluate the control due to an error, missing permissions, or missing configuration",
+      "The resource is partially compliant",
+      "The finding severity is set to high",
+      "The AWS Config recorder is paused"
+    ],
+    "correctAnswer": "Security Hub could not evaluate the control due to an error, missing permissions, or missing configuration",
+    "topic": "Security Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How are custom insights in AWS Security Hub constructed?",
+    "options": [
+      "Using a group-by attribute and optional filter criteria to analyze finding trends",
+      "By writing custom Python code inside the Security Hub console",
+      "By linking CloudWatch alarm thresholds",
+      "By modifying IAM trust policies"
+    ],
+    "correctAnswer": "Using a group-by attribute and optional filter criteria to analyze finding trends",
+    "topic": "Insights",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which permission is required in an IAM policy to allow a user to accept Security Hub member invitations?",
+    "options": [
+      "securityhub:AcceptInvitation",
+      "securityhub:JoinAccount",
+      "iam:AcceptSecurityHub",
+      "organizations:AcceptFinding"
+    ],
+    "correctAnswer": "securityhub:AcceptInvitation",
+    "topic": "Multi-Account Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the retention period for findings in AWS Security Hub?",
+    "options": [
+      "90 days",
+      "30 days",
+      "365 days",
+      "Indefinitely until manually archived or deleted"
+    ],
+    "correctAnswer": "90 days",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How can you ingest findings from a custom, on-premises security tool into AWS Security Hub?",
+    "options": [
+      "By formatting findings into ASFF and calling the BatchImportFindings API",
+      "By mounting an NFS share to Security Hub",
+      "By sending syslog data directly to an S3 bucket monitored by Security Hub",
+      "By installing the AWS Agent on your local firewall"
+    ],
+    "correctAnswer": "By formatting findings into ASFF and calling the BatchImportFindings API",
+    "topic": "Integrations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the effect of updating a finding's workflow status to 'RESOLVED'?",
+    "options": [
+      "It indicates that the underlying security issue has been fixed, though the finding remains in history for 90 days",
+      "It deletes the finding from AWS servers immediately",
+      "It stops AWS Config from running checks on that resource",
+      "It automatically bans the IAM user associated with the finding"
+    ],
+    "correctAnswer": "It indicates that the underlying security issue has been fixed, though the finding remains in history for 90 days",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which of the following standards evaluates cloud workloads against Center for Internet Security (CIS) guidelines?",
+    "options": [
+      "CIS AWS Foundations Benchmark",
+      "NIST SP 800-53",
+      "ISO/IEC 27001",
+      "PCI DSS v3.2.1"
+    ],
+    "correctAnswer": "CIS AWS Foundations Benchmark",
+    "topic": "Security Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What role does AWS Config play when Security Hub evaluates security standards?",
+    "options": [
+      "AWS Config records resource configurations, and Security Hub uses AWS Config rules to evaluate standards",
+      "AWS Config blocks non-compliant API calls in real time",
+      "AWS Config encrypts all findings at rest",
+      "AWS Config acts as the primary SIEM for Security Hub"
+    ],
+    "correctAnswer": "AWS Config records resource configurations, and Security Hub uses AWS Config rules to evaluate standards",
+    "topic": "Security Standards",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How can you programmatically retrieve filtered findings from Security Hub using the AWS CLI?",
+    "options": [
+      "aws securityhub get-findings --filters <filter-criteria>",
+      "aws securityhub list-findings --query <criteria>",
+      "aws securityhub export-findings --format json",
+      "aws securityhub fetch-security-alerts"
+    ],
+    "correctAnswer": "aws securityhub get-findings --filters <filter-criteria>",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the purpose of enabling cross-region aggregation in Security Hub?",
+    "options": [
+      "To view and manage findings from multiple AWS regions in a single designated aggregation region",
+      "To replicate S3 buckets across all global regions",
+      "To lower data transfer costs between VPCs",
+      "To distribute Lambda execution across regions"
+    ],
+    "correctAnswer": "To view and manage findings from multiple AWS regions in a single designated aggregation region",
+    "topic": "Multi-Account Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which integration allows Security Hub to send findings to a ticketing system like Jira?",
+    "options": [
+      "Amazon EventBridge combined with an AWS Lambda function or AWS Partner integrations",
+      "Direct native API integration with Jira inside the Security Hub console",
+      "S3 bucket notifications sent via SMTP",
+      "CloudWatch alarms configured for HTTP webhooks"
+    ],
+    "correctAnswer": "Amazon EventBridge combined with an AWS Lambda function or AWS Partner integrations",
+    "topic": "Automation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the difference between finding suppression and finding archival in Security Hub?",
+    "options": [
+      "Suppression automatically hides matching future and current findings, whereas archival removes a specific finding instance from active view",
+      "Suppression deletes the finding, while archival keeps it",
+      "Archival applies to AWS Config rules only, while suppression applies to GuardDuty",
+      "There is no difference; they are synonymous terms"
+    ],
+    "correctAnswer": "Suppression automatically hides matching future and current findings, whereas archival removes a specific finding instance from active view",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which of the following describes the ASFF `GeneratorId` field?",
+    "options": [
+      "Identifies the tool or rule that generated the finding",
+      "The unique account ID of the resource owner",
+      "The timestamp of when the finding was created",
+      "The region where the finding was stored"
+    ],
+    "correctAnswer": "Identifies the tool or rule that generated the finding",
+    "topic": "Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How does AWS Security Hub price its service?",
+    "options": [
+      "Based on the number of security check evaluations and the number of ingested third-party findings",
+      "A flat monthly fee per AWS account",
+      "Based on the total volume of data stored in S3 buckets",
+      "Based on the number of active EC2 instances protected"
+    ],
+    "correctAnswer": "Based on the number of security check evaluations and the number of ingested third-party findings",
+    "topic": "Pricing and Limits",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Can you use AWS CloudFormation to deploy and configure Security Hub across multiple accounts?",
+    "options": [
+      "Yes, using CloudFormation StackSets alongside AWS Organizations",
+      "No, Security Hub can only be configured via the console",
+      "Yes, but only for single-account deployments",
+      "No, CloudFormation does not support Security Hub resources"
+    ],
+    "correctAnswer": "Yes, using CloudFormation StackSets alongside AWS Organizations",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What happens when a member account disassociates from a Security Hub administrator account?",
+    "options": [
+      "The member account stops sharing its findings with the administrator account",
+      "All findings in the administrator account are deleted",
+      "The member account is automatically deleted from AWS Organizations",
+      "AWS Config is disabled in the member account"
+    ],
+    "correctAnswer": "The member account stops sharing its findings with the administrator account",
+    "topic": "Multi-Account Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which tool or feature allows you to query Security Hub findings using SQL-like syntax or advanced JSON queries?",
+    "options": [
+      "Security Hub console search filters and API filter criteria",
+      "Amazon Athena integrated with Security Hub exported findings in S3",
+      "AWS CloudTrail Lake queries on Security Hub logs",
+      "DynamoDB table scans"
+    ],
+    "correctAnswer": "Amazon Athena integrated with Security Hub exported findings in S3",
+    "topic": "Insights",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When designing an automated remediation pipeline using EventBridge and Security Hub, what security consideration should be taken into account for the Lambda execution role?",
+    "options": [
+      "Ensure the IAM role has the minimum necessary permissions required to remediate only the specific finding type",
+      "Grant full administrator access to the Lambda function to handle all edge cases",
+      "Use the root account credentials inside the Lambda environment variables",
+      "Disable IAM checks for the Lambda function"
+    ],
+    "correctAnswer": "Ensure the IAM role has the minimum necessary permissions required to remediate only the specific finding type",
+    "topic": "Automation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "You notice that a custom finding ingested via `BatchImportFindings` does not trigger an EventBridge rule. What is the most likely cause?",
+    "options": [
+      "The EventBridge rule's detail-type or source pattern does not match 'aws.securityhub' and 'Security Hub Findings - Imported'",
+      "Custom findings are restricted from triggering EventBridge rules by default",
+      "The finding severity was set to LOW",
+      "The AWS Config recorder was not enabled"
+    ],
+    "correctAnswer": "The EventBridge rule's detail-type or source pattern does not match 'aws.securityhub' and 'Security Hub Findings - Imported'",
+    "topic": "Automation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When building an architectural data lake for compliance reporting, you export Security Hub findings to S3 via EventBridge. You observe duplicate findings being delivered. What is the standard architectural pattern to handle deduplication?",
+    "options": [
+      "Use the finding's `Id` and `UpdatedAt` timestamp in an ETL process (e.g., AWS Glue / Athena) to retain only the latest record",
+      "Configure Security Hub to block duplicate event generation",
+      "Increase the EventBridge bus capacity",
+      "Use S3 Object Versioning to overwrite old findings"
+    ],
+    "correctAnswer": "Use the finding's `Id` and `UpdatedAt` timestamp in an ETL process (e.g., AWS Glue / Athena) to retain only the latest record",
+    "topic": "Automation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "An enterprise has multiple AWS accounts spanning several AWS partitions (e.g., standard AWS partition and AWS GovCloud). Can AWS Security Hub aggregate findings across these different partitions into a single administrator account?",
+    "options": [
+      "No, cross-partition aggregation is not supported; aggregation is limited within a single partition",
+      "Yes, via direct cross-partition IAM trust relationships",
+      "Yes, using Amazon CloudWatch cross-partition metrics",
+      "Yes, provided AWS Organizations has all-features enabled"
+    ],
+    "correctAnswer": "No, cross-partition aggregation is not supported; aggregation is limited within a single partition",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "You need to programmatically disable a specific standard control across 200 member accounts in an AWS Organization. What is the most efficient and scalable method?",
+    "options": [
+      "Use Security Hub central configuration via the AWS Organizations delegated administrator to disable the control at the root level",
+      "Write a multi-threaded Python script using Boto3 to iterate through all 200 accounts and call `BatchDisableStandards` in each region",
+      "Create an individual AWS CloudFormation StackSet for each account",
+      "Manually log into each account's Security Hub console"
+    ],
+    "correctAnswer": "Use Security Hub central configuration via the AWS Organizations delegated administrator to disable the control at the root level",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "In the AWS Security Finding Format (ASFF), what is the exact structural relationship between `Criticality` and `Severity`?",
+    "options": [
+      "`Severity` represents the score/label assigned by the finding generator, while `Criticality` is a user-defined score (0-100) indicating the importance of the affected resource to the business",
+      "`Severity` and `Criticality` are identical fields used interchangeably by GuardDuty and Inspector",
+      "`Criticality` is managed exclusively by AWS Config, while `Severity` is managed by Security Hub",
+      "There is no `Criticality` field in ASFF"
+    ],
+    "correctAnswer": "`Severity` represents the score/label assigned by the finding generator, while `Criticality` is a user-defined score (0-100) indicating the importance of the affected resource to the business",
+    "topic": "Findings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When writing a custom ASFF finding for ingestion into Security Hub, which fields are strictly required by the `BatchImportFindings` API schema?",
+    "options": [
+      "SchemaVersion, Id, ProductArn, GeneratorId, AwsAccountId, Types, FirstObservedAt, LastObservedAt, Severity, Title, Description",
+      "Id, Title, Severity, AwsAccountId only",
+      "ProductArn, GeneratorId, Severity, Description only",
+      "SchemaVersion, Id, Title, Region, Resources"
+    ],
+    "correctAnswer": "SchemaVersion, Id, ProductArn, GeneratorId, AwsAccountId, Types, FirstObservedAt, LastObservedAt, Severity, Title, Description",
+    "topic": "Findings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "You have configured cross-region aggregation in Security Hub with `us-east-1` as the aggregation region. If a finding is updated in `eu-west-1`, how is it synchronized to `us-east-1`?",
+    "options": [
+      "Security Hub asynchronously replicates finding creations, updates, and archives to the aggregation region",
+      "You must invoke a Lambda function to pull updates from eu-west-1 to us-east-1",
+      "Findings are synchronized only when an administrator manually refreshes the console",
+      "Updates are batched and synced once every 24 hours"
+    ],
+    "correctAnswer": "Security Hub asynchronously replicates finding creations, updates, and archives to the aggregation region",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "A security engineer notices that compliance scores for the CIS benchmark dropped unexpectedly across several member accounts. AWS Config recorder is running. What is a common root cause for sudden drops in Security Hub security scores?",
+    "options": [
+      "Creation of new non-compliant resources or changes to AWS Config rules/IAM permissions preventing control evaluation",
+      "Security Hub automatically deletes findings older than 7 days",
+      "AWS Config automatically disables rule evaluations during weekends",
+      "Member accounts revoked cross-account trust with the root billing account"
+    ],
+    "correctAnswer": "Creation of new non-compliant resources or changes to AWS Config rules/IAM permissions preventing control evaluation",
+    "topic": "Security Standards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How does AWS Security Hub determine the product ARN (`ProductArn`) for findings generated natively by Security Hub standards controls?",
+    "options": [
+      "It uses the ARN pattern `arn:aws:securityhub:region:aws:product/aws/securityhub`",
+      "It uses the AWS Config service ARN",
+      "It generates a randomized UUID per standard",
+      "It uses the account ID of the member running the check"
+    ],
+    "correctAnswer": "It uses the ARN pattern `arn:aws:securityhub:region:aws:product/aws/securityhub`",
+    "topic": "Security Standards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When implementing suppression rules in Security Hub, what happens to existing active findings that match the newly created suppression criteria?",
+    "options": [
+      "Existing matching findings are asynchronously updated to have their workflow status set to SUPPRESSED",
+      "Existing findings remain ACTIVE until manually archived",
+      "Existing findings are permanently deleted from the database",
+      "Suppression rules only apply to newly generated findings and do not affect existing ones"
+    ],
+    "correctAnswer": "Existing matching findings are asynchronously updated to have their workflow status set to SUPPRESSED",
+    "topic": "Findings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the behavior of Security Hub when an AWS Organizations member account is removed from the organization?",
+    "options": [
+      "Security Hub automatically disassociates the member account from the delegated administrator and deletes the member's security hub configuration if managed centrally",
+      "The member account retains its link to the Security Hub administrator indefinitely",
+      "Security Hub locks all resources in the member account until re-attached",
+      "Findings from that account are immediately transferred to the management account root"
+    ],
+    "correctAnswer": "Security Hub automatically disassociates the member account from the delegated administrator and deletes the member's security hub configuration if managed centrally",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "You are designing a multi-region disaster recovery plan for Security Hub compliance data. Can you restore deleted Security Hub findings using AWS Backup?",
+    "options": [
+      "No, AWS Backup does not support AWS Security Hub findings; findings must be exported to S3/Athena for long-term retention",
+      "Yes, by restoring the underlying AWS Config historical snapshots",
+      "Yes, by calling the `RestoreFindings` API in Security Hub",
+      "Yes, if S3 versioning is enabled on the Security Hub console bucket"
+    ],
+    "correctAnswer": "No, AWS Backup does not support AWS Security Hub findings; findings must be exported to S3/Athena for long-term retention",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "Which Boto3 method should you use to update the workflow status of a specific finding in Python?",
+    "options": [
+      "batch_update_findings",
+      "update_security_finding",
+      "modify_finding_state",
+      "put_finding_updates"
+    ],
+    "correctAnswer": "batch_update_findings",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When configuring Security Hub integration with Amazon Detective, what architectural capability does this enable?",
+    "options": [
+      "It allows you to pivot from a Security Hub finding directly into Amazon Detective to investigate the root cause and entity behavior",
+      "It allows Detective to automatically remediate GuardDuty findings",
+      "It automatically synchronizes S3 bucket access logs into Security Hub",
+      "It replaces AWS Config as the evaluation engine for Security Hub standards"
+    ],
+    "correctAnswer": "It allows you to pivot from a Security Hub finding directly into Amazon Detective to investigate the root cause and entity behavior",
+    "topic": "Integrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the maximum number of filter conditions you can include in a single `GetFindings` API request query?",
+    "options": [
+      "Subject to API request size limits, but typically up to 10 distinct filter categories with multiple values supported per filter",
+      "Exactly 1 filter condition",
+      "Up to 1000 filters",
+      "No filters are permitted via API"
+    ],
+    "correctAnswer": "Subject to API request size limits, but typically up to 10 distinct filter categories with multiple values supported per filter",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "If an AWS Config custom rule fails, how long does it typically take for Security Hub to reflect the corresponding non-compliant control finding?",
+    "options": [
+      "Within minutes, as AWS Config evaluations trigger Security Hub near-real-time ingestion via EventBridge",
+      "Exactly 24 hours via scheduled batch processing",
+      "Only after a manual scan is triggered via the Security Hub console",
+      "Exactly 7 days during weekly compliance sweeps"
+    ],
+    "correctAnswer": "Within minutes, as AWS Config evaluations trigger Security Hub near-real-time ingestion via EventBridge",
+    "topic": "Security Standards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How are AWS Security Hub finding IDs structured when generated by standard controls?",
+    "options": [
+      "They incorporate a composite string containing the standard ARN, control ID, and resource identifier to ensure uniqueness",
+      "They use a sequential integer counter per AWS account",
+      "They are identical to the associated Amazon CloudWatch alarm ID",
+      "They use a randomized MD5 hash of the resource tag set"
+    ],
+    "correctAnswer": "They incorporate a composite string containing the standard ARN, control ID, and resource identifier to ensure uniqueness",
+    "topic": "Findings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When utilizing AWS Security Hub with AWS Control Tower, how is Security Hub enabled across new accounts created via Account Factory?",
+    "options": [
+      "Control Tower automatically registers new accounts with Security Hub and associates them with the designated delegated administrator through lifecycle hooks / Lander scripts",
+      "Security Hub must be manually enabled by a human operator for every new account",
+      "Control Tower disables Security Hub to save costs",
+      "Security Hub replaces Control Tower entirely"
+    ],
+    "correctAnswer": "Control Tower automatically registers new accounts with Security Hub and associates them with the designated delegated administrator through lifecycle hooks / Lander scripts",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the technical impact of calling `DisableSecurityHub` in an account that is currently configured as a Security Hub administrator account with active member accounts?",
+    "options": [
+      "It removes administrator privileges, disassociates all member accounts, deletes local findings, and stops all standard evaluations",
+      "It promotes the first member account to administrator automatically",
+      "It archives findings to S3 before shutting down",
+      "It throws an AccessDeniedException unless all member accounts are manually removed first"
+    ],
+    "correctAnswer": "It removes administrator privileges, disassociates all member accounts, deletes local findings, and stops all standard evaluations",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "You are writing an IAM policy for a CI/CD pipeline service role that needs to enable Security Hub and configure standards. Which IAM action is required beyond basic `securityhub:EnableSecurityHub`?",
+    "options": [
+      "securityhub:BatchEnableStandards",
+      "securityhub:CreateAccount",
+      "iam:PassRoleSecurityHub",
+      "config:PutConfigurationRecorder"
+    ],
+    "correctAnswer": "securityhub:BatchEnableStandards",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How does the ASFF `Resources` object represent complex AWS resource relationships, such as an EC2 instance attached to a VPC and Security Group?",
+    "options": [
+      "Through nested resource objects and detail dictionaries specifying resource type, ID, and partition-specific metadata",
+      "By storing raw network packet captures",
+      "By referencing external database foreign keys",
+      "By flattening all attributes into a single string tag"
+    ],
+    "correctAnswer": "Through nested resource objects and detail dictionaries specifying resource type, ID, and partition-specific metadata",
+    "topic": "Findings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "An auditor requests proof of historical compliance states for a specific CIS control from 6 months ago. Security Hub findings only retain 90 days. What is the recommended architectural solution to fulfill this audit requirement?",
+    "options": [
+      "Query historical compliance data from an S3 data lake populated continuously via EventBridge streams of Security Hub findings or AWS Config history",
+      "Restore the findings from AWS CloudTrail logs using Athena",
+      "Contact AWS Support to retrieve deleted Security Hub database backups",
+      "Increase the Security Hub finding retention limit in console settings to 365 days"
+    ],
+    "correctAnswer": "Query historical compliance data from an S3 data lake populated continuously via EventBridge streams of Security Hub findings or AWS Config history",
+    "topic": "Insights",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When deploying Security Hub across a multi-account AWS environment using Terraform, what resource manages the relationship between the administrator account and member accounts?",
+    "options": [
+      "aws_securityhub_member and aws_securityhub_organization_admin_account",
+      "aws_iam_account_alias",
+      "aws_organizations_account_link",
+      "aws_config_delivery_channel"
+    ],
+    "correctAnswer": "aws_securityhub_member and aws_securityhub_organization_admin_account",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What happens when an integrated partner service (e.g., Palo Alto Networks or CrowdStrike) updates a finding that was previously imported into Security Hub?",
+    "options": [
+      "The partner service sends an updated finding with the same finding `Id` using `BatchImportFindings`, and Security Hub overwrites the existing finding state",
+      "Security Hub rejects the update as a duplicate ID conflict",
+      "Security Hub creates a new separate finding with a distinct ID",
+      "The update is queued until manually approved by the administrator"
+    ],
+    "correctAnswer": "The partner service sends an updated finding with the same finding `Id` using `BatchImportFindings`, and Security Hub overwrites the existing finding state",
+    "topic": "Integrations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "How can you ensure that custom remediation actions triggered by Security Hub findings are executed securely without exposing sensitive credentials in Lambda environment variables?",
+    "options": [
+      "Store credentials and API tokens in AWS Secrets Manager or Parameter Store and grant the Lambda execution role permissions to retrieve them at runtime",
+      "Hardcode credentials inside the Lambda function source code",
+      "Pass credentials as plain-text parameters in the EventBridge rule payload",
+      "Use root account access keys stored in an S3 bucket"
+    ],
+    "correctAnswer": "Store credentials and API tokens in AWS Secrets Manager or Parameter Store and grant the Lambda execution role permissions to retrieve them at runtime",
+    "topic": "Automation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the functional purpose of the `Types` array attribute in the ASFF specification?",
+    "options": [
+      "To categorize findings using a standardized taxonomy (e.g., 'Software and Configuration Checks/AWS Security Best Practice')",
+      "To define the cloud provider name (AWS, Azure, GCP)",
+      "To specify the pricing tier of the affected resource",
+      "To indicate whether the finding is manual or automated"
+    ],
+    "correctAnswer": "To categorize findings using a standardized taxonomy (e.g., 'Software and Configuration Checks/AWS Security Best Practice')",
+    "topic": "Findings",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "You configure a new security standard in Security Hub, but the compliance score remains at 0% with zero evaluations recorded. What prerequisite is most likely missing?",
+    "options": [
+      "AWS Config recorders and delivery channels are not enabled or properly configured in the target region/accounts",
+      "Amazon GuardDuty is disabled",
+      "IAM Access Analyzer is missing an encryption key",
+      "The Security Hub administrator account has not accepted the invitation"
+    ],
+    "correctAnswer": "AWS Config recorders and delivery channels are not enabled or properly configured in the target region/accounts",
+    "topic": "Security Standards",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "When configuring AWS Security Hub automatic enablement for new organization accounts, what permission must be granted to Security Hub within AWS Organizations?",
+    "options": [
+      "Service-linked role creation permissions (`iam:CreateServiceLinkedRole` for Security Hub)",
+      "Full administrative control over EC2 and S3",
+      "Permission to bypass MFA for all root accounts",
+      "S3 bucket read/write permissions across all member accounts"
+    ],
+    "correctAnswer": "Service-linked role creation permissions (`iam:CreateServiceLinkedRole` for Security Hub)",
+    "topic": "Multi-Account Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "AWS Security Hub",
+    "question": "What is the primary constraint when attempting to filter Security Hub findings by custom product fields using the `GetFindings` API?",
+    "options": [
+      "Filters must reference valid ASFF attribute paths, and custom product fields must be mapped to supported filter parameters or queried via partner-specific metadata fields",
+      "Custom product fields cannot be filtered under any circumstances",
+      "Filtering is restricted exclusively to the `Severity` and `Title` attributes",
+      "All custom fields must be converted to numeric integers before filtering"
+    ],
+    "correctAnswer": "Filters must reference valid ASFF attribute paths, and custom product fields must be mapped to supported filter parameters or queried via partner-specific metadata fields",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1934 @@
+[
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the primary purpose of MongoDB's aggregation framework?",
+    "options": [
+      "To store large binary files",
+      "To process data records and return computed results",
+      "To replace all CRUD operations",
+      "To manage database indexes automatically"
+    ],
+    "correctAnswer": "To process data records and return computed results",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage is used at the beginning of an aggregation pipeline to filter documents using standard query operators?",
+    "options": [
+      "$project",
+      "$match",
+      "$group",
+      "$sort"
+    ],
+    "correctAnswer": "$match",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How are stages passed into the db.collection.aggregate() method?",
+    "options": [
+      "As a single document",
+      "As an array of documents",
+      "As key-value pairs in an object",
+      "As comma-separated string arguments"
+    ],
+    "correctAnswer": "As an array of documents",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which aggregation stage is used to rename, add, or remove fields from documents?",
+    "options": [
+      "$group",
+      "$match",
+      "$project",
+      "$limit"
+    ],
+    "correctAnswer": "$project",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used within a $group stage to calculate the sum of numeric values?",
+    "options": [
+      "$total",
+      "$add",
+      "$sum",
+      "$count"
+    ],
+    "correctAnswer": "$sum",
+    "topic": "Accumulators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage limits the number of documents passed to the next stage in the pipeline?",
+    "options": [
+      "$max",
+      "$top",
+      "$limit",
+      "$slice"
+    ],
+    "correctAnswer": "$limit",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage skips a specified number of documents in the pipeline?",
+    "options": [
+      "$jump",
+      "$offset",
+      "$skip",
+      "$drop"
+    ],
+    "correctAnswer": "$skip",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage is used to sort the documents by a specified field?",
+    "options": [
+      "$order",
+      "$sort",
+      "$arrange",
+      "$rank"
+    ],
+    "correctAnswer": "$sort",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What does the _id field represent inside a $group stage accumulation?",
+    "options": [
+      "The primary key of the first document",
+      "The grouping key or expression",
+      "A randomly generated ObjectId",
+      "The total count of grouped documents"
+    ],
+    "correctAnswer": "The grouping key or expression",
+    "topic": "$group",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which accumulator finds the average value of a numeric field in a $group stage?",
+    "options": [
+      "$mean",
+      "$average",
+      "$avg",
+      "$calcAvg"
+    ],
+    "correctAnswer": "$avg",
+    "topic": "Accumulators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which accumulator returns the maximum value in a group?",
+    "options": [
+      "$highest",
+      "$max",
+      "$maximum",
+      "$top"
+    ],
+    "correctAnswer": "$max",
+    "topic": "Accumulators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which accumulator returns the minimum value in a group?",
+    "options": [
+      "$min",
+      "$minimum",
+      "$lowest",
+      "$bottom"
+    ],
+    "correctAnswer": "$min",
+    "topic": "Accumulators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the symbol used to reference a field name in aggregation expressions?",
+    "options": [
+      "#",
+      "@",
+      "$",
+      "&"
+    ],
+    "correctAnswer": "$",
+    "topic": "Expressions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage counts the total number of documents passed from the previous stage?",
+    "options": [
+      "$sum",
+      "$total",
+      "$count",
+      "$size"
+    ],
+    "correctAnswer": "$count",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage adds new fields to documents, often used to create computed fields without replacing the whole document?",
+    "options": [
+      "$project",
+      "$addFields",
+      "$modify",
+      "$update"
+    ],
+    "correctAnswer": "$addFields",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which method is called on a collection to execute an aggregation pipeline?",
+    "options": [
+      "db.collection.runPipeline()",
+      "db.collection.aggregate()",
+      "db.collection.process()",
+      "db.collection.query()"
+    ],
+    "correctAnswer": "db.collection.aggregate()",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Can an aggregation pipeline contain multiple stages of the same type (e.g., multiple $match stages)?",
+    "options": [
+      "No, each stage type can only be used once",
+      "Yes, stages can be repeated in any order",
+      "Yes, but only if they are consecutive",
+      "No, only one $match is allowed per pipeline"
+    ],
+    "correctAnswer": "Yes, stages can be repeated in any order",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How are individual stages processed in an aggregation pipeline?",
+    "options": [
+      "Concurrently across all documents",
+      "Sequentially, one stage at a time passing results to the next",
+      "In reverse order from last to first",
+      "Randomly"
+    ],
+    "correctAnswer": "Sequentially, one stage at a time passing results to the next",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator performs string concatenation in aggregation expressions?",
+    "options": [
+      "$concat",
+      "$join",
+      "$combine",
+      "$mergeStrings"
+    ],
+    "correctAnswer": "$concat",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator returns the size of an array or string?",
+    "options": [
+      "$length",
+      "$count",
+      "$size",
+      "$arrayLength"
+    ],
+    "correctAnswer": "$size",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage outputs the resulting documents of an aggregation pipeline to a specified collection?",
+    "options": [
+      "$save",
+      "$out",
+      "$write",
+      "$export"
+    ],
+    "correctAnswer": "$out",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "In a $sort stage, what value represents ascending order?",
+    "options": [
+      "1",
+      "-1",
+      "true",
+      "\"asc\""
+    ],
+    "correctAnswer": "1",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "In a $sort stage, what value represents descending order?",
+    "options": [
+      "0",
+      "-1",
+      "false",
+      "\"desc\""
+    ],
+    "correctAnswer": "-1",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used for conditional evaluation similar to an if-then-else statement?",
+    "options": [
+      "$condition",
+      "$ifElse",
+      "$cond",
+      "$branch"
+    ],
+    "correctAnswer": "$cond",
+    "topic": "Conditional Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage deconstructs an array field from the input documents to output a document for each element?",
+    "options": [
+      "$split",
+      "$unwind",
+      "$flatten",
+      "$expand"
+    ],
+    "correctAnswer": "$unwind",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator checks if a field is equal to a specified value in an expression?",
+    "options": [
+      "$eq",
+      "$equals",
+      "$is",
+      "$match"
+    ],
+    "correctAnswer": "$eq",
+    "topic": "Comparison Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator performs a logical AND operation on an array of expressions?",
+    "options": [
+      "$and",
+      "$all",
+      "$both",
+      "$intersect"
+    ],
+    "correctAnswer": "$and",
+    "topic": "Logical Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator performs a logical OR operation on an array of expressions?",
+    "options": [
+      "$or",
+      "$any",
+      "$either",
+      "$union"
+    ],
+    "correctAnswer": "$or",
+    "topic": "Logical Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator negates a boolean expression?",
+    "options": [
+      "$not",
+      "$neg",
+      "$invert",
+      "$false"
+    ],
+    "correctAnswer": "$not",
+    "topic": "Logical Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator adds two numeric values together in an expression?",
+    "options": [
+      "$sum",
+      "$plus",
+      "$add",
+      "$combine"
+    ],
+    "correctAnswer": "$add",
+    "topic": "Arithmetic Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator subtracts one numeric value from another in an expression?",
+    "options": [
+      "$minus",
+      "$subtract",
+      "$diff",
+      "$remove"
+    ],
+    "correctAnswer": "$subtract",
+    "topic": "Arithmetic Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator multiplies numeric values in an expression?",
+    "options": [
+      "$multiply",
+      "$times",
+      "$product",
+      "$mult"
+    ],
+    "correctAnswer": "$multiply",
+    "topic": "Arithmetic Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator divides one numeric value by another in an expression?",
+    "options": [
+      "$div",
+      "$divide",
+      "$split",
+      "$quotient"
+    ],
+    "correctAnswer": "$divide",
+    "topic": "Arithmetic Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the purpose of the $out stage regarding existing collections?",
+    "options": [
+      "It appends data to the collection",
+      "It drops the existing collection (or replaces it) and writes new data",
+      "It throws an error if the collection exists",
+      "It merges the documents with existing ones"
+    ],
+    "correctAnswer": "It drops the existing collection (or replaces it) and writes new data",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage is used to perform a left outer join to another collection in the same database?",
+    "options": [
+      "$join",
+      "$lookup",
+      "$connect",
+      "$merge"
+    ],
+    "correctAnswer": "$lookup",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator converts a string to uppercase in an expression?",
+    "options": [
+      "$toUpper",
+      "$upper",
+      "$uppercase",
+      "$caps"
+    ],
+    "correctAnswer": "$toUpper",
+    "topic": "String Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator converts a string to lowercase in an expression?",
+    "options": [
+      "$toLower",
+      "$lower",
+      "$lowercase",
+      "$small"
+    ],
+    "correctAnswer": "$toLower",
+    "topic": "String Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator checks if a specified value is greater than another value?",
+    "options": [
+      "$gt",
+      "$greater",
+      "$above",
+      "$more"
+    ],
+    "correctAnswer": "$gt",
+    "topic": "Comparison Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator checks if a specified value is less than another value?",
+    "options": [
+      "$lt",
+      "$less",
+      "$below",
+      "$under"
+    ],
+    "correctAnswer": "$lt",
+    "topic": "Comparison Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator checks if a specified value is greater than or equal to another value?",
+    "options": [
+      "$gte",
+      "$ge",
+      "$min",
+      "$notLessThan"
+    ],
+    "correctAnswer": "$gte",
+    "topic": "Comparison Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator checks if a specified value is less than or equal to another value?",
+    "options": [
+      "$lte",
+      "$le",
+      "$max",
+      "$notGreaterThan"
+    ],
+    "correctAnswer": "$lte",
+    "topic": "Comparison Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator checks if two values are not equal?",
+    "options": [
+      "$ne",
+      "$notEqual",
+      "$diff",
+      "$neq"
+    ],
+    "correctAnswer": "$ne",
+    "topic": "Comparison Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage is used to replace the input document with the specified document?",
+    "options": [
+      "$replaceRoot",
+      "$swapRoot",
+      "$setNewRoot",
+      "$changeRoot"
+    ],
+    "correctAnswer": "$replaceRoot",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator returns the current date and time in an expression?",
+    "options": [
+      "$now",
+      "$currentDate",
+      "$dateToday",
+      "$time"
+    ],
+    "correctAnswer": "$now",
+    "topic": "Date Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator extracts the year from a date object?",
+    "options": [
+      "$getYear",
+      "$year",
+      "$extractYear",
+      "$dateYear"
+    ],
+    "correctAnswer": "$year",
+    "topic": "Date Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator extracts the month from a date object?",
+    "options": [
+      "$month",
+      "$getMonth",
+      "$dateMonth",
+      "$extractMonth"
+    ],
+    "correctAnswer": "$month",
+    "topic": "Date Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator extracts the day of the month from a date object?",
+    "options": [
+      "$day",
+      "$dayOfMonth",
+      "$dateDay",
+      "$extractDay"
+    ],
+    "correctAnswer": "$dayOfMonth",
+    "topic": "Date Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What happens if you omit the $out stage in an aggregation pipeline?",
+    "options": [
+      "The query fails with a syntax error",
+      "The results are returned to the client application",
+      "The collection is automatically deleted",
+      "Nothing is returned"
+    ],
+    "correctAnswer": "The results are returned to the client application",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage can be used to reshape a document by including specific fields and explicitly excluding others (except _id)?",
+    "options": [
+      "$match",
+      "$group",
+      "$project",
+      "$sort"
+    ],
+    "correctAnswer": "$project",
+    "topic": "Stages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used to evaluate an expression and return one of several possible result expressions based on matching case values?",
+    "options": [
+      "$switch",
+      "$case",
+      "$match",
+      "$branch"
+    ],
+    "correctAnswer": "$switch",
+    "topic": "Conditional Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How does placing a $match stage at the very beginning of a pipeline improve performance?",
+    "options": [
+      "It creates an index automatically",
+      "It uses existing indexes to filter documents early, reducing the working set size",
+      "It compresses the documents on disk",
+      "It disables write operations"
+    ],
+    "correctAnswer": "It uses existing indexes to filter documents early, reducing the working set size",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which pipeline optimization technique involves moving $match stages earlier in the pipeline?",
+    "options": [
+      "Pipeline coalescing",
+      "Pipeline restriction",
+      "Pipeline compaction",
+      "Index merging"
+    ],
+    "correctAnswer": "Pipeline coalescing",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the default memory limit for an aggregation stage before MongoDB returns an error (unless allowDiskUse is true)?",
+    "options": [
+      "32 megabytes",
+      "64 megabytes",
+      "100 megabytes",
+      "500 megabytes"
+    ],
+    "correctAnswer": "100 megabytes",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How do you enable writing intermediate sort or group data to temporary files when exceeding memory limits?",
+    "options": [
+      "Set diskUse: true in options",
+      "Set allowDiskUse: true",
+      "Set useTempFiles: 1",
+      "Configure storageEngine to disk"
+    ],
+    "correctAnswer": "Set allowDiskUse: true",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "In a $lookup stage, what are the four mandatory fields required for basic operation?",
+    "options": [
+      "from, localField, foreignField, as",
+      "collection, match, project, target",
+      "source, target, joinField, output",
+      "from, joinOn, matchWith, out"
+    ],
+    "correctAnswer": "from, localField, foreignField, as",
+    "topic": "$lookup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the output format of the array produced by a standard $lookup stage?",
+    "options": [
+      "A flattened single object",
+      "An array of matching documents from the foreign collection",
+      "A comma-separated string of IDs",
+      "A count of matching documents"
+    ],
+    "correctAnswer": "An array of matching documents from the foreign collection",
+    "topic": "$lookup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage can be used immediately after a $lookup to convert the joined array into a single object (or null if empty)?",
+    "options": [
+      "$flatten",
+      "$unwind with preserveNullAndEmptyArrays",
+      "$project",
+      "$arrayToObject"
+    ],
+    "correctAnswer": "$unwind with preserveNullAndEmptyArrays",
+    "topic": "$lookup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What does the $merge stage do that $out cannot do?",
+    "options": [
+      "Write data to a collection in a different database",
+      "Merge results into an existing collection with options for insert, update, and replace",
+      "Process data faster using multi-threading",
+      "Execute without memory limits"
+    ],
+    "correctAnswer": "Merge results into an existing collection with options for insert, update, and replace",
+    "topic": "Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used in a $group stage to collect all values into an array, including duplicates?",
+    "options": [
+      "$addToSet",
+      "$push",
+      "$collect",
+      "$arrayAgg"
+    ],
+    "correctAnswer": "$push",
+    "topic": "Accumulators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used in a $group stage to collect unique values into an array?",
+    "options": [
+      "$push",
+      "$unique",
+      "$addToSet",
+      "$set"
+    ],
+    "correctAnswer": "$addToSet",
+    "topic": "Accumulators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the behavior of $unwind when encountering a document where the target array field is missing or null (without preserveNullAndEmptyArrays)?",
+    "options": [
+      "It outputs the document with a null array field",
+      "It drops the document from the result stream",
+      "It throws a runtime error",
+      "It replaces the array with an empty array"
+    ],
+    "correctAnswer": "It drops the document from the result stream",
+    "topic": "$unwind",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage allows you to execute custom JavaScript functions inside the aggregation pipeline?",
+    "options": [
+      "$eval",
+      "$function",
+      "$script",
+      "$code"
+    ],
+    "correctAnswer": "$function",
+    "topic": "Advanced Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used to iterate over an array and apply an expression to each element, similar to a JavaScript map function?",
+    "options": [
+      "$filter",
+      "$reduce",
+      "$map",
+      "$transform"
+    ],
+    "correctAnswer": "$map",
+    "topic": "Array Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator selects a subset of an array based on a specified condition?",
+    "options": [
+      "$select",
+      "$filter",
+      "$slice",
+      "$find"
+    ],
+    "correctAnswer": "$filter",
+    "topic": "Array Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator applies an expression to accumulate a single value from all elements of an array (similar to reduce)?",
+    "options": [
+      "$accumulate",
+      "$fold",
+      "$reduce",
+      "$combine"
+    ],
+    "correctAnswer": "$reduce",
+    "topic": "Array Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How can you include the array element's index when using $unwind?",
+    "options": [
+      "Using the indexField option",
+      "Using the includeArrayIndex option",
+      "Indices are automatically added as _index",
+      "Using the trackIndex option"
+    ],
+    "correctAnswer": "Using the includeArrayIndex option",
+    "topic": "$unwind",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the purpose of the $facet stage?",
+    "options": [
+      "To index multiple fields simultaneously",
+      "To process multiple aggregation pipelines within a single stage on the same set of input documents",
+      "To split a collection across multiple shards",
+      "To cache pipeline results in RAM"
+    ],
+    "correctAnswer": "To process multiple aggregation pipelines within a single stage on the same set of input documents",
+    "topic": "Advanced Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage is commonly used for pagination by combining $facet with $skip and $limit?",
+    "options": [
+      "$paginate",
+      "$facet",
+      "$bucket",
+      "$sortByCount"
+    ],
+    "correctAnswer": "$facet",
+    "topic": "Advanced Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage categorizes incoming documents into groups, called buckets, based on a specified expression and bucket boundaries?",
+    "options": [
+      "$group",
+      "$bucket",
+      "$classify",
+      "$range"
+    ],
+    "correctAnswer": "$bucket",
+    "topic": "Advanced Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the difference between $bucket and $bucketAuto?",
+    "options": [
+      "$bucketAuto automatically determines bucket boundaries to evenly distribute documents across a specified number of buckets",
+      "$bucketAuto only works on dates",
+      "$bucketAuto does not allow accumulator expressions",
+      "There is no difference"
+    ],
+    "correctAnswer": "$bucketAuto automatically determines bucket boundaries to evenly distribute documents across a specified number of buckets",
+    "topic": "Advanced Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage groups incoming documents by the value of a specified expression, computes the count of documents in each group, and sorts the results by count in descending order?",
+    "options": [
+      "$groupAndSort",
+      "$sortByCount",
+      "$frequency",
+      "$countGroup"
+    ],
+    "correctAnswer": "$sortByCount",
+    "topic": "Advanced Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator returns the document with the maximum value of an expression within a $group stage?",
+    "options": [
+      "$max",
+      "$top",
+      "$first",
+      "$maxN"
+    ],
+    "correctAnswer": "$max",
+    "topic": "Accumulators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Can an aggregation pipeline use indexes for sorting if the $sort stage appears before any documents are modified?",
+    "options": [
+      "No, $sort never uses indexes",
+      "Yes, if the $sort keys match an existing index prefix",
+      "Only if allowDiskUse is false",
+      "Only on sharded clusters"
+    ],
+    "correctAnswer": "Yes, if the $sort keys match an existing index prefix",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used to perform regex matching within an aggregation expression (e.g., in $match or $project)?",
+    "options": [
+      "$regexMatch",
+      "$matchRegex",
+      "$regexFind",
+      "$searchRegex"
+    ],
+    "correctAnswer": "$regexMatch",
+    "topic": "String Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator parses a JSON string or converts BSON to/from types, or formats dates into string representations?",
+    "options": [
+      "$toString",
+      "$dateFromString",
+      "$parseJson",
+      "$convert"
+    ],
+    "correctAnswer": "$dateFromString",
+    "topic": "Date Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How do you reference fields from the root document when you are deep inside nested expressions or stages?",
+    "options": [
+      "Using $$ROOT",
+      "Using $parent",
+      "Using @root",
+      "Using _root"
+    ],
+    "correctAnswer": "Using $$ROOT",
+    "topic": "System Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What does the system variable $$CURRENT represent in an aggregation pipeline?",
+    "options": [
+      "The global database configuration",
+      "The currently executing pipeline stage number",
+      "The document currently being processed in the pipeline stage",
+      "The timestamp of query initiation"
+    ],
+    "correctAnswer": "The document currently being processed in the pipeline stage",
+    "topic": "System Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used to merge two or more arrays together into a single array?",
+    "options": [
+      "$concatArrays",
+      "$mergeArrays",
+      "$unionArrays",
+      "$appendArrays"
+    ],
+    "correctAnswer": "$concatArrays",
+    "topic": "Array Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator checks if an array contains a specified value?",
+    "options": [
+      "$has",
+      "$in",
+      "$contains",
+      "$exists"
+    ],
+    "correctAnswer": "$in",
+    "topic": "Array Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator removes duplicate values from an array?",
+    "options": [
+      "$unique",
+      "$distinct",
+      "$setUnion",
+      "$setDifference"
+    ],
+    "correctAnswer": "$setUnion",
+    "topic": "Set Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator returns elements that appear in all given arrays?",
+    "options": [
+      "$setIntersection",
+      "$arrayIntersect",
+      "$intersect",
+      "$commonElements"
+    ],
+    "correctAnswer": "$setIntersection",
+    "topic": "Set Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage is used to perform a join with complex conditions (like inequality joins) that standard $lookup localField/foreignField cannot handle?",
+    "options": [
+      "$lookup with pipeline syntax",
+      "$complexJoin",
+      "$graphLookup",
+      "$matchJoin"
+    ],
+    "correctAnswer": "$lookup with pipeline syntax",
+    "topic": "$lookup",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the primary function of the $graphLookup stage?",
+    "options": [
+      "To generate graphical charts",
+      "To perform recursive search operations on a collection (hierarchical data/graphs)",
+      "To analyze network traffic",
+      "To join time-series data"
+    ],
+    "correctAnswer": "To perform recursive search operations on a collection (hierarchical data/graphs)",
+    "topic": "Advanced Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which parameter in $graphLookup specifies the field name for the recursive output array?",
+    "options": [
+      "outputField",
+      "as",
+      "target",
+      "result"
+    ],
+    "correctAnswer": "as",
+    "topic": "Advanced Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage can be used to generate a sequence of numbers?",
+    "options": [
+      "$sequence",
+      "$range",
+      "$generate",
+      "$numbers"
+    ],
+    "correctAnswer": "$range",
+    "topic": "Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator performs type conversion of a field to a specified BSON type?",
+    "options": [
+      "$cast",
+      "$convert",
+      "$typeOf",
+      "$toType"
+    ],
+    "correctAnswer": "$convert",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What does the $unset stage do in an aggregation pipeline?",
+    "options": [
+      "Resets all accumulator values",
+      "Removes/deletes specified fields from documents",
+      "Clears the cache",
+      "Deletes the collection"
+    ],
+    "correctAnswer": "Removes/deletes specified fields from documents",
+    "topic": "Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How does $set differ from $addFields?",
+    "options": [
+      "They are exact synonyms; $set is an alias for $addFields introduced in MongoDB 4.2",
+      "$set can only be used on strings",
+      "$addFields is deprecated",
+      "$set cannot overwrite existing fields"
+    ],
+    "correctAnswer": "They are exact synonyms; $set is an alias for $addFields introduced in MongoDB 4.2",
+    "topic": "Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator returns the substring of a string given a starting index and length?",
+    "options": [
+      "$substr",
+      "$substrBytes",
+      "$slice",
+      "$substring"
+    ],
+    "correctAnswer": "$substrBytes",
+    "topic": "String Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Why is placing $limit or $skip before $sort generally discouraged unless combined properly?",
+    "options": [
+      "It causes syntax errors",
+      "It limits or skips documents before sorting them, resulting in arbitrary sorted results",
+      "It uses excessive memory",
+      "It disables indexing"
+    ],
+    "correctAnswer": "It limits or skips documents before sorting them, resulting in arbitrary sorted results",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the benefit of projection optimization in MongoDB aggregation?",
+    "options": [
+      "It automatically indexes projected fields",
+      "MongoDB analyzes the pipeline to only load required fields from storage into memory",
+      "It compresses the collection size on disk",
+      "It converts all fields to strings"
+    ],
+    "correctAnswer": "MongoDB analyzes the pipeline to only load required fields from storage into memory",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage allows you to sample a random set of documents from the input stream?",
+    "options": [
+      "$random",
+      "$sample",
+      "$choice",
+      "$getRandom"
+    ],
+    "correctAnswer": "$sample",
+    "topic": "Stages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used to calculate the standard deviation of a sample of data in a $group stage?",
+    "options": [
+      "$stdDevPop",
+      "$stdDevSamp",
+      "$variance",
+      "$deviation"
+    ],
+    "correctAnswer": "$stdDevSamp",
+    "topic": "Accumulators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator calculates the population standard deviation in a $group stage?",
+    "options": [
+      "$stdDevPop",
+      "$stdDevSamp",
+      "$popDev",
+      "$devPop"
+    ],
+    "correctAnswer": "$stdDevPop",
+    "topic": "Accumulators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What does explain: true accomplish when passed to db.collection.aggregate()?",
+    "options": [
+      "It executes the query and prints execution statistics and the query plan",
+      "It translates the pipeline into SQL",
+      "It estimates the final document count without running the pipeline",
+      "It checks for syntax errors only"
+    ],
+    "correctAnswer": "It executes the query and prints execution statistics and the query plan",
+    "topic": "Execution & Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "In a sharded cluster, which aggregation stages are eligible to be executed on the shards (targeted phase) rather than the merger node?",
+    "options": [
+      "Only $match and $project",
+      "Stages that can be pushed down, such as $match, $sort, $limit, $skip, and $group (if partially aggregatable)",
+      "Only $out and $merge",
+      "No stages can be executed on shards"
+    ],
+    "correctAnswer": "Stages that can be pushed down, such as $match, $sort, $limit, $skip, and $group (if partially aggregatable)",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "When performing a $lookup with a sub-pipeline, how do you reference fields from the foreign collection inside the nested pipeline stages?",
+    "options": [
+      "Using $fieldname",
+      "Using $$fieldname",
+      "Using $foreign.fieldname",
+      "Field references are direct without prefix"
+    ],
+    "correctAnswer": "Field references are direct without prefix",
+    "topic": "$lookup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How do you pass variables defined in the 'let' option of a $lookup stage into its inner pipeline?",
+    "options": [
+      "Using $variableName",
+      "Using $$variableName",
+      "Using %variableName",
+      "Using @variableName"
+    ],
+    "correctAnswer": "Using $$variableName",
+    "topic": "$lookup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the behavior of the $merge stage when a matching document already exists in the target collection and whenWhenMatched is set to \"pipeline\"?",
+    "options": [
+      "It overwrites the document entirely",
+      "It executes a specified aggregation pipeline of update stages against the existing document",
+      "It skips the document",
+      "It throws a duplicate key error"
+    ],
+    "correctAnswer": "It executes a specified aggregation pipeline of update stages against the existing document",
+    "topic": "$merge",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What happens if a $lookup join condition matches multiple documents, but you use a custom pipeline that expects a single joined document (e.g. enforcing a 1-to-1 relationship)?",
+    "options": [
+      "MongoDB throws an automatic error",
+      "The pipeline handles the resulting array, and custom stages like $arrayElemAt must be used to extract a single element",
+      "MongoDB automatically drops extra matches",
+      "The primary document is duplicated"
+    ],
+    "correctAnswer": "The pipeline handles the resulting array, and custom stages like $arrayElemAt must be used to extract a single element",
+    "topic": "$lookup",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which accumulators introduced in recent MongoDB versions allow capturing the first N or last N elements in a $group stage?",
+    "options": [
+      "$sliceN and $takeN",
+      "$firstN and $lastN",
+      "$topN and $bottomN",
+      "$limitN and $skipN"
+    ],
+    "correctAnswer": "$firstN and $lastN",
+    "topic": "Accumulators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How does accumulator memory consumption behave when using operators like $push or $addToSet with massive group cardinality without allowDiskUse?",
+    "options": [
+      "It uses constant memory O(1)",
+      "It consumes server RAM proportional to the number and size of accumulated documents, risking OOM or 100MB limit errors",
+      "It automatically spills to disk without configuration",
+      "It fails instantly at 10 documents"
+    ],
+    "correctAnswer": "It consumes server RAM proportional to the number and size of accumulated documents, risking OOM or 100MB limit errors",
+    "topic": "Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which window operator allows calculating moving averages over a partition of documents?",
+    "options": [
+      "$movingAvg",
+      "$avgWindow",
+      "$windowAvg",
+      "$rollingAvg"
+    ],
+    "correctAnswer": "$movingAvg",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage introduces window operator capabilities in MongoDB (such as ranking, moving averages, and cumulative sums)?",
+    "options": [
+      "$window",
+      "$setWindowFields",
+      "$partition",
+      "$windowQuery"
+    ],
+    "correctAnswer": "$setWindowFields",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "In $setWindowFields, what does the 'partitionBy' option achieve?",
+    "options": [
+      "Splits the collection across shards",
+      "Groups documents into distinct partitions (similar to PARTITION BY in SQL) before applying window functions",
+      "Divides memory usage across CPU cores",
+      "Creates database indexes"
+    ],
+    "correctAnswer": "Groups documents into distinct partitions (similar to PARTITION BY in SQL) before applying window functions",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How is the bounding window specified in $setWindowFields (e.g., specifying a range of preceding documents)?",
+    "options": [
+      "Using the 'bounds' parameter with range/rows syntax",
+      "Using $limit and $skip",
+      "Using $slice",
+      "Using index offsets"
+    ],
+    "correctAnswer": "Using the 'bounds' parameter with range/rows syntax",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which window operator assigns a dense rank to documents within a partition?",
+    "options": [
+      "$rank",
+      "$denseRank",
+      "$documentNumber",
+      "$rowNumber"
+    ],
+    "correctAnswer": "$denseRank",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the difference between $rank and $denseRank in window functions?",
+    "options": [
+      "$rank leaves gaps in ranking numbers when there are ties; $denseRank does not leave gaps",
+      "$denseRank only works on sorted collections",
+      "$rank is deprecated",
+      "There is no difference"
+    ],
+    "correctAnswer": "$rank leaves gaps in ranking numbers when there are ties; $denseRank does not leave gaps",
+    "topic": "Window Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "When can a $match stage utilize a covered query optimization in an aggregation pipeline?",
+    "options": [
+      "When all fields requested in the pipeline stage can be satisfied entirely by an index without reading documents from disk",
+      "When the collection has less than 1000 documents",
+      "When allowDiskUse is enabled",
+      "When the pipeline contains a $lookup stage"
+    ],
+    "correctAnswer": "When all fields requested in the pipeline stage can be satisfied entirely by an index without reading documents from disk",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the behavior of $$PRUNE in the $redact stage?",
+    "options": [
+      "Excludes the current document or sub-document and all its descendent fields",
+      "Keeps the current document but removes its children",
+      "Descends deeper into the sub-document fields",
+      "Resets the aggregation pipeline"
+    ],
+    "correctAnswer": "Excludes the current document or sub-document and all its descendent fields",
+    "topic": "Advanced Stages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage is specifically designed for processing time-series data collections with efficient windowing and gap-filling?",
+    "options": [
+      "$timeSeries",
+      "$densify",
+      "$fill",
+      "$resample"
+    ],
+    "correctAnswer": "$densify",
+    "topic": "Advanced Stages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the purpose of the $fill stage in an aggregation pipeline?",
+    "options": [
+      "To populate missing fields in time-series or sequential data using linear interpolation or specific values",
+      "To fill database collections with mock test data",
+      "To allocate memory for large sorts",
+      "To pad string lengths"
+    ],
+    "correctAnswer": "To populate missing fields in time-series or sequential data using linear interpolation or specific values",
+    "topic": "Advanced Stages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How does pipeline optimization handle a $sort stage immediately followed by a $limit stage?",
+    "options": [
+      "MongoDB uses a top-k sort algorithm to keep only the top N results in memory rather than sorting the entire result set",
+      "It fails if allowDiskUse is false",
+      "It ignores the limit until the end of the pipeline",
+      "It moves $limit before $sort"
+    ],
+    "correctAnswer": "MongoDB uses a top-k sort algorithm to keep only the top N results in memory rather than sorting the entire result set",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "In a sharded cluster, what happens during a $lookup operation when both collections are sharded on different shard keys?",
+    "options": [
+      "The merge node must perform a scatter-gather join across all shards, which can be computationally expensive",
+      "MongoDB automatically reshards both collections",
+      "$lookup is prohibited across sharded collections",
+      "Shards perform local joins independently without network overhead"
+    ],
+    "correctAnswer": "The merge node must perform a scatter-gather join across all shards, which can be computationally expensive",
+    "topic": "Sharding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator evaluates a series of conditions and returns a value corresponding to the first condition that evaluates to true (similar to a switch/case or cascading if-else)?",
+    "options": [
+      "$switch",
+      "$cond",
+      "$ifNull",
+      "$switchCase"
+    ],
+    "correctAnswer": "$switch",
+    "topic": "Conditional Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What does the $ifNull operator return when evaluating its arguments?",
+    "options": [
+      "An error if any argument is null",
+      "The first expression that is non-null, or a fallback value if all are null/missing",
+      "True if all arguments are null",
+      "Null always"
+    ],
+    "correctAnswer": "The first expression that is non-null, or a fallback value if all are null/missing",
+    "topic": "Conditional Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Can you use user-defined variables defined via $let inside an aggregation expression sub-context?",
+    "options": [
+      "Yes, using $let allows defining variables accessible within an 'in' expression",
+      "No, variables are strictly global to the cluster",
+      "Only inside $match stages",
+      "Only in JavaScript $function stages"
+    ],
+    "correctAnswer": "Yes, using $let allows defining variables accessible within an 'in' expression",
+    "topic": "Advanced Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which stage allows running an aggregation pipeline and storing the output as a view instead of a physical collection?",
+    "options": [
+      "Views are created using db.createView(), which stores an aggregation pipeline definition",
+      "$createView",
+      "$viewOut",
+      "$virtualCollection"
+    ],
+    "correctAnswer": "Views are created using db.createView(), which stores an aggregation pipeline definition",
+    "topic": "Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What are the performance implications of querying a MongoDB view?",
+    "options": [
+      "Views are pre-computed materialized tables, so queries are instantaneous",
+      "Views execute their underlying aggregation pipeline dynamically every time the view is queried",
+      "Views bypass all indexes",
+      "Views store data in RAM permanently"
+    ],
+    "correctAnswer": "Views execute their underlying aggregation pipeline dynamically every time the view is queried",
+    "topic": "Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How can you optimize an aggregation pipeline that queries a view with a $match stage?",
+    "options": [
+      "MongoDB pushes the outer $match stage down into the view's pipeline definition during query planning",
+      "Views cannot be filtered with $match",
+      "You must materialize the view first",
+      "Optimization is impossible for views"
+    ],
+    "correctAnswer": "MongoDB pushes the outer $match stage down into the view's pipeline definition during query planning",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used to perform bitwise AND operations in an aggregation expression?",
+    "options": [
+      "$bitAnd",
+      "$bitwiseAnd",
+      "$andBit",
+      "$bit"
+    ],
+    "correctAnswer": "$bitAnd",
+    "topic": "Bitwise Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the purpose of the $geoNear stage in an aggregation pipeline?",
+    "options": [
+      "To output documents ordered by distance from a specified geospatial point (must be the first stage)",
+      "To calculate the area of a polygon",
+      "To join collections based on ZIP codes",
+      "To filter documents outside a bounding box anywhere in the pipeline"
+    ],
+    "correctAnswer": "To output documents ordered by distance from a specified geospatial point (must be the first stage)",
+    "topic": "Geospatial",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What structural constraint applies to the $geoNear stage when used in an aggregation pipeline?",
+    "options": [
+      "It must be the very first stage in the pipeline",
+      "It must be the final stage before $out",
+      "It cannot be combined with $match",
+      "It requires allowDiskUse to be true"
+    ],
+    "correctAnswer": "It must be the very first stage in the pipeline",
+    "topic": "Geospatial",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator is used to parse or format dates with custom timezone specifications?",
+    "options": [
+      "$dateToString with a timezone parameter",
+      "$timezone",
+      "$convertDate",
+      "$dateZone"
+    ],
+    "correctAnswer": "$dateToString with a timezone parameter",
+    "topic": "Date Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How do accumulator operators like $mergeObjects work inside a $group stage?",
+    "options": [
+      "They combine multiple documents' fields into a single merged document per group",
+      "They merge two collections",
+      "They validate object schemas",
+      "They concatenate string representations of objects"
+    ],
+    "correctAnswer": "They combine multiple documents' fields into a single merged document per group",
+    "topic": "Accumulators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator merges multiple input documents or objects into a single document during projection or grouping?",
+    "options": [
+      "$mergeObjects",
+      "$concatObjects",
+      "$combineObjects",
+      "$objectMerge"
+    ],
+    "correctAnswer": "$mergeObjects",
+    "topic": "Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the function of the $planCacheStats stage?",
+    "options": [
+      "To return statistics about the query plan cache for an aggregation pipeline",
+      "To clear all indexes",
+      "To monitor CPU utilization",
+      "To cache pipeline results to disk"
+    ],
+    "correctAnswer": "To return statistics about the query plan cache for an aggregation pipeline",
+    "topic": "Execution & Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Why might an aggregation pipeline fail to use an existing index even when a $match stage is present?",
+    "options": [
+      "If the query predicate uses non-sargable operators or functions (like $where or JavaScript expressions) that prevent index traversal",
+      "Because indexes are never used in aggregation",
+      "If the collection has more than 10 documents",
+      "If $project appears after $match"
+    ],
+    "correctAnswer": "If the query predicate uses non-sargable operators or functions (like $where or JavaScript expressions) that prevent index traversal",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator extracts a field value dynamically when the field name is stored in a variable or computed string?",
+    "options": [
+      "$getField",
+      "$dynField",
+      "$extractField",
+      "$evalField"
+    ],
+    "correctAnswer": "$getField",
+    "topic": "Advanced Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which operator allows setting a field dynamically when the field name is determined at runtime?",
+    "options": [
+      "$setField",
+      "$dynamicSet",
+      "$putField",
+      "$assignField"
+    ],
+    "correctAnswer": "$setField",
+    "topic": "Advanced Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How does the $densify stage handle missing time-series or sequence intervals?",
+    "options": [
+      "It inserts new documents for missing points within a specified range, optionally padding or interpolating values",
+      "It deletes gaps in data",
+      "It throws an error if data is missing",
+      "It summarizes intervals into averages"
+    ],
+    "correctAnswer": "It inserts new documents for missing points within a specified range, optionally padding or interpolating values",
+    "topic": "Advanced Stages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the primary difference between $out and $merge regarding output handling?",
+    "options": [
+      "$out overwrites the entire collection; $merge provides flexible upsert, insert, and update capabilities into existing collections",
+      "$merge only works in sharded clusters",
+      "$out is deprecated",
+      "$merge cannot create new collections"
+    ],
+    "correctAnswer": "$out overwrites the entire collection; $merge provides flexible upsert, insert, and update capabilities into existing collections",
+    "topic": "Stages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is a major limitation of using $function in MongoDB aggregation pipelines?",
+    "options": [
+      "It executes custom JavaScript, which cannot utilize indexes inside the function and can impact performance compared to native expression operators",
+      "It only runs on secondary nodes",
+      "It requires MongoDB Enterprise Advanced",
+      "It cannot return numeric values"
+    ],
+    "correctAnswer": "It executes custom JavaScript, which cannot utilize indexes inside the function and can impact performance compared to native expression operators",
+    "topic": "Advanced Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "How can you profile or inspect the resource consumption of a long-running aggregation pipeline in production?",
+    "options": [
+      "Using currentOp() command or the database profiler while the pipeline executes",
+      "By reading the server error logs after failure",
+      "By restarting the mongod process",
+      "Using db.collection.stats()"
+    ],
+    "correctAnswer": "Using currentOp() command or the database profiler while the pipeline executes",
+    "topic": "Execution & Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "When is a $facet stage execution able to run its internal pipelines in parallel?",
+    "options": [
+      "MongoDB executes all branch pipelines within a $facet stage concurrently using internal worker threads",
+      "Only if allowDiskUse is true",
+      "Only when sharding is enabled",
+      "Pipelines within $facet always run sequentially"
+    ],
+    "correctAnswer": "MongoDB executes all branch pipelines within a $facet stage concurrently using internal worker threads",
+    "topic": "Advanced Stages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What is the effect of using hint option with db.collection.aggregate()?",
+    "options": [
+      "It forces the aggregation pipeline to use a specific index for the initial $match or $geoNear stage",
+      "It suggests alternative pipeline syntaxes",
+      "It provides hints for memory allocation",
+      "It prints query execution hints to the console"
+    ],
+    "correctAnswer": "It forces the aggregation pipeline to use a specific index for the initial $match or $geoNear stage",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "Which combination of stages allows calculating percentile distributions across dataset buckets?",
+    "options": [
+      "$bucketAuto or $bucket combined with $group accumulators",
+      "$percentile and $median stages",
+      "$sort and $limit",
+      "$facet with $sample"
+    ],
+    "correctAnswer": "$bucketAuto or $bucket combined with $group accumulators",
+    "topic": "Advanced Stages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Aggregation Pipeline",
+    "question": "What occurs if an aggregation pipeline exceeds the system timeout or maxTimeMS limit?",
+    "options": [
+      "MongoDB aborts the operation and returns a MaxTimeMSExpired error",
+      "The pipeline automatically enables allowDiskUse",
+      "The query is retried on a secondary node",
+      "The result set is truncated silently"
+    ],
+    "correctAnswer": "MongoDB aborts the operation and returns a MaxTimeMSExpired error",
+    "topic": "Execution & Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

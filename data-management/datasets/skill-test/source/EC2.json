@@ -1,0 +1,2018 @@
+[
+  {
+    "skillName": "EC2",
+    "question": "What does EC2 stand for?",
+    "options": [
+      "Elastic Cloud Compute",
+      "Elastic Compute Cloud",
+      "Elastic Core Compute",
+      "Elastic Computer Cloud"
+    ],
+    "correctAnswer": "Elastic Compute Cloud",
+    "topic": "Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which of the following is a fundamental component of Amazon EC2?",
+    "options": [
+      "AMI",
+      "S3 Bucket",
+      "RDS Database",
+      "Lambda Function"
+    ],
+    "correctAnswer": "AMI",
+    "topic": "Instances",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the name of the virtual server provided by Amazon EC2?",
+    "options": [
+      "Node",
+      "Pod",
+      "Instance",
+      "Container"
+    ],
+    "correctAnswer": "Instance",
+    "topic": "Instances",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which pricing model allows you to pay for EC2 instances by the second or hour with no long-term commitments?",
+    "options": [
+      "Reserved Instances",
+      "Spot Instances",
+      "On-Demand Instances",
+      "Dedicated Hosts"
+    ],
+    "correctAnswer": "On-Demand Instances",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which AWS service is used to block or allow traffic to EC2 instances at the instance level?",
+    "options": [
+      "Network ACL",
+      "Security Group",
+      "VPC Endpoint",
+      "Route Table"
+    ],
+    "correctAnswer": "Security Group",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What type of storage is ephemeral and is deleted when the EC2 instance is stopped or terminated?",
+    "options": [
+      "Amazon EBS",
+      "Amazon EFS",
+      "Instance Store",
+      "Amazon S3"
+    ],
+    "correctAnswer": "Instance Store",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which block store volume type is network-attached and persists independently of the life of an EC2 instance?",
+    "options": [
+      "Instance Store",
+      "EBS Volume",
+      "RAM Disk",
+      "Local NVMe"
+    ],
+    "correctAnswer": "EBS Volume",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What does AMI stand for?",
+    "options": [
+      "Amazon Machine Image",
+      "Advanced Machine Integration",
+      "Application Migration Interface",
+      "Automated Maintenance Instance"
+    ],
+    "correctAnswer": "Amazon Machine Image",
+    "topic": "AMIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EC2 instance family is optimized for computational workloads like scientific modeling?",
+    "options": [
+      "Compute Optimized",
+      "Memory Optimized",
+      "Storage Optimized",
+      "General Purpose"
+    ],
+    "correctAnswer": "Compute Optimized",
+    "topic": "Instance Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary purpose of EC2 Auto Scaling?",
+    "options": [
+      "To automatically patch operating systems",
+      "To dynamically adjust the number of EC2 instances",
+      "To back up EBS volumes automatically",
+      "To encrypt root volumes"
+    ],
+    "correctAnswer": "To dynamically adjust the number of EC2 instances",
+    "topic": "Auto Scaling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which tool can you use to connect securely to your Linux EC2 instance via SSH?",
+    "options": [
+      "PuTTY or terminal",
+      "Remote Desktop Connection",
+      "FTP client",
+      "AWS Management Console GUI"
+    ],
+    "correctAnswer": "PuTTY or terminal",
+    "topic": "Connectivity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What protocol and port are standard for securely connecting to a Windows EC2 instance?",
+    "options": [
+      "SSH on port 22",
+      "RDP on port 3389",
+      "HTTP on port 80",
+      "HTTPS on port 443"
+    ],
+    "correctAnswer": "RDP on port 3389",
+    "topic": "Connectivity",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which of the following represents a static, public IPv4 address designed for dynamic cloud computing?",
+    "options": [
+      "Private IP",
+      "Elastic IP",
+      "Loopback IP",
+      "Ephemeral IP"
+    ],
+    "correctAnswer": "Elastic IP",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What happens to the data on an EBS root volume by default when an EC2 instance is terminated?",
+    "options": [
+      "It is deleted",
+      "It is retained",
+      "It is moved to S3",
+      "It is encrypted automatically"
+    ],
+    "correctAnswer": "It is deleted",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EC2 instance state allows you to keep your EBS data while stopping the hourly compute charges for non-instance-store volumes?",
+    "options": [
+      "Running",
+      "Stopped",
+      "Terminated",
+      "Paused"
+    ],
+    "correctAnswer": "Stopped",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is a Placement Group used for?",
+    "options": [
+      "Grouping security rules",
+      "Influencing the placement of a group of interdependent instances",
+      "Categorizing EBS snapshots",
+      "Managing IAM policies for instances"
+    ],
+    "correctAnswer": "Influencing the placement of a group of interdependent instances",
+    "topic": "Placement Groups",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EC2 pricing option provides a significant discount (up to 72%) in exchange for a 1-year or 3-year term commitment?",
+    "options": [
+      "On-Demand",
+      "Spot Instances",
+      "Reserved Instances",
+      "Dedicated Instances"
+    ],
+    "correctAnswer": "Reserved Instances",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What type of file is required to securely SSH into a Linux EC2 instance?",
+    "options": [
+      ".exe file",
+      ".pem private key file",
+      ".txt password file",
+      ".zip package"
+    ],
+    "correctAnswer": ".pem private key file",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EC2 family is best suited for in-memory databases like Redis or Memcached?",
+    "options": [
+      "General Purpose",
+      "Compute Optimized",
+      "Memory Optimized",
+      "Accelerated Computing"
+    ],
+    "correctAnswer": "Memory Optimized",
+    "topic": "Instance Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which AWS feature lets you run scripts or configure tasks automatically when an EC2 instance launches for the first time?",
+    "options": [
+      "User Data",
+      "CloudWatch Logs",
+      "AMI Builder",
+      "EBS Snapshot"
+    ],
+    "correctAnswer": "User Data",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which command-line tool is commonly used to interact with AWS EC2 from a local machine?",
+    "options": [
+      "AWS CLI",
+      "Git CLI",
+      "Docker CLI",
+      "Kubectl"
+    ],
+    "correctAnswer": "AWS CLI",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Can you attach multiple EBS volumes to a single EC2 instance?",
+    "options": [
+      "No, only one volume is allowed per instance",
+      "Yes, up to a limit determined by the instance type",
+      "Yes, exactly two volumes maximum",
+      "Only if they are root volumes"
+    ],
+    "correctAnswer": "Yes, up to a limit determined by the instance type",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary benefit of using Amazon EC2 Spot Instances?",
+    "options": [
+      "Guaranteed uptime for 3 years",
+      "Lowest cost by bidding on spare capacity",
+      "Dedicated physical hardware",
+      "Free tier eligibility"
+    ],
+    "correctAnswer": "Lowest cost by bidding on spare capacity",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EBS volume type is designed for general-purpose transactional workloads and boot volumes?",
+    "options": [
+      "gp2 / gp3",
+      "io1 / io2",
+      "st1",
+      "sc1"
+    ],
+    "correctAnswer": "gp2 / gp3",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the term for a point-in-time backup of an EBS volume?",
+    "options": [
+      "EBS Snapshot",
+      "AMI Clone",
+      "S3 Archive",
+      "Volume Backup"
+    ],
+    "correctAnswer": "EBS Snapshot",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which security feature is stateful and operates at the instance level?",
+    "options": [
+      "Network ACL",
+      "Security Group",
+      "Route Table",
+      "Internet Gateway"
+    ],
+    "correctAnswer": "Security Group",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which security feature is stateless and operates at the subnet level?",
+    "options": [
+      "Security Group",
+      "Network ACL",
+      "IAM Role",
+      "EBS Encryption"
+    ],
+    "correctAnswer": "Network ACL",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary function of an Elastic Load Balancer (ELB) in front of EC2 instances?",
+    "options": [
+      "To encrypt hard drives",
+      "To distribute incoming application traffic across multiple targets",
+      "To manage IAM user passwords",
+      "To store static website assets"
+    ],
+    "correctAnswer": "To distribute incoming application traffic across multiple targets",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Where are EBS snapshots stored?",
+    "options": [
+      "On the local instance store",
+      "In Amazon S3",
+      "In DynamoDB",
+      "In CloudWatch"
+    ],
+    "correctAnswer": "In Amazon S3",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which type of EC2 instance runs on physical hardware dedicated to a single customer?",
+    "options": [
+      "On-Demand Instance",
+      "Spot Instance",
+      "Dedicated Host / Dedicated Instance",
+      "Shared Instance"
+    ],
+    "correctAnswer": "Dedicated Host / Dedicated Instance",
+    "topic": "Instances",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What service allows secure management of EC2 instances without opening SSH/RDP ports (using Session Manager)?",
+    "options": [
+      "AWS Systems Manager",
+      "AWS Trusted Advisor",
+      "AWS Config",
+      "AWS CloudTrail"
+    ],
+    "correctAnswer": "AWS Systems Manager",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which AWS service monitors EC2 instances and sends alarms based on CPU utilization?",
+    "options": [
+      "Amazon CloudWatch",
+      "AWS CloudTrail",
+      "AWS Shield",
+      "Amazon Inspector"
+    ],
+    "correctAnswer": "Amazon CloudWatch",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What does a t3.micro instance designation primarily indicate?",
+    "options": [
+      "An EBS volume type",
+      "An instance family and size",
+      "A security group configuration",
+      "A region code"
+    ],
+    "correctAnswer": "An instance family and size",
+    "topic": "Instance Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the main use case of EC2 Image Builder?",
+    "options": [
+      "Automating the creation, maintenance, and validation of AMIs",
+      "Hosting static web pages",
+      "Scaling web servers up and down",
+      "Compressing database logs"
+    ],
+    "correctAnswer": "Automating the creation, maintenance, and validation of AMIs",
+    "topic": "AMIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which action happens when you terminate an EC2 instance?",
+    "options": [
+      "The instance is paused and can be restarted later",
+      "The virtual server is deleted and cannot be recovered",
+      "The instance configuration is saved as an AMI automatically",
+      "Only the network interface is deleted"
+    ],
+    "correctAnswer": "The virtual server is deleted and cannot be recovered",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EBS volume type is optimized for throughput-heavy workloads like Hadoop or data warehouses?",
+    "options": [
+      "Throughput Optimized HDD (st1)",
+      "General Purpose SSD (gp3)",
+      "Provisioned IOPS SSD (io2)",
+      "Cold HDD (sc1)"
+    ],
+    "correctAnswer": "Throughput Optimized HDD (st1)",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is a '16' in an instance type like c5.16xlarge typically denote?",
+    "options": [
+      "The storage size in GB",
+      "The relative compute power / size multiplier",
+      "The AWS region number",
+      "The security group ID"
+    ],
+    "correctAnswer": "The relative compute power / size multiplier",
+    "topic": "Instance Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Can you resize an existing EBS volume without detaching it?",
+    "options": [
+      "No, you must always terminate the instance first",
+      "Yes, EBS supports elastic volume modification while attached and in use",
+      "Only if the volume is less than 10GB",
+      "Only on Windows instances"
+    ],
+    "correctAnswer": "Yes, EBS supports elastic volume modification while attached and in use",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which component allows an EC2 instance in a private subnet to connect out to the internet for updates?",
+    "options": [
+      "NAT Gateway",
+      "Internet Gateway",
+      "Egress-only Internet Gateway",
+      "Security Group"
+    ],
+    "correctAnswer": "NAT Gateway",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which AWS feature securely grants permissions to applications running on an EC2 instance without hardcoding credentials?",
+    "options": [
+      "IAM Role for EC2",
+      "Security Group Rule",
+      "Access Key ID in User Data",
+      "SSH Key Pair"
+    ],
+    "correctAnswer": "IAM Role for EC2",
+    "topic": "Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the maximum size of a single EBS volume currently supported by AWS?",
+    "options": [
+      "1 TB",
+      "16 TB",
+      "64 TB",
+      "256 TB"
+    ],
+    "correctAnswer": "64 TB",
+    "topic": "Storage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which tool provides a graphical user interface inside the AWS Management Console to manage EC2 instances?",
+    "options": [
+      "EC2 Console",
+      "S3 Console",
+      "RDS Console",
+      "IAM Console"
+    ],
+    "correctAnswer": "EC2 Console",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is a major characteristic of Spot Instances?",
+    "options": [
+      "They can be reclaimed by AWS with a 2-minute warning if capacity is needed",
+      "They are the most expensive instance type",
+      "They require a 3-year upfront payment",
+      "They run exclusively on bare-metal hardware"
+    ],
+    "correctAnswer": "They can be reclaimed by AWS with a 2-minute warning if capacity is needed",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which AWS service allows you to query configuration details and compliance of EC2 instances?",
+    "options": [
+      "AWS Config",
+      "Amazon GuardDuty",
+      "AWS WAF",
+      "Amazon Macie"
+    ],
+    "correctAnswer": "AWS Config",
+    "topic": "Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the default limit of Elastic IPs you can associate per AWS region by default?",
+    "options": [
+      "1",
+      "5",
+      "20",
+      "100"
+    ],
+    "correctAnswer": "5",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which AWS resource connects an EC2 instance directly to Amazon S3 without traversing the public internet?",
+    "options": [
+      "VPC Endpoint (Gateway or Interface)",
+      "NAT Gateway",
+      "Internet Gateway",
+      "Virtual Private Gateway"
+    ],
+    "correctAnswer": "VPC Endpoint (Gateway or Interface)",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which of these is a valid operating system choice when launching an EC2 instance?",
+    "options": [
+      "Amazon Linux",
+      "macOS",
+      "Ubuntu",
+      "All of the above"
+    ],
+    "correctAnswer": "All of the above",
+    "topic": "AMIs",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What happens when you stop an EC2 instance that uses an EBS volume as its root device?",
+    "options": [
+      "The instance stops, and the EBS volume data is preserved",
+      "The EBS volume is automatically deleted",
+      "The instance transforms into a Spot instance",
+      "The instance IP address becomes static permanently"
+    ],
+    "correctAnswer": "The instance stops, and the EBS volume data is preserved",
+    "topic": "Lifecycle",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EC2 instance family is recommended for machine learning and graphics processing?",
+    "options": [
+      "Accelerated Computing (p, g, inf instances)",
+      "General Purpose (t, m instances)",
+      "Storage Optimized (i, d instances)",
+      "Compute Optimized (c instances)"
+    ],
+    "correctAnswer": "Accelerated Computing (p, g, inf instances)",
+    "topic": "Instance Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which metric should you monitor in CloudWatch to check if your EC2 instance is running out of memory by default?",
+    "options": [
+      "CPUUtilization",
+      "NetworkIn",
+      "Memory utilization (requires CloudWatch Agent)",
+      "StatusCheckFailed"
+    ],
+    "correctAnswer": "Memory utilization (requires CloudWatch Agent)",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the maximum number of ENIs (Elastic Network Interfaces) an EC2 instance can have?",
+    "options": [
+      "It depends on the instance type and size",
+      "Always exactly 1",
+      "Always exactly 4",
+      "Up to 100 for every instance"
+    ],
+    "correctAnswer": "It depends on the instance type and size",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you enable encryption on an existing unencrypted EBS volume?",
+    "options": [
+      "Modify the volume properties and click 'Enable Encryption'",
+      "Create a snapshot of the volume, copy the snapshot while enabling encryption, and create a new volume from that encrypted snapshot",
+      "Attach the volume to an encrypted instance",
+      "Format the volume using BitLocker"
+    ],
+    "correctAnswer": "Create a snapshot of the volume, copy the snapshot while enabling encryption, and create a new volume from that encrypted snapshot",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the difference between a Cluster Placement Group and a Spread Placement Group?",
+    "options": [
+      "Cluster packs instances close together for low latency; Spread places instances across distinct underlying hardware to reduce correlated failure",
+      "Cluster spreads instances across AWS regions; Spread keeps them in one rack",
+      "Cluster is for GPU instances only; Spread is for memory instances",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Cluster packs instances close together for low latency; Spread places instances across distinct underlying hardware to reduce correlated failure",
+    "topic": "Placement Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "When can you change the instance type of an EC2 instance?",
+    "options": [
+      "Only at the time of creation",
+      "Whenever the instance is in a 'stopped' state",
+      "While the instance is running without interruption",
+      "Only after terminating and recreating the instance"
+    ],
+    "correctAnswer": "Whenever the instance is in a 'stopped' state",
+    "topic": "Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is a 't2.micro' or 't3.medium' CPU credit system designed for?",
+    "options": [
+      "Burstable performance workloads that need high CPU occasionally",
+      "Continuous 100% CPU utilization workloads",
+      "Network-heavy data transfers",
+      "GPU-accelerated video rendering"
+    ],
+    "correctAnswer": "Burstable performance workloads that need high CPU occasionally",
+    "topic": "Instance Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which EBS volume type offers sub-millisecond latency and is provisioned with up to 256,000 IOPS?",
+    "options": [
+      "io2 Block Express",
+      "gp3",
+      "st1",
+      "sc1"
+    ],
+    "correctAnswer": "io2 Block Express",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary purpose of EC2 Instance Metadata Service (IMDS)?",
+    "options": [
+      "To store application database backups",
+      "To provide running instances with information about themselves and their configuration",
+      "To route DNS traffic to the correct AZ",
+      "To encrypt EBS volumes"
+    ],
+    "correctAnswer": "To provide running instances with information about themselves and their configuration",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What security enhancement does IMDSv2 introduce over IMDSv1?",
+    "options": [
+      "Session token requirement and protection against SSRF vulnerabilities",
+      "Encrypted metadata storage on EBS",
+      "Mandatory multi-factor authentication",
+      "Automatic rotation of SSH keys"
+    ],
+    "correctAnswer": "Session token requirement and protection against SSRF vulnerabilities",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What happens to a Spot Instance when AWS needs the capacity back and you configured a 'terminate' interruption behavior?",
+    "options": [
+      "AWS hibernates the instance",
+      "AWS stops the instance without data loss",
+      "AWS gives you a 2-minute warning and then terminates the instance",
+      "AWS migrates the instance to another AZ automatically"
+    ],
+    "correctAnswer": "AWS gives you a 2-minute warning and then terminates the instance",
+    "topic": "Pricing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How does ENI (Elastic Network Interface) differ from EFA (Elastic Fabric Adapter)?",
+    "options": [
+      "ENI is for general networking; EFA is for high-performance computing (HPC) and machine learning requiring OS-bypass low latency",
+      "EFA can only have private IPs; ENI cannot",
+      "ENI supports multicast; EFA does not",
+      "There is no difference"
+    ],
+    "correctAnswer": "ENI is for general networking; EFA is for high-performance computing (HPC) and machine learning requiring OS-bypass low latency",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is a Partition Placement Group?",
+    "options": [
+      "A group that spreads instances across logical partitions so that instances in different partitions do not share the same racks and hardware failure domains",
+      "A group that packs instances into a single server rack",
+      "A group used exclusively for AWS Lambda",
+      "A group that splits an EBS volume into partitions"
+    ],
+    "correctAnswer": "A group that spreads instances across logical partitions so that instances in different partitions do not share the same racks and hardware failure domains",
+    "topic": "Placement Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the function of AWS Systems Manager Session Manager?",
+    "options": [
+      "Provides secure and audable node management without managing SSH keys or bastion hosts",
+      "Automatically patches database engines",
+      "Manages DNS records in Route 53",
+      "Monitors billing thresholds"
+    ],
+    "correctAnswer": "Provides secure and audable node management without managing SSH keys or bastion hosts",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which Reserved Instance modification allows you to change the instance family within the same family group (e.g., from m4 to m5)?",
+    "options": [
+      "Standard Reserved Instance conversion",
+      "Convertible Reserved Instance exchange",
+      "Scheduled Reserved Instance swap",
+      "Spot-to-Reserved migration"
+    ],
+    "correctAnswer": "Convertible Reserved Instance exchange",
+    "topic": "Pricing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Can you hibernate an EC2 instance if its root volume is an instance store?",
+    "options": [
+      "Yes, hibernation uses instance store by default",
+      "No, hibernation requires an encrypted EBS root volume and specific constraints",
+      "Yes, as long as RAM is under 8GB",
+      "Only on Windows Server"
+    ],
+    "correctAnswer": "No, hibernation requires an encrypted EBS root volume and specific constraints",
+    "topic": "Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is AWS Auto Scaling Lifecycle Hooks used for?",
+    "options": [
+      "To perform custom actions before an instance goes into service or before it terminates",
+      "To automatically upgrade the Linux kernel",
+      "To attach security groups dynamically",
+      "To schedule nightly EBS backups"
+    ],
+    "correctAnswer": "To perform custom actions before an instance goes into service or before it terminates",
+    "topic": "Auto Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary difference between Dedicated Instances and Dedicated Hosts?",
+    "options": [
+      "Dedicated Instances run on hardware shared with other AWS accounts at the VM level; Dedicated Hosts give you physical hardware visibility and control over instance placement",
+      "Dedicated Hosts are free; Dedicated Instances are paid",
+      "Dedicated Instances support GPU; Dedicated Hosts do not",
+      "There is no difference"
+    ],
+    "correctAnswer": "Dedicated Instances run on hardware shared with other AWS accounts at the VM level; Dedicated Hosts give you physical hardware visibility and control over instance placement",
+    "topic": "Instances",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How can you securely share a custom AMI with another AWS account?",
+    "options": [
+      "Publish it to the public AWS Marketplace",
+      "Modify the AMI launch permissions to share it with the specific AWS account ID",
+      "Email the .pem file to the other account owner",
+      "Copy the AMI to an S3 bucket and make the bucket public"
+    ],
+    "correctAnswer": "Modify the AMI launch permissions to share it with the specific AWS account ID",
+    "topic": "AMIs",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What does EBS Fast Snapshot Restore (FSR) achieve?",
+    "options": [
+      "It compresses snapshots to save S3 storage costs",
+      "It enables snapshots to be restored instantly with full performance characteristics",
+      "It automatically deletes snapshots older than 30 days",
+      "It encrypts snapshots using customer-managed KMS keys"
+    ],
+    "correctAnswer": "It enables snapshots to be restored instantly with full performance characteristics",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What occurs during an EBS volume multi-attach scenario?",
+    "options": [
+      "An EBS volume can be attached to up to 16 Nitro-based EC2 instances in the same Availability Zone simultaneously",
+      "An EBS volume can be attached across multiple AWS regions",
+      "Multiple EBS volumes can be attached to a single instance as root",
+      "An instance can attach to any S3 bucket directly as block storage"
+    ],
+    "correctAnswer": "An EBS volume can be attached to up to 16 Nitro-based EC2 instances in the same Availability Zone simultaneously",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which policy type controls whether an EC2 instance can make API calls to other AWS services?",
+    "options": [
+      "Bucket Policy",
+      "IAM Role attached to the EC2 instance",
+      "Security Group Outbound Rule",
+      "Network ACL Rule"
+    ],
+    "correctAnswer": "IAM Role attached to the EC2 instance",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is AWS Savings Plans in relation to EC2?",
+    "options": [
+      "A flexible pricing model offering lower prices compared to On-Demand in exchange for a commitment to a consistent amount of usage (measured in $/hour)",
+      "A discount given when you use S3 instead of EBS",
+      "A free tier allocation for new users",
+      "A backup system for EC2 instances"
+    ],
+    "correctAnswer": "A flexible pricing model offering lower prices compared to On-Demand in exchange for a commitment to a consistent amount of usage (measured in $/hour)",
+    "topic": "Pricing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the purpose of Auto Scaling Launch Templates vs Launch Configurations?",
+    "options": [
+      "Launch Templates support versioning, Spot pricing, and T2/T3 credit specs; Launch Configurations are older and lack these advanced features",
+      "Launch Configurations are newer and replace Launch Templates entirely",
+      "Launch Templates are only for Windows instances",
+      "There are no differences between them"
+    ],
+    "correctAnswer": "Launch Templates support versioning, Spot pricing, and T2/T3 credit specs; Launch Configurations are older and lack these advanced features",
+    "topic": "Auto Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you access instance metadata on a Linux EC2 instance via HTTP (IMDSv2)?",
+    "options": [
+      "GET http://169.254.169.254/latest/meta-data/ using a token",
+      "GET http://localhost:80/metadata",
+      "SSH into the root directory and open /etc/metadata",
+      "Query the AWS S3 bucket named 'ec2-metadata'"
+    ],
+    "correctAnswer": "GET http://169.254.169.254/latest/meta-data/ using a token",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the consequence of disabling the 'Delete on Termination' flag on a non-root EBS volume attached to an EC2 instance?",
+    "options": [
+      "The volume will remain intact and attached or available after the instance is terminated",
+      "The volume will be deleted immediately upon instance stop",
+      "The volume data will be automatically backed up to glacier",
+      "The instance will fail to terminate"
+    ],
+    "correctAnswer": "The volume will remain intact and attached or available after the instance is terminated",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the main advantage of using Amazon EC2 Fleet or Spot Fleet?",
+    "options": [
+      "To provision capacity across multiple instance types, AZs, and pricing models in a single request",
+      "To migrate virtual machines from on-premises to AWS",
+      "To automatically generate AMI backups",
+      "To encrypt memory dumps"
+    ],
+    "correctAnswer": "To provision capacity across multiple instance types, AZs, and pricing models in a single request",
+    "topic": "Pricing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is a 'placement score' in EC2 capacity management?",
+    "options": [
+      "A metric indicating the likelihood of successfully launching a large batch of instances in a specific region or AZ",
+      "A credit score for billing discounts",
+      "A performance benchmark for CPU speed",
+      "A security rating for instance compliance"
+    ],
+    "correctAnswer": "A metric indicating the likelihood of successfully launching a large batch of instances in a specific region or AZ",
+    "topic": "Placement Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How are EBS snapshots incremental?",
+    "options": [
+      "Only blocks that have changed since the last snapshot are saved, reducing storage costs",
+      "Every snapshot is a complete full backup of the entire disk",
+      "Snapshots are stored in compressed zip files that grow larger over time",
+      "Snapshots only store the boot sector"
+    ],
+    "correctAnswer": "Only blocks that have changed since the last snapshot are saved, reducing storage costs",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What happens when an EC2 instance fails an underlying hardware status check?",
+    "options": [
+      "AWS automatically recovers or migrates the instance to healthy hardware",
+      "The instance is permanently deleted",
+      "You must manually take a snapshot and launch a new instance",
+      "The instance switches to Spot pricing"
+    ],
+    "correctAnswer": "AWS automatically recovers or migrates the instance to healthy hardware",
+    "topic": "Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which feature enables you to route traffic to specific EC2 instances based on weights or latency across multiple regions?",
+    "options": [
+      "Route 53 DNS routing policies",
+      "Elastic Load Balancer target groups",
+      "Security Group routing tables",
+      "VPC peering rules"
+    ],
+    "correctAnswer": "Route 53 DNS routing policies",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is AWS Resource Access Manager (RAM) used for regarding EC2?",
+    "options": [
+      "Sharing EC2 Dedicated Hosts or Subnets across multiple AWS accounts",
+      "Allocating RAM memory size to EC2 instances dynamically",
+      "Monitoring memory usage via CloudWatch",
+      "Compressing RAM logs"
+    ],
+    "correctAnswer": "Sharing EC2 Dedicated Hosts or Subnets across multiple AWS accounts",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary difference between instance store and EBS storage persistence?",
+    "options": [
+      "Instance store data is tied to the physical host lifecycle; EBS data persists independently of the instance lifecycle",
+      "EBS data is temporary; Instance store data is permanent",
+      "Instance store is network-attached; EBS is local",
+      "There is no difference in persistence"
+    ],
+    "correctAnswer": "Instance store data is tied to the physical host lifecycle; EBS data persists independently of the instance lifecycle",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How can you automate the creation of EBS snapshots according to a defined schedule?",
+    "options": [
+      "Using Amazon Data Lifecycle Manager (DLM)",
+      "Using CloudWatch alarms alone",
+      "Using S3 bucket lifecycle rules",
+      "Using IAM password policies"
+    ],
+    "correctAnswer": "Using Amazon Data Lifecycle Manager (DLM)",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the purpose of an Elastic Network Adapter (ENA)?",
+    "options": [
+      "It provides high-throughput, low-latency network performance for modern EC2 instance types",
+      "It allows translation of IPv4 to IPv6 addresses",
+      "It acts as a firewall rule manager",
+      "It handles EBS encryption keys"
+    ],
+    "correctAnswer": "It provides high-throughput, low-latency network performance for modern EC2 instance types",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Can you attach an Elastic IP address to an EC2 instance that is currently running?",
+    "options": [
+      "Yes, you can associate and disassociate Elastic IPs on running instances dynamically",
+      "No, the instance must be stopped",
+      "Only if the instance is in a public subnet",
+      "Only during instance creation"
+    ],
+    "correctAnswer": "Yes, you can associate and disassociate Elastic IPs on running instances dynamically",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is a 'burstable' instance credit balance?",
+    "options": [
+      "The accumulation of CPU credits earned when running below baseline CPU utilization, used when demand spikes",
+      "The financial budget allocated for EC2 spending",
+      "The amount of data transfer remaining in your free tier",
+      "The number of snapshots you can take per day"
+    ],
+    "correctAnswer": "The accumulation of CPU credits earned when running below baseline CPU utilization, used when demand spikes",
+    "topic": "Instance Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the function of the EC2 serial console?",
+    "options": [
+      "It provides unformatted text-based access to an instance's serial port for troubleshooting boot and network configuration issues",
+      "It converts serial data to parallel data for storage",
+      "It manages serial numbers of hardware licenses",
+      "It provides a graphical desktop interface for Linux"
+    ],
+    "correctAnswer": "It provides unformatted text-based access to an instance's serial port for troubleshooting boot and network configuration issues",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the difference between an Application Load Balancer (ALB) and a Network Load Balancer (NLB) targeting EC2?",
+    "options": [
+      "ALB operates at Layer 7 (HTTP/HTTPS) with path-based routing; NLB operates at Layer 4 (TCP/UDP/TLS) with ultra-high performance and static IPs",
+      "NLB operates at Layer 7; ALB operates at Layer 4",
+      "ALB only supports EC2 instances in private subnets; NLB only supports public subnets",
+      "There is no difference in functionality"
+    ],
+    "correctAnswer": "ALB operates at Layer 7 (HTTP/HTTPS) with path-based routing; NLB operates at Layer 4 (TCP/UDP/TLS) with ultra-high performance and static IPs",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you ensure that EC2 instances launched by an Auto Scaling group are automatically distributed across multiple Availability Zones?",
+    "options": [
+      "Configure the Auto Scaling group with subnets spanning multiple AZs",
+      "Write a custom script in User Data",
+      "Enable Cross-Zone Load Balancing on EBS",
+      "Use a Cluster Placement Group"
+    ],
+    "correctAnswer": "Configure the Auto Scaling group with subnets spanning multiple AZs",
+    "topic": "Auto Scaling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is AWS Systems Manager Parameter Store used for with EC2 instances?",
+    "options": [
+      "Storing configuration data and secrets (like database strings or passwords) securely and retrieving them via API",
+      "Backing up EC2 root volumes",
+      "Managing network routing tables",
+      "Scaling instance counts automatically"
+    ],
+    "correctAnswer": "Storing configuration data and secrets (like database strings or passwords) securely and retrieving them via API",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the effect of changing an EBS volume's type from gp2 to gp3 while it is attached?",
+    "options": [
+      "Performance metrics (IOPS and throughput) can be adjusted independently of storage size without detaching the volume",
+      "The volume data is wiped and must be restored from snapshot",
+      "The volume size is automatically doubled",
+      "The volume becomes read-only permanently"
+    ],
+    "correctAnswer": "Performance metrics (IOPS and throughput) can be adjusted independently of storage size without detaching the volume",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "Which feature allows you to launch multiple EC2 instances with unique configurations defined in a structured JSON/YAML template across AWS?",
+    "options": [
+      "AWS CloudFormation",
+      "EBS Snapshots",
+      "Amazon GuardDuty",
+      "AWS Trusted Advisor"
+    ],
+    "correctAnswer": "AWS CloudFormation",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is an EBS multi-attach constraint regarding file systems?",
+    "options": [
+      "File systems like ext4 or NTFS do not natively handle concurrent writes from multiple nodes; a cluster file system or application-level locking must be used",
+      "Multi-attach prevents any write operations entirely",
+      "Multi-attach requires Windows Server only",
+      "There are no constraints; standard file systems work natively"
+    ],
+    "correctAnswer": "File systems like ext4 or NTFS do not natively handle concurrent writes from multiple nodes; a cluster file system or application-level locking must be used",
+    "topic": "Storage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How can you protect an EC2 instance from accidental termination via the console or CLI?",
+    "options": [
+      "Enable 'Disable Termination Protection' attribute on the instance",
+      "Attach a Read-Only IAM policy to the instance",
+      "Set the security group to block all outbound traffic",
+      "Store the instance in a stopped state permanently"
+    ],
+    "correctAnswer": "Enable 'Disable Termination Protection' attribute on the instance",
+    "topic": "Lifecycle",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary purpose of an EC2 placement group configured with 'spread' strategy across racks?",
+    "options": [
+      "To minimize the risk of simultaneous failures by ensuring instances are on distinct physical hardware racks",
+      "To maximize network throughput between instances with zero latency",
+      "To group instances into specific AWS regions",
+      "To allow hibernation of Spot instances"
+    ],
+    "correctAnswer": "To minimize the risk of simultaneous failures by ensuring instances are on distinct physical hardware racks",
+    "topic": "Placement Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "When configuring a target group for an Application Load Balancer with EC2 instances, what are the two target types you can choose?",
+    "options": [
+      "Instance ID and IP address",
+      "AMI ID and Snapshot ID",
+      "Security Group and VPC ID",
+      "EBS Volume and Instance Store"
+    ],
+    "correctAnswer": "Instance ID and IP address",
+    "topic": "Networking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What does 'unlimited' mode on a T2/T3 burstable EC2 instance mean?",
+    "options": [
+      "The instance can sustain high CPU performance indefinitely by paying extra hourly charges per surplus CPU credit",
+      "The instance has infinite memory and storage capacity",
+      "Network bandwidth is uncapped without data transfer fees",
+      "The instance can never be terminated by AWS"
+    ],
+    "correctAnswer": "The instance can sustain high CPU performance indefinitely by paying extra hourly charges per surplus CPU credit",
+    "topic": "Instance Types",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you recover an unencrypted EBS root volume when an EC2 instance becomes unreachable due to a corrupted kernel or bad configuration?",
+    "options": [
+      "Detach the root volume, attach it as a secondary data volume to a healthy rescue instance, fix the configuration, detach, and reattach as root to the original instance",
+      "Reinstall the AWS CLI via S3",
+      "Format the volume using the serial console",
+      "Increase the instance size to xlarge"
+    ],
+    "correctAnswer": "Detach the root volume, attach it as a secondary data volume to a healthy rescue instance, fix the configuration, detach, and reattach as root to the original instance",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "In an Auto Scaling group using Predictive Scaling, how does AWS determine future scaling actions?",
+    "options": [
+      "Machine learning analyzes historical traffic and load patterns to schedule capacity ahead of predicted demand spikes",
+      "It relies entirely on real-time CPU alarms triggering scale-out events",
+      "It randomly provisions instances every hour",
+      "It copies the scaling policies of other accounts"
+    ],
+    "correctAnswer": "Machine learning analyzes historical traffic and load patterns to schedule capacity ahead of predicted demand spikes",
+    "topic": "Auto Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the technical mechanism behind Elastic Fabric Adapter (EFA) OS-bypass capability?",
+    "options": [
+      "It uses libfabric APIs to bypass the OS kernel stack, allowing direct communication between network interface and application memory for HPC",
+      "It routes all traffic through an internal proxy server inside the VPC",
+      "It compresses TCP packets using hardware ASICs",
+      "It converts network traffic directly into EBS block storage writes"
+    ],
+    "correctAnswer": "It uses libfabric APIs to bypass the OS kernel stack, allowing direct communication between network interface and application memory for HPC",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "When utilizing a Cluster Placement Group, what are the networking implications across Availability Zones?",
+    "options": [
+      "Cluster placement groups cannot span across multiple Availability Zones; all instances must be within the same AZ",
+      "Cluster placement groups automatically span all AZs in a region with 10Gbps links",
+      "They require instances to be in different regions for redundancy",
+      "Network latency is identical regardless of AZ selection"
+    ],
+    "correctAnswer": "Cluster placement groups cannot span across multiple Availability Zones; all instances must be within the same AZ",
+    "topic": "Placement Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the precise behavior of EBS volume creation from a snapshot when dealing with cold blocks?",
+    "options": [
+      "Blocks are loaded lazily from S3 on-demand when first accessed, resulting in initial latency unless initiative initialization or FSR is used",
+      "All blocks are fully copied instantly before the volume status becomes available",
+      "The volume cannot be used until an explicit 'warmup' script runs on the OS",
+      "Cold blocks are permanently stored in RAM"
+    ],
+    "correctAnswer": "Blocks are loaded lazily from S3 on-demand when first accessed, resulting in initial latency unless initiative initialization or FSR is used",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How can you programmatically verify whether an EC2 instance's IMDSv1 has been completely disabled and only IMDSv2 is permitted?",
+    "options": [
+      "Describe instances via AWS CLI/API and inspect HttpTokens parameter set to 'required' and HttpEndpoint set to 'enabled'",
+      "Check the S3 bucket configuration for metadata logs",
+      "Run an ICMP ping test to the metadata IP",
+      "Inspect the /var/log/messages file on the instance"
+    ],
+    "correctAnswer": "Describe instances via AWS CLI/API and inspect HttpTokens parameter set to 'required' and HttpEndpoint set to 'enabled'",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What happens when a Spot Instance interruption notice is received, and you have configured a Spot Instance hibernation behavior?",
+    "options": [
+      "AWS saves the RAM contents to your encrypted root EBS volume, stops the instance, and resumes it when capacity returns if requested",
+      "AWS terminates the instance immediately without saving state",
+      "AWS migrates the instance to another region with zero downtime",
+      "The instance pauses its CPU clock but continues billing"
+    ],
+    "correctAnswer": "AWS saves the RAM contents to your encrypted root EBS volume, stops the instance, and resumes it when capacity returns if requested",
+    "topic": "Pricing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "In an architecture where multiple EC2 instances share an EBS volume with Multi-Attach enabled, how do you prevent data corruption at the application level?",
+    "options": [
+      "Implement a cluster-aware file system (like GFS2 or OCFS2) or application-level distributed locking mechanism",
+      "Use standard ext4 filesystem with synchronous writes enabled",
+      "Attach a Network ACL to block concurrent traffic",
+      "Configure AWS IAM policies to serialize write API requests"
+    ],
+    "correctAnswer": "Implement a cluster-aware file system (like GFS2 or OCFS2) or application-level distributed locking mechanism",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the exact formula or logic behind AWS Auto Scaling 'Step Scaling' policies?",
+    "options": [
+      "They trigger scaling activities based on a set of scaling adjustments that vary size based on the size of the alarm breach",
+      "They scale instances strictly by fixed increments of 1 every 60 seconds",
+      "They scale down instances when CPU reaches 100%",
+      "They predict traffic patterns using neural networks"
+    ],
+    "correctAnswer": "They trigger scaling activities based on a set of scaling adjustments that vary size based on the size of the alarm breach",
+    "topic": "Auto Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do Nitro Enclaves isolate applications running on an EC2 instance?",
+    "options": [
+      "They create an isolated, hardened, and resource-constrained compute environment (CPU and memory) with no persistent storage, interactive access, or external networking",
+      "They run the application inside a Docker container managed by ECS",
+      "They isolate workloads using separate physical server blades",
+      "They encrypt all network traffic using TLS 1.3 hardware acceleration"
+    ],
+    "correctAnswer": "They create an isolated, hardened, and resource-constrained compute environment (CPU and memory) with no persistent storage, interactive access, or external networking",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "When modifying an existing Nitro-based EC2 instance's network configuration, what is required to enable SR-IOV (Single Root I/O Virtualization) or Enhanced Networking?",
+    "options": [
+      "The instance must be stopped, drivers must be installed/updated on the OS, and the enhanced networking attribute (e.g., enaSupport) must be set on the AMI/instance",
+      "Enhanced networking cannot be enabled after instance launch",
+      "You must reboot the instance while keeping it running",
+      "You must detach all EBS volumes before modifying network settings"
+    ],
+    "correctAnswer": "The instance must be stopped, drivers must be installed/updated on the OS, and the enhanced networking attribute (e.g., enaSupport) must be set on the AMI/instance",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the function of the AWS Systems Manager 'Automation' document when applied to EC2 fleet maintenance?",
+    "options": [
+      "It defines a sequence of steps to execute administrative tasks such as patching, AMI updates, or instance recovery across multiple instances automatically",
+      "It automatically writes application code in Python",
+      "It provisions new VPCs and subnets dynamically",
+      "It creates encrypted IAM policies for users"
+    ],
+    "correctAnswer": "It defines a sequence of steps to execute administrative tasks such as patching, AMI updates, or instance recovery across multiple instances automatically",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do Spot Instance interruption interruption notices reach an instance?",
+    "options": [
+      "Via the Instance Metadata Service (IMDS) at http://169.254.169.254/latest/meta-data/spot/instance-action and via Amazon EventBridge notifications",
+      "Via an SMS sent to the AWS account root user",
+      "Via a CloudWatch alarm triggered by CPU drop",
+      "Via an automatic email dispatch to the security group owner"
+    ],
+    "correctAnswer": "Via the Instance Metadata Service (IMDS) at http://169.254.169.254/latest/meta-data/spot/instance-action and via Amazon EventBridge notifications",
+    "topic": "Pricing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the limitation regarding resizing an encrypted EBS volume whose encryption key is a Customer Managed Key (CMK) vs AWS Managed Key?",
+    "options": [
+      "When expanding a volume encrypted with a CMK, the IAM role performing the resize must have explicit kms:CreateGrant and kms:Decrypt/Encrypt permissions on that specific CMK",
+      "CMK encrypted volumes cannot be resized under any circumstances",
+      "AWS Managed Key volumes require manual key rotation before resizing",
+      "There are no permission differences between CMK and AWS managed keys for volume resizing"
+    ],
+    "correctAnswer": "When expanding a volume encrypted with a CMK, the IAM role performing the resize must have explicit kms:CreateGrant and kms:Decrypt/Encrypt permissions on that specific CMK",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary architectural difference between a Partition Placement Group and a Spread Placement Group in terms of scale and layout?",
+    "options": [
+      "Spread places each instance on a distinct underlying hardware rack (up to 7 instances per AZ); Partition divides each AZ into logical partitions, allowing dozens of instances per group across separated failure domains",
+      "Spread is for high-performance computing; Partition is for database storage",
+      "Partition groups allow instances to span multiple AWS regions",
+      "There is no difference in scale or layout"
+    ],
+    "correctAnswer": "Spread places each instance on a distinct underlying hardware rack (up to 7 instances per AZ); Partition divides each AZ into logical partitions, allowing dozens of instances per group across separated failure domains",
+    "topic": "Placement Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you configure an Auto Scaling group to replace unhealthy instances using a custom health check instead of standard EC2 status checks?",
+    "options": [
+      "Configure the ASG health check type to 'ELB' or integrate custom application health checks reported via the AWS SDK/CLI (e.g., SetInstanceHealth API)",
+      "Modify the Linux kernel configuration file in /etc/sysctl.conf",
+      "Write an IAM policy permitting health check overrides",
+      "Attach a CloudWatch log metric filter directly to the launch template"
+    ],
+    "correctAnswer": "Configure the ASG health check type to 'ELB' or integrate custom application health checks reported via the AWS SDK/CLI (e.g., SetInstanceHealth API)",
+    "topic": "Auto Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What happens when an EBS volume reaches its maximum provisioned IOPS or throughput limit?",
+    "options": [
+      "I/O operations experience increased latency (I/O throttling), slowing down application performance",
+      "The EBS volume automatically scales up its IOPS and charges your account",
+      "The EC2 instance terminates immediately",
+      "The volume becomes read-only and unmounted by the OS"
+    ],
+    "correctAnswer": "I/O operations experience increased latency (I/O throttling), slowing down application performance",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the exact role of the 'aws:ec2:terminate-instance' action within an Auto Scaling Lifecycle Hook workflow?",
+    "options": [
+      "It pauses the instance termination process for a specified timeout period to allow cleanup or state-saving scripts to run before complete removal",
+      "It terminates instances instantly without waiting for user data",
+      "It prevents instances from terminating under any circumstances",
+      "It migrates terminating instances to a different region"
+    ],
+    "correctAnswer": "It pauses the instance termination process for a specified timeout period to allow cleanup or state-saving scripts to run before complete removal",
+    "topic": "Auto Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How does AWS Nitro System architecture enhance EC2 security and performance?",
+    "options": [
+      "By offloading virtualization functions (I/O, networking, storage, security) from the main host CPU to dedicated Nitro hardware cards and chips",
+      "By running virtual machines on top of a traditional heavyweight hypervisor",
+      "By disabling all network adapters by default",
+      "By restricting instance access to physical terminals only"
+    ],
+    "correctAnswer": "By offloading virtualization functions (I/O, networking, storage, security) from the main host CPU to dedicated Nitro hardware cards and chips",
+    "topic": "Instances",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the behavior of EC2 Dedicated Hosts regarding software license management (BYOL - Bring Your Own License)?",
+    "options": [
+      "Dedicated Hosts provide physical server metadata and socket/core visibility required by legacy software vendors to verify socket-based or core-based license compliance",
+      "Dedicated Hosts automatically purchase Microsoft Windows licenses on your behalf",
+      "Licenses are bound to the S3 bucket rather than the host",
+      "BYOL is prohibited on Dedicated Hosts"
+    ],
+    "correctAnswer": "Dedicated Hosts provide physical server metadata and socket/core visibility required by legacy software vendors to verify socket-based or core-based license compliance",
+    "topic": "Instances",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "When creating a custom AMI from an EC2 instance, what action is recommended to ensure data integrity for running databases?",
+    "options": [
+      "Flush file system caches and quiesce or stop database write operations before taking the AMI/snapshot",
+      "Run an AWS CLI update command",
+      "Terminate the instance during the AMI creation process",
+      "Change the security group inbound rules"
+    ],
+    "correctAnswer": "Flush file system caches and quiesce or stop database write operations before taking the AMI/snapshot",
+    "topic": "AMIs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary networking advantage of using AWS PrivateLink and VPC Interface Endpoints for EC2 instances accessing AWS services?",
+    "options": [
+      "Traffic stays entirely within the Amazon private network backbone without traversing public IPs or internet gateways, enhancing security and reducing latency",
+      "It doubles the network bandwidth of the ENI",
+      "It automatically provisions public Elastic IPs for the instance",
+      "It bypasses all VPC security groups and network ACLs"
+    ],
+    "correctAnswer": "Traffic stays entirely within the Amazon private network backbone without traversing public IPs or internet gateways, enhancing security and reducing latency",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you configure automatic recovery for an EC2 instance that does not natively support Amazon CloudWatch Scheduled/Metric Recovery?",
+    "options": [
+      "Set up an Amazon EventBridge rule triggered by CloudWatch Alarm 'StatusCheckFailed_System' that targets an AWS Lambda function or SSM automation document to stop/start or recover the instance",
+      "Write a cron job inside the operating system to reboot every 5 minutes",
+      "Attach a second EBS root volume",
+      "Use a Spread Placement Group with Auto Scaling"
+    ],
+    "correctAnswer": "Set up an Amazon EventBridge rule triggered by CloudWatch Alarm 'StatusCheckFailed_System' that targets an AWS Lambda function or SSM automation document to stop/start or recover the instance",
+    "topic": "Monitoring",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the difference between an EBS snapshot copy operation within the same region versus across regions?",
+    "options": [
+      "Cross-region snapshot copies are fully encrypted/decrypted and incrementally transferred across the secure AWS global network, requiring a KMS key in the destination region if encrypted",
+      "Intra-region copies require S3 Glacier integration, whereas cross-region copies do not",
+      "There is no functional or performance difference",
+      "Cross-region copies can only be performed on stopped instances"
+    ],
+    "correctAnswer": "Cross-region snapshot copies are fully encrypted/decrypted and incrementally transferred across the secure AWS global network, requiring a KMS key in the destination region if encrypted",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the technical implication of enabling 'EBS optimized' on older EC2 instance generations (e.g., m3 or c3)?",
+    "options": [
+      "It provisions dedicated, non-contending bandwidth between the EC2 instance and EBS storage separate from general network traffic",
+      "It automatically encrypts all EBS volumes at rest",
+      "It upgrades the instance operating system to Amazon Linux 2",
+      "It doubles the CPU core count"
+    ],
+    "correctAnswer": "It provisions dedicated, non-contending bandwidth between the EC2 instance and EBS storage separate from general network traffic",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How does an Auto Scaling group handle instance launch failures due to insufficient Spot or On-Demand capacity in an Availability Zone?",
+    "options": [
+      "ASG automatically retries launches across other configured Availability Zones and alternative instance types specified in the launch template/fleet configuration",
+      "ASG terminates the entire stack and sends an alert",
+      "ASG switches all traffic to a public S3 bucket",
+      "ASG pauses scaling permanently until manually reset"
+    ],
+    "correctAnswer": "ASG automatically retries launches across other configured Availability Zones and alternative instance types specified in the launch template/fleet configuration",
+    "topic": "Auto Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the function of the AWS Systems Manager Inventory feature when applied to EC2 fleets?",
+    "options": [
+      "It collects metadata and software inventory from managed instances (installed applications, OS versions, files) and stores it for querying and compliance auditing",
+      "It counts physical server blades in the AWS data center",
+      "It tracks active billing credits remaining on Reserved Instances",
+      "It monitors live CPU temperature metrics"
+    ],
+    "correctAnswer": "It collects metadata and software inventory from managed instances (installed applications, OS versions, files) and stores it for querying and compliance auditing",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the exact outcome when you resize an underlying file system (e.g., ext4) after expanding an attached EBS volume via AWS CLI/Console?",
+    "options": [
+      "The volume storage capacity expands on AWS, but the OS file system partition must be manually or automatically resized (using resize2fs or xfs_growfs) to utilize the new space",
+      "The OS file system expands automatically with zero manual intervention required for all Linux distros",
+      "The volume data is reformatted automatically",
+      "The instance must be terminated and recreated"
+    ],
+    "correctAnswer": "The volume storage capacity expands on AWS, but the OS file system partition must be manually or automatically resized (using resize2fs or xfs_growfs) to utilize the new space",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the architectural role of an Elastic Network Interface (ENI) primary private IP address vs secondary private IP addresses?",
+    "options": [
+      "The primary IP is permanently bound to the ENI for its lifecycle; secondary IPs can be dynamically reassigned between different ENIs or instances for high availability failover",
+      "Secondary IPs are public; primary IPs are always private",
+      "Primary IPs handle storage; secondary IPs handle compute",
+      "There is no functional distinction"
+    ],
+    "correctAnswer": "The primary IP is permanently bound to the ENI for its lifecycle; secondary IPs can be dynamically reassigned between different ENIs or instances for high availability failover",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you configure an EC2 instance to execute a script upon every system startup, rather than just the initial launch (User Data)?",
+    "options": [
+      "Configure cloud-init configuration files or write a systemd service unit configured to run on every boot",
+      "Modify the EBS snapshot metadata",
+      "Re-run the AWS CLI launch command every day",
+      "Place the script inside the CloudWatch logs directory"
+    ],
+    "correctAnswer": "Configure cloud-init configuration files or write a systemd service unit configured to run on every boot",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the purpose of AWS Fault Injection Simulator (FIS) in relation to EC2 resilience testing?",
+    "options": [
+      "It is a managed chaos engineering service that injects faults (such as terminating instances, filling EBS volumes, throttling network) to test application recovery",
+      "It simulates denial of service attacks from external hackers",
+      "It artificially increases CPU temperature to test cooling systems",
+      "It injects corrupted packets into S3 buckets"
+    ],
+    "correctAnswer": "It is a managed chaos engineering service that injects faults (such as terminating instances, filling EBS volumes, throttling network) to test application recovery",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What happens to a Spot Block (or Spot Instance with defined duration) if market prices fluctuate above your maximum bid?",
+    "options": [
+      "Spot Blocks were deprecated; standard Spot Instances can be interrupted with a 2-minute warning based on capacity, not price fluctuations",
+      "The instance price locks in for 24 hours regardless of market rate",
+      "AWS terminates the instance instantly without warning",
+      "The instance automatically converts to an On-Demand instance"
+    ],
+    "correctAnswer": "Spot Blocks were deprecated; standard Spot Instances can be interrupted with a 2-minute warning based on capacity, not price fluctuations",
+    "topic": "Pricing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you troubleshoot an EC2 Linux instance that fails to pass system status checks due to a kernel panic during boot?",
+    "options": [
+      "Use the EC2 serial console to view live kernel boot logs, attach the root volume to a rescue instance, install a working kernel, and correct bootloader (GRUB) configuration",
+      "Reboot the instance via AWS Console 10 times",
+      "Terminate the instance and restore from an S3 Glacier backup",
+      "Modify the VPC security group inbound rules"
+    ],
+    "correctAnswer": "Use the EC2 serial console to view live kernel boot logs, attach the root volume to a rescue instance, install a working kernel, and correct bootloader (GRUB) configuration",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary technical benefit of using a Placement Group with a 'cluster' strategy for database or high-performance compute clusters?",
+    "options": [
+      "It places instances close together inside the same network fabric, providing low-latency, high-throughput 10Gbps to 100Gbps network connectivity",
+      "It ensures high availability across three separate data centers",
+      "It encrypts all data in transit using hardware keys",
+      "It prevents hardware failure on the underlying rack"
+    ],
+    "correctAnswer": "It places instances close together inside the same network fabric, providing low-latency, high-throughput 10Gbps to 100Gbps network connectivity",
+    "topic": "Placement Groups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "When utilizing EBS snapshot archive, what is the trade-off compared to standard EBS snapshot storage?",
+    "options": [
+      "Snapshot Archive reduces storage costs by up to 75% for long-term retention, but restoring an archive takes between 24 to 72 hours",
+      "Archive snapshots are deleted automatically after 7 days",
+      "Archive snapshots provide sub-millisecond restoration times",
+      "Archive snapshots cannot be encrypted"
+    ],
+    "correctAnswer": "Snapshot Archive reduces storage costs by up to 75% for long-term retention, but restoring an archive takes between 24 to 72 hours",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How does an Auto Scaling group handle an instance that enters an 'Impaired' state according to EC2 instance status checks?",
+    "options": [
+      "If configured with health checks enabled, the ASG marks the instance unhealthy, terminates it, and launches a replacement instance",
+      "The ASG automatically reboots the host operating system via SSH",
+      "The ASG migrates the instance to another subnet without restarting",
+      "The ASG sends an email to the AWS Billing department"
+    ],
+    "correctAnswer": "If configured with health checks enabled, the ASG marks the instance unhealthy, terminates it, and launches a replacement instance",
+    "topic": "Auto Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the function of the AWS Systems Manager State Manager?",
+    "options": [
+      "It automates the process of keeping EC2 and hybrid instances in a defined, consistent state (e.g., installing specific patches, software, or configuration rules)",
+      "It manages the power state (on/off) of virtual machines on a schedule",
+      "It scales Auto Scaling groups based on memory utilization",
+      "It controls VPC routing table propagation"
+    ],
+    "correctAnswer": "It automates the process of keeping EC2 and hybrid instances in a defined, consistent state (e.g., installing specific patches, software, or configuration rules)",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the technical impact of attaching multiple secondary private IP addresses to an elastic network interface (ENI) on an EC2 instance?",
+    "options": [
+      "It allows hosting multiple SSL certificates on different IPs, running multiple containers/services bound to distinct IPs, or configuring software clustering failover on a single instance",
+      "It multiplies the total EBS volume storage capacity",
+      "It increases the instance's CPU clock speed",
+      "It automatically provisions public IPv6 addresses"
+    ],
+    "correctAnswer": "It allows hosting multiple SSL certificates on different IPs, running multiple containers/services bound to distinct IPs, or configuring software clustering failover on a single instance",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How does AWS License Manager integrate with EC2 Dedicated Hosts and Instances?",
+    "options": [
+      "It tracks software license usage and enforces compliance rules across EC2 hosts to prevent over-utilization or licensing violations",
+      "It automatically purchases Microsoft and Oracle licenses with zero configuration",
+      "It generates SSH key pairs for license verification",
+      "It converts Windows Server licenses to Linux licenses"
+    ],
+    "correctAnswer": "It tracks software license usage and enforces compliance rules across EC2 hosts to prevent over-utilization or licensing violations",
+    "topic": "Instances",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the precise behavior of an EBS volume created from an incremental snapshot when performing random read/write operations immediately after attachment?",
+    "options": [
+      "Blocks not yet pulled from S3 incur read latency (lazy loading), while newly written blocks are stored immediately on local EBS storage blocks with standard performance",
+      "All blocks are immediately read from S3 with zero latency",
+      "The volume rejects write operations until fully warmed up",
+      "The volume automatically formats itself to ext4"
+    ],
+    "correctAnswer": "Blocks not yet pulled from S3 incur read latency (lazy loading), while newly written blocks are stored immediately on local EBS storage blocks with standard performance",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the purpose of an EC2 Dedicated Instance tenancy configuration?",
+    "options": [
+      "Ensures that instances run on physical hardware dedicated solely to your AWS account, without requiring host management or visibility",
+      "Grants physical control over server BIOS settings",
+      "Provides free On-Demand compute pricing",
+      "Allows direct hardware access to GPU cards without virtualization"
+    ],
+    "correctAnswer": "Ensures that instances run on physical hardware dedicated solely to your AWS account, without requiring host management or visibility",
+    "topic": "Instances",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you configure an Auto Scaling group to scale based on custom application metrics (e.g., active queue depth from SQS)?",
+    "options": [
+      "Create a CloudWatch metric alarm based on the custom metric, then attach that alarm as a scaling policy trigger to the Auto Scaling group",
+      "Modify the instance user data script to query SQS every 10 seconds",
+      "Enable Elastic Load Balancer target tracking scaling",
+      "Use an EBS snapshot schedule"
+    ],
+    "correctAnswer": "Create a CloudWatch metric alarm based on the custom metric, then attach that alarm as a scaling policy trigger to the Auto Scaling group",
+    "topic": "Auto Scaling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the security implication of leaving EC2 security group inbound rules configured with source 0.0.0.0/0 on port 22 or 3389?",
+    "options": [
+      "Any IP address on the internet can attempt brute-force SSH or RDP access to the instance, significantly increasing security risk",
+      "The instance will be deleted automatically by AWS GuardDuty within 1 hour",
+      "Network traffic will be blocked by Network ACLs automatically",
+      "The instance storage will become unencrypted"
+    ],
+    "correctAnswer": "Any IP address on the internet can attempt brute-force SSH or RDP access to the instance, significantly increasing security risk",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the function of the AWS Systems Manager Patch Manager feature for EC2?",
+    "options": [
+      "It automates the process of patching managed nodes with security updates, operating system patches, and applications across Windows and Linux fleets",
+      "It repairs corrupted EBS sectors automatically",
+      "It patches vulnerabilities in VPC network security groups",
+      "It updates AWS IAM role permissions"
+    ],
+    "correctAnswer": "It automates the process of patching managed nodes with security updates, operating system patches, and applications across Windows and Linux fleets",
+    "topic": "Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you manage traffic routing between multiple EC2 instances acting as active-passive database failover nodes inside a VPC?",
+    "options": [
+      "Use AWS VPC route table updates, ENI IP address reassignment via script/API, or Route 53 health-check-based DNS failover",
+      "Configure a Cluster Placement Group",
+      "Attach an EBS Multi-Attach volume with ext4 filesystem",
+      "Enable Auto Scaling group target tracking"
+    ],
+    "correctAnswer": "Use AWS VPC route table updates, ENI IP address reassignment via script/API, or Route 53 health-check-based DNS failover",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the exact behavior of an EC2 instance launch when specifying an IAM instance profile that lacks permissions to pull an encrypted AMI's Customer Managed Key (CMK)?",
+    "options": [
+      "The instance launch fails with an unauthorized or access denied error because AWS cannot decrypt the encrypted AMI root volume",
+      "The instance launches successfully but ignores encryption",
+      "The instance launches without a root volume",
+      "The instance is placed in a pending state indefinitely"
+    ],
+    "correctAnswer": "The instance launch fails with an unauthorized or access denied error because AWS cannot decrypt the encrypted AMI root volume",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "What is the primary architectural difference between an EC2 instance backed by an EBS root volume versus an Instance Store root volume?",
+    "options": [
+      "EBS root volume data persists across stops and terminations (if configured), whereas Instance Store data is ephemeral and lost when the instance stops or terminates",
+      "Instance Store root volumes can be resized dynamically; EBS root volumes cannot",
+      "EBS root volumes are stored in S3 Glacier; Instance Store volumes are stored on EBS",
+      "There is no difference in persistence"
+    ],
+    "correctAnswer": "EBS root volume data persists across stops and terminations (if configured), whereas Instance Store data is ephemeral and lost when the instance stops or terminates",
+    "topic": "Storage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "EC2",
+    "question": "How do you optimize costs for an application workload with predictable daily peaks and predictable overnight troughs using EC2 pricing models?",
+    "options": [
+      "Combine Compute Savings Plans or Reserved Instances for the baseline steady-state load with Auto Scaling and On-Demand/Spot instances for peak hours",
+      "Run all instances on Dedicated Hosts 24/7",
+      "Use Instance Store volumes exclusively",
+      "Purchase maximum On-Demand instances without scaling"
+    ],
+    "correctAnswer": "Combine Compute Savings Plans or Reserved Instances for the baseline steady-state load with Auto Scaling and On-Demand/Spot instances for peak hours",
+    "topic": "Pricing",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

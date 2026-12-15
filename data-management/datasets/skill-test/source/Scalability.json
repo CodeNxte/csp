@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Scalability",
+    "question": "What does horizontal scaling typically involve?",
+    "options": [
+      "Adding more RAM to an existing server",
+      "Adding more servers to a system pool",
+      "Upgrading the CPU of a database instance",
+      "Replacing a hard drive with an SSD"
+    ],
+    "correctAnswer": "Adding more servers to a system pool",
+    "topic": "Scaling Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "Which of the following is an example of vertical scaling?",
+    "options": [
+      "Adding five new EC2 instances behind a load balancer",
+      "Upgrading a database server from 8GB RAM to 64GB RAM",
+      "Sharding a database across multiple machines",
+      "Using a content delivery network (CDN)"
+    ],
+    "correctAnswer": "Upgrading a database server from 8GB RAM to 64GB RAM",
+    "topic": "Scaling Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the primary purpose of a load balancer?",
+    "options": [
+      "To encrypt all incoming traffic",
+      "To store session data permanently",
+      "To distribute incoming network traffic across multiple servers",
+      "To compile source code for microservices"
+    ],
+    "correctAnswer": "To distribute incoming network traffic across multiple servers",
+    "topic": "Load Balancing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is caching primarily used for in scalable systems?",
+    "options": [
+      "To permanently archive old logs",
+      "To store frequently accessed data in fast storage for quick retrieval",
+      "To encrypt user passwords",
+      "To execute heavy batch processing jobs"
+    ],
+    "correctAnswer": "To store frequently accessed data in fast storage for quick retrieval",
+    "topic": "Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What does 'stateless' architecture mean in the context of web applications?",
+    "options": [
+      "Servers do not store any user session data locally between requests",
+      "Applications cannot connect to databases",
+      "Servers cannot process HTTPS traffic",
+      "The database is entirely read-only"
+    ],
+    "correctAnswer": "Servers do not store any user session data locally between requests",
+    "topic": "Architecture Patterns",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is a Content Delivery Network (CDN) used for?",
+    "options": [
+      "Running backend business logic",
+      "Delivering static assets closer to users geographically",
+      "Managing relational database transactions",
+      "Compiling JavaScript files"
+    ],
+    "correctAnswer": "Delivering static assets closer to users geographically",
+    "topic": "Content Delivery",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "Which component is often considered a single point of failure (SPOF) if not properly replicated?",
+    "options": [
+      "A stateless web server",
+      "A primary relational database",
+      "A CDN edge node",
+      "A load balancer health check"
+    ],
+    "correctAnswer": "A primary relational database",
+    "topic": "Database Scalability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is database replication?",
+    "options": [
+      "Deleting old records to save space",
+      "Copying data from one database server to multiple other servers",
+      "Encrypting data at rest",
+      "Converting a NoSQL database into a relational database"
+    ],
+    "correctAnswer": "Copying data from one database server to multiple other servers",
+    "topic": "Database Scalability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What does asynchronous processing help prevent in web applications?",
+    "options": [
+      "Blocking the main thread while waiting for a long-running task",
+      "Using too much memory for caching",
+      "Running applications in the cloud",
+      "Enabling multi-region deployments"
+    ],
+    "correctAnswer": "Blocking the main thread while waiting for a long-running task",
+    "topic": "Asynchronous Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "Which protocol is commonly used for stateless communication between microservices?",
+    "options": [
+      "HTTP/REST or gRPC",
+      "Direct memory access",
+      "Local file I/O",
+      "Floppy disk transfer"
+    ],
+    "correctAnswer": "HTTP/REST or gRPC",
+    "topic": "Microservices",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the main benefit of auto-scaling in cloud environments?",
+    "options": [
+      "Eliminating the need for databases",
+      "Automatically adjusting resources based on current traffic demand",
+      "Guaranteeing zero network latency",
+      "Removing the need for security certificates"
+    ],
+    "correctAnswer": "Automatically adjusting resources based on current traffic demand",
+    "topic": "Cloud Scalability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is vertical scaling often limited by?",
+    "options": [
+      "The physical hardware limits of a single machine",
+      "The number of load balancers available",
+      "The speed of light in fiber optics",
+      "The alphabet size of the programming language"
+    ],
+    "correctAnswer": "The physical hardware limits of a single machine",
+    "topic": "Scaling Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "In a master-replica database setup, what is the master typically responsible for?",
+    "options": [
+      "Handling write operations",
+      "Only serving static images",
+      "Running client-side JavaScript",
+      "Acting as a CDN edge node"
+    ],
+    "correctAnswer": "Handling write operations",
+    "topic": "Database Scalability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What does a message queue allow systems to do?",
+    "options": [
+      "Couple services tightly together synchronously",
+      "Decouple services so they can communicate asynchronously",
+      "Encrypt database connections automatically",
+      "Replace the need for a web server"
+    ],
+    "correctAnswer": "Decouple services so they can communicate asynchronously",
+    "topic": "Asynchronous Processing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "Why is statelessness important for horizontal scaling of web servers?",
+    "options": [
+      "Any server can handle any request because no session state is tied to a specific machine",
+      "It stops hackers from stealing passwords",
+      "It compresses database files",
+      "It prevents network timeouts"
+    ],
+    "correctAnswer": "Any server can handle any request because no session state is tied to a specific machine",
+    "topic": "Architecture Patterns",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "According to the CAP theorem, a distributed data store can simultaneously provide at most two of which three guarantees?",
+    "options": [
+      "Speed, Security, Scalability",
+      "Consistency, Availability, Partition tolerance",
+      "Cost, Capacity, Concurrency",
+      "Compilation, Execution, Testing"
+    ],
+    "correctAnswer": "Consistency, Availability, Partition tolerance",
+    "topic": "Distributed Systems",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is database sharding?",
+    "options": [
+      "Backing up a database to tape drives",
+      "Horizontally partitioning data across multiple database instances",
+      "Compressing tables to save disk space",
+      "Converting SQL queries to NoSQL commands"
+    ],
+    "correctAnswer": "Horizontally partitioning data across multiple database instances",
+    "topic": "Database Scalability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the primary risk of write-heavy operations in a master-replica database architecture with asynchronous replication?",
+    "options": [
+      "Replication lag leading to stale reads from replicas",
+      "Immediate consistency across all nodes",
+      "Infinite CPU loops on the load balancer",
+      "Total loss of the master node hardware"
+    ],
+    "correctAnswer": "Replication lag leading to stale reads from replicas",
+    "topic": "Database Scalability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "Which load balancing algorithm routes traffic to the server with the fewest active connections?",
+    "options": [
+      "Round Robin",
+      "Least Connections",
+      "IP Hash",
+      "Random Selection"
+    ],
+    "correctAnswer": "Least Connections",
+    "topic": "Load Balancing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is cache stampede (or thundering herd problem)?",
+    "options": [
+      "When all servers crash simultaneously due to high network voltage",
+      "When a heavily requested cache key expires, causing a sudden spike of concurrent database queries",
+      "When hackers flood a CDN with fake requests",
+      "When database replicas fall out of sync"
+    ],
+    "correctAnswer": "When a heavily requested cache key expires, causing a sudden spike of concurrent database queries",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What does eventual consistency mean in distributed databases?",
+    "options": [
+      "Data will never be consistent across nodes",
+      "All updates will propagate to all replicas eventually, provided no new updates are made",
+      "Writes are blocked until all replicas confirm receipt",
+      "Reads always return the latest write instantly"
+    ],
+    "correctAnswer": "All updates will propagate to all replicas eventually, provided no new updates are made",
+    "topic": "Distributed Systems",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "Which of the following is a common strategy to mitigate cache stampede?",
+    "options": [
+      "Disabling caching entirely",
+      "Using randomized TTLs or mutex locks (lock early / probabilistic early expiration)",
+      "Making the database single-threaded",
+      "Using synchronous database replication only"
+    ],
+    "correctAnswer": "Using randomized TTLs or mutex locks (lock early / probabilistic early expiration)",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is circuit breaker pattern used for in microservices architecture?",
+    "options": [
+      "To shut down servers when power surges occur",
+      "To prevent cascading failures by failing fast when a downstream service is struggling or unresponsive",
+      "To encrypt service-to-service communication",
+      "To balance network load evenly"
+    ],
+    "correctAnswer": "To prevent cascading failures by failing fast when a downstream service is struggling or unresponsive",
+    "topic": "Microservices",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "How does consistent hashing help in distributed caching systems?",
+    "options": [
+      "It encrypts cache keys using SHA-256",
+      "It minimizes key redistribution when nodes are added or removed from the cluster",
+      "It guarantees zero latency for cache lookups",
+      "It eliminates the need for replication"
+    ],
+    "correctAnswer": "It minimizes key redistribution when nodes are added or removed from the cluster",
+    "topic": "Distributed Systems",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the difference between a cache miss and a cache hit?",
+    "options": [
+      "A hit finds data in cache; a miss does not, requiring a fetch from the slower underlying store",
+      "A hit is an error; a miss is a success",
+      "A hit writes to the database; a miss reads from it",
+      "A hit is local; a miss is remote"
+    ],
+    "correctAnswer": "A hit finds data in cache; a miss does not, requiring a fetch from the slower underlying store",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is rate limiting used for in web APIs?",
+    "options": [
+      "To restrict the number of requests a client can make in a given time window to protect system resources",
+      "To slow down the database replication lag",
+      "To measure the exact speed of network cables",
+      "To compress HTTP response payloads"
+    ],
+    "correctAnswer": "To restrict the number of requests a client can make in a given time window to protect system resources",
+    "topic": "API Design",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the primary drawback of database sharding?",
+    "options": [
+      "Increased hardware costs for caching",
+      "Complexity in handling cross-shard joins and distributed transactions",
+      "Inability to use SQL ever again",
+      "Mandatory use of vertical scaling"
+    ],
+    "correctAnswer": "Complexity in handling cross-shard joins and distributed transactions",
+    "topic": "Database Scalability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What does a reverse proxy provide in front of application servers?",
+    "options": [
+      "Direct database access to end users",
+      "Abstraction, security, SSL termination, and load balancing",
+      "Client-side rendering of React components",
+      "Local disk storage for user files"
+    ],
+    "correctAnswer": "Abstraction, security, SSL termination, and load balancing",
+    "topic": "Load Balancing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the purpose of backpressure in reactive streams and asynchronous systems?",
+    "options": [
+      "To increase network bandwidth forcibly",
+      "To allow consumers to signal producers to slow down when overwhelmed",
+      "To cool down server CPU temperatures",
+      "To increase database query timeouts"
+    ],
+    "correctAnswer": "To allow consumers to signal producers to slow down when overwhelmed",
+    "topic": "Asynchronous Processing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is session stickiness (sticky sessions) in load balancing?",
+    "options": [
+      "Storing sessions in a shared Redis cluster",
+      "Routing subsequent requests from the same user to the same backend server",
+      "Preventing users from logging out",
+      "Caching all static assets in browser memory"
+    ],
+    "correctAnswer": "Routing subsequent requests from the same user to the same backend server",
+    "topic": "Load Balancing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "According to the PACELC theorem, if there is a partition (P), how does a system choose between Availability (A) and Consistency (C), and otherwise (E), what does it choose between?",
+    "options": [
+      "Speed or Security",
+      "Latency (L) or Consistency (C)",
+      "Cost (C) or Throughput (T)",
+      "Scale (S) or Fault Tolerance (F)"
+    ],
+    "correctAnswer": "Latency (L) or Consistency (C)",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is a major architectural challenge when implementing distributed transactions across microservices using Two-Phase Commit (2PC)?",
+    "options": [
+      "It increases throughput significantly under high load",
+      "It blocks resources across nodes, making it vulnerable to coordinator failures and high latency",
+      "It completely eliminates the need for network communication",
+      "It automatically converts eventual consistency to strong consistency without cost"
+    ],
+    "correctAnswer": "It blocks resources across nodes, making it vulnerable to coordinator failures and high latency",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "How does the Saga pattern manage data consistency in distributed microservices architectures without locking resources?",
+    "options": [
+      "By using a single monolithic database for all services",
+      "By executing a sequence of local transactions and compensating transactions if a failure occurs",
+      "By forcing all services to use synchronous TCP blocking calls",
+      "By disabling database transactions entirely"
+    ],
+    "correctAnswer": "By executing a sequence of local transactions and compensating transactions if a failure occurs",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the primary purpose of Vector Clocks in distributed key-value stores?",
+    "options": [
+      "To synchronize server hardware clocks via NTP",
+      "To capture causality and detect concurrent updates or conflicts among distributed replicas",
+      "To measure exact CPU execution time",
+      "To schedule cron jobs across clusters"
+    ],
+    "correctAnswer": "To capture causality and detect concurrent updates or conflicts among distributed replicas",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "In the context of distributed consensus, what problem does the Raft algorithm solve?",
+    "options": [
+      "Automatic database sharding based on geographical location",
+      "Achieving consensus on a replicated log across a cluster of nodes subject to crash-stop/crash-recovery failures",
+      "Optimizing HTTP/2 multiplexing streams",
+      "Load balancing TCP packets across data centers"
+    ],
+    "correctAnswer": "Achieving consensus on a replicated log across a cluster of nodes subject to crash-stop/crash-recovery failures",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is a read-repair mechanism in distributed storage systems like Cassandra?",
+    "options": [
+      "Fixing broken physical disk sectors automatically",
+      "A background process where nodes compare data checksums during read operations and update stale replicas",
+      "Rebooting read replicas when network latency spikes",
+      "Rewriting SQL queries to use indexes"
+    ],
+    "correctAnswer": "A background process where nodes compare data checksums during read operations and update stale replicas",
+    "topic": "Database Scalability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the primary trade-off of using Bloom filters in large-scale distributed systems?",
+    "options": [
+      "They consume infinite memory space",
+      "They can yield false positives (stating an element is in the set when it is not) but never false negatives",
+      "They require synchronous locking across all cluster nodes",
+      "They only work with integer keys"
+    ],
+    "correctAnswer": "They can yield false positives (stating an element is in the set when it is not) but never false negatives",
+    "topic": "Data Structures",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "How does multi-raft consensus improve scalability compared to a single Raft group in large distributed key-value stores?",
+    "options": [
+      "It removes the need for leader election entirely",
+      "It shards the key space into multiple smaller Raft groups, parallelizing consensus and write throughput across different sets of nodes",
+      "It forces all nodes to commit transactions synchronously",
+      "It converts the database from NoSQL to Relational"
+    ],
+    "correctAnswer": "It shards the key space into multiple smaller Raft groups, parallelizing consensus and write throughput across different sets of nodes",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is cache poisoning (or cache pollution) in high-throughput caching layers?",
+    "options": [
+      "When a hacker injects malicious SQL into the cache",
+      "When infrequent or garbage data fills the cache capacity, evicting frequently accessed hot keys",
+      "When cache TTLs are set to zero",
+      "When network routers drop cache packets"
+    ],
+    "correctAnswer": "When infrequent or garbage data fills the cache capacity, evicting frequently accessed hot keys",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the fundamental limitation addressed by Google's Spanner architecture using TrueTime API?",
+    "options": [
+      "Providing externally consistent (linearizable) distributed transactions across globally distributed datacenters using bounded uncertainty time intervals",
+      "Eliminating network routers in favor of optical switches",
+      "Running relational queries without schemas",
+      "Removing the need for data replication"
+    ],
+    "correctAnswer": "Providing externally consistent (linearizable) distributed transactions across globally distributed datacenters using bounded uncertainty time intervals",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "In high-scale systems, what is the advantage of using a lock-free ring buffer (like LMAX Disruptor) for inter-thread communication over traditional mutex-locked queues?",
+    "options": [
+      "It uses more CPU cores for locking",
+      "It avoids thread context switching overhead, cache contention, and locking penalties by using atomic operations and memory barriers",
+      "It requires more RAM to store queue pointers",
+      "It makes debugging easier with stack traces"
+    ],
+    "correctAnswer": "It avoids thread context switching overhead, cache contention, and locking penalties by using atomic operations and memory barriers",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is gossip protocol primarily used for in large distributed clusters?",
+    "options": [
+      "Decentralized cluster membership, failure detection, and state dissemination among nodes",
+      "Encrypting inter-service TLS certificates",
+      "Routing HTTP/3 client requests",
+      "Executing distributed SQL joins"
+    ],
+    "correctAnswer": "Decentralized cluster membership, failure detection, and state dissemination among nodes",
+    "topic": "Distributed Systems",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the distinction between pessimistic and optimistic concurrency control in distributed databases?",
+    "options": [
+      "Pessimistic assumes conflicts are rare and checks at commit; optimistic locks data upfront",
+      "Pessimistic locks data upfront to prevent conflicts; optimistic assumes conflicts are rare and validates at commit time",
+      "Pessimistic only works on NoSQL; optimistic only on SQL",
+      "Pessimistic is asynchronous; optimistic is synchronous"
+    ],
+    "correctAnswer": "Pessimistic locks data upfront to prevent conflicts; optimistic assumes conflicts are rare and validates at commit time",
+    "topic": "Database Scalability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "How does zero-copy data transfer (e.g., using `sendfile` system call) improve the performance and scalability of high-throughput file servers?",
+    "options": [
+      "By copying data through user space buffers multiple times",
+      "By bypassing user-space memory buffers and transferring data directly from kernel file cache to socket buffer, reducing CPU cycles and context switches",
+      "By compressing files before sending them over the network",
+      "By caching files in browser local storage"
+    ],
+    "correctAnswer": "By bypassing user-space memory buffers and transferring data directly from kernel file cache to socket buffer, reducing CPU cycles and context switches",
+    "topic": "System Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Scalability",
+    "question": "What is the primary architectural purpose of a Write-Ahead Log (WAL) in scalable storage engines?",
+    "options": [
+      "To store user session cookies",
+      "To ensure durability and atomicity by logging changes to disk before applying them to the main data store",
+      "To provide a read-only replica for analytics",
+      "To index queries for faster searches"
+    ],
+    "correctAnswer": "To ensure durability and atomicity by logging changes to disk before applying them to the main data store",
+    "topic": "Database Scalability",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

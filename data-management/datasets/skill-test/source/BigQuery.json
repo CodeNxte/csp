@@ -1,0 +1,1248 @@
+[
+  {
+    "skillName": "BigQuery",
+    "question": "What is Google BigQuery primarily designed to be?",
+    "options": [
+      "A transactional OLTP database",
+      "A fully managed enterprise data warehouse",
+      "A NoSQL document store",
+      "An in-memory caching system"
+    ],
+    "correctAnswer": "A fully managed enterprise data warehouse",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which standard query language does BigQuery use for executing queries?",
+    "options": [
+      "MySQL",
+      "PostgreSQL",
+      "Standard SQL",
+      "Oracle PL/SQL"
+    ],
+    "correctAnswer": "Standard SQL",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "In BigQuery, what is the highest-level container for organizing your tables?",
+    "options": [
+      "Folder",
+      "Project",
+      "Dataset",
+      "Bucket"
+    ],
+    "correctAnswer": "Dataset",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which of the following file formats is best optimized for querying in BigQuery due to its columnar nature?",
+    "options": [
+      "CSV",
+      "JSON",
+      "Parquet",
+      "XML"
+    ],
+    "correctAnswer": "Parquet",
+    "topic": "Data Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What happens to data when you delete a table in BigQuery?",
+    "options": [
+      "It is moved to Trash for 30 days automatically",
+      "It is permanently deleted immediately",
+      "It is archived to Coldline storage",
+      "It requires explicit confirmation via support"
+    ],
+    "correctAnswer": "It is permanently deleted immediately",
+    "topic": "Table Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How can you view the cost of a query before executing it in the BigQuery Web UI?",
+    "options": [
+      "Run the query and check billing history",
+      "Look at the query validator/job estimator in the UI",
+      "Divide the table size by 2",
+      "Export the query to Cloud Monitoring"
+    ],
+    "correctAnswer": "Look at the query validator/job estimator in the UI",
+    "topic": "Cost Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which console or interface is commonly used to interact with BigQuery?",
+    "options": [
+      "Google Cloud Console",
+      "AWS Management Console",
+      "Azure Portal",
+      "Heroku Dashboard"
+    ],
+    "correctAnswer": "Google Cloud Console",
+    "topic": "Interfaces",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the name of the command-line tool used to interact with Google Cloud and BigQuery?",
+    "options": [
+      "aws",
+      "azure-cli",
+      "bq",
+      "gcloud-sql"
+    ],
+    "correctAnswer": "bq",
+    "topic": "Command Line",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which SQL aggregate function is used to count the number of rows in a BigQuery table?",
+    "options": [
+      "TOTAL()",
+      "SUM_ROWS()",
+      "COUNT(*)",
+      "NUMBER()"
+    ],
+    "correctAnswer": "COUNT(*)",
+    "topic": "SQL Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which built-in BigQuery function returns the current date?",
+    "options": [
+      "GETDATE()",
+      "CURRENT_DATE()",
+      "NOW()",
+      "SYSDATE()"
+    ],
+    "correctAnswer": "CURRENT_DATE()",
+    "topic": "SQL Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Can you load data into BigQuery from a local CSV file?",
+    "options": [
+      "No, data must be in Google Cloud Storage first",
+      "Yes, directly through the BigQuery web UI or bq CLI",
+      "Only if the file is smaller than 10 KB",
+      "Only using third-party paid tools"
+    ],
+    "correctAnswer": "Yes, directly through the BigQuery web UI or bq CLI",
+    "topic": "Data Loading",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a BigQuery View?",
+    "options": [
+      "A physical copy of table data stored permanently",
+      "A saved query expression that is evaluated when the view is queried",
+      "A real-time streaming buffer",
+      "A materialized cache of join operations"
+    ],
+    "correctAnswer": "A saved query expression that is evaluated when the view is queried",
+    "topic": "Views",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which IAM role provides permissions to run queries and manage datasets in BigQuery?",
+    "options": [
+      "BigQuery Admin",
+      "BigQuery User",
+      "BigQuery Viewer",
+      "Storage Object Viewer"
+    ],
+    "correctAnswer": "BigQuery User",
+    "topic": "IAM",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Where are BigQuery datasets geographically stored?",
+    "options": [
+      "Only in global multi-regions",
+      "In a specific region or multi-region chosen at creation time",
+      "On local SSDs of the client machine",
+      "Directly inside Google Drive"
+    ],
+    "correctAnswer": "In a specific region or multi-region chosen at creation time",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How are results of a query cached in BigQuery?",
+    "options": [
+      "Manually by clicking 'Save Cache'",
+      "Automatically for approximately 24 hours",
+      "For exactly 7 days",
+      "They are never cached"
+    ],
+    "correctAnswer": "Automatically for approximately 24 hours",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which of the following is a valid scalar data type in BigQuery?",
+    "options": [
+      "VARCHAR",
+      "INT4",
+      "BOOL",
+      "CHAR"
+    ],
+    "correctAnswer": "BOOL",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the primary pricing model for on-demand BigQuery queries?",
+    "options": [
+      "Per-hour server instance uptime",
+      "Per-gigabyte/terabyte of data processed",
+      "Per-row inserted",
+      "Flat monthly fee with no data limits"
+    ],
+    "correctAnswer": "Per-gigabyte/terabyte of data processed",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of the LIMIT clause in a BigQuery SQL statement?",
+    "options": [
+      "To restrict the amount of data scanned and billed",
+      "To restrict the number of rows returned in the result set",
+      "To set a timeout for the query job",
+      "To limit concurrent users"
+    ],
+    "correctAnswer": "To restrict the number of rows returned in the result set",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Can BigQuery query data stored externally in Google Cloud Storage?",
+    "options": [
+      "No, data must be loaded into BigQuery tables first",
+      "Yes, by creating an external table",
+      "Only if the data is in CSV format",
+      "Only using paid enterprise connectors"
+    ],
+    "correctAnswer": "Yes, by creating an external table",
+    "topic": "External Data Sources",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which tool can you use to visualize BigQuery data without exporting it first?",
+    "options": [
+      "Looker Studio (formerly Data Studio)",
+      "Microsoft Excel desktop",
+      "Notepad++",
+      "WinSCP"
+    ],
+    "correctAnswer": "Looker Studio (formerly Data Studio)",
+    "topic": "Integration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What does SQL stand for in the context of BigQuery?",
+    "options": [
+      "Structured Query Language",
+      "Simple Question List",
+      "System Query Logic",
+      "Standardized Quotient Library"
+    ],
+    "correctAnswer": "Structured Query Language",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How do you write a comment in a BigQuery SQL query?",
+    "options": [
+      "// comment",
+      "/* comment */ or -- comment",
+      "# comment only",
+      "-- comment only"
+    ],
+    "correctAnswer": "/* comment */ or -- comment",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What type of storage is used for active BigQuery tables?",
+    "options": [
+      "Colossus (Google's distributed file system)",
+      "Local HDD drives",
+      "Amazon S3",
+      "HDFS"
+    ],
+    "correctAnswer": "Colossus (Google's distributed file system)",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which command is used to retrieve data in SQL?",
+    "options": [
+      "GET",
+      "RETRIEVE",
+      "SELECT",
+      "FETCH_DATA"
+    ],
+    "correctAnswer": "SELECT",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the maximum size for a single cell value in BigQuery?",
+    "options": [
+      "10 MB",
+      "64 KB",
+      "100 MB",
+      "There is no cell size limit"
+    ],
+    "correctAnswer": "10 MB",
+    "topic": "Quotas & Limits",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Can you export query results from BigQuery to Google Cloud Storage?",
+    "options": [
+      "No",
+      "Yes, as CSV, JSON, or Avro",
+      "Only as CSV",
+      "Only using a third-party script"
+    ],
+    "correctAnswer": "Yes, as CSV, JSON, or Avro",
+    "topic": "Data Export",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a BigQuery sandbox?",
+    "options": [
+      "A paid enterprise tier with dedicated slots",
+      "A free usage tier to test BigQuery without providing a credit card",
+      "A testing environment for writing JavaScript UDFs",
+      "A tool to sandbox untrusted datasets"
+    ],
+    "correctAnswer": "A free usage tier to test BigQuery without providing a credit card",
+    "topic": "Pricing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which function is used to concatenate strings in BigQuery Standard SQL?",
+    "options": [
+      "CONCAT()",
+      "STRING_JOIN()",
+      "APPEND()",
+      "STRCAT()"
+    ],
+    "correctAnswer": "CONCAT()",
+    "topic": "SQL Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which clause is used to filter rows in a SELECT statement based on a condition?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "FILTER",
+      "CONDITION"
+    ],
+    "correctAnswer": "WHERE",
+    "topic": "SQL Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Can BigQuery handle JSON data natively?",
+    "options": [
+      "No, JSON must be parsed into strings",
+      "Yes, using the JSON data type and JSON functions",
+      "Only if stored in Cloud SQL first",
+      "Only using Python scripts"
+    ],
+    "correctAnswer": "Yes, using the JSON data type and JSON functions",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What are the two main types of partitioning supported in BigQuery tables?",
+    "options": [
+      "Time-unit/Integer-range and Ingestion-time/Column-based",
+      "Hash and Random",
+      "Directory and File-based",
+      "Primary-key and Foreign-key"
+    ],
+    "correctAnswer": "Time-unit/Integer-range and Ingestion-time/Column-based",
+    "topic": "Partitioning",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery clustering differ from partitioning?",
+    "options": [
+      "Clustering organizes data based on user-defined column sort order, while partitioning divides tables into segments based on date/integer ranges.",
+      "Clustering only works on external tables, whereas partitioning works on native tables.",
+      "Clustering requires constant manual re-indexing.",
+      "There is no difference; they are synonymous."
+    ],
+    "correctAnswer": "Clustering organizes data based on user-defined column sort order, while partitioning divides tables into segments based on date/integer ranges.",
+    "topic": "Clustering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the maximum number of columns you can cluster by in a BigQuery table?",
+    "options": [
+      "1",
+      "4",
+      "10",
+      "64"
+    ],
+    "correctAnswer": "4",
+    "topic": "Clustering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a BigQuery Authorized View used for?",
+    "options": [
+      "To allow users to query view results without having direct access to the underlying sensitive source tables",
+      "To speed up query caching across multiple projects",
+      "To encrypt table data at rest using customer-managed keys",
+      "To automatically sync views with external MySQL databases"
+    ],
+    "correctAnswer": "To allow users to query view results without having direct access to the underlying sensitive source tables",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which BigQuery feature allows you to store arrays and nested records in a single column?",
+    "options": [
+      "JSON flattening",
+      "Nested and Repeated fields",
+      "Star schema normalization",
+      "BLOB mapping"
+    ],
+    "correctAnswer": "Nested and Repeated fields",
+    "topic": "Data Modeling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What SQL keyword is used to flatten an array into multiple rows in BigQuery?",
+    "options": [
+      "FLATTEN()",
+      "UNNEST()",
+      "EXPAND()",
+      "EXPLODE()"
+    ],
+    "correctAnswer": "UNNEST()",
+    "topic": "SQL Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of BigQuery BI Engine?",
+    "options": [
+      "A high-speed, in-memory analysis service that accelerates SQL queries for BI tools",
+      "A machine learning training engine",
+      "A streaming data ingestion pipeline",
+      "An automated cost optimization advisor"
+    ],
+    "correctAnswer": "A high-speed, in-memory analysis service that accelerates SQL queries for BI tools",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is BigQuery ML used for?",
+    "options": [
+      "Writing complex SQL queries automatically",
+      "Building and operationalizing machine learning models using standard SQL queries",
+      "Translating SQL to Python",
+      "Optimizing storage layouts"
+    ],
+    "correctAnswer": "Building and operationalizing machine learning models using standard SQL queries",
+    "topic": "BigQuery ML",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How are BigQuery reservation slots priced under flat-rate pricing?",
+    "options": [
+      "Per gigabyte scanned",
+      "Per dedicated vCPU/slot hour committed",
+      "Per query executed",
+      "Per table created"
+    ],
+    "correctAnswer": "Per dedicated vCPU/slot hour committed",
+    "topic": "Pricing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the function of BigQuery Omni?",
+    "options": [
+      "To query data stored in AWS S3 and Azure Blob Storage using BigQuery",
+      "To run BigQuery on local on-premise hardware without internet",
+      "To synchronize data across multiple Google Cloud regions",
+      "To manage BigQuery permissions across organizations"
+    ],
+    "correctAnswer": "To query data stored in AWS S3 and Azure Blob Storage using BigQuery",
+    "topic": "Omni",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which type of join can cause a 'resources exceeded' error if there is a skew in join keys without proper preprocessing?",
+    "options": [
+      "Cross Join",
+      "Large Shuffle Join / Broadcast Join limitations",
+      "Inner Join on primary keys",
+      "Self Join on partition columns"
+    ],
+    "correctAnswer": "Large Shuffle Join / Broadcast Join limitations",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the primary advantage of using a BigQuery Materialized View?",
+    "options": [
+      "It automatically precomputes and stores query results, significantly speeding up queries and reducing scan costs",
+      "It allows writing data directly to read-only replicas",
+      "It converts unstructured text into structured columns automatically",
+      "It bypasses IAM permissions for faster reads"
+    ],
+    "correctAnswer": "It automatically precomputes and stores query results, significantly speeding up queries and reducing scan costs",
+    "topic": "Views",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery handle table snapshots?",
+    "options": [
+      "They are full physical copies billed at standard storage rates",
+      "They preserve table data as it was at a specific point in time and only charge for modified/incremental data",
+      "They are limited to 1 day of retention",
+      "They require manual export to Google Cloud Storage"
+    ],
+    "correctAnswer": "They preserve table data as it was at a specific point in time and only charge for modified/incremental data",
+    "topic": "Storage & Backups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What does time travel in BigQuery allow you to do?",
+    "options": [
+      "Schedule queries to run in future time zones",
+      "Access data from any point in the past within the configurable time travel window (up to 7 days)",
+      "Roll back DML statements without transaction logs",
+      "Compress older partitions automatically"
+    ],
+    "correctAnswer": "Access data from any point in the past within the configurable time travel window (up to 7 days)",
+    "topic": "Storage & Backups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of column-level security in BigQuery?",
+    "options": [
+      "To restrict access to specific columns using BigQuery data masking or policy tags",
+      "To encrypt individual cells with custom keys",
+      "To prevent columns from being deleted",
+      "To automatically index specific columns"
+    ],
+    "correctAnswer": "To restrict access to specific columns using BigQuery data masking or policy tags",
+    "topic": "Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which of the following describes BigQuery's Storage Write API?",
+    "options": [
+      "A high-throughput, low-latency streaming ingestion API built on gRPC",
+      "A batch API for loading CSV files from Cloud Storage",
+      "A REST API for executing DML update statements",
+      "An export API for writing tables to Bigtable"
+    ],
+    "correctAnswer": "A high-throughput, low-latency streaming ingestion API built on gRPC",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a wildcard table query in BigQuery used for?",
+    "options": [
+      "Querying multiple tables with similar names using an asterisk (*) suffix",
+      "Querying tables with unknown schemas",
+      "Wildcard searches on string columns",
+      "Running regex matches on row values"
+    ],
+    "correctAnswer": "Querying multiple tables with similar names using an asterisk (*) suffix",
+    "topic": "SQL Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How can you prevent runaway queries from consuming your entire budget in BigQuery?",
+    "options": [
+      "Set custom query billing limits and maximum bytes billed per query",
+      "Disable Standard SQL",
+      "Use only the web UI",
+      "Set table row limits"
+    ],
+    "correctAnswer": "Set custom query billing limits and maximum bytes billed per query",
+    "topic": "Cost Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of the `_TABLE_SUFFIX` pseudo-column?",
+    "options": [
+      "To filter wildcard table queries by matching the asterisk portion of table names",
+      "To append timestamps to newly inserted rows",
+      "To identify the last modified date of a table",
+      "To sort query results by table name"
+    ],
+    "correctAnswer": "To filter wildcard table queries by matching the asterisk portion of table names",
+    "topic": "SQL Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Which SQL statement is used to create a table from the results of a query in BigQuery?",
+    "options": [
+      "CREATE TABLE AS SELECT (CTAS)",
+      "MAKE TABLE USING SELECT",
+      "SELECT INTO TABLE",
+      "INSERT NEW TABLE"
+    ],
+    "correctAnswer": "CREATE TABLE AS SELECT (CTAS)",
+    "topic": "SQL Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a BigQuery Information Schema?",
+    "options": [
+      "A set of system views that provide metadata about datasets, tables, jobs, and storage",
+      "An entity-relationship diagram generator",
+      "A schema validation log for CSV imports",
+      "A machine learning feature store"
+    ],
+    "correctAnswer": "A set of system views that provide metadata about datasets, tables, jobs, and storage",
+    "topic": "Metadata",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How do you handle safe navigation for nested fields that might be null in BigQuery?",
+    "options": [
+      "Using the safe navigation operator (`[SAFE_OFFSET(...)]` or `.field` equivalents depending on context)",
+      "Using TRY_CATCH blocks",
+      "Using IFNULL on every level",
+      "BigQuery handles it automatically without errors"
+    ],
+    "correctAnswer": "Using the safe navigation operator (`[SAFE_OFFSET(...)]` or `.field` equivalents depending on context)",
+    "topic": "SQL Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the advantage of using parameterized queries in BigQuery?",
+    "options": [
+      "They improve query performance by reusing query cache and prevent SQL injection",
+      "They allow running queries without internet access",
+      "They eliminate all storage costs",
+      "They automatically convert data types to strings"
+    ],
+    "correctAnswer": "They improve query performance by reusing query cache and prevent SQL injection",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "Can you enforce primary key and foreign key constraints in BigQuery?",
+    "options": [
+      "No constraints are enforced; they are informational/declarative only",
+      "Yes, they are strictly enforced like in OLTP databases",
+      "Only foreign keys are enforced",
+      "Only primary keys are enforced"
+    ],
+    "correctAnswer": "No constraints are enforced; they are informational/declarative only",
+    "topic": "Table Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is BigQuery Data Transfer Service used for?",
+    "options": [
+      "Automating data ingestion from SaaS applications (like Google Ads, YouTube, Salesforce) and cloud storage into BigQuery",
+      "Moving data between Google Cloud regions",
+      "Exporting BigQuery tables to AWS Redshift",
+      "Streaming logs from Compute Engine"
+    ],
+    "correctAnswer": "Automating data ingestion from SaaS applications (like Google Ads, YouTube, Salesforce) and cloud storage into BigQuery",
+    "topic": "Data Loading",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of analytic (window) functions like `ROW_NUMBER()` or `SUM() OVER(...)` in BigQuery?",
+    "options": [
+      "To perform calculations across sets of rows related to the current row without collapsing the result set",
+      "To create physical indexes on tables",
+      "To split tables into multiple files",
+      "To aggregate data into single summary rows"
+    ],
+    "correctAnswer": "To perform calculations across sets of rows related to the current row without collapsing the result set",
+    "topic": "SQL Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a BigQuery Procedure (Stored Procedure)?",
+    "options": [
+      "A routine containing procedural logic (variables, control flow) written in SQL that can be executed in BigQuery",
+      "A scheduled query that runs every midnight",
+      "A Python script running in Cloud Functions",
+      "A compressed archive of query logs"
+    ],
+    "correctAnswer": "A routine containing procedural logic (variables, control flow) written in SQL that can be executed in BigQuery",
+    "topic": "Procedural SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery handle long-term storage pricing?",
+    "options": [
+      "Tables that are not edited for 90 consecutive days automatically receive a 50% discount on storage pricing",
+      "Storage costs double after 1 year",
+      "Data is automatically deleted after 90 days",
+      "There is no distinction for long-term storage"
+    ],
+    "correctAnswer": "Tables that are not edited for 90 consecutive days automatically receive a 50% discount on storage pricing",
+    "topic": "Pricing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of BigQuery's `EXCEPT` modifier in a `SELECT * EXCEPT(...)` statement?",
+    "options": [
+      "To exclude specific columns from the wildcard expansion",
+      "To perform an SQL EXCEPT set operation between two tables",
+      "To filter out null rows from the result",
+      "To exclude specific error codes during query execution"
+    ],
+    "correctAnswer": "To exclude specific columns from the wildcard expansion",
+    "topic": "SQL Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery execute a distributed query internally across thousands of workers?",
+    "options": [
+      "Using a multi-level tree architecture with a root node, mixer nodes, and leaf nodes communicating via a high-speed shuffle network",
+      "By spinning up dedicated virtual machines for every individual query",
+      "By storing all tables in local RAM of a single master node",
+      "By converting SQL into MapReduce jobs executed on Hadoop clusters"
+    ],
+    "correctAnswer": "Using a multi-level tree architecture with a root node, mixer nodes, and leaf nodes communicating via a high-speed shuffle network",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What mechanism does BigQuery use to optimize joins when one table is significantly smaller than the other?",
+    "options": [
+      "Broadcast hash join",
+      "Merge join with sort-merge shuffle",
+      "Nested loop join",
+      "Cartesian product reduction"
+    ],
+    "correctAnswer": "Broadcast hash join",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What causes a BigQuery `RESOURCE_EXCEEDED` error during a shuffle operation, and how can it be mitigated?",
+    "options": [
+      "Exceeding memory limits during aggregation or join grouping; mitigate by restructuring queries, reducing distinct cardinality, or using approximate aggregation functions",
+      "Running out of disk space in Cloud Storage; mitigate by buying more storage",
+      "Exceeding the maximum number of tables in a dataset; mitigate by deleting views",
+      "Reaching the maximum project quota for GCP projects; mitigate by contacting billing support"
+    ],
+    "correctAnswer": "Exceeding memory limits during aggregation or join grouping; mitigate by restructuring queries, reducing distinct cardinality, or using approximate aggregation functions",
+    "topic": "Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the difference between `COUNT(DISTINCT x)` and `APPROX_COUNT_DISTINCT(x)` in BigQuery?",
+    "options": [
+      "`COUNT(DISTINCT)` computes exact unique counts requiring heavy shuffle operations, while `APPROX_COUNT_DISTINCT()` uses the HyperLogLog++ algorithm for fast estimation with high accuracy and lower resource usage.",
+      "`APPROX_COUNT_DISTINCT()` is only available in BigQuery ML models.",
+      "`COUNT(DISTINCT)` only works on integers, whereas `APPROX_COUNT_DISTINCT()` works on strings.",
+      "There is no performance difference; both use exact calculations."
+    ],
+    "correctAnswer": "`COUNT(DISTINCT)` computes exact unique counts requiring heavy shuffle operations, while `APPROX_COUNT_DISTINCT()` uses the HyperLogLog++ algorithm for fast estimation with high accuracy and lower resource usage.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How do BigQuery editions (Standard, Enterprise, Enterprise Plus) affect slot commitments and autoscaling?",
+    "options": [
+      "They provide tiered feature access (e.g., encryption keys, materialized views, data masking) along with flexible or baseline slot reservations with autoscaling capabilities.",
+      "They only change the color of the Google Cloud Console interface.",
+      "They determine the geographic multi-region availability of datasets.",
+      "They limit the maximum size of tables you can query."
+    ],
+    "correctAnswer": "They provide tiered feature access (e.g., encryption keys, materialized views, data masking) along with flexible or baseline slot reservations with autoscaling capabilities.",
+    "topic": "Pricing & Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a BigQuery continuous query (or BigQuery CDC / Apache Kafka streaming integration pattern)?",
+    "options": [
+      "A feature allowing real-time SQL queries over streaming data streams with low latency using materialized views and change data capture",
+      "A query that runs in an infinite loop inside a stored procedure",
+      "A batch query scheduled to run every minute via Cloud Scheduler",
+      "A continuous backup job for disaster recovery"
+    ],
+    "correctAnswer": "A feature allowing real-time SQL queries over streaming data streams with low latency using materialized views and change data capture",
+    "topic": "Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "When querying deeply nested and repeated fields, what is the impact of multiple `UNNEST` operations in a single query?",
+    "options": [
+      "It can result in an implicit CROSS JOIN (Cartesian product) of the repeated arrays, potentially causing exponential row expansion and performance degradation if not handled carefully.",
+      "It flattens all arrays into a single string column automatically.",
+      "It throws a syntax error because only one UNNEST is allowed per query.",
+      "It optimizes the table storage layout in the background."
+    ],
+    "correctAnswer": "It can result in an implicit CROSS JOIN (Cartesian product) of the repeated arrays, potentially causing exponential row expansion and performance degradation if not handled carefully.",
+    "topic": "Nested Data",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery's columnar storage format (Capacitor) optimize read operations?",
+    "options": [
+      "It stores data column-by-column with built-in compression and metadata stats (min/max), allowing storage blocks to be skipped entirely if they do not match query predicates.",
+      "It indexes every row using a B-tree structure stored in system memory.",
+      "It converts all data into raw binary format before loading into client RAM.",
+      "It replicates every row across all available storage nodes."
+    ],
+    "correctAnswer": "It stores data column-by-column with built-in compression and metadata stats (min/max), allowing storage blocks to be skipped entirely if they do not match query predicates.",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the function of customer-managed encryption keys (CMEK) with Cloud KMS in BigQuery?",
+    "options": [
+      "It allows organizations to control and audit the encryption keys used to protect BigQuery data at rest.",
+      "It encrypts query text while queries are running in flight.",
+      "It prevents users from viewing query execution plans.",
+      "It automatically masks columns containing Personally Identifiable Information (PII)."
+    ],
+    "correctAnswer": "It allows organizations to control and audit the encryption keys used to protect BigQuery data at rest.",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How do BigQuery bi-temporal tables or advanced snapshot queries work?",
+    "options": [
+      "Using the `FOR SYSTEM_TIME AS OF` clause to query table state at a specific timestamp in the past.",
+      "By maintaining two separate tables synchronized via Cloud Functions.",
+      "By using table replicas in different time zones.",
+      "By locking tables during write transactions."
+    ],
+    "correctAnswer": "Using the `FOR SYSTEM_TIME AS OF` clause to query table state at a specific timestamp in the past.",
+    "topic": "Storage & Backups",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the difference between a BigQuery external table and a BigQuery federation query?",
+    "options": [
+      "An external table points persistently to external storage (like GCS, Cloud SQL, Bigtable) as a table definition, whereas federation queries dynamically query external sources ad-hoc using functions like `EXTERNAL_QUERY()`.",
+      "External tables are read-only, while federated queries allow full DML updates.",
+      "Federated queries are only supported for CSV files.",
+      "There is no operational difference."
+    ],
+    "correctAnswer": "An external table points persistently to external storage (like GCS, Cloud SQL, Bigtable) as a table definition, whereas federation queries dynamically query external sources ad-hoc using functions like `EXTERNAL_QUERY()`.",
+    "topic": "External Data Sources",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What happens under the hood when you execute a `MERGE` statement (Upsert) on a large partitioned BigQuery table?",
+    "options": [
+      "BigQuery rewrites the affected partitions transactionally, reading source data, matching keys, and writing new partition versions atomically.",
+      "It locks the entire table and updates rows in place on disk.",
+      "It converts the table into a transactional row store temporarily.",
+      "It streams updates into the streaming buffer without modifying partitions."
+    ],
+    "correctAnswer": "BigQuery rewrites the affected partitions transactionally, reading source data, matching keys, and writing new partition versions atomically.",
+    "topic": "DML Operations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How can you optimize a query that performs multiple aggregations across different dimensions on the same large dataset?",
+    "options": [
+      "Using grouping sets, cube, or rollup clauses, or breaking down into intermediate temporary tables / materialized views",
+      "Using a CROSS JOIN to combine all dimensions",
+      "Increasing the timeout limit of the query job",
+      "Running all aggregations inside a single JavaScript UDF"
+    ],
+    "correctAnswer": "Using grouping sets, cube, or rollup clauses, or breaking down into intermediate temporary tables / materialized views",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the role of BigQuery reservation administration and project-level commitments?",
+    "options": [
+      "Managing slot pools to allocate dedicated compute capacity across different projects, folders, or teams, isolating workloads and guaranteeing performance.",
+      "Setting IAM roles for dataset sharing across organizations.",
+      "Controlling storage bucket regions for CSV exports.",
+      "Managing billing alerts for on-demand queries."
+    ],
+    "correctAnswer": "Managing slot pools to allocate dedicated compute capacity across different projects, folders, or teams, isolating workloads and guaranteeing performance.",
+    "topic": "Administration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What are BigQuery search indexes used for?",
+    "options": [
+      "Accelerating unstructured text search queries using functions like `SEARCH()` across columns without full table scans.",
+      "Indexing primary key columns for foreign key integrity.",
+      "Speeding up equality lookups on clustered integer columns.",
+      "Creating secondary B-tree indexes for point lookups."
+    ],
+    "correctAnswer": "Accelerating unstructured text search queries using functions like `SEARCH()` across columns without full table scans.",
+    "topic": "Indexing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery handle schema evolution when loading new data (e.g., via JSON or Avro)?",
+    "options": [
+      "It supports safe additive schema changes automatically (like adding new nullable columns or expanding nested fields) depending on load job configurations.",
+      "It rejects any file that does not match the exact table schema.",
+      "It automatically drops columns that are missing in the new data file.",
+      "It converts all new columns into string types."
+    ],
+    "correctAnswer": "It supports safe additive schema changes automatically (like adding new nullable columns or expanding nested fields) depending on load job configurations.",
+    "topic": "Schema Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the architectural significance of the BigQuery Storage API (Read API)?",
+    "options": [
+      "It provides direct, parallelized high-speed read access to BigQuery storage blocks bypassing the SQL execution engine, ideal for data science notebooks and external processing frameworks like Spark or Beam.",
+      "It allows writing rows into BigQuery tables via REST endpoints.",
+      "It converts BigQuery tables into Google Sheets in real time.",
+      "It provides encrypted tunnels for cross-cloud data replication."
+    ],
+    "correctAnswer": "It provides direct, parallelized high-speed read access to BigQuery storage blocks bypassing the SQL execution engine, ideal for data science notebooks and external processing frameworks like Spark or Beam.",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "When building custom machine learning models with BigQuery ML, what is the purpose of exporting models (`ML.EXPORT_MODEL`)?",
+    "options": [
+      "To export trained model artifacts (such as TensorFlow SavedModel or ONNX formats) to Google Cloud Storage for deployment outside BigQuery.",
+      "To save model weights into a BigQuery table as integers.",
+      "To share models with other datasets in the same project.",
+      "To convert ML models into standard SQL views."
+    ],
+    "correctAnswer": "To export trained model artifacts (such as TensorFlow SavedModel or ONNX formats) to Google Cloud Storage for deployment outside BigQuery.",
+    "topic": "BigQuery ML",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is data skew in BigQuery joins and how can it be identified/resolved?",
+    "options": [
+      "When a small number of join keys contain the vast majority of records, causing unbalanced worker loads and shuffle bottlenecks; resolved by filtering skewed keys, salting keys, or using broadcast joins.",
+      "When columns have mismatched data types; resolved by using CAST().",
+      "When tables are stored in different multi-regions; resolved by copying datasets.",
+      "When queries exceed the 24-hour timeout limit."
+    ],
+    "correctAnswer": "When a small number of join keys contain the vast majority of records, causing unbalanced worker loads and shuffle bottlenecks; resolved by filtering skewed keys, salting keys, or using broadcast joins.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery implement row-level security?",
+    "options": [
+      "By defining access filters (row access policies) using SQL predicates linked to user identities or groups, determining which rows are visible during query execution.",
+      "By creating separate physical tables for every user.",
+      "By encrypting individual rows with user-specific keys.",
+      "By restricting table creation permissions in IAM."
+    ],
+    "correctAnswer": "By defining access filters (row access policies) using SQL predicates linked to user identities or groups, determining which rows are visible during query execution.",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of BigQuery's `EXPLAIN` or query execution plan analysis in the UI?",
+    "options": [
+      "To inspect the detailed breakdown of query stage performance, slot time consumed, shuffle bytes, and read throughput to identify bottlenecks.",
+      "To translate SQL queries into Python or Java code.",
+      "To automatically rewrite queries for lower cost.",
+      "To generate schema documentation."
+    ],
+    "correctAnswer": "To inspect the detailed breakdown of query stage performance, slot time consumed, shuffle bytes, and read throughput to identify bottlenecks.",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the technical implication of partitioning a table by ingestion time (`_PARTITIONTIME`) vs. a date column?",
+    "options": [
+      "Ingestion-time partitioning automatically places rows into partitions based on when BigQuery received them, whereas column-based partitioning uses a specific date/timestamp column in the data schema.",
+      "Column-based partitioning is read-only, while ingestion-time partitioning allows updates.",
+      "Ingestion-time partitioning supports integer ranges, whereas column-based partitioning does not.",
+      "There is no technical difference."
+    ],
+    "correctAnswer": "Ingestion-time partitioning automatically places rows into partitions based on when BigQuery received them, whereas column-based partitioning uses a specific date/timestamp column in the data schema.",
+    "topic": "Partitioning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How do BigQuery Omni cross-cloud queries execute across AWS S3 or Azure Blob Storage?",
+    "options": [
+      "By running localized execution engines on worker nodes deployed within the respective AWS or Azure data centers and securely routing metadata back to GCP.",
+      "By copying all AWS/Azure data into Google Cloud before running queries.",
+      "By translating BigQuery SQL into AWS Athena queries automatically.",
+      "By using public internet tunnels to stream file contents."
+    ],
+    "correctAnswer": "By running localized execution engines on worker nodes deployed within the respective AWS or Azure data centers and securely routing metadata back to GCP.",
+    "topic": "Omni",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is a BigQuery user-defined function (UDF) written in JavaScript, and what are its performance considerations?",
+    "options": [
+      "A custom function allowing complex data transformations using JavaScript code; while flexible, it can be slower and more resource-intensive than native SQL functions due to V8 engine overhead per worker.",
+      "A serverless function executed in Cloud Functions and invoked via REST.",
+      "A JavaScript script that runs locally in the client browser.",
+      "An automated indexing procedure."
+    ],
+    "correctAnswer": "A custom function allowing complex data transformations using JavaScript code; while flexible, it can be slower and more resource-intensive than native SQL functions due to V8 engine overhead per worker.",
+    "topic": "UDFs",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the primary architectural benefit of BigQuery's disaggregated storage and compute model?",
+    "options": [
+      "Compute and storage scale independently, allowing massive parallel processing resources to query petabytes of data without provisioning fixed cluster node sizes.",
+      "It eliminates all network latency across data centers.",
+      "It ensures data is never replicated across multiple disks.",
+      "It allows queries to run offline without internet connectivity."
+    ],
+    "correctAnswer": "Compute and storage scale independently, allowing massive parallel processing resources to query petabytes of data without provisioning fixed cluster node sizes.",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How can you ensure zero-downtime table replacements or schema migrations in BigQuery?",
+    "options": [
+      "Using table cloning (`CREATE TABLE ... CLONE ...`) or atomic table copy operations followed by swap techniques with authorized views or table renaming scripts.",
+      "By stopping all streaming ingestion during migration.",
+      "By using transaction locks on the target table.",
+      "By deleting the table and recreating it during off-peak hours."
+    ],
+    "correctAnswer": "Using table cloning (`CREATE TABLE ... CLONE ...`) or atomic table copy operations followed by swap techniques with authorized views or table renaming scripts.",
+    "topic": "Table Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What are BigQuery materialized view limitations regarding external tables and joins?",
+    "options": [
+      "Materialized views cannot be built on top of external data sources and have strict constraints on supported join types and aggregation functions.",
+      "Materialized views can only be queried by project owners.",
+      "Materialized views cannot be partitioned or clustered.",
+      "Materialized views require manual refresh every hour."
+    ],
+    "correctAnswer": "Materialized views cannot be built on top of external data sources and have strict constraints on supported join types and aggregation functions.",
+    "topic": "Views",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "How does BigQuery's cost estimation algorithm calculate bytes scanned for a query involving partitioned tables?",
+    "options": [
+      "It evaluates partition pruning predicates in the WHERE clause at compile time to calculate the exact size of only the partitions that will be scanned.",
+      "It scans the entire table metadata and averages the size across all partitions.",
+      "It estimates bytes based on the LIMIT clause.",
+      "It multiplies the total dataset size by the number of joined tables."
+    ],
+    "correctAnswer": "It evaluates partition pruning predicates in the WHERE clause at compile time to calculate the exact size of only the partitions that will be scanned.",
+    "topic": "Cost Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What is the purpose of BigQuery's semantic layer integration with Looker and LookML?",
+    "options": [
+      "To define centralized business metrics, data governance, and relationships in code that translate into optimized SQL queries sent to BigQuery.",
+      "To store Looker dashboard images inside BigQuery tables.",
+      "To automatically generate machine learning models from Looker reports.",
+      "To convert LookML into Python code."
+    ],
+    "correctAnswer": "To define centralized business metrics, data governance, and relationships in code that translate into optimized SQL queries sent to BigQuery.",
+    "topic": "Integration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "BigQuery",
+    "question": "What happens when you exceed the maximum concurrent query limit in a BigQuery on-demand project?",
+    "options": [
+      "Additional queries are queued by BigQuery until running queries finish or slots become available.",
+      "Queries fail immediately with a quota error.",
+      "Queries are automatically rerouted to a paid Enterprise reservation.",
+      "Queries run in a degraded single-threaded mode."
+    ],
+    "correctAnswer": "Additional queries are queued by BigQuery until running queries finish or slots become available.",
+    "topic": "Quotas & Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

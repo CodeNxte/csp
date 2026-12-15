@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "DAX",
+    "question": "What does DAX stand for?",
+    "options": [
+      "Data Analysis Expressions",
+      "Data Action Extension",
+      "Dynamic Analytical XML",
+      "Data Association X"
+    ],
+    "correctAnswer": "Data Analysis Expressions",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function is used to calculate the sum of a column in DAX?",
+    "options": [
+      "TOTAL()",
+      "SUM()",
+      "ADD()",
+      "SUMX()"
+    ],
+    "correctAnswer": "SUM()",
+    "topic": "Aggregation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which of the following creates a Calculated Column rather than a Measure?",
+    "options": [
+      "Revenue = SUM(Sales[Amount])",
+      "Total Sales = [Sales] + [Tax]",
+      "Full Name = Employees[FirstName] & \" \" & Employees[LastName]",
+      "Average Price = AVERAGE(Products[Price])"
+    ],
+    "correctAnswer": "Full Name = Employees[FirstName] & \" \" & Employees[LastName]",
+    "topic": "Calculated Columns vs Measures",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the primary purpose of the CALCULATE function in DAX?",
+    "options": [
+      "To perform basic arithmetic operations",
+      "To modify the filter context of an expression",
+      "To create a new calculated table",
+      "To iterate over a table row by row"
+    ],
+    "correctAnswer": "To modify the filter context of an expression",
+    "topic": "Filter Context",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function returns the number of rows in a table?",
+    "options": [
+      "COUNTROWS()",
+      "COUNTA()",
+      "COUNT()",
+      "ROWCOUNT()"
+    ],
+    "correctAnswer": "COUNTROWS()",
+    "topic": "Aggregation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the logical AND operator in DAX?",
+    "options": [
+      "AND",
+      "&&",
+      "&",
+      "AND()"
+    ],
+    "correctAnswer": "&&",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function is used to return a blank value in DAX?",
+    "options": [
+      "NULL()",
+      "EMPTY()",
+      "BLANK()",
+      "NONE()"
+    ],
+    "correctAnswer": "BLANK()",
+    "topic": "Constants and Values",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "How do you refer to a measure named 'Total Sales' inside another formula?",
+    "options": [
+      "Sales[Total Sales]",
+      "[Total Sales]",
+      "CALCULATE(Total Sales)",
+      "SUM(Total Sales)"
+    ],
+    "correctAnswer": "[Total Sales]",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function evaluates an expression for each row of a table and returns the sum of those results?",
+    "options": [
+      "SUM()",
+      "SUMX()",
+      "TOTALSUM()",
+      "ROWWISE_SUM()"
+    ],
+    "correctAnswer": "SUMX()",
+    "topic": "Iterator Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function gets the current date and time?",
+    "options": [
+      "TODAY()",
+      "NOW()",
+      "CURRENT_DATETIME()",
+      "DATE()"
+    ],
+    "correctAnswer": "NOW()",
+    "topic": "Date and Time",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the result of the DAX expression: 10 = 10",
+    "options": [
+      "TRUE",
+      "FALSE",
+      "10",
+      "BLANK"
+    ],
+    "correctAnswer": "TRUE",
+    "topic": "Logical Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function is used to check if a value is blank?",
+    "options": [
+      "ISBLANK()",
+      "CHECKBLANK()",
+      "IFBLANK()",
+      "ISNULL()"
+    ],
+    "correctAnswer": "ISBLANK()",
+    "topic": "Information Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which operator is used for string concatenation in DAX?",
+    "options": [
+      "+",
+      "&",
+      "CONCAT",
+      "||"
+    ],
+    "correctAnswer": "&",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function returns the maximum value in a column?",
+    "options": [
+      "HIGHEST()",
+      "MAX()",
+      "TOP()",
+      "UPPER()"
+    ],
+    "correctAnswer": "MAX()",
+    "topic": "Aggregation Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function converts a string representation of a number into a number?",
+    "options": [
+      "CONVERT()",
+      "VALUE()",
+      "INT()",
+      "NUMBER()"
+    ],
+    "correctAnswer": "VALUE()",
+    "topic": "Text Functions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the primary difference between RELATED() and RELATEDTABLE()?",
+    "options": [
+      "RELATED returns a scalar value from a related table, while RELATEDTABLE returns a table.",
+      "RELATED is used for measures, while RELATEDTABLE is used for calculated columns.",
+      "RELATED performs a left join, while RELATEDTABLE performs an inner join.",
+      "There is no functional difference."
+    ],
+    "correctAnswer": "RELATED returns a scalar value from a related table, while RELATEDTABLE returns a table.",
+    "topic": "Relationship Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "How does ALL() behave when used inside CALCULATE?",
+    "options": [
+      "It removes all filters from the entire data model.",
+      "It clears filters from specified columns or tables, expanding the filter context.",
+      "It returns all rows of the current table ignoring row context.",
+      "It forces evaluation in row context."
+    ],
+    "correctAnswer": "It clears filters from specified columns or tables, expanding the filter context.",
+    "topic": "Filter Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is row context?",
+    "options": [
+      "The set of filters defined by report visual elements.",
+      "An environment that tracks the current row being evaluated, primarily in calculated columns and iterators.",
+      "The hierarchy established by parent-child relationships.",
+      "The physical sorting of rows in a database table."
+    ],
+    "correctAnswer": "An environment that tracks the current row being evaluated, primarily in calculated columns and iterators.",
+    "topic": "Context",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function is best used to create a calculated table containing a distinct list of values from a column?",
+    "options": [
+      "UNIQUE()",
+      "VALUES()",
+      "DISTINCT()",
+      "FILTER()"
+    ],
+    "correctAnswer": "DISTINCT()",
+    "topic": "Table Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What does the EARLIER() function do?",
+    "options": [
+      "Compares dates from previous years.",
+      "Refers to an evaluation context that is outer to the current row context.",
+      "Returns the earliest date in a column.",
+      "Forces a measure to evaluate before another measure."
+    ],
+    "correctAnswer": "Refers to an evaluation context that is outer to the current row context.",
+    "topic": "Row Context Transition",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which of the following correctly describes Context Transition?",
+    "options": [
+      "Converting a measure into a calculated column.",
+      "The process where a row context is transformed into an equivalent filter context inside CALCULATE.",
+      "Passing filter context parameters to a related table.",
+      "Moving filters from a visual to a data model."
+    ],
+    "correctAnswer": "The process where a row context is transformed into an equivalent filter context inside CALCULATE.",
+    "topic": "Context Transition",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What does the function HASONEVALUE() return if a filter context results in multiple distinct values for a column?",
+    "options": [
+      "TRUE",
+      "FALSE",
+      "BLANK",
+      "ERROR"
+    ],
+    "correctAnswer": "FALSE",
+    "topic": "Information Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which time intelligence function calculates the year-to-date total for a measure?",
+    "options": [
+      "TOTALYTD()",
+      "PARALLELPERIOD()",
+      "SAMEPERIODLASTYEAR()",
+      "DATEADD()"
+    ],
+    "correctAnswer": "TOTALYTD()",
+    "topic": "Time Intelligence",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function can be used to override existing filters in CALCULATE?",
+    "options": [
+      "KEEPFILTERS()",
+      "ALLEXCEPT()",
+      "OVERRIDE()",
+      "REMOVEFILTERS()"
+    ],
+    "correctAnswer": "REMOVEFILTERS()",
+    "topic": "Filter Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the purpose of SELECTEDVALUE()?",
+    "options": [
+      "To select a random value from a column.",
+      "To return the value when the context for a column has been filtered down to one distinct value, otherwise returns an alternate result.",
+      "To choose which measure to display in a visual.",
+      "To pick the top 1 value from a sorted list."
+    ],
+    "correctAnswer": "To return the value when the context for a column has been filtered down to one distinct value, otherwise returns an alternate result.",
+    "topic": "Context Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function is used to create a new table by adding calculated columns to an existing table?",
+    "options": [
+      "SUMMARIZE()",
+      "ADDCOLUMNS()",
+      "SELECTCOLUMNS()",
+      "NEWTABLE()"
+    ],
+    "correctAnswer": "ADDCOLUMNS()",
+    "topic": "Table Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the behavior of the DIVIDE() function compared to the '/' operator?",
+    "options": [
+      "DIVIDE() is slower than '/'",
+      "DIVIDE() automatically handles division by zero by returning an alternate result (blank by default).",
+      "DIVIDE() converts numbers to decimals automatically.",
+      "There is no performance or functional difference."
+    ],
+    "correctAnswer": "DIVIDE() automatically handles division by zero by returning an alternate result (blank by default).",
+    "topic": "Math and Trig Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "How does VALUES() differ from SELECTEDVALUE()?",
+    "options": [
+      "VALUES() returns a single scalar value, while SELECTEDVALUE returns a table.",
+      "VALUES() returns a one-column table of distinct values, whereas SELECTEDVALUE returns a scalar value with an optional alternate result.",
+      "VALUES() ignores filter context.",
+      "There is no difference."
+    ],
+    "correctAnswer": "VALUES() returns a one-column table of distinct values, whereas SELECTEDVALUE returns a scalar value with an optional alternate result.",
+    "topic": "Table Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What does the function USERPRINCIPALNAME() return?",
+    "options": [
+      "The computer name of the current user.",
+      "The email address or user principal name of the user currently logged in, used for Row-Level Security.",
+      "The active role name in the semantic model.",
+      "The Windows domain ID."
+    ],
+    "correctAnswer": "The email address or user principal name of the user currently logged in, used for Row-Level Security.",
+    "topic": "Row-Level Security (RLS)",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Which function evaluates a table expression and returns the maximum value of an expression evaluated for each row?",
+    "options": [
+      "MAX()",
+      "MAXX()",
+      "TOPN()",
+      "HIGHESTX()"
+    ],
+    "correctAnswer": "MAXX()",
+    "topic": "Iterator Functions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the primary evaluation difference between CALCULATE and CALCULATETABLE?",
+    "options": [
+      "CALCULATE evaluates a scalar expression in a modified filter context, while CALCULATETABLE evaluates a table expression in a modified filter context.",
+      "CALCULATE modifies table relationships, while CALCULATETABLE modifies column values.",
+      "CALCULATE works only on measures, while CALCULATETABLE works only on columns.",
+      "There is no operational difference."
+    ],
+    "correctAnswer": "CALCULATE evaluates a scalar expression in a modified filter context, while CALCULATETABLE evaluates a table expression in a modified filter context.",
+    "topic": "Advanced CALCULATE",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "How does KEEPFILTERS() alter the standard behavior of CALCULATE when applying new filters?",
+    "options": [
+      "It completely replaces existing filters on the column.",
+      "It intersects (keeps) the new filter with the existing filter context rather than overwriting it.",
+      "It prevents any filters from propagating down the relationship tree.",
+      "It forces evaluation to run in row context."
+    ],
+    "correctAnswer": "It intersects (keeps) the new filter with the existing filter context rather than overwriting it.",
+    "topic": "Filter Context Interaction",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is 'Ambiguity' in DAX data models and how is it typically resolved?",
+    "options": [
+      "When two columns have the same name; resolved by renaming them.",
+      "When multiple active relationship paths exist between two tables; resolved using USERELATIONSHIP() or CROSSFILTER().",
+      "When a measure references itself; resolved using variables.",
+      "When data types mismatch; resolved using VALUE()."
+    ],
+    "correctAnswer": "When multiple active relationship paths exist between two tables; resolved using USERELATIONSHIP() or CROSSFILTER().",
+    "topic": "Relationships & Modeling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the fundamental benefit of using Variables (VAR) in DAX measures?",
+    "options": [
+      "Variables make the code execute faster because they cache results globally.",
+      "Variables improve readability, prevent repeated calculations of the same expression, and introduce a clean scoping mechanism.",
+      "Variables automatically convert calculated columns into measures.",
+      "Variables allow you to modify the underlying data source schema."
+    ],
+    "correctAnswer": "Variables improve readability, prevent repeated calculations of the same expression, and introduce a clean scoping mechanism.",
+    "topic": "Performance & Best Practices",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What does the function PATHCONTAINS() do in parent-child hierarchies?",
+    "options": [
+      "Checks if a specified item exists within a specific path returned by PATH().",
+      "Determines if a relationship path is active or inactive.",
+      "Returns the depth of a parent-child tree.",
+      "Validates circular references in a table."
+    ],
+    "correctAnswer": "Checks if a specified item exists within a specific path returned by PATH().",
+    "topic": "Parent-Child Hierarchies",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "Why might SUMMARIZECOLUMNS() be preferred over SUMMARIZE() for grouping data in measures?",
+    "options": [
+      "SUMMARIZECOLUMNS is deprecated and should be avoided.",
+      "SUMMARIZECOLUMNS optimizes filter context evaluation and handles auto-exists more efficiently, whereas SUMMARIZE can cause performance issues when adding non-grouped columns.",
+      "SUMMARIZECOLUMNS only works on calculated tables.",
+      "There is no performance difference; SUMMARIZECOLUMNS just has shorter syntax."
+    ],
+    "correctAnswer": "SUMMARIZECOLUMNS optimizes filter context evaluation and handles auto-exists more efficiently, whereas SUMMARIZE can cause performance issues when adding non-grouped columns.",
+    "topic": "Advanced Table Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is 'Context Transition' trap or side effect regarding calculated columns?",
+    "options": [
+      "Calculated columns do not support context transition.",
+      "Context transition in calculated columns evaluates row context for every single row against the entire model, which can severely impact processing time and memory usage.",
+      "Context transition automatically deletes inactive relationships.",
+      "It converts all measures into static values."
+    ],
+    "correctAnswer": "Context transition in calculated columns evaluates row context for every single row against the entire model, which can severely impact processing time and memory usage.",
+    "topic": "Performance & Context",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "How does TREATAS() function differ from standard CALCULATE filter arguments?",
+    "options": [
+      "TREATAS applies a virtual relationship between tables that do not have a physical relationship in the data model.",
+      "TREATAS deletes physical relationships.",
+      "TREATAS only works with numeric data types.",
+      "TREATAS is a replacement for FILTER() and has no relation to virtual relationships."
+    ],
+    "correctAnswer": "TREATAS applies a virtual relationship between tables that do not have a physical relationship in the data model.",
+    "topic": "Advanced Filtering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is 'Auto-Exist' in DAX?",
+    "options": [
+      "A feature that automatically creates relationships between tables with matching column names.",
+      "An optimization engine behavior where filters on multiple columns of the same table are evaluated as an intersection rather than a full Cartesian product.",
+      "The automatic generation of date tables.",
+      "A mechanism that deletes blank rows."
+    ],
+    "correctAnswer": "An optimization engine behavior where filters on multiple columns of the same table are evaluated as an intersection rather than a full Cartesian product.",
+    "topic": "VertiPaq Engine",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the exact evaluation semantics of BLANK when used in arithmetic operations in DAX?",
+    "options": [
+      "BLANK evaluates to zero (0) in arithmetic operations (e.g., BLANK + 5 = 5).",
+      "BLANK causes the entire expression to return BLANK.",
+      "BLANK throws a runtime error.",
+      "BLANK evaluates to 1."
+    ],
+    "correctAnswer": "BLANK evaluates to zero (0) in arithmetic operations (e.g., BLANK + 5 = 5).",
+    "topic": "Data Types & Evaluation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "When building a dynamic segmentation or ABC analysis measure, why is it necessary to use CALCULATE with ALL() inside an iterator like FILTER()?",
+    "options": [
+      "To ensure the measure recalculates for each customer regardless of the current row filter, allowing evaluation against the total table context.",
+      "To improve formula color coding.",
+      "To prevent memory overflow errors.",
+      "To convert text values to numbers."
+    ],
+    "correctAnswer": "To ensure the measure recalculates for each customer regardless of the current row filter, allowing evaluation against the total table context.",
+    "topic": "Advanced Pattern Building",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What does the CROSSFILTER() function allow you to do within a CALCULATE expression?",
+    "options": [
+      "Create permanent physical relationships in the model.",
+      "Modify or change the cross-filter direction (e.g., Single to Both, or None) for the duration of the query.",
+      "Delete inactive relationships.",
+      "Force bi-directional filtering across all tables globally."
+    ],
+    "correctAnswer": "Modify or change the cross-filter direction (e.g., Single to Both, or None) for the duration of the query.",
+    "topic": "Relationships & Modeling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "How does the COALESCE() function behave in DAX?",
+    "options": [
+      "It combines two tables into one based on matching keys.",
+      "It evaluates expressions in order and returns the first expression that does not evaluate to BLANK.",
+      "It concatenates multiple string columns.",
+      "It calculates the running total across a partition."
+    ],
+    "correctAnswer": "It evaluates expressions in order and returns the first expression that does not evaluate to BLANK.",
+    "topic": "Logical and Value Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "What is the performance implication of using FILTER(Table, [Measure] > 100) inside CALCULATE?",
+    "options": [
+      "It is fully optimized because FILTER pushes down filters to the storage engine.",
+      "It causes a 'context transition' for every row in the table, resulting in a scan of the entire table (VertiPaq storage engine scan) instead of a direct index seek.",
+      "It automatically creates an index on the measure.",
+      "It converts the table into an import mode cache."
+    ],
+    "correctAnswer": "It causes a 'context transition' for every row in the table, resulting in a scan of the entire table (VertiPaq storage engine scan) instead of a direct index seek.",
+    "topic": "Performance Tuning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "DAX",
+    "question": "How does the GENERATESERIES() function work when used to create a calculated table?",
+    "options": [
+      "It generates a single-column table of sequential numbers based on start value, increment, and end value.",
+      "It generates a table of random numbers between 0 and 1.",
+      "It generates a date hierarchy table.",
+      "It creates a series of text strings."
+    ],
+    "correctAnswer": "It generates a single-column table of sequential numbers based on start value, increment, and end value.",
+    "topic": "Table Functions",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1976 @@
+[
+  {
+    "skillName": "Transformers",
+    "question": "What is the primary mechanism introduced by the Transformer architecture to replace recurrent layers?",
+    "options": [
+      "Convolutions",
+      "Self-Attention",
+      "Pooling",
+      "Feed-Forward Networks"
+    ],
+    "correctAnswer": "Self-Attention",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which seminal paper introduced the Transformer model?",
+    "options": [
+      "Attention Is All You Need",
+      "BERT: Pre-training of Deep Bidirectional Transformers",
+      "Language Models are Few-Shot Learners",
+      "Generative Adversarial Nets"
+    ],
+    "correctAnswer": "Attention Is All You Need",
+    "topic": "History",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Why do Transformers require positional encodings?",
+    "options": [
+      "To speed up training",
+      "To handle variable length inputs",
+      "To inject information about token order",
+      "To reduce memory consumption"
+    ],
+    "correctAnswer": "To inject information about token order",
+    "topic": "Positional Encoding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the main advantage of Transformers over RNNs and LSTMs?",
+    "options": [
+      "Parallelization during training",
+      "Lower memory footprint",
+      "Fewer parameters",
+      "Better handling of images"
+    ],
+    "correctAnswer": "Parallelization during training",
+    "topic": "Advantages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "In the original Transformer, what is the default hidden dimension size (d_model)?",
+    "options": [
+      "256",
+      "512",
+      "768",
+      "1024"
+    ],
+    "correctAnswer": "512",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What type of attention is used in the encoder of the standard Transformer?",
+    "options": [
+      "Cross-attention",
+      "Causal attention",
+      "Self-attention",
+      "Additive attention"
+    ],
+    "correctAnswer": "Self-attention",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which component typically follows the multi-head attention sub-layer in a Transformer block?",
+    "options": [
+      "Embedding layer",
+      "Position-wise Feed-Forward Network",
+      "Softmax activation",
+      "Recurrent cell"
+    ],
+    "correctAnswer": "Position-wise Feed-Forward Network",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the role of the Softmax function in scaled dot-product attention?",
+    "options": [
+      "To normalize attention weights into probabilities summing to 1",
+      "To scale down large values",
+      "To add non-linearity to inputs",
+      "To compute token embeddings"
+    ],
+    "correctAnswer": "To normalize attention weights into probabilities summing to 1",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which of the following models is an encoder-only Transformer model?",
+    "options": [
+      "GPT-3",
+      "BERT",
+      "T5",
+      "BART"
+    ],
+    "correctAnswer": "BERT",
+    "topic": "Model Variants",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which of the following models is a decoder-only Transformer model?",
+    "options": [
+      "BERT",
+      "T5",
+      "GPT-2",
+      "RoBERTa"
+    ],
+    "correctAnswer": "GPT-2",
+    "topic": "Model Variants",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the scaling factor in scaled dot-product attention?",
+    "options": [
+      "d_k",
+      "sqrt(d_k)",
+      "log(d_k)",
+      "d_k^2"
+    ],
+    "correctAnswer": "sqrt(d_k)",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the primary function of Layer Normalization in Transformers?",
+    "options": [
+      "To stabilize the learning process and reduce training time",
+      "To increase model capacity",
+      "To prevent overfitting on small datasets",
+      "To replace activation functions"
+    ],
+    "correctAnswer": "To stabilize the learning process and reduce training time",
+    "topic": "Normalization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What are the three inputs to the attention function in a Transformer?",
+    "options": [
+      "Queries, Keys, Values",
+      "Inputs, Outputs, Weights",
+      "Tokens, Embeddings, Vectors",
+      "Past, Present, Future"
+    ],
+    "correctAnswer": "Queries, Keys, Values",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Multi-Head Attention?",
+    "options": [
+      "Running attention multiple times in parallel with different learned linear projections",
+      "Using multiple GPUs for attention",
+      "Combining CNNs and RNNs",
+      "Averaging outputs of multiple models"
+    ],
+    "correctAnswer": "Running attention multiple times in parallel with different learned linear projections",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which token is typically prepended to input sequences in BERT for classification tasks?",
+    "options": [
+      "<unk>",
+      "<pad>",
+      "[CLS]",
+      "[SEP]"
+    ],
+    "correctAnswer": "[CLS]",
+    "topic": "Model Variants",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "In sequence-to-sequence Transformers, where is cross-attention applied?",
+    "options": [
+      "In the encoder only",
+      "In the decoder only",
+      "Between the encoder and decoder",
+      "In the feed-forward network"
+    ],
+    "correctAnswer": "Between the encoder and decoder",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What does GPT stand for?",
+    "options": [
+      "General Pre-trained Transformer",
+      "Generative Pre-trained Transformer",
+      "Graph Processing Tensor",
+      "Generalized Parsing Technique"
+    ],
+    "correctAnswer": "Generative Pre-trained Transformer",
+    "topic": "Model Variants",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What does BERT stand for?",
+    "options": [
+      "Bidirectional Encoder Representations from Transformers",
+      "Basic Embedding and Retrieval Transformer",
+      "Binary Encoder for Recurrent Transformers",
+      "Bi-directional Evaluation Routine Transformer"
+    ],
+    "correctAnswer": "Bidirectional Encoder Representations from Transformers",
+    "topic": "Model Variants",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which activation function is commonly used in modern Transformer feed-forward networks (e.g., in BERT and GPT)?",
+    "options": [
+      "Sigmoid",
+      "Tanh",
+      "GELU",
+      "Step"
+    ],
+    "correctAnswer": "GELU",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the purpose of masking in the decoder of a Transformer?",
+    "options": [
+      "To prevent tokens from attending to future tokens",
+      "To remove padding tokens",
+      "To zero out weak attention weights",
+      "To speed up inference"
+    ],
+    "correctAnswer": "To prevent tokens from attending to future tokens",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is tokenization in the context of Transformers?",
+    "options": [
+      "Converting text into numerical token IDs using a vocabulary",
+      "Translating words into different languages",
+      "Converting images to patches",
+      "Computing vector dot products"
+    ],
+    "correctAnswer": "Converting text into numerical token IDs using a vocabulary",
+    "topic": "Preprocessing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which sub-word tokenization algorithm is widely used in modern Transformer models like GPT and BERT?",
+    "options": [
+      "Byte-Pair Encoding (BPE)",
+      "Word-level tokenization",
+      "Character-level tokenization",
+      "Frequency-based stemming"
+    ],
+    "correctAnswer": "Byte-Pair Encoding (BPE)",
+    "topic": "Preprocessing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is dropout typically applied to in Transformers to prevent overfitting?",
+    "options": [
+      "Attention weights and hidden layers",
+      "Only the input embeddings",
+      "Only the output probabilities",
+      "Only the final loss function"
+    ],
+    "correctAnswer": "Attention weights and hidden layers",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is transfer learning in the context of Transformers?",
+    "options": [
+      "Pre-training a model on a large corpus and fine-tuning it on a downstream task",
+      "Transferring model weights between different GPU devices",
+      "Converting text data to audio data",
+      "Translating text from one language to another"
+    ],
+    "correctAnswer": "Pre-training a model on a large corpus and fine-tuning it on a downstream task",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is a residual connection (skip connection) used for in Transformers?",
+    "options": [
+      "To allow gradients to flow more easily through deep networks",
+      "To increase parameter size",
+      "To normalize input lengths",
+      "To compress model size"
+    ],
+    "correctAnswer": "To allow gradients to flow more easily through deep networks",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which task is BERT primarily pre-trained on?",
+    "options": [
+      "Masked Language Modeling and Next Sentence Prediction",
+      "Autoregressive generation",
+      "Machine translation only",
+      "Image classification"
+    ],
+    "correctAnswer": "Masked Language Modeling and Next Sentence Prediction",
+    "topic": "Model Variants",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What does 'fine-tuning' mean?",
+    "options": [
+      "Training a pre-trained model further on a specific task dataset",
+      "Adjusting learning rate manually",
+      "Optimizing hyperparameters via grid search",
+      "Cleaning the training corpus"
+    ],
+    "correctAnswer": "Training a pre-trained model further on a specific task dataset",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is causal language modeling?",
+    "options": [
+      "Predicting the next token given past tokens",
+      "Predicting missing tokens anywhere in a sentence",
+      "Translating sentences between languages",
+      "Classifying sentiment of a sentence"
+    ],
+    "correctAnswer": "Predicting the next token given past tokens",
+    "topic": "Model Variants",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which library by Hugging Face has become a standard for working with Transformer models?",
+    "options": [
+      "Transformers",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-Learn"
+    ],
+    "correctAnswer": "Transformers",
+    "topic": "Tooling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is beam search used for in Transformer text generation?",
+    "options": [
+      "To explore multiple likely token generation paths and find a higher-quality output sequence",
+      "To find the exact minimum loss",
+      "To speed up training time",
+      "To cluster embeddings"
+    ],
+    "correctAnswer": "To explore multiple likely token generation paths and find a higher-quality output sequence",
+    "topic": "Inference",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is greedy decoding in text generation?",
+    "options": [
+      "Selecting the token with the highest probability at each step",
+      "Randomly sampling tokens based on temperature",
+      "Selecting tokens with the lowest probability",
+      "Using beam search with a beam size of 10"
+    ],
+    "correctAnswer": "Selecting the token with the highest probability at each step",
+    "topic": "Inference",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What does temperature control in text generation affect?",
+    "options": [
+      "The sharpness/randomness of the probability distribution of predicted tokens",
+      "The execution speed of the model",
+      "The number of attention heads",
+      "The maximum sequence length"
+    ],
+    "correctAnswer": "The sharpness/randomness of the probability distribution of predicted tokens",
+    "topic": "Inference",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is top-k sampling in generation?",
+    "options": [
+      "Restricting sampling to the k tokens with the highest probabilities",
+      "Keeping only tokens with probability > k",
+      "Using k different models",
+      "Training for k epochs"
+    ],
+    "correctAnswer": "Restricting sampling to the k tokens with the highest probabilities",
+    "topic": "Inference",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is top-p (nucleus) sampling?",
+    "options": [
+      "Sampling from the smallest set of tokens whose cumulative probability exceeds p",
+      "Sampling from the top p percent of the dataset",
+      "Setting top-k equal to p",
+      "Filtering tokens below probability p"
+    ],
+    "correctAnswer": "Sampling from the smallest set of tokens whose cumulative probability exceeds p",
+    "topic": "Inference",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the primary role of the embedding layer in a Transformer?",
+    "options": [
+      "To convert discrete token IDs into continuous dense vectors",
+      "To compute attention scores",
+      "To normalize activations",
+      "To predict the next word"
+    ],
+    "correctAnswer": "To convert discrete token IDs into continuous dense vectors",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "In a Transformer, what are Queries ($Q$), Keys ($K$), and Values ($V$) derived from?",
+    "options": [
+      "Linear projections of the input embeddings (or previous layer outputs)",
+      "Random initialization",
+      "Fixed sinusoidal functions",
+      "One-hot encodings"
+    ],
+    "correctAnswer": "Linear projections of the input embeddings (or previous layer outputs)",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is cross-attention?",
+    "options": [
+      "Attention where queries come from the decoder and keys/values come from the encoder",
+      "Attention between words in the same sentence",
+      "Attention across different modalities like image and text",
+      "Attention computed using two different GPUs"
+    ],
+    "correctAnswer": "Attention where queries come from the decoder and keys/values come from the encoder",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is zero-shot learning in large language models?",
+    "options": [
+      "Performing a task without any task-specific training examples",
+      "Training a model with zero parameters",
+      "Evaluating a model without any test data",
+      "Fine-tuning without gradient updates"
+    ],
+    "correctAnswer": "Performing a task without any task-specific training examples",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is few-shot learning in LLMs?",
+    "options": [
+      "Providing a few examples of the task in the prompt before asking the model to perform it",
+      "Training a model on only a few sentences",
+      "Using a very small batch size",
+      "Fine-tuning for a single epoch"
+    ],
+    "correctAnswer": "Providing a few examples of the task in the prompt before asking the model to perform it",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is prompt engineering?",
+    "options": [
+      "Designing and refining input text prompts to guide LLMs toward desired outputs",
+      "Writing C++ code to optimize model inference",
+      "Hardware design for GPUs",
+      "Creating synthetic training datasets"
+    ],
+    "correctAnswer": "Designing and refining input text prompts to guide LLMs toward desired outputs",
+    "topic": "Applications",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is a padding token used for in batch processing?",
+    "options": [
+      "To make all sequences in a batch have the same length",
+      "To mark the end of a sentence",
+      "To represent unknown words",
+      "To boost attention weights"
+    ],
+    "correctAnswer": "To make all sequences in a batch have the same length",
+    "topic": "Preprocessing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is an attention mask?",
+    "options": [
+      "A binary tensor used to ignore padding tokens or future tokens during attention computation",
+      "A filter that blurs attention weights",
+      "A method to encrypt model weights",
+      "A dropout technique for queries"
+    ],
+    "correctAnswer": "A binary tensor used to ignore padding tokens or future tokens during attention computation",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is perplexity?",
+    "options": [
+      "A standard metric for evaluating language models measuring how well a probability model predicts a sample",
+      "A measure of model parameter size",
+      "The training loss per epoch",
+      "The time taken to generate a token"
+    ],
+    "correctAnswer": "A standard metric for evaluating language models measuring how well a probability model predicts a sample",
+    "topic": "Evaluation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is token embedding dimension typically denoted as in literature?",
+    "options": [
+      "d_model",
+      "n_layers",
+      "vocab_size",
+      "max_seq_len"
+    ],
+    "correctAnswer": "d_model",
+    "topic": "Architecture Basics",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the output dimension of the multi-head attention layer before the final linear projection?",
+    "options": [
+      "d_model",
+      "d_model / num_heads",
+      "vocab_size",
+      "seq_len"
+    ],
+    "correctAnswer": "d_model",
+    "topic": "Attention Mechanism",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "Which architecture introduced the Vision Transformer (ViT), applying Transformers to computer vision?",
+    "options": [
+      "An Image is Worth 16x16 Words",
+      "ResNet",
+      "YOLO",
+      "EfficientNet"
+    ],
+    "correctAnswer": "An Image is Worth 16x16 Words",
+    "topic": "Applications",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "How are images represented when fed into a standard Vision Transformer (ViT)?",
+    "options": [
+      "As a sequence of flattened non-overlapping image patches",
+      "As raw pixel grids",
+      "Using convolutional feature maps",
+      "As color histograms"
+    ],
+    "correctAnswer": "As a sequence of flattened non-overlapping image patches",
+    "topic": "Applications",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is catastrophic forgetting in neural networks?",
+    "options": [
+      "When a model forgets previously learned tasks after being fine-tuned on new ones",
+      "When a model loses all weights due to a crash",
+      "When attention weights drop to zero",
+      "When generation gets stuck in a loop"
+    ],
+    "correctAnswer": "When a model forgets previously learned tasks after being fine-tuned on new ones",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What does RLHF stand for in the context of aligning LLMs?",
+    "options": [
+      "Reinforcement Learning from Human Feedback",
+      "Recurrent Language Hidden Features",
+      "Robust Layer Hybrid Function",
+      "Randomized Loss Hyperparameter Fine-tuning"
+    ],
+    "correctAnswer": "Reinforcement Learning from Human Feedback",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the primary purpose of the reward model in RLHF?",
+    "options": [
+      "To score model responses based on human preferences",
+      "To generate text tokens",
+      "To compute gradients for the Transformer",
+      "To optimize tokenizer vocabulary"
+    ],
+    "correctAnswer": "To score model responses based on human preferences",
+    "topic": "Training",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the computational complexity of standard self-attention with respect to sequence length $N$?",
+    "options": [
+      "O(N)",
+      "O(N log N)",
+      "O(N^2)",
+      "O(N^3)"
+    ],
+    "correctAnswer": "O(N^2)",
+    "topic": "Attention Mechanism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "In the original Transformer, what are the dimensions of the query ($Q$), key ($K$), and value ($V$) weight matrices if $d_{model} = 512$ and there are 8 attention heads?",
+    "options": [
+      "512 x 512",
+      "512 x 64",
+      "64 x 64",
+      "512 x 8"
+    ],
+    "correctAnswer": "512 x 512",
+    "topic": "Attention Mechanism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the purpose of the inner dimension expansion in the position-wise feed-forward networks of the original Transformer?",
+    "options": [
+      "Expands $d_{model}$ to $4 \\times d_{model}$ before projecting back",
+      "Reduces dimensionality to save memory",
+      "Computes multi-head projections",
+      "Applies causal masking"
+    ],
+    "correctAnswer": "Expands $d_{model}$ to $4 \\times d_{model}$ before projecting back",
+    "topic": "Architecture Basics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "How does Pre-LN (Layer Normalization before attention/FFN) differ from Post-LN (Layer Normalization after) in terms of training stability?",
+    "options": [
+      "Pre-LN provides more stable gradients early in training without needing warm-up, whereas Post-LN often requires a learning rate warm-up",
+      "Post-LN is always more stable and faster to converge",
+      "Pre-LN requires significantly more memory",
+      "There is no difference in training stability"
+    ],
+    "correctAnswer": "Pre-LN provides more stable gradients early in training without needing warm-up, whereas Post-LN often requires a learning rate warm-up",
+    "topic": "Normalization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Rotary Position Embedding (RoPE)?",
+    "options": [
+      "A method that multiplies the representation of query and key by a rotation matrix based on their absolute positions",
+      "A sinusoidal embedding added directly to token embeddings",
+      "A trainable embedding table updated via backpropagation",
+      "A method to rotate attention heads across layers"
+    ],
+    "correctAnswer": "A method that multiplies the representation of query and key by a rotation matrix based on their absolute positions",
+    "topic": "Positional Encoding",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is FlashAttention designed to optimize?",
+    "options": [
+      "Memory I/O bottlenecks by fusing operations and utilizing SRAM tiling",
+      "Matrix multiplication precision via FP16",
+      "Tokenization speed on CPU",
+      "Beam search pruning"
+    ],
+    "correctAnswer": "Memory I/O bottlenecks by fusing operations and utilizing SRAM tiling",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the key difference between Post-LN and Pre-LN Transformer blocks regarding residual streams?",
+    "options": [
+      "Pre-LN keeps the main residual stream clean and unnormalized until the end of the block, while Post-LN normalizes the residual stream itself",
+      "Post-LN has no residual connections",
+      "Pre-LN applies normalization only to the feed-forward output",
+      "Post-LN normalizes embeddings before tokenization"
+    ],
+    "correctAnswer": "Pre-LN keeps the main residual stream clean and unnormalized until the end of the block, while Post-LN normalizes the residual stream itself",
+    "topic": "Normalization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is KV Cache used for during autoregressive generation?",
+    "options": [
+      "Storing previously computed keys and values to avoid recomputing them for past tokens at each generation step",
+      "Caching token embeddings on disk",
+      "Storing gradient updates during backward pass",
+      "Accelerating encoder-decoder cross-attention training"
+    ],
+    "correctAnswer": "Storing previously computed keys and values to avoid recomputing them for past tokens at each generation step",
+    "topic": "Inference",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What problem does Grouped-Query Attention (GQA) solve?",
+    "options": [
+      "Reduces KV cache memory footprint by having multiple query heads share a smaller number of key-value heads",
+      "Eliminates the need for feed-forward networks",
+      "Increases training throughput by dropping tokens",
+      "Removes the need for positional encodings"
+    ],
+    "correctAnswer": "Reduces KV cache memory footprint by having multiple query heads share a smaller number of key-value heads",
+    "topic": "Attention Mechanism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "How does Multi-Query Attention (MQA) differ from standard Multi-Head Attention (MHA)?",
+    "options": [
+      "MQA uses multiple query heads but only a single shared key and value head",
+      "MQA uses multiple key-value heads per query head",
+      "MQA removes query projections entirely",
+      "MQA replaces dot-product with additive attention"
+    ],
+    "correctAnswer": "MQA uses multiple query heads but only a single shared key and value head",
+    "topic": "Attention Mechanism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Mixture of Experts (MoE) in large Transformers?",
+    "options": [
+      "Replacing feed-forward layers with multiple expert networks and routing tokens to a subset of experts using a gating network",
+      "Ensembling predictions from BERT, GPT, and T5",
+      "Combining CNN and Transformer blocks in parallel",
+      "Using multiple optimizers during training"
+    ],
+    "correctAnswer": "Replacing feed-forward layers with multiple expert networks and routing tokens to a subset of experts using a gating network",
+    "topic": "Architecture Basics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the purpose of the auxiliary load-balancing loss in Mixture of Experts models?",
+    "options": [
+      "To encourage tokens to be distributed evenly across all expert networks",
+      "To prevent overfitting on the validation set",
+      "To regularize attention weight magnitudes",
+      "To speed up gradient descent convergence"
+    ],
+    "correctAnswer": "To encourage tokens to be distributed evenly across all expert networks",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Weight Tying in language models?",
+    "options": [
+      "Sharing weights between the input embedding matrix and the final output linear classification layer",
+      "Using the same weights for all attention heads",
+      "Freezing encoder weights during fine-tuning",
+      "Sharing weights between encoder and decoder layers"
+    ],
+    "correctAnswer": "Sharing weights between the input embedding matrix and the final output linear classification layer",
+    "topic": "Architecture Basics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Quantization in the context of deploying large Transformers?",
+    "options": [
+      "Converting model weights from high-precision formats (like FP32) to lower-precision formats (like INT8 or INT4)",
+      "Compressing the tokenizer vocabulary size",
+      "Discretizing continuous text into tokens",
+      "Reducing the number of attention heads"
+    ],
+    "correctAnswer": "Converting model weights from high-precision formats (like FP32) to lower-precision formats (like INT8 or INT4)",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Parameter-Efficient Fine-Tuning (PEFT)?",
+    "options": [
+      "Fine-tuning only a small subset of parameters while keeping the base model frozen",
+      "Training a Transformer with fewer layers from scratch",
+      "Pruning unimportant attention heads before training",
+      "Using mixed precision training to save memory"
+    ],
+    "correctAnswer": "Fine-tuning only a small subset of parameters while keeping the base model frozen",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "How does Low-Rank Adaptation (LoRA) work?",
+    "options": [
+      "Injecting trainable rank decomposition matrices into Transformer layers while freezing original weights",
+      "Compressing the embedding dimension using PCA",
+      "Applying low-rank approximations to attention matrices",
+      "Pruning low-magnitude weights in feed-forward networks"
+    ],
+    "correctAnswer": "Injecting trainable rank decomposition matrices into Transformer layers while freezing original weights",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What are prefix-tuning and prompt-tuning examples of?",
+    "options": [
+      "Adding trainable continuous vectors (prompts/prefixes) to the input or attention keys/values while keeping the base model frozen",
+      "Quantizing model weights to 4-bit precision",
+      "Optimizing beam search parameters",
+      "Pruning redundant attention heads"
+    ],
+    "correctAnswer": "Adding trainable continuous vectors (prompts/prefixes) to the input or attention keys/values while keeping the base model frozen",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the primary difference between encoder-decoder (Seq2Seq) and decoder-only architectures?",
+    "options": [
+      "Encoder-decoder models have a separate encoder to process input context and cross-attention in the decoder, whereas decoder-only models process input and output in a single causal stream",
+      "Decoder-only models cannot perform translation",
+      "Encoder-decoder models cannot perform text generation",
+      "Decoder-only models use bidirectional attention throughout"
+    ],
+    "correctAnswer": "Encoder-decoder models have a separate encoder to process input context and cross-attention in the decoder, whereas decoder-only models process input and output in a single causal stream",
+    "topic": "Architecture Basics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the Transformer-XL architecture designed to address?",
+    "options": [
+      "The context length limitation of standard Transformers via segment-level recurrence and relative positional encodings",
+      "The slow training speed of RNNs",
+      "The high memory usage of cross-attention",
+      "The lack of image processing capabilities"
+    ],
+    "correctAnswer": "The context length limitation of standard Transformers via segment-level recurrence and relative positional encodings",
+    "topic": "Architecture Basics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Performer attention?",
+    "options": [
+      "An approximation of softmax attention using random feature maps achieving linear complexity O(N)",
+      "A hardware accelerator designed specifically for Transformers",
+      "A pruning technique for attention heads",
+      "A method for sparse autoregressive generation"
+    ],
+    "correctAnswer": "An approximation of softmax attention using random feature maps achieving linear complexity O(N)",
+    "topic": "Attention Mechanism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Longformer attention?",
+    "options": [
+      "A combination of local sliding window attention and global attention on specific tokens to achieve O(N) complexity",
+      "A model that doubles the embedding dimension size",
+      "An attention mechanism that uses recurrence across sentences",
+      "A technique to cache KV states on SSDs"
+    ],
+    "correctAnswer": "A combination of local sliding window attention and global attention on specific tokens to achieve O(N) complexity",
+    "topic": "Attention Mechanism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the main purpose of the Next Sentence Prediction (NSP) task in original BERT?",
+    "options": [
+      "To help the model understand relationships between two consecutive sentences",
+      "To predict the exact word order in a sentence",
+      "To calculate sentence length probabilities",
+      "To replace causal masking in decoding"
+    ],
+    "correctAnswer": "To help the model understand relationships between two consecutive sentences",
+    "topic": "Model Variants",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is RoBERTa and how does it modify BERT?",
+    "options": [
+      "It removes NSP, trains on more data with longer sequences, uses dynamic masking, and larger batches",
+      "It adds a decoder component for text generation",
+      "It replaces self-attention with convolutions",
+      "It introduces sparse attention patterns"
+    ],
+    "correctAnswer": "It removes NSP, trains on more data with longer sequences, uses dynamic masking, and larger batches",
+    "topic": "Model Variants",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is ALBERT (A Lite BERT) and what techniques does it use to reduce parameters?",
+    "options": [
+      "Factorized embedding parameterization and cross-layer parameter sharing",
+      "Pruning 50% of attention heads",
+      "Using 4-bit quantization during pre-training",
+      "Replacing self-attention with linear attention"
+    ],
+    "correctAnswer": "Factorized embedding parameterization and cross-layer parameter sharing",
+    "topic": "Model Variants",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is DistilBERT?",
+    "options": [
+      "A smaller, faster BERT model trained using knowledge distillation from a larger BERT teacher",
+      "BERT trained with integer quantization",
+      "BERT augmented with a decoder for translation",
+      "BERT trained on distilled water data"
+    ],
+    "correctAnswer": "A smaller, faster BERT model trained using knowledge distillation from a larger BERT teacher",
+    "topic": "Model Variants",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Knowledge Distillation?",
+    "options": [
+      "Training a smaller student model to mimic the outputs (logits or hidden states) of a larger teacher model",
+      "Extracting keywords from a text corpus",
+      "Removing redundant weights via pruning",
+      "Converting FP32 weights to INT8"
+    ],
+    "correctAnswer": "Training a smaller student model to mimic the outputs (logits or hidden states) of a larger teacher model",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Classifier-Free Guidance (CFG) often used for in diffusion and multimodal Transformers?",
+    "options": [
+      "Blending conditional and unconditional generation scores to strengthen prompt adherence",
+      "Guiding gradient descent during fine-tuning",
+      "Filtering out toxic tokens during generation",
+      "Clustering embeddings in classification tasks"
+    ],
+    "correctAnswer": "Blending conditional and unconditional generation scores to strengthen prompt adherence",
+    "topic": "Inference",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the purpose of Gradient Accumulation during Transformer training?",
+    "options": [
+      "Simulating larger batch sizes by accumulating gradients over multiple steps before performing an optimizer update",
+      "Summing gradients across different attention heads",
+      "Preventing gradient explosion in deep networks",
+      "Speeding up forward pass computations"
+    ],
+    "correctAnswer": "Simulating larger batch sizes by accumulating gradients over multiple steps before performing an optimizer update",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is mixed-precision training (e.g., FP16 or BF16) in Transformers?",
+    "options": [
+      "Using 16-bit floating-point formats alongside 32-bit types to reduce memory usage and accelerate training speed",
+      "Training half the layers in FP32 and half in INT8",
+      "Using two different optimizers simultaneously",
+      "Switching between CPU and GPU execution per layer"
+    ],
+    "correctAnswer": "Using 16-bit floating-point formats alongside 32-bit types to reduce memory usage and accelerate training speed",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the main difference between FP16 and BF16 (Bfloat16) in deep learning?",
+    "options": [
+      "BF16 has the same exponent range as FP32 (preventing underflow/overflow issues better than FP16) but fewer mantissa bits",
+      "BF16 uses 32 bits while FP16 uses 16 bits",
+      "FP16 has a larger dynamic range than BF16",
+      "There is no difference in numerical representation"
+    ],
+    "correctAnswer": "BF16 has the same exponent range as FP32 (preventing underflow/overflow issues better than FP16) but fewer mantissa bits",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is activation checkpointing (gradient checkpointing) in Transformers?",
+    "options": [
+      "Recomputing intermediate activations during the backward pass instead of storing them all in memory, saving significant VRAM",
+      "Saving model checkpoints every 1000 steps",
+      "Checking activation values for NaN errors",
+      "Freezing activations in the encoder"
+    ],
+    "correctAnswer": "Recomputing intermediate activations during the backward pass instead of storing them all in memory, saving significant VRAM",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is DeepSpeed / Megatron-LM used for?",
+    "options": [
+      "Distributed training of massive Transformer models across multiple GPUs and nodes using tensor, pipeline, and data parallelism",
+      "Tokenizing large text corpora on multi-core CPUs",
+      "Evaluating language models on benchmark datasets",
+      "Exporting models to ONNX format"
+    ],
+    "correctAnswer": "Distributed training of massive Transformer models across multiple GPUs and nodes using tensor, pipeline, and data parallelism",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Pipeline Parallelism in distributed training?",
+    "options": [
+      "Partitioning sequential layers of a Transformer across different GPUs",
+      "Splitting attention head computations across GPUs",
+      "Processing different micro-batches in parallel across GPUs",
+      "Running encoder and decoder on separate hardware"
+    ],
+    "correctAnswer": "Partitioning sequential layers of a Transformer across different GPUs",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Tensor Parallelism (Megatron-style) within a Transformer layer?",
+    "options": [
+      "Splitting individual weight matrices of attention and FFN layers across multiple GPUs",
+      "Running multiple attention heads on separate GPUs without communication",
+      "Parallelizing tokenization across CPU threads",
+      "Splitting batches across GPUs"
+    ],
+    "correctAnswer": "Splitting individual weight matrices of attention and FFN layers across multiple GPUs",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Zero Redundancy Optimizer (ZeRO) stages 1, 2, and 3 designed to eliminate?",
+    "options": [
+      "Memory redundancy in data parallelism by partitioning optimizer states, gradients, and model parameters across GPUs",
+      "Redundant tokens in training batches",
+      "Duplicate attention heads in multi-head attention",
+      "Redundant vocabulary entries in BPE tokenizers"
+    ],
+    "correctAnswer": "Memory redundancy in data parallelism by partitioning optimizer states, gradients, and model parameters across GPUs",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is speculative decoding?",
+    "options": [
+      "Using a small, fast draft model to generate token candidates, which are then verified in parallel by the large target model",
+      "Guessing the final sentence length before generation",
+      "Sampling tokens using high temperature",
+      "Predicting attention weights before computing dot products"
+    ],
+    "correctAnswer": "Using a small, fast draft model to generate token candidates, which are then verified in parallel by the large target model",
+    "topic": "Inference",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is FlashDecoding?",
+    "options": [
+      "An optimization of FlashAttention tailored for the generation phase where batch size or sequence length for queries is small",
+      "Running beam search on GPU tensor cores",
+      "Using INT4 quantization for decoder weights",
+      "A method to cache KV states in CPU memory"
+    ],
+    "correctAnswer": "An optimization of FlashAttention tailored for the generation phase where batch size or sequence length for queries is small",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Instruction Tuning?",
+    "options": [
+      "Fine-tuning an LLM on a diverse dataset of instructions and responses to improve its ability to follow user commands",
+      "Adjusting learning rate schedules via YAML configuration",
+      "Writing system prompts for API calls",
+      "Engineering prompt templates for classification"
+    ],
+    "correctAnswer": "Fine-tuning an LLM on a diverse dataset of instructions and responses to improve its ability to follow user commands",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is DPO (Direct Preference Optimization)?",
+    "options": [
+      "An alignment method that optimizes language models directly on human preference data without training an explicit reward model or using RL",
+      "A method to prune dead parameters directly",
+      "Directly optimizing perplexity on validation sets",
+      "A distributed training technique for multi-node clusters"
+    ],
+    "correctAnswer": "An alignment method that optimizes language models directly on human preference data without training an explicit reward model or using RL",
+    "topic": "Training",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is KV Cache quantization (e.g., INT8/INT4 KV cache)?",
+    "options": [
+      "Compressing stored key and value tensors during generation to reduce memory consumption and increase maximum batch size/context length",
+      "Quantizing model weights while keeping activations in FP32",
+      "Compressing the embedding lookup table",
+      "Storing only even-numbered attention keys"
+    ],
+    "correctAnswer": "Compressing stored key and value tensors during generation to reduce memory consumption and increase maximum batch size/context length",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is sliding window attention (as used in Mistral)?",
+    "options": [
+      "Each token can only attend to a fixed number of preceding tokens within a local window, reducing complexity to O(N)",
+      "Window size increases exponentially with layer depth",
+      "Sliding a convolutional kernel over token embeddings",
+      "Shifting positional encodings during training"
+    ],
+    "correctAnswer": "Each token can only attend to a fixed number of preceding tokens within a local window, reducing complexity to O(N)",
+    "topic": "Attention Mechanism",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Retrieval-Augmented Generation (RAG)?",
+    "options": [
+      "Combining an LLM with an external vector database retriever to fetch relevant documents and include them in the prompt context",
+      "Retrieving model weights from cloud storage on demand",
+      "Using search engines to evaluate perplexity",
+      "Fine-tuning encoders on retrieved passages"
+    ],
+    "correctAnswer": "Combining an LLM with an external vector database retriever to fetch relevant documents and include them in the prompt context",
+    "topic": "Applications",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is chain-of-thought (CoT) prompting?",
+    "options": [
+      "Prompting the model to generate intermediate reasoning steps before arriving at the final answer",
+      "Chaining multiple LLM API calls sequentially",
+      "Connecting encoder outputs directly to output logits",
+      "Using causal masks across multiple prompt turns"
+    ],
+    "correctAnswer": "Prompting the model to generate intermediate reasoning steps before arriving at the final answer",
+    "topic": "Applications",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is self-consistency in LLM reasoning?",
+    "options": [
+      "Sampling multiple reasoning paths using temperature > 0 and taking a majority vote on the final answer",
+      "Ensuring model weights do not diverge during fine-tuning",
+      "Checking that attention weights sum to 1",
+      "Verifying token generation against a grammar constraint"
+    ],
+    "correctAnswer": "Sampling multiple reasoning paths using temperature > 0 and taking a majority vote on the final answer",
+    "topic": "Applications",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Tree of Thoughts (ToT) prompting?",
+    "options": [
+      "Generalizing chain-of-thought by allowing the model to explore multiple reasoning branches in a tree structure with self-evaluation",
+      "Building a decision tree from model embeddings",
+      "Pruning attention heads using hierarchical clustering",
+      "Training hierarchical Transformer layers"
+    ],
+    "correctAnswer": "Generalizing chain-of-thought by allowing the model to explore multiple reasoning branches in a tree structure with self-evaluation",
+    "topic": "Applications",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the primary mathematical bottleneck addressed by FlashAttention-2 over FlashAttention-1?",
+    "options": [
+      "Better work partitioning across GPU thread blocks and reduced non-matmul FLOPs",
+      "Eliminating softmax entirely",
+      "Reducing memory access to host RAM",
+      "Switching from FP16 to INT8 arithmetic"
+    ],
+    "correctAnswer": "Better work partitioning across GPU thread blocks and reduced non-matmul FLOPs",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "In ALBERT, how is parameter reduction achieved across hidden layers, and what theoretical property does it imply about the representation space?",
+    "options": [
+      "All Transformer layers share the exact same weights, implying the hidden representation converges to a fixed point dynamical system",
+      "Weights are factorized into diagonal matrices, implying orthogonal subspace projections",
+      "Weights are sparse-masked, implying disconnected graph components",
+      "Embedding dimensions are halved at every layer, implying fractal geometries"
+    ],
+    "correctAnswer": "All Transformer layers share the exact same weights, implying the hidden representation converges to a fixed point dynamical system",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "How does ALBERT factorize the vocabulary embedding matrix $V \\times d_{model}$?",
+    "options": [
+      "Into two smaller matrices of shape $V \\times E$ and $E \\times d_{model}$ where $E \\ll d_{model}$",
+      "Using principal component analysis down to rank k",
+      "By applying a discrete Fourier transform matrix",
+      "By sharing weights with the output classification head"
+    ],
+    "correctAnswer": "Into two smaller matrices of shape $V \\times E$ and $E \\times d_{model}$ where $E \\ll d_{model}$",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the exact mathematical formulation of Scaled Dot-Product Attention?",
+    "options": [
+      "$\\text{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V$",
+      "$\\text{softmax}\\left(QK^T\\right)V / d_k$",
+      "$\\text{softmax}\\left(\\frac{Q^TK}{\\sqrt{d_k}}\right)V$",
+      "$QK^T \\text{softmax}(V) / \\sqrt{d_k}$"
+    ],
+    "correctAnswer": "$\\text{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V$",
+    "topic": "Attention Mechanism",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "In Rotary Position Embeddings (RoPE), how is the inner product of Query and Key transformed?",
+    "options": [
+      "It becomes a function of only the relative distance $m - n$ between positions $m$ and $n$",
+      "It becomes invariant to absolute scaling",
+      "It transforms into a convolution operation in frequency domain",
+      "It eliminates the need for scaling by $\\sqrt{d_k}$"
+    ],
+    "correctAnswer": "It becomes a function of only the relative distance $m - n$ between positions $m$ and $n$",
+    "topic": "Positional Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the key limitation of standard absolute sinusoidal positional encodings when extrapolating to sequence lengths longer than seen during training?",
+    "options": [
+      "Orthogonality breaks down and dot products between distant positions degrade without explicit relative distance modeling",
+      "Model memory consumption grows exponentially",
+      "Attention logits overflow into infinity",
+      "Token embeddings become zero vectors"
+    ],
+    "correctAnswer": "Orthogonality breaks down and dot products between distant positions degrade without explicit relative distance modeling",
+    "topic": "Positional Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "How does ALiBi (Attention with Linear Biases) handle length extrapolation without adding positional embedding vectors to the input?",
+    "options": [
+      "It adds a static, non-learnable linear penalty proportional to token distance directly to the attention score matrix",
+      "It scales the softmax temperature dynamically based on sequence length",
+      "It applies a decaying exponential filter to the Key matrix",
+      "It truncates the KV cache using a sliding window"
+    ],
+    "correctAnswer": "It adds a static, non-learnable linear penalty proportional to token distance directly to the attention score matrix",
+    "topic": "Positional Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Mixture of Depths (MoD) in modern Transformer architectures?",
+    "options": [
+      "Conditionally allocating compute to only the most important token positions at each layer via a routing mechanism",
+      "Routing tokens to different expert FFNs based on token frequency",
+      "Dynamically adjusting the number of attention heads per layer",
+      "Varying layer normalization scale parameters across tokens"
+    ],
+    "correctAnswer": "Conditionally allocating compute to only the most important token positions at each layer via a routing mechanism",
+    "topic": "Architecture Basics",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the theoretical justification for scaling by $1/\\sqrt{d_k}$ in attention?",
+    "options": [
+      "For large $d_k$, dot products grow large in magnitude, pushing softmax into regions with extremely small gradients; scaling counteracts this variance growth",
+      "To prevent floating-point underflow during matrix multiplication",
+      "To normalize the L2 norm of query vectors to 1",
+      "To ensure attention weights sum to $d_k$"
+    ],
+    "correctAnswer": "For large $d_k$, dot products grow large in magnitude, pushing softmax into regions with extremely small gradients; scaling counteracts this variance growth",
+    "topic": "Attention Mechanism",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "In FlashAttention, how does tiling allow computing softmax without materializing the full $N \\times N$ attention matrix in High Bandwidth Memory (HBM)?",
+    "options": [
+      "By computing online softmax incrementally block-by-block across SRAM, accumulating normalization statistics across tiles",
+      "By approximating softmax using Taylor series expansion",
+      "By pruning attention weights below a certain threshold in SRAM",
+      "By compressing the attention matrix using principal component analysis"
+    ],
+    "correctAnswer": "By computing online softmax incrementally block-by-block across SRAM, accumulating normalization statistics across tiles",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is xLSTM and how does it relate to Transformers?",
+    "options": [
+      "A modern revision of LSTMs using exponential gating and new memory mixing structures designed to match or exceed Transformer scaling while retaining O(N) inference complexity",
+      "An extension of Transformers using long-short term memory cells as feed-forward networks",
+      "A Transformer variant optimized for time-series forecasting",
+      "An LSTM model trained with Transformer-style pre-training corpora"
+    ],
+    "correctAnswer": "A modern revision of LSTMs using exponential gating and new memory mixing structures designed to match or exceed Transformer scaling while retaining O(N) inference complexity",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is State Space Models (SSMs) like Mamba, and what theoretical advantage do they offer over standard Transformers?",
+    "options": [
+      "They provide linear time complexity $O(N)$ for sequence length during both training and inference while maintaining selective context routing",
+      "They have higher parameter capacity than Transformers of equivalent size",
+      "They do not require tokenization",
+      "They eliminate the need for matrix multiplications entirely"
+    ],
+    "correctAnswer": "They provide linear time complexity $O(N)$ for sequence length during both training and inference while maintaining selective context routing",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the SwiGLU activation function, used in modern architectures like LLaMA, defined as?",
+    "options": [
+      "$\\text{SwiGLU}(x) = \\left(x W_1 \\cdot \\text{silu}(x W_3)\\right) W_2$",
+      "$\\text{SwiGLU}(x) = \\text{gelu}(x W_1) + x W_2$",
+      "$\\text{SwiGLU}(x) = \\max(0, x W_1) \\cdot x W_2$",
+      "$\\text{SwiGLU}(x) = \\text{sigmoid}(x W_1) \\cdot \\tanh(x W_2)$"
+    ],
+    "correctAnswer": "$\\text{SwiGLU}(x) = \\left(x W_1 \\cdot \\text{silu}(x W_3)\\right) W_2$",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is QLoRA (Quantized Low-Rank Adaptation)?",
+    "options": [
+      "Fine-tuning a quantized 4-bit base model (NF4) by backpropagating gradients into small, unquantized low-rank adapter matrices via double quantization and paged optimizers",
+      "Quantizing LoRA adapter weights down to 1-bit precision",
+      "Training low-rank adapters using quantized gradients",
+      "Applying LoRA exclusively to quantized attention layers"
+    ],
+    "correctAnswer": "Fine-tuning a quantized 4-bit base model (NF4) by backpropagating gradients into small, unquantized low-rank adapter matrices via double quantization and paged optimizers",
+    "topic": "Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is NormalFloat4 (NF4) data type used in QLoRA?",
+    "options": [
+      "An information-theoretically optimal quantile quantization datatype for normally distributed weights",
+      "A floating-point format with 4 exponent bits and 4 mantissa bits",
+      "A fixed-point integer format optimized for GPU tensor cores",
+      "A non-linear quantization scheme for activations"
+    ],
+    "correctAnswer": "An information-theoretically optimal quantile quantization datatype for normally distributed weights",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the theoretical rank bottleneck addressed by DoRA (Weight-Decomposed Low-Rank Adaptation)?",
+    "options": [
+      "Decomposing weights into magnitude and directional components, allowing LoRA-like updates to adjust both direction and magnitude more effectively",
+      "Overcoming the rank limitation of linear activation functions",
+      "Resolving gradient vanishing in multi-head attention",
+      "Eliminating weight tying restrictions in output layers"
+    ],
+    "correctAnswer": "Decomposing weights into magnitude and directional components, allowing LoRA-like updates to adjust both direction and magnitude more effectively",
+    "topic": "Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is activation sparsity in Mixture of Experts (MoE) models?",
+    "options": [
+      "Only a small fraction of total model parameters (experts) are activated for any given token",
+      "Most activation tensor values are zeros due to ReLU",
+      "Attention weights are heavily masked",
+      "Hidden dimensions are compressed via pruning"
+    ],
+    "correctAnswer": "Only a small fraction of total model parameters (experts) are activated for any given token",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Expert Capacity in MoE routing?",
+    "options": [
+      "The maximum number of tokens allowed to be routed to a given expert in a batch; tokens exceeding this are dropped or bypassed",
+      "The total memory buffer allocated for expert weights",
+      "The maximum hidden dimension size of each expert FFN",
+      "The number of training samples processed per expert epoch"
+    ],
+    "correctAnswer": "The maximum number of tokens allowed to be routed to a given expert in a batch; tokens exceeding this are dropped or bypassed",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Ring Attention designed to achieve in distributed Transformer training?",
+    "options": [
+      "Distributing sequence length across multiple GPUs by passing KV blocks in a ring communication topology during attention computation",
+      "Organizing GPU clusters in a ring to reduce network latency during data-parallel gradient syncs",
+      "Circulating attention masks to prevent future token leaks",
+      "Buffering activations in circular queues for gradient checkpointing"
+    ],
+    "correctAnswer": "Distributing sequence length across multiple GPUs by passing KV blocks in a ring communication topology during attention computation",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Megatron-LM sequence parallelism?",
+    "options": [
+      "Splitting the sequence dimension across tensor-parallel GPUs within the layer normalization and dropout blocks where attention is non-parallelizable",
+      "Partitioning sequence length across pipeline stages",
+      "Running multiple sequences in parallel on separate tensor cores",
+      "Chunking input text into independent tokens processed concurrently"
+    ],
+    "correctAnswer": "Splitting the sequence dimension across tensor-parallel GPUs within the layer normalization and dropout blocks where attention is non-parallelizable",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Zero-Bubble Pipeline Parallelism?",
+    "options": [
+      "Scheduling strategy that eliminates pipeline bubbles (idle GPU time) by splitting backward passes into separate weight-gradient and activation-gradient computations",
+      "Training Transformers with zero loss stagnation",
+      "Eliminating communication overhead in distributed clusters",
+      "Running inference with zero latency overhead"
+    ],
+    "correctAnswer": "Scheduling strategy that eliminates pipeline bubbles (idle GPU time) by splitting backward passes into separate weight-gradient and activation-gradient computations",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is continuous batching (or iteration-level scheduling) in LLM inference serving?",
+    "options": [
+      "Dynamically inserting new inference requests and removing finished ones at the granularity of single generation iterations rather than waiting for entire batch completion",
+      "Batching token embeddings continuously on CPU before GPU transfer",
+      "Accumulating inference requests until maximum batch size is reached",
+      "Running continuous generation loops without stopping for padding"
+    ],
+    "correctAnswer": "Dynamically inserting new inference requests and removing finished ones at the granularity of single generation iterations rather than waiting for entire batch completion",
+    "topic": "Inference",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is PagedAttention (vLLM)?",
+    "options": [
+      "Managing KV cache memory using virtual memory paging (blocks/pages) to eliminate internal and external memory fragmentation",
+      "Swapping model weights between GPU VRAM and CPU RAM using paging files",
+      "Allocating activation memory dynamically using page tables",
+      "Paging input text tokens from disk to RAM during tokenization"
+    ],
+    "correctAnswer": "Managing KV cache memory using virtual memory paging (blocks/pages) to eliminate internal and external memory fragmentation",
+    "topic": "Inference",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is speculative decoding acceptance rate theoretical bound determined by?",
+    "options": [
+      "The probability ratio of the target model's token distribution versus the draft model's distribution",
+      "The ratio of draft model parameters to target model parameters",
+      "The sequence length of the KV cache",
+      "The temperature and top-p sampling parameters"
+    ],
+    "correctAnswer": "The probability ratio of the target model's token distribution versus the draft model's distribution",
+    "topic": "Inference",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Medusa attention / speculative decoding heads?",
+    "options": [
+      "Augmenting a model with multiple decoding heads to predict multiple future tokens simultaneously in a single forward pass without a separate draft model",
+      "Using multi-head attention across medical datasets",
+      "Pruning attention heads dynamically during generation",
+      "Connecting multiple encoder models in parallel"
+    ],
+    "correctAnswer": "Augmenting a model with multiple decoding heads to predict multiple future tokens simultaneously in a single forward pass without a separate draft model",
+    "topic": "Inference",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Length Scaled Attention or Position Interpolation used for in context window extension?",
+    "options": [
+      "Scaling down position indices by a factor $s$ so that longer contexts fit within the model's original trained positional embedding range",
+      "Scaling up attention logits exponentially with sequence length",
+      "Interpolating token embeddings between adjacent positions",
+      "Scaling learning rates based on input sequence length"
+    ],
+    "correctAnswer": "Scaling down position indices by a factor $s$ so that longer contexts fit within the model's original trained positional embedding range",
+    "topic": "Positional Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Neural Tangent Kernel (NTK)-aware Scaled Position Interpolation?",
+    "options": [
+      "Interpolating positional encodings non-uniformly across different frequency dimensions to preserve high-frequency detail while supporting long contexts",
+      "Applying kernel ridge regression to attention weights",
+      "Using neural tangent kernels to initialize transformer weights",
+      "Computing exact attention gradients via NTK theory"
+    ],
+    "correctAnswer": "Interpolating positional encodings non-uniformly across different frequency dimensions to preserve high-frequency detail while supporting long contexts",
+    "topic": "Positional Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is SparseGPT?",
+    "options": [
+      "A one-shot weight pruning method that solves a large-scale sparse regression problem to prune up to 50% of weights in massive LLMs with minimal perplexity loss",
+      "A sparse attention mechanism for efficient training",
+      "A quantization technique for 2-bit weights",
+      "A method to prune attention heads in BERT"
+    ],
+    "correctAnswer": "A one-shot weight pruning method that solves a large-scale sparse regression problem to prune up to 50% of weights in massive LLMs with minimal perplexity loss",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is GPTQ (Generalized Post-Training Quantization)?",
+    "options": [
+      "An approximate second-order post-training quantization method that achieves 4-bit precision for large LLMs efficiently",
+      "A quantization-aware training algorithm using straight-through estimators",
+      "A method to quantize gradients during backpropagation",
+      "A compression technique for embedding lookup tables"
+    ],
+    "correctAnswer": "An approximate second-order post-training quantization method that achieves 4-bit precision for large LLMs efficiently",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is AWQ (Activation-aware Weight Quantization)?",
+    "options": [
+      "Protecting a small fraction of salient weights corresponding to large activation magnitudes from quantization to maintain model accuracy",
+      "Quantizing activations instead of weights",
+      "Adjusting weight quantization thresholds dynamically based on generation temperature",
+      "Weighing attention heads based on activation entropy"
+    ],
+    "correctAnswer": "Protecting a small fraction of salient weights corresponding to large activation magnitudes from quantization to maintain model accuracy",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is SmoothQuant?",
+    "options": [
+      "A migration technique that smooths out outlier activation channels by scaling them down while scaling down corresponding weights, enabling 8-bit quantization for both weights and activations (W8A8)",
+      "Smoothing loss spikes during pre-training using gradient clipping",
+      "Interpolating between rotary and sinusoidal positional encodings",
+      "Applying smoothing filters to attention score matrices"
+    ],
+    "correctAnswer": "A migration technique that smooths out outlier activation channels by scaling them down while scaling down corresponding weights, enabling 8-bit quantization for both weights and activations (W8A8)",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Direct Preference Optimization (DPO) mathematical loss function derived from?",
+    "options": [
+      "Re-parameterizing the reward function in Bradley-Terry preference models directly in terms of the optimal policy and reference policy probabilities",
+      "Cross-entropy loss over token classification logits",
+      "Reinforcement learning policy gradient with KL-divergence penalty",
+      "Contrastive loss between positive and negative prompt embeddings"
+    ],
+    "correctAnswer": "Re-parameterizing the reward function in Bradley-Terry preference models directly in terms of the optimal policy and reference policy probabilities",
+    "topic": "Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Kahneman-Tversky Optimization (KTO) or Odds Ratio Preference Optimization (ORPO) in LLM alignment?",
+    "options": [
+      "Alternative preference alignment methods that do not require a reference model or use different formulation ratios (like odds ratio integrated into cross-entropy)",
+      "Methods to incorporate human psychological biases into prompt engineering",
+      "Loss functions based on cumulative prospect theory for decoding",
+      "Reinforcement learning algorithms using multi-reward rubrics"
+    ],
+    "correctAnswer": "Alternative preference alignment methods that do not require a reference model or use different formulation ratios (like odds ratio integrated into cross-entropy)",
+    "topic": "Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Constitutional AI (RLAIF)?",
+    "options": [
+      "Training and aligning LLMs using supervised learning and reinforcement learning from AI feedback generated according to a written set of constitutional principles",
+      "Ensuring model weights adhere to hardware constraints",
+      "A method to verify code syntax generated by Transformers",
+      "Fine-tuning models on legal and constitutional text corpora"
+    ],
+    "correctAnswer": "Training and aligning LLMs using supervised learning and reinforcement learning from AI feedback generated according to a written set of constitutional principles",
+    "topic": "Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is supervised fine-tuning (SFT) overfit risk known as 'alignment tax'?",
+    "options": [
+      "The observation that fine-tuning an LLM for alignment or instruction-following can sometimes decrease performance on out-of-domain pre-training benchmarks",
+      "The computational cost of running gradient descent on human preference pairs",
+      "The memory penalty incurred by adding LoRA adapters",
+      "The latency increase introduced by instruction parsing"
+    ],
+    "correctAnswer": "The observation that fine-tuning an LLM for alignment or instruction-following can sometimes decrease performance on out-of-domain pre-training benchmarks",
+    "topic": "Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the key mechanism behind Perceiver and Perceiver AR architectures?",
+    "options": [
+      "Using a latent bottleneck cross-attention mechanism to process arbitrarily large input modalities (audio, video, text) with linear complexity relative to input size",
+      "Replacing self-attention entirely with 1D convolutions",
+      "Increasing the embedding dimension $d_{model}$ to 8192",
+      "Using recurrent neural network cells between Transformer blocks"
+    ],
+    "correctAnswer": "Using a latent bottleneck cross-attention mechanism to process arbitrarily large input modalities (audio, video, text) with linear complexity relative to input size",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the role of the RMSNorm (Root Mean Square Normalization) layer compared to standard LayerNorm?",
+    "options": [
+      "It normalizes activations using only the root mean square without centering (re-centering mean), reducing computational overhead while maintaining training stability",
+      "It normalizes across the batch dimension instead of hidden dimension",
+      "It replaces the scaling parameters with learnable biases",
+      "It applies normalization only to attention query vectors"
+    ],
+    "correctAnswer": "It normalizes activations using only the root mean square without centering (re-centering mean), reducing computational overhead while maintaining training stability",
+    "topic": "Normalization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is DeepNorm?",
+    "options": [
+      "A normalization architecture modification that scales residual connections and initialization weights, enabling stable training of Transformers with over 1000 layers",
+      "Normalizing deep layers using batch statistics",
+      "A technique to initialize layer normalization weights to zero",
+      "Deep reinforcement learning applied to normalization parameters"
+    ],
+    "correctAnswer": "A normalization architecture modification that scales residual connections and initialization weights, enabling stable training of Transformers with over 1000 layers",
+    "topic": "Normalization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is ReZero (Residual Zero)?",
+    "options": [
+      "A technique that introduces a single trainable scalar per residual block initialized to zero, stabilizing deep network training without layer normalization",
+      "Setting all attention dropout rates to zero",
+      "Initializing all weight matrices to zero matrices",
+      "Resetting the KV cache to zero at each generation step"
+    ],
+    "correctAnswer": "A technique that introduces a single trainable scalar per residual block initialized to zero, stabilizing deep network training without layer normalization",
+    "topic": "Normalization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the theoretical consequence of the 'Attention Sink' phenomenon discovered in streaming LLMs?",
+    "options": [
+      "Initial tokens in a sequence accumulate disproportionately large attention scores regardless of semantic relevance, acting as a sink for probability mass",
+      "Attention weights drop to zero at the end of long sequences",
+      "Query vectors sink into local minima during training",
+      "KV cache memory leaks occur due to unreferenced pointers"
+    ],
+    "correctAnswer": "Initial tokens in a sequence accumulate disproportionately large attention scores regardless of semantic relevance, acting as a sink for probability mass",
+    "topic": "Attention Mechanism",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is StreamingLLM framework designed to enable?",
+    "options": [
+      "Infinite sequence generation by keeping attention sinks and a local sliding window of recent tokens in the KV cache while discarding intermediate states",
+      "Streaming real-time audio through Transformer encoders",
+      "Real-time tokenization of unbounded text streams",
+      "Distributed pipeline parallelism for streaming data"
+    ],
+    "correctAnswer": "Infinite sequence generation by keeping attention sinks and a local sliding window of recent tokens in the KV cache while discarding intermediate states",
+    "topic": "Inference",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Infini-Transformer?",
+    "options": [
+      "An architecture that scales Transformer memory to infinite sequence lengths by combining local compressed memory (compressive memory) with standard causal attention",
+      "A model with infinite parameter capacity",
+      "A recurrent model without self-attention",
+      "A Transformer trained on infinite data corpora"
+    ],
+    "correctAnswer": "An architecture that scales Transformer memory to infinite sequence lengths by combining local compressed memory (compressive memory) with standard causal attention",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the principle behind Linear Attention formulations (e.g., kernel-based attention)?",
+    "options": [
+      "Expressing the softmax kernel $\\exp(q^T k / \\sqrt{d})$ as a linear dot product of feature maps $\\phi(q)^T \\phi(k)$, allowing associative matrix multiplication order change from $O(N^2)$ to $O(N)$",
+      "Replacing exponential activation with linear activation in softmax",
+      "Approximating attention weights using linear regression",
+      "Using linear projections instead of multi-head attention heads"
+    ],
+    "correctAnswer": "Expressing the softmax kernel $\\exp(q^T k / \\sqrt{d})$ as a linear dot product of feature maps $\\phi(q)^T \\phi(k)$, allowing associative matrix multiplication order change from $O(N^2)$ to $O(N)$",
+    "topic": "Attention Mechanism",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is the primary drawback of kernel-based linear attention compared to standard softmax attention?",
+    "options": [
+      "Loss of sharpness in attention probability distributions, often leading to reduced modeling performance on complex language tasks",
+      "Higher computational complexity $O(N^3)$",
+      "Inability to run on GPU tensor cores",
+      "Incompatibility with KV caching during inference"
+    ],
+    "correctAnswer": "Loss of sharpness in attention probability distributions, often leading to reduced modeling performance on complex language tasks",
+    "topic": "Attention Mechanism",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is MegaByte architecture?",
+    "options": [
+      "A multiscale decoder architecture that applies local sub-token patch modeling and global byte-level modeling, enabling Transformers to operate efficiently on raw bytes",
+      "A 1000-billion parameter Transformer model",
+      "A tokenization method based on megabytes of text",
+      "A distributed training framework for byte-level corpora"
+    ],
+    "correctAnswer": "A multiscale decoder architecture that applies local sub-token patch modeling and global byte-level modeling, enabling Transformers to operate efficiently on raw bytes",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Transformers",
+    "question": "What is Mamba-2 (State Space Duality)?",
+    "options": [
+      "A generalization showing an equivalence between structured state space models and masked linear attention, bridging SSMs and Transformers for high-performance hardware execution",
+      "A dual-encoder model for multi-modal retrieval",
+      "A second-generation mixture of experts router",
+      "A method combining two Mamba models in parallel"
+    ],
+    "correctAnswer": "A generalization showing an equivalence between structured state space models and masked linear attention, bridging SSMs and Transformers for high-performance hardware execution",
+    "topic": "Architecture Basics",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

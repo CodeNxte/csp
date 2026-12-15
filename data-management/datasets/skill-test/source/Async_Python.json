@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Async Python",
+    "question": "What is the primary keyword used to define a coroutine function in Python?",
+    "options": [
+      "async def",
+      "def async",
+      "coroutine def",
+      "define async"
+    ],
+    "correctAnswer": "async def",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which keyword is used to pause a coroutine until its awaited result is ready?",
+    "options": [
+      "wait",
+      "yield",
+      "await",
+      "async"
+    ],
+    "correctAnswer": "await",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which library is the built-in module for writing concurrent code using async/await in Python?",
+    "options": [
+      "threading",
+      "asyncio",
+      "multiprocessing",
+      "concurrent"
+    ],
+    "correctAnswer": "asyncio",
+    "topic": "Standard Library",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What does calling an `async def` function directly return?",
+    "options": [
+      "A coroutine object",
+      "The final result",
+      "A Future object",
+      "A thread handle"
+    ],
+    "correctAnswer": "A coroutine object",
+    "topic": "Execution Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which function is commonly used to run the main entry point coroutine in a script?",
+    "options": [
+      "asyncio.run()",
+      "asyncio.start()",
+      "asyncio.execute()",
+      "asyncio.loop()"
+    ],
+    "correctAnswer": "asyncio.run()",
+    "topic": "Event Loop",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What type of concurrency does `asyncio` primarily use?",
+    "options": [
+      "Preemptive multitasking",
+      "Cooperative multitasking",
+      "Hardware multithreading",
+      "Distributed computing"
+    ],
+    "correctAnswer": "Cooperative multitasking",
+    "topic": "Concurrency Model",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which of the following is an async context manager statement in Python?",
+    "options": [
+      "async with",
+      "with async",
+      "async using",
+      "await with"
+    ],
+    "correctAnswer": "async with",
+    "topic": "Context Managers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which statement is used for asynchronous iteration over a collection?",
+    "options": [
+      "async for",
+      "for async",
+      "await for",
+      "async in"
+    ],
+    "correctAnswer": "async for",
+    "topic": "Iterators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which built-in exception is raised when a task is cancelled in asyncio?",
+    "options": [
+      "CancelledError",
+      "TaskCancelled",
+      "AsyncExit",
+      "TimeoutError"
+    ],
+    "correctAnswer": "CancelledError",
+    "topic": "Exceptions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How do you sleep for 1 second asynchronously without blocking the event loop?",
+    "options": [
+      "time.sleep(1)",
+      "asyncio.sleep(1)",
+      "await sleep(1)",
+      "asyncio.wait(1)"
+    ],
+    "correctAnswer": "asyncio.sleep(1)",
+    "topic": "Timing",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which function is used to get the currently running event loop?",
+    "options": [
+      "asyncio.get_event_loop()",
+      "asyncio.current_loop()",
+      "asyncio.active_loop()",
+      "asyncio.loop()"
+    ],
+    "correctAnswer": "asyncio.get_event_loop()",
+    "topic": "Event Loop",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is an `awaitable` object in Python?",
+    "options": [
+      "An object you can use with an `await` expression",
+      "Any integer or string",
+      "A thread lock",
+      "A blocking function"
+    ],
+    "correctAnswer": "An object you can use with an `await` expression",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which method is used to wrap a coroutine into a scheduled Task?",
+    "options": [
+      "asyncio.create_task()",
+      "asyncio.make_task()",
+      "asyncio.schedule()",
+      "asyncio.wrap()"
+    ],
+    "correctAnswer": "asyncio.create_task()",
+    "topic": "Tasks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Can standard generator functions (using `yield`) be awaited directly with `await`?",
+    "options": [
+      "No, only coroutines and awaitables can be awaited",
+      "Yes, always",
+      "Yes, if they return strings",
+      "Only in Python 2.7"
+    ],
+    "correctAnswer": "No, only coroutines and awaitables can be awaited",
+    "topic": "Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which module provides higher-level primitives like Queues and Locks for asyncio?",
+    "options": [
+      "asyncio",
+      "queue",
+      "threading",
+      "multiprocessing"
+    ],
+    "correctAnswer": "asyncio",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Which function runs multiple awaitables concurrently and gathers their results?",
+    "options": [
+      "asyncio.gather()",
+      "asyncio.collect()",
+      "asyncio.merge()",
+      "asyncio.bundle()"
+    ],
+    "correctAnswer": "asyncio.gather()",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the purpose of `asyncio.Task` compared to a raw coroutine?",
+    "options": [
+      "A Task is used to schedule coroutines concurrently",
+      "A Task disables the event loop",
+      "A Task turns synchronous code into threads",
+      "A Task prevents exceptions"
+    ],
+    "correctAnswer": "A Task is used to schedule coroutines concurrently",
+    "topic": "Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How can you run a blocking synchronous function in an asyncio program without blocking the event loop?",
+    "options": [
+      "asyncio.to_thread()",
+      "asyncio.run_sync()",
+      "loop.block()",
+      "asyncio.force()"
+    ],
+    "correctAnswer": "asyncio.to_thread()",
+    "topic": "Interoperability",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What does `asyncio.as_completed()` return?",
+    "options": [
+      "An iterator over the given coroutines/tasks as they complete",
+      "A single merged future",
+      "A list of completed results in original order",
+      "A dictionary of task statuses"
+    ],
+    "correctAnswer": "An iterator over the given coroutines/tasks as they complete",
+    "topic": "Concurrency",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How do you handle a timeout for an awaitable in asyncio?",
+    "options": [
+      "asyncio.wait_for()",
+      "asyncio.timeout_after()",
+      "await asyncio.sleep(timeout)",
+      "asyncio.deadline()"
+    ],
+    "correctAnswer": "asyncio.wait_for()",
+    "topic": "Timeouts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the purpose of `asyncio.Lock`?",
+    "options": [
+      "To prevent multiple coroutines from accessing a shared resource simultaneously",
+      "To stop the event loop completely",
+      "To enforce single-threaded CPU execution",
+      "To lock the operating system kernel"
+    ],
+    "correctAnswer": "To prevent multiple coroutines from accessing a shared resource simultaneously",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What does `asyncio.shield()` do?",
+    "options": [
+      "Protects an awaitable from being cancelled",
+      "Hides exceptions from the console",
+      "Encrypts network traffic",
+      "Blocks nested event loops"
+    ],
+    "correctAnswer": "Protects an awaitable from being cancelled",
+    "topic": "Task Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is `asyncio.Queue` primarily used for?",
+    "options": [
+      "Producer-consumer patterns between asynchronous tasks",
+      "Sorting tasks by priority",
+      "Network packet routing",
+      "Replacing Python lists"
+    ],
+    "correctAnswer": "Producer-consumer patterns between asynchronous tasks",
+    "topic": "Data Structures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How do you run CPU-bound code efficiently alongside asyncio without freezing the event loop?",
+    "options": [
+      "Using `ProcessPoolExecutor` via `loop.run_in_executor()`",
+      "Using `asyncio.cpu_bound()`",
+      "Using `async def` with intense loops",
+      "Using `asyncio.to_thread()`"
+    ],
+    "correctAnswer": "Using `ProcessPoolExecutor` via `loop.run_in_executor()`",
+    "topic": "Executors",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What does `asyncio.all_tasks()` return?",
+    "options": [
+      "A set of all Task objects currently alive in the given loop",
+      "A list of completed task names",
+      "An integer count of tasks",
+      "A dictionary of thread IDs"
+    ],
+    "correctAnswer": "A set of all Task objects currently alive in the given loop",
+    "topic": "Event Loop",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What happens if an exception is raised inside a Task created by `asyncio.create_task()` and never awaited or retrieved?",
+    "options": [
+      "It raises an exception when the Task object is garbage collected",
+      "It crashes the program immediately",
+      "It is silently ignored forever",
+      "It restarts the task automatically"
+    ],
+    "correctAnswer": "It raises an exception when the Task object is garbage collected",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How do you implement an asynchronous generator in Python?",
+    "options": [
+      "Using `async def` containing one or more `yield` statements",
+      "Using `def` with `await yield`",
+      "Using `asyncio.generator()`",
+      "Using `yield from async`"
+    ],
+    "correctAnswer": "Using `async def` containing one or more `yield` statements",
+    "topic": "Iterators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the role of `asyncio.Future`?",
+    "options": [
+      "A low-level awaitable object representing an eventual result of an asynchronous operation",
+      "A decorator for async functions",
+      "A class for handling dates and times",
+      "A wrapper for threading.Thread"
+    ],
+    "correctAnswer": "A low-level awaitable object representing an eventual result of an asynchronous operation",
+    "topic": "Futures",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What does `loop.set_debug(True)` enable in asyncio?",
+    "options": [
+      "Slow callback detection and extra logging for debugging async code",
+      "Interactive debugging prompt on error",
+      "Stepping through coroutines line by line",
+      "Automatic profiling of CPU usage"
+    ],
+    "correctAnswer": "Slow callback detection and extra logging for debugging async code",
+    "topic": "Debugging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How can you iterate over multiple asynchronous iterators simultaneously?",
+    "options": [
+      "There is no direct built-in zip for async iterators, but it can be implemented manually or via third-party libraries",
+      "Using `asyncio.zip()`",
+      "Using `zip()` directly on async generators",
+      "Using `asyncio.gather()` on iterators"
+    ],
+    "correctAnswer": "There is no direct built-in zip for async iterators, but it can be implemented manually or via third-party libraries",
+    "topic": "Iterators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the internal C-level mechanism that typically powers asynchronous I/O selectors on Linux systems in Python?",
+    "options": [
+      "epoll",
+      "kqueue",
+      "select",
+      "poll"
+    ],
+    "correctAnswer": "epoll",
+    "topic": "Under-the-Hood",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How does `asyncio.Protocol` differ from high-level coroutine-based networking?",
+    "options": [
+      "It uses callback-based transport and protocol methods rather than async/await syntax",
+      "It utilizes multithreading for every connection",
+      "It only works with UDP sockets",
+      "It is deprecated and removed in modern Python"
+    ],
+    "correctAnswer": "It uses callback-based transport and protocol methods rather than async/await syntax",
+    "topic": "Networking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What happens when you call `asyncio.run()` when another asyncio event loop is already running in the same thread?",
+    "options": [
+      "It raises a RuntimeError because nested event loops are not allowed by default",
+      "It spawns a new background thread automatically",
+      "It replaces the existing loop seamlessly",
+      "It returns the running loop instance"
+    ],
+    "correctAnswer": "It raises a RuntimeError because nested event loops are not allowed by default",
+    "topic": "Event Loop",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the purpose of `loop.call_soon_threadsafe()`?",
+    "options": [
+      "To schedule a callback on the event loop from a different OS thread",
+      "To run a coroutine in a separate process safely",
+      "To lock a coroutine against race conditions",
+      "To make any standard function thread-safe"
+    ],
+    "correctAnswer": "To schedule a callback on the event loop from a different OS thread",
+    "topic": "Thread Safety",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "In custom awaitables, what method must be implemented so that an object can be used with the `await` expression?",
+    "options": [
+      "__await__",
+      "__aiter__",
+      "__anext__",
+      "__async__"
+    ],
+    "correctAnswer": "__await__",
+    "topic": "Dunder Methods",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How do `asyncio.Task` and `asyncio.Future` relate inheritance-wise?",
+    "options": [
+      "Task is a subclass of Future",
+      "Future is a subclass of Task",
+      "They are unrelated classes that share no inheritance",
+      "Both inherit from threading.Thread"
+    ],
+    "correctAnswer": "Task is a subclass of Future",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the behavior of `asyncio.gather(*tasks, return_exceptions=True)` when an exception occurs in one of the tasks?",
+    "options": [
+      "The exception is treated as a successful result and returned in the results list",
+      "It cancels all other tasks immediately and raises the exception",
+      "It ignores all exceptions and returns an empty list",
+      "It prints the traceback and exits the program"
+    ],
+    "correctAnswer": "The exception is treated as a successful result and returned in the results list",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How can you implement task-local data (similar to thread-local storage) in asyncio?",
+    "options": [
+      "Using `contextvars.ContextVar`",
+      "Using `threading.local()`",
+      "Using `asyncio.local()`",
+      "Using global variables with locks"
+    ],
+    "correctAnswer": "Using `contextvars.ContextVar`",
+    "topic": "Context Variables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the underlying protocol/interface used by `asyncio` for stream readers and writers?",
+    "options": [
+      "StreamReader and StreamWriter built on top of protocols and transports",
+      "Raw sockets with blocking file descriptors",
+      "WSGI application servers",
+      "ASGI middleware specs"
+    ],
+    "correctAnswer": "StreamReader and StreamWriter built on top of protocols and transports",
+    "topic": "Streams",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What does `asyncio.get_running_loop()` do compared to `asyncio.get_event_loop()`?",
+    "options": [
+      "It raises a RuntimeError if called when no event loop is running, whereas get_event_loop might create one",
+      "It is an alias with identical behavior",
+      "It only works inside synchronous code",
+      "It returns a stopped loop instance"
+    ],
+    "correctAnswer": "It raises a RuntimeError if called when no event loop is running, whereas get_event_loop might create one",
+    "topic": "Event Loop",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "Why might a custom event loop implementation be written for asyncio?",
+    "options": [
+      "To integrate with alternative event notification systems like uvloop (libuv)",
+      "To convert Python bytecode into C code",
+      "To bypass the Global Interpreter Lock (GIL)",
+      "To allow synchronous functions to become asynchronous automatically"
+    ],
+    "correctAnswer": "To integrate with alternative event notification systems like uvloop (libuv)",
+    "topic": "Advanced Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How does `asyncio.Event` differ from `threading.Event`?",
+    "options": [
+      "asyncio.Event methods are coroutines/async-aware and yield control, while threading.Event blocks OS threads",
+      "asyncio.Event uses multi-process signals",
+      "There is no difference in their implementation",
+      "asyncio.Event works exclusively across network boundaries"
+    ],
+    "correctAnswer": "asyncio.Event methods are coroutines/async-aware and yield control, while threading.Event blocks OS threads",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What is the purpose of `loop.set_default_executor()`?",
+    "options": [
+      "To change the default executor used by `loop.run_in_executor()` (e.g., to a custom ThreadPoolExecutor)",
+      "To change the default event loop policy",
+      "To set the maximum number of active coroutines",
+      "To enable multi-core CPU scheduling for coroutines"
+    ],
+    "correctAnswer": "To change the default executor used by `loop.run_in_executor()` (e.g., to a custom ThreadPoolExecutor)",
+    "topic": "Executors",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "What happens if you invoke `future.set_result()` on a Future that already has a result or has been cancelled?",
+    "options": [
+      "It raises an `InvalidStateError` exception",
+      "It overwrites the previous result silently",
+      "It cancels the future automatically",
+      "It blocks until the previous result is consumed"
+    ],
+    "correctAnswer": "It raises an `InvalidStateError` exception",
+    "topic": "Futures",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Async Python",
+    "question": "How does `asyncio.CancelledError` propagate through nested `await` statements?",
+    "options": [
+      "It bubbles up through the call stack unless explicitly caught and suppressed",
+      "It is automatically caught by the event loop and ignored",
+      "It converts into a TimeoutError",
+      "It terminates the entire Python process"
+    ],
+    "correctAnswer": "It bubbles up through the call stack unless explicitly caught and suppressed",
+    "topic": "Cancellation",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

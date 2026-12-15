@@ -1,0 +1,1220 @@
+[
+  {
+    "skillName": "Semgrep",
+    "question": "What is Semgrep primarily used for?",
+    "options": [
+      "Static application security testing (SAST)",
+      "Dynamic application security testing (DAST)",
+      "Interactive application security testing (IAST)",
+      "Software composition analysis (SCA) only"
+    ],
+    "correctAnswer": "Static application security testing (SAST)",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which command-line option is used to run Semgrep?",
+    "options": [
+      "semgrep scan",
+      "semgrep run",
+      "semgrep check",
+      "semgrep test"
+    ],
+    "correctAnswer": "semgrep scan",
+    "topic": "CLI Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What language are Semgrep rules typically written in?",
+    "options": [
+      "YAML",
+      "JSON",
+      "XML",
+      "TOML"
+    ],
+    "correctAnswer": "YAML",
+    "topic": "Rule Syntax",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which metavariable prefix is standard in Semgrep patterns?",
+    "options": [
+      "$",
+      "#",
+      "@",
+      "%"
+    ],
+    "correctAnswer": "$",
+    "topic": "Metavariables",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you specify a specific rule file when running Semgrep?",
+    "options": [
+      "--config <path>",
+      "--rule <path>",
+      "-f <path>",
+      "--file <path>"
+    ],
+    "correctAnswer": "--config <path>",
+    "topic": "CLI Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does the ellipsis operator (...) represent in Semgrep patterns?",
+    "options": [
+      "Any sequence of arguments, statements, or characters",
+      "Only wildcard characters",
+      "A mandatory function call",
+      "A regular expression"
+    ],
+    "correctAnswer": "Any sequence of arguments, statements, or characters",
+    "topic": "Ellipsis Operator",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which flag is used to output Semgrep results in JSON format?",
+    "options": [
+      "--json",
+      "--format json",
+      "-j",
+      "--output-json"
+    ],
+    "correctAnswer": "--json",
+    "topic": "Output Formats",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which keyword defines the core pattern inside a Semgrep rule?",
+    "options": [
+      "pattern",
+      "match",
+      "search",
+      "rule"
+    ],
+    "correctAnswer": "pattern",
+    "topic": "Rule Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the name of the official, free online registry of Semgrep rules?",
+    "options": [
+      "Semgrep Registry",
+      "Semgrep Hub",
+      "Semgrep Store",
+      "Semgrep Bazaar"
+    ],
+    "correctAnswer": "Semgrep Registry",
+    "topic": "Registry",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which command is used to test Semgrep rules locally?",
+    "options": [
+      "semgrep test",
+      "semgrep verify",
+      "semgrep check-rule",
+      "semgrep validate"
+    ],
+    "correctAnswer": "semgrep test",
+    "topic": "Testing Rules",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which key in a Semgrep rule specifies the severity level of a finding?",
+    "options": [
+      "severity",
+      "level",
+      "priority",
+      "impact"
+    ],
+    "correctAnswer": "severity",
+    "topic": "Rule Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What are valid values for rule severity in Semgrep?",
+    "options": [
+      "INFO, WARNING, ERROR",
+      "LOW, MEDIUM, HIGH, CRITICAL",
+      "DEBUG, INFO, WARN, FATAL",
+      "1, 2, 3, 4, 5"
+    ],
+    "correctAnswer": "INFO, WARNING, ERROR",
+    "topic": "Rule Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you ignore a specific line of code from being scanned by Semgrep?",
+    "options": [
+      "# nosem",
+      "# ignore",
+      "// semgrep-ignore",
+      "/* nosem */"
+    ],
+    "correctAnswer": "# nosem",
+    "topic": "Ignoring Findings",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which flag allows you to run Semgrep quietly, showing only errors or findings?",
+    "options": [
+      "--quiet",
+      "--silent",
+      "-q",
+      "Both --quiet and -q"
+    ],
+    "correctAnswer": "Both --quiet and -q",
+    "topic": "CLI Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which key groups multiple rules together in a single YAML file?",
+    "options": [
+      "rules",
+      "group",
+      "set",
+      "collection"
+    ],
+    "correctAnswer": "rules",
+    "topic": "Rule Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the file extension typically used for Semgrep ignore files?",
+    "options": [
+      ".semgrepignore",
+      ".gitignore",
+      ".scanignore",
+      ".semgrepexclude"
+    ],
+    "correctAnswer": ".semgrepignore",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Can Semgrep scan files written in Python?",
+    "options": [
+      "Yes",
+      "No",
+      "Only with plugins",
+      "Only via transpilation"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Languages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which flag prints the version of Semgrep installed?",
+    "options": [
+      "--version",
+      "-v",
+      "version",
+      "--about"
+    ],
+    "correctAnswer": "--version",
+    "topic": "CLI Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does the 'languages' key specify in a Semgrep rule?",
+    "options": [
+      "The programming languages the rule applies to",
+      "The language the rule is written in",
+      "The natural language for error messages",
+      "The language of the user's OS"
+    ],
+    "correctAnswer": "The programming languages the rule applies to",
+    "topic": "Rule Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which of the following is a valid language identifier in Semgrep rules for JavaScript?",
+    "options": [
+      "js",
+      "javascript",
+      "node",
+      "ecma"
+    ],
+    "correctAnswer": "javascript",
+    "topic": "Languages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which option allows you to specify a custom message for a rule match?",
+    "options": [
+      "message",
+      "description",
+      "comment",
+      "output"
+    ],
+    "correctAnswer": "message",
+    "topic": "Rule Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the primary interface for managing Semgrep in the cloud?",
+    "options": [
+      "Semgrep App",
+      "Semgrep Cloud",
+      "Semgrep Console",
+      "Semgrep Portal"
+    ],
+    "correctAnswer": "Semgrep App",
+    "topic": "Semgrep Cloud",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which command logs you in to the Semgrep cloud service from the CLI?",
+    "options": [
+      "semgrep login",
+      "semgrep auth",
+      "semgrep signin",
+      "semgrep connect"
+    ],
+    "correctAnswer": "semgrep login",
+    "topic": "Semgrep Cloud",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the default configuration passed to `semgrep scan` if no config flag is provided?",
+    "options": [
+      "auto",
+      "p/default",
+      "p/security-audit",
+      "p/ci"
+    ],
+    "correctAnswer": "auto",
+    "topic": "CLI Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which key is used to provide a unique identifier for a Semgrep rule?",
+    "options": [
+      "id",
+      "name",
+      "slug",
+      "key"
+    ],
+    "correctAnswer": "id",
+    "topic": "Rule Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Can Semgrep scan Go source code?",
+    "options": [
+      "Yes",
+      "No",
+      "Only compiled binaries",
+      "Only using external parsers"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Languages",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which flag forces Semgrep to return a non-zero exit code if findings are discovered?",
+    "options": [
+      "--error",
+      "--fail-on-findings",
+      "--strict",
+      "--exit-code"
+    ],
+    "correctAnswer": "--error",
+    "topic": "CLI Usage",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the purpose of the `metadata` key in a Semgrep rule?",
+    "options": [
+      "To store arbitrary key-value pairs like CVE numbers, references, or categories",
+      "To configure execution speed",
+      "To specify target file paths",
+      "To define metavariables"
+    ],
+    "correctAnswer": "To store arbitrary key-value pairs like CVE numbers, references, or categories",
+    "topic": "Rule Metadata",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which operator would you use to match either pattern A or pattern B?",
+    "options": [
+      "pattern-either",
+      "pattern-or",
+      "pattern-any",
+      "pattern-choice"
+    ],
+    "correctAnswer": "pattern-either",
+    "topic": "Combinators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you exclude a specific pattern from matching inside a rule?",
+    "options": [
+      "pattern-not",
+      "pattern-exclude",
+      "pattern-avoid",
+      "pattern-except"
+    ],
+    "correctAnswer": "pattern-not",
+    "topic": "Combinators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the function of `pattern-inside`?",
+    "options": [
+      "Matches code that occurs within a specific enclosing scope or construct",
+      "Matches code strictly inside string literals",
+      "Matches only nested functions",
+      "Enforces regular expressions within blocks"
+    ],
+    "correctAnswer": "Matches code that occurs within a specific enclosing scope or construct",
+    "topic": "Combinators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How can you ensure a metavariable matches the exact same value across different parts of a pattern?",
+    "options": [
+      "Reuse the same metavariable name ($X)",
+      "Use metavariable comparison operators",
+      "Use regular expressions",
+      "It happens automatically for all variables"
+    ],
+    "correctAnswer": "Reuse the same metavariable name ($X)",
+    "topic": "Metavariables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does `metavariable-regex` allow you to do?",
+    "options": [
+      "Restrict a metavariable's matched content using regular expressions",
+      "Define global metavariables",
+      "Search for regex patterns without AST parsing",
+      "Transform matched metavariable text"
+    ],
+    "correctAnswer": "Restrict a metavariable's matched content using regular expressions",
+    "topic": "Metavariables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which key is used to check if a metavariable's value is equal to a specific string or another metavariable?",
+    "options": [
+      "metavariable-comparison",
+      "metavariable-equals",
+      "metavariable-match",
+      "metavariable-eval"
+    ],
+    "correctAnswer": "metavariable-comparison",
+    "topic": "Metavariables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is taint analysis in Semgrep used for?",
+    "options": [
+      "Tracking data flow from untrusted sources to sensitive sinks",
+      "Detecting hardcoded secrets",
+      "Measuring code coverage",
+      "Finding unused variables"
+    ],
+    "correctAnswer": "Tracking data flow from untrusted sources to sensitive sinks",
+    "topic": "Taint Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which key defines the entry points (untrusted inputs) in a Semgrep taint rule?",
+    "options": [
+      "pattern-sources",
+      "pattern-inputs",
+      "pattern-origins",
+      "pattern-sinks"
+    ],
+    "correctAnswer": "pattern-sources",
+    "topic": "Taint Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which key defines the sensitive functions or locations in a Semgrep taint rule?",
+    "options": [
+      "pattern-sinks",
+      "pattern-targets",
+      "pattern-destinations",
+      "pattern-endpoints"
+    ],
+    "correctAnswer": "pattern-sinks",
+    "topic": "Taint Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the purpose of `pattern-sanitizers` in taint analysis?",
+    "options": [
+      "To specify code patterns that cleanse or neutralize tainted data",
+      "To delete insecure code automatically",
+      "To clean up temporary scan files",
+      "To validate rule syntax"
+    ],
+    "correctAnswer": "To specify code patterns that cleanse or neutralize tainted data",
+    "topic": "Taint Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you match any function name while capturing it into a metavariable?",
+    "options": [
+      "$FUNC(...)",
+      "def $FUNC()",
+      "$X()",
+      "...$FUNC..."
+    ],
+    "correctAnswer": "$FUNC(...)",
+    "topic": "Metavariables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does the `focus-metavariable` key do?",
+    "options": [
+      "Highlights and reports only the specific AST node bound to that metavariable rather than the whole pattern",
+      "Filters out findings not matching the metavariable",
+      "Speeds up scanning by focusing on one variable",
+      "Deactivates other rules"
+    ],
+    "correctAnswer": "Highlights and reports only the specific AST node bound to that metavariable rather than the whole pattern",
+    "topic": "Metavariables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Can Semgrep rules match comments in source code?",
+    "options": [
+      "Yes, using specific comment matching syntax or regular expressions",
+      "No, comments are always stripped",
+      "Only in Python files",
+      "Only using external grep tools"
+    ],
+    "correctAnswer": "Yes, using specific comment matching syntax or regular expressions",
+    "topic": "Rule Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you specify multiple paths to include during a scan?",
+    "options": [
+      "Pass multiple paths as arguments to `semgrep scan`",
+      "Use `--include` multiple times or comma-separated",
+      "Both passing paths as arguments and using `--include`",
+      "You cannot include multiple paths"
+    ],
+    "correctAnswer": "Both passing paths as arguments and using `--include`",
+    "topic": "CLI Usage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does the `--dataflow-traces` flag provide in Semgrep output?",
+    "options": [
+      "The step-by-step path of data from source to sink in taint analysis",
+      "Memory usage statistics",
+      "AST generation traces",
+      "Network traffic logs"
+    ],
+    "correctAnswer": "The step-by-step path of data from source to sink in taint analysis",
+    "topic": "Taint Analysis",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does `pattern-not-inside` do?",
+    "options": [
+      "Ensures matched code does not occur inside the specified enclosing pattern",
+      "Excludes entire files",
+      "Ignores syntax errors",
+      "Matches code outside function scopes"
+    ],
+    "correctAnswer": "Ensures matched code does not occur inside the specified enclosing pattern",
+    "topic": "Combinators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How can you run Semgrep in CI/CD pipelines to block PRs on high-severity findings?",
+    "options": [
+      "Using `--error` or `--fail-on-findings` combined with CI integration",
+      "Using `semgrep ci`",
+      "Both are standard approaches",
+      "CI/CD integration is not supported"
+    ],
+    "correctAnswer": "Both are standard approaches",
+    "topic": "CI/CD Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the purpose of the `options: strict` or similar configurations in test files?",
+    "options": [
+      "To configure strict matching behavior in rule unit tests",
+      "To enforce strict typing in Python",
+      "To enable Pro features",
+      "To deny all PRs"
+    ],
+    "correctAnswer": "To configure strict matching behavior in rule unit tests",
+    "topic": "Testing Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you write a test case in Semgrep where a finding IS expected?",
+    "options": [
+      "Add a `# ruleid: <rule-id>` comment on the vulnerable line",
+      "Add a `# test: match` comment",
+      "Create a separate fail file",
+      "Mark it with `# expected`"
+    ],
+    "correctAnswer": "Add a `# ruleid: <rule-id>` comment on the vulnerable line",
+    "topic": "Testing Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you write a test case in Semgrep where a finding is NOT expected (i.e., safe code)?",
+    "options": [
+      "Add a `# ok: <rule-id>` comment on the safe line",
+      "Add `# safe`",
+      "Leave the line completely uncommented",
+      "Add `# ignore`"
+    ],
+    "correctAnswer": "Add a `# ok: <rule-id>` comment on the safe line",
+    "topic": "Testing Rules",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is `semgrep ci` designed to do?",
+    "options": [
+      "Perform optimized scans in CI environments, reporting only new findings relative to the base branch",
+      "Run tests across all cloud instances",
+      "Build Docker images",
+      "Generate CI configuration files"
+    ],
+    "correctAnswer": "Perform optimized scans in CI environments, reporting only new findings relative to the base branch",
+    "topic": "CI/CD Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which flag allows you to supply a custom output file for Semgrep results?",
+    "options": [
+      "--output <file>",
+      "-o <file>",
+      "Both --output <file> and -o <file>",
+      "--save <file>"
+    ],
+    "correctAnswer": "Both --output <file> and -o <file>",
+    "topic": "CLI Usage",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Can Semgrep analyze HTML or template files (like Jinja, JSX, or Vue)?",
+    "options": [
+      "Yes, many template and markup languages are supported",
+      "No, only backend programming languages",
+      "Only if converted to JSON first",
+      "Only using regex mode"
+    ],
+    "correctAnswer": "Yes, many template and markup languages are supported",
+    "topic": "Languages",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is `pattern-regex` used for in Semgrep?",
+    "options": [
+      "To fall back to raw regular expression matching across the source code",
+      "To filter metavariables",
+      "To optimize AST traversal",
+      "To validate YAML syntax"
+    ],
+    "correctAnswer": "To fall back to raw regular expression matching across the source code",
+    "topic": "Rule Syntax",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How does Semgrep handle code formatting (whitespace, indentation) in structural patterns?",
+    "options": [
+      "It is largely ignored because Semgrep parses code into an AST",
+      "It must match the source code character for character",
+      "It causes syntax errors in rules",
+      "It requires explicit whitespace operators"
+    ],
+    "correctAnswer": "It is largely ignored because Semgrep parses code into an AST",
+    "topic": "AST Parsing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the purpose of the `fix` key in a Semgrep rule?",
+    "options": [
+      "To provide an automated code remediation suggestion or autofix string",
+      "To automatically fix rule YAML errors",
+      "To repair corrupted source files",
+      "To update Semgrep dependencies"
+    ],
+    "correctAnswer": "To provide an automated code remediation suggestion or autofix string",
+    "topic": "Autofix",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Which CLI flag applies automated fixes suggested by rules directly to files?",
+    "options": [
+      "--autofix",
+      "--fix",
+      "--apply-fixes",
+      "--repair"
+    ],
+    "correctAnswer": "--autofix",
+    "topic": "Autofix",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What happens if you combine `pattern-either` with `pattern-not` incorrectly?",
+    "options": [
+      "Semgrep evaluates the logical combination according to rule syntax precedence, potentially leading to unexpected match sets if not structured properly",
+      "Semgrep throws a fatal compilation error",
+      "Semgrep ignores the rule",
+      "Semgrep crashes"
+    ],
+    "correctAnswer": "Semgrep evaluates the logical combination according to rule syntax precedence, potentially leading to unexpected match sets if not structured properly",
+    "topic": "Combinators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How can you suppress a Semgrep finding globally across a project without modifying source code files?",
+    "options": [
+      "Using a `.semgrepignore` file or security policy configuration in Semgrep App",
+      "By deleting the rule file",
+      "Using `--suppress` CLI flag",
+      "It is not possible"
+    ],
+    "correctAnswer": "Using a `.semgrepignore` file or security policy configuration in Semgrep App",
+    "topic": "Ignoring Findings",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Explain how Semgrep's structural matching parses expressions like `foo(1, 2)` when matched against `foo(...)`.",
+    "options": [
+      "`...` matches any argument list, so `foo(1, 2)` matches successfully",
+      "`...` causes a syntax error in function calls",
+      "`...` only matches zero arguments",
+      "`...` matches exact arguments only"
+    ],
+    "correctAnswer": "`...` matches any argument list, so `foo(1, 2)` matches successfully",
+    "topic": "Ellipsis Operator",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "In Semgrep taint analysis, what is the behavior of `pattern-propagators`?",
+    "options": [
+      "They define custom functions that pass taint from inputs to outputs (e.g., wrapper functions)",
+      "They stop taint propagation completely",
+      "They act as database sinks",
+      "They generate automatic test cases"
+    ],
+    "correctAnswer": "They define custom functions that pass taint from inputs to outputs (e.g., wrapper functions)",
+    "topic": "Taint Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you write a Semgrep pattern that matches any method call on any object where the method name is `execute`?",
+    "options": [
+      "$OBJ.execute(...)",
+      "execute(...)",
+      "$OBJ->execute(...)",
+      "Any object method call cannot be matched without knowing the class name"
+    ],
+    "correctAnswer": "$OBJ.execute(...)",
+    "topic": "Metavariables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the exact mechanism by which Semgrep achieves language-agnostic pattern matching?",
+    "options": [
+      "It parses source code into a standardized intermediate representation called tree-sitter ASTs",
+      "It converts all code to Python ASTs",
+      "It compiles code to WebAssembly before scanning",
+      "It uses universal regular expression engines"
+    ],
+    "correctAnswer": "It parses source code into a standardized intermediate representation called tree-sitter ASTs",
+    "topic": "AST Parsing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "When using `metavariable-comparison`, how do you evaluate if integer metavariable `$VAL` is greater than 10?",
+    "options": [
+      "comparison: $VAL > 10",
+      "formula: int($VAL) > 10",
+      "metavariable: $VAL\ncomparison: $VAL > 10",
+      "eval: '$VAL > 10'"
+    ],
+    "correctAnswer": "metavariable: $VAL\ncomparison: $VAL > 10",
+    "topic": "Metavariables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "Can Semgrep track taint across multiple files out-of-the-box using the Open Source (OSS) engine?",
+    "options": [
+      "No, interfile taint analysis requires Semgrep Pro Engine",
+      "Yes, fully supported in OSS",
+      "Only for Python and JavaScript",
+      "Yes, if `--cross-file` flag is passed to OSS"
+    ],
+    "correctAnswer": "No, interfile taint analysis requires Semgrep Pro Engine",
+    "topic": "Semgrep Pro",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How can you match a variable number of array elements or dictionary keys using Semgrep ellipsis?",
+    "options": [
+      "Using `[...]` or `{...}` with ellipsis inside collection literals",
+      "Ellipsis only works in function arguments, not collections",
+      "Using `array[...]` syntax",
+      "Using regex ranges"
+    ],
+    "correctAnswer": "Using `[...]` or `{...}` with ellipsis inside collection literals",
+    "topic": "Ellipsis Operator",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does the `constants` or constant propagation feature do in advanced Semgrep scans?",
+    "options": [
+      "It tracks local constant values to evaluate expressions statically (e.g., knowing `x = 1; y = x + 1` means `y = 2`)",
+      "It enforces constant naming conventions",
+      "It removes unused constants",
+      "It caches scan results"
+    ],
+    "correctAnswer": "It tracks local constant values to evaluate expressions statically (e.g., knowing `x = 1; y = x + 1` means `y = 2`)",
+    "topic": "Advanced Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you construct a rule that matches statements appearing sequentially one after another in a block?",
+    "options": [
+      "Using `pattern-inside` with multiple statements separated by `...`",
+      "Using `pattern-chain` or sequential patterns within a `pattern:` block",
+      "Sequential matching is not supported",
+      "Using `pattern-sequence` or standard statement ordering in AST blocks"
+    ],
+    "correctAnswer": "Using `pattern-sequence` or standard statement ordering in AST blocks",
+    "topic": "Combinators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the behavior of `...` when placed inside a parameter list vs inside a block of statements?",
+    "options": [
+      "In parameters it matches zero or more arguments; in blocks it matches zero or more statements",
+      "They behave identically",
+      "In blocks it matches characters; in parameters it matches types",
+      "In parameters it causes errors"
+    ],
+    "correctAnswer": "In parameters it matches zero or more arguments; in blocks it matches zero or more statements",
+    "topic": "Ellipsis Operator",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you handle polymorphic method calls or interface implementations in object-oriented languages with Semgrep?",
+    "options": [
+      "Use Pro engine interfile analysis or write patterns covering common method implementations using `pattern-either`",
+      "Semgrep automatically resolves all polymorphism in OSS",
+      "Polymorphism cannot be analyzed",
+      "Use type-inference comments"
+    ],
+    "correctAnswer": "Use Pro engine interfile analysis or write patterns covering common method implementations using `pattern-either`",
+    "topic": "Semgrep Pro",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the function of `metavariable-pattern`?",
+    "options": [
+      "To run a nested Semgrep pattern match against the text or AST bound to a specific metavariable",
+      "To match regex on metavariables",
+      "To replace metavariables with new values",
+      "To define new metavariables"
+    ],
+    "correctAnswer": "To run a nested Semgrep pattern match against the text or AST bound to a specific metavariable",
+    "topic": "Metavariables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "In a taint-mode rule, what happens if a source matches but is immediately passed through a sanitizer before reaching any sink?",
+    "options": [
+      "The taint is neutralized, and no finding is reported for that flow path",
+      "A finding is still reported with low severity",
+      "Semgrep throws a sanitization exception",
+      "The source is blacklisted"
+    ],
+    "correctAnswer": "The taint is neutralized, and no finding is reported for that flow path",
+    "topic": "Taint Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How can you restrict a Semgrep rule to match only within test files (e.g., files containing `test` in their path)?",
+    "options": [
+      "Using the `paths` key with `include` or `exclude` patterns in the rule definition",
+      "Using `--test-files` CLI flag",
+      "Adding `# test-only` comment",
+      "It is impossible via rule definitions"
+    ],
+    "correctAnswer": "Using the `paths` key with `include` or `exclude` patterns in the rule definition",
+    "topic": "Rule Structure",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the role of `pathexpr` or path filtering in advanced Semgrep configurations?",
+    "options": [
+      "Filtering scanned files based on complex directory structures and naming conventions",
+      "Matching file paths using regular expressions in code",
+      "Routing scan output to specific directories",
+      "Optimizing memory allocation per file path"
+    ],
+    "correctAnswer": "Filtering scanned files based on complex directory structures and naming conventions",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How does Semgrep handle macros or preprocessor directives in languages like C/C++?",
+    "options": [
+      "Semgrep parses code pre-expansion or handles macro syntax via tree-sitter grammars configured for C preprocessing",
+      "Semgrep expands all macros automatically before parsing",
+      "Semgrep ignores C/C++ macros completely",
+      "Semgrep requires GCC to preprocess files first"
+    ],
+    "correctAnswer": "Semgrep parses code pre-expansion or handles macro syntax via tree-sitter grammars configured for C preprocessing",
+    "topic": "Languages",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the exact syntax for matching a dynamic property lookup on an object in JavaScript, like `obj[prop]`?",
+    "options": [
+      "$OBJ[$PROP]",
+      "$OBJ.{ $PROP }",
+      "$OBJ -> $PROP",
+      "$OBJ.$PROP"
+    ],
+    "correctAnswer": "$OBJ[$PROP]",
+    "topic": "Metavariables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How can you use `metavariable-comparison` to check if a string metavariable `$STR` does not contain a specific substring?",
+    "options": [
+      "python: '$SUB' not in '$STR'",
+      "comparison: '$SUB' in $STR == false",
+      "regex: !/$SUB/",
+      "match: not-contains"
+    ],
+    "correctAnswer": "python: '$SUB' not in '$STR'",
+    "topic": "Metavariables",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the purpose of `options: { tap: true }` or similar advanced test runner configurations?",
+    "options": [
+      "To output test results in Test Anything Protocol (TAP) format",
+      "To tap into network calls during scans",
+      "To enable tap gestures in mobile app scanning",
+      "To trace AST nodes"
+    ],
+    "correctAnswer": "To output test results in Test Anything Protocol (TAP) format",
+    "topic": "Testing Rules",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "When writing an autofix string, how do you reference a captured metavariable named `$NAME`?",
+    "options": [
+      "$NAME",
+      "{{NAME}}",
+      "%NAME%",
+      "#{NAME}"
+    ],
+    "correctAnswer": "$NAME",
+    "topic": "Autofix",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How does Semgrep's engine parse incomplete or syntactically invalid code snippets during a scan?",
+    "options": [
+      "Tree-sitter provides error-tolerant parsing, allowing Semgrep to parse as much of the AST as possible",
+      "Semgrep fails and terminates the scan immediately",
+      "Semgrep falls back to pure regex for the entire file",
+      "Semgrep skips the file entirely without reporting anything"
+    ],
+    "correctAnswer": "Tree-sitter provides error-tolerant parsing, allowing Semgrep to parse as much of the AST as possible",
+    "topic": "AST Parsing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is `pattern-not-regex` used for?",
+    "options": [
+      "Excluding matches where the matched code text matches a specific regular expression",
+      "Matching code that is not a regex",
+      "Disabling regex mode",
+      "Inverting file exclusions"
+    ],
+    "correctAnswer": "Excluding matches where the matched code text matches a specific regular expression",
+    "topic": "Rule Syntax",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you specify that a taint source should only be active within a specific function scope?",
+    "options": [
+      "Combine `pattern-sources` with `pattern-inside` or scope-limiting combinators",
+      "Use `source-scope` key",
+      "Sources are always global",
+      "Use `function-source` key"
+    ],
+    "correctAnswer": "Combine `pattern-sources` with `pattern-inside` or scope-limiting combinators",
+    "topic": "Taint Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the function of the `--time` or timing flags in Semgrep CLI?",
+    "options": [
+      "To print performance breakdown and execution time per rule or file",
+      "To set a timeout for the scan",
+      "To schedule recurring scans",
+      "To measure network latency"
+    ],
+    "correctAnswer": "To print performance breakdown and execution time per rule or file",
+    "topic": "CLI Usage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How does Semgrep handle type information in dynamically typed languages like Python or JavaScript?",
+    "options": [
+      "It relies primarily on structural AST matching, though Pro engine adds advanced type inference",
+      "It requires explicit type annotations everywhere",
+      "It cannot parse dynamic languages",
+      "It executes the code to determine types"
+    ],
+    "correctAnswer": "It relies primarily on structural AST matching, though Pro engine adds advanced type inference",
+    "topic": "AST Parsing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What does the `by-side-effect` or similar taint propagation mechanism allow in advanced taint rules?",
+    "options": [
+      "Tracking taint transferred when an object is modified in place or via side effects in function calls",
+      "Tracking side effects in unit tests",
+      "Generating side effect logs",
+      "Executing asynchronous taint checks"
+    ],
+    "correctAnswer": "Tracking taint transferred when an object is modified in place or via side effects in function calls",
+    "topic": "Taint Analysis",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you match any number of statements inside a loop body using Semgrep?",
+    "options": [
+      "while (...) { ... }",
+      "while (...) { $STMT }",
+      "while (...) { STATEMENT[...] }",
+      "Loops cannot be matched with ellipsis"
+    ],
+    "correctAnswer": "while (...) { ... }",
+    "topic": "Ellipsis Operator",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "What is the significance of the `namespace` key in advanced Semgrep rule metadata or registry management?",
+    "options": [
+      "To categorize rules by author, organization, or origin (e.g., `p/` or corporate namespaces)",
+      "To define XML namespaces",
+      "To manage Kubernetes namespaces during container scans",
+      "To isolate Python namespaces"
+    ],
+    "correctAnswer": "To categorize rules by author, organization, or origin (e.g., `p/` or corporate namespaces)",
+    "topic": "Registry",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "When debugging a complex rule that returns unexpected matches, which flag prints the internal AST representation of the code?",
+    "options": [
+      "--debug or `--ast`",
+      "--print-ast",
+      "--dump-ast",
+      "--show-tree"
+    ],
+    "correctAnswer": "--debug or `--ast`",
+    "topic": "CLI Usage",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Semgrep",
+    "question": "How do you write a pattern to match a try-catch block in Java or JavaScript where the exception variable is captured?",
+    "options": [
+      "try { ... } catch ($EX) { ... }",
+      "try { ... } catch (...) { $EX }",
+      "try($EX) { ... }",
+      "try-catch cannot be matched"
+    ],
+    "correctAnswer": "try { ... } catch ($EX) { ... }",
+    "topic": "Rule Syntax",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

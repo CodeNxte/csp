@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Celery",
+    "question": "What is Celery primarily used for in Python applications?",
+    "options": [
+      "Database management",
+      "Asynchronous task queue / job queue",
+      "Frontend UI rendering",
+      "CSS preprocessing"
+    ],
+    "correctAnswer": "Asynchronous task queue / job queue",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which of the following is commonly used as a message broker for Celery?",
+    "options": [
+      "Redis",
+      "SQLite",
+      "HTML",
+      "Pandas"
+    ],
+    "correctAnswer": "Redis",
+    "topic": "Brokers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How do you define a task in Celery?",
+    "options": [
+      "Using the @app.task decorator",
+      "Using the def task() keyword",
+      "Using class Task implements Celery",
+      "Using @celery.register"
+    ],
+    "correctAnswer": "Using the @app.task decorator",
+    "topic": "Tasks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which method is used to execute a Celery task asynchronously?",
+    "options": [
+      "run()",
+      "delay()",
+      "execute()",
+      "trigger()"
+    ],
+    "correctAnswer": "delay()",
+    "topic": "Task Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the name of the command-line utility used to start a Celery worker?",
+    "options": [
+      "celery worker",
+      "python -m celery",
+      "celery-server",
+      "run-celery"
+    ],
+    "correctAnswer": "celery worker",
+    "topic": "CLI",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which message broker is also very commonly paired with Celery besides Redis?",
+    "options": [
+      "RabbitMQ",
+      "Apache Kafka",
+      "Oracle DB",
+      "Microsoft Access"
+    ],
+    "correctAnswer": "RabbitMQ",
+    "topic": "Brokers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What Python object represents the main Celery application instance?",
+    "options": [
+      "Celery",
+      "QueueManager",
+      "WorkerNode",
+      "BrokerClient"
+    ],
+    "correctAnswer": "Celery",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which method allows you to pass explicit keyword arguments to a Celery task when calling it?",
+    "options": [
+      "apply_async()",
+      "send_now()",
+      "call_task()",
+      "invoke()"
+    ],
+    "correctAnswer": "apply_async()",
+    "topic": "Task Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the return type of calling .delay() on a Celery task?",
+    "options": [
+      "AsyncResult",
+      "TaskThread",
+      "FutureObject",
+      "HttpResponse"
+    ],
+    "correctAnswer": "AsyncResult",
+    "topic": "Results",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How can you check if a Celery task has completed execution?",
+    "options": [
+      "result.ready()",
+      "result.is_done()",
+      "result.check()",
+      "result.finished()"
+    ],
+    "correctAnswer": "result.ready()",
+    "topic": "Results",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which configuration setting specifies the broker URL in Celery?",
+    "options": [
+      "broker_url",
+      "celery_broker",
+      "message_broker",
+      "redis_url"
+    ],
+    "correctAnswer": "broker_url",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which configuration setting specifies the result backend in Celery?",
+    "options": [
+      "result_backend",
+      "backend_url",
+      "celery_results",
+      "storage_backend"
+    ],
+    "correctAnswer": "result_backend",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How do you retrieve the return value of a completed Celery task?",
+    "options": [
+      "result.get()",
+      "result.value()",
+      "result.fetch()",
+      "result.retrieve()"
+    ],
+    "correctAnswer": "result.get()",
+    "topic": "Results",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What does the Celery Beat scheduler handle?",
+    "options": [
+      "Periodic tasks",
+      "Worker health checks",
+      "Database migrations",
+      "HTTP routing"
+    ],
+    "correctAnswer": "Periodic tasks",
+    "topic": "Periodic Tasks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which serialization format is Celery's default for serializing task payloads in modern versions?",
+    "options": [
+      "json",
+      "pickle",
+      "xml",
+      "yaml"
+    ],
+    "correctAnswer": "json",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How can you execute a task after a countdown of 10 seconds?",
+    "options": [
+      "task.apply_async(countdown=10)",
+      "task.delay(10)",
+      "task.sleep(10)",
+      "task.apply_async(delay=10)"
+    ],
+    "correctAnswer": "task.apply_async(countdown=10)",
+    "topic": "Task Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the purpose of the Celery canvas primitive 'chord'?",
+    "options": [
+      "A group of tasks with a callback executed when all are finished",
+      "Executing tasks sequentially one by one",
+      "Splitting a task into map-reduce chunks",
+      "Retrying a task indefinitely"
+    ],
+    "correctAnswer": "A group of tasks with a callback executed when all are finished",
+    "topic": "Canvas",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which Celery canvas primitive allows you to chain tasks together so the output of one becomes the input of the next?",
+    "options": [
+      "chain",
+      "group",
+      "chord",
+      "map"
+    ],
+    "correctAnswer": "chain",
+    "topic": "Canvas",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How do you configure Celery to automatically retry a task when an exception occurs?",
+    "options": [
+      "Using the autoretry_for parameter in @app.task",
+      "Using try-except loops inside the worker",
+      "Setting auto_retry=True in broker config",
+      "Using the @retry decorator"
+    ],
+    "correctAnswer": "Using the autoretry_for parameter in @app.task",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What does the Celery canvas primitive 'group' do?",
+    "options": [
+      "Executes a set of tasks in parallel",
+      "Groups logs by worker ID",
+      "Creates a queue cluster",
+      "Batches messages into a single broker packet"
+    ],
+    "correctAnswer": "Executes a set of tasks in parallel",
+    "topic": "Canvas",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How can you access the current task's request context (like task ID or retry count) inside a task function?",
+    "options": [
+      "self.request",
+      "celery.current_request",
+      "task.context",
+      "current_task.req"
+    ],
+    "correctAnswer": "self.request",
+    "topic": "Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the recommended approach for configuring Celery in a large Django project?",
+    "options": [
+      "Define a celery.py module next to wsgi.py/asgi.py and load app in __init__.py",
+      "Put all configs in settings.py directly without a celery.py file",
+      "Use a separate microservice for Django-Celery integration",
+      "Run Celery exclusively via management commands"
+    ],
+    "correctAnswer": "Define a celery.py module next to wsgi.py/asgi.py and load app in __init__.py",
+    "topic": "Django Integration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which command starts the Celery Beat periodic task scheduler alongside a worker?",
+    "options": [
+      "celery -A proj worker -B",
+      "celery beat --worker",
+      "celery-scheduler start",
+      "celery -A proj run --beat"
+    ],
+    "correctAnswer": "celery -A proj worker -B",
+    "topic": "Periodic Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How do you specify a custom queue for a specific task when calling it?",
+    "options": [
+      "task.apply_async(queue='special_queue')",
+      "task.delay(queue='special_queue')",
+      "task.queue('special_queue')",
+      "task.route('special_queue')"
+    ],
+    "correctAnswer": "task.apply_async(queue='special_queue')",
+    "topic": "Routing",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the purpose of task rate limiting in Celery (e.g., rate_limit='100/m')?",
+    "options": [
+      "To restrict the number of task executions per time unit",
+      "To limit network bandwidth usage",
+      "To throttle Redis memory consumption",
+      "To restrict the number of worker threads"
+    ],
+    "correctAnswer": "To restrict the number of task executions per time unit",
+    "topic": "Rate Limiting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which parameter in task definition enables task binding, allowing access to the task instance via 'self'?",
+    "options": [
+      "bind=True",
+      "pass_self=True",
+      "track_started=True",
+      "self=True"
+    ],
+    "correctAnswer": "bind=True",
+    "topic": "Tasks",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How do you purge all waiting messages from all configured Celery queues via the CLI?",
+    "options": [
+      "celery -A proj purge",
+      "celery -A proj clear-queues",
+      "celery worker --flush",
+      "celery -A proj delete-all"
+    ],
+    "correctAnswer": "celery -A proj purge",
+    "topic": "CLI",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the function of the 'ignore_result=True' task option?",
+    "options": [
+      "Prevents storing task return values in the backend, saving resources",
+      "Ignores exceptions raised inside the task",
+      "Stops workers from logging task completion",
+      "Disables task execution timeouts"
+    ],
+    "correctAnswer": "Prevents storing task return values in the backend, saving resources",
+    "topic": "Results",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How can you gracefully shut down a Celery worker from the CLI?",
+    "options": [
+      "Send a TERM signal (kill -TERM <pid>)",
+      "Send a KILL signal (kill -9 <pid>)",
+      "Run celery worker --stop",
+      "Press Ctrl+Alt+Del in the worker terminal"
+    ],
+    "correctAnswer": "Send a TERM signal (kill -TERM <pid>)",
+    "topic": "Workers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Which Celery setting controls the maximum number of tasks a worker can execute before it is replaced by a fresh child process (useful for mitigating memory leaks)?",
+    "options": [
+      "worker_max_tasks_per_child",
+      "worker_process_lifetime",
+      "max_tasks_per_worker",
+      "celery_max_memory_tasks"
+    ],
+    "correctAnswer": "worker_max_tasks_per_child",
+    "topic": "Workers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How can you implement a custom Celery task base class that overrides the 'on_failure' handler?",
+    "options": [
+      "Inherit from celery.Task and override on_failure(self, exc, task_id, args, kwargs, einfo)",
+      "Inherit from celery.Worker and override handle_error()",
+      "Use the @app.error decorator on a separate function",
+      "Register a signal handler via @task_failure.connect"
+    ],
+    "correctAnswer": "Inherit from celery.Task and override on_failure(self, exc, task_id, args, kwargs, einfo)",
+    "topic": "Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "When using Redis as a result backend, what mechanism does Celery use to notify clients when a task result is ready?",
+    "options": [
+      "Redis Pub/Sub channels",
+      "Redis sorted sets polling",
+      "Redis transactions (MULTI/EXEC)",
+      "Redis blocking list pops (BRPOPLPUSH)"
+    ],
+    "correctAnswer": "Redis Pub/Sub channels",
+    "topic": "Results",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the primary architectural difference between Celery's prefork pool and eventlet/gevent concurrency pools?",
+    "options": [
+      "Prefork uses multiprocessing (separate OS processes), while eventlet/gevent use cooperative green threads (coroutines)",
+      "Prefork is single-threaded, while eventlet is multi-threaded",
+      "Eventlet utilizes GPU acceleration while prefork is CPU-bound",
+      "Prefork requires RabbitMQ, eventlet requires Redis"
+    ],
+    "correctAnswer": "Prefork uses multiprocessing (separate OS processes), while eventlet/gevent use cooperative green threads (coroutines)",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How does Celery's late acknowledgment setting ('task_acks_late = True') affect task reliability?",
+    "options": [
+      "Tasks are acknowledged by the worker after execution finishes rather than before, ensuring redelivery if the worker crashes mid-task",
+      "Tasks are acknowledged before execution, reducing broker overhead at the risk of message loss",
+      "Tasks are delayed until network congestion clears",
+      "Tasks are queued until the result backend confirms receipt"
+    ],
+    "correctAnswer": "Tasks are acknowledged by the worker after execution finishes rather than before, ensuring redelivery if the worker crashes mid-task",
+    "topic": "Reliability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What happens if you use the 'pickle' serializer in Celery without proper security measures?",
+    "options": [
+      "Remote Code Execution (RCE) vulnerabilities if untrusted payloads are deserialized",
+      "Memory leaks in the broker",
+      "Incompatibility with Redis backends",
+      "Automatic database corruption"
+    ],
+    "correctAnswer": "Remote Code Execution (RCE) vulnerabilities if untrusted payloads are deserialized",
+    "topic": "Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How can you implement task deduplication or idempotency in Celery using task IDs?",
+    "options": [
+      "Pass a deterministic task_id via apply_async(task_id=...) and catch duplicate task exceptions or handle backend state",
+      "Set task_deduplicate=True in app config",
+      "Use the celery-dedup extension package",
+      "Celery automatically prevents duplicate tasks in queues"
+    ],
+    "correctAnswer": "Pass a deterministic task_id via apply_async(task_id=...) and catch duplicate task exceptions or handle backend state",
+    "topic": "Tasks",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How do you configure dynamic task routing in Celery using 'task_routes'?",
+    "options": [
+      "By defining a dictionary or custom router class mapping task name patterns to specific queues/exchanges",
+      "By using environment variables only",
+      "By writing custom C extensions for the broker",
+      "By tagging tasks with routing decorators"
+    ],
+    "correctAnswer": "By defining a dictionary or custom router class mapping task name patterns to specific queues/exchanges",
+    "topic": "Routing",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the function of Celery signals like 'task_prerun' and 'task_postrun'?",
+    "options": [
+      "They allow connecting custom callback receivers to execute code around the lifecycle of task execution",
+      "They trigger broker reconnection attempts",
+      "They manage worker process scaling",
+      "They profile CPU performance of tasks"
+    ],
+    "correctAnswer": "They allow connecting custom callback receivers to execute code around the lifecycle of task execution",
+    "topic": "Signals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "Why might tasks get stuck in the 'RETRY' state indefinitely if not configured correctly?",
+    "options": [
+      "When a task raises an exception and retries without a maximum retry limit or exponential backoff exhaustion",
+      "When the Redis broker runs out of disk space",
+      "When result_backend is set to None",
+      "When workers are started with the --concurrency=1 flag"
+    ],
+    "correctAnswer": "When a task raises an exception and retries without a maximum retry limit or exponential backoff exhaustion",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the purpose of the 'task_reject_on_worker_lost' setting?",
+    "options": [
+      "Requeues a task if the worker process executing it abruptly dies or disconnects (e.g., OOM killed)",
+      "Rejects tasks from unauthorized brokers",
+      "Discards tasks that take longer than the soft time limit",
+      "Forces workers to drop dropped connections"
+    ],
+    "correctAnswer": "Requeues a task if the worker process executing it abruptly dies or disconnects (e.g., OOM killed)",
+    "topic": "Reliability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How does Celery's SoftTimeLimitExceeded exception differ from HardTimeLimitExceeded?",
+    "options": [
+      "SoftTimeLimitExceeded can be caught inside the task to perform cleanup before termination, whereas HardTimeLimitExceeded kills the worker process instantly",
+      "SoftTimeLimitExceeded is raised on the broker, HardTimeLimitExceeded on the backend",
+      "SoftTimeLimitExceeded pauses the task, HardTimeLimitExceeded cancels it",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "SoftTimeLimitExceeded can be caught inside the task to perform cleanup before termination, whereas HardTimeLimitExceeded kills the worker process instantly",
+    "topic": "Time Limits",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is the underlying protocol used by Celery when communicating with AMQP-compliant brokers like RabbitMQ?",
+    "options": [
+      "AMQP (Advanced Message Queuing Protocol)",
+      "HTTP/2",
+      "gRPC",
+      "WebSockets"
+    ],
+    "correctAnswer": "AMQP (Advanced Message Queuing Protocol)",
+    "topic": "Brokers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How can you inspect active workers, registered tasks, and active queues programmatically in Python?",
+    "options": [
+      "Using app.control.inspect()",
+      "Using celery.WorkerInspector()",
+      "Querying the broker REST API directly",
+      "Using app.get_cluster_status()"
+    ],
+    "correctAnswer": "Using app.control.inspect()",
+    "topic": "Inspection",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "What is a major limitation of using Redis as a Celery broker compared to RabbitMQ in terms of routing?",
+    "options": [
+      "Redis lacks native complex exchange types (like topic or fanout exchanges), requiring Celery to emulate them using Redis keys and pub/sub",
+      "Redis does not support persistence",
+      "Redis cannot handle JSON payloads",
+      "Redis limits task payloads to 1 kilobyte"
+    ],
+    "correctAnswer": "Redis lacks native complex exchange types (like topic or fanout exchanges), requiring Celery to emulate them using Redis keys and pub/sub",
+    "topic": "Brokers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Celery",
+    "question": "How do you implement a custom task serializer in Celery?",
+    "options": [
+      "Register it usingk kombu.serialization.register() with encoder and decoder functions",
+      "Subclass celery.serializer.BaseSerializer",
+      "Pass a custom class directly to serializer='my_format'",
+      "Define serializer methods in celeryconfig.py"
+    ],
+    "correctAnswer": "Register it usingk kombu.serialization.register() with encoder and decoder functions",
+    "topic": "Serialization",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

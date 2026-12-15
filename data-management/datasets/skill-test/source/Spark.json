@@ -1,0 +1,1934 @@
+[
+  {
+    "skillName": "Spark",
+    "question": "What is the primary abstraction in Apache Spark?",
+    "options": [
+      "Dataset",
+      "RDD",
+      "DataFrame",
+      "Table"
+    ],
+    "correctAnswer": "RDD",
+    "topic": "Core Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which of the following is not a core component of Spark ecosystem?",
+    "options": [
+      "Spark SQL",
+      "Spark Streaming",
+      "Spark GraphX",
+      "Spark Database"
+    ],
+    "correctAnswer": "Spark Database",
+    "topic": "Ecosystem",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What does RDD stand for in Apache Spark?",
+    "options": [
+      "Resilient Distributed Dataset",
+      "Rapid Distributed Data",
+      "Reliable Dynamic Dataset",
+      "Reusable Data Distribution"
+    ],
+    "correctAnswer": "Resilient Distributed Dataset",
+    "topic": "Core Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which operation triggers the execution of Spark transformations?",
+    "options": [
+      "Transformation",
+      "Action",
+      "Loading",
+      "Compilation"
+    ],
+    "correctAnswer": "Action",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which of the following is an example of a Spark transformation?",
+    "options": [
+      "count()",
+      "collect()",
+      "map()",
+      "saveAsTextFile()"
+    ],
+    "correctAnswer": "map()",
+    "topic": "Transformations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which of the following is an example of a Spark action?",
+    "options": [
+      "filter()",
+      "reduce()",
+      "flatMap()",
+      "distinct()"
+    ],
+    "correctAnswer": "reduce()",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the entry point for programming Spark with the Dataset and DataFrame API?",
+    "options": [
+      "SparkContext",
+      "SQLContext",
+      "SparkSession",
+      "HiveContext"
+    ],
+    "correctAnswer": "SparkSession",
+    "topic": "SparkSession",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the traditional entry point for low-level Spark RDD API?",
+    "options": [
+      "SparkContext",
+      "SparkSession",
+      "DataFrameContext",
+      "RDDContext"
+    ],
+    "correctAnswer": "SparkContext",
+    "topic": "SparkContext",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Are Spark RDDs immutable or mutable?",
+    "options": [
+      "Mutable",
+      "Immutable",
+      "Both",
+      "Depends on configuration"
+    ],
+    "correctAnswer": "Immutable",
+    "topic": "Core Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which language was Apache Spark originally written in?",
+    "options": [
+      "Python",
+      "Java",
+      "Scala",
+      "C++"
+    ],
+    "correctAnswer": "Scala",
+    "topic": "General",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the default file format when reading data using Spark SQL without specifying a format?",
+    "options": [
+      "CSV",
+      "JSON",
+      "Parquet",
+      "ORC"
+    ],
+    "correctAnswer": "Parquet",
+    "topic": "Spark SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which method is used to read a CSV file into a Spark DataFrame?",
+    "options": [
+      "spark.read.csv()",
+      "spark.csv()",
+      "spark.load.csv()",
+      "spark.open.csv()"
+    ],
+    "correctAnswer": "spark.read.csv()",
+    "topic": "Spark SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which method displays the first few rows of a DataFrame in a tabular format?",
+    "options": [
+      "print()",
+      "show()",
+      "display()",
+      "head()"
+    ],
+    "correctAnswer": "show()",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which method prints the schema of a DataFrame?",
+    "options": [
+      "printSchema()",
+      "showSchema()",
+      "describe()",
+      "schema()"
+    ],
+    "correctAnswer": "printSchema()",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the name of the feature that optimizes physical query plans in Spark SQL?",
+    "options": [
+      "Catalyst Optimizer",
+      "Tungsten Engine",
+      "Garbage Collector",
+      "Execution Planner"
+    ],
+    "correctAnswer": "Catalyst Optimizer",
+    "topic": "Spark SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which project aims to improve memory and CPU efficiency for Spark backend processing?",
+    "options": [
+      "Project Tungsten",
+      "Project Catalyst",
+      "Project Sparkle",
+      "Project Memcached"
+    ],
+    "correctAnswer": "Project Tungsten",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What does DAG stand for in the context of Spark execution?",
+    "options": [
+      "Distributed Action Graph",
+      "Directed Acyclic Graph",
+      "Direct Access Generator",
+      "Dynamic Application Group"
+    ],
+    "correctAnswer": "Directed Acyclic Graph",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which cluster manager is bundled directly with Apache Spark for standalone deployments?",
+    "options": [
+      "YARN",
+      "Mesos",
+      "Standalone Cluster Manager",
+      "Kubernetes"
+    ],
+    "correctAnswer": "Standalone Cluster Manager",
+    "topic": "Cluster Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Can Apache Spark run on Apache Hadoop YARN?",
+    "options": [
+      "Yes",
+      "No",
+      "Only with plugins",
+      "Only on Windows"
+    ],
+    "correctAnswer": "Yes",
+    "topic": "Cluster Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which command-line tool is used to interactively run Spark in Scala?",
+    "options": [
+      "spark-shell",
+      "pyspark",
+      "spark-submit",
+      "spark-sql"
+    ],
+    "correctAnswer": "spark-shell",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which command-line tool is used to interactively run Spark in Python?",
+    "options": [
+      "spark-shell",
+      "pyspark",
+      "python-spark",
+      "spark-python"
+    ],
+    "correctAnswer": "pyspark",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What script is used to submit a compiled Spark application to a cluster?",
+    "options": [
+      "spark-run",
+      "spark-submit",
+      "submit-spark",
+      "run-app"
+    ],
+    "correctAnswer": "spark-submit",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the primary advantage of Spark over traditional Hadoop MapReduce?",
+    "options": [
+      "In-memory processing",
+      "Disk-only processing",
+      "Slower execution",
+      "Higher hardware cost"
+    ],
+    "correctAnswer": "In-memory processing",
+    "topic": "General",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which component handles fault tolerance in RDDs?",
+    "options": [
+      "Lineage graph",
+      "Disk backups",
+      "Manual restarts",
+      "Replication factor of 3"
+    ],
+    "correctAnswer": "Lineage graph",
+    "topic": "Fault Tolerance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which transformation is used to remove duplicate rows from a DataFrame?",
+    "options": [
+      "unique()",
+      "distinct()",
+      "dropDuplicates()",
+      "filterDuplicates()"
+    ],
+    "correctAnswer": "dropDuplicates()",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How do you select a specific column from a Spark DataFrame named 'df'?",
+    "options": [
+      "df.col(\"name\")",
+      "df[\"name\"]",
+      "df.column(\"name\")",
+      "df.select(\"name\")"
+    ],
+    "correctAnswer": "df[\"name\"]",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the name of Spark's machine learning library?",
+    "options": [
+      "MLlib",
+      "SparkML",
+      "Scikit-Spark",
+      "Apache-ML"
+    ],
+    "correctAnswer": "MLlib",
+    "topic": "MLlib",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which API in Spark MLlib is built on top of DataFrames?",
+    "options": [
+      "RDD-based API",
+      "DataFrame-based API (spark.ml)",
+      "GraphX API",
+      "Stream API"
+    ],
+    "correctAnswer": "DataFrame-based API (spark.ml)",
+    "topic": "MLlib",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the purpose of Spark Streaming?",
+    "options": [
+      "Real-time stream processing",
+      "Static batch processing",
+      "Video streaming only",
+      "Web server hosting"
+    ],
+    "correctAnswer": "Real-time stream processing",
+    "topic": "Spark Streaming",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does Spark Streaming process live data streams fundamentally?",
+    "options": [
+      "As continuous micro-batches",
+      "As single continuous streams",
+      "Using disk queues",
+      "By blocking threads"
+    ],
+    "correctAnswer": "As continuous micro-batches",
+    "topic": "Spark Streaming",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which method is used to write a DataFrame to a parquet file?",
+    "options": [
+      "df.write.parquet(\"path\")",
+      "df.save.parquet(\"path\")",
+      "df.toParquet(\"path\")",
+      "df.parquet(\"path\")"
+    ],
+    "correctAnswer": "df.write.parquet(\"path\")",
+    "topic": "Spark SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the web UI port default for a Spark application driver?",
+    "options": [
+      "4040",
+      "8080",
+      "50070",
+      "9000"
+    ],
+    "correctAnswer": "4040",
+    "topic": "Monitoring",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which keyword is used to register a DataFrame as a temporary SQL view in Spark?",
+    "options": [
+      "createOrReplaceTempView",
+      "createTempTable",
+      "registerView",
+      "asView"
+    ],
+    "correctAnswer": "createOrReplaceTempView",
+    "topic": "Spark SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which function is used to aggregate data in DataFrames with group-by?",
+    "options": [
+      "groupBy()",
+      "aggregate()",
+      "foldBy()",
+      "clusterBy()"
+    ],
+    "correctAnswer": "groupBy()",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the extension of the main programming interface for Spark structured streaming?",
+    "options": [
+      "Dataset / DataFrame",
+      "RDD",
+      "DStream",
+      "Graph"
+    ],
+    "correctAnswer": "Dataset / DataFrame",
+    "topic": "Structured Streaming",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which Spark SQL function returns the current timestamp?",
+    "options": [
+      "now()",
+      "current_timestamp()",
+      "getCurrentTime()",
+      "sysdate()"
+    ],
+    "correctAnswer": "current_timestamp()",
+    "topic": "Spark SQL",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which method fills missing or null values in a DataFrame?",
+    "options": [
+      "fill()",
+      "na.fill()",
+      "replaceNull()",
+      "dropNull()"
+    ],
+    "correctAnswer": "na.fill()",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What does a Spark Worker node manage?",
+    "options": [
+      "Executors",
+      "Drivers",
+      "Catalyst Optimizer",
+      "Cluster Master"
+    ],
+    "correctAnswer": "Executors",
+    "topic": "Cluster Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the process called when data is redistributed across different nodes in Spark?",
+    "options": [
+      "Shuffle",
+      "Broadcast",
+      "Spill",
+      "Cache"
+    ],
+    "correctAnswer": "Shuffle",
+    "topic": "Performance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which method is used to persist an RDD or DataFrame in memory?",
+    "options": [
+      "cache()",
+      "hold()",
+      "store()",
+      "keep()"
+    ],
+    "correctAnswer": "cache()",
+    "topic": "Caching",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which transformation returns elements satisfying a condition?",
+    "options": [
+      "filter()",
+      "map()",
+      "reduce()",
+      "collect()"
+    ],
+    "correctAnswer": "filter()",
+    "topic": "Transformations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which action retrieves all elements of a dataset from worker nodes to the driver node?",
+    "options": [
+      "collect()",
+      "fetchAll()",
+      "pull()",
+      "gather()"
+    ],
+    "correctAnswer": "collect()",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which format is a row-oriented format commonly integrated with Spark?",
+    "options": [
+      "CSV",
+      "Parquet",
+      "ORC",
+      "Avro"
+    ],
+    "correctAnswer": "CSV",
+    "topic": "Data Sources",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What company originally created Apache Spark?",
+    "options": [
+      "Databricks",
+      "Apache Software Foundation",
+      "Google",
+      "Yahoo"
+    ],
+    "correctAnswer": "Databricks",
+    "topic": "General",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which library in Spark is used for graph processing?",
+    "options": [
+      "GraphX",
+      "GraphFrames",
+      "NetworkX",
+      "SparkGraph"
+    ],
+    "correctAnswer": "GraphX",
+    "topic": "GraphX",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which method can be used to rename a column in a Spark DataFrame?",
+    "options": [
+      "withColumnRenamed()",
+      "renameColumn()",
+      "changeName()",
+      "alterColumn()"
+    ],
+    "correctAnswer": "withColumnRenamed()",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the Spark DataFrame method to add a new column or replace an existing one?",
+    "options": [
+      "withColumn()",
+      "addColumn()",
+      "insertColumn()",
+      "updateColumn()"
+    ],
+    "correctAnswer": "withColumn()",
+    "topic": "DataFrames",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which Spark action returns the number of elements in the dataset?",
+    "options": [
+      "count()",
+      "size()",
+      "length()",
+      "number()"
+    ],
+    "correctAnswer": "count()",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which action returns the first element of a dataset?",
+    "options": [
+      "first()",
+      "head()",
+      "top1()",
+      "beginning()"
+    ],
+    "correctAnswer": "first()",
+    "topic": "Actions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the primary role of the Spark Driver?",
+    "options": [
+      "Running the main function and creating SparkSession",
+      "Storing data blocks permanently",
+      "Managing physical hardware power",
+      "Executing map tasks exclusively"
+    ],
+    "correctAnswer": "Running the main function and creating SparkSession",
+    "topic": "Architecture",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What determines the boundary between different stages in a Spark DAG?",
+    "options": [
+      "Wide transformations (shuffle)",
+      "Narrow transformations",
+      "Actions",
+      "Cache calls"
+    ],
+    "correctAnswer": "Wide transformations (shuffle)",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which of the following is a narrow transformation?",
+    "options": [
+      "map()",
+      "groupByKey()",
+      "reduceByKey()",
+      "join()"
+    ],
+    "correctAnswer": "map()",
+    "topic": "Transformations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which of the following is a wide transformation?",
+    "options": [
+      "filter()",
+      "union()",
+      "groupBy()",
+      "sample()"
+    ],
+    "correctAnswer": "groupBy()",
+    "topic": "Transformations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is broadcast join in Spark optimized for?",
+    "options": [
+      "Joining a very small DataFrame with a large DataFrame",
+      "Joining two massive tables",
+      "Full outer joins on datasets of equal size",
+      "Cross joins without conditions"
+    ],
+    "correctAnswer": "Joining a very small DataFrame with a large DataFrame",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the default storage level when calling `cache()` on a DataFrame?",
+    "options": [
+      "MEMORY_AND_DISK",
+      "MEMORY_ONLY",
+      "MEMORY_ONLY_SER",
+      "DISK_ONLY"
+    ],
+    "correctAnswer": "MEMORY_AND_DISK",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the default storage level when calling `cache()` on an RDD?",
+    "options": [
+      "MEMORY_ONLY",
+      "MEMORY_AND_DISK",
+      "MEMORY_ONLY_SER",
+      "DISK_ONLY"
+    ],
+    "correctAnswer": "MEMORY_ONLY",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What happens when an RDD is unpersisted?",
+    "options": [
+      "It is removed from executor memory and disk storage",
+      "Its lineage is deleted permanently",
+      "It is written to HDFS",
+      "The SparkContext shuts down"
+    ],
+    "correctAnswer": "It is removed from executor memory and disk storage",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is data skew in Spark?",
+    "options": [
+      "Uneven distribution of data across partitions causing some tasks to take much longer",
+      "Corrupted parquet files",
+      "Missing header rows in CSV files",
+      "Type mismatch errors in DataFrame columns"
+    ],
+    "correctAnswer": "Uneven distribution of data across partitions causing some tasks to take much longer",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How can you resolve or mitigate data skew during a join operation?",
+    "options": [
+      "Salting the join keys",
+      "Increasing the executor memory limit only",
+      "Using cache() everywhere",
+      "Disabling Catalyst optimizer"
+    ],
+    "correctAnswer": "Salting the join keys",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the purpose of the `coalesce()` method?",
+    "options": [
+      "Decrease the number of partitions without a full shuffle",
+      "Increase the number of partitions with a full shuffle",
+      "Combine two separate DataFrames",
+      "Remove nulls from a dataset"
+    ],
+    "correctAnswer": "Decrease the number of partitions without a full shuffle",
+    "topic": "Partitions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does `repartition()` differ from `coalesce()`?",
+    "options": [
+      "repartition() performs a full shuffle and can increase or decrease partitions; coalesce() avoids shuffle and only decreases partitions",
+      "repartition() only decreases partitions without shuffling",
+      "coalesce() performs a full shuffle",
+      "There is no difference between them"
+    ],
+    "correctAnswer": "repartition() performs a full shuffle and can increase or decrease partitions; coalesce() avoids shuffle and only decreases partitions",
+    "topic": "Partitions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is a Spark Executor?",
+    "options": [
+      "A process launched on a worker node that runs tasks and keeps data in memory/disk",
+      "The master process that schedules cluster jobs",
+      "A tool for debugging syntax errors",
+      "A database connector interface"
+    ],
+    "correctAnswer": "A process launched on a worker node that runs tasks and keeps data in memory/disk",
+    "topic": "Architecture",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the role of the Catalyst Optimizer's logical plan phase?",
+    "options": [
+      "Analyzing and transforming abstract syntax trees into logical query plans",
+      "Generating physical bytecode instructions",
+      "Allocating network sockets",
+      "Managing garbage collection on executors"
+    ],
+    "correctAnswer": "Analyzing and transforming abstract syntax trees into logical query plans",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which feature allows Spark SQL to generate efficient bytecode at runtime for expression evaluation?",
+    "options": [
+      "Whole-Stage Code Generation",
+      "Just-In-Time Compilation",
+      "Garbage Collection Tuning",
+      "Dynamic Partition Pruning"
+    ],
+    "correctAnswer": "Whole-Stage Code Generation",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is Dynamic Partition Pruning (DPP) in Spark SQL?",
+    "options": [
+      "Skipping reading unnecessary partitions of a table at runtime based on filter conditions from a join",
+      "Manually deleting old folders from HDFS",
+      "Dropping null columns automatically",
+      "Compressing partition files on disk"
+    ],
+    "correctAnswer": "Skipping reading unnecessary partitions of a table at runtime based on filter conditions from a join",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which of the following describes a Spark accumulator?",
+    "options": [
+      "A variable that can only be added through an associative and commutative operation, used for counters or sums",
+      "A cache storage level for RDDs",
+      "An optimizer rule for sorting rows",
+      "A streaming window handler"
+    ],
+    "correctAnswer": "A variable that can only be added through an associative and commutative operation, used for counters or sums",
+    "topic": "Shared Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is a Spark broadcast variable used for?",
+    "options": [
+      "Efficiently sharing a large read-only variable across all worker nodes once instead of sending it with every task",
+      "Broadcasting metrics to external monitoring tools",
+      "Publishing streaming messages to Kafka",
+      "Streaming data live over HTTP"
+    ],
+    "correctAnswer": "Efficiently sharing a large read-only variable across all worker nodes once instead of sending it with every task",
+    "topic": "Shared Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Can executors modify the value of a broadcast variable during task execution?",
+    "options": [
+      "No, broadcast variables are read-only on workers",
+      "Yes, modifications are sent back to the driver automatically",
+      "Yes, but only in local mode",
+      "Only if it is wrapped in an accumulator"
+    ],
+    "correctAnswer": "No, broadcast variables are read-only on workers",
+    "topic": "Shared Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Can worker tasks read the current value of an accumulator during execution?",
+    "options": [
+      "No, tasks can only add to accumulators; only the driver can read their value",
+      "Yes, tasks can read and write to accumulators freely",
+      "Yes, via the SparkContext interface inside the task",
+      "Only when checkpoints are enabled"
+    ],
+    "correctAnswer": "No, tasks can only add to accumulators; only the driver can read their value",
+    "topic": "Shared Variables",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is checkpointing in Apache Spark?",
+    "options": [
+      "Saving an RDD or DataFrame to reliable storage (like HDFS) and truncating its lineage graph",
+      "Saving application logs to disk",
+      "Creating a temporary view in memory",
+      "Backing up the Spark driver process memory"
+    ],
+    "correctAnswer": "Saving an RDD or DataFrame to reliable storage (like HDFS) and truncating its lineage graph",
+    "topic": "Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does checkpointing differ from caching?",
+    "options": [
+      "Checkpointing removes lineage and saves to stable storage; caching keeps lineage and stores in memory/disk temporarily",
+      "Caching removes lineage permanently",
+      "Checkpointing is always faster than caching",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "Checkpointing removes lineage and saves to stable storage; caching keeps lineage and stores in memory/disk temporarily",
+    "topic": "Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the function of a Spark Shuffle Service?",
+    "options": [
+      "Allows executors to fetch shuffle files even if the executor that produced them has finished or died",
+      "Optimizes SQL join ordering",
+      "Distributes jars across worker nodes",
+      "Monitors cluster CPU usage"
+    ],
+    "correctAnswer": "Allows executors to fetch shuffle files even if the executor that produced them has finished or died",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the default serializer used in Spark for performance improvement over Java serialization?",
+    "options": [
+      "Kryo Serializer",
+      "JSON Serializer",
+      "Avro Serializer",
+      "Protobuf Serializer"
+    ],
+    "correctAnswer": "Kryo Serializer",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "In Spark Structured Streaming, what are output modes?",
+    "options": [
+      "Rules defining how data is written to the external sink (Append, Complete, Update)",
+      "Modes to configure network buffer size",
+      "Logging verbosity levels",
+      "Formats like CSV or Parquet"
+    ],
+    "correctAnswer": "Rules defining how data is written to the external sink (Append, Complete, Update)",
+    "topic": "Structured Streaming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is watermarking in Spark Structured Streaming?",
+    "options": [
+      "A mechanism to handle late data by specifying how long to wait for late-arriving events",
+      "Adding visual logos to output files",
+      "Tracking memory usage of streaming micro-batches",
+      "Encrypting streaming data packets"
+    ],
+    "correctAnswer": "A mechanism to handle late data by specifying how long to wait for late-arriving events",
+    "topic": "Structured Streaming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is a windowed aggregation in Spark Structured Streaming?",
+    "options": [
+      "Aggregating streaming data over sliding or tumbling time intervals",
+      "Displaying streaming logs in a graphical window",
+      "Opening multiple database connections",
+      "Limiting the number of output rows per batch"
+    ],
+    "correctAnswer": "Aggregating streaming data over sliding or tumbling time intervals",
+    "topic": "Structured Streaming",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which join type is performed by default when calling `df1.join(df2)` in Spark SQL without specifying the join type?",
+    "options": [
+      "Inner Join",
+      "Left Outer Join",
+      "Cross Join",
+      "Full Outer Join"
+    ],
+    "correctAnswer": "Inner Join",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What happens in a Spark application if an executor is lost due to a node failure?",
+    "options": [
+      "Spark re-runs the tasks that were running on that executor using the RDD lineage graph",
+      "The entire application crashes immediately with no recovery",
+      "Data is permanently lost with no fallback",
+      "The driver takes over all executor tasks"
+    ],
+    "correctAnswer": "Spark re-runs the tasks that were running on that executor using the RDD lineage graph",
+    "topic": "Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is spark.sql.shuffle.partitions used for?",
+    "options": [
+      "Defines the default number of partitions to use when shuffling data for joins and aggregations",
+      "Controls the number of input files read from disk",
+      "Sets the maximum executor memory limit",
+      "Defines the number of driver threads"
+    ],
+    "correctAnswer": "Defines the default number of partitions to use when shuffling data for joins and aggregations",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the default value of spark.sql.shuffle.partitions?",
+    "options": [
+      "200",
+      "10",
+      "1000",
+      "64"
+    ],
+    "correctAnswer": "200",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How can you read a partitioned parquet dataset in Spark effectively?",
+    "options": [
+      "Spark automatically discovers partitions based on directory folder structure (e.g., key=value)",
+      "You must explicitly list every partition file path",
+      "Partitioned datasets cannot be read in Spark",
+      "You must use RDD flatMap instead"
+    ],
+    "correctAnswer": "Spark automatically discovers partitions based on directory folder structure (e.g., key=value)",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is predicate pushdown in Spark SQL?",
+    "options": [
+      "Pushing filter conditions down to the data source storage layer to minimize data read into Spark",
+      "Pushing aggregation functions to the driver node",
+      "Moving joins to the end of a query plan",
+      "Executing actions before transformations"
+    ],
+    "correctAnswer": "Pushing filter conditions down to the data source storage layer to minimize data read into Spark",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is column pruning in Spark SQL?",
+    "options": [
+      "Reading only the columns required by the query from the underlying data source",
+      "Deleting columns with null values",
+      "Dropping duplicate columns after a join",
+      "Renaming columns automatically"
+    ],
+    "correctAnswer": "Reading only the columns required by the query from the underlying data source",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the difference between `cache()` and `persist()`?",
+    "options": [
+      "`cache()` is a shorthand for `persist()` with default storage level MEMORY_AND_DISK (for DataFrames) or MEMORY_ONLY (for RDDs); `persist()` allows custom storage level specification",
+      "`persist()` only stores data on disk",
+      "`cache()` is deprecated",
+      "There is no difference at all"
+    ],
+    "correctAnswer": "`cache()` is a shorthand for `persist()` with default storage level MEMORY_AND_DISK (for DataFrames) or MEMORY_ONLY (for RDDs); `persist()` allows custom storage level specification",
+    "topic": "Caching",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is an Apache Spark Job?",
+    "options": [
+      "A sequence of transformations triggered by a Spark action",
+      "A single line of code in the spark shell",
+      "An entire Spark cluster lifecycle",
+      "A single task assigned to an executor"
+    ],
+    "correctAnswer": "A sequence of transformations triggered by a Spark action",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is a Spark Stage?",
+    "options": [
+      "A physical subdivision of a Spark job consisting of tasks that can be executed in parallel without a shuffle",
+      "An entire Spark application run",
+      "A file format used by Spark SQL",
+      "A type of cluster manager deployment"
+    ],
+    "correctAnswer": "A physical subdivision of a Spark job consisting of tasks that can be executed in parallel without a shuffle",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is a Spark Task?",
+    "options": [
+      "The smallest unit of work sent to a single executor partition",
+      "An entire Spark job",
+      "A collection of multiple DAG stages",
+      "A worker node process"
+    ],
+    "correctAnswer": "The smallest unit of work sent to a single executor partition",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the function of User-Defined Functions (UDFs) in Spark SQL?",
+    "options": [
+      "Allows custom transformation logic written in Python or Scala to be applied to DataFrame columns",
+      "Optimizes physical execution plans automatically",
+      "Connects Spark to external SQL databases",
+      "Manages cluster security credentials"
+    ],
+    "correctAnswer": "Allows custom transformation logic written in Python or Scala to be applied to DataFrame columns",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Why can Python UDFs be slower than native Spark SQL built-in functions?",
+    "options": [
+      "Because of serialization overhead and inter-process communication between JVM and Python worker processes",
+      "Python UDFs run on the driver node only",
+      "Python code is interpreted without any bytecode",
+      "Built-in functions do not process data"
+    ],
+    "correctAnswer": "Because of serialization overhead and inter-process communication between JVM and Python worker processes",
+    "topic": "Spark SQL",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What are Pandas UDFs (Vectorized UDFs) in PySpark?",
+    "options": [
+      "UDFs built on Apache Arrow that allow vectorized data transfer between JVM and Python for high performance",
+      "UDFs that only run on pandas DataFrames on the local driver",
+      "Functions to convert Spark DataFrames to Pandas DataFrames using collect()",
+      "A replacement for Spark SQL engine"
+    ],
+    "correctAnswer": "UDFs built on Apache Arrow that allow vectorized data transfer between JVM and Python for high performance",
+    "topic": "PySpark",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What role does Apache Arrow play in PySpark?",
+    "options": [
+      "In-memory columnar data format that speeds up data transfer between JVM and Python processes",
+      "A distributed storage system like HDFS",
+      "A cluster resource manager",
+      "A machine learning algorithm library"
+    ],
+    "correctAnswer": "In-memory columnar data format that speeds up data transfer between JVM and Python processes",
+    "topic": "PySpark",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is speculative execution in Apache Spark?",
+    "options": [
+      "Detecting slow-running tasks and relaunching backup tasks on other nodes to finish faster",
+      "Predicting future memory usage of executors",
+      "Optimizing SQL query plans before execution",
+      "Guessing schema types of CSV files automatically"
+    ],
+    "correctAnswer": "Detecting slow-running tasks and relaunching backup tasks on other nodes to finish faster",
+    "topic": "Performance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does Spark handle fault tolerance for lineage graphs when an executor crashes?",
+    "options": [
+      "It recomputes the lost partitions of the RDD by re-running the exact lineage chain from the original data source",
+      "It restores the exact memory bytes from a central backup server",
+      "It halts execution and throws an unrecoverable exception",
+      "It ignores the missing data partitions"
+    ],
+    "correctAnswer": "It recomputes the lost partitions of the RDD by re-running the exact lineage chain from the original data source",
+    "topic": "Fault Tolerance",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the difference between cluster mode and client mode in spark-submit?",
+    "options": [
+      "In cluster mode, the driver runs on a cluster worker node; in client mode, the driver runs on the machine where spark-submit was invoked",
+      "In cluster mode, executors run on local machine",
+      "Client mode does not support workers",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "In cluster mode, the driver runs on a cluster worker node; in client mode, the driver runs on the machine where spark-submit was invoked",
+    "topic": "Cluster Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does Catalyst Optimizer perform constant folding?",
+    "options": [
+      "Evaluating constant expressions at compile/optimization time rather than at runtime for every row",
+      "Folding data partitions into smaller files",
+      "Removing unused columns from physical plans",
+      "Compressing JVM heap memory"
+    ],
+    "correctAnswer": "Evaluating constant expressions at compile/optimization time rather than at runtime for every row",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is Tungsten's memory management model (Off-heap memory management)?",
+    "options": [
+      "Managing memory explicitly in serialized binary format outside the Java garbage collector heap to avoid GC pauses and reduce overhead",
+      "Using operating system swap space exclusively",
+      "Storing all data in relational SQL databases",
+      "Disabling JVM garbage collection entirely"
+    ],
+    "correctAnswer": "Managing memory explicitly in serialized binary format outside the Java garbage collector heap to avoid GC pauses and reduce overhead",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What causes a `java.lang.OutOfMemoryError: Java heap space` error in a Spark Driver?",
+    "options": [
+      "Collecting too much data to the driver using actions like `collect()` or `take()`",
+      "Running too many transformations in a narrow dependency chain",
+      "Using Kryo serialization instead of Java serialization",
+      "Setting spark.sql.shuffle.partitions too high"
+    ],
+    "correctAnswer": "Collecting too much data to the driver using actions like `collect()` or `take()`",
+    "topic": "Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Under what condition does Spark automatically select a Broadcast Hash Join instead of a Sort-Merge Join?",
+    "options": [
+      "When the estimated size of one relation is less than `spark.sql.autoBroadcastJoinThreshold`",
+      "When both tables have the exact same number of partitions",
+      "When there are no filter conditions in the query",
+      "When AQE (Adaptive Query Execution) is disabled"
+    ],
+    "correctAnswer": "When the estimated size of one relation is less than `spark.sql.autoBroadcastJoinThreshold`",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is Adaptive Query Execution (AQE) in Spark 3?",
+    "options": [
+      "An optimization framework that re-optimizes query plans at runtime based on precise statistics collected during shuffle phases",
+      "A machine learning model to predict cluster failure",
+      "A dynamic scaling tool for Kubernetes pods",
+      "An automated garbage collection tuner"
+    ],
+    "correctAnswer": "An optimization framework that re-optimizes query plans at runtime based on precise statistics collected during shuffle phases",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Which three key optimizations are enabled by default in Spark AQE?",
+    "options": [
+      "Coalescing shuffle partitions, converting sort-merge joins to broadcast joins, and dynamically handling skew joins",
+      "Constant folding, predicate pushdown, and column pruning",
+      "Kryo serialization, off-heap memory, and garbage collection tuning",
+      "Caching, checkpointing, and broadcasting"
+    ],
+    "correctAnswer": "Coalescing shuffle partitions, converting sort-merge joins to broadcast joins, and dynamically handling skew joins",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does AQE dynamically handle skew joins?",
+    "options": [
+      "By splitting skewed partitions into smaller sub-partitions and replicating the corresponding rows from the non-skewed side",
+      "By dropping rows that appear too frequently",
+      "By switching from sort-merge join to broadcast join automatically regardless of size",
+      "By caching the entire dataset on disk"
+    ],
+    "correctAnswer": "By splitting skewed partitions into smaller sub-partitions and replicating the corresponding rows from the non-skewed side",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the internal mechanism of Spark's Tungsten tungsten-sorted memory format (unsafe row)?",
+    "options": [
+      "Binary data representation aligned in memory allowing field access without full object deserialization",
+      "Storing data in compressed XML format",
+      "Converting all columns to string representations",
+      "Using standard Java objects for every record"
+    ],
+    "correctAnswer": "Binary data representation aligned in memory allowing field access without full object deserialization",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is cache thrashing in Spark memory management?",
+    "options": [
+      "When cached blocks constantly get evicted from memory to disk and reloaded because memory is oversubscribed",
+      "When shuffle files are deleted prematurely",
+      "When executor threads deadlock waiting for locks",
+      "When the driver runs out of file descriptors"
+    ],
+    "correctAnswer": "When cached blocks constantly get evicted from memory to disk and reloaded because memory is oversubscribed",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How is Spark Memory split within an executor heap under Unified Memory Manager?",
+    "options": [
+      "Storage memory and Execution memory share a unified region where boundaries are dynamic and can borrow from each other",
+      "Memory is strictly divided 50% for storage and 50% for execution with no borrowing",
+      "Memory is allocated entirely for the JVM garbage collector",
+      "Storage memory is fixed and execution memory is unlimited"
+    ],
+    "correctAnswer": "Storage memory and Execution memory share a unified region where boundaries are dynamic and can borrow from each other",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What happens when Execution memory needs more space and Storage memory occupies it in the Unified Memory Manager?",
+    "options": [
+      "Execution memory can evict blocks from Storage memory if Storage memory exceeds its idle threshold",
+      "Execution memory throws an OutOfMemoryError immediately",
+      "Storage blocks are written to the driver node",
+      "Execution tasks are paused indefinitely"
+    ],
+    "correctAnswer": "Execution memory can evict blocks from Storage memory if Storage memory exceeds its idle threshold",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is a shuffle spill (spill to disk) in Spark?",
+    "options": [
+      "When intermediate shuffle or aggregation data exceeds available executor memory and is written out to local disk blocks",
+      "When shuffle partitions are transmitted over the network twice",
+      "When the driver node runs out of swap space",
+      "When parquet files become corrupted during write"
+    ],
+    "correctAnswer": "When intermediate shuffle or aggregation data exceeds available executor memory and is written out to local disk blocks",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Why does shuffle spilling degrade Spark application performance?",
+    "options": [
+      "Because disk I/O operations and subsequent deserialization/sorting overhead are significantly slower than in-memory processing",
+      "Because it causes the driver to crash",
+      "Because it invalidates all cached RDD lineages",
+      "Because network bandwidth is fully saturated by disk reads"
+    ],
+    "correctAnswer": "Because disk I/O operations and subsequent deserialization/sorting overhead are significantly slower than in-memory processing",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is map-side spill versus reduce-side spill in Spark shuffle?",
+    "options": [
+      "Map-side spill occurs when map output buffers exceed memory before writing; reduce-side spill occurs when aggregating/merging shuffle inputs exceeds memory",
+      "Map-side spill happens on the driver; reduce-side spill happens on executors",
+      "There is no distinction between map and reduce spills in Spark",
+      "Map-side spill only affects parquet reads"
+    ],
+    "correctAnswer": "Map-side spill occurs when map output buffers exceed memory before writing; reduce-side spill occurs when aggregating/merging shuffle inputs exceeds memory",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the purpose of `spark.sql.files.maxPartitionBytes`?",
+    "options": [
+      "Controls the maximum number of bytes to pack into a single partition when reading files",
+      "Sets the maximum size of a shuffle partition file",
+      "Limits the maximum executor memory allocation",
+      "Controls driver heap size limits"
+    ],
+    "correctAnswer": "Controls the maximum number of bytes to pack into a single partition when reading files",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does Spark handle schema evolution when reading partitioned Parquet files?",
+    "options": [
+      "By automatically merging schemas across different partition files when `spark.sql.parquet.mergeSchema` is set to true",
+      "By failing the query if any schema mismatch occurs",
+      "By dropping columns that do not match the first file",
+      "By converting all mismatched columns to string"
+    ],
+    "correctAnswer": "By automatically merging schemas across different partition files when `spark.sql.parquet.mergeSchema` is set to true",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the architectural difference between Spark's legacy DStream API and Structured Streaming?",
+    "options": [
+      "DStream processes time-based micro-batches of RDDs; Structured Streaming processes continuous micro-batches using Catalyst-optimized DataFrames/Datasets with event-time support",
+      "DStream runs entirely on the driver",
+      "Structured Streaming does not support fault tolerance",
+      "DStream uses the Catalyst optimizer while Structured Streaming does not"
+    ],
+    "correctAnswer": "DStream processes time-based micro-batches of RDDs; Structured Streaming processes continuous micro-batches using Catalyst-optimized DataFrames/Datasets with event-time support",
+    "topic": "Spark Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is state management in Spark Structured Streaming?",
+    "options": [
+      "Maintaining intermediate aggregation state across micro-batches using state stores (like HDFS or RocksDB) for stateful operations like mapGroupsWithState",
+      "Storing checkpoints on the local driver disk only",
+      "Caching streaming DataFrames in executor memory without persistence",
+      "Managing JDBC connection pools"
+    ],
+    "correctAnswer": "Maintaining intermediate aggregation state across micro-batches using state stores (like HDFS or RocksDB) for stateful operations like mapGroupsWithState",
+    "topic": "Spark Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the role of the RocksDB state store provider in Spark Structured Streaming?",
+    "options": [
+      "Offloading large state data from JVM heap memory to local SSD/disk storage to prevent JVM OutOfMemory errors in stateful streaming queries",
+      "Replacing Kafka as the primary message broker",
+      "Optimizing SQL query join plans",
+      "Managing shuffle partitions"
+    ],
+    "correctAnswer": "Offloading large state data from JVM heap memory to local SSD/disk storage to prevent JVM OutOfMemory errors in stateful streaming queries",
+    "topic": "Spark Streaming",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the exact execution flow when a Spark action is called on an RDD?",
+    "options": [
+      "SparkContext builds a DAG, DAGScheduler divides DAG into Stages and Tasks, TaskScheduler schedules tasks on executors via Cluster Manager",
+      "Executors create the DAG and send it to the driver",
+      "Cluster manager compiles the RDD code into machine binaries",
+      "Data is immediately written to disk without transformations"
+    ],
+    "correctAnswer": "SparkContext builds a DAG, DAGScheduler divides DAG into Stages and Tasks, TaskScheduler schedules tasks on executors via Cluster Manager",
+    "topic": "Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is a pipelining optimization in Spark's execution engine?",
+    "options": [
+      "Executing narrow transformations (like map and filter) in a single task iteration without writing intermediate results to memory or disk",
+      "Running multiple Spark jobs concurrently on separate clusters",
+      "Streaming data over network sockets in pipelines",
+      "Compressing log files in real-time"
+    ],
+    "correctAnswer": "Executing narrow transformations (like map and filter) in a single task iteration without writing intermediate results to memory or disk",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does `mapPartitions()` differ from `map()` in RDD API?",
+    "options": [
+      "`mapPartitions()` applies a function to an entire partition iterator at once, whereas `map()` applies a function element-by-element",
+      "`mapPartitions()` triggers an immediate action",
+      "`mapPartitions()` only works on DataFrames",
+      "There is no difference in performance"
+    ],
+    "correctAnswer": "`mapPartitions()` applies a function to an entire partition iterator at once, whereas `map()` applies a function element-by-element",
+    "topic": "RDD API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "When should you prefer `mapPartitions()` over `map()`?",
+    "options": [
+      "When initialization overhead per partition (e.g., opening a database connection or loading a machine learning model) is high and should be done once per partition",
+      "When you want to avoid shufflings",
+      "When working exclusively with Spark SQL DataFrames",
+      "When memory is unlimited"
+    ],
+    "correctAnswer": "When initialization overhead per partition (e.g., opening a database connection or loading a machine learning model) is high and should be done once per partition",
+    "topic": "RDD API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the root cause of a `FetchFailedException` in Spark execution logs?",
+    "options": [
+      "An executor failed to fetch shuffle block data from a remote executor because the remote executor or node died/lost its shuffle files",
+      "A network timeout when reading a local CSV file",
+      "A syntax error in a SQL query string",
+      "A type mismatch in a DataFrame column assignment"
+    ],
+    "correctAnswer": "An executor failed to fetch shuffle block data from a remote executor because the remote executor or node died/lost its shuffle files",
+    "topic": "Troubleshooting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does Spark handle a `FetchFailedException` internally?",
+    "options": [
+      "The TaskScheduler catches it, marks the previous stage/task as failed, and re-runs the producing stage to regenerate the lost shuffle blocks",
+      "The entire Spark application terminates with a fatal exit code",
+      "The driver ignores the missing blocks and proceeds with partial data",
+      "Executors restart the entire cluster manager"
+    ],
+    "correctAnswer": "The TaskScheduler catches it, marks the previous stage/task as failed, and re-runs the producing stage to regenerate the lost shuffle blocks",
+    "topic": "Fault Tolerance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the purpose of `spark.task.maxFailures` configuration?",
+    "options": [
+      "Defines the maximum number of failures allowed for any given task before the entire Spark application fails",
+      "Sets the maximum number of failed executors allowed before cluster shutdown",
+      "Limits retry attempts for driver connections",
+      "Controls shuffle retry limits"
+    ],
+    "correctAnswer": "Defines the maximum number of failures allowed for any given task before the entire Spark application fails",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the function of `spark.speculation.interval`?",
+    "options": [
+      "Specifies how often Spark checks for slow-running tasks to launch speculative backup tasks",
+      "Sets the interval for heartbeat messages from executors to the driver",
+      "Controls how frequently cached RDDs are validated on disk",
+      "Defines checkpoint frequency in streaming"
+    ],
+    "correctAnswer": "Specifies how often Spark checks for slow-running tasks to launch speculative backup tasks",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the difference between `DataFrame.take(n)` and `DataFrame.head(n)`?",
+    "options": [
+      "They are identical aliases; both return an array of the first `n` rows collected to the driver",
+      "`head()` runs on executors without bringing data to the driver",
+      "`take()` only works on RDDs, not DataFrames",
+      "`head()` requires an explicit action trigger"
+    ],
+    "correctAnswer": "They are identical aliases; both return an array of the first `n` rows collected to the driver",
+    "topic": "DataFrames",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is an intentional Cartesian product join (`crossJoin`), and why is it dangerous in Spark?",
+    "options": [
+      "It matches every row of table A with every row of table B, resulting in $M \\times N$ rows, which can easily cause massive shuffles, memory exhaustion, and out-of-memory errors",
+      "It automatically optimizes joins using Catalyst",
+      "It requires Spark SQL to use broadcast joins",
+      "It is the default join method for all SQL queries"
+    ],
+    "correctAnswer": "It matches every row of table A with every row of table B, resulting in $M \\times N$ rows, which can easily cause massive shuffles, memory exhaustion, and out-of-memory errors",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does Spark's Catalyst optimizer implement rule-based optimization vs cost-based optimization (CBO)?",
+    "options": [
+      "Rule-based optimization applies fixed heuristic rules (like constant folding); Cost-based optimization (CBO) uses table statistics (like row counts and size) to choose the cheapest physical execution plan",
+      "CBO only applies to RDD transformations",
+      "Rule-based optimization requires external database statistics",
+      "There is no cost-based optimizer in Spark"
+    ],
+    "correctAnswer": "Rule-based optimization applies fixed heuristic rules (like constant folding); Cost-based optimization (CBO) uses table statistics (like row counts and size) to choose the cheapest physical execution plan",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What command must be executed on a Hive metastored table in Spark to ensure cost-based optimizer has accurate statistics?",
+    "options": [
+      "`ANALYZE TABLE table_name COMPUTE STATISTICS noscan;`",
+      "`OPTIMIZE TABLE table_name;`",
+      "`UPDATE STATISTICS table_name;`",
+      "`REFRESH TABLE table_name;`"
+    ],
+    "correctAnswer": "`ANALYZE TABLE table_name COMPUTE STATISTICS noscan;`",
+    "topic": "Spark SQL",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the impact of garbage collection (GC) pauses on Spark executors, and how can it be mitigated?",
+    "options": [
+      "GC pauses can cause heartbeat timeouts between executors and the driver, leading to executor loss; mitigated by using off-heap memory, Kryo serialization, and tuning G1GC garbage collector settings",
+      "GC pauses speed up shuffle transfers",
+      "GC pauses only affect the driver node",
+      "Mitigated by increasing the number of shuffle partitions to 5000"
+    ],
+    "correctAnswer": "GC pauses can cause heartbeat timeouts between executors and the driver, leading to executor loss; mitigated by using off-heap memory, Kryo serialization, and tuning G1GC garbage collector settings",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the purpose of `spark.executor.heartbeatInterval`?",
+    "options": [
+      "Controls how often executors send heartbeat signals to the driver to report task status and prevent timeout loss",
+      "Sets the interval for reading checkpoint files",
+      "Defines the frequency of broadcast variable updates",
+      "Controls streaming micro-batch duration"
+    ],
+    "correctAnswer": "Controls how often executors send heartbeat signals to the driver to report task status and prevent timeout loss",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the function of `spark.network.timeout`?",
+    "options": [
+      "Defines the default timeout for all network interactions including shuffle data fetches and executor heartbeats",
+      "Sets the maximum duration for a Spark job execution",
+      "Limits socket connections to external databases",
+      "Controls HTTP server request timeouts in Spark UI"
+    ],
+    "correctAnswer": "Defines the default timeout for all network interactions including shuffle data fetches and executor heartbeats",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "How does Spark handle data locality levels (PROCESS_LOCAL, NODE_LOCAL, RACK_LOCAL, ANY)?",
+    "options": [
+      "Spark attempts to schedule tasks where the required data is already cached in memory (PROCESS_LOCAL) or on the same node/rack before falling back to remote nodes (ANY)",
+      "Tasks are always scheduled randomly across nodes",
+      "Data locality only applies to Hadoop MapReduce, not Spark",
+      "Spark forces all data to be read from the driver node first"
+    ],
+    "correctAnswer": "Spark attempts to schedule tasks where the required data is already cached in memory (PROCESS_LOCAL) or on the same node/rack before falling back to remote nodes (ANY)",
+    "topic": "Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What causes poor data locality in a Spark job execution?",
+    "options": [
+      "Shuffling data across nodes or reading from remote distributed storage systems where tasks cannot be co-located with their input data blocks",
+      "Using `cache()` too frequently",
+      "Setting `spark.sql.shuffle.partitions` too high",
+      "Using Kryo serialization"
+    ],
+    "correctAnswer": "Shuffling data across nodes or reading from remote distributed storage systems where tasks cannot be co-located with their input data blocks",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the difference between `rdd.persist(StorageLevel.MEMORY_ONLY)` and `rdd.persist(StorageLevel.MEMORY_ONLY_SER)`?",
+    "options": [
+      "`MEMORY_ONLY` stores RDD partitions as deserialized Java objects in JVM heap; `MEMORY_ONLY_SER` stores them as serialized byte arrays, saving memory at the cost of serialization CPU overhead",
+      "`MEMORY_ONLY_SER` stores data on disk",
+      "`MEMORY_ONLY` uses off-heap memory",
+      "There is no difference"
+    ],
+    "correctAnswer": "`MEMORY_ONLY` stores RDD partitions as deserialized Java objects in JVM heap; `MEMORY_ONLY_SER` stores them as serialized byte arrays, saving memory at the cost of serialization CPU overhead",
+    "topic": "Caching",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the function of `spark.cleaner.ttl` (Time-To-Live)?",
+    "options": [
+      "Configures the time (in seconds) that Spark maintains metadata for completed/expired RDDs, shuffles, and broadcast variables before garbage collecting them",
+      "Sets the maximum lifetime of a Spark job before forced cancellation",
+      "Controls JDBC connection timeout",
+      "Sets streaming micro-batch retention duration"
+    ],
+    "correctAnswer": "Configures the time (in seconds) that Spark maintains metadata for completed/expired RDDs, shuffles, and broadcast variables before garbage collecting them",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the internal execution mechanism of `reduceByKey()` versus `groupByKey()` in RDDs?",
+    "options": [
+      "`reduceByKey()` performs map-side aggregation (combining values locally before shuffling), whereas `groupByKey()` shuffles all raw values across the network without pre-aggregation",
+      "`groupByKey()` is always faster than `reduceByKey()`",
+      "`reduceByKey()` does not support custom functions",
+      "There is no network shuffle in `reduceByKey()`"
+    ],
+    "correctAnswer": "`reduceByKey()` performs map-side aggregation (combining values locally before shuffling), whereas `groupByKey()` shuffles all raw values across the network without pre-aggregation",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Why is `groupByKey()` generally discouraged for large-scale aggregations compared to `reduceByKey()` or `aggregateByKey()`?",
+    "options": [
+      "Because `groupByKey()` transmits all key-value pairs across the network during shuffle without local combination, leading to massive network I/O and potential memory overflows",
+      "Because `groupByKey()` does not support string keys",
+      "Because `groupByKey()` is deprecated in Spark 3",
+      "Because `groupByKey()` runs single-threaded on the driver"
+    ],
+    "correctAnswer": "Because `groupByKey()` transmits all key-value pairs across the network during shuffle without local combination, leading to massive network I/O and potential memory overflows",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the function of `spark.dynamicAllocation.enabled`?",
+    "options": [
+      "Allows Spark to dynamically scale the number of executors allocated to an application up and down based on workload demand",
+      "Automatically increases executor memory when an OutOfMemory error occurs",
+      "Dynamically tunes SQL shuffle partitions at runtime",
+      "Switches between cluster mode and client mode automatically"
+    ],
+    "correctAnswer": "Allows Spark to dynamically scale the number of executors allocated to an application up and down based on workload demand",
+    "topic": "Cluster Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What prerequisite service is required on the cluster manager (like YARN or Kubernetes) to use `spark.dynamicAllocation.enabled` effectively?",
+    "options": [
+      "External Shuffle Service",
+      "Apache Hive Metastore",
+      "Kafka Message Broker",
+      "Zookeeper Coordination Ensemble"
+    ],
+    "correctAnswer": "External Shuffle Service",
+    "topic": "Cluster Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "What is the purpose of `spark.serializer` configuration?",
+    "options": [
+      "Specifies the class used for serializing objects that will be sent over the network or persisted to disk (e.g., org.apache.spark.serializer.KryoSerializer)",
+      "Defines the JSON parser for reading files",
+      "Controls parquet compression codec",
+      "Sets the serialization format for JDBC connections"
+    ],
+    "correctAnswer": "Specifies the class used for serializing objects that will be sent over the network or persisted to disk (e.g., org.apache.spark.serializer.KryoSerializer)",
+    "topic": "Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spark",
+    "question": "Why must custom classes be registered with Kryo serializer using `KryoRegistrator` when `spark.serializer` is set to Kryo?",
+    "options": [
+      "To avoid Kryo writing out full class names for every serialized object, significantly reducing serialized payload size and overhead",
+      "To prevent Java garbage collection from cleaning up the class definition",
+      "To allow the Catalyst optimizer to recognize custom classes in SQL queries",
+      "Registration is optional and has no performance impact"
+    ],
+    "correctAnswer": "To avoid Kryo writing out full class names for every serialized object, significantly reducing serialized payload size and overhead",
+    "topic": "Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1234 @@
+[
+  {
+    "skillName": "TensorRT",
+    "question": "What is the primary purpose of NVIDIA TensorRT?",
+    "options": [
+      "To train deep learning models from scratch",
+      "To optimize deep learning models for high-throughput and low-latency inference",
+      "To annotate datasets for computer vision",
+      "To manage GPU cluster orchestration"
+    ],
+    "correctAnswer": "To optimize deep learning models for high-throughput and low-latency inference",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which of the following file formats is commonly used to serialize a built TensorRT engine?",
+    "options": [
+      ".onnx",
+      ".plan",
+      ".h5",
+      ".pt"
+    ],
+    "correctAnswer": ".plan",
+    "topic": "Engine Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What does the acronym TRT stand for in the context of NVIDIA's ecosystem?",
+    "options": [
+      "Tensor Real-Time",
+      "TensorRT",
+      "Tensor Resolution Tool",
+      "Tensor Routing Technology"
+    ],
+    "correctAnswer": "TensorRT",
+    "topic": "Terminology",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which standard interchange format is natively supported by TensorRT for importing models?",
+    "options": [
+      "ONNX",
+      "Protocol Buffers",
+      "FlatBuffers",
+      "BSON"
+    ],
+    "correctAnswer": "ONNX",
+    "topic": "Model Import",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the primary optimization technique in TensorRT that combines layers like convolution, bias, and ReLU?",
+    "options": [
+      "Layer Fusion",
+      "Weight Pruning",
+      "Gradient Clipping",
+      "Knowledge Distillation"
+    ],
+    "correctAnswer": "Layer Fusion",
+    "topic": "Optimizations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which precision mode is commonly used in TensorRT to accelerate inference on Tensor Cores without significant accuracy loss?",
+    "options": [
+      "FP32",
+      "FP16",
+      "INT64",
+      "Complex64"
+    ],
+    "correctAnswer": "FP16",
+    "topic": "Precision",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the name of the core C++ and Python API class used to build an engine from a network definition?",
+    "options": [
+      "IBuilder",
+      "INetworkDefinition",
+      "IExecutionContext",
+      "IRuntime"
+    ],
+    "correctAnswer": "IBuilder",
+    "topic": "API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which TensorRT interface is responsible for executing inference using a compiled engine?",
+    "options": [
+      "IExecutionContext",
+      "IBuilderConfig",
+      "ICudaEngine",
+      "IParser"
+    ],
+    "correctAnswer": "IExecutionContext",
+    "topic": "Execution",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Can TensorRT be used directly on CPU-only devices without an NVIDIA GPU?",
+    "options": [
+      "Yes, with full acceleration",
+      "Yes, using software emulation",
+      "No, TensorRT requires an NVIDIA GPU",
+      "Only for INT8 calibration"
+    ],
+    "correctAnswer": "No, TensorRT requires an NVIDIA GPU",
+    "topic": "Hardware Requirements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the main function of the trtexec tool provided with TensorRT?",
+    "options": [
+      "To train PyTorch models",
+      "To quickly benchmark and test ONNX models and TensorRT engines from the command line",
+      "To convert images to TFRecord format",
+      "To profile CPU memory leaks"
+    ],
+    "correctAnswer": "To quickly benchmark and test ONNX models and TensorRT engines from the command line",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which precision mode requires a calibration dataset to determine dynamic ranges?",
+    "options": [
+      "FP32",
+      "FP16",
+      "INT8",
+      "TF32"
+    ],
+    "correctAnswer": "INT8",
+    "topic": "Precision",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is TF32 precision introduced in newer GPU architectures primarily used for in TensorRT?",
+    "options": [
+      "A 32-bit floating point format with Tensor Core acceleration matching FP32 range",
+      "An exact replacement for INT8 calibration",
+      "A lossless compression algorithm",
+      "A CPU-specific fallback mode"
+    ],
+    "correctAnswer": "A 32-bit floating point format with Tensor Core acceleration matching FP32 range",
+    "topic": "Precision",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which Python library offers high-level integration with TensorRT for deployment in NVIDIA Triton Inference Server?",
+    "options": [
+      "TensorFlow",
+      "PyTorch",
+      "NVIDIA Triton backend",
+      "OpenCV"
+    ],
+    "correctAnswer": "NVIDIA Triton backend",
+    "topic": "Deployment",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the IRuntime interface in TensorRT?",
+    "options": [
+      "To deserialize a saved engine file and prepare it for execution",
+      "To parse ONNX files",
+      "To optimize network layers",
+      "To perform INT8 calibration"
+    ],
+    "correctAnswer": "To deserialize a saved engine file and prepare it for execution",
+    "topic": "API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "In TensorRT, what does a Profile represent?",
+    "options": [
+      "Dynamic shapes configuration for inputs",
+      "GPU thermal limits",
+      "Model layer execution time profiling",
+      "Memory allocation logs"
+    ],
+    "correctAnswer": "Dynamic shapes configuration for inputs",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which header file is typically included first in C++ TensorRT applications?",
+    "options": [
+      "NvInfer.h",
+      "cuda_runtime.h",
+      "cudnn.h",
+      "tensorrt.h"
+    ],
+    "correctAnswer": "NvInfer.h",
+    "topic": "API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the primary benefit of using TensorRT over standard framework inference (e.g., raw PyTorch)?",
+    "options": [
+      "Lower latency and higher throughput",
+      "Easier model training capabilities",
+      "Automatic dataset annotation",
+      "Cross-platform execution on AMD GPUs"
+    ],
+    "correctAnswer": "Lower latency and higher throughput",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which tool can be used to convert a PyTorch model to ONNX before importing into TensorRT?",
+    "options": [
+      "torch.onnx",
+      "torch.save",
+      "torch.compile",
+      "torch.jit"
+    ],
+    "correctAnswer": "torch.onnx",
+    "topic": "Model Import",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What does CUDA stand for, which TensorRT relies heavily upon?",
+    "options": [
+      "Compute Unified Device Architecture",
+      "C++ Universal Data Application",
+      "Core User Data Accelerator",
+      "Common Uniform Device Algorithm"
+    ],
+    "correctAnswer": "Compute Unified Device Architecture",
+    "topic": "Hardware Requirements",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which class is used to configure build options such as maximum workspace size and precision flags?",
+    "options": [
+      "IBuilderConfig",
+      "INetworkDefinition",
+      "ICudaEngine",
+      "ILogger"
+    ],
+    "correctAnswer": "IBuilderConfig",
+    "topic": "API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the role of the ILogger interface in TensorRT?",
+    "options": [
+      "To capture warning, info, and error messages generated during building and execution",
+      "To log GPU temperature and power usage",
+      "To track training loss curves",
+      "To record user interactions in Python"
+    ],
+    "correctAnswer": "To capture warning, info, and error messages generated during building and execution",
+    "topic": "API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which of the following is an example of horizontal layer fusion in TensorRT?",
+    "options": [
+      "Combining multiple operations with identical structures and inputs into a single wider operation",
+      "Merging a convolution and a bias layer vertically",
+      "Chaining pooling and activation",
+      "Stripping unused output layers"
+    ],
+    "correctAnswer": "Combining multiple operations with identical structures and inputs into a single wider operation",
+    "topic": "Optimizations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is meant by 'Engine' in TensorRT terminology?",
+    "options": [
+      "An optimized, serialized plan for execution on a specific GPU model",
+      "The ONNX model file itself",
+      "A Python script used for training",
+      "The TensorRT compiler source code"
+    ],
+    "correctAnswer": "An optimized, serialized plan for execution on a specific GPU model",
+    "topic": "Engine Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Can a TensorRT engine built on an RTX 3090 be executed on an RTX 4090 without rebuilding?",
+    "options": [
+      "Yes, TensorRT engines are fully forward and backward compatible across GPU architectures",
+      "No, TensorRT engines are tightly coupled to the specific GPU architecture they were built on",
+      "Yes, as long as CUDA versions match",
+      "Only if FP32 precision is used"
+    ],
+    "correctAnswer": "No, TensorRT engines are tightly coupled to the specific GPU architecture they were built on",
+    "topic": "Engine Portability",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which Python package is typically installed to use TensorRT's Python API?",
+    "options": [
+      "tensorrt",
+      "nvidia-tensorrt",
+      "pytensorrt",
+      "trt-python"
+    ],
+    "correctAnswer": "tensorrt",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is kernel auto-tuning in TensorRT?",
+    "options": [
+      "Testing multiple GPU kernel implementations to select the fastest one for the target hardware",
+      "Automatically tuning learning rates during training",
+      "Adjusting fan speeds on the GPU",
+      "Optimizing network bandwidth usage"
+    ],
+    "correctAnswer": "Testing multiple GPU kernel implementations to select the fastest one for the target hardware",
+    "topic": "Optimizations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which of the following operations is typically eliminated or absorbed into preceding layers during TensorRT optimization?",
+    "options": [
+      "Bias addition and activation functions (e.g., ReLU)",
+      "Matrix multiplications",
+      "Fully connected weights",
+      "Input tensor allocations"
+    ],
+    "correctAnswer": "Bias addition and activation functions (e.g., ReLU)",
+    "topic": "Optimizations",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of setting maxWorkspaceSize in the TensorRT builder configuration?",
+    "options": [
+      "To specify the maximum temporary GPU memory the builder can use for kernel selection and optimization",
+      "To limit the maximum RAM usage on the CPU",
+      "To define the batch size limit",
+      "To set the maximum output tensor size"
+    ],
+    "correctAnswer": "To specify the maximum temporary GPU memory the builder can use for kernel selection and optimization",
+    "topic": "Memory Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which ONNX parser class is provided by TensorRT to parse ONNX models?",
+    "options": [
+      "nvonnxparser::IParser",
+      "onnx::Parser",
+      "trt::ONNXParser",
+      "cuda::Parser"
+    ],
+    "correctAnswer": "nvonnxparser::IParser",
+    "topic": "Model Import",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the primary function of TensorRT's plugin mechanism?",
+    "options": [
+      "To allow users to implement custom layers not natively supported by TensorRT",
+      "To plug in external power supplies",
+      "To connect multiple GPUs via NVLink",
+      "To integrate with third-party IDEs"
+    ],
+    "correctAnswer": "To allow users to implement custom layers not natively supported by TensorRT",
+    "topic": "Plugins",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle memory allocation for input and output tensors during execution?",
+    "options": [
+      "The user must allocate GPU memory buffers for inputs and outputs and pass their pointers to the execution context",
+      "TensorRT automatically allocates and frees host and device memory on every inference call",
+      "TensorRT relies entirely on CPU paging memory",
+      "Memory is managed exclusively via Python garbage collection"
+    ],
+    "correctAnswer": "The user must allocate GPU memory buffers for inputs and outputs and pass their pointers to the execution context",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of an IInt8EntropyCalibrator2 in TensorRT?",
+    "options": [
+      "To compute dynamic range scaling factors for INT8 quantization using entropy minimization",
+      "To measure GPU thermal entropy",
+      "To prune redundant weights in FP16 models",
+      "To shuffle training data batches"
+    ],
+    "correctAnswer": "To compute dynamic range scaling factors for INT8 quantization using entropy minimization",
+    "topic": "Precision",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "When defining dynamic shapes in TensorRT, what three dimensions must be specified for each input tensor in an optimization profile?",
+    "options": [
+      "Min, Optimum, Max",
+      "Start, Step, End",
+      "Batch, Height, Width",
+      "Alloc, Current, Peak"
+    ],
+    "correctAnswer": "Min, Optimum, Max",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What happens if an inference input tensor's dimensions exceed the 'Max' shape defined in the TensorRT optimization profile?",
+    "options": [
+      "Execution fails or returns an error because dimensions are out of bounds",
+      "TensorRT automatically re-allocates memory and rebuilds the engine",
+      "The engine falls back to CPU execution",
+      "Input tensors are automatically center-cropped"
+    ],
+    "correctAnswer": "Execution fails or returns an error because dimensions are out of bounds",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Which method on IExecutionContext is used to perform asynchronous inference execution in C++?",
+    "options": [
+      "enqueueV3() or enqueueV2()",
+      "executeAsync()",
+      "runAsync()",
+      "inferV2()"
+    ],
+    "correctAnswer": "enqueueV3() or enqueueV2()",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of an explicit batch flag (EXPLICIT_BATCH) when creating an INetworkDefinition in TensorRT?",
+    "options": [
+      "To treat the batch dimension as a normal tensor dimension, allowing dynamic batching and flexible graph manipulation",
+      "To force the network to run with a fixed batch size of 1",
+      "To disable Tensor Cores for batch operations",
+      "To enable multi-GPU batch splitting"
+    ],
+    "correctAnswer": "To treat the batch dimension as a normal tensor dimension, allowing dynamic batching and flexible graph manipulation",
+    "topic": "API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle unsupported ONNX operators during parsing?",
+    "options": [
+      "The parser returns false and reports which operator is unsupported, requiring a custom plugin or graph modification",
+      "TensorRT automatically implements a software fallback on the CPU",
+      "The operator is ignored and treated as an identity pass-through",
+      "The builder crashes the host operating system"
+    ],
+    "correctAnswer": "The parser returns false and reports which operator is unsupported, requiring a custom plugin or graph modification",
+    "topic": "Model Import",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the role of IHostMemory returned by the buildSerializedNetwork() method?",
+    "options": [
+      "It holds the serialized engine binary data in host memory that can be written to disk",
+      "It stores calibration cache data",
+      "It manages pinned host memory for asynchronous CUDA copies",
+      "It contains temporary workspace allocations"
+    ],
+    "correctAnswer": "It holds the serialized engine binary data in host memory that can be written to disk",
+    "topic": "Engine Serialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the primary difference between IInt8EntropyCalibrator2 and IInt8MinMaxCalibrator?",
+    "options": [
+      "EntropyCalibrator2 uses Kullback-Leibler divergence to preserve information distribution, whereas MinMaxCalibrator simply uses extreme values",
+      "MinMaxCalibrator is strictly for FP16 models, while EntropyCalibrator2 is for INT8",
+      "EntropyCalibrator2 runs on CPU, MinMaxCalibrator runs on GPU",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "EntropyCalibrator2 uses Kullback-Leibler divergence to preserve information distribution, whereas MinMaxCalibrator simply uses extreme values",
+    "topic": "Precision",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "When implementing a custom TensorRT plugin, which class must be subclassed to define the plugin behavior and execution?",
+    "options": [
+      "IPluginV2 or IPluginV2DynamicExt",
+      "ICudaEngine",
+      "ILayer",
+      "INetworkDefinition"
+    ],
+    "correctAnswer": "IPluginV2 or IPluginV2DynamicExt",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the function of setInputShape() on IExecutionContext when using dynamic shapes?",
+    "options": [
+      "To inform the execution context of the actual tensor dimensions for the upcoming inference run within the defined profile limits",
+      "To permanently resize the network definition layers",
+      "To allocate GPU memory dynamically",
+      "To change the batch size during engine building"
+    ],
+    "correctAnswer": "To inform the execution context of the actual tensor dimensions for the upcoming inference run within the defined profile limits",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Why might a TensorRT engine take a considerable amount of time to build (serialize)?",
+    "options": [
+      "Because the builder profiles and tests multiple CUDA kernels to find the most optimal one for each layer",
+      "Because ONNX parsing is computationally intensive",
+      "Because it compiles the source code of TensorRT from scratch",
+      "Because it performs full model retraining on calibration data"
+    ],
+    "correctAnswer": "Because the builder profiles and tests multiple CUDA kernels to find the most optimal one for each layer",
+    "topic": "Optimizations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the TensorRT timing cache?",
+    "options": [
+      "To cache kernel execution times across engine builds to speed up the building phase",
+      "To measure end-to-end latency during inference",
+      "To synchronize CPU and GPU clocks",
+      "To log profiling data to a JSON file"
+    ],
+    "correctAnswer": "To cache kernel execution times across engine builds to speed up the building phase",
+    "topic": "Optimizations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle tensor layout (e.g., NCHW vs. NHWC)?",
+    "options": [
+      "TensorRT automatically selects the optimal layout (often NHWC for Tensor Cores) regardless of the input format",
+      "TensorRT only supports NCHW format",
+      "TensorRT requires explicit layout conversion layers inserted by the user",
+      "Layout is strictly dictated by the ONNX file header"
+    ],
+    "correctAnswer": "TensorRT automatically selects the optimal layout (often NHWC for Tensor Cores) regardless of the input format",
+    "topic": "Optimizations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the function of trtexec --dumpLayers option?",
+    "options": [
+      "To output a detailed text representation of the network layers and optimizations",
+      "To dump raw tensor memory to disk",
+      "To generate a Python training script",
+      "To export weights to NumPy format"
+    ],
+    "correctAnswer": "To output a detailed text representation of the network layers and optimizations",
+    "topic": "Tools",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "In TensorRT, what is a tactic?",
+    "options": [
+      "A specific implementation algorithm for a layer tested by the builder during optimization",
+      "A scheduling strategy for multi-GPU execution",
+      "A quantization parameter for INT8",
+      "A method for parsing ONNX nodes"
+    ],
+    "correctAnswer": "A specific implementation algorithm for a layer tested by the builder during optimization",
+    "topic": "Optimizations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How can you disable specific tactics during a TensorRT engine build?",
+    "options": [
+      "By using the builder config flags or timing cache to restrict tactic selection",
+      "By deleting files from the CUDA toolkit",
+      "By setting environment variables in Python",
+      "Tactics cannot be disabled once enabled"
+    ],
+    "correctAnswer": "By using the builder config flags or timing cache to restrict tactic selection",
+    "topic": "Optimizations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of safe engine build mode in TensorRT?",
+    "options": [
+      "To build engines that conform to safety-critical standards (like automotive ISO 26262) by disabling certain dynamic features",
+      "To encrypt the engine file with AES-256",
+      "To prevent out-of-memory errors on the GPU",
+      "To run inference securely inside a Docker container"
+    ],
+    "correctAnswer": "To build engines that conform to safety-critical standards (like automotive ISO 26262) by disabling certain dynamic features",
+    "topic": "Safety",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the difference between synchronous execution (executeV2) and asynchronous execution (enqueueV2) in TensorRT?",
+    "options": [
+      "Synchronous execution blocks the CPU thread until GPU execution completes, whereas asynchronous execution returns control immediately after launching kernels on the CUDA stream",
+      "Asynchronous execution runs on CPU, synchronous runs on GPU",
+      "Synchronous execution does not require memory allocation",
+      "There is no performance difference"
+    ],
+    "correctAnswer": "Synchronous execution blocks the CPU thread until GPU execution completes, whereas asynchronous execution returns control immediately after launching kernels on the CUDA stream",
+    "topic": "Execution",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the getBindingDimensions() method on ICudaEngine or IExecutionContext?",
+    "options": [
+      "To retrieve the dimensions of a specific input or output tensor binding",
+      "To set the dynamic shape bounds",
+      "To calculate total parameter count",
+      "To check GPU memory alignment"
+    ],
+    "correctAnswer": "To retrieve the dimensions of a specific input or output tensor binding",
+    "topic": "API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "When building an engine with INT8 precision, what happens if no calibration cache is provided and no calibrator is supplied?",
+    "options": [
+      "TensorRT will fail to build the engine or default to fake calibration if allowed",
+      "TensorRT automatically computes calibration using random noise",
+      "TensorRT falls back to FP32 precision",
+      "The engine builds with zeroed-out weights"
+    ],
+    "correctAnswer": "TensorRT will fail to build the engine or default to fake calibration if allowed",
+    "topic": "Precision",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the function of IBuilderConfig::setFlag(BuilderFlag::kGPU_FALLBACK)?",
+    "options": [
+      "To allow layers to fall back to FP32 implementation on the GPU if a faster lower-precision tactic is unavailable",
+      "To fall back to CPU execution if GPU memory is exhausted",
+      "To use older CUDA kernels for compatibility",
+      "To disable Tensor Cores entirely"
+    ],
+    "correctAnswer": "To allow layers to fall back to FP32 implementation on the GPU if a faster lower-precision tactic is unavailable",
+    "topic": "Precision",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle subgraphs that it cannot parse or optimize?",
+    "options": [
+      "It can optionally fall back to running those subgraphs using plugin mechanisms or require the unsupported nodes to be handled externally",
+      "It crashes the build process",
+      "It silently drops the subgraph",
+      "It converts the subgraph to CPU instructions automatically"
+    ],
+    "correctAnswer": "It can optionally fall back to running those subgraphs using plugin mechanisms or require the unsupported nodes to be handled externally",
+    "topic": "Model Import",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the getNbBindings() method on an ICudaEngine?",
+    "options": [
+      "To return the total number of input and output tensors the engine expects",
+      "To return the number of layers in the network",
+      "To return the number of optimization profiles",
+      "To return the number of SMs on the GPU"
+    ],
+    "correctAnswer": "To return the total number of input and output tensors the engine expects",
+    "topic": "API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the role of the IPluginCreator interface in TensorRT?",
+    "options": [
+      "To discover, create, and deserialize custom plugins registered with the TensorRT registry",
+      "To create ONNX models from scratch",
+      "To generate Python bindings for C++ code",
+      "To initialize CUDA streams"
+    ],
+    "correctAnswer": "To discover, create, and deserialize custom plugins registered with the TensorRT registry",
+    "topic": "Plugins",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Why might you want to use multiple optimization profiles in a single TensorRT engine?",
+    "options": [
+      "To handle drastically different input resolutions or batch sizes efficiently without building separate engines for each",
+      "To run inference across multiple GPUs simultaneously",
+      "To support both FP32 and INT8 in the same execution call",
+      "To bypass memory workspace limits"
+    ],
+    "correctAnswer": "To handle drastically different input resolutions or batch sizes efficiently without building separate engines for each",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the --profilingVerbosity flag in trtexec or builder config?",
+    "options": [
+      "To control the level of detail included in layer profiling and engine inspection reports",
+      "To print every tensor value during inference",
+      "To measure CPU context switching time",
+      "To log GPU driver versions"
+    ],
+    "correctAnswer": "To control the level of detail included in layer profiling and engine inspection reports",
+    "topic": "Tools",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT achieve constant folding during network optimization?",
+    "options": [
+      "By evaluating operations with static inputs at compile time and replacing them with pre-computed constant tensors",
+      "By compressing network weights using Huffman coding",
+      "By folding recurrent neural network states",
+      "By caching outputs of repeated convolutions"
+    ],
+    "correctAnswer": "By evaluating operations with static inputs at compile time and replacing them with pre-computed constant tensors",
+    "topic": "Optimizations",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the primary architectural limitation when deserializing a TensorRT engine on a different machine?",
+    "options": [
+      "The target machine must have the exact same GPU model, exact TensorRT version, and compatible CUDA/driver versions",
+      "Only the operating system needs to match",
+      "Any NVIDIA GPU of the same generation will work regardless of VRAM",
+      "Serialization is platform-independent if built in FP32"
+    ],
+    "correctAnswer": "The target machine must have the exact same GPU model, exact TensorRT version, and compatible CUDA/driver versions",
+    "topic": "Engine Portability",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "When implementing a custom dynamic plugin (IPluginV2DynamicExt), how does TensorRT determine the output dimensions of the plugin during network building?",
+    "options": [
+      "Through the getOutputDimensions method which computes output shapes based on input shapes and plugin attributes",
+      "By executing a dummy forward pass on the GPU during build time",
+      "By parsing the ONNX node shape inference attributes directly",
+      "Output dimensions must be statically hardcoded in the constructor"
+    ],
+    "correctAnswer": "Through the getOutputDimensions method which computes output shapes based on input shapes and plugin attributes",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the enqueueV3 method and the new TensorRT execution API introduced in recent versions?",
+    "options": [
+      "It uses tensor address pointers directly set via setTensorAddress instead of legacy integer bindings, improving memory management and stream-based safety",
+      "It replaces CUDA streams with CPU multi-threading",
+      "It allows training backpropagation inside TensorRT",
+      "It automatically handles ONNX parsing at runtime"
+    ],
+    "correctAnswer": "It uses tensor address pointers directly set via setTensorAddress instead of legacy integer bindings, improving memory management and stream-based safety",
+    "topic": "Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT'sactic selector handle memory footprint trade-offs during kernel tuning?",
+    "options": [
+      "It evaluates multiple algorithm implementations and selects the one that optimizes latency/throughput while keeping intermediate workspace memory within maxWorkspaceSize",
+      "It always selects the algorithm with the absolute lowest memory footprint",
+      "It prioritizes multi-GPU memory balancing over single-kernel speed",
+      "It ignores workspace limits if a faster kernel is found"
+    ],
+    "correctAnswer": "It evaluates multiple algorithm implementations and selects the one that optimizes latency/throughput while keeping intermediate workspace memory within maxWorkspaceSize",
+    "topic": "Optimizations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is QAT (Quantization-Aware Training) integration with TensorRT, and how does it differ from post-training calibration?",
+    "options": [
+      "QAT simulates quantization during training and inserts fake quantization nodes that TensorRT recognizes, avoiding the need for post-training calibration datasets while preserving high accuracy",
+      "QAT requires a calibration dataset just like post-training quantization",
+      "QAT is performed entirely by TensorRT at engine build time",
+      "QAT only works for FP16 models"
+    ],
+    "correctAnswer": "QAT simulates quantization during training and inserts fake quantization nodes that TensorRT recognizes, avoiding the need for post-training calibration datasets while preserving high accuracy",
+    "topic": "Precision",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the function of IBuilderConfig::setTilingOptimizationLevel or similar advanced profiling flags in TensorRT?",
+    "options": [
+      "To control how aggressively TensorRT searches for optimal memory tiling and cache reuse strategies across GPU streaming multiprocessors",
+      "To tile output images into smaller patches for batch inference",
+      "To optimize CPU cache line alignment",
+      "To split layers across multiple PCIe slots"
+    ],
+    "correctAnswer": "To control how aggressively TensorRT searches for optimal memory tiling and cache reuse strategies across GPU streaming multiprocessors",
+    "topic": "Optimizations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "When writing a Python custom plugin for TensorRT, why is it necessary to inherit from both IPluginV2DynamicExt and provide a corresponding IPluginCreator registered with the plugin registry?",
+    "options": [
+      "To allow TensorRT's parser and builder to instantiate, configure, serialize, and execute the custom layer correctly within the optimized network graph",
+      "To enable automatic Python-to-C++ GPU compilation",
+      "It is only required for debugging purposes",
+      "To bypass ONNX parsing errors"
+    ],
+    "correctAnswer": "To allow TensorRT's parser and builder to instantiate, configure, serialize, and execute the custom layer correctly within the optimized network graph",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle memory alignment for tensor bindings, and what happens if pointers are misaligned?",
+    "options": [
+      "TensorRT requires tensor memory to be aligned to specific byte boundaries (e.g., 128 or 256 bytes for vector loads); misaligned pointers can cause CUDA errors or illegal memory accesses",
+      "Memory alignment is completely handled by the operating system virtual memory",
+      "Misaligned pointers only result in minor performance degradation",
+      "TensorRT automatically pads and realigns pointers on the fly during inference"
+    ],
+    "correctAnswer": "TensorRT requires tensor memory to be aligned to specific byte boundaries (e.g., 128 or 256 bytes for vector loads); misaligned pointers can cause CUDA errors or illegal memory accesses",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the role of the IRefitter interface in TensorRT?",
+    "options": [
+      "To update the weights of an already built engine without going through the lengthy re-building and re-optimization process",
+      "To refactor ONNX graphs before parsing",
+      "To refit memory allocations in GPU workspace",
+      "To re-calibrate INT8 scales at runtime"
+    ],
+    "correctAnswer": "To update the weights of an already built engine without going through the lengthy re-building and re-optimization process",
+    "topic": "Engine Refitting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What constraints apply when using the IRefitter interface on a TensorRT engine?",
+    "options": [
+      "Only weight values can be changed; the network topology, layer types, and tensor dimensions must remain identical to the original engine definition",
+      "Any layer can be added or removed as long as total parameter count is unchanged",
+      "IRefitter can only be used with FP32 models",
+      "Refitting requires a new calibration dataset"
+    ],
+    "correctAnswer": "Only weight values can be changed; the network topology, layer types, and tensor dimensions must remain identical to the original engine definition",
+    "topic": "Engine Refitting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT manage multi-stream execution and thread safety with an ICudaEngine and multiple IExecutionContext instances?",
+    "options": [
+      "An ICudaEngine is thread-safe and can be used to create multiple independent IExecutionContext instances, each running concurrently on separate CUDA streams",
+      "ICudaEngine and IExecutionContext must be locked with a mutex for every inference call",
+      "Only a single thread can interact with TensorRT at any time",
+      "Multiple engines must be loaded to use multiple streams"
+    ],
+    "correctAnswer": "An ICudaEngine is thread-safe and can be used to create multiple independent IExecutionContext instances, each running concurrently on separate CUDA streams",
+    "topic": "Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the ITimingCache interface in TensorRT 8.x and later?",
+    "options": [
+      "To serialize and persist tactic timing measurements to disk, allowing subsequent engine builds for the same model/GPU to skip the time-consuming auto-tuning phase",
+      "To measure inference execution time down to nanoseconds",
+      "To synchronize timestamps across distributed GPU nodes",
+      "To profile CPU thread scheduling"
+    ],
+    "correctAnswer": "To serialize and persist tactic timing measurements to disk, allowing subsequent engine builds for the same model/GPU to skip the time-consuming auto-tuning phase",
+    "topic": "Optimizations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "In the context of TensorRT INT8 calibration, what does 'quantile calibration' (e.g., using PercentileCalibrator) aim to solve compared to standard entropy calibration?",
+    "options": [
+      "It mitigates the impact of extreme outlier activation values by clipping at a high percentile rather than minimizing information entropy, preserving dynamic range for critical values",
+      "It speeds up the calibration process by using only 1% of the dataset",
+      "It eliminates the need for calibration entirely",
+      "It forces all weights to be powers of two"
+    ],
+    "correctAnswer": "It mitigates the impact of extreme outlier activation values by clipping at a high percentile rather than minimizing information entropy, preserving dynamic range for critical values",
+    "topic": "Precision",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is sparse tensor acceleration in TensorRT, and which NVIDIA GPU architectures introduced hardware support for it?",
+    "options": [
+      "2:4 structured sparsity acceleration introduced starting with the NVIDIA Ampere architecture (RTX 30 series / A100)",
+      "Unstructured pruning acceleration introduced on Pascal",
+      "Dense matrix skipping on Turing",
+      "Sparse convolution acceleration on Volta"
+    ],
+    "correctAnswer": "2:4 structured sparsity acceleration introduced starting with the NVIDIA Ampere architecture (RTX 30 series / A100)",
+    "topic": "Optimizations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle dead code elimination during network optimization?",
+    "options": [
+      "It identifies and removes layers whose outputs do not contribute to any network output tensors",
+      "It removes layers with zero weights",
+      "It eliminates unused input padding",
+      "It strips debugging symbols from the parser"
+    ],
+    "correctAnswer": "It identifies and removes layers whose outputs do not contribute to any network output tensors",
+    "topic": "Optimizations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the underlying mechanism of TensorRT's plugin enqueue method (enqueueV2 / enqueueV3)?",
+    "options": [
+      "It enqueues a CUDA kernel launch onto the provided CUDA stream using the device memory pointers passed in the bindings array",
+      "It executes the layer on the CPU thread synchronously",
+      "It spawns a new host thread for each batch item",
+      "It compiles CUDA code on the fly during inference"
+    ],
+    "correctAnswer": "It enqueues a CUDA kernel launch onto the provided CUDA stream using the device memory pointers passed in the bindings array",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "Why might an ONNX model with dynamic batch size fail during TensorRT parsing if explicit batch mode is NOT enabled?",
+    "options": [
+      "Because implicit batch mode requires the batch dimension to be statically fixed at build time or mapped to a rigid implicit batch dimension rule that older parsers struggled with for complex reshaping",
+      "Because implicit batch mode only supports CPU execution",
+      "Because ONNX does not support dynamic batch sizes",
+      "Because TensorRT disables all batching by default"
+    ],
+    "correctAnswer": "Because implicit batch mode requires the batch dimension to be statically fixed at build time or mapped to a rigid implicit batch dimension rule that older parsers struggled with for complex reshaping",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the IBuilderConfig::setMemoryPoolLimit method in modern TensorRT APIs?",
+    "options": [
+      "To configure size limits for various memory pools used by the builder or runtime, such as workspace memory or persistent activation storage",
+      "To set a strict cap on system RAM",
+      "To limit GPU VRAM fragmentation across processes",
+      "To define network input buffer limits"
+    ],
+    "correctAnswer": "To configure size limits for various memory pools used by the builder or runtime, such as workspace memory or persistent activation storage",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT optimize transformer-based models (like BERT or GPT) through plugins or fused kernels?",
+    "options": [
+      "By replacing multi-head attention, layer normalization, and activation subgraphs with highly optimized fused kernels (e.g., FlashAttention-style or specialized TRT plugins)",
+      "By converting transformers into convolutional layers",
+      "By executing attention heads sequentially on the CPU",
+      "By removing self-attention entirely"
+    ],
+    "correctAnswer": "By replacing multi-head attention, layer normalization, and activation subgraphs with highly optimized fused kernels (e.g., FlashAttention-style or specialized TRT plugins)",
+    "topic": "Optimizations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the significance of the enqueueV3 signature using getTensorAddress and setTensorAddress instead of flat arrays?",
+    "options": [
+      "It decouples tensor addressing from integer binding index arrays, allowing named tensor access and safer integration with complex tensor graphs and memory reuse",
+      "It allows TensorRT to run on non-CUDA accelerators",
+      "It eliminates the need for GPU memory allocations",
+      "It enables automatic CPU-GPU memory paging"
+    ],
+    "correctAnswer": "It decouples tensor addressing from integer binding index arrays, allowing named tensor access and safer integration with complex tensor graphs and memory reuse",
+    "topic": "Execution",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the function of IBuilderConfig::setPreviewFeatureEnabled in TensorRT?",
+    "options": [
+      "To opt-in to experimental or upcoming optimization features and behaviors before they become standard in future releases",
+      "To preview model accuracy in a graphical user interface",
+      "To enable GPU debug mode for breakpoints",
+      "To test the model on CPU preview mode"
+    ],
+    "correctAnswer": "To opt-in to experimental or upcoming optimization features and behaviors before they become standard in future releases",
+    "topic": "API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle graph optimization for operations like Reshape, Transpose, and Slice?",
+    "options": [
+      "Through 'shuffle layer' optimizations and shuffle folding, where consecutive reshape/transpose operations are combined or eliminated to avoid unnecessary memory movement (no-op transposes)",
+      "By executing each reshape as a separate GPU kernel",
+      "By forcing all tensors to flatten into 1D arrays",
+      "By moving all reshape operations to the CPU"
+    ],
+    "correctAnswer": "Through 'shuffle layer' optimizations and shuffle folding, where consecutive reshape/transpose operations are combined or eliminated to avoid unnecessary memory movement (no-op transposes)",
+    "topic": "Optimizations",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of the IInt8LegacyCalibrator in TensorRT, and why is it generally discouraged for modern networks?",
+    "options": [
+      "It is based on an older histogram-based calibration algorithm that is less accurate than EntropyCalibrator2 and MinMaxCalibrator, retained primarily for backward compatibility",
+      "It provides the highest accuracy for Transformer models",
+      "It performs calibration on the GPU without a dataset",
+      "It is required for FP16 quantization"
+    ],
+    "correctAnswer": "It is based on an older histogram-based calibration algorithm that is less accurate than EntropyCalibrator2 and MinMaxCalibrator, retained primarily for backward compatibility",
+    "topic": "Precision",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "When profiling an engine with trtexec, what does the 'GPU Compute Time' vs 'Walltime' discrepancy typically indicate?",
+    "options": [
+      "Asynchronous queue overlap, CPU overhead, or synchronization wait times between host and device",
+      "A driver crash",
+      "Memory leaks in the host application",
+      "Incorrect ONNX parsing"
+    ],
+    "correctAnswer": "Asynchronous queue overlap, CPU overhead, or synchronization wait times between host and device",
+    "topic": "Tools",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT's network definition API handle weights owned by network layers after the engine has been successfully built?",
+    "options": [
+      "The builder copies and internalizes the weights into the engine plan, meaning the original network definition and host weight arrays can be safely destroyed or freed",
+      "Weights must remain allocated in host memory for the lifetime of the engine",
+      "Weights are dynamically fetched from disk during every inference",
+      "Weights are transferred back to the ONNX file"
+    ],
+    "correctAnswer": "The builder copies and internalizes the weights into the engine plan, meaning the original network definition and host weight arrays can be safely destroyed or freed",
+    "topic": "Engine Serialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the underlying reason why an engine built with dynamic shapes might exhibit varying inference latency across different runs within the profile range?",
+    "options": [
+      "Different input shapes may invoke distinct CUDA kernels or tactic selections optimized specifically for those dimensions, and memory stride patterns can affect cache locality",
+      "TensorRT dynamically retunes kernels on every inference call",
+      "GPU clock speeds fluctuate randomly regardless of cooling",
+      "Dynamic shapes force CPU fallback for extreme sizes"
+    ],
+    "correctAnswer": "Different input shapes may invoke distinct CUDA kernels or tactic selections optimized specifically for those dimensions, and memory stride patterns can affect cache locality",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the function of the IErrorRecorder interface in TensorRT?",
+    "options": [
+      "To capture and query detailed error codes and messages from TensorRT API calls, enabling robust error handling in production applications",
+      "To record kernel execution time profiles",
+      "To catch C++ segmentation faults",
+      "To log GPU temperature spikes"
+    ],
+    "correctAnswer": "To capture and query detailed error codes and messages from TensorRT API calls, enabling robust error handling in production applications",
+    "topic": "API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "How does TensorRT handle FP8 precision introduced in Hopper and newer GPU architectures?",
+    "options": [
+      "It provides native FP8 quantization, calibration support, and optimized kernels for high-throughput training and inference workloads",
+      "FP8 is converted to FP32 automatically without optimization",
+      "FP8 is only supported for CPU emulation in TensorRT",
+      "FP8 requires legacy calibration datasets"
+    ],
+    "correctAnswer": "It provides native FP8 quantization, calibration support, and optimized kernels for high-throughput training and inference workloads",
+    "topic": "Precision",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "What is the purpose of setting builder flags such as BuilderFlag::kSTRICT_TYPES in TensorRT?",
+    "options": [
+      "To enforce that TensorRT respects the precision constraints (e.g., FP16/INT8) specified on layers without overriding them with FP32 fallbacks",
+      "To enforce strict C++ type checking in plugins",
+      "To disable dynamic shapes entirely",
+      "To force the engine to run in single-precision mode only"
+    ],
+    "correctAnswer": "To enforce that TensorRT respects the precision constraints (e.g., FP16/INT8) specified on layers without overriding them with FP32 fallbacks",
+    "topic": "Precision",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "TensorRT",
+    "question": "When a custom plugin requires auxiliary scratch memory during its execution, how should it report this requirement to TensorRT?",
+    "options": [
+      "By implementing getWorkspaceSize() in the plugin interface so TensorRT can allocate sufficient memory in the execution workspace pool",
+      "By allocating memory directly inside the enqueue method via cudaMalloc",
+      "By using global GPU variables",
+      "Workspace memory is not supported in plugins"
+    ],
+    "correctAnswer": "By implementing getWorkspaceSize() in the plugin interface so TensorRT can allocate sufficient memory in the execution workspace pool",
+    "topic": "Plugins",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

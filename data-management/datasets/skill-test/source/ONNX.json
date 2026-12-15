@@ -1,0 +1,1206 @@
+[
+  {
+    "skillName": "ONNX",
+    "question": "What does ONNX stand for?",
+    "options": [
+      "Open Neural Network Exchange",
+      "Optimized Neural Network Execution",
+      "Open Network Node Extension",
+      "Object Neural Network Xavier"
+    ],
+    "correctAnswer": "Open Neural Network Exchange",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which file extension is commonly used for serialized ONNX models?",
+    "options": [
+      ".onnx",
+      ".omf",
+      ".nnet",
+      ".opt"
+    ],
+    "correctAnswer": ".onnx",
+    "topic": "File Formats",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which serialization format does ONNX use under the hood?",
+    "options": [
+      "Protocol Buffers",
+      "JSON",
+      "MessagePack",
+      "YAML"
+    ],
+    "correctAnswer": "Protocol Buffers",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which company was one of the primary founders of ONNX alongside Facebook?",
+    "options": [
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "Apple"
+    ],
+    "correctAnswer": "Microsoft",
+    "topic": "History",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the primary purpose of ONNX?",
+    "options": [
+      "To enable interoperability between deep learning frameworks",
+      "To train deep learning models on quantum computers",
+      "To replace Python as the primary language for AI",
+      "To compile source code into machine code"
+    ],
+    "correctAnswer": "To enable interoperability between deep learning frameworks",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which Python library is typically used to load and run ONNX models efficiently?",
+    "options": [
+      "onnxruntime",
+      "onnx-player",
+      "pyonnx",
+      "torchonnx"
+    ],
+    "correctAnswer": "onnxruntime",
+    "topic": "Runtime",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How do you check an ONNX model for validity in Python using the official `onnx` package?",
+    "options": [
+      "onnx.checker.check_model()",
+      "onnx.verify()",
+      "onnx.validate()",
+      "onnx.is_valid()"
+    ],
+    "correctAnswer": "onnx.checker.check_model()",
+    "topic": "Validation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which function is used in PyTorch to export a model to ONNX format?",
+    "options": [
+      "torch.onnx.export()",
+      "torch.save_onnx()",
+      "torch.to_onnx()",
+      "torch.export.onnx()"
+    ],
+    "correctAnswer": "torch.onnx.export()",
+    "topic": "Exporting",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "In an ONNX graph, what are the basic computational units called?",
+    "options": [
+      "Nodes",
+      "Vertices",
+      "Neurons",
+      "Layers"
+    ],
+    "correctAnswer": "Nodes",
+    "topic": "Graph Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which tool provides a graphical user interface for visualizing ONNX models?",
+    "options": [
+      "Netron",
+      "TensorBoard",
+      "JupyterLab",
+      "Docker Dashboard"
+    ],
+    "correctAnswer": "Netron",
+    "topic": "Visualization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What does an ONNX Model contain at its root level?",
+    "options": [
+      "A graph, IR version, and producer info",
+      "Only raw tensor weights",
+      "A Python execution script",
+      "A compilation log"
+    ],
+    "correctAnswer": "A graph, IR version, and producer info",
+    "topic": "Model Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which Python command installs the standard ONNX runtime CPU version?",
+    "options": [
+      "pip install onnxruntime",
+      "pip install onnx-cpu",
+      "pip install runtime-onnx",
+      "pip install onnx-runtime-core"
+    ],
+    "correctAnswer": "pip install onnxruntime",
+    "topic": "Installation",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Can ONNX represent models with dynamic batch sizes?",
+    "options": [
+      "Yes, using dynamic axes",
+      "No, batch size must always be fixed at export",
+      "Only for convolutional networks",
+      "Only if using C++"
+    ],
+    "correctAnswer": "Yes, using dynamic axes",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the main function of `onnx.load()` in Python?",
+    "options": [
+      "To load an ONNX model from disk into an in-memory ModelProto object",
+      "To execute an ONNX model and return predictions",
+      "To compile an ONNX model for GPU acceleration",
+      "To convert a TensorFlow model into ONNX"
+    ],
+    "correctAnswer": "To load an ONNX model from disk into an in-memory ModelProto object",
+    "topic": "Python API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which package is required to convert TensorFlow models to ONNX?",
+    "options": [
+      "tf2onnx",
+      "tensorflow-onnx",
+      "onnx-tf",
+      "tf-to-onnx"
+    ],
+    "correctAnswer": "tf2onnx",
+    "topic": "Conversion",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which Execution Provider (EP) is used by ONNX Runtime to run inference on NVIDIA GPUs?",
+    "options": [
+      "CUDAExecutionProvider",
+      "NvidiaExecutionProvider",
+      "GPUExecutionProvider",
+      "TensorRTExecutionProvider"
+    ],
+    "correctAnswer": "CUDAExecutionProvider",
+    "topic": "Execution Providers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the primary input argument required to initialize `InferenceSession` in `onnxruntime`?",
+    "options": [
+      "The file path or byte string of the ONNX model",
+      "A compiled C++ shared library",
+      "A PyTorch state dict",
+      "A JSON configuration file"
+    ],
+    "correctAnswer": "The file path or byte string of the ONNX model",
+    "topic": "Runtime",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What method is called on an `InferenceSession` to execute the model in Python?",
+    "options": [
+      "run()",
+      "predict()",
+      "execute()",
+      "forward()"
+    ],
+    "correctAnswer": "run()",
+    "topic": "Runtime",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which of the following is NOT a core component of an ONNX graph?",
+    "options": [
+      "HTML renderers",
+      "Nodes",
+      "Initializers",
+      "Inputs and Outputs"
+    ],
+    "correctAnswer": "HTML renderers",
+    "topic": "Graph Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What does 'IR' stand for in the context of ONNX specification?",
+    "options": [
+      "Intermediate Representation",
+      "Internal Routine",
+      "Independent Runtime",
+      "Indexed Resolution"
+    ],
+    "correctAnswer": "Intermediate Representation",
+    "topic": "Fundamentals",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which command-line utility is bundled with the `onnx` package to help inspect models?",
+    "options": [
+      "onnx-op",
+      "onnx-tool",
+      "There is no built-in CLI tool; Python scripts must be used",
+      "onnx-config"
+    ],
+    "correctAnswer": "There is no built-in CLI tool; Python scripts must be used",
+    "topic": "Tools",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the standard data type used in ONNX for 32-bit floating-point numbers?",
+    "options": [
+      "TensorProto.FLOAT",
+      "TensorProto.FP32",
+      "DataType.FLOAT32",
+      "FLOAT"
+    ],
+    "correctAnswer": "TensorProto.FLOAT",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which framework uses ONNX as its native intermediate format for model representation and optimization?",
+    "options": [
+      "Microsoft Olive / ONNX Runtime",
+      "JAX",
+      "Caffe1",
+      "Theano"
+    ],
+    "correctAnswer": "Microsoft Olive / ONNX Runtime",
+    "topic": "Ecosystem",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What does an `Initializer` represent in an ONNX graph?",
+    "options": [
+      "Model parameters like weights and biases",
+      "The initial input placeholder",
+      "The random seed for initialization",
+      "The starting timestamp of training"
+    ],
+    "correctAnswer": "Model parameters like weights and biases",
+    "topic": "Graph Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which function retrieves model inputs from an `InferenceSession` object?",
+    "options": [
+      "session.get_inputs()",
+      "session.inputs()",
+      "session.get_model_inputs()",
+      "session.input_details()"
+    ],
+    "correctAnswer": "session.get_inputs()",
+    "topic": "Runtime",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Can ONNX handle non-deep learning models, such as scikit-learn tree models?",
+    "options": [
+      "Yes, via dedicated converters like skl2onnx",
+      "No, ONNX is strictly for neural networks",
+      "Only if converted manually to PyTorch first",
+      "Only through custom C++ plugins"
+    ],
+    "correctAnswer": "Yes, via dedicated converters like skl2onnx",
+    "topic": "Ecosystem",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the primary advantage of using ONNX Runtime over a raw framework runtime?",
+    "options": [
+      "Optimized cross-platform inference performance and hardware acceleration",
+      "Better training speed for large language models",
+      "Automatic dataset downloading",
+      "Built-in hyperparameter tuning"
+    ],
+    "correctAnswer": "Optimized cross-platform inference performance and hardware acceleration",
+    "topic": "Runtime",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which attribute on an ONNX node defines the operation type (e.g., 'Relu', 'Conv')?",
+    "options": [
+      "op_type",
+      "type",
+      "operation",
+      "name"
+    ],
+    "correctAnswer": "op_type",
+    "topic": "Graph Structure",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How do you save a modified ONNX `ModelProto` object back to a file in Python?",
+    "options": [
+      "onnx.save(model, path)",
+      "model.save(path)",
+      "onnx.dump(model, path)",
+      "model.write(path)"
+    ],
+    "correctAnswer": "onnx.save(model, path)",
+    "topic": "Python API",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the open standard set of operators maintained by ONNX called?",
+    "options": [
+      "Standard OpSet",
+      "Operator Domain Registry",
+      "ONNX Operator Set (opset)",
+      "Global Neural Operators"
+    ],
+    "correctAnswer": "ONNX Operator Set (opset)",
+    "topic": "Operators",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "When exporting a PyTorch model to ONNX, what does the `opset_version` parameter control?",
+    "options": [
+      "The version of the ONNX operator set used during export",
+      "The version of PyTorch being used",
+      "The target ONNX Runtime version",
+      "The optimization level"
+    ],
+    "correctAnswer": "The version of the ONNX operator set used during export",
+    "topic": "Exporting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of `onnxruntime.GraphOptimizationLevel.ORT_ENABLE_ALL`?",
+    "options": [
+      "Enables all graph optimizations (such as operator fusion and constant folding)",
+      "Enables full training backpropagation graphs",
+      "Disables all optimizations for debugging",
+      "Compiles the model into a native shared object"
+    ],
+    "correctAnswer": "Enables all graph optimizations (such as operator fusion and constant folding)",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How can you handle models larger than 2GB (Protobuf file size limit) in ONNX?",
+    "options": [
+      "Store model weights in an external binary file using `onnx.save_model` with `save_as_external_data=True`",
+      "Split the protobuf file manually using zip",
+      "Compress the protobuf with gzip",
+      "ONNX does not support models larger than 2GB"
+    ],
+    "correctAnswer": "Store model weights in an external binary file using `onnx.save_model` with `save_as_external_data=True`",
+    "topic": "Serialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of the `onnxsim` (ONNX Simplifier) tool?",
+    "options": [
+      "To fold constants, remove redundant nodes, and simplify the ONNX graph structure",
+      "To reduce the model precision to 8-bit integers",
+      "To convert ONNX models into PyTorch code",
+      "To visualize the model architecture in a browser"
+    ],
+    "correctAnswer": "To fold constants, remove redundant nodes, and simplify the ONNX graph structure",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which ONNX utility can be used to extract a sub-graph (specific layers) from an existing ONNX model?",
+    "options": [
+      "onnx.utils.extract_model()",
+      "onnx.slice_model()",
+      "onnx.subgraph()",
+      "onnx.extract_subgraph()"
+    ],
+    "correctAnswer": "onnx.utils.extract_model()",
+    "topic": "Graph Manipulation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What happens during ONNX 'Constant Folding' optimization?",
+    "options": [
+      "Subgraphs with constant inputs are evaluated at compile time and replaced with precomputed tensors",
+      "Constants are merged into a single weight tensor",
+      "Weights are quantized to lower bitwidths",
+      "Unused constants are deleted from the file"
+    ],
+    "correctAnswer": "Subgraphs with constant inputs are evaluated at compile time and replaced with precomputed tensors",
+    "topic": "Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How do you specify dynamic input shapes when exporting a PyTorch model to ONNX?",
+    "options": [
+      "Using the `dynamic_axes` dictionary argument in `torch.onnx.export`",
+      "By setting shape to `-1` in the model definition",
+      "Using `torch.onnx.set_dynamic_shape()` before export",
+      "By passing variable arguments to the forward function"
+    ],
+    "correctAnswer": "Using the `dynamic_axes` dictionary argument in `torch.onnx.export`",
+    "topic": "Exporting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which execution provider allows running ONNX models using DirectML on Windows?",
+    "options": [
+      "DmlExecutionProvider",
+      "DirectMLExecutionProvider",
+      "WindowsExecutionProvider",
+      "DirectExecutionProvider"
+    ],
+    "correctAnswer": "DmlExecutionProvider",
+    "topic": "Execution Providers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the function of `onnx.shape_inference.infer_shapes()`?",
+    "options": [
+      "Calculates and populates output and intermediate tensor shapes throughout the graph",
+      "Runs dummy inference on CPU to determine runtime shapes",
+      "Validates that input tensors match expected dimensions",
+      "Removes nodes with unknown shapes"
+    ],
+    "correctAnswer": "Calculates and populates output and intermediate tensor shapes throughout the graph",
+    "topic": "Shape Inference",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is Operator Fusion in ONNX Runtime?",
+    "options": [
+      "Combining multiple sequential operations (e.g., Conv + ReLU) into a single kernel execution to reduce memory overhead",
+      "Merging two different models into one unified graph",
+      "Combining multiple input tensors into a single batch",
+      "Concagating model weights with execution code"
+    ],
+    "correctAnswer": "Combining multiple sequential operations (e.g., Conv + ReLU) into a single kernel execution to reduce memory overhead",
+    "topic": "Runtime Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which ONNX Runtime session option controls the number of threads used intra-op (parallel execution within a single node)?",
+    "options": [
+      "intra_op_num_threads",
+      "execution_threads",
+      "num_threads",
+      "parallel_nodes"
+    ],
+    "correctAnswer": "intra_op_num_threads",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How do you inspect the metadata (e.g., custom properties, producer name) of an ONNX model in Python?",
+    "options": [
+      "model.metadata_props",
+      "model.get_metadata()",
+      "onnx.get_model_metadata(model)",
+      "model.properties"
+    ],
+    "correctAnswer": "model.metadata_props",
+    "topic": "Metadata",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the role of the `domain` attribute in an ONNX operator node?",
+    "options": [
+      "Specifies the namespace of the operator (e.g., '' for standard ONNX, 'ai.onnx.ml' for traditional ML)",
+      "Defines the hardware domain required for execution",
+      "Sets the network domain for remote inference",
+      "Indicates the framework origin of the node"
+    ],
+    "correctAnswer": "Specifies the namespace of the operator (e.g., '' for standard ONNX, 'ai.onnx.ml' for traditional ML)",
+    "topic": "Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which tool or library is recommended for quantizing ONNX models to INT8?",
+    "options": [
+      "ONNX Runtime Quantization Tool (`onnxruntime.quantization`)",
+      "PyTorch native quantization before export",
+      "TensorFlow Lite converter",
+      "onnx-quantize CLI"
+    ],
+    "correctAnswer": "ONNX Runtime Quantization Tool (`onnxruntime.quantization`)",
+    "topic": "Quantization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is calibration in the context of ONNX post-training INT8 quantization?",
+    "options": [
+      "Running a representative dataset through the model to collect activation ranges and compute optimal scale/zero-point parameters",
+      "Adjusting model weights using gradient descent",
+      "Measuring inference latency across different hardware",
+      "Aligning tensor shapes with hardware constraints"
+    ],
+    "correctAnswer": "Running a representative dataset through the model to collect activation ranges and compute optimal scale/zero-point parameters",
+    "topic": "Quantization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How can you pass input data to `session.run()` in `onnxruntime`?",
+    "options": [
+      "As a dictionary mapping input names to NumPy arrays",
+      "As a positional list of NumPy arrays",
+      "As a PyTorch DataLoader iterator",
+      "As a JSON string containing base64 data"
+    ],
+    "correctAnswer": "As a dictionary mapping input names to NumPy arrays",
+    "topic": "Runtime",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What does `onnx.helper.make_node()` do?",
+    "options": [
+      "Constructs an ONNX NodeProto object with specified op_type, inputs, outputs, and attributes",
+      "Creates a new node in a running inference session",
+      "Adds a node to a PyTorch computation graph",
+      "Generates a C++ implementation of an operator"
+    ],
+    "correctAnswer": "Constructs an ONNX NodeProto object with specified op_type, inputs, outputs, and attributes",
+    "topic": "Model Building",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of `SessionOptions.optimized_model_filepath` in `onnxruntime`?",
+    "options": [
+      "Saves the graph-optimized version of the ONNX model to disk for faster subsequent loading",
+      "Specifies the path to log optimization metrics",
+      "Loads an alternative model if the primary one fails",
+      "Defines the cache directory for compiled kernels"
+    ],
+    "correctAnswer": "Saves the graph-optimized version of the ONNX model to disk for faster subsequent loading",
+    "topic": "Runtime Optimization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "When converting a PyTorch model, why might `torch.onnx.export` fail with custom operations?",
+    "options": [
+      "Because the custom operation is not registered in the ONNX registry or lacks an ONNX symbolic function",
+      "Because PyTorch does not support custom modules",
+      "Because ONNX only supports arithmetic operations",
+      "Because custom ops require C++ compilation"
+    ],
+    "correctAnswer": "Because the custom operation is not registered in the ONNX registry or lacks an ONNX symbolic function",
+    "topic": "Exporting",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How do you inspect the output names and types of an ONNX inference session in Python?",
+    "options": [
+      "Using `[output.name for output in session.get_outputs()]`",
+      "Using `session.output_names`",
+      "Using `session.outputs()`",
+      "Using `session.get_output_details()`"
+    ],
+    "correctAnswer": "Using `[output.name for output in session.get_outputs()]`",
+    "topic": "Runtime",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the function of `onnx.helper.make_tensor_value_info()`?",
+    "options": [
+      "Creates a ValueInfoProto describing a tensor's name, type, and shape for graph inputs/outputs",
+      "Initializes tensor weight values",
+      "Validates tensor dimensions against constraints",
+      "Converts NumPy arrays to ONNX tensors"
+    ],
+    "correctAnswer": "Creates a ValueInfoProto describing a tensor's name, type, and shape for graph inputs/outputs",
+    "topic": "Model Building",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Which execution provider is used by ONNX Runtime to leverage Apple's Neural Engine and GPUs?",
+    "options": [
+      "CoreMLExecutionProvider",
+      "MetalExecutionProvider",
+      "AppleExecutionProvider",
+      "MpsExecutionProvider"
+    ],
+    "correctAnswer": "CoreMLExecutionProvider",
+    "topic": "Execution Providers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of `onnx.utils.polish_model()`?",
+    "options": [
+      "Runs shape inference and checks the model, returning an updated ModelProto",
+      "Removes comments and formats protobuf structure",
+      "Applies visual styles to the exported model",
+      "Minimizes file size by stripping metadata"
+    ],
+    "correctAnswer": "Runs shape inference and checks the model, returning an updated ModelProto",
+    "topic": "Python API",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How does ONNX handle control flow operations like loops (`Loop`) and conditionals (`If`)?",
+    "options": [
+      "By embedding subgraphs (attributes containing graph structures) inside control flow operator nodes",
+      "By converting them into flattened linear tensor operations",
+      "By executing them via external Python callbacks",
+      "Control flow is not supported in ONNX"
+    ],
+    "correctAnswer": "By embedding subgraphs (attributes containing graph structures) inside control flow operator nodes",
+    "topic": "Advanced Operators",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is `onnxruntime.InferenceSession.get_profiling_info()` used for?",
+    "options": [
+      "Retrieving performance profiling data for each operator node executed during session run",
+      "Measuring peak memory consumption",
+      "Profiling CPU cache misses",
+      "Generating a flame graph of Python function calls"
+    ],
+    "correctAnswer": "Retrieving performance profiling data for each operator node executed during session run",
+    "topic": "Profiling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of the `tf2onnx` CLI flag `--opset`?",
+    "options": [
+      "Specifies the target ONNX opset version for the converted model",
+      "Sets the TensorFlow operation set version",
+      "Optimizes operations for specific hardware targets",
+      "Filters out unsupported TensorFlow operations"
+    ],
+    "correctAnswer": "Specifies the target ONNX opset version for the converted model",
+    "topic": "Conversion",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How are sparse tensors represented in ONNX models?",
+    "options": [
+      "Using `SparseTensorProto` to store indices, values, and dimensions",
+      "Using compressed sparse row (CSR) format strings",
+      "Sparse tensors are automatically converted to dense tensors",
+      "Using sparse initializers in the model graph"
+    ],
+    "correctAnswer": "Using `SparseTensorProto` to store indices, values, and dimensions",
+    "topic": "Data Representation",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of the `provider_options` argument when creating an ONNX Runtime `InferenceSession`?",
+    "options": [
+      "To pass configuration dictionaries (like device IDs or memory limits) to specific execution providers",
+      "To specify fallback execution providers",
+      "To set environment variables for logging",
+      "To configure multi-threading parameters"
+    ],
+    "correctAnswer": "To pass configuration dictionaries (like device IDs or memory limits) to specific execution providers",
+    "topic": "Runtime",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "When writing a custom ONNX Runtime Execution Provider in C++, which base class must your provider inherit from?",
+    "options": [
+      "onnxruntime::IExecutionProvider",
+      "ort::ExecutionProviderBase",
+      "IProvider",
+      "BaseEP"
+    ],
+    "correctAnswer": "onnxruntime::IExecutionProvider",
+    "topic": "C++ API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How do you register a custom operator (domain and op_type) in ONNX Runtime for C++?",
+    "options": [
+      "Using `Ort::CustomOpDomain` and registering it with the session options",
+      "Using `RegisterCustomOp()` function in Python only",
+      "By modifying the Protocol Buffer schema directly",
+      "Custom operators cannot be registered in C++"
+    ],
+    "correctAnswer": "Using `Ort::CustomOpDomain` and registering it with the session options",
+    "topic": "Custom Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What mechanism does ONNX Runtime use to execute memory copies between host CPU and device (e.g., CUDA) efficiently?",
+    "options": [
+      "DataTransferManager and registered IDataTransfer implementations",
+      "Direct memcpy calls inside operator kernels",
+      "Zero-copy CPU pinned memory mapping exclusively",
+      "OS page table swapping"
+    ],
+    "correctAnswer": "DataTransferManager and registered IDataTransfer implementations",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Explain how ONNX Runtime's Node Transformer mechanism works during graph optimization.",
+    "options": [
+      "It inspects the graph for pattern matches (subgraphs) and replaces them with optimized fused kernels",
+      "It translates the ONNX graph into LLVM intermediate representation",
+      "It recompiles C++ shared libraries on the fly",
+      "It applies gradient descent to optimize node weights"
+    ],
+    "correctAnswer": "It inspects the graph for pattern matches (subgraphs) and replaces them with optimized fused kernels",
+    "topic": "Graph Transformation",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "In ONNX Runtime, what is the role of `OrtMemoryInfo`?",
+    "options": [
+      "Describes memory allocation details such as memory type (CPU, CUDA), allocator type, and device ID",
+      "Monitors real-time RAM usage during inference",
+      "Limits the maximum heap allocation size",
+      "Defines tensor shape byte alignments"
+    ],
+    "correctAnswer": "Describes memory allocation details such as memory type (CPU, CUDA), allocator type, and device ID",
+    "topic": "C++ API / Memory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How does dynamic shape handling impact ONNX Runtime memory planning?",
+    "options": [
+      "Static memory allocation is replaced by dynamic arena-based allocation because tensor sizes cannot be predicted ahead of time",
+      "Memory planning is disabled entirely",
+      "Memory is reallocated on every single inference pass without caching",
+      "It forces models to fall back to CPU execution"
+    ],
+    "correctAnswer": "Static memory allocation is replaced by dynamic arena-based allocation because tensor sizes cannot be predicted ahead of time",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the precise role of an ONNX `TypeProto` in the protobuf specification?",
+    "options": [
+      "Defines data types for tensors, sequences, maps, and optional types within value info and graph IO",
+      "Specifies the hardware architecture type",
+      "Identifies the file format version",
+      "Defines the quantization scale parameters"
+    ],
+    "correctAnswer": "Defines data types for tensors, sequences, maps, and optional types within value info and graph IO",
+    "topic": "Protobuf Schema",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How can you implement a custom gradient function for training ONNX models using ONNX Runtime Training (ORTTraining)?",
+    "options": [
+      "By defining gradient graph builders (`GradientGraphBuilder`) associated with custom or standard operators",
+      "ONNX does not support training graphs",
+      "By writing a PyTorch autograd function and re-exporting",
+      "By configuring backpropagation in JSON metadata"
+    ],
+    "correctAnswer": "By defining gradient graph builders (`GradientGraphBuilder`) associated with custom or standard operators",
+    "topic": "Training",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of the `FreeDimensionOverride` configuration in ONNX Runtime session options?",
+    "options": [
+      "To bind symbolic/dynamic dimensions in the model to fixed integer values at runtime for better optimization",
+      "To free memory allocated for unused dimensions",
+      "To allow arbitrary input ranks during inference",
+      "To disable dimension checking entirely"
+    ],
+    "correctAnswer": "To bind symbolic/dynamic dimensions in the model to fixed integer values at runtime for better optimization",
+    "topic": "Dynamic Shapes",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Explain how ONNX Runtime's Sequential Executor schedules node execution.",
+    "options": [
+      "Executes nodes sequentially based on topological sort order, respecting input/output dependencies",
+      "Executes all nodes simultaneously in separate threads",
+      "Executes nodes in reverse order starting from outputs",
+      "Uses reinforcement learning to determine execution order"
+    ],
+    "correctAnswer": "Executes nodes sequentially based on topological sort order, respecting input/output dependencies",
+    "topic": "Execution Planning",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the function of the `KernelRegistry` in ONNX Runtime?",
+    "options": [
+      "Maps ONNX operators (op_type, domain, opset version, data type) to their hardware-specific kernel implementations",
+      "Maintains a registry of loaded ONNX model files",
+      "Tracks third-party execution provider plugins",
+      "Manages thread pool allocations"
+    ],
+    "correctAnswer": "Maps ONNX operators (op_type, domain, opset version, data type) to their hardware-specific kernel implementations",
+    "topic": "Runtime Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How does ONNX Runtime handle Bfloat16 (`BFLOAT16`) data type execution on hardware that lacks native BF16 support?",
+    "options": [
+      "Emits cast operations to convert to/from FP32 transparently or uses software emulation kernels",
+      "Throws an unhandled exception",
+      "Automatically converts the model to INT8",
+      "Silently truncates data to 8-bit integers"
+    ],
+    "correctAnswer": "Emits cast operations to convert to/from FP32 transparently or uses software emulation kernels",
+    "topic": "Data Types",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the significance of the `IR_version` field in an ONNX `ModelProto`?",
+    "options": [
+      "Defines the version of the ONNX specification schema used to serialize the model structure",
+      "Specifies the version of the neural network architecture",
+      "Determines the minimum ONNX Runtime version required to load weights",
+      "Indicates the Python compiler version"
+    ],
+    "correctAnswer": "Defines the version of the ONNX specification schema used to serialize the model structure",
+    "topic": "Protobuf Schema",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How do you inspect or manipulate ONNX graphs programmatically at the C++ level?",
+    "options": [
+      "Using the `Graph` and `Node` classes provided in the `onnxruntime` C++ core library headers",
+      "Using direct Protobuf C++ generated classes (`ModelProto`, `GraphProto`)",
+      "C++ graph manipulation is prohibited; only Python is supported",
+      "Using OpenCV tensor wrappers"
+    ],
+    "correctAnswer": "Using direct Protobuf C++ generated classes (`ModelProto`, `GraphProto`)",
+    "topic": "C++ API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of `Ort::Env` in the ONNX Runtime C++ API?",
+    "options": [
+      "Manages shared state such as logging hooks and thread pools across multiple inference sessions",
+      "Sets environment variables for GPU device selection",
+      "Initializes the operating system kernel for AI workloads",
+      "Loads the dynamic link libraries (.so or .dll) for execution providers"
+    ],
+    "correctAnswer": "Manages shared state such as logging hooks and thread pools across multiple inference sessions",
+    "topic": "C++ API",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "Explain the role of `AttributeProto` in ONNX operator nodes.",
+    "options": [
+      "Stores compile-time parameters for nodes (e.g., convolution strides, padding, axis, float values)",
+      "Stores runtime batch data and weights",
+      "Defines the input tensor names",
+      "Specifies execution provider preferences"
+    ],
+    "correctAnswer": "Stores compile-time parameters for nodes (e.g., convolution strides, padding, axis, float values)",
+    "topic": "Protobuf Schema",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How does ONNX Runtime handle memory arenas (`Arena`) for tensor allocations?",
+    "options": [
+      "Pre-allocates large memory blocks and sub-allocates tensor buffers from them to eliminate frequent OS malloc/free overhead",
+      "Allocates memory on demand using standard system malloc for every tensor",
+      "Uses garbage collection similar to managed languages",
+      "Maps all tensor weights into virtual memory swap files"
+    ],
+    "correctAnswer": "Pre-allocates large memory blocks and sub-allocates tensor buffers from them to eliminate frequent OS malloc/free overhead",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is a major challenge when converting PyTorch models with control flow (`torch.jit.control_flow`) to ONNX?",
+    "options": [
+      "PyTorch control flow must be unrolled or translated into ONNX `If`/`Loop` constructs, which often requires strict tracing rules",
+      "ONNX automatically compiles Python bytecode into C++ loops",
+      "Control flow is fully natively supported without any restrictions",
+      "It requires converting the model to TensorFlow first"
+    ],
+    "correctAnswer": "PyTorch control flow must be unrolled or translated into ONNX `If`/`Loop` constructs, which often requires strict tracing rules",
+    "topic": "Exporting",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How does TensorRT Execution Provider integrate with ONNX Runtime?",
+    "options": [
+      "It parses the ONNX graph, optimizes subgraphs using TensorRT engines, and executes them with fallback to other providers for unsupported ops",
+      "It completely bypasses ONNX Runtime and runs standalone",
+      "It converts ONNX models into PyTorch C++ extensions",
+      "It runs TensorRT Python scripts inside ONNX Runtime threads"
+    ],
+    "correctAnswer": "It parses the ONNX graph, optimizes subgraphs using TensorRT engines, and executes them with fallback to other providers for unsupported ops",
+    "topic": "Execution Providers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of `onnxruntime::SessionOptions::SetExecutionMode`?",
+    "options": [
+      "Toggles between ORT_SEQUENTIAL and ORT_PARALLEL execution modes for scheduling graph nodes",
+      "Switches between training and inference modes",
+      "Selects CPU vs GPU execution",
+      "Enables synchronous vs asynchronous model loading"
+    ],
+    "correctAnswer": "Toggles between ORT_SEQUENTIAL and ORT_PARALLEL execution modes for scheduling graph nodes",
+    "topic": "Runtime Configuration",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How can you implement a custom shape inference function for a custom operator in ONNX?",
+    "options": [
+      "By registering a shape inference function using `ONNX_OPERATOR_SET_SCHEMA` or Python shape inference registration",
+      "By running dummy NumPy code during graph loading",
+      "Shape inference cannot be customized for custom operators",
+      "By writing a C# delegate function"
+    ],
+    "correctAnswer": "By registering a shape inference function using `ONNX_OPERATOR_SET_SCHEMA` or Python shape inference registration",
+    "topic": "Shape Inference",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of the `ExternalDataInfo` structure in ONNX?",
+    "options": [
+      "Parses key-value pairs (location, offset, length) for tensor data stored outside the main protobuf file",
+      "Manages external database connections for model weights",
+      "Handles network requests during model inference",
+      "Stores external dataset paths for training"
+    ],
+    "correctAnswer": "Parses key-value pairs (location, offset, length) for tensor data stored outside the main protobuf file",
+    "topic": "Serialization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What does ONNX Runtime's Extended Graph Optimization level (`ORT_ENABLE_EXTENDED`) provide over basic optimization?",
+    "options": [
+      "Complex graph transformations such as Extended GEMM fusion and layout transformations (e.g., NCHW to NHWC)",
+      "Hardware-specific quantization down to 4-bit precision",
+      "Automatic model pruning and weight zeroing",
+      "Full model translation to WebAssembly"
+    ],
+    "correctAnswer": "Complex graph transformations such as Extended GEMM fusion and layout transformations (e.g., NCHW to NHWC)",
+    "topic": "Optimization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How does `Ort::Value::CreateTensor` manage memory when wrapping existing user data buffers?",
+    "options": [
+      "It can wrap external memory pointers without copying if provided with appropriate `OrtMemoryInfo` and shape dimensions",
+      "It always performs a deep copy of the data buffer into internal runtime memory",
+      "It requires the user buffer to be allocated via ONNX Runtime allocators exclusively",
+      "It transfers ownership of the pointer to the ONNX Runtime session"
+    ],
+    "correctAnswer": "It can wrap external memory pointers without copying if provided with appropriate `OrtMemoryInfo` and shape dimensions",
+    "topic": "C++ API / Memory",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the function of the `ai.onnx.ml` operator domain?",
+    "options": [
+      "Provides operators tailored for traditional machine learning algorithms (e.g., TreeEnsembleClassifier, SVMRegressor)",
+      "Contains operators for deep reinforcement learning",
+      "Houses experimental neural network layers",
+      "Handles multi-modal data preprocessing"
+    ],
+    "correctAnswer": "Provides operators tailored for traditional machine learning algorithms (e.g., TreeEnsembleClassifier, SVMRegressor)",
+    "topic": "Operators",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "When building an ONNX model from scratch with custom initializers, what invariant must hold true between `GraphProto.initializer` and `GraphProto.input`?",
+    "options": [
+      "Every tensor name in `initializer` that acts as a graph input must also be declared in `input` (unless treated as a constant initializer in newer opsets)",
+      "Initializers and inputs must have completely disjoint names",
+      "Input names must be prefixed with 'init_'",
+      "Initializers do not need to be referenced in inputs under any circumstances"
+    ],
+    "correctAnswer": "Every tensor name in `initializer` that acts as a graph input must also be declared in `input` (unless treated as a constant initializer in newer opsets)",
+    "topic": "Graph Structure",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "What is the purpose of ONNX Runtime's ep_context or packaged model serialization format (`.ort`)?",
+    "options": [
+      "A serialized format pre-compiled for a specific execution provider to speed up startup time by skipping online graph compilation",
+      "An encrypted format for secure cloud deployment",
+      "A compressed archive containing training datasets and weights",
+      "A debugging log format containing execution traces"
+    ],
+    "correctAnswer": "A serialized format pre-compiled for a specific execution provider to speed up startup time by skipping online graph compilation",
+    "topic": "Runtime Performance",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "ONNX",
+    "question": "How does ONNX Runtime handle thread safety across multiple threads invoking `InferenceSession::Run` concurrently?",
+    "options": [
+      "`InferenceSession::Run` is thread-safe and can be called concurrently from multiple threads using the same session instance",
+      "Each thread must instantiate its own separate `InferenceSession` object",
+      "Concurrent calls require explicit mutex locking around the `run()` method",
+      "Thread safety is only supported in C++, not Python"
+    ],
+    "correctAnswer": "`InferenceSession::Run` is thread-safe and can be called concurrently from multiple threads using the same session instance",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

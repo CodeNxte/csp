@@ -1,0 +1,618 @@
+[
+  {
+    "skillName": "OpenXR",
+    "question": "What is the primary purpose of OpenXR?",
+    "options": [
+      "To provide a royalty-free, open standard for VR and AR software and hardware access",
+      "To render 3D graphics exclusively for game consoles",
+      "To replace operating systems in mobile phones",
+      "To manage cloud-based multiplayer game servers"
+    ],
+    "correctAnswer": "To provide a royalty-free, open standard for VR and AR software and hardware access",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which organization manages the OpenXR standard?",
+    "options": [
+      "The Khronos Group",
+      "W3C",
+      "IEEE",
+      "Microsoft"
+    ],
+    "correctAnswer": "The Khronos Group",
+    "topic": "Governance",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What type of handle is used in OpenXR to represent an application's connection to the runtime?",
+    "options": [
+      "XrInstance",
+      "XrSession",
+      "XrSystemId",
+      "XrSpace"
+    ],
+    "correctAnswer": "XrInstance",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which function is typically called first to initialize the OpenXR API?",
+    "options": [
+      "xrCreateInstance",
+      "xrInitializeSystem",
+      "xrCreateSession",
+      "xrPollEvent"
+    ],
+    "correctAnswer": "xrCreateInstance",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which function is used to poll for lifecycle events like session state changes?",
+    "options": [
+      "xrPollEvent",
+      "xrGetEventData",
+      "xrWaitEvent",
+      "xrCheckEvent"
+    ],
+    "correctAnswer": "xrPollEvent",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the name of the structure used to pass graphics binding information when creating an XrSession?",
+    "options": [
+      "Graphics binding structure (e.g., XrGraphicsBindingOpenGLWin32KHR)",
+      "XrSessionCreateInfo",
+      "XrSystemProperties",
+      "XrApplicationInfo"
+    ],
+    "correctAnswer": "Graphics binding structure (e.g., XrGraphicsBindingOpenGLWin32KHR)",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which function begins an OpenXR session?",
+    "options": [
+      "xrBeginSession",
+      "xrStartSession",
+      "xrActivateSession",
+      "xrRunSession"
+    ],
+    "correctAnswer": "xrBeginSession",
+    "topic": "Sessions",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What does 'XR' stand for in the context of OpenXR?",
+    "options": [
+      "Extended Reality",
+      "X-Ray",
+      "External Rendering",
+      "XML Reality"
+    ],
+    "correctAnswer": "Extended Reality",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which function is used to retrieve tracking and pose states for rendering views?",
+    "options": [
+      "xrLocateViews",
+      "xrGetViewStates",
+      "xrTrackViews",
+      "xrPollViews"
+    ],
+    "correctAnswer": "xrLocateViews",
+    "topic": "Spaces and Tracking",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the function used to end a frame in OpenXR?",
+    "options": [
+      "xrEndFrame",
+      "xrSubmitFrame",
+      "xrRenderFrame",
+      "xrFinishFrame"
+    ],
+    "correctAnswer": "xrEndFrame",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which function destroys an OpenXR instance and releases its resources?",
+    "options": [
+      "xrDestroyInstance",
+      "xrCloseInstance",
+      "xrFreeInstance",
+      "xrDeleteInstance"
+    ],
+    "correctAnswer": "xrDestroyInstance",
+    "topic": "Initialization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What type structure is used throughout OpenXR for extending function parameters via chaining?",
+    "options": [
+      "Base in/out structure with type and next pointers",
+      "Inheritance classes",
+      "Union pointers",
+      "Void callback pointers"
+    ],
+    "correctAnswer": "Base in/out structure with type and next pointers",
+    "topic": "Core Concepts",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which OpenXR function retrieves the requirements for the graphics API to be used?",
+    "options": [
+      "xrGetGraphicsRequirements",
+      "xrGetSystemProperties",
+      "xrCheckGraphicsAPI",
+      "xrQueryGraphics"
+    ],
+    "correctAnswer": "xrGetGraphicsRequirements",
+    "topic": "Rendering",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What enum type represents the success or error status returned by OpenXR functions?",
+    "options": [
+      "XrResult",
+      "XrStatus",
+      "XrError",
+      "XrReturnCode"
+    ],
+    "correctAnswer": "XrResult",
+    "topic": "Error Handling",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "How does OpenXR handle input mapping to ensure device independence?",
+    "options": [
+      "Through an action-based input system using action sets and paths",
+      "By directly reading raw hardware button scan codes",
+      "By mapping all controllers to standard Xbox gamepad inputs",
+      "Using a web-based JSON configuration file parsed at runtime"
+    ],
+    "correctAnswer": "Through an action-based input system using action sets and paths",
+    "topic": "Input",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the purpose of an XrSpace in OpenXR?",
+    "options": [
+      "To define a localized 3D coordinate system relative to the real world or tracked objects",
+      "To allocate GPU memory for texture arrays",
+      "To manage audio reverberation zones",
+      "To define the boundaries of the application window"
+    ],
+    "correctAnswer": "To define a localized 3D coordinate system relative to the real world or tracked objects",
+    "topic": "Spaces and Tracking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which function is called before xrBeginFrame to synchronize timing and ask the runtime when to render?",
+    "options": [
+      "xrWaitFrame",
+      "xrSyncFrame",
+      "xrLocateFrame",
+      "xrBeginFrame"
+    ],
+    "correctAnswer": "xrWaitFrame",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What does the XR_SUCCEEDED macro evaluate in OpenXR C/C++ development?",
+    "options": [
+      "Whether an XrResult value is greater than or equal to XR_SUCCESS (zero or positive)",
+      "Whether the pointer to the instance is non-null",
+      "Whether the graphics device supports ray tracing",
+      "Whether the frame rate has exceeded 90 FPS"
+    ],
+    "correctAnswer": "Whether an XrResult value is greater than or equal to XR_SUCCESS (zero or positive)",
+    "topic": "Error Handling",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the function of xrStringToPath in OpenXR?",
+    "options": [
+      "To convert a human-readable string into an internal 64-bit integer XrPath",
+      "To resolve a file path for 3D model assets",
+      "To convert a URL into an action profile",
+      "To translate localization strings for UI rendering"
+    ],
+    "correctAnswer": "To convert a human-readable string into an internal 64-bit integer XrPath",
+    "topic": "Input",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which session state indicates that the session is active and the application should render frames?",
+    "options": [
+      "XR_SESSION_STATE_FOCUSED or XR_SESSION_STATE_VISIBLE",
+      "XR_SESSION_STATE_READY",
+      "XR_SESSION_STATE_SYNCHRONIZED",
+      "XR_SESSION_STATE_IDLE"
+    ],
+    "correctAnswer": "XR_SESSION_STATE_FOCUSED or XR_SESSION_STATE_VISIBLE",
+    "topic": "Sessions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the role of composition layers (e.g., XrCompositionLayerProjection) in OpenXR?",
+    "options": [
+      "To describe how rendered images are presented to the display compositor",
+      "To blend multiple skeletal animation layers on avatars",
+      "To manage UI layering in web browsers",
+      "To handle multi-pass rendering shaders"
+    ],
+    "correctAnswer": "To describe how rendered images are presented to the display compositor",
+    "topic": "Rendering",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "How do applications attach interaction profiles to action sets?",
+    "options": [
+      "By calling xrSuggestInteractionProfileBindings",
+      "By calling xrBindActionsToDevice",
+      "By setting configuration flags during xrCreateInstance",
+      "By loading a configuration file via xrLoadProfile"
+    ],
+    "correctAnswer": "By calling xrSuggestInteractionProfileBindings",
+    "topic": "Input",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What does xrGetSystem function require to query system properties?",
+    "options": [
+      "An XrInstance and an XrSystemGetInfo struct containing the form factor",
+      "An XrSession handle and a rendering context",
+      "A graphics API binding pointer",
+      "An active action set handle"
+    ],
+    "correctAnswer": "An XrInstance and an XrSystemGetInfo struct containing the form factor",
+    "topic": "Initialization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Which reference space type typically represents the user's standing or sitting room-scale origin?",
+    "options": [
+      "XR_REFERENCE_SPACE_TYPE_STAGE",
+      "XR_REFERENCE_SPACE_TYPE_VIEW",
+      "XR_REFERENCE_SPACE_TYPE_LOCAL",
+      "XR_REFERENCE_SPACE_TYPE_EYE"
+    ],
+    "correctAnswer": "XR_REFERENCE_SPACE_TYPE_STAGE",
+    "topic": "Spaces and Tracking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the purpose of xrLocateSpace?",
+    "options": [
+      "To determine the spatial relationship (pose) of one XrSpace relative to another at a specified time",
+      "To find the file path of a spatial anchor on disk",
+      "To query the physical dimensions of the play area",
+      "To locate the center of the user's head in screen coordinates"
+    ],
+    "correctAnswer": "To determine the spatial relationship (pose) of one XrSpace relative to another at a specified time",
+    "topic": "Spaces and Tracking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is an OpenXR extension loader mechanism designed to do?",
+    "options": [
+      "Allow applications to discover and load runtime-specific or platform-specific extension functions dynamically",
+      "Download driver updates automatically from the internet",
+      "Compile shaders for different GPU vendors",
+      "Manage garbage collection for OpenXR handles"
+    ],
+    "correctAnswer": "Allow applications to discover and load runtime-specific or platform-specific extension functions dynamically",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the correct way to query an extension function pointer in OpenXR?",
+    "options": [
+      "xrGetInstanceProcAddr",
+      "xrGetProcAddress",
+      "xrLoadExtensionFunction",
+      "xrGetSystemFunction"
+    ],
+    "correctAnswer": "xrGetInstanceProcAddr",
+    "topic": "Extensions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What does the XR_REFERENCE_SPACE_TYPE_LOCAL reference space represent?",
+    "options": [
+      "A stationary coordinate system centered at the user's initial head position with gravity-aligned Y-axis",
+      "A room-scale boundary defined by the user setup",
+      "A coordinate system attached to the left controller",
+      "A 2D screen space coordinate system"
+    ],
+    "correctAnswer": "A stationary coordinate system centered at the user's initial head position with gravity-aligned Y-axis",
+    "topic": "Spaces and Tracking",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Why must applications sync action states using xrSyncActions before querying inputs?",
+    "options": [
+      "To update action states for the specified frame time and handle active action sets",
+      "To reset the controller battery levels",
+      "To calibrate haptic feedback motors",
+      "To establish a Bluetooth connection with peripherals"
+    ],
+    "correctAnswer": "To update action states for the specified frame time and handle active action sets",
+    "topic": "Input",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "How does OpenXR handle multi-vendor runtime selection on desktop platforms like Windows?",
+    "options": [
+      "Through a standardized Active Runtime registry key pointing to the active active JSON manifest file",
+      "By linking directly to a specific hardware vendor's static library at compile time",
+      "By scanning the local network for connected VR headsets",
+      "Using environment variables exclusively set by the user terminal"
+    ],
+    "correctAnswer": "Through a standardized Active Runtime registry key pointing to the active active JSON manifest file",
+    "topic": "Runtime Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the precise role of the OpenXR Loader layer architecture?",
+    "options": [
+      "It acts as an intermediary dispatcher between the application and the vendor-provided runtime, supporting API layers",
+      "It translates Vulkan draw calls into DirectX API calls",
+      "It decodes video streams for wireless streaming headsets",
+      "It compiles application source code into platform-native binaries"
+    ],
+    "correctAnswer": "It acts as an intermediary dispatcher between the application and the vendor-provided runtime, supporting API layers",
+    "topic": "Runtime Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "Explain the significance of the `next` pointer in OpenXR creation structures.",
+    "options": [
+      "It enables chain-based extensibility, allowing optional or extension-specific structures to be appended to base structures",
+      "It points to the next frame in the rendering queue",
+      "It links parent and child spaces in the tracking hierarchy",
+      "It provides a callback function pointer for error events"
+    ],
+    "correctAnswer": "It enables chain-based extensibility, allowing optional or extension-specific structures to be appended to base structures",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "When implementing hand tracking via `XR_EXT_hand_tracking`, how are joint velocities and accelerations retrieved?",
+    "options": [
+      "Passed within `XrHandJointLocationsEXT` queried via `xrLocateHandJointsEXT`",
+      "By reading raw IMU sensor data through `xrPollEvent`",
+      "Through action paths bound to skeletal trigger values",
+      "Using standard `xrLocateSpace` calls for each joint index"
+    ],
+    "correctAnswer": "Passed within `XrHandJointLocationsEXT` queried via `xrLocateHandJointsEXT`",
+    "topic": "Extensions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the exact lifecycle state transition sequence required when an `XR_SESSION_STATE_STOPPING` event is received?",
+    "options": [
+      "Call xrEndSession, then handle subsequent state changes leading to session destruction or restart",
+      "Immediately call xrDestroyInstance and terminate the application process",
+      "Call xrBeginSession to restart the pipeline",
+      "Ignore the event until an XR_SESSION_STATE_LOSS_PENDING occurs"
+    ],
+    "correctAnswer": "Call xrEndSession, then handle subsequent state changes leading to session destruction or restart",
+    "topic": "Sessions",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "How do projection layer swapchains (`XrSwapchain`) handle stereoscopic rendering for left and right eyes?",
+    "options": [
+      "An application can use a single array swapchain with `arraySlice` or separate swapchains per view, rendered into respective view rects",
+      "OpenXR automatically duplicates a single mono swapchain image for both eyes",
+      "Stereoscopic rendering requires bypassing swapchains and writing directly to the display buffer",
+      "Left and right eyes must share the exact same texture sub-region without offset"
+    ],
+    "correctAnswer": "An application can use a single array swapchain with `arraySlice` or separate swapchains per view, rendered into respective view rects",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the function of `xrEnumerateSwapchainImages` and when must it be called?",
+    "options": [
+      "It retrieves the array of graphics API images allocated by the runtime for a given swapchain, called after `xrCreateSwapchain`",
+      "It loads PNG image textures from disk for use in composition layers",
+      "It captures a screenshot of the current VR frame buffer",
+      "It initializes the graphics device swapchain for windowed desktop presentation"
+    ],
+    "correctAnswer": "It retrieves the array of graphics API images allocated by the runtime for a given swapchain, called after `xrCreateSwapchain`",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the precise purpose of space damping or reference space resetting in robust AR applications?",
+    "options": [
+      "To mitigate sudden jumps when a spatial mapping or tracking system refines its world coordinate anchor estimate",
+      "To prevent GPU overheating by reducing frame rate during idle states",
+      "To filter high-frequency noise from controller analog stick inputs",
+      "To synchronize audio latency with visual rendering loops"
+    ],
+    "correctAnswer": "To mitigate sudden jumps when a spatial mapping or tracking system refines its world coordinate anchor estimate",
+    "topic": "Spaces and Tracking",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "How does an OpenXR application handle a `XR_ERROR_SESSION_LOST` result?",
+    "options": [
+      "The current session is dead; the application must destroy the session, optionally destroy the instance, and re-initialize",
+      "The application should retry the failed graphics draw call on the next frame",
+      "The runtime has temporarily paused execution; resume by calling xrBeginSession",
+      "The input bindings were invalid; re-suggest interaction profiles"
+    ],
+    "correctAnswer": "The current session is dead; the application must destroy the session, optionally destroy the instance, and re-initialize",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the function of `xrAcquireSwapchainImage` and `xrReleaseSwapchainImage`?",
+    "options": [
+      "They manage ownership and synchronization of swapchain images between the application renderer and the OpenXR compositor",
+      "They allocate and deallocate video memory dynamically on the GPU",
+      "They load compressed texture formats into GPU memory asynchronously",
+      "They submit final rendered frames to the HMD display hardware"
+    ],
+    "correctAnswer": "They manage ownership and synchronization of swapchain images between the application renderer and the OpenXR compositor",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "In OpenXR action binding paths, what does the subpath syntax like `/user/hand/right/input/select/click` signify?",
+    "options": [
+      "A specific component input path on a specific user physical interaction device location",
+      "A file system directory path for loading input configuration presets",
+      "A network socket endpoint for remote controller streaming",
+      "A hierarchical scene graph node identifier for raycasting"
+    ],
+    "correctAnswer": "A specific component input path on a specific user physical interaction device location",
+    "topic": "Input",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What are OpenXR API Layers and how do they differ from runtimes?",
+    "options": [
+      "API layers are optional modular interceptors that hook into OpenXR calls for debugging or validation, whereas the runtime is the primary vendor backend",
+      "API layers replace the graphics driver, while runtimes manage audio",
+      "API layers are plugins for game engines, while runtimes are hardware drivers",
+      "API layers only function on mobile devices, while runtimes are desktop-exclusive"
+    ],
+    "correctAnswer": "API layers are optional modular interceptors that hook into OpenXR calls for debugging or validation, whereas the runtime is the primary vendor backend",
+    "topic": "Runtime Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the significance of `xrConvertTimeToWin32PerformanceCounterKHR` or equivalent time conversion functions?",
+    "options": [
+      "To synchronize OpenXR internal nanosecond monotonic timestamps with platform-specific native high-resolution timers",
+      "To convert UTC wall-clock time into local time zones for telemetry",
+      "To calculate network ping latency between headset and host PC",
+      "To measure frame duration in milliseconds for UI displays"
+    ],
+    "correctAnswer": "To synchronize OpenXR internal nanosecond monotonic timestamps with platform-specific native high-resolution timers",
+    "topic": "Core Concepts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "How does `xrApplyHapticFeedback` function in OpenXR?",
+    "options": [
+      "It submits an `XrHapticVibration` structure to a specified action path representing a haptic output device",
+      "It plays a pre-recorded audio file through the headset speakers",
+      "It triggers physical vibration motors inside the computer chassis",
+      "It sends force-feedback telemetry over a network socket"
+    ],
+    "correctAnswer": "It submits an `XrHapticVibration` structure to a specified action path representing a haptic output device",
+    "topic": "Input",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "OpenXR",
+    "question": "What is the purpose of environment blending modes (e.g., `XR_ENVIRONMENT_BLEND_MODE_OPAQUE` vs `ALPHA_BLEND`)?",
+    "options": [
+      "To inform the compositor how real-world light and virtual graphics should be combined on AR/VR display devices",
+      "To control post-processing bloom and color grading shaders in the rendering pipeline",
+      "To adjust anti-aliasing sample counts for transparent objects",
+      "To configure alpha-testing thresholds for 3D model geometry"
+    ],
+    "correctAnswer": "To inform the compositor how real-world light and virtual graphics should be combined on AR/VR display devices",
+    "topic": "Rendering",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

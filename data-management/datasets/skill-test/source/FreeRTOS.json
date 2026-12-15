@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is FreeRTOS primarily designed to be?",
+    "options": [
+      "A desktop operating system",
+      "A real-time operating system kernel for embedded devices",
+      "A web browser engine",
+      "A database management system"
+    ],
+    "correctAnswer": "A real-time operating system kernel for embedded devices",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which function is used to create a new task in FreeRTOS?",
+    "options": [
+      "vTaskCreate()",
+      "xTaskCreate()",
+      "newTask()",
+      "osThreadCreate()"
+    ],
+    "correctAnswer": "xTaskCreate()",
+    "topic": "Tasks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What does the function vTaskDelay() do?",
+    "options": [
+      "Delays execution for a specified number of hardware cycles",
+      "Suspends the calling task for a given number of tick interrupts",
+      "Stops the entire microcontroller",
+      "Delays execution indefinitely"
+    ],
+    "correctAnswer": "Suspends the calling task for a given number of tick interrupts",
+    "topic": "Task Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the primary purpose of the FreeRTOS idle task?",
+    "options": [
+      "To handle high-priority interrupts",
+      "To clean up memory allocated by deleted tasks",
+      "To flash an LED constantly",
+      "To execute background system diagnostics"
+    ],
+    "correctAnswer": "To clean up memory allocated by deleted tasks",
+    "topic": "Idle Task",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which data structure is fundamental to passing data between tasks in FreeRTOS?",
+    "options": [
+      "Queues",
+      "Stacks",
+      "Arrays",
+      "Linked Lists"
+    ],
+    "correctAnswer": "Queues",
+    "topic": "Queues",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the return value of xTaskCreate() upon successful task creation?",
+    "options": [
+      "pdFALSE",
+      "errCOULD_NOT_ALLOCATE_REQUIRED_MEMORY",
+      "pdPASS",
+      "NULL"
+    ],
+    "correctAnswer": "pdPASS",
+    "topic": "Tasks",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which macro defines the frequency of the FreeRTOS tick interrupt?",
+    "options": [
+      "configCPU_CLOCK_HZ",
+      "configTICK_RATE_HZ",
+      "configMINIMAL_STACK_SIZE",
+      "configMAX_PRIORITIES"
+    ],
+    "correctAnswer": "configTICK_RATE_HZ",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What happens when a task calls vTaskDelete(NULL)?",
+    "options": [
+      "The scheduler crashes",
+      "The currently running task deletes itself",
+      "Nothing happens",
+      "The highest priority task is deleted"
+    ],
+    "correctAnswer": "The currently running task deletes itself",
+    "topic": "Task Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which of the following is used to protect a shared resource using mutual exclusion?",
+    "options": [
+      "Semaphore",
+      "Mutex",
+      "Queue",
+      "Event Group"
+    ],
+    "correctAnswer": "Mutex",
+    "topic": "Synchronization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the state of a task that is currently executing on the CPU?",
+    "options": [
+      "Ready",
+      "Blocked",
+      "Running",
+      "Suspended"
+    ],
+    "correctAnswer": "Running",
+    "topic": "Task States",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which function is used to start the FreeRTOS scheduler?",
+    "options": [
+      "vTaskStartScheduler()",
+      "xStartScheduler()",
+      "vSchedulerRun()",
+      "xSystemStart()"
+    ],
+    "correctAnswer": "vTaskStartScheduler()",
+    "topic": "Scheduler",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "In FreeRTOS priority numbering, what does a higher numerical value usually represent?",
+    "options": [
+      "Lower priority",
+      "Higher priority",
+      "Equal priority",
+      "No priority"
+    ],
+    "correctAnswer": "Higher priority",
+    "topic": "Task Priorities",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is a FreeRTOS software timer used for?",
+    "options": [
+      "Measuring exact hardware register speeds",
+      "Executing a callback function after a set period of time",
+      "Controlling PWM signals directly",
+      "Replacing the hardware systick timer"
+    ],
+    "correctAnswer": "Executing a callback function after a set period of time",
+    "topic": "Timers",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which function sends data to the back of a queue?",
+    "options": [
+      "xQueueSend()",
+      "xQueueReceive()",
+      "xQueuePeek()",
+      "xQueueOverwrite()"
+    ],
+    "correctAnswer": "xQueueSend()",
+    "topic": "Queues",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which header file must be included in every C file that uses FreeRTOS API functions?",
+    "options": [
+      "freertos.h",
+      "task.h",
+      "FreeRTOS.h",
+      "rtos.h"
+    ],
+    "correctAnswer": "FreeRTOS.h",
+    "topic": "Introduction",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the purpose of the xHigherPriorityTaskWoken parameter in ISR-safe functions like xSemaphoreGiveFromISR()?",
+    "options": [
+      "To immediately jump to the ISR",
+      "To indicate if a context switch is required after the ISR",
+      "To delete the higher priority task",
+      "To reset the task priority"
+    ],
+    "correctAnswer": "To indicate if a context switch is required after the ISR",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "How does a binary semaphore differ fundamentally from a mutex?",
+    "options": [
+      "A mutex has priority inheritance, while a binary semaphore does not",
+      "A binary semaphore can be recursive, a mutex cannot",
+      "A mutex is used for interrupts only",
+      "There is no functional difference"
+    ],
+    "correctAnswer": "A mutex has priority inheritance, while a binary semaphore does not",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What happens when a task attempts to read from an empty queue with a block time specified?",
+    "options": [
+      "The task is deleted",
+      "The task enters the Blocked state until data arrives or timeout occurs",
+      "The function returns an error immediately",
+      "The CPU faults"
+    ],
+    "correctAnswer": "The task enters the Blocked state until data arrives or timeout occurs",
+    "topic": "Queues",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which configuration macro determines if dynamic allocation, static allocation, or both are enabled?",
+    "options": [
+      "configSUPPORT_DYNAMIC_ALLOCATION",
+      "configUSE_STATIC_ALLOCATION",
+      "configSUPPORT_STATIC_ALLOCATION",
+      "Both configSUPPORT_DYNAMIC_ALLOCATION and configSUPPORT_STATIC_ALLOCATION"
+    ],
+    "correctAnswer": "Both configSUPPORT_DYNAMIC_ALLOCATION and configSUPPORT_STATIC_ALLOCATION",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the function of vTaskSuspendAll()?",
+    "options": [
+      "Suspends all tasks in the system",
+      "Suspends the scheduler while leaving interrupts enabled",
+      "Disables all hardware interrupts",
+      "Suspends the current task only"
+    ],
+    "correctAnswer": "Suspends the scheduler while leaving interrupts enabled",
+    "topic": "Scheduler Control",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Which heap implementation (heap_x.c) provides both allocation and deallocation and coalesces adjacent free blocks?",
+    "options": [
+      "heap_1.c",
+      "heap_2.c",
+      "heap_4.c",
+      "heap_3.c"
+    ],
+    "correctAnswer": "heap_4.c",
+    "topic": "Memory Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is a critical section in FreeRTOS used for?",
+    "options": [
+      "Preventing tasks of lower priority from running",
+      "Disabling context switching and/or interrupts to protect shared data atomically",
+      "Managing high-speed DMA transfers",
+      "Handling critical error exceptions"
+    ],
+    "correctAnswer": "Disabling context switching and/or interrupts to protect shared data atomically",
+    "topic": "Critical Sections",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the primary role of the RTOS daemon / timer task?",
+    "options": [
+      "To execute software timer callback functions",
+      "To manage low-power sleep modes",
+      "To handle all hardware timer peripherals",
+      "To monitor stack overflows"
+    ],
+    "correctAnswer": "To execute software timer callback functions",
+    "topic": "Timers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "How are task stack overflows detected when configCHECK_FOR_STACK_OVERFLOW is set to 2?",
+    "options": [
+      "By checking if the stack pointer exceeds heap limits",
+      "By checking if a specific pattern (canary) overwritten at the end of the stack has been corrupted",
+      "By using the MPU to generate a memory fault",
+      "By monitoring CPU usage percentage"
+    ],
+    "correctAnswer": "By checking if a specific pattern (canary) overwritten at the end of the stack has been corrupted",
+    "topic": "Stack Overflow",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the main difference between xQueueSend() and xQueueSendFromISR()?",
+    "options": [
+      "xQueueSend() can block, whereas xQueueSendFromISR() cannot block and is safe to call from an ISR",
+      "xQueueSendFromISR() is used for receiving data",
+      "There is no difference; they are aliases",
+      "xQueueSendFromISR() can only be called from tasks"
+    ],
+    "correctAnswer": "xQueueSend() can block, whereas xQueueSendFromISR() cannot block and is safe to call from an ISR",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What are Event Groups used for in FreeRTOS?",
+    "options": [
+      "Grouping tasks by priority",
+      "Allowing a task to wait for a combination of multiple binary flags/events",
+      "Allocating memory pools",
+      "Managing priority inversion"
+    ],
+    "correctAnswer": "Allowing a task to wait for a combination of multiple binary flags/events",
+    "topic": "Event Groups",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "When using stream buffers or message buffers, what is the key characteristic compared to standard queues?",
+    "options": [
+      "They are designed for byte-stream data rather than fixed-size items",
+      "They can only hold integers",
+      "They do not require memory allocation",
+      "They can only be accessed from ISRs"
+    ],
+    "correctAnswer": "They are designed for byte-stream data rather than fixed-size items",
+    "topic": "Stream Buffers",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the purpose of uxTaskGetStackHighWaterMark()?",
+    "options": [
+      "To set the maximum stack size for a task",
+      "To return the minimum amount of free stack space a task has had since its creation",
+      "To trigger a stack overflow error",
+      "To resize the task stack dynamically"
+    ],
+    "correctAnswer": "To return the minimum amount of free stack space a task has had since its creation",
+    "topic": "Debugging",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What does portYIELD_FROM_ISR() do?",
+    "options": [
+      "Forces an immediate context switch from within an interrupt service routine if required",
+      "Terminates the current ISR",
+      "Restores the previous task state",
+      "Resets the hardware timer"
+    ],
+    "correctAnswer": "Forces an immediate context switch from within an interrupt service routine if required",
+    "topic": "Interrupts",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the behavior of a recursive mutex?",
+    "options": [
+      "It can be taken multiple times by the same task without deadlocking, requiring an equal number of gives",
+      "It allows multiple tasks to access the resource simultaneously",
+      "It automatically boosts task priority indefinitely",
+      "It can only be used inside recursive functions"
+    ],
+    "correctAnswer": "It can be taken multiple times by the same task without deadlocking, requiring an equal number of gives",
+    "topic": "Synchronization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "How does FreeRTOS handle priority inversion when standard mutexes are used?",
+    "options": [
+      "It ignores priority inversion",
+      "It uses priority inheritance, temporarily raising the priority of the mutex holder to match the blocked high-priority task",
+      "It terminates the offending task",
+      "It switches to cooperative scheduling"
+    ],
+    "correctAnswer": "It uses priority inheritance, temporarily raising the priority of the mutex holder to match the blocked high-priority task",
+    "topic": "Synchronization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "In FreeRTOS with MPU (Memory Protection Unit) support enabled, what is a 'Privileged' task versus an 'Unprivileged' task?",
+    "options": [
+      "Privileged tasks run faster than unprivileged tasks",
+      "Privileged tasks have access to the entire memory map, while unprivileged tasks are restricted to their own defined regions",
+      "Unprivileged tasks cannot use queues or semaphores",
+      "There is no security distinction in FreeRTOS"
+    ],
+    "correctAnswer": "Privileged tasks have access to the entire memory map, while unprivileged tasks are restricted to their own defined regions",
+    "topic": "MPU",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What potential issue arises if a FreeRTOS API function that can block (e.g., vTaskDelay or xQueueReceive with a timeout) is called from an ISR or a critical section?",
+    "options": [
+      "Compiler error",
+      "Undefined behavior, kernel crash, or system lockup because blocking is not allowed in ISRs/critical sections",
+      "Automatic promotion of the ISR to a task",
+      "The timeout is ignored and execution continues"
+    ],
+    "correctAnswer": "Undefined behavior, kernel crash, or system lockup because blocking is not allowed in ISRs/critical sections",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Under the hood, how does heap_5.c differ from heap_4.c?",
+    "options": [
+      "heap_5 allows memory to be spanned across multiple non-contiguous memory regions, whereas heap_4 uses a single contiguous block",
+      "heap_5 uses dynamic virtual memory",
+      "heap_5 does not support free() operations",
+      "heap_5 is thread-unsafe"
+    ],
+    "correctAnswer": "heap_5 allows memory to be spanned across multiple non-contiguous memory regions, whereas heap_4 uses a single contiguous block",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the exact mechanism by which task notifications are faster and more lightweight than binary semaphores?",
+    "options": [
+      "Task notifications use direct access to task control blocks (TCBs) without requiring a separate kernel object like a semaphore structure",
+      "Task notifications bypass the scheduler entirely",
+      "Task notifications do not store any state",
+      "They use hardware DMA channels"
+    ],
+    "correctAnswer": "Task notifications use direct access to task control blocks (TCBs) without requiring a separate kernel object like a semaphore structure",
+    "topic": "Task Notifications",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What happens to the tick count variable when it overflows, and how does FreeRTOS handle blocked task wakeups across the overflow?",
+    "options": [
+      "The system reboots immediately",
+      "FreeRTOS uses TickType_t arithmetic and comparative macros (e.g., list/time comparisons) that correctly handle wrap-around conditions",
+      "All blocked tasks are permanently stuck",
+      "The tick count is capped at its maximum value and stops incrementing"
+    ],
+    "correctAnswer": "FreeRTOS uses TickType_t arithmetic and comparative macros (e.g., list/time comparisons) that correctly handle wrap-around conditions",
+    "topic": "Kernel Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the consequence of calling taskENTER_CRITICAL_FROM_ISR() on architectures like ARM Cortex-M?",
+    "options": [
+      "It disables all interrupts globally",
+      "It alters the BASEPRI register to mask interrupts up to configMAX_SYSCALL_INTERRUPT_PRIORITY",
+      "It triggers a hard fault",
+      "It suspends the task scheduler"
+    ],
+    "correctAnswer": "It alters the BASEPRI register to mask interrupts up to configMAX_SYSCALL_INTERRUPT_PRIORITY",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "Why must third-party libraries called from multiple FreeRTOS tasks be re-entrant or protected by mutexes?",
+    "options": [
+      "Because FreeRTOS runs on multi-core systems by default",
+      "Because pre-emptive context switching can interrupt library execution mid-function, corrupting static variables or shared state",
+      "Because the compiler optimizes out non-reentrant functions",
+      "Libraries cannot be called from FreeRTOS tasks"
+    ],
+    "correctAnswer": "Because pre-emptive context switching can interrupt library execution mid-function, corrupting static variables or shared state",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "In FreeRTOS SMP (Symmetric Multiprocessing), how is task migration between cores managed?",
+    "options": [
+      "Tasks can automatically migrate between cores unless pinned to a specific core using affinity settings",
+      "Tasks are statically bound at compile time and can never migrate",
+      "Migration requires a hardware reboot",
+      "Cores share the exact same task stack simultaneously"
+    ],
+    "correctAnswer": "Tasks can automatically migrate between cores unless pinned to a specific core using affinity settings",
+    "topic": "SMP",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What does heap_3.c do differently from heap_1, 2, and 4?",
+    "options": [
+      "It wraps standard library malloc() and free() inside FreeRTOS suspension calls for thread safety",
+      "It allocates memory on the stack",
+      "It does not allow deallocation",
+      "It uses fixed-size memory blocks exclusively"
+    ],
+    "correctAnswer": "It wraps standard library malloc() and free() inside FreeRTOS suspension calls for thread safety",
+    "topic": "Memory Management",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the role ofuxListRemove() and vListInsert() in the FreeRTOS scheduler design?",
+    "options": [
+      "They are internal linked-list manipulation functions used to manage ready, blocked, and suspended task lists efficiently",
+      "They are user-facing API functions for sorting arrays",
+      "They manage flash memory storage sectors",
+      "They control hardware timer registers"
+    ],
+    "correctAnswer": "They are internal linked-list manipulation functions used to manage ready, blocked, and suspended task lists efficiently",
+    "topic": "Kernel Internals",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "When configuring configMAX_SYSCALL_INTERRUPT_PRIORITY on ARM Cortex-M, what does setting it incorrectly (e.g., too high or too low numerically) lead to?",
+    "options": [
+      "Interrupts that call FreeRTOS API functions may corrupt kernel data structures or fail to execute safely",
+      "The linker throws an error",
+      "The CPU operates at a lower clock speed",
+      "Tasks lose their priority assignments"
+    ],
+    "correctAnswer": "Interrupts that call FreeRTOS API functions may corrupt kernel data structures or fail to execute safely",
+    "topic": "Interrupts",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "How does ulTaskNotifyTake() differ from ulTaskNotifyValueClear() or standard semaphore takes?",
+    "options": [
+      "It can automatically clear or decrement the notification value upon receiving it, acting like a counting or binary semaphore",
+      "It deletes the task when called",
+      "It operates exclusively in interrupt context",
+      "It bypasses all timeout parameters"
+    ],
+    "correctAnswer": "It can automatically clear or decrement the notification value upon receiving it, acting like a counting or binary semaphore",
+    "topic": "Task Notifications",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the primary architectural limitation of using software timer callbacks in FreeRTOS?",
+    "options": [
+      "They execute in the context of the timer service/daemon task, meaning they must not block or call functions that cause the daemon task to block",
+      "They cannot use floating-point math",
+      "They can only be triggered once",
+      "They run with higher priority than hardware interrupts"
+    ],
+    "correctAnswer": "They execute in the context of the timer service/daemon task, meaning they must not block or call functions that cause the daemon task to block",
+    "topic": "Timers",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "FreeRTOS",
+    "question": "What is the precise effect of calling vTaskSuspend(xTaskHandle) on a task that is currently in the Blocked state (e.g., waiting on a queue)?",
+    "options": [
+      "The task is moved to the Suspended state and will not wake up when the queue event occurs until it is explicitly resumed",
+      "It immediately wakes up and runs",
+      "It causes a kernel panic",
+      "It has no effect until the block timeout expires"
+    ],
+    "correctAnswer": "The task is moved to the Suspended state and will not wake up when the queue event occurs until it is explicitly resumed",
+    "topic": "Task Management",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]

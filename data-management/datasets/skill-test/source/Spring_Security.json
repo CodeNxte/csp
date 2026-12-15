@@ -1,0 +1,632 @@
+[
+  {
+    "skillName": "Spring Security",
+    "question": "What is the primary function of Spring Security?",
+    "options": [
+      "Database ORM mapping",
+      "Authentication and Access Control",
+      "JSON parsing",
+      "View rendering"
+    ],
+    "correctAnswer": "Authentication and Access Control",
+    "topic": "Overview",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which annotation is typically used to enable Spring Security in a Spring Boot application?",
+    "options": [
+      "@EnableAutoConfiguration",
+      "@EnableWebSecurity",
+      "@EnableGlobalMethodSecurity",
+      "@EnableSecurityManagement"
+    ],
+    "correctAnswer": "@EnableWebSecurity",
+    "topic": "Configuration",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What interface represents a successfully authenticated user in Spring Security?",
+    "options": [
+      "UserEntity",
+      "SecurityUser",
+      "Authentication",
+      "PrincipalSession"
+    ],
+    "correctAnswer": "Authentication",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which class is commonly implemented to load user-specific data during authentication?",
+    "options": [
+      "UserDetailsService",
+      "AuthenticationManager",
+      "PasswordEncoder",
+      "SecurityFilterChain"
+    ],
+    "correctAnswer": "UserDetailsService",
+    "topic": "User Details",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the recommended PasswordEncoder in modern Spring Security applications?",
+    "options": [
+      "NoOpPasswordEncoder",
+      "MessageDigestPasswordEncoder",
+      "BCryptPasswordEncoder",
+      "StandardPasswordEncoder"
+    ],
+    "correctAnswer": "BCryptPasswordEncoder",
+    "topic": "Password Encoding",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which mechanism protects against Cross-Site Request Forgery (CSRF) attacks by default in Spring Security?",
+    "options": [
+      "CSRF tokens",
+      "HTTP basic auth",
+      "JWT verification",
+      "CORS headers"
+    ],
+    "correctAnswer": "CSRF tokens",
+    "topic": "CSRF",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the default URL for the auto-generated login page in Spring Security?",
+    "options": [
+      "/signin",
+      "/auth/login",
+      "/login",
+      "/security/login"
+    ],
+    "correctAnswer": "/login",
+    "topic": "Web Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which method on HttpSecurity is used to configure URL-based authorization rules?",
+    "options": [
+      "authorizeRequests() / authorizeHttpRequests()",
+      "secureUrls()",
+      "setPermissions()",
+      "checkAccess()"
+    ],
+    "correctAnswer": "authorizeRequests() / authorizeHttpRequests()",
+    "topic": "Authorization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What does the method permitAll() do when configuring HTTP security?",
+    "options": [
+      "Allows access only to authenticated users",
+      "Allows unrestricted access to specific URLs",
+      "Grants admin privileges",
+      "Disables security entirely"
+    ],
+    "correctAnswer": "Allows unrestricted access to specific URLs",
+    "topic": "Authorization",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which HTTP header is commonly used for Basic Authentication?",
+    "options": [
+      "X-Auth-Token",
+      "Authorization",
+      "Session-ID",
+      "Bearer-Token"
+    ],
+    "correctAnswer": "Authorization",
+    "topic": "Authentication",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the main purpose of the SecurityContextHolder?",
+    "options": [
+      "To store database connection details",
+      "To hold the details of the currently authenticated user",
+      "To cache HTTP requests",
+      "To manage session timeouts"
+    ],
+    "correctAnswer": "To hold the details of the currently authenticated user",
+    "topic": "Security Context",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which dependency is added to a Maven project to include Spring Security in Spring Boot?",
+    "options": [
+      "spring-boot-starter-security",
+      "spring-security-core",
+      "spring-starter-auth",
+      "spring-boot-security-web"
+    ],
+    "correctAnswer": "spring-boot-starter-security",
+    "topic": "Dependency Management",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How do you invalidate the user session upon logout in Spring Security?",
+    "options": [
+      "logout().invalidateHttpSession(true)",
+      "session.destroy()",
+      "clearSession()",
+      "securityContext.clear()"
+    ],
+    "correctAnswer": "logout().invalidateHttpSession(true)",
+    "topic": "Logout",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which annotation enables method-level security using roles or expressions?",
+    "options": [
+      "@Secured",
+      "@CheckRole",
+      "@AccessAllowed",
+      "@AuthorizeMethod"
+    ],
+    "correctAnswer": "@Secured",
+    "topic": "Method Security",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the default behavior of Spring Security regarding CSRF protection for GET requests?",
+    "options": [
+      "CSRF is strictly enforced for GET requests",
+      "CSRF is ignored for safe methods like GET",
+      "GET requests require a CSRF token header",
+      "GET requests cause an exception"
+    ],
+    "correctAnswer": "CSRF is ignored for safe methods like GET",
+    "topic": "CSRF",
+    "difficulty": "Easy",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "In modern Spring Security (5.4+ / 6.0+), how is the security filter chain bean typically defined?",
+    "options": [
+      "By extending WebSecurityConfigurerAdapter",
+      "By defining a SecurityFilterChain bean",
+      "By implementing SecurityConfig",
+      "By configuring application.properties"
+    ],
+    "correctAnswer": "By defining a SecurityFilterChain bean",
+    "topic": "Configuration",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the role of the AuthenticationManager in Spring Security?",
+    "options": [
+      "To authenticate a request by delegating to a list of AuthenticationProviders",
+      "To generate JWT tokens",
+      "To map database users to roles",
+      "To render login views"
+    ],
+    "correctAnswer": "To authenticate a request by delegating to a list of AuthenticationProviders",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which component is responsible for processing an incoming HTTP Basic authentication request?",
+    "options": [
+      "BasicAuthenticationFilter",
+      "UsernamePasswordAuthenticationFilter",
+      "SecurityContextPersistenceFilter",
+      "CsrfFilter"
+    ],
+    "correctAnswer": "BasicAuthenticationFilter",
+    "topic": "Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How can you disable CSRF protection for specific endpoints (e.g., REST APIs)?",
+    "options": [
+      "http.csrf(csrf -> csrf.disable())",
+      "http.csrf().active(false)",
+      "http.ignoreCsrf(\"/api/**\")",
+      "http.disableCsrf()"
+    ],
+    "correctAnswer": "http.csrf(csrf -> csrf.disable())",
+    "topic": "CSRF",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What does the hasRole('ADMIN') expression automatically prepend to the role name under the hood?",
+    "options": [
+      "ROLE_",
+      "AUTH_",
+      "PERMISSION_",
+      "ADMIN_PREFIX_"
+    ],
+    "correctAnswer": "ROLE_",
+    "topic": "Authorization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which strategy in SecurityContextHolder stores the security context in the HttpSession?",
+    "options": [
+      "MODE_THREADLOCAL",
+      "MODE_GLOBAL",
+      "MODE_INHERITABLETHREADLOCAL",
+      "MODE_SESSION"
+    ],
+    "correctAnswer": "MODE_THREADLOCAL",
+    "topic": "Security Context",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the purpose of the UserDetails interface?",
+    "options": [
+      "To provide core user information to the DaoAuthenticationProvider",
+      "To represent an HTTP request",
+      "To manage database transactions",
+      "To store JWT signatures"
+    ],
+    "correctAnswer": "To provide core user information to the DaoAuthenticationProvider",
+    "topic": "User Details",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which annotation allows expression-based access control on methods, supporting SpEL?",
+    "options": [
+      "@PreAuthorize",
+      "@SecureExpression",
+      "@CheckAccess",
+      "@MethodSecurity"
+    ],
+    "correctAnswer": "@PreAuthorize",
+    "topic": "Method Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How do you configure stateless session management for a REST API using Spring Security?",
+    "options": [
+      "http.sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))",
+      "http.session(SessionMode.STATIK)",
+      "http.stateless()",
+      "http.sessionManagement().disable()"
+    ],
+    "correctAnswer": "http.sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))",
+    "topic": "Session Management",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the function of a custom OncePerRequestFilter?",
+    "options": [
+      "To ensure a filter is executed exactly once per request dispatch",
+      "To restrict requests to once per minute",
+      "To prevent duplicate database queries",
+      "To limit login attempts"
+    ],
+    "correctAnswer": "To ensure a filter is executed exactly once per request dispatch",
+    "topic": "Filters",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which class is typically used to configure global method security annotations like @PreAuthorize?",
+    "options": [
+      "@EnableMethodSecurity",
+      "@EnableGlobalMethodSecurity",
+      "Both @EnableMethodSecurity and @EnableGlobalMethodSecurity depending on version",
+      "@MethodSecurityConfig"
+    ],
+    "correctAnswer": "Both @EnableMethodSecurity and @EnableGlobalMethodSecurity depending on version",
+    "topic": "Method Security",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What exception is thrown when an unauthenticated user attempts to access a secured resource?",
+    "options": [
+      "AccessDeniedException",
+      "AuthenticationException",
+      "UnauthorizedException",
+      "SecurityException"
+    ],
+    "correctAnswer": "AuthenticationException",
+    "topic": "Exceptions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What exception is thrown when an authenticated user attempts to access a resource they lack permissions for?",
+    "options": [
+      "AccessDeniedException",
+      "AuthenticationException",
+      "ForbiddenException",
+      "PermissionException"
+    ],
+    "correctAnswer": "AccessDeniedException",
+    "topic": "Exceptions",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How can you register a custom AuthenticationProvider in Spring Security?",
+    "options": [
+      "By exposing it as a Spring bean and letting AuthenticationManager use it",
+      "By adding it to application.properties",
+      "By calling http.authenticationProvider() in the filter chain",
+      "Both exposing as a bean or adding via AuthenticationManagerBuilder"
+    ],
+    "correctAnswer": "Both exposing as a bean or adding via AuthenticationManagerBuilder",
+    "topic": "Authentication",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "Which interface represents granted authorities/roles assigned to a user?",
+    "options": [
+      "GrantedAuthority",
+      "UserRole",
+      "PermissionToken",
+      "AccessRight"
+    ],
+    "correctAnswer": "GrantedAuthority",
+    "topic": "Authorization",
+    "difficulty": "Medium",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "When implementing a custom JWT filter, where should it typically be positioned in the Spring Security filter chain?",
+    "options": [
+      "Before UsernamePasswordAuthenticationFilter",
+      "After FilterSecurityInterceptor",
+      "At the very end of the chain",
+      "Before CsrfFilter"
+    ],
+    "correctAnswer": "Before UsernamePasswordAuthenticationFilter",
+    "topic": "JWT & Filters",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the purpose of the AuthenticationEventPublisher in Spring Security?",
+    "options": [
+      "To publish application events for successful and failed authentications",
+      "To broadcast WebSocket messages on login",
+      "To trigger database replication",
+      "To log HTTP traffic"
+    ],
+    "correctAnswer": "To publish application events for successful and failed authentications",
+    "topic": "Events",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How does DelegatingFilterProxy integrate Spring Security with the standard Servlet container?",
+    "options": [
+      "It delegates Servlet filter lifecycle calls to a Spring bean implementing Filter",
+      "It replaces the servlet container entirely",
+      "It intercepts JDBC connections",
+      "It compiles security rules into bytecode"
+    ],
+    "correctAnswer": "It delegates Servlet filter lifecycle calls to a Spring bean implementing Filter",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the primary role of the FilterChainProxy?",
+    "options": [
+      "To manage zero or more security filter chains for matching request patterns",
+      "To proxy database requests",
+      "To handle OAuth2 token exchange",
+      "To encrypt HTTP payloads"
+    ],
+    "correctAnswer": "To manage zero or more security filter chains for matching request patterns",
+    "topic": "Architecture",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How can you propagate the SecurityContext to asynchronously executed threads (e.g., @Async)?",
+    "options": [
+      "Using DelegatingSecurityContextExecutor or DelegatingSecurityContextAsyncTaskExecutor",
+      "By setting MODE_THREADLOCAL",
+      "It propagates automatically without configuration",
+      "Using @AsyncSecurity annotation"
+    ],
+    "correctAnswer": "Using DelegatingSecurityContextExecutor or DelegatingSecurityContextAsyncTaskExecutor",
+    "topic": "Concurrency",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the exact mechanism by which DaoAuthenticationProvider verifies passwords?",
+    "options": [
+      "It loads user details via UserDetails, then compares encoded passwords using PasswordEncoder",
+      "It performs a SQL query comparing raw strings",
+      "It uses asymmetric cryptography signatures",
+      "It delegates to the servlet container realm"
+    ],
+    "correctAnswer": "It loads user details via UserDetails, then compares encoded passwords using PasswordEncoder",
+    "topic": "Authentication",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "When configuring OAuth2 Resource Server with opaque tokens, which bean or property is essential?",
+    "options": [
+      "OpaqueTokenIntrospector",
+      "JwtDecoder",
+      "AuthorizationServerSettings",
+      "ClientRegistrationRepository"
+    ],
+    "correctAnswer": "OpaqueTokenIntrospector",
+    "topic": "OAuth2",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What does the remember-me feature use by default to secure the remember-me cookie against theft?",
+    "options": [
+      "SHA-256 hashing of username, expiration time, and password combined with a private key",
+      "Plaintext storage in cookies",
+      "RSA encryption with a 4096-bit key",
+      "IP address binding only"
+    ],
+    "correctAnswer": "SHA-256 hashing of username, expiration time, and password combined with a private key",
+    "topic": "Remember-Me",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How does Spring Security handle CORS preflight (OPTIONS) requests when configuring security rules?",
+    "options": [
+      "They are automatically allowed if cors() is enabled, or must be explicitly permitted via requestMatchers(HttpMethod.OPTIONS)",
+      "They are blocked by CSRF by default",
+      "They require Basic Authentication",
+      "They bypass the security filter chain entirely"
+    ],
+    "correctAnswer": "They are automatically allowed if cors() is enabled, or must be explicitly permitted via requestMatchers(HttpMethod.OPTIONS)",
+    "topic": "CORS",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the function of RequestCache in Spring Security?",
+    "options": [
+      "To save the original unauthenticated request so the user can be redirected after successful login",
+      "To cache authorization decisions for performance",
+      "To store static CSS and JS assets securely",
+      "To buffer incoming POST bodies"
+    ],
+    "correctAnswer": "To save the original unauthenticated request so the user can be redirected after successful login",
+    "topic": "Web Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "In Method Security, how can you write a custom permission evaluator instead of relying solely on roles?",
+    "options": [
+      "Implement the PermissionEvaluator interface and register it with MethodSecurityExpressionHandler",
+      "Extend GlobalMethodSecurityConfiguration and override evaluate()",
+      "Use the @CustomPermission annotation",
+      "Configure a custom AccessDecisionVoter"
+    ],
+    "correctAnswer": "Implement the PermissionEvaluator interface and register it with MethodSecurityExpressionHandler",
+    "topic": "Method Security",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the purpose of an AccessDecisionVoter in the pre-Spring Security 6 architecture (or custom access control)?",
+    "options": [
+      "To vote (ACCESS_GRANTED, ACCESS_DENIED, ACCESS_ABSTAIN) on whether an authentication holds a given config attribute",
+      "To cast votes during user registration",
+      "To select the active identity provider in OAuth2",
+      "To determine password strength"
+    ],
+    "correctAnswer": "To vote (ACCESS_GRANTED, ACCESS_DENIED, ACCESS_ABSTAIN) on whether an authentication holds a given config attribute",
+    "topic": "Authorization",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "How does Spring Security's DelegatingPasswordEncoder handle passwords with legacy hashes (e.g., plain text or MD5)?",
+    "options": [
+      "It uses a prefix identifier (like {bcrypt} or {noop}) to route verification to the correct PasswordEncoder implementation",
+      "It rejects all legacy hashes immediately",
+      "It automatically migrates them without user interaction",
+      "It downgrades security settings globally"
+    ],
+    "correctAnswer": "It uses a prefix identifier (like {bcrypt} or {noop}) to route verification to the correct PasswordEncoder implementation",
+    "topic": "Password Encoding",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "When configuring OAuth2 Login, how does Spring Security obtain user attributes from the provider after a successful token exchange?",
+    "options": [
+      "Via the OAuth2UserService (DefaultOAuth2UserService) calling the UserInfo endpoint",
+      "By parsing claims embedded in the redirect URL",
+      "By querying the local database directly",
+      "Using HTTP Basic credentials"
+    ],
+    "correctAnswer": "Via the OAuth2UserService (DefaultOAuth2UserService) calling the UserInfo endpoint",
+    "topic": "OAuth2",
+    "difficulty": "Hard",
+    "status": "active"
+  },
+  {
+    "skillName": "Spring Security",
+    "question": "What is the precise role of SecurityContextRepository in Spring Security 6?",
+    "options": [
+      "To load and save the SecurityContext between HTTP requests (e.g., using HttpSession)",
+      "To query user credentials from SQL databases",
+      "To log security audit trails to disk",
+      "To manage JWT encryption keys"
+    ],
+    "correctAnswer": "To load and save the SecurityContext between HTTP requests (e.g., using HttpSession)",
+    "topic": "Security Context",
+    "difficulty": "Hard",
+    "status": "active"
+  }
+]
