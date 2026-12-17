@@ -29,7 +29,7 @@ export async function POST(req: Request) {
     if (!rotated) {
       // The refresh cookie is unusable: drop the browser session now instead
       // of leaving stale cookies behind until they expire.
-      return clearSessionCookies(fail("Invalid or expired refresh token", 401));
+      return clearSessionCookies(fail("Invalid or expired refresh token", 401), req);
     }
 
     // Enforce bans on every refresh: a banned user's existing sessions
@@ -41,13 +41,14 @@ export async function POST(req: Request) {
           403,
           { errorCode: "ACCOUNT_BANNED" },
         ),
+        req,
       );
     }
 
     const res = ok({
       user: stripPassword(rotated.user),
     });
-    return setSessionCookies(res, rotated.accessToken, rotated.refreshToken);
+    return setSessionCookies(res, rotated.accessToken, rotated.refreshToken, req);
   } catch (e) {
     return prismaError(e);
   }

@@ -1,186 +1,263 @@
 "use client";
 
-import { useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Bookmark, CheckCircle2, Search } from "lucide-react";
+import { ArrowRight, CheckCircle2, Compass, Search, Sparkles } from "lucide-react";
 import toast from "react-hot-toast";
+import { Card } from "@/components/ui/Card";
+import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
-import { useWorkspaceStore } from "@/stores/workspace-store";
-import { cn } from "@/lib/cn";
+import { Input } from "@/components/ui/Input";
+import { LinearProgress } from "@/components/ui/Progress";
+import { Modal } from "@/components/ui/Modal";
+import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
+import { apiFetch } from "@/lib/http";
+import { skillService } from "@/services/api";
 
-const ROLE_CATALOG = [
-  {
-    title: "Full Stack Developer",
-    category: "Engineering",
-    match: 88,
-    salary: "₹10L – ₹24L / yr",
-    skills: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL"],
-  },
-  {
-    title: "Frontend Developer",
-    category: "Engineering",
-    match: 92,
-    salary: "₹8L – ₹20L / yr",
-    skills: ["React", "TypeScript", "Tailwind CSS", "Web Performance"],
-  },
-  {
-    title: "Backend Developer",
-    category: "Engineering",
-    match: 76,
-    salary: "₹10L – ₹25L / yr",
-    skills: ["Node.js", "PostgreSQL", "Redis", "API Security", "Docker"],
-  },
-  {
-    title: "AI / ML Engineer",
-    category: "Applied AI",
-    match: 68,
-    salary: "₹14L – ₹32L / yr",
-    skills: ["Python", "RAG", "LLM APIs", "Vector Search", "Evaluation"],
-  },
-  {
-    title: "Data Analyst",
-    category: "Data",
-    match: 71,
-    salary: "₹7L – ₹16L / yr",
-    skills: ["SQL", "Python", "Statistics", "Power BI", "Data Modeling"],
-  },
-  {
-    title: "Cloud Engineer",
-    category: "Infrastructure",
-    match: 64,
-    salary: "₹11L – ₹26L / yr",
-    skills: ["AWS", "Docker", "Kubernetes", "Terraform", "CI/CD"],
-  },
-];
+interface MatchedRole {
+  id: number;
+  title: string;
+  category: string;
+  description: string;
+  experienceLevel: string;
+  fitScore: number;
+  matchedSkills: string[];
+  missingSkills: string[];
+  essentialSkills: string[];
+}
 
 export function RoleExplorer() {
-  const savedRoles = useWorkspaceStore((s) => s.savedRoles);
-  const toggleSavedRole = useWorkspaceStore((s) => s.toggleSavedRole);
-  const updateProfile = useWorkspaceStore((s) => s.updateProfile);
-
+  const [roles, setRoles] = useState<MatchedRole[]>([]);
+  const [targetRole, setTargetRole] = useState<string>("");
+  const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState("");
-  const [tab, setTab] = useState<"all" | "best" | "saved">("all");
+  const [category, setCategory] = useState("All");
+  const [selected, setSelected] = useState<MatchedRole | null>(null);
+  const [switching, setSwitching] = useState(false);
 
-  const filtered = ROLE_CATALOG.filter((r) => {
-    if (tab === "best" && r.match < 80) return false;
-    if (tab === "saved" && !savedRoles.includes(r.title)) return false;
-    if (
-      query.trim() &&
-      !r.title.toLowerCase().includes(query.toLowerCase()) &&
-      !r.skills.some((s) => s.toLowerCase().includes(query.toLowerCase()))
-    ) {
-      return false;
+  useEffect(() => {
+    let active = true;
+    apiFetch<{ targetRole?: string; roles: MatchedRole[] }>("/api/roles/match")
+      .then((res) => {
+        if (!active) return;
+        setRoles(res.roles || []);
+        setTargetRole(res.targetRole || "");
+      })
+      .catch(() => {
+        toast.error("Could not load career role matches.");
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const categories = useMemo(() => {
+    const set = new Set<string>(["All"]);
+    roles.forEach((r) => {
+      if (r.category) set.add(r.category);
+    });
+    return Array.from(set);
+  }, [roles]);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return roles.filter((r) => {
+      const catOk = category === "All" || r.category === category;
+      const qOk =
+        !q ||
+        r.title.toLowerCase().includes(q) ||
+        r.description.toLowerCase().includes(q) ||
+        r.essentialSkills.some((s) => s.toLowerCase().includes(q));
+      return catOk && qOk;
+    });
+  }, [roles, query, category]);
+
+  const handleSetTargetRole = async (roleTitle: string) => {
+    setSwitching(true);
+    try {
+      await skillService.setTargetRole(roleTitle);
+      setTargetRole(roleTitle);
+      toast.success(`Target role set to ${roleTitle}`);
+      setSelected(null);
+    } catch {
+      toast.error("Could not update target role.");
+    } finally {
+      setSwitching(false);
     }
-    return true;
-  });
+  };
+
+  if (loading) {
+    return (
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <LoadingSkeleton className="h-56" />
+        <LoadingSkeleton className="h-56" />
+        <LoadingSkeleton className="h-56" />
+      </div>
+    );
+  }
 
   return (
-    <div className="space-y-4">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <div className="inline-flex rounded-full border border-white/95 bg-white/88 p-1 shadow-xs">
-          {(
-            [
-              { id: "all", label: "All Roles" },
-              { id: "best", label: "Best Matches (80%+)" },
-              { id: "saved", label: `Saved (${savedRoles.length})` },
-            ] as const
-          ).map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              onClick={() => setTab(t.id)}
-              className={cn(
-                "rounded-full px-4 py-1.5 text-xs font-bold transition",
-                tab === t.id
-                  ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white"
-                  : "text-[#4B5578]",
-              )}
-            >
-              {t.label}
-            </button>
-          ))}
+    <div className="space-y-6">
+      {/* Filter Toolbar */}
+      <Card padding="md">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="w-full md:max-w-sm">
+            <Input
+              placeholder="Search roles or skills (e.g. React, Cloud, AI)..."
+              icon={<Search className="h-4 w-4" />}
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+            />
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {categories.slice(0, 6).map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setCategory(cat)}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all cursor-pointer whitespace-nowrap shrink-0 ${
+                  category === cat
+                    ? "bg-brand-gradient text-white shadow-sm"
+                    : "bg-[#F5F6FF] text-[#68739B] hover:text-[#111B55] border border-[#E1E5F5]"
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
         </div>
+      </Card>
 
-        <div className="flex h-10 w-full sm:w-72 items-center gap-2 rounded-full border border-white/95 bg-white/90 px-4 shadow-xs">
-          <Search className="h-4 w-4 text-[#6B7599]" />
-          <input
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Filter roles or skills..."
-            aria-label="Filter roles or skills"
-            className="w-full bg-transparent text-xs font-medium text-[#11183F] placeholder:text-[#7C86A8] focus:outline-none"
-          />
-        </div>
-      </div>
-
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+      {/* Role Cards Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {filtered.map((role) => {
-          const isSaved = savedRoles.includes(role.title);
+          const isCurrent = targetRole.toLowerCase() === role.title.toLowerCase();
           return (
-            <div key={role.title} className="cs-frosted-card flex flex-col justify-between p-5">
-              <div>
+            <Card key={role.id} interactive className="flex flex-col justify-between" padding="md">
+              <div className="space-y-3">
                 <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <span className="text-[11px] font-bold text-[#6D28D9]">{role.category}</span>
-                    <h3 className="text-[16px] font-extrabold text-[#11183F]">{role.title}</h3>
-                  </div>
-                  <span className="cs-tabular rounded-full bg-gradient-to-r from-[#3B82F6] to-[#A855F7] px-3 py-1 text-xs font-extrabold text-white">
-                    {role.match}% Fit
-                  </span>
+                  <Badge tone="blue">{role.category}</Badge>
+                  <Badge tone={role.fitScore >= 70 ? "success" : role.fitScore >= 40 ? "purple" : "neutral"}>
+                    {role.fitScore}% Fit
+                  </Badge>
                 </div>
 
-                <p className="mt-1 text-xs font-semibold text-[#059669]">{role.salary}</p>
+                <div>
+                  <div className="flex items-center gap-2">
+                    <h3 className="text-base font-extrabold text-[#111B55]">{role.title}</h3>
+                    {isCurrent && <Badge tone="pink">Active Target</Badge>}
+                  </div>
+                  <p className="text-xs text-[#68739B] mt-1 line-clamp-2">{role.description}</p>
+                </div>
 
-                <div className="mt-3 flex flex-wrap gap-1.5">
-                  {role.skills.map((s) => (
+                <div className="space-y-1.5">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="text-[#68739B]">Skill Overlap</span>
+                    <span className="font-bold text-[#111B55] tabular-nums">
+                      {role.matchedSkills.length}/{role.matchedSkills.length + role.missingSkills.length}
+                    </span>
+                  </div>
+                  <LinearProgress value={role.fitScore} />
+                </div>
+
+                <div className="flex flex-wrap gap-1.5 pt-1">
+                  {role.essentialSkills.slice(0, 4).map((sk) => (
                     <span
-                      key={s}
-                      className="rounded-full bg-[#F3F6FF] px-2.5 py-0.5 text-[11px] font-semibold text-[#374166]"
+                      key={sk}
+                      className="rounded-full bg-[#F5F6FF] border border-[#E1E5F5] px-2.5 py-0.5 text-[11px] font-semibold text-[#111B55]"
                     >
-                      {s}
+                      {sk}
                     </span>
                   ))}
                 </div>
               </div>
 
-              <div className="mt-5 flex items-center gap-2">
-                <Button
-                  variant="gradient"
-                  size="sm"
-                  className="flex-1"
-                  onClick={() => {
-                    updateProfile({ targetRole: role.title });
-                    toast.success(`Target role set to ${role.title}`);
-                  }}
-                >
-                  <CheckCircle2 className="h-3.5 w-3.5" />
-                  <span>Set Target Role</span>
+              <div className="mt-5 pt-3 border-t border-[#E1E5F5] flex items-center justify-between gap-2">
+                <Button size="sm" variant="outline" onClick={() => setSelected(role)}>
+                  <Compass className="h-3.5 w-3.5" />
+                  <span>Inspect Fit</span>
                 </Button>
-                <button
-                  type="button"
-                  aria-label={`Save ${role.title}`}
-                  onClick={() => toggleSavedRole(role.title)}
-                  className={cn(
-                    "inline-flex h-9 w-9 items-center justify-center rounded-full border transition",
-                    isSaved
-                      ? "border-[#C4B5FD] bg-[#F3EEFF] text-[#6D28D9]"
-                      : "border-[#E4E9F7] bg-white text-[#5B6488]",
-                  )}
-                >
-                  <Bookmark className={cn("h-4 w-4", isSaved && "fill-current")} />
-                </button>
                 <Link
-                  href="/ats-check"
-                  aria-label={`Benchmark ${role.title} ATS`}
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#E4E9F7] bg-white text-[#4F46E5] hover:bg-[#F3F6FF]"
+                  href="/skills"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-[#3185F6] hover:underline whitespace-nowrap"
                 >
-                  <ArrowRight className="h-4 w-4" />
+                  <span>Roadmap</span>
+                  <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
-            </div>
+            </Card>
           );
         })}
       </div>
+
+      {/* Role Fit Modal */}
+      <Modal
+        open={Boolean(selected)}
+        onClose={() => setSelected(null)}
+        title={selected?.title}
+        subtitle={selected?.category}
+        maxWidth="max-w-xl"
+      >
+        {selected && (
+          <div className="space-y-5">
+            <p className="text-sm text-[#68739B] leading-relaxed">{selected.description}</p>
+
+            <div className="rounded-2xl bg-[#EAF3FF]/80 border border-[#3185F6]/20 p-4 flex items-center justify-between">
+              <div>
+                <p className="text-xs font-semibold text-[#68739B]">Current Role Match</p>
+                <p className="text-2xl font-extrabold text-[#111B55] tabular-nums">{selected.fitScore}%</p>
+              </div>
+              <Badge tone="blue">{selected.experienceLevel}</Badge>
+            </div>
+
+            <div className="space-y-2">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#0F8C61]">
+                Matched Skills ({selected.matchedSkills.length})
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {selected.matchedSkills.length === 0 ? (
+                  <span className="text-xs text-[#68739B]">No verified matches yet.</span>
+                ) : (
+                  selected.matchedSkills.map((s) => (
+                    <Badge key={s} tone="success">
+                      <CheckCircle2 className="h-3 w-3" />
+                      <span>{s}</span>
+                    </Badge>
+                  ))
+                )}
+              </div>
+            </div>
+
+            <div className="space-y-2">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
+                Skills to Close ({selected.missingSkills.length})
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {selected.missingSkills.slice(0, 10).map((s) => (
+                  <Badge key={s} tone="warning">
+                    {s}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex justify-end gap-2 pt-3 border-t border-[#E1E5F5]">
+              <Button variant="outline" onClick={() => setSelected(null)}>
+                Close
+              </Button>
+              <Button loading={switching} onClick={() => handleSetTargetRole(selected.title)}>
+                <Sparkles className="h-4 w-4" />
+                <span>Set as Target Role</span>
+              </Button>
+            </div>
+          </div>
+        )}
+      </Modal>
     </div>
   );
 }
+
+export default RoleExplorer;

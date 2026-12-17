@@ -1,117 +1,187 @@
 "use client";
 
-import { useState } from "react";
-import { Copy, Sparkles } from "lucide-react";
+import React, { useEffect, useState } from "react";
+import { Check, Copy, PenTool, Sparkles } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
-import { useWorkspaceStore } from "@/stores/workspace-store";
-import { cn } from "@/lib/cn";
+import { Badge } from "@/components/ui/Badge";
+import { Dropdown } from "@/components/ui/Dropdown";
+import { Input } from "@/components/ui/Input";
+import { apiFetch } from "@/lib/http";
 
-export default function ContentStudio() {
-  const user = useWorkspaceStore((s) => s.user);
-  const [docType, setDocType] = useState<"Cover Letter" | "Resume Bullets" | "LinkedIn Pitch">(
-    "Cover Letter",
-  );
-  const [company, setCompany] = useState("CodeNxte Engineering");
-  const [output, setOutput] = useState(
-    `Dear Hiring Team at CodeNxte Engineering,\n\nAs a ${user.targetRole} specializing in React, Next.js, TypeScript, and PostgreSQL, I build production web applications focused on reliability and measurable user impact. I would love to bring my full-stack engineering background to your product team.\n\nBest regards,\n${user.fullName}`,
-  );
+interface HistoryEntry {
+  id: number;
+  type: string;
+  output: string;
+  created_at: string;
+}
 
-  const generateDraft = () => {
-    if (docType === "Resume Bullets") {
-      setOutput(
-        `• Architected full-stack ${user.targetRole} workflows for ${company} using TypeScript and Next.js, reducing P95 load latency by 38%.\n• Automated end-to-end ATS validation and CI/CD pipelines across 20+ production routes.\n• Collaborated across design and backend teams to ship accessible frosted Bento interfaces.`,
-      );
-    } else if (docType === "LinkedIn Pitch") {
-      setOutput(
-        `Hi! I'm ${user.fullName}, a ${user.targetRole} with verified skills in ${user.skills
-          .slice(0, 4)
-          .map((s) => s.name)
-          .join(", ")}. I'm excited about the engineering work at ${company} and would love to connect about upcoming opportunities.`,
-      );
-    } else {
-      setOutput(
-        `Dear ${company} Team,\n\nI am writing to apply for the ${user.targetRole} opening. Over recent projects I have delivered full-stack TypeScript and PostgreSQL systems, achieved an 88% ATS readiness score, and built measurable product improvements. I look forward to discussing how I can contribute.\n\nWarm regards,\n${user.fullName}`,
-      );
+export function ContentStudio() {
+  const [contentType, setContentType] = useState("resume_bullets");
+  const [targetRole, setTargetRole] = useState("Full Stack Developer");
+  const [companyName, setCompanyName] = useState("");
+  const [tone, setTone] = useState("confident");
+  const [prompt, setPrompt] = useState("");
+  const [generating, setGenerating] = useState(false);
+  const [output, setOutput] = useState("");
+  const [history, setHistory] = useState<HistoryEntry[]>([]);
+  const [copied, setCopied] = useState(false);
+
+  const loadHistory = async () => {
+    try {
+      const res = await apiFetch<{ history?: HistoryEntry[] }>("/api/content-studio/history");
+      setHistory(res.history || []);
+    } catch {
+      /* ignore */
     }
-    toast.success(`Generated ${docType} for ${company}`);
+  };
+
+  useEffect(() => {
+    queueMicrotask(() => {
+      void loadHistory();
+    });
+  }, []);
+
+  const handleGenerate = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!prompt.trim()) return;
+    setGenerating(true);
+    try {
+      const res = await apiFetch<{ content?: string; output?: string }>("/api/content-studio/generate", {
+        method: "POST",
+        body: JSON.stringify({
+          contentType,
+          targetRole,
+          companyName,
+          tone,
+          prompt: prompt.trim(),
+        }),
+      });
+      setOutput(res.content || res.output || "");
+      toast.success("Content generated!");
+      await loadHistory();
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not generate content.");
+    } finally {
+      setGenerating(false);
+    }
+  };
+
+  const handleCopy = async () => {
+    if (!output) return;
+    await navigator.clipboard.writeText(output);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+    toast.success("Copied to clipboard!");
   };
 
   return (
     <PageWrapper
-      breadcrumbs={[
-        { label: "Resume & Jobs", href: "/resume" },
-        { label: "AI Content Studio" },
-      ]}
-      title={
-        <span className="inline-flex items-center gap-2.5">
-          <Sparkles className="h-7 w-7 text-[#7C3AED]" />
-          <span>AI Content Studio</span>
-        </span>
-      }
-      subtitle="Generate metric-driven resume bullets, tailored cover letters, and recruiter outreach."
+      title="AI Content Studio"
+      subtitle="Generate metric-driven resume bullets, tailored cover letters, and LinkedIn outreach."
+      icon={<PenTool className="h-5 w-5" />}
     >
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
-        <section className="cs-frosted-card lg:col-span-5 p-6 space-y-4">
-          <div className="flex flex-wrap gap-1.5">
-            {(["Cover Letter", "Resume Bullets", "LinkedIn Pitch"] as const).map((t) => (
-              <button
-                key={t}
-                type="button"
-                onClick={() => setDocType(t)}
-                className={cn(
-                  "rounded-full px-3.5 py-1.5 text-xs font-bold transition",
-                  docType === t
-                    ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white"
-                    : "bg-[#F3EEFF] text-[#5B21B6]",
-                )}
-              >
-                {t}
-              </button>
-            ))}
-          </div>
-
-          <div>
-            <label className="block text-xs font-bold text-[#4B5578] mb-1">Target Company</label>
-            <input
-              value={company}
-              onChange={(e) => setCompany(e.target.value)}
-              className="w-full rounded-xl border border-[#E4E9F7] bg-white px-3.5 py-2.5 text-xs font-semibold text-[#11183F] focus:border-[#6366F1] focus:outline-none"
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <Card className="lg:col-span-5" padding="md">
+          <CardHeader title="Prompt Composer" subtitle="Pick a format and share project context." />
+          <form onSubmit={handleGenerate} className="space-y-4">
+            <Dropdown
+              label="Format"
+              value={contentType}
+              onChange={setContentType}
+              options={[
+                { value: "resume_bullets", label: "Resume Impact Bullets (X-Y-Z)" },
+                { value: "cover_letter", label: "Tailored Cover Letter" },
+                { value: "skill_summary", label: "LinkedIn Headline & Summary" },
+                { value: "cold_outreach", label: "Recruiter Outreach Message" },
+              ]}
             />
-          </div>
-
-          <Button variant="gradient" className="w-full" onClick={generateDraft}>
-            <Sparkles className="h-4 w-4" />
-            <span>Generate {docType}</span>
-          </Button>
-        </section>
-
-        <section className="cs-frosted-card lg:col-span-7 p-6 space-y-3">
-          <div className="flex items-center justify-between">
-            <h2 className="text-sm font-extrabold text-[#11183F]">Generated Output</h2>
-            <Button
-              variant="secondary"
-              size="sm"
-              onClick={async () => {
-                try {
-                  await navigator.clipboard.writeText(output);
-                } catch {}
-                toast.success("Copied to clipboard!");
-              }}
-            >
-              <Copy className="h-3.5 w-3.5" />
-              <span>Copy</span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <Input label="Target Role" value={targetRole} onChange={(e) => setTargetRole(e.target.value)} />
+              <Input label="Company (Optional)" value={companyName} onChange={(e) => setCompanyName(e.target.value)} placeholder="e.g. Stripe" />
+            </div>
+            <Dropdown
+              label="Tone"
+              value={tone}
+              onChange={setTone}
+              options={[
+                { value: "confident", label: "Executive & Confident" },
+                { value: "technical", label: "Engineering-Focused" },
+                { value: "concise", label: "Ultra-Concise" },
+              ]}
+            />
+            <div className="space-y-1.5">
+              <label className="block text-xs font-semibold text-[#111B55]">Project or Achievement Context</label>
+              <textarea
+                rows={4}
+                required
+                value={prompt}
+                onChange={(e) => setPrompt(e.target.value)}
+                placeholder="Describe what you built, stack used, and measurable outcomes..."
+                className="w-full rounded-xl border border-[#E1E5F5] bg-white p-3 text-sm text-[#111B55] focus:outline-none focus:ring-2 focus:ring-[#3185F6]/25"
+              />
+            </div>
+            <Button type="submit" fullWidth size="lg" loading={generating}>
+              <Sparkles className="h-4 w-4" />
+              <span>Generate Draft</span>
             </Button>
+          </form>
+        </Card>
+
+        <Card className="lg:col-span-7 flex flex-col justify-between" padding="md">
+          <div>
+            <CardHeader
+              title="Generated Draft"
+              subtitle="Review, edit, and copy directly into your resume or applications."
+              action={
+                output ? (
+                  <Button size="sm" variant="soft" onClick={handleCopy}>
+                    {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+                    <span>{copied ? "Copied" : "Copy"}</span>
+                  </Button>
+                ) : null
+              }
+            />
+            {output ? (
+              <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed text-[#111B55] rounded-2xl border border-[#E1E5F5] bg-[#F5F6FF]/60 p-5">
+                {output}
+              </pre>
+            ) : (
+              <div className="rounded-2xl border border-dashed border-[#E1E5F5] bg-[#F5F6FF]/50 py-16 text-center text-sm text-[#68739B]">
+                Your generated bullets or cover letter will appear here.
+              </div>
+            )}
           </div>
-          <textarea
-            rows={9}
-            value={output}
-            onChange={(e) => setOutput(e.target.value)}
-            className="w-full rounded-2xl border border-[#E4E9F7] bg-[#FAFBFF] p-4 text-xs font-medium leading-relaxed text-[#11183F] focus:border-[#6366F1] focus:outline-none"
-          />
-        </section>
+
+          {history.length > 0 && (
+            <div className="mt-6 pt-4 border-t border-[#E1E5F5] space-y-2">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#68739B]">Recent Generations</p>
+              <div className="space-y-2 max-h-48 overflow-y-auto">
+                {history.slice(0, 4).map((h) => (
+                  <button
+                    key={h.id}
+                    type="button"
+                    onClick={() => setOutput(h.output)}
+                    className="w-full text-left rounded-xl border border-[#E1E5F5] bg-white p-3 hover:border-[#3185F6]/50 transition-colors cursor-pointer"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <Badge tone="purple">{h.type}</Badge>
+                      <span className="text-[11px] text-[#68739B]">
+                        {new Date(h.created_at).toLocaleDateString()}
+                      </span>
+                    </div>
+                    <p className="text-xs text-[#68739B] mt-1 line-clamp-1">{h.output}</p>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+        </Card>
       </div>
     </PageWrapper>
   );
 }
+
+export default ContentStudio;

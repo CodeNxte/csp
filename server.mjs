@@ -3,6 +3,7 @@
 // Serves Next.js 16 App Router and the Gemini Live WebSocket relay on the same HTTP server and port.
 
 import http from "node:http";
+import net from "node:net";
 import next from "next";
 import { createLiveRelay } from "./server/live-relay.mjs";
 import { loadLiveRelayConfig } from "./server/live-relay-config.mjs";
@@ -15,10 +16,43 @@ const dev = process.env.NODE_ENV !== "production";
 const hostname = process.env.HOSTNAME || "0.0.0.0";
 const port = parseInt(process.env.PORT || "3000", 10);
 
+async function probeLocalDatabase() {
+  if (!process.env.DATABASE_URL) return;
+  try {
+    const parsed = new URL(process.env.DATABASE_URL);
+    if (parsed.hostname !== "localhost" && parsed.hostname !== "127.0.0.1") return;
+    const dbPort = parseInt(parsed.port || "5432", 10);
+    const reachable = await new Promise((resolve) => {
+      const sock = net.createConnection({ host: parsed.hostname, port: dbPort });
+      const timer = setTimeout(() => {
+        sock.destroy();
+        resolve(false);
+      }, 300);
+      sock.once("connect", () => {
+        clearTimeout(timer);
+        sock.destroy();
+        resolve(true);
+      });
+      sock.once("error", () => {
+        clearTimeout(timer);
+        sock.destroy();
+        resolve(false);
+      });
+    });
+    if (!reachable) {
+      process.env.CS_DEMO_PREVIEW = "1";
+      console.log("[CareerSphereAI] Local PostgreSQL not reachable; using sandbox preview store.");
+    }
+  } catch {
+    // Ignore malformed URLs; let normal config handling decide
+  }
+}
+
 const app = next({ dev, hostname, port });
 const handle = app.getRequestHandler();
 
 async function main() {
+  await probeLocalDatabase();
   console.log(`[CareerSphereAI] Booting unified backend in ${dev ? "development" : "production"} mode...`);
   await app.prepare();
 

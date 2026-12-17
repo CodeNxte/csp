@@ -4,118 +4,110 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Mail, Lock, User, Briefcase } from "lucide-react";
-import toast from "react-hot-toast";
-import { CanvasBackdrop } from "@/features/marketing/components/CanvasBackdrop";
 import { Button } from "@/components/ui/Button";
-import { useWorkspaceStore } from "@/stores/workspace-store";
+import { Input } from "@/components/ui/Input";
+import { apiFetch } from "@/lib/http";
+import toast from "react-hot-toast";
 
 export default function RegisterPage() {
   const router = useRouter();
-  const { updateProfile } = useWorkspaceStore();
-  const [fullName, setFullName] = useState("");
+  const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [targetRole, setTargetRole] = useState("Full Stack Developer");
   const [password, setPassword] = useState("");
+  const [targetRole, setTargetRole] = useState("Full Stack Developer");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (fullName.trim()) {
-      updateProfile({
-        fullName: fullName.trim(),
-        name: fullName.trim().split(" ")[0],
-        email: email.trim() || "candidate@careersphere.ai",
-        targetRole: targetRole.trim() || "Full Stack Developer",
-      });
+    setError("");
+    if (password.length < 8) {
+      setError("Password must be at least 8 characters long.");
+      return;
     }
-    toast.success("Account created! Welcome to CareerSphereAI.");
-    router.push("/dashboard");
+    setLoading(true);
+    try {
+      await apiFetch("/api/auth/register", {
+        method: "POST",
+        body: JSON.stringify({
+          name: name.trim(),
+          email: email.trim(),
+          password,
+          target_role: targetRole.trim() || "Full Stack Developer",
+        }),
+      });
+      toast.success("Verification code sent to your email!");
+      router.push(`/verify-otp?email=${encodeURIComponent(email.trim())}`);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Could not register account.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
-    <div className="relative flex min-h-screen items-center justify-center px-4 py-12">
-      <CanvasBackdrop />
-      <div className="cs-frosted-card w-full max-w-md p-7 sm:p-9">
-        <div className="flex flex-col items-center text-center">
-          <Link href="/" className="flex flex-col items-center gap-2">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/Logo.png" alt="CareerSphereAI" className="h-14 w-14 object-contain" />
-            <span className="text-xl font-extrabold text-[#11183F]">
-              CareerSphere<span className="bg-gradient-to-r from-[#3B82F6] to-[#C026D3] bg-clip-text text-transparent">AI</span>
-            </span>
+    <div className="min-h-screen bg-[#F5F6FF] flex flex-col justify-center items-center px-4 py-12">
+      <div className="w-full max-w-md space-y-6">
+        <div className="text-center space-y-2">
+          <Link href="/" className="inline-flex items-center gap-2.5">
+            <img src="/Logo.png" alt="CareerSphereAI logo" className="h-10 w-10 rounded-xl object-contain" />
+            <span className="text-xl font-extrabold text-[#111B55]">CareerSphereAI</span>
           </Link>
-          <h1 className="mt-4 text-2xl font-extrabold text-[#11183F]">Create Free Account</h1>
-          <p className="mt-1 text-xs text-[#4B5578]">
-            Unlock CareerScore™, Skill Engine roadmaps, and AI interview prep in 30 seconds.
-          </p>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#111B55]">Create your account</h1>
+          <p className="text-sm text-[#68739B]">Start tracking your skills, ATS score, and interview readiness.</p>
         </div>
 
-        <form onSubmit={handleSubmit} className="mt-6 space-y-3.5">
-          <div>
-            <label className="mb-1 block text-xs font-semibold text-[#4B5578]">Full Name</label>
-            <div className="relative">
-              <User className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6B7599]" />
-              <input
-                required
-                value={fullName}
-                onChange={(e) => setFullName(e.target.value)}
-                placeholder="e.g., Suresh S"
-                className="w-full rounded-full border border-[#DCE4FF] bg-white py-2.5 pl-11 pr-4 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-              />
+        <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-6 sm:p-8 shadow-soft space-y-4">
+          {error && (
+            <div className="rounded-xl border border-[#EF476F]/30 bg-[#EF476F]/10 px-4 py-3 text-xs font-semibold text-[#C82952]">
+              {error}
             </div>
-          </div>
+          )}
 
-          <div>
-            <label className="mb-1 block text-xs font-semibold text-[#4B5578]">Email Address</label>
-            <div className="relative">
-              <Mail className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6B7599]" />
-              <input
-                type="email"
-                required
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="you@domain.com"
-                className="w-full rounded-full border border-[#DCE4FF] bg-white py-2.5 pl-11 pr-4 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-              />
-            </div>
-          </div>
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <Input
+              label="Full Name"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              placeholder="Aarav Sharma"
+              icon={<User className="h-4 w-4" />}
+              required
+            />
+            <Input
+              label="Email Address"
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="you@example.com"
+              icon={<Mail className="h-4 w-4" />}
+              required
+            />
+            <Input
+              label="Target Role"
+              value={targetRole}
+              onChange={(e) => setTargetRole(e.target.value)}
+              placeholder="Full Stack Developer"
+              icon={<Briefcase className="h-4 w-4" />}
+            />
+            <Input
+              label="Password"
+              type="password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              placeholder="Minimum 8 characters"
+              icon={<Lock className="h-4 w-4" />}
+              required
+            />
+            <Button type="submit" fullWidth size="lg" loading={loading}>
+              <span>Create Account</span>
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </form>
+        </div>
 
-          <div>
-            <label className="mb-1 block text-xs font-semibold text-[#4B5578]">Target Role</label>
-            <div className="relative">
-              <Briefcase className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6B7599]" />
-              <input
-                value={targetRole}
-                onChange={(e) => setTargetRole(e.target.value)}
-                placeholder="Full Stack Developer"
-                className="w-full rounded-full border border-[#DCE4FF] bg-white py-2.5 pl-11 pr-4 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-              />
-            </div>
-          </div>
-
-          <div>
-            <label className="mb-1 block text-xs font-semibold text-[#4B5578]">Password</label>
-            <div className="relative">
-              <Lock className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6B7599]" />
-              <input
-                type="password"
-                required
-                minLength={6}
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder="Minimum 6 characters"
-                className="w-full rounded-full border border-[#DCE4FF] bg-white py-2.5 pl-11 pr-4 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-              />
-            </div>
-          </div>
-
-          <Button type="submit" variant="gradient" className="mt-2 w-full" iconRight={<ArrowRight className="h-4 w-4" />}>
-            Create Workspace Account
-          </Button>
-        </form>
-
-        <p className="mt-5 text-center text-xs text-[#4B5578]">
+        <p className="text-center text-sm text-[#68739B]">
           Already have an account?{" "}
-          <Link href="/login" className="font-bold text-[#4F46E5] hover:underline">
+          <Link href="/login" className="font-bold text-[#3185F6] hover:underline">
             Sign in
           </Link>
         </p>

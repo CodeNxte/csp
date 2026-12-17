@@ -1,18 +1,16 @@
 import React from "react";
 import Link from "next/link";
-import { BENTO_CARD_CLASS, BENTO_SHELL } from "@/features/marketing/data/site";
+import { BENTO_SHELL } from "@/features/marketing/data/site";
 
-export type LegalBlock = string | string[];
-
-export interface LegalSubsection {
-  heading: string;
-  blocks: LegalBlock[];
-}
+type BlockItem = string | string[];
 
 export interface LegalSection {
   heading: string;
-  blocks?: LegalBlock[];
-  subsections?: LegalSubsection[];
+  blocks?: BlockItem[];
+  subsections?: Array<{
+    heading: string;
+    blocks: BlockItem[];
+  }>;
 }
 
 export interface LegalPageData {
@@ -24,79 +22,71 @@ export interface LegalPageData {
   sections: LegalSection[];
 }
 
-function renderBlocks(blocks?: LegalBlock[]) {
-  if (!blocks) return null;
-  return blocks.map((block, idx) => {
-    if (Array.isArray(block)) {
-      return (
-        <ul key={idx} className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-[#4B5578]">
-          {block.map((item, i) => (
-            <li key={i}>{item}</li>
-          ))}
-        </ul>
-      );
-    }
-    return (
-      <p key={idx} className="mt-2 text-sm leading-relaxed text-[#4B5578]">
-        {block}
+function renderBlocks(blocks: BlockItem[] = []) {
+  return blocks.map((b, i) =>
+    Array.isArray(b) ? (
+      <ul key={i} className="list-disc pl-5 space-y-1.5 text-sm text-[#68739B]">
+        {b.map((li, j) => (
+          <li key={j}>{li}</li>
+        ))}
+      </ul>
+    ) : (
+      <p key={i} className="text-sm text-[#68739B] leading-relaxed">
+        {b}
       </p>
-    );
-  });
+    ),
+  );
 }
 
 export default function LegalPage({ data }: { data: LegalPageData }) {
   return (
-    <div className="py-14 sm:py-20">
-      <div className={BENTO_SHELL}>
-        <div className="mx-auto max-w-4xl space-y-6">
-          <div className={`${BENTO_CARD_CLASS} p-7 sm:p-10`}>
-            <span className="inline-flex rounded-full bg-[#EEF2FF] px-3 py-1 text-xs font-bold text-[#4F46E5]">
-              Last updated: {data.updated}
-            </span>
-            <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-[#11183F] sm:text-4xl">
-              {data.title}
-            </h1>
-            <p className="mt-3 text-sm leading-relaxed text-[#4B5578]">{data.lead}</p>
-            {data.operatorNote && (
-              <p className="mt-4 rounded-2xl bg-[#F6F8FF] p-3.5 text-xs font-semibold text-[#4B5578]">
-                {data.operatorNote}
-              </p>
-            )}
-          </div>
-
-          <div className={`${BENTO_CARD_CLASS} space-y-8 p-7 sm:p-10`}>
-            {data.sections.map((sec) => (
-              <section key={sec.heading}>
-                <h2 className="text-lg font-extrabold text-[#11183F]">{sec.heading}</h2>
-                {renderBlocks(sec.blocks)}
-                {sec.subsections && (
-                  <div className="mt-4 space-y-4">
-                    {sec.subsections.map((sub) => (
-                      <div key={sub.heading} className="rounded-2xl bg-[#F8FAFF] p-4">
-                        <h3 className="text-sm font-extrabold text-[#11183F]">{sub.heading}</h3>
-                        {renderBlocks(sub.blocks)}
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </section>
-            ))}
-          </div>
-
-          {data.relatedLinks && data.relatedLinks.length > 0 && (
-            <div className="flex flex-wrap gap-2">
-              {data.relatedLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="rounded-full border border-[#DCE4FF] bg-white/90 px-4 py-2 text-xs font-bold text-[#4F46E5] transition hover:border-[#818CF8]"
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </div>
+    <div className={`${BENTO_SHELL} py-12 sm:py-16`}>
+      <div className="mx-auto max-w-4xl rounded-[24px] border border-[#E1E5F5] bg-white p-6 sm:p-10 shadow-soft space-y-8">
+        <div className="space-y-3 border-b border-[#E1E5F5] pb-6">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#7138E8]">
+            Updated {data.updated}
+          </p>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111B55]">{data.title}</h1>
+          <p className="text-sm sm:text-base text-[#68739B] leading-relaxed">{data.lead}</p>
+          {data.operatorNote && (
+            <p className="rounded-xl bg-[#F5F6FF] border border-[#E1E5F5] px-4 py-2.5 text-xs text-[#68739B]">
+              {data.operatorNote}
+            </p>
           )}
         </div>
+
+        <div className="space-y-8">
+          {data.sections.map((sec) => (
+            <section key={sec.heading} className="space-y-3">
+              <h2 className="text-lg font-extrabold text-[#111B55]">{sec.heading}</h2>
+              {sec.blocks && sec.blocks.length > 0 && renderBlocks(sec.blocks)}
+              {sec.subsections && (
+                <div className="mt-3 space-y-4 pl-4 border-l-2 border-[#E1E5F5]">
+                  {sec.subsections.map((sub) => (
+                    <div key={sub.heading} className="space-y-2">
+                      <h3 className="text-sm font-bold text-[#111B55]">{sub.heading}</h3>
+                      {renderBlocks(sub.blocks)}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </section>
+          ))}
+        </div>
+
+        {data.relatedLinks && data.relatedLinks.length > 0 && (
+          <div className="pt-6 border-t border-[#E1E5F5] flex flex-wrap gap-2.5">
+            {data.relatedLinks.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className="rounded-full border border-[#E1E5F5] bg-[#F5F6FF] px-4 py-1.5 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]"
+              >
+                {l.label}
+              </Link>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

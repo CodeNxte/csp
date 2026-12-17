@@ -1,38 +1,51 @@
-export interface ProductFaqItem {
-  q: string;
-  a: string;
+export interface FAQItem {
+  id: string;
   category: string;
+  question: string;
+  answer: string;
 }
 
-export const PRODUCT_FAQS: ProductFaqItem[] = [
+export const PRODUCT_FAQS: FAQItem[] = [
   {
-    category: "CareerScore™",
-    q: "How is CareerScore™ calculated?",
-    a: "CareerScore™ is a 0–100 weighted readiness metric composed of 50% Skill Score (from verified Skill Engine topic quizzes and 50-mark exams) plus 50% Core Pillars split evenly across Resume ATS Score (16.7%), Communication Score (16.7%), and Aptitude Score (16.7%).",
+    id: "careerscore-formula",
+    category: "CareerScore & Metrics",
+    question: "How is my 0–100 CareerScore calculated?",
+    answer:
+      "CareerScore uses a transparent weighted formula: 50% comes from your Skill Engine assessment score (30-mark topic tests and 50-mark Final Exams), and 50% comes from the equal average of your Resume ATS compatibility score, Communication evaluation score, and Aptitude test accuracy.",
   },
   {
+    id: "skill-engine-stages",
     category: "Skill Engine",
-    q: "How do Skill Engine roadmaps and 50-mark exams work?",
-    a: "Pick a target role or custom skill to generate a 4-stage sequential roadmap. Clearing each topic's 30-mark quiz unlocks the next stage and opens the final 50-mark mastery exam, earning verified credentials and CareerScore™ boosts.",
+    question: "How do Skill Engine roadmaps and Final Exams unlock?",
+    answer:
+      "Select any target IT role to generate a structured multi-stage roadmap. You take 30-mark interactive assessments on individual stage skills and unlock the 50-mark Final Readiness Exam as you build mastery across the stage.",
   },
   {
+    id: "ats-formats",
     category: "Resume & ATS",
-    q: "What makes the Dual-Mode ATS Resume Scanner different?",
-    a: "You can run a General Parse Mode to check formatting, readability, and impact verbs, or switch to Role-Based JD Mode to score your PDF/DOCX resume against a target job description with exact matched and missing keyword diagnostics.",
+    question: "Which file formats are supported by the Dual-Mode ATS Scanner?",
+    answer:
+      "The ATS Resume Scanner supports PDF, DOCX, and TXT uploads up to 10 MB, or you can scan any resume created directly inside the CareerSphereAI Resume Builder. Both General ATS and Role-Based JD comparison modes are included.",
   },
   {
+    id: "interview-studio",
     category: "Interview Studio",
-    q: "How does AI Interview Studio evaluate my answers?",
-    a: "Each 15-minute behavioral, technical, resume deep-dive, or video interview is graded across defined rubrics—Technical Depth, STAR Structure, Clarity, and Role Alignment—producing a collapsible Q&A report.",
+    question: "What modes are inside AI Interview Studio?",
+    answer:
+      "Interview Studio provides a timed 10-question Role-Based Mock Interview, a hands-free Resume-Grounded Interview that adapts difficulty based on your spoken answers, and a searchable Question Bank covering technical and behavioral rounds.",
   },
   {
+    id: "voice-practice",
     category: "Voice Practice",
-    q: "What does Voice Practice train?",
-    a: "Voice Practice combines timed Speaking Mock scenarios, Live Speaking grammar feedback, a 10-level Career Vocabulary roadmap, and a 10-level Speed Drill track to improve pacing (WPM), pronunciation, and filler-word control.",
+    question: "What can I practice in Voice Practice?",
+    answer:
+      "Voice Practice combines 4 real modules: structured Speaking Mock workplace scenarios, a 10-level Vocabulary builder, Speed Drills for articulation fluency, and open Live Speaking conversation practice with grammar and pacing feedback.",
   },
   {
-    category: "Privacy & Accounts",
-    q: "Are my uploaded resumes and interview transcripts private?",
-    a: "Yes. Resumes, interview reports, and personal CareerScore™ analytics are private to your account by default and are only shared externally if you explicitly export a Share Card.",
+    id: "privacy-data",
+    category: "Privacy & Security",
+    question: "Does CareerSphereAI strip PII before AI evaluation?",
+    answer:
+      "Yes. Email addresses, phone numbers, and government ID patterns are redacted before spoken transcripts or interview turns are passed to AI evaluation models, and all account data is governed by CodeNxte Web & Software Solutions privacy controls.",
   },
 ];

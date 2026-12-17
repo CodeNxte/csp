@@ -1,403 +1,440 @@
 "use client";
 
-import { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
-  ArrowRight,
   Award,
+  BookOpen,
   CheckCircle2,
-  Code2,
   Layers,
   Lock,
-  Plus,
+  Play,
   Sparkles,
   Target,
   Trophy,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
+import { Badge } from "@/components/ui/Badge";
 import { Dropdown } from "@/components/ui/Dropdown";
+import { LinearProgress } from "@/components/ui/Progress";
+import { StatisticCard } from "@/components/ui/StatisticCard";
 import { Modal } from "@/components/ui/Modal";
-import { RisingBarsWatermark } from "@/components/ui/ReferenceIllustrations";
-import { useWorkspaceStore } from "@/stores/workspace-store";
-import { cn } from "@/lib/cn";
+import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
+import { skillService } from "@/services/api";
 
-const TARGET_ROLES = [
+interface StageSkill {
+  name: string;
+  passed: boolean;
+  bestScore: number | null;
+  inProfile?: boolean;
+  stageTitle?: string;
+}
+
+interface SkillStage {
+  id: number;
+  stage: number;
+  title: string;
+  description: string;
+  skills: StageSkill[];
+  unlocked: boolean;
+  completedCount: number;
+  totalSkills: number;
+  progressPct: number;
+}
+
+interface RecentSession {
+  id: number;
+  skill: string;
+  score: number | null;
+  status: string;
+}
+
+interface SkillTracksData {
+  targetRole: string;
+  availableRoles?: string[];
+  stages?: SkillStage[];
+  recentSessions?: RecentSession[];
+}
+
+interface QuizQuestion {
+  id: number;
+  question: string;
+  options: string[];
+  topic?: string;
+}
+
+interface ActiveTest {
+  sessionId: number;
+  skill: string;
+  isFinalExam: boolean;
+  questions: QuizQuestion[];
+}
+
+interface TestResult {
+  score: number;
+  correct: number;
+  total: number;
+  passed: boolean;
+  xpEarned: number;
+}
+
+const DEFAULT_ROLES = [
   "Full Stack Developer",
   "Frontend Developer",
   "Backend Developer",
   "AI / ML Engineer",
-  "Data Analyst",
-  "Cloud Engineer",
+  "Data Scientist",
+  "DevOps Engineer",
+  "Cloud Architect",
+  "Cybersecurity Analyst",
 ];
 
-const QUICK_QUIZ = [
-  {
-    q: "Which React hook prevents unnecessary recalculation of expensive derived values between renders?",
-    options: ["useEffect", "useMemo", "useRef", "useLayoutEffect"],
-    answer: 1,
-  },
-  {
-    q: "In PostgreSQL, which index type is the default for equality and range queries?",
-    options: ["GIN", "BRIN", "B-Tree", "Hash"],
-    answer: 2,
-  },
-  {
-    q: "What HTTP status code best represents a successfully created resource via POST?",
-    options: ["200 OK", "201 Created", "204 No Content", "304 Not Modified"],
-    answer: 1,
-  },
-];
+export function SkillEngine() {
+  const [data, setData] = useState<SkillTracksData | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [switchingRole, setSwitchingRole] = useState(false);
 
-export default function SkillEngine() {
-  const user = useWorkspaceStore((s) => s.user);
-  const pillars = useWorkspaceStore((s) => s.pillars);
-  const updateProfile = useWorkspaceStore((s) => s.updateProfile);
-  const addSkill = useWorkspaceStore((s) => s.addSkill);
-  const updatePillar = useWorkspaceStore((s) => s.updatePillar);
-  const addActivity = useWorkspaceStore((s) => s.addActivity);
+  const [activeTest, setActiveTest] = useState<ActiveTest | null>(null);
+  const [answers, setAnswers] = useState<Record<number, string>>({});
+  const [qIdx, setQIdx] = useState(0);
+  const [starting, setStarting] = useState<string | null>(null);
+  const [submitting, setSubmitting] = useState(false);
+  const [result, setResult] = useState<TestResult | null>(null);
 
-  const [activeTab, setActiveTab] = useState<"roadmap" | "gaps" | "tests">("roadmap");
-  const [newSkill, setNewSkill] = useState("");
-  const [quizOpen, setQuizOpen] = useState(false);
-  const [quizTopic, setQuizTopic] = useState("React & TypeScript");
-  const [quizStep, setQuizStep] = useState(0);
-  const [quizScore, setQuizScore] = useState(0);
-  const [quizDone, setQuizDone] = useState(false);
-
-  const verifiedCount = user.skills.filter((s) => s.verified).length;
-  const finalExamUnlocked = verifiedCount >= 3;
-
-  const startTest = (topic: string) => {
-    setQuizTopic(topic);
-    setQuizStep(0);
-    setQuizScore(0);
-    setQuizDone(false);
-    setQuizOpen(true);
-  };
-
-  const handleAnswer = (optIdx: number) => {
-    const isCorrect = QUICK_QUIZ[quizStep].answer === optIdx;
-    const nextScore = quizScore + (isCorrect ? 1 : 0);
-    if (quizStep + 1 < QUICK_QUIZ.length) {
-      setQuizScore(nextScore);
-      setQuizStep(quizStep + 1);
-    } else {
-      const pct = Math.round((nextScore / QUICK_QUIZ.length) * 100);
-      setQuizScore(nextScore);
-      setQuizDone(true);
-      updatePillar("skill", Math.max(pillars.skill, pct));
-      addActivity({
-        title: `Completed: ${quizTopic} Test (${pct}%)`,
-        timeAgo: "Just now",
-        type: "completed",
-        href: "/skills",
-      });
-      toast.success(`Skill test graded: ${pct}% (+50 XP)`);
+  const loadTracks = async (role?: string) => {
+    try {
+      const res = (await skillService.getTracks(role)) as unknown as SkillTracksData;
+      setData(res);
+    } catch {
+      toast.error("Could not load Skill Engine roadmap.");
+    } finally {
+      setLoading(false);
     }
   };
 
+  useEffect(() => {
+    queueMicrotask(() => {
+      void loadTracks();
+    });
+  }, []);
+
+  const handleRoleChange = async (role: string) => {
+    setSwitchingRole(true);
+    try {
+      await skillService.setTargetRole(role);
+      await loadTracks(role);
+      toast.success(`Target role switched to ${role}`);
+    } catch {
+      toast.error("Failed to switch target role.");
+    } finally {
+      setSwitchingRole(false);
+    }
+  };
+
+  const handleStartTest = async (skill: string, isFinalExam = false) => {
+    setStarting(isFinalExam ? "FINAL" : skill);
+    setResult(null);
+    setAnswers({});
+    setQIdx(0);
+    try {
+      const res = (await skillService.startTest({
+        skill,
+        isFinalExam,
+        count: isFinalExam ? 15 : 10,
+      })) as unknown as ActiveTest;
+      setActiveTest(res);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not start skill assessment.");
+    } finally {
+      setStarting(null);
+    }
+  };
+
+  const handleSubmitTest = async () => {
+    if (!activeTest) return;
+    setSubmitting(true);
+    try {
+      const payloadAnswers: Record<string, string> = {};
+      for (const [k, v] of Object.entries(answers)) payloadAnswers[k] = v;
+      const res = (await skillService.submitTest({
+        sessionId: activeTest.sessionId,
+        answers: payloadAnswers,
+      })) as unknown as TestResult;
+      setResult(res);
+      toast.success(`Assessment graded: ${res.score}% (+${res.xpEarned} XP)`);
+      await loadTracks(data?.targetRole);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not submit assessment.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  if (loading || !data) {
+    return (
+      <PageWrapper title="Skill Engine & Roadmaps" subtitle="Loading your role-aligned skill stages...">
+        <div className="space-y-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <LoadingSkeleton className="h-28" />
+            <LoadingSkeleton className="h-28" />
+            <LoadingSkeleton className="h-28" />
+            <LoadingSkeleton className="h-28" />
+          </div>
+          <LoadingSkeleton className="h-72" />
+        </div>
+      </PageWrapper>
+    );
+  }
+
+  const stages = Array.isArray(data.stages) ? data.stages : [];
+  const recentSessions = Array.isArray(data.recentSessions) ? data.recentSessions : [];
+  const allSkills: StageSkill[] = stages.flatMap((st) =>
+    (st.skills || []).map((s) => ({ ...s, stageTitle: st.title })),
+  );
+  const completedItems = allSkills.filter((s) => s.passed).length;
+  const totalItems = allSkills.length;
+  const completionPct =
+    totalItems > 0 ? Math.round((completedItems / totalItems) * 100) : 0;
+  const scoredSkills = allSkills.map((s) => Number(s.bestScore || 0)).filter((n) => n > 0);
+  const avgScore = scoredSkills.length
+    ? Math.round(scoredSkills.reduce((a, b) => a + b, 0) / scoredSkills.length)
+    : 0;
+  const isFinalExamUnlocked = totalItems > 0 && completedItems >= Math.ceil(totalItems * 0.5);
+  const isFinalExamCompleted = recentSessions.some(
+    (s) => s.skill.toLowerCase().includes("final") && s.status === "completed" && (s.score ?? 0) >= 60,
+  );
+  const activeStage = stages.find((st) => st.completedCount < st.totalSkills) || stages[stages.length - 1];
+  const roleList = Array.from(
+    new Set([...(data.availableRoles || DEFAULT_ROLES), data.targetRole].filter(Boolean)),
+  );
+  const roleOptions = roleList.map((r) => ({ value: r, label: r }));
+
+  const currentQ = activeTest?.questions?.[qIdx];
+
   return (
     <PageWrapper
-      breadcrumbs={[
-        { label: "Career Development", href: "/career-score" },
-        { label: "Skill Engine" },
-      ]}
-      title={
-        <span className="inline-flex items-center gap-2.5">
-          <Target className="h-7 w-7 text-[#4F46E5]" />
-          <span>Skill Engine &amp; Roadmaps</span>
-        </span>
-      }
-      subtitle="Master 30-mark skill tests, close target-role gaps, and unlock 50-mark Final Exams."
+      title="Skill Engine & Roadmaps"
+      subtitle="Master role-essential competencies through structured 30-mark drills and unlockable stage exams."
+      icon={<Layers className="h-5 w-5" />}
       actions={
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="w-64">
           <Dropdown
-            prefix="Target Role:"
-            value={user.targetRole}
-            onChange={(role) => {
-              updateProfile({ targetRole: role });
-              toast.success(`Target role switched to ${role}`);
-            }}
-            options={TARGET_ROLES.map((r) => ({ value: r, label: r }))}
+            options={roleOptions}
+            value={data.targetRole}
+            onChange={handleRoleChange}
+            placeholder={switchingRole ? "Updating role..." : "Select Target Role"}
           />
-          <Button variant="gradient" onClick={() => startTest("Stage 1 Skill Assessment")}>
-            <Sparkles className="h-4 w-4" />
-            <span>Take 30-Mark Test</span>
-          </Button>
         </div>
       }
     >
       {/* KPI Strip */}
-      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="cs-spotlight-card relative overflow-hidden p-5 text-white">
-          <RisingBarsWatermark light className="absolute right-2 bottom-1 h-20 w-24" />
-          <p className="relative z-10 text-xs font-bold text-white/85">Verified Skill Score</p>
-          <p className="cs-tabular relative z-10 mt-2 text-[32px] font-extrabold leading-none">
-            {pillars.skill}%
-          </p>
-          <p className="relative z-10 mt-1 text-[11px] font-semibold text-white/80">
-            50% CareerScore™ weight
-          </p>
-        </div>
-
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-bold text-[#5B6488]">Verified Skills</p>
-          <p className="cs-tabular mt-2 text-[28px] font-extrabold text-[#11183F] leading-none">
-            {verifiedCount}/{user.skills.length}
-          </p>
-          <p className="mt-1 text-[11px] font-semibold text-[#059669]">Stage 1 active track</p>
-        </div>
-
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-bold text-[#5B6488]">50-Mark Final Exam</p>
-          <p className="mt-2 text-[20px] font-extrabold text-[#11183F] leading-tight">
-            {finalExamUnlocked ? "Unlocked" : "Locked"}
-          </p>
-          <p className="mt-1 text-[11px] font-semibold text-[#6D28D9]">
-            {finalExamUnlocked ? "Ready to certify Stage 1" : "Complete 3 topic tests to unlock"}
-          </p>
-        </div>
-
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-bold text-[#5B6488]">Target Role Match</p>
-          <p className="cs-tabular mt-2 text-[28px] font-extrabold text-[#4F46E5] leading-none">
-            78%
-          </p>
-          <p className="mt-1 text-[11px] font-semibold text-[#6B7599]">{user.targetRole}</p>
-        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <StatisticCard label="Target Role" value={data.targetRole} subtext={activeStage ? `Stage ${activeStage.stage} · ${activeStage.title}` : "3-Stage Track"} icon={<Target className="h-5 w-5" />} tone="blue" />
+        <StatisticCard label="Skills Cleared" value={`${completedItems}/${totalItems}`} subtext={`${completionPct}% track completion`} icon={<CheckCircle2 className="h-5 w-5" />} tone="success" />
+        <StatisticCard label="Average Accuracy" value={`${avgScore}%`} subtext="Across assessed skills" icon={<Award className="h-5 w-5" />} tone="purple" />
+        <StatisticCard label="Final Stage Exam" value={isFinalExamUnlocked ? "Unlocked" : "Locked"} subtext={isFinalExamUnlocked ? "Ready to attempt" : "Clear 50% of skills first"} icon={isFinalExamUnlocked ? <Trophy className="h-5 w-5" /> : <Lock className="h-5 w-5" />} tone="pink" />
       </div>
 
-      {/* Segmented Tabs */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="inline-flex rounded-full border border-white/95 bg-white/88 p-1 shadow-xs backdrop-blur-md">
-          {(
-            [
-              { id: "roadmap", label: "Stage Roadmap" },
-              { id: "gaps", label: "Role Gap Analysis" },
-              { id: "tests", label: "30 & 50-Mark Tests" },
-            ] as const
-          ).map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              onClick={() => setActiveTab(t.id)}
-              className={cn(
-                "rounded-full px-4 py-1.5 text-xs font-bold transition",
-                activeTab === t.id
-                  ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-sm"
-                  : "text-[#4B5578] hover:text-[#11183F]",
-              )}
-            >
-              {t.label}
-            </button>
-          ))}
-        </div>
+      {/* Stage Roadmap Spotlight */}
+      <Card tint="lavender" padding="md">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="space-y-1.5 flex-1">
+            <div className="flex items-center gap-2">
+              <Badge tone="purple">Stage {activeStage?.stage || 1} of {stages.length || 3}</Badge>
+              <span className="text-xs font-bold text-[#7138E8]">{completionPct}% Complete</span>
+            </div>
+            <h2 className="text-lg sm:text-xl font-extrabold text-[#111B55]">
+              {data.targetRole} Competency Roadmap
+            </h2>
+            <p className="text-xs sm:text-sm text-[#68739B]">
+              Pass each skill assessment with 60%+ accuracy to unlock the 50-Mark Final Readiness Exam.
+            </p>
+            <div className="pt-2 max-w-xl">
+              <LinearProgress value={completionPct} />
+            </div>
+          </div>
 
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            if (!newSkill.trim()) return;
-            addSkill(newSkill, "Intermediate");
-            toast.success(`Added "${newSkill.trim()}" to Stage 1 roadmap`);
-            setNewSkill("");
-          }}
-          className="flex items-center gap-2"
-        >
-          <input
-            type="text"
-            value={newSkill}
-            onChange={(e) => setNewSkill(e.target.value)}
-            placeholder="Add custom skill (e.g. Redis)..."
-            aria-label="Add custom skill"
-            className="h-9 w-56 rounded-full border border-[#E4E9F7] bg-white/95 px-4 text-xs font-medium text-[#11183F] placeholder:text-[#7C86A8] focus:border-[#6366F1] focus:outline-none"
-          />
-          <Button type="submit" variant="lavender" size="sm">
-            <Plus className="h-3.5 w-3.5" />
-            <span>Add Skill</span>
+          <Button
+            variant={isFinalExamUnlocked ? "primary" : "outline"}
+            disabled={!isFinalExamUnlocked}
+            loading={starting === "FINAL"}
+            onClick={() => handleStartTest(data.targetRole, true)}
+          >
+            {isFinalExamUnlocked ? <Trophy className="h-4 w-4" /> : <Lock className="h-4 w-4" />}
+            <span>{isFinalExamCompleted ? "Retake Final Exam" : "Take Stage Final Exam"}</span>
           </Button>
-        </form>
+        </div>
+      </Card>
+
+      {/* Stage Sections & Skill Modules Grid */}
+      <div className="space-y-8">
+        {stages.map((stage) => (
+          <div key={stage.id} className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="flex items-center gap-2">
+                  <Badge tone="blue">Stage {stage.stage}</Badge>
+                  <h3 className="text-base sm:text-lg font-extrabold text-[#111B55]">{stage.title}</h3>
+                </div>
+                <p className="text-xs text-[#68739B] mt-1">{stage.description}</p>
+              </div>
+              <span className="text-xs font-bold text-[#3185F6] tabular-nums">
+                {stage.completedCount}/{stage.totalSkills} Cleared ({stage.progressPct}%)
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+              {stage.skills.map((item) => {
+                const score = Number(item.bestScore ?? 0);
+                const attempts = recentSessions.filter(
+                  (s) => s.skill.toLowerCase() === item.name.toLowerCase(),
+                ).length;
+                return (
+                  <Card key={`${stage.id}-${item.name}`} interactive className="flex flex-col justify-between" padding="md">
+                    <div className="space-y-3">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="flex items-center gap-2.5 min-w-0">
+                          <div
+                            className={`h-10 w-10 rounded-xl flex items-center justify-center shrink-0 ${
+                              item.passed ? "bg-[#16B981]/12 text-[#16B981]" : "bg-[#EAF3FF] text-[#3185F6]"
+                            }`}
+                          >
+                            {item.passed ? <CheckCircle2 className="h-5 w-5" /> : <BookOpen className="h-5 w-5" />}
+                          </div>
+                          <div className="min-w-0">
+                            <h4 className="text-sm font-extrabold text-[#111B55] truncate">{item.name}</h4>
+                            <p className="text-[11px] text-[#68739B]">
+                              {stage.stage === 1 ? "Core Requirement" : stage.stage === 2 ? "Applied Stack" : "Mastery Topic"}
+                            </p>
+                          </div>
+                        </div>
+                        <Badge tone={item.passed ? "success" : "blue"}>
+                          {item.passed ? "Cleared" : "Pending"}
+                        </Badge>
+                      </div>
+
+                      <div className="space-y-1.5 pt-1">
+                        <div className="flex items-center justify-between text-xs">
+                          <span className="text-[#68739B] font-medium">Best Score</span>
+                          <span className="font-extrabold text-[#111B55] tabular-nums">
+                            {score}%
+                          </span>
+                        </div>
+                        <LinearProgress value={score} color={item.passed ? "success" : "gradient"} />
+                      </div>
+                    </div>
+
+                    <div className="mt-4 flex items-center justify-between gap-2 pt-3 border-t border-[#E1E5F5]">
+                      <span className="text-[11px] text-[#68739B] tabular-nums">
+                        {attempts} attempt{attempts === 1 ? "" : "s"}
+                      </span>
+                      <Button
+                        size="sm"
+                        variant={item.passed ? "soft" : "primary"}
+                        loading={starting === item.name}
+                        onClick={() => handleStartTest(item.name, false)}
+                      >
+                        <Play className="h-3.5 w-3.5" />
+                        <span>{item.passed ? "Retake" : "Start Check"}</span>
+                      </Button>
+                    </div>
+                  </Card>
+                );
+              })}
+            </div>
+          </div>
+        ))}
       </div>
 
-      {/* Main Content */}
-      {activeTab === "roadmap" && (
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-          {user.skills.map((skill) => {
-            const pct = skill.score ?? (skill.verified ? 85 : 35);
-            return (
-              <div
-                key={skill.name}
-                className="cs-frosted-card flex flex-col justify-between p-5 transition hover:-translate-y-0.5"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#EEF4FF] text-[#3B82F6]">
-                      <Code2 className="h-5 w-5" />
-                    </span>
-                    <span
-                      className={cn(
-                        "rounded-full px-3 py-0.5 text-[11px] font-bold",
-                        skill.verified
-                          ? "bg-[#E6F9F0] text-[#059669]"
-                          : "bg-[#F3EEFF] text-[#6D28D9]",
-                      )}
-                    >
-                      {skill.verified ? "Verified" : "In Progress"}
-                    </span>
-                  </div>
-                  <h3 className="mt-3 text-[16px] font-extrabold text-[#11183F]">{skill.name}</h3>
-                  <p className="text-xs font-medium text-[#5B6488]">
-                    {skill.level} · Must-Have Topic
-                  </p>
-
-                  <div className="mt-4">
-                    <div className="flex justify-between text-xs font-bold mb-1">
-                      <span className="text-[#5B6488]">Proficiency</span>
-                      <span className="cs-tabular text-[#11183F]">{pct}%</span>
-                    </div>
-                    <div className="h-2 w-full overflow-hidden rounded-full bg-[#EEF1FA]">
-                      <div className="cs-progress-bar h-full rounded-full" style={{ width: `${pct}%` }} />
-                    </div>
-                  </div>
-                </div>
-
-                <Button
-                  variant={skill.verified ? "lavender" : "gradient"}
-                  size="sm"
-                  className="mt-5 w-full"
-                  onClick={() => startTest(skill.name)}
-                >
-                  <span>{skill.verified ? "Retake 30-Mark Test" : "Start 30-Mark Test"}</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Button>
-              </div>
-            );
-          })}
-        </div>
-      )}
-
-      {activeTab === "gaps" && (
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <div className="cs-frosted-card p-6 space-y-3">
-            <h3 className="flex items-center gap-2 text-[15px] font-extrabold text-[#11183F]">
-              <CheckCircle2 className="h-5 w-5 text-[#10B981]" />
-              <span>Covered Blueprint Skills</span>
-            </h3>
-            <div className="flex flex-wrap gap-2">
-              {user.skills.map((s) => (
-                <span
-                  key={s.name}
-                  className="rounded-full border border-[#BBF7D0] bg-[#ECFDF5] px-3.5 py-1.5 text-xs font-bold text-[#059669]"
-                >
-                  {s.name}
-                </span>
-              ))}
+      {/* Assessment Modal */}
+      <Modal
+        open={Boolean(activeTest)}
+        onClose={() => {
+          setActiveTest(null);
+          setResult(null);
+        }}
+        title={activeTest ? `${activeTest.skill} ${activeTest.isFinalExam ? "Final Exam" : "Skill Check"}` : ""}
+        subtitle={
+          result
+            ? "Assessment completed and recorded to your CareerScore."
+            : activeTest
+              ? `Question ${qIdx + 1} of ${activeTest.questions.length}`
+              : ""
+        }
+        maxWidth="max-w-2xl"
+      >
+        {result ? (
+          <div className="space-y-5 text-center py-2">
+            <div className="mx-auto h-16 w-16 rounded-2xl bg-[#EAF3FF] text-[#3185F6] flex items-center justify-center">
+              <Sparkles className="h-8 w-8" />
             </div>
-          </div>
-
-          <div className="cs-frosted-card p-6 space-y-3">
-            <h3 className="flex items-center gap-2 text-[15px] font-extrabold text-[#11183F]">
-              <Layers className="h-5 w-5 text-[#7C3AED]" />
-              <span>Priority Missing Competencies for {user.targetRole}</span>
-            </h3>
-            <div className="space-y-2.5">
-              {["Redis Caching", "CI/CD Pipelines", "GraphQL Schema Design"].map((gap) => (
-                <div
-                  key={gap}
-                  className="flex items-center justify-between rounded-2xl border border-[#E8ECFA] bg-[#FAFBFF] px-4 py-3"
-                >
-                  <span className="text-xs font-bold text-[#11183F]">{gap}</span>
-                  <Button
-                    variant="lavender"
-                    size="sm"
-                    onClick={() => {
-                      addSkill(gap, "Beginner");
-                      toast.success(`Added ${gap} to your Skill Engine stage!`);
-                    }}
-                  >
-                    + Add to Stage
-                  </Button>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
-
-      {activeTab === "tests" && (
-        <div className="cs-hero-card p-6 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-4">
-            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3B82F6] to-[#A855F7] text-white shadow-md">
-              {finalExamUnlocked ? <Trophy className="h-7 w-7" /> : <Lock className="h-7 w-7" />}
-            </span>
             <div>
-              <h3 className="text-lg font-extrabold text-[#11183F]">
-                Stage 1 · 50-Mark Final Certification Exam
-              </h3>
-              <p className="mt-1 text-xs font-medium text-[#4B5578]">
-                Validates comprehensive mastery across all Stage 1 must-have and core topics and
-                directly updates your 50%-weighted Skill Score.
+              <p className="text-4xl font-extrabold text-[#111B55] tabular-nums">{result.score}%</p>
+              <p className="text-sm text-[#68739B] mt-1">
+                {result.correct} of {result.total} correct · +{result.xpEarned} XP earned
               </p>
             </div>
-          </div>
-          <Button
-            variant="gradient"
-            size="lg"
-            onClick={() => startTest("Stage 1 · 50-Mark Final Exam")}
-          >
-            <Award className="h-4 w-4" />
-            <span>Launch Final Exam</span>
-          </Button>
-        </div>
-      )}
-
-      {/* Interactive Quick Skill Assessment Modal */}
-      <Modal
-        open={quizOpen}
-        onClose={() => setQuizOpen(false)}
-        title={quizTopic}
-        subtitle={
-          quizDone
-            ? "Assessment Completed"
-            : `Question ${quizStep + 1} of ${QUICK_QUIZ.length} · 30-Mark Rubric`
-        }
-      >
-        {quizDone ? (
-          <div className="text-center py-4 space-y-3">
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#E6F9F0] text-[#059669]">
-              <CheckCircle2 className="h-7 w-7" />
-            </div>
-            <p className="cs-tabular text-3xl font-extrabold text-[#11183F]">
-              {Math.round((quizScore / QUICK_QUIZ.length) * 100)}%
-            </p>
-            <p className="text-xs font-medium text-[#5B6488]">
-              You answered {quizScore} of {QUICK_QUIZ.length} correctly. Your CareerScore™ Skill
-              pillar has been updated!
-            </p>
-            <Button variant="gradient" onClick={() => setQuizOpen(false)}>
-              Done
-            </Button>
-          </div>
-        ) : (
-          <div className="space-y-4">
-            <p className="text-sm font-bold text-[#11183F] leading-relaxed">
-              {QUICK_QUIZ[quizStep].q}
-            </p>
-            <div className="space-y-2">
-              {QUICK_QUIZ[quizStep].options.map((opt, idx) => (
-                <button
-                  key={opt}
-                  type="button"
-                  onClick={() => handleAnswer(idx)}
-                  className="w-full rounded-2xl border border-[#E4E9F7] bg-[#FAFBFF] px-4 py-3 text-left text-xs font-bold text-[#11183F] transition hover:border-[#6366F1] hover:bg-[#F3EEFF]"
-                >
-                  {opt}
-                </button>
-              ))}
+            <Badge tone={result.passed ? "success" : "warning"}>
+              {result.passed ? "Milestone Cleared (60%+)" : "Needs 60% to Clear — Try Again"}
+            </Badge>
+            <div className="flex justify-center pt-2">
+              <Button onClick={() => setActiveTest(null)}>Back to Roadmap</Button>
             </div>
           </div>
-        )}
+        ) : currentQ ? (
+          <div className="space-y-5">
+            <LinearProgress value={((qIdx + 1) / (activeTest?.questions.length || 1)) * 100} height="sm" />
+            <div className="space-y-1">
+              {currentQ.topic && <Badge tone="purple">{currentQ.topic}</Badge>}
+              <p className="text-base font-bold text-[#111B55] pt-1">{currentQ.question}</p>
+            </div>
+            <div className="space-y-2.5">
+              {currentQ.options.map((opt, idx) => {
+                const chosen = answers[currentQ.id] === opt;
+                return (
+                  <button
+                    key={idx}
+                    type="button"
+                    onClick={() => setAnswers((prev) => ({ ...prev, [currentQ.id]: opt }))}
+                    className={`w-full text-left rounded-xl border px-4 py-3 text-sm transition-all cursor-pointer ${
+                      chosen
+                        ? "border-[#3185F6] bg-[#EAF3FF] font-semibold text-[#111B55]"
+                        : "border-[#E1E5F5] bg-white hover:bg-[#F5F6FF] text-[#111B55]"
+                    }`}
+                  >
+                    {opt}
+                  </button>
+                );
+              })}
+            </div>
+            <div className="flex items-center justify-between pt-3 border-t border-[#E1E5F5]">
+              <Button
+                variant="outline"
+                size="sm"
+                disabled={qIdx === 0}
+                onClick={() => setQIdx((i) => Math.max(0, i - 1))}
+              >
+                Previous
+              </Button>
+              <div className="flex items-center gap-2">
+                {qIdx < (activeTest?.questions.length || 1) - 1 ? (
+                  <Button size="sm" onClick={() => setQIdx((i) => i + 1)}>
+                    Next Question
+                  </Button>
+                ) : (
+                  <Button size="sm" loading={submitting} onClick={handleSubmitTest}>
+                    Submit Assessment
+                  </Button>
+                )}
+              </div>
+            </div>
+          </div>
+        ) : null}
       </Modal>
     </PageWrapper>
   );
 }
+
+export default SkillEngine;

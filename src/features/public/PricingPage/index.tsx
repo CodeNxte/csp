@@ -2,149 +2,130 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { CheckCircle2, ArrowRight, ShieldCheck, Sparkles } from "lucide-react";
-import { PRICING_PLANS, billingFaqs } from "@/features/public/PricingPage/components/pricingData";
-import { BENTO_CARD_CLASS, BENTO_GRADIENT_CTA, BENTO_SHELL } from "@/features/marketing/data/site";
+import { CheckCircle2, ArrowRight } from "lucide-react";
+import { PRICING_TIERS, billingFaqs } from "@/features/public/PricingPage/components/pricingData";
+import { BENTO_SHELL } from "@/features/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export default function PricingPage() {
   const [annual, setAnnual] = useState(true);
 
   return (
-    <div className="py-14 sm:py-20">
-      <div className={`${BENTO_SHELL} space-y-12`}>
-        {/* Hero */}
-        <div className="mx-auto max-w-3xl text-center">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-[#DCE4FF] bg-white/90 px-3.5 py-1 text-xs font-bold text-[#5B4CE6] shadow-sm">
-            <Sparkles className="h-3.5 w-3.5" />
-            Transparent INR & USD Pricing
-          </span>
-          <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-[#11183F] sm:text-5xl">
-            Invest in Measurable{" "}
-            <span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3] bg-clip-text text-transparent">
-              Career Readiness
-            </span>
-          </h1>
-          <p className="mt-3 text-sm leading-relaxed text-[#4B5578] sm:text-base">
-            Start free with zero card required. Upgrade anytime or unlock Pro milestones through Refer & Earn.
-          </p>
+    <div className={`${BENTO_SHELL} py-12 sm:py-16 space-y-14`}>
+      <div className="text-center max-w-3xl mx-auto space-y-4">
+        <span className="inline-flex rounded-full bg-[#F0EBFF] border border-[#7138E8]/20 px-3.5 py-1 text-xs font-bold text-[#7138E8] uppercase tracking-wider">
+          Transparent Pricing
+        </span>
+        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#111B55] tracking-tight">
+          Start free, upgrade only when you want unlimited AI drills.
+        </h1>
+        <p className="text-sm sm:text-base text-[#68739B]">
+          Every candidate begins with full CareerScore™ telemetry. Switch between monthly flexibility or annual savings anytime.
+        </p>
 
-          {/* Billing Cycle Toggle */}
-          <div className="mt-6 inline-flex items-center gap-1 rounded-full border border-[#DCE4FF] bg-white/90 p-1.5 shadow-sm">
-            <button
-              type="button"
-              onClick={() => setAnnual(false)}
-              className={cn(
-                "rounded-full px-5 py-2 text-xs font-bold transition",
-                !annual ? "bg-[#11183F] text-white" : "text-[#4B5578]",
-              )}
-            >
-              Monthly
-            </button>
-            <button
-              type="button"
-              onClick={() => setAnnual(true)}
-              className={cn(
-                "rounded-full px-5 py-2 text-xs font-bold transition",
-                annual
-                  ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3] text-white"
-                  : "text-[#4B5578]",
-              )}
-            >
-              Annual (Save 33%)
-            </button>
-          </div>
+        <div className="inline-flex items-center gap-1 rounded-full border border-[#E1E5F5] bg-white p-1 shadow-card">
+          <button
+            type="button"
+            onClick={() => setAnnual(false)}
+            className={cn(
+              "rounded-full px-4 py-1.5 text-xs font-bold transition-all cursor-pointer",
+              !annual ? "bg-brand-gradient text-white" : "text-[#68739B]",
+            )}
+          >
+            Monthly
+          </button>
+          <button
+            type="button"
+            onClick={() => setAnnual(true)}
+            className={cn(
+              "rounded-full px-4 py-1.5 text-xs font-bold transition-all cursor-pointer",
+              annual ? "bg-brand-gradient text-white" : "text-[#68739B]",
+            )}
+          >
+            Annual (Save 33%)
+          </button>
         </div>
+      </div>
 
-        {/* Plans Grid */}
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-          {PRICING_PLANS.map((plan) => {
-            const price = annual ? plan.annualInr : plan.monthlyInr;
-            const unit = plan.id === "free" ? "/ forever" : annual ? "/ year" : "/ month";
-            return (
-              <div
-                key={plan.id}
-                className={cn(
-                  BENTO_CARD_CLASS,
-                  "relative flex flex-col justify-between p-7",
-                  plan.highlighted &&
-                    "border-[#818CF8] bg-gradient-to-b from-white via-[#F7F5FF] to-[#EEF2FF] shadow-[0_18px_42px_rgba(99,102,241,0.18)]",
-                )}
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <h2 className="text-xl font-extrabold text-[#11183F]">{plan.name}</h2>
-                    {plan.badge && (
-                      <span className="rounded-full bg-gradient-to-r from-[#3B82F6] to-[#C026D3] px-3 py-1 text-[11px] font-bold text-white">
-                        {plan.badge}
-                      </span>
-                    )}
-                  </div>
-                  <p className="mt-2 text-xs leading-relaxed text-[#4B5578]">{plan.summary}</p>
-                  <div className="mt-5 flex items-baseline gap-1.5">
-                    <span className="cs-tabular text-4xl font-extrabold text-[#11183F]">
-                      ₹{price.toLocaleString("en-IN")}
-                    </span>
-                    <span className="text-xs font-semibold text-[#6B7599]">{unit}</span>
-                  </div>
-                  <p className="mt-1 text-[11px] font-semibold text-[#5B4CE6]">{plan.usdHint}</p>
-
-                  <ul className="mt-6 space-y-2.5">
-                    {plan.features.map((feat) => (
-                      <li key={feat} className="flex items-start gap-2 text-xs font-medium text-[#11183F]">
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#10B981]" />
-                        <span>{feat}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="mt-7">
-                  <Link
-                    href={plan.id === "free" ? "/dashboard" : "/settings?tab=billing"}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        {PRICING_TIERS.map((tier) => {
+          const price = annual ? tier.priceYearlyInr : tier.priceMonthlyInr;
+          const period = price === 0 ? "forever" : annual ? "/ year" : "/ month";
+          return (
+            <div
+              key={tier.id}
+              className={cn(
+                "rounded-[24px] p-7 sm:p-8 flex flex-col justify-between transition-all",
+                tier.highlighted
+                  ? "bg-brand-gradient text-white shadow-soft-lg"
+                  : "bg-white border border-[#E1E5F5] text-[#111B55] shadow-card",
+              )}
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <h2 className="text-xl font-extrabold">{tier.name}</h2>
+                  <span
                     className={cn(
-                      "flex w-full items-center justify-center gap-2 rounded-full py-3 text-xs font-bold transition",
-                      plan.highlighted
-                        ? BENTO_GRADIENT_CTA
-                        : "border border-[#DCE4FF] bg-white text-[#11183F] hover:border-[#818CF8]",
+                      "rounded-full px-3 py-1 text-xs font-bold",
+                      tier.highlighted ? "bg-white/20 text-white" : "bg-[#EAF3FF] text-[#3185F6]",
                     )}
                   >
-                    {plan.id === "free" ? "Start Free Workspace" : `Choose ${plan.name}`}
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </Link>
+                    {tier.badge}
+                  </span>
                 </div>
-              </div>
-            );
-          })}
-        </div>
+                <div className="mt-5 flex items-baseline gap-2">
+                  <span className="text-4xl font-extrabold tabular-nums">
+                    ₹{price.toLocaleString("en-IN")}
+                  </span>
+                  <span className={cn("text-sm", tier.highlighted ? "text-white/80" : "text-[#68739B]")}>
+                    {period}
+                  </span>
+                </div>
+                <p className={cn("mt-3 text-sm", tier.highlighted ? "text-white/90" : "text-[#68739B]")}>
+                  {tier.description}
+                </p>
 
-        {/* Billing Security Strip */}
-        <div className={`${BENTO_CARD_CLASS} flex flex-wrap items-center justify-between gap-4 p-6`}>
-          <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#DCFCE7] text-[#15803D]">
-              <ShieldCheck className="h-5 w-5" />
-            </div>
-            <div>
-              <p className="text-sm font-extrabold text-[#11183F]">Signature-Verified Razorpay Checkout</p>
-              <p className="text-xs text-[#4B5578]">Instant UPI, Card & Netbanking activation with one-click cancellation anytime.</p>
-            </div>
-          </div>
-          <Link href="/refer" className="text-xs font-extrabold text-[#4F46E5] hover:underline">
-            Or unlock Pro free via Refer & Earn →
-          </Link>
-        </div>
-
-        {/* Billing FAQs */}
-        <div className="space-y-4">
-          <h2 className="text-center text-2xl font-extrabold text-[#11183F]">Billing & Plan Questions</h2>
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-            {billingFaqs.map((item) => (
-              <div key={item.q} className={`${BENTO_CARD_CLASS} p-5`}>
-                <p className="text-sm font-extrabold text-[#11183F]">{item.q}</p>
-                <p className="mt-1.5 text-xs leading-relaxed text-[#4B5578]">{item.a}</p>
+                <ul className="mt-6 space-y-3">
+                  {tier.features.map((f) => (
+                    <li key={f} className="flex items-start gap-2.5 text-sm">
+                      <CheckCircle2
+                        className={cn(
+                          "h-4 w-4 mt-0.5 shrink-0",
+                          tier.highlighted ? "text-white" : "text-[#16B981]",
+                        )}
+                      />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
-            ))}
-          </div>
+
+              <Link
+                href={tier.href}
+                className={cn(
+                  "mt-8 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition-all",
+                  tier.highlighted
+                    ? "bg-white text-[#111B55] hover:bg-white/95"
+                    : "bg-brand-gradient text-white shadow-soft",
+                )}
+              >
+                <span>{tier.cta}</span>
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+          );
+        })}
+      </div>
+
+      <div className="max-w-4xl mx-auto rounded-[24px] border border-[#E1E5F5] bg-white p-7 sm:p-8 shadow-card space-y-5">
+        <h2 className="text-xl font-extrabold text-[#111B55]">Billing FAQ</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {billingFaqs.map((item) => (
+            <div key={item.question} className="space-y-1.5">
+              <h3 className="text-sm font-bold text-[#111B55]">{item.question}</h3>
+              <p className="text-xs text-[#68739B] leading-relaxed">{item.answer}</p>
+            </div>
+          ))}
         </div>
       </div>
     </div>

@@ -2,110 +2,95 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { Menu, X, ArrowRight } from "lucide-react";
-import { cn } from "@/lib/cn";
 
-const NAV_LINKS = [
-  { label: "Features", href: "/features" },
-  { label: "How It Works", href: "/how-it-works" },
-  { label: "Career Paths", href: "/career-paths" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "FAQ", href: "/faq" },
-  { label: "About", href: "/about" },
+const LINKS = [
+  { href: "/features", label: "Features" },
+  { href: "/how-it-works", label: "How It Works" },
+  { href: "/career-paths", label: "Career Paths" },
+  { href: "/pricing", label: "Pricing" },
+  { href: "/faq", label: "FAQ" },
 ];
 
 export default function SharedNavbar() {
-  const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-40 border-b border-white/80 bg-white/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 w-full max-w-[1280px] items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-2.5">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
+    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-xs border-b border-[#E1E5F5]">
+      <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <Link href="/" className="flex items-center gap-2.5 shrink-0">
           <img
             src="/Logo.png"
-            alt="CareerSphereAI"
-            className="h-9 w-9 object-contain"
+            alt="CareerSphereAI logo"
+            className="h-9 w-9 rounded-xl object-contain"
           />
-          <span className="text-lg font-extrabold tracking-tight text-[#11183F]">
-            CareerSphere<span className="bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3] bg-clip-text text-transparent">AI</span>
+          <span className="text-base font-extrabold text-[#111B55] tracking-tight">
+            CareerSphereAI
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 md:flex">
-          {NAV_LINKS.map((item) => {
-            const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={cn(
-                  "rounded-full px-3.5 py-2 text-xs font-bold transition",
-                  active
-                    ? "bg-[#EEF2FF] text-[#4F46E5]"
-                    : "text-[#4B5578] hover:bg-white/90 hover:text-[#11183F]",
-                )}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
+        <nav className="hidden md:flex items-center gap-1">
+          {LINKS.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className="rounded-full px-3.5 py-2 text-sm font-medium text-[#68739B] hover:text-[#111B55] hover:bg-[#EAF3FF]/60 transition-colors whitespace-nowrap shrink-0"
+            >
+              {l.label}
+            </Link>
+          ))}
         </nav>
 
-        <div className="hidden items-center gap-2.5 md:flex">
+        <div className="hidden md:flex items-center gap-2.5 shrink-0">
           <Link
             href="/login"
-            className="rounded-full border border-[#DCE4FF] bg-white px-4 py-2 text-xs font-bold text-[#11183F] transition hover:border-[#818CF8]"
+            className="rounded-full px-4 py-2 text-sm font-semibold text-[#111B55] hover:bg-[#F5F6FF] transition-colors whitespace-nowrap shrink-0"
           >
             Sign In
           </Link>
           <Link
             href="/dashboard"
-            className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3] px-4 py-2 text-xs font-bold text-white shadow-[0_8px_22px_rgba(99,102,241,0.3)] transition hover:brightness-105"
+            className="inline-flex items-center gap-1.5 rounded-full bg-brand-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-soft hover:brightness-105 transition-all whitespace-nowrap shrink-0"
           >
-            Open Workspace
-            <ArrowRight className="h-3.5 w-3.5" />
+            <span>Open Workspace</span>
+            <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
 
         <button
           type="button"
-          onClick={() => setOpen((v) => !v)}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE4FF] bg-white text-[#11183F] md:hidden"
-          aria-label="Toggle menu"
+          onClick={() => setOpen((o) => !o)}
+          aria-label="Toggle navigation menu"
+          className="md:hidden h-10 w-10 rounded-full border border-[#E1E5F5] text-[#111B55] flex items-center justify-center cursor-pointer"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       {open && (
-        <div className="border-t border-[#E6ECFF] bg-white/95 px-4 py-4 backdrop-blur-xl md:hidden">
-          <div className="flex flex-col gap-1">
-            {NAV_LINKS.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setOpen(false)}
-                className="rounded-2xl px-4 py-2.5 text-sm font-bold text-[#11183F] hover:bg-[#F3F5FF]"
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
-          <div className="mt-3 flex gap-2">
+        <div className="md:hidden border-t border-[#E1E5F5] bg-white px-4 py-4 space-y-2">
+          {LINKS.map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              onClick={() => setOpen(false)}
+              className="block rounded-xl px-3 py-2.5 text-sm font-semibold text-[#111B55] hover:bg-[#F5F6FF]"
+            >
+              {l.label}
+            </Link>
+          ))}
+          <div className="pt-2 flex flex-col gap-2">
             <Link
               href="/login"
               onClick={() => setOpen(false)}
-              className="flex-1 rounded-full border border-[#DCE4FF] bg-white py-2.5 text-center text-xs font-bold text-[#11183F]"
+              className="w-full text-center rounded-full border border-[#E1E5F5] py-2.5 text-sm font-semibold text-[#111B55]"
             >
               Sign In
             </Link>
             <Link
               href="/dashboard"
               onClick={() => setOpen(false)}
-              className="flex-1 rounded-full bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3] py-2.5 text-center text-xs font-bold text-white"
+              className="w-full text-center rounded-full bg-brand-gradient py-2.5 text-sm font-semibold text-white"
             >
               Open Workspace
             </Link>

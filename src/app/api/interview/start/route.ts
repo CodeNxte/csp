@@ -132,7 +132,7 @@ function heuristicGenerateQuestions(
 
   // 2. Specific projects & contributions mentioned
   (resume.projects || []).slice(0, 2).forEach((project) => {
-    const title = String(project).split(/[-:|]/)[0].trim().slice(0, 60);
+    const title = String(project).split(new RegExp("\\-|\\:|\\|"))[0].trim().slice(0, 60);
     if (title && title.length > 2) {
       push(
         `Tell me about your work on "${title}". What was your individual technical ownership, and what technical hurdles did you overcome?`,
@@ -146,7 +146,7 @@ function heuristicGenerateQuestions(
 
   // 3. Past work/internship experience & responsibilities
   (resume.experience || []).slice(0, 2).forEach((exp) => {
-    const roleLine = String(exp).split(/[-:|,]/)[0].trim().slice(0, 60);
+    const roleLine = String(exp).split(new RegExp("\\-|\\:|\\||,"))[0].trim().slice(0, 60);
     if (roleLine && roleLine.length > 2) {
       push(
         `In your experience with ${roleLine}, what was your most significant accomplishment, and how did you measure its success?`,

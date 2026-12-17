@@ -1,2 +1,11 @@
-/* eslint-disable @typescript-eslint/no-explicit-any, @typescript-eslint/no-unused-vars */
-export const safeRevalidatePaths: (...args: any[]) => any = (..._args: any[]) => ({ ok: true });
+import { revalidatePath } from "next/cache";
+
+export function safeRevalidatePaths(paths: string[]) {
+  for (const p of paths) {
+    try {
+      revalidatePath(p);
+    } catch {
+      // ignore outside Next.js request context
+    }
+  }
+}

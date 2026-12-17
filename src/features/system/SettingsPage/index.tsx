@@ -1,416 +1,319 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
-  Settings,
-  User,
-  Volume2,
-  Shield,
   CreditCard,
-  Bell,
-  Plus,
-  X,
-  CheckCircle2,
-  Crown,
+  Lock,
+  Mic,
+  Save,
+  Settings,
+  Shield,
+  User,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
-import { useWorkspaceStore } from "@/stores/workspace-store";
-import { cn } from "@/lib/cn";
+import { Badge } from "@/components/ui/Badge";
+import { Input } from "@/components/ui/Input";
+import { Tabs } from "@/components/ui/Tabs";
+import { Dropdown } from "@/components/ui/Dropdown";
+import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
+import { useAuthStore, type AuthUser } from "@/stores/auth-store";
+import { useVoiceSettings } from "@/lib/gemini-live/VoiceSettingsContext";
+import { apiFetch } from "@/lib/http";
 
-type SettingsTab = "profile" | "voice" | "account" | "notifications" | "billing" | "privacy";
+interface ProfilePayload {
+  name: string;
+  username?: string | null;
+  email: string;
+  target_role?: string | null;
+  phone?: string | null;
+  location?: string | null;
+  bio?: string | null;
+  linkedin_url?: string | null;
+  github_url?: string | null;
+  college?: string | null;
+  degree?: string | null;
+  profileCompletion?: number;
+  planId?: string;
+}
 
-const VOICE_OPTIONS = [
-  { id: "Kore (Clear & Balanced)", desc: "Crisp neutral recruiter tone for technical and behavioral mocks." },
-  { id: "Puck (Energetic Coach)", desc: "Encouraging pace ideal for speed drills and vocabulary training." },
-  { id: "Charon (Executive Panel)", desc: "Deep, analytical senior-panel cadence for system design loops." },
-  { id: "Aoede (Warm Mentor)", desc: "Supportive conversational delivery for live speaking practice." },
-];
-
-export default function SettingsPage() {
+export function SettingsPage() {
   const searchParams = useSearchParams();
-  const initialTab = (searchParams.get("tab") as SettingsTab | null) ?? "profile";
+  const initialTab = searchParams.get("tab") || "profile";
+  const [tab, setTab] = useState(initialTab);
+  const { user, setUser } = useAuthStore();
+  const { voice, setVoice, speechRate, setSpeechRate, routingMode, setRoutingMode } = useVoiceSettings();
 
-  const { user, updateProfile, addSkill, removeSkill } = useWorkspaceStore();
+  const [loading, setLoading] = useState(true);
+  const [saving, setSaving] = useState(false);
 
-  const [activeTab, setActiveTab] = useState<SettingsTab>(
-    ["profile", "voice", "account", "notifications", "billing", "privacy"].includes(initialTab)
-      ? initialTab
-      : "profile",
-  );
+  // Profile fields
+  const [name, setName] = useState("");
+  const [username, setUsername] = useState("");
+  const [email, setEmail] = useState("");
+  const [targetRole, setTargetRole] = useState("");
+  const [location, setLocation] = useState("");
+  const [bio, setBio] = useState("");
+  const [linkedinUrl, setLinkedinUrl] = useState("");
+  const [githubUrl, setGithubUrl] = useState("");
+  const [college, setCollege] = useState("");
+  const [degree, setDegree] = useState("");
+  const [completionPct, setCompletionPct] = useState(0);
 
-  const [fullName, setFullName] = useState(user.fullName);
-  const [targetRole, setTargetRole] = useState(user.targetRole);
-  const [location, setLocation] = useState(user.location);
-  const [bio, setBio] = useState(user.bio);
-  const [githubUrl, setGithubUrl] = useState(user.githubUrl);
-  const [linkedinUrl, setLinkedinUrl] = useState(user.linkedinUrl);
-  const [newSkill, setNewSkill] = useState("");
-  const [newSkillLevel, setNewSkillLevel] = useState<"Beginner" | "Intermediate" | "Advanced">("Intermediate");
+  // Password change
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [changingPw, setChangingPw] = useState(false);
 
-  const [notifPrefs, setNotifPrefs] = useState({
-    dailyChallenge: true,
-    careerScoreAlerts: true,
-    weeklyDigest: true,
-    referralUpdates: true,
-  });
+  // Billing
+  const [billing, setBilling] = useState<{ plan?: { name?: string; priceInr?: number }; planId?: string; invoices?: Array<{ id: number; amount: number; status: string; created_at: string }> } | null>(null);
 
-  const handleSaveProfile = (e: React.FormEvent) => {
-    e.preventDefault();
-    updateProfile({
-      fullName,
-      name: fullName.split(" ")[0] || user.name,
-      targetRole,
-      location,
-      bio,
-      githubUrl,
-      linkedinUrl,
+  useEffect(() => {
+    const qTab = searchParams.get("tab");
+    if (qTab) {
+      queueMicrotask(() => setTab(qTab));
+    }
+  }, [searchParams]);
+
+  useEffect(() => {
+    Promise.all([
+      apiFetch<ProfilePayload>("/api/auth/profile").catch(() => null),
+      apiFetch<typeof billing>("/api/billing").catch(() => null),
+    ]).then(([prof, bill]) => {
+      if (prof) {
+        setName(prof.name || "");
+        setUsername(prof.username || "");
+        setEmail(prof.email || "");
+        setTargetRole(prof.target_role || "Full Stack Developer");
+        setLocation(prof.location || "");
+        setBio(prof.bio || "");
+        setLinkedinUrl(prof.linkedin_url || "");
+        setGithubUrl(prof.github_url || "");
+        setCollege(prof.college || "");
+        setDegree(prof.degree || "");
+        setCompletionPct(prof.profileCompletion ?? 85);
+      }
+      if (bill) setBilling(bill);
+      setLoading(false);
     });
-    toast.success("Profile & career preferences saved!");
+  }, []);
+
+  const handleSaveProfile = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSaving(true);
+    try {
+      const updated = await apiFetch<AuthUser & ProfilePayload>("/api/auth/profile", {
+        method: "PATCH",
+        body: JSON.stringify({
+          name: name.trim(),
+          username: username.trim() || undefined,
+          targetRole: targetRole.trim(),
+          location: location.trim(),
+          bio: bio.trim(),
+          linkedin_url: linkedinUrl.trim(),
+          github_url: githubUrl.trim(),
+          college: college.trim(),
+          degree: degree.trim(),
+        }),
+      });
+      setUser(updated);
+      toast.success("Profile updated!");
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not save profile.");
+    } finally {
+      setSaving(false);
+    }
   };
+
+  const handleChangePassword = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setChangingPw(true);
+    try {
+      await apiFetch("/api/auth/password/change", {
+        method: "POST",
+        body: JSON.stringify({ currentPassword, newPassword }),
+      });
+      toast.success("Password updated!");
+      setCurrentPassword("");
+      setNewPassword("");
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not change password.");
+    } finally {
+      setChangingPw(false);
+    }
+  };
+
+  if (loading) {
+    return (
+      <PageWrapper title="Settings" subtitle="Loading account, voice, and billing preferences...">
+        <LoadingSkeleton className="h-80" />
+      </PageWrapper>
+    );
+  }
 
   return (
     <PageWrapper
-      breadcrumbs={[{ label: "Settings" }]}
-      icon={
-        <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-md">
-          <Settings className="h-5 w-5" />
-        </div>
+      title="Settings & Profile"
+      subtitle="Manage your candidate profile, voice practice preferences, security, and subscription."
+      icon={<Settings className="h-5 w-5" />}
+      actions={
+        <Tabs
+          tabs={[
+            { id: "profile", label: "Profile", icon: <User className="h-3.5 w-3.5" /> },
+            { id: "voice", label: "Voice", icon: <Mic className="h-3.5 w-3.5" /> },
+            { id: "security", label: "Security", icon: <Lock className="h-3.5 w-3.5" /> },
+            { id: "billing", label: "Billing", icon: <CreditCard className="h-3.5 w-3.5" /> },
+          ]}
+          activeId={tab}
+          onChange={setTab}
+        />
       }
-      title="Account & Workspace Settings"
-      subtitle="Manage your candidate profile, verified skills, AI voice persona, billing plan, and privacy preferences."
     >
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-        {/* Vertical Frosted Tab Rail */}
-        <div className="cs-frosted-card h-fit space-y-1 p-3 lg:col-span-3">
-          {(
-            [
-              { id: "profile", label: "Profile & Skills", icon: User },
-              { id: "voice", label: "AI Voice Persona", icon: Volume2 },
-              { id: "billing", label: "Subscription & Billing", icon: CreditCard },
-              { id: "notifications", label: "Notifications", icon: Bell },
-              { id: "account", label: "Account & Links", icon: Settings },
-              { id: "privacy", label: "Privacy & Security", icon: Shield },
-            ] as const
-          ).map((tab) => {
-            const Icon = tab.icon;
-            const active = activeTab === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setActiveTab(tab.id)}
-                className={cn(
-                  "flex w-full items-center gap-2.5 rounded-2xl px-3.5 py-2.5 text-left text-xs font-bold transition",
-                  active
-                    ? "bg-gradient-to-r from-[#E0E7FF] via-[#EDE9FE] to-[#FCE7F3] text-[#4F46E5]"
-                    : "text-[#4B5578] hover:bg-[#F4F6FF] hover:text-[#11183F]",
-                )}
-              >
-                <Icon className="h-4 w-4" />
-                {tab.label}
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Main Content Panel */}
-        <div className="cs-frosted-card p-6 lg:col-span-9">
-          {activeTab === "profile" && (
-            <form onSubmit={handleSaveProfile} className="space-y-6">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <h2 className="text-lg font-extrabold text-[#11183F]">Candidate Profile & Skills</h2>
-                  <p className="text-xs text-[#4B5578]">
-                    Synced automatically across CareerScore™, Skill Engine, Resume Builder, and AI Mentor.
-                  </p>
-                </div>
-                <Button type="submit" variant="gradient">
-                  Save Changes
-                </Button>
-              </div>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div>
-                  <label className="mb-1.5 block text-xs font-semibold text-[#4B5578]">Full Name</label>
-                  <input
-                    value={fullName}
-                    onChange={(e) => setFullName(e.target.value)}
-                    className="w-full rounded-full border border-[#DCE4FF] bg-white px-4 py-2.5 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-                  />
-                </div>
-                <div>
-                  <label className="mb-1.5 block text-xs font-semibold text-[#4B5578]">Target Role</label>
-                  <input
-                    value={targetRole}
-                    onChange={(e) => setTargetRole(e.target.value)}
-                    className="w-full rounded-full border border-[#DCE4FF] bg-white px-4 py-2.5 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-                  />
-                </div>
-                <div>
-                  <label className="mb-1.5 block text-xs font-semibold text-[#4B5578]">Location</label>
-                  <input
-                    value={location}
-                    onChange={(e) => setLocation(e.target.value)}
-                    className="w-full rounded-full border border-[#DCE4FF] bg-white px-4 py-2.5 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-                  />
-                </div>
-                <div>
-                  <label className="mb-1.5 block text-xs font-semibold text-[#4B5578]">Public Username</label>
-                  <input
-                    value={`@${user.username}`}
-                    readOnly
-                    className="w-full rounded-full border border-[#E6ECFF] bg-[#F8FAFF] px-4 py-2.5 text-sm text-[#6B7599]"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label className="mb-1.5 block text-xs font-semibold text-[#4B5578]">Career Summary</label>
-                <textarea
-                  rows={3}
-                  value={bio}
-                  onChange={(e) => setBio(e.target.value)}
-                  className="w-full rounded-2xl border border-[#DCE4FF] bg-white p-3.5 text-sm text-[#11183F] outline-none focus:border-[#6366F1]"
-                />
-              </div>
-
-              {/* Skills Inventory */}
-              <div className="border-t border-[#E6ECFF] pt-5">
-                <h3 className="text-sm font-extrabold text-[#11183F]">Verified Skill Inventory</h3>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {user.skills.map((skill) => (
-                    <span
-                      key={skill.name}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-[#DCE4FF] bg-[#F5F7FF] px-3 py-1.5 text-xs font-bold text-[#11183F]"
-                    >
-                      {skill.name}
-                      <span className="text-[10px] font-semibold text-[#5B4CE6]">· {skill.level}</span>
-                      <button
-                        type="button"
-                        onClick={() => removeSkill(skill.name)}
-                        className="ml-0.5 text-[#6B7599] hover:text-[#E11D48]"
-                        aria-label={`Remove ${skill.name}`}
-                      >
-                        <X className="h-3 w-3" />
-                      </button>
-                    </span>
-                  ))}
-                </div>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  <input
-                    value={newSkill}
-                    onChange={(e) => setNewSkill(e.target.value)}
-                    placeholder="Add a skill (e.g., Redis, GraphQL)..."
-                    className="min-w-[200px] flex-1 rounded-full border border-[#DCE4FF] bg-white px-4 py-2 text-xs text-[#11183F] outline-none focus:border-[#6366F1]"
-                  />
-                  <select
-                    value={newSkillLevel}
-                    onChange={(e) => setNewSkillLevel(e.target.value as "Beginner" | "Intermediate" | "Advanced")}
-                    className="rounded-full border border-[#DCE4FF] bg-white px-3.5 py-2 text-xs font-semibold text-[#11183F]"
-                  >
-                    <option value="Beginner">Beginner</option>
-                    <option value="Intermediate">Intermediate</option>
-                    <option value="Advanced">Advanced</option>
-                  </select>
-                  <Button
-                    type="button"
-                    variant="lavender"
-                    size="sm"
-                    iconLeft={<Plus className="h-3.5 w-3.5" />}
-                    onClick={() => {
-                      if (!newSkill.trim()) return;
-                      addSkill(newSkill, newSkillLevel);
-                      setNewSkill("");
-                      toast.success("Skill added to profile.");
-                    }}
-                  >
-                    Add Skill
-                  </Button>
-                </div>
-              </div>
-            </form>
-          )}
-
-          {activeTab === "voice" && (
-            <div className="space-y-4">
-              <h2 className="text-lg font-extrabold text-[#11183F]">AI Voice Persona</h2>
-              <p className="text-xs text-[#4B5578]">
-                Choose the neural voice used across Interview Studio and Voice Practice drills.
-              </p>
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {VOICE_OPTIONS.map((v) => {
-                  const selected = user.selectedVoice === v.id;
-                  return (
-                    <button
-                      key={v.id}
-                      type="button"
-                      onClick={() => {
-                        updateProfile({ selectedVoice: v.id });
-                        toast.success(`Voice switched to ${v.id}`);
-                      }}
-                      className={cn(
-                        "rounded-2xl border p-4 text-left transition",
-                        selected
-                          ? "border-[#6366F1] bg-[#EEF2FF]"
-                          : "border-[#E6ECFF] bg-white hover:border-[#A5B4FC]",
-                      )}
-                    >
-                      <div className="flex items-center justify-between">
-                        <span className="text-sm font-bold text-[#11183F]">{v.id}</span>
-                        {selected && <CheckCircle2 className="h-4 w-4 text-[#4F46E5]" />}
-                      </div>
-                      <p className="mt-1 text-xs text-[#4B5578]">{v.desc}</p>
-                    </button>
-                  );
-                })}
-              </div>
+      {tab === "profile" && (
+        <Card padding="lg">
+          <CardHeader
+            title="Candidate Profile"
+            subtitle="Used to calibrate your Skill Engine roadmap, ATS scans, and public profile card."
+            action={<Badge tone="success">{completionPct}% Complete</Badge>}
+          />
+          <form onSubmit={handleSaveProfile} className="space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <Input label="Full Name" value={name} onChange={(e) => setName(e.target.value)} required />
+              <Input label="Username" value={username} onChange={(e) => setUsername(e.target.value)} />
+              <Input label="Email Address" value={email} disabled />
+              <Input label="Target Role" value={targetRole} onChange={(e) => setTargetRole(e.target.value)} />
+              <Input label="Location" value={location} onChange={(e) => setLocation(e.target.value)} />
+              <Input label="College / University" value={college} onChange={(e) => setCollege(e.target.value)} />
+              <Input label="Degree" value={degree} onChange={(e) => setDegree(e.target.value)} />
+              <Input label="LinkedIn URL" value={linkedinUrl} onChange={(e) => setLinkedinUrl(e.target.value)} />
+              <Input label="GitHub URL" value={githubUrl} onChange={(e) => setGithubUrl(e.target.value)} />
             </div>
+            <div className="space-y-1.5">
+              <label className="block text-xs font-semibold text-[#111B55]">Bio</label>
+              <textarea
+                rows={3}
+                value={bio}
+                onChange={(e) => setBio(e.target.value)}
+                className="w-full rounded-xl border border-[#E1E5F5] bg-white p-3 text-sm text-[#111B55]"
+              />
+            </div>
+            <Button type="submit" loading={saving}>
+              <Save className="h-4 w-4" />
+              <span>Save Profile</span>
+            </Button>
+          </form>
+        </Card>
+      )}
+
+      {tab === "voice" && (
+        <Card padding="lg" className="max-w-2xl space-y-5">
+          <CardHeader title="Voice & Speech Preferences" subtitle="Configure Sphere's speaking pace, voice persona, and routing mode." />
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <Dropdown
+              label="Sphere Voice Persona"
+              value={voice}
+              onChange={(v) => setVoice(v as typeof voice)}
+              options={[
+                { value: "Aoede", label: "Aoede (Warm & Clear)" },
+                { value: "Kore", label: "Kore (Crisp Interviewer)" },
+                { value: "Charon", label: "Charon (Calm Mentor)" },
+              ]}
+            />
+            <Dropdown
+              label="Speaking Pace"
+              value={String(speechRate)}
+              onChange={(v) => setSpeechRate(Number(v))}
+              options={[
+                { value: "0.9", label: "0.9x (Relaxed)" },
+                { value: "1", label: "1.0x (Standard)" },
+                { value: "1.15", label: "1.15x (Brisk)" },
+              ]}
+            />
+          </div>
+          <Dropdown
+            label="Speech Audio Engine"
+            value={routingMode}
+            onChange={(v) => setRoutingMode(v as typeof routingMode)}
+            options={[
+              { value: "auto", label: "Automatic (Recommended)" },
+              { value: "browser", label: "Browser Speech Synthesis" },
+              { value: "live", label: "Live Gemini Audio Stream" },
+            ]}
+          />
+          {user && (
+            <p className="text-xs text-[#68739B]">
+              Preferences apply immediately across Voice Practice and Interview Studio for {user.name}.
+            </p>
           )}
+        </Card>
+      )}
 
-          {activeTab === "billing" && (
-            <div className="space-y-5">
-              <div className="rounded-[20px] bg-gradient-to-br from-[#3B82F6] via-[#6366F1] to-[#C026D3] p-6 text-white">
-                <div className="flex flex-wrap items-center justify-between gap-4">
-                  <div>
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-bold">
-                      <Crown className="h-3.5 w-3.5" />
-                      Current Plan: {user.plan}
-                    </span>
-                    <h2 className="mt-2 text-2xl font-extrabold">Upgrade to Pro Plan</h2>
-                    <p className="mt-1 text-xs text-white/85">
-                      Unlock unlimited 15-minute AI Mock Interviews, Role-Based ATS scans, and custom Skill Engine tracks.
-                    </p>
-                  </div>
-                  <Button
-                    variant="secondary"
-                    onClick={() => {
-                      updateProfile({ plan: "Pro" });
-                      toast.success("Pro Plan activated in your workspace!");
-                    }}
-                  >
-                    {user.plan === "Pro" ? "Pro Active" : "Activate Pro (₹499/mo)"}
-                  </Button>
-                </div>
-              </div>
+      {tab === "security" && (
+        <Card padding="lg" className="max-w-xl">
+          <CardHeader title="Account Security" subtitle="Update your workspace password." icon={<Shield className="h-4 w-4" />} />
+          <form onSubmit={handleChangePassword} className="space-y-4">
+            <Input
+              label="Current Password"
+              type="password"
+              value={currentPassword}
+              onChange={(e) => setCurrentPassword(e.target.value)}
+              required
+            />
+            <Input
+              label="New Password"
+              type="password"
+              value={newPassword}
+              onChange={(e) => setNewPassword(e.target.value)}
+              hint="Minimum 8 characters"
+              required
+            />
+            <Button type="submit" loading={changingPw}>
+              Update Password
+            </Button>
+          </form>
+        </Card>
+      )}
 
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-                {[
-                  { name: "Free", price: "₹0", note: "Core baseline + 3 ATS scans/mo" },
-                  { name: "Starter", price: "₹199/mo", note: "Expanded Skill & Aptitude packs" },
-                  { name: "Pro", price: "₹499/mo", note: "Full Interview Studio + Voice + AI Mentor" },
-                ].map((tier) => (
-                  <div
-                    key={tier.name}
-                    className={cn(
-                      "rounded-2xl border p-4",
-                      user.plan === tier.name ? "border-[#6366F1] bg-[#EEF2FF]" : "border-[#E6ECFF] bg-white",
-                    )}
-                  >
-                    <p className="text-sm font-extrabold text-[#11183F]">{tier.name}</p>
-                    <p className="cs-tabular mt-1 text-xl font-extrabold text-[#4F46E5]">{tier.price}</p>
-                    <p className="mt-1 text-xs text-[#4B5578]">{tier.note}</p>
+      {tab === "billing" && (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <Card tint="lavender" className="lg:col-span-5 space-y-4" padding="lg">
+            <Badge tone="purple">Current Subscription</Badge>
+            <h2 className="text-2xl font-extrabold text-[#111B55]">
+              {billing?.plan?.name || "Starter Free"}
+            </h2>
+            <p className="text-sm text-[#68739B]">
+              Earn complimentary Pro months by inviting 3 peers from the Refer &amp; Earn workspace, or upgrade when Razorpay billing is active.
+            </p>
+            <a
+              href="/refer"
+              className="inline-flex items-center justify-center rounded-full bg-brand-gradient px-5 h-10 text-xs font-semibold text-white shadow-soft"
+            >
+              Invite Friends for Free Pro
+            </a>
+          </Card>
+
+          <Card className="lg:col-span-7" padding="md">
+            <CardHeader title="Invoices & Receipts" subtitle="Billing history for your CareerSphereAI account." />
+            {!billing?.invoices || billing.invoices.length === 0 ? (
+              <p className="text-sm text-[#68739B] py-8 text-center">No paid invoices on file yet.</p>
+            ) : (
+              <div className="space-y-2">
+                {billing.invoices.map((inv) => (
+                  <div key={inv.id} className="flex items-center justify-between rounded-xl border border-[#E1E5F5] px-4 py-3 text-sm">
+                    <span className="font-bold text-[#111B55]">Invoice #{inv.id}</span>
+                    <Badge tone="success">{inv.status}</Badge>
                   </div>
                 ))}
               </div>
-            </div>
-          )}
-
-          {activeTab === "notifications" && (
-            <div className="space-y-4">
-              <h2 className="text-lg font-extrabold text-[#11183F]">Notification Preferences</h2>
-              <div className="space-y-3">
-                {(
-                  [
-                    { key: "dailyChallenge", label: "Daily Challenge Reminders", desc: "Receive a daily nudge to protect your active streak." },
-                    { key: "careerScoreAlerts", label: "CareerScore™ Pillar Alerts", desc: "Notify when a new assessment changes your weighted score." },
-                    { key: "weeklyDigest", label: "Weekly Growth Digest", desc: "Summary of XP gained, cohort rank, and next priority focus." },
-                    { key: "referralUpdates", label: "Referral Milestone Unlocks", desc: "Alert when a peer accepts your invite or unlocks Pro access." },
-                  ] as const
-                ).map((item) => {
-                  const enabled = notifPrefs[item.key];
-                  return (
-                    <div
-                      key={item.key}
-                      className="flex items-center justify-between gap-4 rounded-2xl border border-[#E6ECFF] bg-white p-4"
-                    >
-                      <div>
-                        <p className="text-sm font-bold text-[#11183F]">{item.label}</p>
-                        <p className="text-xs text-[#4B5578]">{item.desc}</p>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setNotifPrefs((prev) => ({ ...prev, [item.key]: !prev[item.key] }))
-                        }
-                        className={cn(
-                          "h-6 w-11 rounded-full p-0.5 transition",
-                          enabled ? "bg-gradient-to-r from-[#3B82F6] to-[#8B5CF6]" : "bg-[#CBD5E1]",
-                        )}
-                      >
-                        <span
-                          className={cn(
-                            "block h-5 w-5 rounded-full bg-white shadow transition",
-                            enabled ? "translate-x-5" : "translate-x-0",
-                          )}
-                        />
-                      </button>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-
-          {activeTab === "account" && (
-            <div className="space-y-4">
-              <h2 className="text-lg font-extrabold text-[#11183F]">Connected Portfolio Links</h2>
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div>
-                  <label className="mb-1.5 block text-xs font-semibold text-[#4B5578]">GitHub URL</label>
-                  <input
-                    value={githubUrl}
-                    onChange={(e) => setGithubUrl(e.target.value)}
-                    className="w-full rounded-full border border-[#DCE4FF] bg-white px-4 py-2.5 text-sm text-[#11183F]"
-                  />
-                </div>
-                <div>
-                  <label className="mb-1.5 block text-xs font-semibold text-[#4B5578]">LinkedIn URL</label>
-                  <input
-                    value={linkedinUrl}
-                    onChange={(e) => setLinkedinUrl(e.target.value)}
-                    className="w-full rounded-full border border-[#DCE4FF] bg-white px-4 py-2.5 text-sm text-[#11183F]"
-                  />
-                </div>
-              </div>
-              <Button
-                variant="gradient"
-                onClick={() => {
-                  updateProfile({ githubUrl, linkedinUrl });
-                  toast.success("Portfolio links updated!");
-                }}
-              >
-                Update Links
-              </Button>
-            </div>
-          )}
-
-          {activeTab === "privacy" && (
-            <div className="space-y-4">
-              <h2 className="text-lg font-extrabold text-[#11183F]">Privacy & Security</h2>
-              <p className="text-xs leading-relaxed text-[#4B5578]">
-                Your uploaded resumes, interview transcripts, and CareerScore™ reports are private by default and never shared externally without your explicit Share Card or Public Profile opt-in.
-              </p>
-              <div className="rounded-2xl border border-[#E6ECFF] bg-[#F8FAFF] p-4 text-xs text-[#4B5578]">
-                <p className="font-bold text-[#11183F]">Active Session Protection</p>
-                <p className="mt-1">Signed in as {user.email} · Standard security protections enabled.</p>
-              </div>
-            </div>
-          )}
+            )}
+          </Card>
         </div>
-      </div>
+      )}
     </PageWrapper>
   );
 }
+
+export default SettingsPage;

@@ -1,79 +1,47 @@
 "use client";
-import type { HTMLAttributes, ReactNode } from "react";
+
+import React from "react";
 import { cn } from "@/lib/cn";
 
-export type ProgressSize = "xs" | "sm" | "md" | "lg";
-
-export type ProgressColor = "accent" | "ai" | "success" | "warning" | "danger" | "error";
-
-export interface ProgressBarProps extends HTMLAttributes<HTMLDivElement> {
-  value?: number;
-  size?: ProgressSize;
-  className?: string;
-  color?: ProgressColor;
-  label?: string;
-}
-
-export interface CircularProgressProps {
-  value?: number;
-  size?: number;
-  strokeWidth?: number;
-  className?: string;
-  color?: ProgressColor;
-  label?: ReactNode;
-}
-
-const colorClasses: Record<ProgressColor, string> = {
-  success: "bg-[#16A34A]",
-  warning: "bg-[#F59E0B]",
-  danger: "bg-[#DC2626]",
-  error: "bg-[#DC2626]",
-  accent: "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7]",
-  ai: "bg-gradient-to-r from-[#2563EB] via-[#6366F1] to-[#A855F7]",
-};
-
-const strokeClasses: Record<ProgressColor, string> = {
-  success: "stroke-[#16A34A]",
-  warning: "stroke-[#F59E0B]",
-  danger: "stroke-[#DC2626]",
-  error: "stroke-[#DC2626]",
-  accent: "stroke-[#2563EB]",
-  ai: "stroke-[#8B5CF6]",
-};
-
-export function ProgressBar({
-  value = 0,
-  size = "md",
-  color = "accent",
+export function LinearProgress({
+  value,
+  color = "gradient",
+  height = "md",
   className,
   label,
-  ...rest
-}: ProgressBarProps) {
-  const heights: Record<ProgressSize, string> = {
-    xs: "h-1.5",
-    sm: "h-2",
-    md: "h-2.5",
-    lg: "h-3.5",
-  };
-  const clamped = Math.round(Math.min(100, Math.max(0, Number(value) || 0)));
-  const fillClass = colorClasses[color] || colorClasses.accent;
+}: {
+  value: number;
+  color?: "gradient" | "blue" | "purple" | "success" | "warning" | "error";
+  height?: "sm" | "md" | "lg";
+  className?: string;
+  label?: string;
+}) {
+  const clamped = Math.max(0, Math.min(100, Math.round(value)));
+  const fill =
+    color === "gradient"
+      ? "bg-brand-gradient"
+      : color === "blue"
+        ? "bg-[#3185F6]"
+        : color === "purple"
+          ? "bg-[#7138E8]"
+          : color === "success"
+            ? "bg-[#16B981]"
+            : color === "warning"
+              ? "bg-[#F59E0B]"
+              : "bg-[#EF476F]";
+  const h = height === "sm" ? "h-1.5" : height === "lg" ? "h-3" : "h-2";
 
   return (
     <div
-      className={cn(
-        "w-full overflow-hidden rounded-full bg-indigo-100/70",
-        heights[size],
-        className,
-      )}
-      role={label ? "progressbar" : undefined}
-      aria-label={label}
+      className={cn("w-full overflow-hidden rounded-full bg-[#EAF3FF]", h, className)}
+      role="progressbar"
       aria-valuenow={clamped}
       aria-valuemin={0}
       aria-valuemax={100}
-      {...rest}
+      aria-label={label}
     >
       <div
-        className={cn("h-full rounded-full transition-all duration-500 ease-out", fillClass)}
+        className={cn("h-full rounded-full transition-all duration-500", fill)}
         style={{ width: `${clamped}%` }}
       />
     </div>
@@ -81,57 +49,62 @@ export function ProgressBar({
 }
 
 export function CircularProgress({
-  value = 0,
-  size = 100,
-  strokeWidth = 7,
-  color = "accent",
-  className,
+  value,
+  size = 136,
+  strokeWidth = 11,
   label,
-}: CircularProgressProps) {
+  sublabel,
+}: {
+  value: number;
+  size?: number;
+  strokeWidth?: number;
+  label?: string;
+  sublabel?: string;
+}) {
+  const clamped = Math.max(0, Math.min(100, Math.round(value)));
   const radius = (size - strokeWidth) / 2;
-  const circumference = radius * 2 * Math.PI;
-  const clamped = Math.round(Math.min(100, Math.max(0, Number(value) || 0)));
+  const circumference = 2 * Math.PI * radius;
   const offset = circumference - (clamped / 100) * circumference;
-  const strokeClass = strokeClasses[color] || strokeClasses.accent;
-  const useBrandGrad = color === "accent" || color === "ai";
+  const gradId = React.useId();
 
   return (
-    <div className={cn("relative inline-flex items-center justify-center", className)}>
+    <div className="relative inline-flex items-center justify-center shrink-0" style={{ width: size, height: size }}>
       <svg width={size} height={size} className="-rotate-90">
-        {useBrandGrad && (
-          <defs>
-            <linearGradient id="ui-circular-brand-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#2563EB" />
-              <stop offset="55%" stopColor="#6366F1" />
-              <stop offset="100%" stopColor="#D946EF" />
-            </linearGradient>
-          </defs>
-        )}
+        <defs>
+          <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#3185F6" />
+            <stop offset="55%" stopColor="#7138E8" />
+            <stop offset="100%" stopColor="#D94FEA" />
+          </linearGradient>
+        </defs>
         <circle
           cx={size / 2}
           cy={size / 2}
           r={radius}
           fill="none"
+          stroke="#EAF3FF"
           strokeWidth={strokeWidth}
-          className="stroke-indigo-100/75"
         />
         <circle
           cx={size / 2}
           cy={size / 2}
           r={radius}
           fill="none"
+          stroke={`url(#${gradId})`}
           strokeWidth={strokeWidth}
-          stroke={useBrandGrad ? "url(#ui-circular-brand-grad)" : undefined}
-          className={useBrandGrad ? undefined : strokeClass}
           strokeLinecap="round"
           strokeDasharray={circumference}
           strokeDashoffset={offset}
-          style={{ transition: "stroke-dashoffset 0.8s cubic-bezier(0.22, 1, 0.36, 1)" }}
+          className="transition-all duration-700"
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
-        <span className="font-extrabold tabular-nums text-2xl text-[#11183F]">{clamped}%</span>
-        {label && <span className="text-[10px] font-semibold text-[#64748B] -mt-0.5">{label}</span>}
+        <span className="text-2xl sm:text-3xl font-extrabold text-[#111B55] tabular-nums leading-none">
+          {label ?? `${clamped}%`}
+        </span>
+        {sublabel && (
+          <span className="text-[11px] font-semibold text-[#68739B] mt-1">{sublabel}</span>
+        )}
       </div>
     </div>
   );

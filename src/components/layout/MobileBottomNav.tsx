@@ -1,42 +1,40 @@
 "use client";
 
+import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Award, Bot, Gauge, Home, Target } from "lucide-react";
+import { LayoutDashboard, Gauge, Layers, Video, MessageSquareHeart } from "lucide-react";
 import { cn } from "@/lib/cn";
 
-const MOBILE_TABS = [
-  { label: "Overview", href: "/dashboard", icon: Home },
-  { label: "Score", href: "/career-score", icon: Gauge },
-  { label: "Skills", href: "/skills", icon: Target },
-  { label: "Mentor", href: "/mentor", icon: Bot },
-  { label: "Rewards", href: "/achievements", icon: Award },
+const ITEMS = [
+  { href: "/dashboard", label: "Home", icon: LayoutDashboard },
+  { href: "/career-score", label: "Score", icon: Gauge },
+  { href: "/skills", label: "Skills", icon: Layers },
+  { href: "/studio", label: "Studio", icon: Video },
+  { href: "/mentor", label: "Mentor", icon: MessageSquareHeart },
 ];
 
 export function MobileBottomNav() {
   const pathname = usePathname() || "/dashboard";
-
   return (
     <nav
-      aria-label="Mobile Navigation"
-      className="fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-white/90 bg-white/92 px-2 py-2 backdrop-blur-xl shadow-[0_-6px_24px_rgba(99,102,241,0.08)] lg:hidden"
+      aria-label="Mobile quick navigation"
+      className="fixed bottom-0 left-0 right-0 z-30 lg:hidden bg-white border-t border-[#E1E5F5] px-2 py-1.5 flex items-center justify-around"
     >
-      {MOBILE_TABS.map((tab) => {
-        const active = pathname === tab.href || pathname.startsWith(`${tab.href}/`);
-        const Icon = tab.icon;
+      {ITEMS.map((item) => {
+        const Icon = item.icon;
+        const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
         return (
           <Link
-            key={tab.href}
-            href={tab.href}
+            key={item.href}
+            href={item.href}
             className={cn(
-              "flex min-w-[60px] flex-col items-center gap-0.5 rounded-xl px-2.5 py-1.5 text-[10px] font-bold transition",
-              active
-                ? "bg-gradient-to-r from-[#EDF3FF] to-[#F4ECFF] text-[#4F46E5]"
-                : "text-[#5B6488] hover:text-[#11183F]",
+              "flex flex-col items-center justify-center gap-0.5 rounded-xl px-2.5 py-1 text-[11px] font-semibold transition-colors",
+              active ? "text-[#3185F6] bg-[#EAF3FF]" : "text-[#68739B]",
             )}
           >
-            <Icon className={cn("h-4 w-4", active ? "text-[#4F46E5]" : "text-[#6B7599]")} />
-            <span>{tab.label}</span>
+            <Icon className="h-4 w-4" />
+            <span>{item.label}</span>
           </Link>
         );
       })}

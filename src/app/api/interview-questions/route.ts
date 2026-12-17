@@ -78,17 +78,17 @@ export async function GET(req: Request) {
 
     const mappedBuiltIn = builtInResult.items.map((item, index) => ({
       id: index + 10000,
-      slug: item.id,
+      slug: String(item.id),
       question: item.question,
       category: item.category,
       difficulty: item.difficulty,
       kind: "HR / Non-Technical",
       role: "All Roles",
       skill: null,
-      intent: item.intent,
-      sampleAnswer: item.sampleAnswer,
-      tips: Array.isArray(item.tips) ? item.tips.join(" • ") : String(item.tips),
-      tipsList: item.tips,
+      intent: item.intent || "Evaluates role competency and behavioral alignment.",
+      sampleAnswer: item.sampleAnswer || "",
+      tips: Array.isArray(item.tips) ? item.tips.join(" • ") : String(item.tips || ""),
+      tipsList: Array.isArray(item.tips) ? item.tips : item.tips ? [String(item.tips)] : [],
       status: "active",
       isBuiltIn: true,
     }));

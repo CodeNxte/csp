@@ -1,14 +1,19 @@
 export const CACHE_TTL = {
-  SHORT: 30_000,
-  MEDIUM: 300_000,
-  LONG: 1_800_000,
-  CONTENT: 600_000,
-  aptitude: 300_000,
-  leaderboard: 60_000,
-  daily: 300_000,
+  leaderboard: 5_000,
+  aptitude: 60_000,
+  roles: 60_000,
+  skills: 60_000,
+  content: 60_000,
+  daily: 60_000,
 } as const;
 
-const store = new Map<string, { value: unknown; expiresAt: number }>();
+interface Entry<T> {
+  value: T;
+  expiresAt: number;
+}
+
+const g = globalThis as unknown as { __csCache?: Map<string, Entry<unknown>> };
+const store = g.__csCache ?? (g.__csCache = new Map<string, Entry<unknown>>());
 
 export async function getOrLoad<T>(
   key: string,
@@ -16,9 +21,9 @@ export async function getOrLoad<T>(
   loader: () => Promise<T>,
 ): Promise<T> {
   const now = Date.now();
-  const cached = store.get(key);
-  if (cached && cached.expiresAt > now) {
-    return cached.value as T;
+  const hit = store.get(key);
+  if (hit && hit.expiresAt > now) {
+    return hit.value as T;
   }
   const value = await loader();
   store.set(key, { value, expiresAt: now + ttlMs });

@@ -6,17 +6,9 @@ export function CanvasBackdrop() {
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
     >
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-95"
-        style={{ backgroundImage: 'url("/Image.png")' }}
-      />
-      <div
-        className="absolute inset-0"
-        style={{
-          background:
-            "radial-gradient(circle at 12% 10%, rgba(191,219,254,0.52), transparent 46%), radial-gradient(circle at 86% 12%, rgba(233,213,255,0.56), transparent 48%), radial-gradient(circle at 50% 92%, rgba(224,231,255,0.48), transparent 52%), linear-gradient(180deg, rgba(244,247,255,0.55) 0%, rgba(248,250,255,0.68) 100%)",
-        }}
-      />
+      <div className="absolute -top-32 -left-24 h-[460px] w-[460px] rounded-full bg-[#3185F6]/10 blur-3xl" />
+      <div className="absolute top-1/4 -right-28 h-[480px] w-[480px] rounded-full bg-[#7138E8]/10 blur-3xl" />
+      <div className="absolute bottom-0 left-1/3 h-[380px] w-[380px] rounded-full bg-[#D94FEA]/8 blur-3xl" />
     </div>
   );
 }

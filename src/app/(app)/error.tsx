@@ -47,7 +47,7 @@ export default function WorkspaceError({
         <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
           <Button
             onClick={reset}
-            variant="gradient"
+            variant="primary"
             className="w-full sm:w-auto"
           >
             <RotateCcw className="h-4 w-4 mr-2" />

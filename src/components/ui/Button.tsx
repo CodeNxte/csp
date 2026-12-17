@@ -1,51 +1,73 @@
 "use client";
 
-import * as React from "react";
+import React from "react";
 import { cn } from "@/lib/cn";
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "gradient" | "primary" | "secondary" | "lavender" | "ghost" | "danger";
-  size?: "sm" | "md" | "lg";
-  iconLeft?: React.ReactNode;
-  iconRight?: React.ReactNode;
+  variant?: "primary" | "secondary" | "outline" | "ghost" | "danger" | "soft";
+  size?: "sm" | "md" | "lg" | "icon";
+  loading?: boolean;
+  fullWidth?: boolean;
 }
 
+const VARIANT_CLASSES: Record<NonNullable<ButtonProps["variant"]>, string> = {
+  primary:
+    "bg-brand-gradient text-white shadow-soft hover:shadow-soft-lg hover:brightness-[1.03] active:scale-[0.99]",
+  secondary:
+    "bg-[#111B55] text-white hover:bg-[#1a2875] shadow-sm",
+  soft:
+    "bg-[#EAF3FF] text-[#3185F6] hover:bg-[#dcebff] border border-[#3185F6]/15",
+  outline:
+    "bg-white text-[#111B55] border border-[#E1E5F5] hover:border-[#3185F6]/50 hover:bg-[#F5F6FF]",
+  ghost:
+    "bg-transparent text-[#68739B] hover:text-[#111B55] hover:bg-[#EAF3FF]/60",
+  danger:
+    "bg-[#EF476F]/10 text-[#EF476F] border border-[#EF476F]/25 hover:bg-[#EF476F] hover:text-white",
+};
+
+const SIZE_CLASSES: Record<NonNullable<ButtonProps["size"]>, string> = {
+  sm: "h-9 px-3.5 text-xs gap-1.5 rounded-full",
+  md: "h-10 px-5 text-sm gap-2 rounded-full",
+  lg: "h-12 px-6 text-sm gap-2 rounded-full",
+  icon: "h-10 w-10 p-0 rounded-full",
+};
+
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant = "gradient", size = "md", type = "button", iconLeft, iconRight, children, ...props }, ref) => {
-    const variantStyles: Record<NonNullable<ButtonProps["variant"]>, string> = {
-      gradient:
-        "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3] text-white shadow-[0_8px_20px_rgba(99,102,241,0.28)] hover:brightness-105 hover:-translate-y-0.5 active:translate-y-0",
-      primary:
-        "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-[0_8px_20px_rgba(99,102,241,0.24)] hover:brightness-105 hover:-translate-y-0.5",
-      secondary:
-        "bg-white/95 text-[#11183F] border border-[#E4E9F7] shadow-[0_4px_14px_rgba(99,102,241,0.07)] hover:bg-white hover:border-[#C7D4FF] hover:-translate-y-0.5",
-      lavender:
-        "bg-[#F3EEFF] text-[#5B21B6] border border-[#E5DAFF] hover:bg-[#EAE0FF] hover:-translate-y-0.5",
-      ghost: "bg-transparent text-[#4B5578] hover:bg-[#EEF2FF]/70 hover:text-[#11183F]",
-      danger: "bg-[#FEECEF] text-[#E11D48] border border-[#FECDD3] hover:bg-[#FDE2E7]",
-    };
-
-    const sizeStyles: Record<NonNullable<ButtonProps["size"]>, string> = {
-      sm: "h-9 px-4 text-xs font-semibold",
-      md: "h-10 px-5 text-sm font-semibold",
-      lg: "h-11 px-6 text-sm font-bold",
-    };
-
+  (
+    {
+      className,
+      variant = "primary",
+      size = "md",
+      loading = false,
+      fullWidth = false,
+      disabled,
+      children,
+      type = "button",
+      ...props
+    },
+    ref,
+  ) => {
     return (
       <button
         ref={ref}
         type={type}
+        disabled={disabled || loading}
         className={cn(
-          "inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 rounded-full transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366F1]/50 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none",
-          variantStyles[variant],
-          sizeStyles[size],
+          "inline-flex items-center justify-center font-semibold transition-all duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3185F6]/40 disabled:opacity-55 disabled:pointer-events-none cursor-pointer",
+          VARIANT_CLASSES[variant],
+          SIZE_CLASSES[size],
+          fullWidth && "w-full",
           className,
         )}
         {...props}
       >
-        {iconLeft}
+        {loading && (
+          <span
+            aria-hidden="true"
+            className="h-3.5 w-3.5 rounded-full border-2 border-current border-t-transparent animate-spin"
+          />
+        )}
         {children}
-        {iconRight}
       </button>
     );
   },

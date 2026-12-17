@@ -1,186 +1,131 @@
-export interface FeatureSpec {
+export interface FeatureDetail {
   slug: string;
-  name: string;
   badge: string;
-  tagline: string;
+  title: string;
+  subtitle: string;
   description: string;
   workspaceHref: string;
   highlights: Array<{ title: string; detail: string }>;
-  metrics: Array<{ label: string; value: string }>;
-  steps: string[];
+  workflow: string[];
 }
 
-export const FEATURES_LIST: FeatureSpec[] = [
+export const FEATURES_LIST: FeatureDetail[] = [
   {
     slug: "career-score",
-    name: "CareerScore™ Readiness Hub",
-    badge: "4-Pillar Diagnostic",
-    tagline: "Measure your real hiring readiness on a single 0–100 weighted scale.",
+    badge: "Telemetry",
+    title: "CareerScore™ 4-Pillar Readiness Engine",
+    subtitle: "Track your job readiness with an objective 0–100 diagnostic built on real test and resume scores.",
     description:
-      "CareerScore™ combines 50% Skill Score with 50% Core Pillars (Resume ATS, Communication, and Aptitude) so you always know which exact action lifts your readiness fastest.",
+      "CareerScore combines verified Skill Engine assessments (50% weight) with your Resume ATS, Communication, and Aptitude scores (50% combined) to pinpoint your highest-leverage next step.",
     workspaceHref: "/career-score",
     highlights: [
-      { title: "Weighted 4-Pillar Formula", detail: "50% Skill Engine + 16.7% Resume ATS + 16.7% Communication + 16.7% Aptitude." },
-      { title: "Highest-Leverage Next Action", detail: "Automatically highlights the single pillar that yields the fastest score gain." },
-      { title: "Verified Strengths & Focus Areas", detail: "Separates 70%+ strong pillars from priority gaps with 1-click Practice launchers." },
+      { title: "Transparent Weighted Formula", detail: "round(Skill × 0.5 + avg(ATS, Communication, Aptitude) × 0.5)" },
+      { title: "Verified Strengths & Focus Areas", detail: "Automatic classification into Strong (70%+), Developing, and Priority Focus." },
+      { title: "One-Click Pillar Actions", detail: "Jump straight from diagnostic cards into the exact practice drill that raises your score." },
     ],
-    metrics: [
-      { label: "Pillar Signals", value: "4 Core Pillars" },
-      { label: "Recalculation", value: "Instant Sync" },
-      { label: "Shareable Proof", value: "Verified Card" },
-    ],
-    steps: [
-      "Complete any baseline quiz, resume scan, or speaking drill.",
-      "Review your 4-pillar diagnostic ring and highest-leverage recommendation.",
-      "Launch targeted modules directly from the breakdown cards to climb toward 90+.",
+    workflow: [
+      "Complete baseline checks across Skill Engine, ATS Scanner, Aptitude, and Voice Practice.",
+      "Review your 0–100 radial CareerScore and 4-pillar diagnostic breakdown.",
+      "Follow the highest-leverage recommendation and recalculate anytime to measure growth.",
     ],
   },
   {
     slug: "skill-gap-analysis",
-    name: "Skill Engine & Roadmaps",
-    badge: "50% CareerScore™ Weight",
-    tagline: "Role-calibrated roadmaps with 30-mark topic quizzes and 50-mark mastery exams.",
+    badge: "Skill Engine",
+    title: "Role Roadmaps, Skill Tests & Gap Analysis",
+    subtitle: "Master must-have and recommended skills for 70+ real IT roles with structured stage assessments.",
     description:
-      "Map your current stack against real industry roles, close verified skill gaps through structured learning stages, and unlock Bronze-to-Platinum mastery credentials.",
+      "Switch your target role inline to inspect core stages, take 30-mark topic assessments, pass 50-mark Final Exams, and sync verified skills back to your profile.",
     workspaceHref: "/skills",
     highlights: [
-      { title: "Inline Target Role Switcher", detail: "Switch between Full Stack, Frontend, Backend, AI/ML, or Data tracks anytime." },
-      { title: "Sequential Unlock Milestones", detail: "Clear topic quizzes to progressively unlock advanced architecture stages." },
-      { title: "Custom AI Skill Tracks", detail: "Generate a bespoke learning roadmap for any niche technology on demand." },
+      { title: "70+ Real Role Blueprints", detail: "Built from structured IT role catalogs with essential, recommended, and core topics." },
+      { title: "Timed 30-Mark & 50-Mark Exams", detail: "Server-graded MCQs with explanations and automated XP rewards." },
+      { title: "Instant Gap Tracking", detail: "See passed skills vs missing role competencies in one view." },
     ],
-    metrics: [
-      { label: "Exam Benchmarks", value: "30 & 50 Marks" },
-      { label: "Role Tracks", value: "12+ Curated" },
-      { label: "Credential Sync", value: "Automatic" },
-    ],
-    steps: [
-      "Select your target role and inspect verified vs missing stack skills.",
-      "Study curated topic notes and complete timed 30-mark quizzes.",
-      "Pass the 50-mark mastery benchmark to lock in your Skill Score.",
-    ],
-  },
-  {
-    slug: "aptitude-sql",
-    name: "Aptitude & SQL Practice",
-    badge: "Timed Placement Prep",
-    tagline: "Master Quantitative, Logical, Verbal, and SQL placement tests under real exam timing.",
-    description:
-      "Prepare for campus and technical screening rounds with calibrated topic drills, detailed step-by-step explanations, and instant CareerScore™ Aptitude pillar updates.",
-    workspaceHref: "/aptitude",
-    highlights: [
-      { title: "4 Placement Domains", detail: "Quantitative, Logical Reasoning, Verbal Ability, and SQL Query drills." },
-      { title: "Detailed Explanations", detail: "Every question includes formula breakdowns and shortcut strategies." },
-      { title: "Accuracy & Pace Telemetry", detail: "Track speed per question alongside topic-level mastery bars." },
-    ],
-    metrics: [
-      { label: "Core Domains", value: "4 Tracks" },
-      { label: "Timed Drills", value: "Instant Score" },
-      { label: "Pillar Weight", value: "16.7% CS" },
-    ],
-    steps: [
-      "Pick Quantitative, Logical, Verbal, or SQL practice.",
-      "Solve timed multiple-choice sets with real-time progress tracking.",
-      "Review explanations and sync your highest score to CareerScore™.",
+    workflow: [
+      "Choose your Target Role (e.g., Full Stack Developer, AI/ML Engineer, Data Analyst).",
+      "Work through Stage 1–3 skill assessments with immediate explanation feedback.",
+      "Attempt the 50-mark Final Exam to validate role readiness.",
     ],
   },
   {
     slug: "resume-builder",
-    name: "Dual-Mode ATS Scanner & Resume Builder",
-    badge: "Recruiter-Ready Resumes",
-    tagline: "Diagnose ATS keyword gaps and craft clean, structured A4 resumes in one workspace.",
+    badge: "Resume & ATS",
+    title: "Dual-Mode ATS Scanner & Resume Workbench",
+    subtitle: "Parse PDF, DOCX, or TXT resumes, compare against any Job Description, and refine inside an A4 live builder.",
     description:
-      "Upload PDF/DOCX resumes for instant General or Role-Based JD diagnostics, inspect matched vs missing keywords, and polish your resume in our live A4 workbench.",
+      "Inspect the exact plain text an ATS parser extracts, uncover missing keywords and impact gaps, save snapshots, and export clean PDF or DOCX documents.",
     workspaceHref: "/ats-check",
     highlights: [
-      { title: "Dual-Mode Diagnostics", detail: "General formatting/impact audit plus Role-Based JD keyword matching." },
-      { title: "Live A4 Resume Workbench", detail: "Edit summary, experience, projects, and skills with live pagination preview." },
-      { title: "AI Content Studio", detail: "Generate tailored cover letters, LinkedIn headlines, and recruiter outreach." },
+      { title: "General & Role-Based JD Modes", detail: "Measure formatting, completeness, quantified metrics, and target JD alignment." },
+      { title: "Interactive Resume Workbench", detail: "Edit summary, experience, projects, and education with live A4 preview." },
+      { title: "Version Snapshots & Exports", detail: "Save snapshots, switch templates, and export PDF/DOCX/JSON anytime." },
     ],
-    metrics: [
-      { label: "File Support", value: "PDF / DOCX / TXT" },
-      { label: "Diagnostic Modes", value: "General + JD" },
-      { label: "Pillar Weight", value: "16.7% CS" },
-    ],
-    steps: [
-      "Upload your resume or paste a target job description.",
-      "Inspect your ATS compatibility score and missing technical keywords.",
-      "Apply fixes inside Resume Builder and re-scan to break 90%+.",
+    workflow: [
+      "Upload a PDF/DOCX/TXT file (up to 10 MB) or pick a resume from your Resume Workbench.",
+      "Run General ATS or Role-Based JD comparison to view matched and missing keywords.",
+      "Apply targeted improvements and save a clean updated resume version.",
     ],
   },
   {
     slug: "mock-interview",
-    name: "AI Interview Studio",
-    badge: "15-Minute Adaptive Loops",
-    tagline: "Practice behavioral, technical, resume deep-dive, and video interviews with structured rubrics.",
+    badge: "Interview Studio",
+    title: "AI Role Mock & Resume-Grounded Interviews",
+    subtitle: "Practice technical and behavioral interviews with adaptive follow-ups and detailed evaluation rubrics.",
     description:
-      "Simulate real hiring panels with timed 15-minute loops, camera/mic stage readiness, curated question banks, and collapsible per-question STAR feedback reports.",
+      "Rehearse timed 10-question mock interviews or open-ended resume interviews that adjust difficulty based on your answers and generate consolidated reports.",
     workspaceHref: "/studio",
     highlights: [
-      { title: "Multi-Format Simulation", detail: "Mock Interview, Resume Deep-Dive, Live Video Stage, and Question Bank." },
-      { title: "Objective Rubric Grading", detail: "Scored on Clarity, Technical Depth, and STAR Structure." },
-      { title: "Collapsible Q&A Reports", detail: "Review turn-by-turn recommendations after every loop." },
+      { title: "Adaptive Difficulty Progression", detail: "Questions scale up or clarify based on per-turn technical and clarity scores." },
+      { title: "Resume-Grounded Probing", detail: "Walks through your actual listed projects and tech stack with STAR prompts." },
+      { title: "Consolidated Scorecards", detail: "Review overall, technical, communication, structure, and suggested model answers." },
     ],
-    metrics: [
-      { label: "Loop Length", value: "15 Minutes" },
-      { label: "Rubric Axes", value: "3 Core Signals" },
-      { label: "Pillar Sync", value: "Communication" },
-    ],
-    steps: [
-      "Choose your target role, difficulty level, and simulation format.",
-      "Answer adaptive prompts using structured STAR & architecture cues.",
-      "Inspect your scored report and push your Communication pillar higher.",
+    workflow: [
+      "Choose Role Mock Interview, Resume-Grounded Room, or Question Bank practice.",
+      "Answer spoken or typed turns while the interviewer tracks depth and clarity.",
+      "Inspect your consolidated report, missing concepts, and next-session focus areas.",
     ],
   },
   {
     slug: "voice-practice",
-    name: "Voice Practice Lab",
-    badge: "Fluency & Articulation",
-    tagline: "Build crisp, confident interview delivery with pacing, grammar, and 10-level drills.",
+    badge: "Communication",
+    title: "Voice Practice, Vocabulary & Speed Drills",
+    subtitle: "Build clear workplace fluency with real-time speaking scenarios, 10-level vocabulary, and pacing drills.",
     description:
-      "Train executive communication across timed speaking scenarios, live grammar checks, 10-level Vocabulary roadmaps, and progressive WPM Speed Drills.",
+      "Train clarity, grammar accuracy, and executive vocabulary across Speaking Mocks, Speed Drills, Vocabulary roadmaps, and open Live Speaking calls.",
     workspaceHref: "/voice",
     highlights: [
-      { title: "Timed Speaking Scenarios", detail: "Practice 2–5 minute recruiter pitches with live cadence tracking." },
-      { title: "10-Level Vocabulary & Speed Tracks", detail: "Structured progressive levels from core articulation to boardroom polish." },
-      { title: "Filler-Word & Grammar Telemetry", detail: "Keep pacing inside the optimal 130–150 WPM zone." },
+      { title: "Workplace Speaking Mocks", detail: "Practice standups, design reviews, and client updates under real time limits." },
+      { title: "10-Level Vocabulary & Speed Drills", detail: "Progressive mastery with reserve pools and accuracy thresholds." },
+      { title: "Grammar & Pacing Breakdown", detail: "Actionable grammar corrections and stronger professional alternatives." },
     ],
-    metrics: [
-      { label: "Drill Tracks", value: "20 Progressive Levels" },
-      { label: "Target Cadence", value: "130–150 WPM" },
-      { label: "Pillar Sync", value: "Communication" },
-    ],
-    steps: [
-      "Select a speaking scenario or progressive Vocabulary / Speed Drill level.",
-      "Record your response with live waveform feedback.",
-      "Review clarity, grammar, and pacing scores synced to your profile.",
+    workflow: [
+      "Pick Speaking Mock, Vocabulary Roadmap, Speed Drill, or Live Conversation.",
+      "Record with your microphone or practice typed/speech-synthesis prompts.",
+      "Review fluency, clarity, grammar notes, and earn XP toward your streak.",
     ],
   },
   {
     slug: "career-mentor",
-    name: "Sphere AI Career Mentor",
-    badge: "24/7 Profile-Grounded Co-Pilot",
-    tagline: "Get personalized study sprints, resume critiques, and interview prep tailored to your exact telemetry.",
+    badge: "AI Mentor",
+    title: "Sphere AI Career Mentor",
+    subtitle: "Always-on mentorship grounded in your CareerScore, skills, and target role—with human escalation.",
     description:
-      "Sphere AI reads your live CareerScore™ pillars, target role, and skill inventory to craft concrete weekly plans instead of generic career advice.",
+      "Ask Sphere for weekly study plans, project ideas, interview preparation checklists, or resume bullet feedback tailored to your live workspace telemetry.",
     workspaceHref: "/mentor",
     highlights: [
-      { title: "Live Telemetry Grounding", detail: "Knows your target role, ATS score, and lowest-scoring CareerScore™ pillar." },
-      { title: "1-Click Sprint Prompts", detail: "Launch 7-day study sprints, ATS reviews, or interview warm-ups instantly." },
-      { title: "Direct Workspace Launchers", detail: "Jump straight from mentor advice into the matching practice tool." },
+      { title: "Profile-Aware Coaching", detail: "Every reply reads your current CareerScore, streak, and target IT role." },
+      { title: "Persistent Conversation History", detail: "Pick up career strategy threads seamlessly across study sessions." },
+      { title: "Direct Support Escalation", detail: "Escalate complex questions directly to the CareerSphereAI mentor team." },
     ],
-    metrics: [
-      { label: "Availability", value: "24/7 Co-Pilot" },
-      { label: "Context Sync", value: "Live Profile" },
-      { label: "Support Path", value: "Human Escalation" },
-    ],
-    steps: [
-      "Open Sphere AI Mentor from any workspace screen.",
-      "Tap a quick sprint prompt or ask a role-specific career question.",
-      "Execute recommended modules and watch your CareerScore™ climb.",
+    workflow: [
+      "Open AI Mentor from the sidebar or dashboard recommended card.",
+      "Select a quick prompt or ask a custom question about your prep plan.",
+      "Follow action links straight into the recommended module.",
     ],
   },
 ];
 
-export function getFeatureBySlug(slug: string): FeatureSpec | undefined {
+export function getFeatureBySlug(slug: string): FeatureDetail | undefined {
   return FEATURES_LIST.find((f) => f.slug === slug);
 }

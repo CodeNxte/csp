@@ -1,2 +1,6 @@
-/* eslint-disable @typescript-eslint/no-explicit-any, @typescript-eslint/no-unused-vars */
-export const sanitizeEnglishText: (...args: any[]) => any = (..._args: any[]) => ({ ok: true });
+export function sanitizeEnglishText(input: string): string {
+  return String(input || "")
+    .replace(/[^\x20-\x7E\n\r\t]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}

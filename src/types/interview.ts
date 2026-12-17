@@ -1,26 +1,23 @@
 export interface InterviewTurnTurn {
-  id?: string;
-  index: number;
+  role: "ai" | "user" | "interviewer" | "candidate";
+  text: string;
+  at?: string;
+}
+
+export interface InterviewTurnQuestion {
   question: string;
-  answer?: string;
-  difficulty?: string;
-  score?: number;
-  feedback?: string;
-  createdAt?: string;
-  [key: string]: unknown;
+  type: string;
+  category: string;
+  difficulty: string;
+  hint?: string;
+  source?: string;
+  followUpOf?: number;
 }
 
 export interface InterviewTurnResponse {
-  turn?: InterviewTurnTurn;
-  text?: string;
-  completed?: boolean;
-  nextQuestion?: string | null;
-  evaluation?: {
-    score: number;
-    clarity: number;
-    depth: number;
-    structure: number;
-    feedback: string;
-  };
-  [key: string]: unknown;
+  text: string;
+  question: string | null;
+  done: boolean;
+  answeredCount: number;
+  source: "ai" | "fallback";
 }

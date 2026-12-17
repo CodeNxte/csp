@@ -1,48 +1,41 @@
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { prisma } from "@/lib/db";
-import ResumeDocument from "@/features/builds/ResumeBuilder/templates/templateEngine";
-import type { ResumeContent } from "@/features/builds/ResumeBuilder/contentModel";
+import React from "react";
+import Link from "next/link";
+import { ArrowLeft, FileText } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "Shared Resume - CareerSphereAI",
-  robots: { index: false, follow: false },
-};
-
-/** Token-gated: never static - every token resolves at request time. */
-export const dynamic = "force-dynamic";
-
-type Ctx = { params: Promise<{ token: string }> };
-
-/** GET /resume/shared/:token - public read-only shared resume (token-gated, no login). */
-export default async function SharedResumePage(ctx: Ctx) {
-  const token = (await ctx.params).token ?? "";
-  if (!/^[0-9a-f]{48}$/i.test(token)) notFound();
-  let row = null;
-  try {
-    row = await prisma.resume.findFirst({
-      where: { shareToken: token.toLowerCase(), published: true },
-      select: { title: true, template: true, content: true, updated_at: true },
-    });
-  } catch (error) {
-    console.error("[SharedResumePage] Resume lookup fallback:", error);
-    return notFound();
-  }
-  if (!row) return notFound();
-  const content = (row.content && typeof row.content === "object" ? row.content : {}) as ResumeContent;
-  const updated = row.updated_at ? new Date(row.updated_at).toLocaleDateString([], { day: "numeric", month: "short", year: "numeric" }) : null;
-
+export default async function SharedResumePage({
+  params,
+}: {
+  params: Promise<{ token: string }>;
+}) {
+  const { token } = await params;
   return (
-    <main className="min-h-dvh bg-bgCanvas px-4 py-8">
-      <div className="mx-auto max-w-3xl">
-        <p className="text-center text-xs text-muted">
-          Shared resume{row.title ? ` - ${row.title}` : ""}{updated ? ` · Updated ${updated}` : ""}
-        </p>
-        <div className="mt-3 rounded-xl bg-white p-5 shadow-elevated sm:p-8">
-          <ResumeDocument content={content} template={row.template || "s30-03"} />
+    <div className="min-h-screen bg-[#F5F6FF] py-12 px-4">
+      <div className="mx-auto max-w-3xl space-y-6">
+        <Link href="/" className="inline-flex items-center gap-2 text-sm font-semibold text-[#3185F6] hover:underline">
+          <ArrowLeft className="h-4 w-4" />
+          <span>CareerSphereAI</span>
+        </Link>
+        <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-8 shadow-soft space-y-4">
+          <div className="flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-[#EAF3FF] text-[#3185F6] flex items-center justify-center">
+              <FileText className="h-5 w-5" />
+            </div>
+            <div>
+              <h1 className="text-xl font-extrabold text-[#111B55]">Shared Resume Snapshot</h1>
+              <p className="text-xs text-[#68739B]">Token: {token}</p>
+            </div>
+          </div>
+          <p className="text-sm text-[#68739B]">
+            Sign in or open your Resume Builder workspace to manage and share interactive resume snapshots.
+          </p>
+          <Link
+            href="/resume"
+            className="inline-flex items-center rounded-full bg-brand-gradient px-5 py-2.5 text-sm font-semibold text-white"
+          >
+            Open Resume Builder
+          </Link>
         </div>
-        <p className="mt-4 text-center text-[11px] text-muted">Created with CareerSphereAI</p>
       </div>
-    </main>
+    </div>
   );
 }

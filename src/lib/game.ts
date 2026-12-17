@@ -1,128 +1,185 @@
-export type PlanId = "free" | "starter" | "pro" | "pro_annual";
+export type PlanId = "free" | "pro_monthly" | "pro_yearly" | "pro";
 
 export interface PlanDefinition {
   id: PlanId;
   name: string;
-  interval: string;
   price: number;
   priceInr: number;
-  durationDays: number;
-  atsScansPerMonth: number;
-  mockInterviewsPerMonth: number;
+  priceUsd: number;
+  interval: "forever" | "month" | "year";
   limits: {
-    atsScans: number;
-    mockInterviews: number;
-    mentorMessages: number;
-    voiceSessions: number;
     resumes: number;
-    [key: string]: number;
+    chats: number;
+    interviews: number;
   };
+  features: string[];
 }
 
-export const PLANS: Record<string, PlanDefinition> = {
+export const PLANS: Record<PlanId, PlanDefinition> = {
   free: {
     id: "free",
-    name: "Free",
-    interval: "forever",
+    name: "Starter Free",
     price: 0,
     priceInr: 0,
-    durationDays: 0,
-    atsScansPerMonth: 3,
-    mockInterviewsPerMonth: 2,
-    limits: { atsScans: 3, mockInterviews: 2, mentorMessages: 25, voiceSessions: 3, resumes: 2 },
-  },
-  starter: {
-    id: "starter",
-    name: "Starter",
-    interval: "month",
-    price: 199,
-    priceInr: 199,
-    durationDays: 30,
-    atsScansPerMonth: 15,
-    mockInterviewsPerMonth: 10,
-    limits: { atsScans: 15, mockInterviews: 10, mentorMessages: 100, voiceSessions: 15, resumes: 10 },
+    priceUsd: 0,
+    interval: "forever",
+    limits: { resumes: 2, chats: 15, interviews: 3 },
+    features: [
+      "CareerScore diagnostic & Skill Engine",
+      "Aptitude practice tests & roadmaps",
+      "Starter Resume Workbench & ATS scan",
+      "Daily Challenge & Cohort Leaderboard",
+    ],
   },
   pro: {
     id: "pro",
-    name: "Pro",
-    interval: "month",
+    name: "Pro Career Accelerator",
     price: 499,
     priceInr: 499,
-    durationDays: 30,
-    atsScansPerMonth: 999,
-    mockInterviewsPerMonth: 999,
-    limits: { atsScans: 999, mockInterviews: 999, mentorMessages: 999, voiceSessions: 999, resumes: 50 },
+    priceUsd: 9,
+    interval: "month",
+    limits: { resumes: -1, chats: -1, interviews: -1 },
+    features: [
+      "Unlimited AI Mock Interviews & Voice Practice",
+      "Unlimited Resume JD Optimizer & DOCX/PDF exports",
+      "Priority Sphere AI Mentor & Custom Roadmaps",
+      "Full Aptitude & Skill Question Banks",
+    ],
   },
-  pro_annual: {
-    id: "pro_annual",
-    name: "Pro Annual",
-    interval: "year",
+  pro_monthly: {
+    id: "pro_monthly",
+    name: "Pro Monthly",
+    price: 499,
+    priceInr: 499,
+    priceUsd: 9,
+    interval: "month",
+    limits: { resumes: -1, chats: -1, interviews: -1 },
+    features: [
+      "Unlimited AI Mock Interviews & Voice Practice",
+      "Unlimited Resume JD Optimizer & DOCX/PDF exports",
+      "Priority Sphere AI Mentor & Custom Roadmaps",
+    ],
+  },
+  pro_yearly: {
+    id: "pro_yearly",
+    name: "Pro Yearly",
     price: 3999,
     priceInr: 3999,
-    durationDays: 365,
-    atsScansPerMonth: 999,
-    mockInterviewsPerMonth: 999,
-    limits: { atsScans: 999, mockInterviews: 999, mentorMessages: 999, voiceSessions: 999, resumes: 100 },
+    priceUsd: 79,
+    interval: "year",
+    limits: { resumes: -1, chats: -1, interviews: -1 },
+    features: [
+      "Everything in Pro Monthly",
+      "Save 33% on annual billing",
+      "Downloadable CareerScore & Verified Certificates",
+    ],
   },
 };
 
-export interface BadgeCatalogSeed {
+export interface BadgeCatalogItem {
   id: string;
+  badgeId: string;
   name: string;
   description: string;
   category: string;
   icon: string;
-  xp: number;
   xpReward: number;
-  tier: string;
 }
 
-export const BADGES: BadgeCatalogSeed[] = [
+export const BADGES: BadgeCatalogItem[] = [
   {
-    id: "quick-learner",
-    name: "Quick Learner",
-    description: "Completed your first timed baseline assessment with verified accuracy.",
-    category: "Achievements",
-    icon: "star",
-    xp: 50,
+    id: "first_steps",
+    badgeId: "first_steps",
+    name: "First Steps",
+    description: "Completed your first learning activity or assessment on CareerSphereAI.",
+    category: "Onboarding",
+    icon: "Compass",
     xpReward: 50,
-    tier: "Bronze",
   },
   {
-    id: "top-performer",
-    name: "Top Performer",
-    description: "Reached Top 3 in the Global Cohort XP Rankings.",
-    category: "Credentials",
-    icon: "crown",
-    xp: 50,
-    xpReward: 50,
-    tier: "Silver",
+    id: "aptitude_ace",
+    badgeId: "aptitude_ace",
+    name: "Aptitude Ace",
+    description: "Scored 80%+ on an Aptitude Practice test.",
+    category: "Aptitude",
+    icon: "Brain",
+    xpReward: 100,
   },
   {
-    id: "skill-master",
-    name: "Skill Master",
-    description: "Scored 88% on your Dual-Mode Resume ATS Diagnostic scan.",
-    category: "Badges",
-    icon: "trophy",
-    xp: 25,
-    xpReward: 25,
-    tier: "Bronze",
+    id: "skill_builder",
+    badgeId: "skill_builder",
+    name: "Skill Builder",
+    description: "Passed a Skill Engine milestone test with 75%+ accuracy.",
+    category: "Skills",
+    icon: "Layers",
+    xpReward: 100,
   },
   {
-    id: "full-stack-pioneer",
-    name: "Full-Stack Pioneer",
-    description: "Mapped your baseline skills and target role roadmap in Skill Engine.",
-    category: "Credentials",
-    icon: "code",
-    xp: 25,
-    xpReward: 25,
-    tier: "Bronze",
+    id: "ats_ready",
+    badgeId: "ats_ready",
+    name: "ATS Ready",
+    description: "Achieved an ATS compatibility score of 75 or higher.",
+    category: "Resume",
+    icon: "FileCheck2",
+    xpReward: 120,
+  },
+  {
+    id: "voice_confident",
+    badgeId: "voice_confident",
+    name: "Voice Confident",
+    description: "Completed 3 Voice Practice or Mock Interview sessions.",
+    category: "Communication",
+    icon: "Mic",
+    xpReward: 120,
+  },
+  {
+    id: "streak_7",
+    badgeId: "streak_7",
+    name: "7-Day Momentum",
+    description: "Maintained a 7-day learning streak across the platform.",
+    category: "Consistency",
+    icon: "Flame",
+    xpReward: 150,
+  },
+  {
+    id: "referral_champion",
+    badgeId: "referral_champion",
+    name: "Community Builder",
+    description: "Successfully invited a peer using your referral link.",
+    category: "Community",
+    icon: "Gift",
+    xpReward: 200,
+  },
+  {
+    id: "career_ready_80",
+    badgeId: "career_ready_80",
+    name: "CareerReady 80+",
+    description: "Reached an overall CareerScore of 80 or above.",
+    category: "Mastery",
+    icon: "Award",
+    xpReward: 250,
   },
 ];
 
-export function levelFor(xp: number): { level: string; name: string; title: string; nextXp: number } {
-  if (xp >= 3000) return { level: "Champion", name: "Champion", title: "Champion", nextXp: 5000 };
-  if (xp >= 800) return { level: "Hustler", name: "Hustler", title: "Hustler", nextXp: 3000 };
-  if (xp >= 300) return { level: "Builder", name: "Builder", title: "Builder", nextXp: 800 };
-  return { level: "Beginner", name: "Beginner", title: "Beginner", nextXp: 300 };
+export function levelFor(xpInput: number | bigint) {
+  const xp = Number(xpInput ?? 0);
+  const safeXp = Number.isFinite(xp) && xp > 0 ? Math.floor(xp) : 0;
+  let level = 1;
+  let threshold = 0;
+  let span = 250;
+  while (safeXp >= threshold + span) {
+    threshold += span;
+    level += 1;
+    span = Math.round(span * 1.25);
+  }
+  const intoLevel = safeXp - threshold;
+  const percent = Math.min(100, Math.max(0, Math.round((intoLevel / span) * 100)));
+  return {
+    level,
+    xp: safeXp,
+    intoLevel,
+    needed: span,
+    percent,
+    nextLevelXp: threshold + span,
+  };
 }

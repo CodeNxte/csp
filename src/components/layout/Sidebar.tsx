@@ -1,305 +1,321 @@
 "use client";
 
-import { useState } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import {
-  Award,
-  BarChart3,
-  Bot,
-  Briefcase,
-  ChevronDown,
-  ChevronRight,
-  Compass,
-  FileCheck2,
-  FileText,
+  LayoutDashboard,
   Gauge,
-  Gift,
-  GraduationCap,
-  History,
-  Home,
-  LayoutGrid,
-  Mic,
-  Settings,
+  Layers,
+  Brain,
+  Flame,
+  FileSearch,
+  FileText,
+  Compass,
   Sparkles,
-  Target,
-  Trophy,
   Video,
+  Mic,
+  MessageSquareHeart,
+  Trophy,
+  Award,
+  Gift,
+  Bell,
+  Settings,
+  ChevronDown,
+  LogOut,
   X,
+  PanelLeftClose,
+  PanelLeftOpen,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { useWorkspaceStore } from "@/stores/workspace-store";
+import { useUiStore } from "@/stores/ui-store";
+import { useAuthStore } from "@/stores/auth-store";
+import { useGamifyStore } from "@/stores/gamify-store";
 
 interface NavItem {
-  label: string;
   href: string;
+  label: string;
   icon: React.ComponentType<{ className?: string }>;
-  matchPaths?: string[];
+  matchPrefixes?: string[];
 }
 
 interface NavGroup {
   id: string;
-  label: string;
-  icon: React.ComponentType<{ className?: string }>;
+  title: string;
   items: NavItem[];
 }
 
 const NAV_GROUPS: NavGroup[] = [
   {
     id: "career",
-    label: "Career Development",
-    icon: BarChart3,
+    title: "Career Intelligence",
     items: [
-      { label: "Career Score", href: "/career-score", icon: Gauge },
-      { label: "Skill Engine", href: "/skills", icon: Target, matchPaths: ["/skills", "/roadmaps"] },
-      { label: "Aptitude Practice", href: "/aptitude", icon: GraduationCap, matchPaths: ["/aptitude", "/tests"] },
+      { href: "/career-score", label: "CareerScore", icon: Gauge },
+      { href: "/skills", label: "Skill Engine", icon: Layers, matchPrefixes: ["/roadmaps"] },
+      { href: "/aptitude", label: "Aptitude Practice", icon: Brain, matchPrefixes: ["/tests"] },
+      { href: "/daily-challenge", label: "Daily Challenge", icon: Flame },
     ],
   },
   {
     id: "resume",
-    label: "Resume & Jobs",
-    icon: Briefcase,
+    title: "Resume & Jobs",
     items: [
-      { label: "Resume ATS Analyzer", href: "/ats-check", icon: FileCheck2, matchPaths: ["/ats-check", "/ats-scanner"] },
-      { label: "Resume Builder", href: "/resume", icon: FileText },
-      { label: "Job Matching", href: "/explorers", icon: Compass },
-      { label: "AI Content Studio", href: "/content", icon: Sparkles },
+      { href: "/ats-check", label: "Resume ATS", icon: FileSearch, matchPrefixes: ["/ats-scanner"] },
+      { href: "/resume", label: "Resume Builder", icon: FileText },
+      { href: "/explorers", label: "Role Explorer", icon: Compass },
+      { href: "/content", label: "AI Content Studio", icon: Sparkles },
     ],
   },
   {
     id: "interview",
-    label: "Interview Preparation",
-    icon: Video,
+    title: "Interview & Voice",
     items: [
-      { label: "Interview Studio", href: "/studio", icon: Video },
-      { label: "Mock Interviews", href: "/interviews", icon: LayoutGrid },
-      { label: "Voice Practice", href: "/voice", icon: Mic, matchPaths: ["/voice", "/voice-practice"] },
+      { href: "/studio", label: "Interview Studio", icon: Video, matchPrefixes: ["/interviews"] },
+      { href: "/voice", label: "Voice Practice", icon: Mic, matchPrefixes: ["/voice-practice"] },
+      { href: "/mentor", label: "AI Mentor", icon: MessageSquareHeart },
     ],
   },
   {
-    id: "ai",
-    label: "AI Learning",
-    icon: Bot,
+    id: "community",
+    title: "Community & Growth",
     items: [
-      { label: "AI Mentor", href: "/mentor", icon: Bot },
-      { label: "Career Insights", href: "/daily-challenge", icon: Sparkles },
+      { href: "/leaderboard", label: "Leaderboard", icon: Trophy },
+      { href: "/achievements", label: "XP & Achievements", icon: Award },
+      { href: "/refer", label: "Refer & Earn", icon: Gift },
     ],
   },
   {
-    id: "progress",
-    label: "Progress",
-    icon: Trophy,
+    id: "system",
+    title: "System",
     items: [
-      { label: "XP & Achievements", href: "/achievements", icon: Award },
-      { label: "Leaderboard", href: "/leaderboard", icon: Trophy },
-      { label: "Refer & Earn", href: "/refer", icon: Gift },
-      { label: "Learning History", href: "/notifications", icon: History },
+      { href: "/notifications", label: "Notifications", icon: Bell },
+      { href: "/settings", label: "Settings", icon: Settings, matchPrefixes: ["/profile", "/billing"] },
     ],
   },
 ];
 
-export function Sidebar({ collapsed = false }: { collapsed?: boolean }) {
+export function Sidebar() {
   const pathname = usePathname() || "/dashboard";
-  const mobileOpen = useWorkspaceStore((s) => s.sidebarOpenMobile);
-  const setMobileOpen = useWorkspaceStore((s) => s.setSidebarOpenMobile);
+  const router = useRouter();
+  const { sidebarCollapsed, toggleSidebar, mobileMenuOpen, setMobileMenuOpen } = useUiStore();
+  const { user, logout } = useAuthStore();
+  const { progress } = useGamifyStore();
+  const [collapsedGroups, setCollapsedGroups] = useState<Record<string, boolean>>({});
 
-  const [openGroups, setOpenGroups] = useState<Record<string, boolean>>({
-    career: true,
-    resume: true,
-    interview: true,
-    ai: true,
-    progress: true,
-  });
+  const isActive = (item: NavItem) => {
+    if (pathname === item.href || pathname.startsWith(`${item.href}/`)) return true;
+    return (item.matchPrefixes ?? []).some((p) => pathname === p || pathname.startsWith(`${p}/`));
+  };
 
   const toggleGroup = (id: string) => {
-    setOpenGroups((prev) => ({ ...prev, [id]: !prev[id] }));
+    setCollapsedGroups((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
-  const isItemActive = (item: NavItem) => {
-    if (pathname === item.href) return true;
-    if (item.matchPaths?.some((p) => pathname.startsWith(p))) return true;
-    return false;
+  const handleSignOut = async () => {
+    await logout();
+    router.push("/login");
   };
 
-  const overviewActive = pathname === "/dashboard";
-  const settingsActive = pathname.startsWith("/settings") || pathname.startsWith("/billing");
-
-  const sidebarContent = (
-    <aside
-      aria-label="Workspace Navigation"
-      className={cn(
-        "flex h-full flex-col bg-white/95 backdrop-blur-xl border-r border-[#E6EAF8] shadow-[4px_0_28px_rgba(99,102,241,0.06)] transition-all duration-200",
-        collapsed ? "w-[76px]" : "w-[232px]",
-      )}
-    >
-      {/* Brand Lockup matching exact reference screenshots */}
-      <div className="relative flex flex-col items-center px-3 pt-3.5 pb-2.5">
-        <button
-          type="button"
-          onClick={() => setMobileOpen(false)}
-          aria-label="Close navigation menu"
-          className="absolute right-3 top-3 inline-flex h-8 w-8 items-center justify-center rounded-full text-[#5B6488] hover:bg-[#EEF2FF] lg:hidden"
-        >
-          <X className="h-4 w-4" />
-        </button>
-
-        <Link
-          href="/dashboard"
-          onClick={() => setMobileOpen(false)}
-          className="flex flex-col items-center gap-1 group focus-visible:outline-none"
-        >
-          <div className={cn("relative transition-transform group-hover:scale-105", collapsed ? "h-9 w-9" : "h-[52px] w-[52px]")}>
-            <Image
+  const navContent = (isMobile = false) => {
+    const compact = sidebarCollapsed && !isMobile;
+    return (
+      <div className="flex h-full flex-col bg-white border-r border-[#E1E5F5]">
+        {/* Brand Header */}
+        <div className={cn("flex items-center justify-between gap-2 px-4 h-16 border-b border-[#E1E5F5] shrink-0", compact && "px-2 justify-center")}>
+          <Link
+            href="/dashboard"
+            onClick={() => setMobileMenuOpen(false)}
+            className="flex items-center gap-2.5 min-w-0"
+          >
+            <img
               src="/Logo.png"
-              alt="CareerSphereAI"
-              fill
-              sizes="52px"
-              className="object-contain"
-              priority
+              alt="CareerSphereAI logo"
+              className="h-9 w-9 rounded-xl object-contain shrink-0"
             />
-          </div>
-          {!collapsed && (
-            <span className="text-[15.5px] font-extrabold tracking-tight leading-none">
-              <span className="text-[#11183F]">CareerSphere</span>
-              <span className="bg-gradient-to-r from-[#6366F1] to-[#D946EF] bg-clip-text text-transparent">
-                AI
-              </span>
-            </span>
-          )}
-        </Link>
-      </div>
+            {!compact && (
+              <div className="min-w-0">
+                <span className="block text-sm font-extrabold text-[#111B55] tracking-tight truncate">
+                  CareerSphereAI
+                </span>
+                <span className="block text-[10px] font-semibold text-[#68739B] uppercase tracking-wider">
+                  Career Workspace
+                </span>
+              </div>
+            )}
+          </Link>
 
-      {/* Primary Overview Pill */}
-      <div className="px-3 pb-1.5">
-        <Link
-          href="/dashboard"
-          onClick={() => setMobileOpen(false)}
-          className={cn(
-            "relative flex items-center justify-between rounded-xl px-3 py-2 text-[13px] font-bold transition-all",
-            overviewActive
-              ? "bg-gradient-to-r from-[#EDF3FF] via-[#F3EBFF] to-[#FCEEFF] text-[#4F46E5] shadow-[0_4px_14px_rgba(99,102,241,0.10)]"
-              : "bg-gradient-to-r from-[#F4F7FF] to-[#F9F3FF] text-[#4F46E5] hover:from-[#EDF3FF] hover:to-[#F3E8FF]",
-          )}
-        >
-          {overviewActive && (
-            <span
-              aria-hidden="true"
-              className="absolute -left-3 top-1.5 bottom-1.5 w-[5px] rounded-r-full bg-gradient-to-b from-[#3B82F6] to-[#A855F7]"
-            />
-          )}
-          <span className="flex items-center gap-2.5 truncate">
-            <Home className="h-[16px] w-[16px] shrink-0 text-[#3B82F6]" />
-            {!collapsed && <span>Overview</span>}
-          </span>
-          {!collapsed && <ChevronRight className="h-3.5 w-3.5 shrink-0 text-[#6366F1]" />}
-        </Link>
-      </div>
-
-      {/* Scrollable Navigation Groups */}
-      <nav className="flex-1 overflow-y-auto px-3 py-0.5 space-y-1.5 cs-scrollbar-hide">
-        {NAV_GROUPS.map((group) => {
-          const GroupIcon = group.icon;
-          const isOpen = openGroups[group.id] ?? true;
-
-          return (
-            <div key={group.id} className="space-y-0.5">
-              {!collapsed ? (
-                <button
-                  type="button"
-                  onClick={() => toggleGroup(group.id)}
-                  aria-expanded={isOpen}
-                  className="flex w-full items-center justify-between rounded-xl px-2.5 py-1.5 text-[12px] font-bold text-[#11183F] transition hover:bg-[#F5F7FF]"
-                >
-                  <span className="flex items-center gap-2 truncate">
-                    <GroupIcon className="h-3.5 w-3.5 shrink-0 text-[#3B82F6]" />
-                    <span className="truncate">{group.label}</span>
-                  </span>
-                  <ChevronDown
-                    className={cn(
-                      "h-3.5 w-3.5 shrink-0 text-[#6B7599] transition-transform duration-150",
-                      !isOpen && "-rotate-90",
-                    )}
-                  />
-                </button>
-              ) : (
-                <div className="my-1 border-t border-[#EDF0FA]" />
+          {isMobile ? (
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen(false)}
+              aria-label="Close navigation menu"
+              className="h-8 w-8 rounded-full border border-[#E1E5F5] text-[#68739B] flex items-center justify-center cursor-pointer"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={toggleSidebar}
+              aria-label={compact ? "Expand sidebar" : "Collapse sidebar"}
+              className={cn(
+                "hidden lg:flex h-8 w-8 rounded-full border border-[#E1E5F5] text-[#68739B] hover:text-[#111B55] hover:bg-[#F5F6FF] items-center justify-center shrink-0 cursor-pointer",
+                compact && "hidden",
               )}
+            >
+              <PanelLeftClose className="h-4 w-4" />
+            </button>
+          )}
+        </div>
 
-              {(isOpen || collapsed) && (
-                <ul className={cn("space-y-0.5", !collapsed && "pl-2")}>
-                  {group.items.map((item) => {
-                    const ItemIcon = item.icon;
-                    const active = isItemActive(item);
-                    return (
-                      <li key={item.href}>
+        {/* Navigation Items */}
+        <nav className="flex-1 overflow-y-auto px-3 py-4 space-y-4">
+          {compact && (
+            <button
+              type="button"
+              onClick={toggleSidebar}
+              aria-label="Expand sidebar"
+              className="w-full h-9 rounded-xl border border-[#E1E5F5] text-[#68739B] hover:text-[#111B55] hover:bg-[#F5F6FF] flex items-center justify-center cursor-pointer"
+            >
+              <PanelLeftOpen className="h-4 w-4" />
+            </button>
+          )}
+
+          {/* Top Overview link */}
+          <Link
+            href="/dashboard"
+            onClick={() => setMobileMenuOpen(false)}
+            className={cn(
+              "flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold transition-all whitespace-nowrap",
+              pathname === "/dashboard"
+                ? "bg-brand-gradient text-white shadow-soft"
+                : "text-[#111B55] hover:bg-[#EAF3FF]/75 hover:text-[#3185F6]",
+              compact && "justify-center px-0",
+            )}
+            title={compact ? "Overview" : undefined}
+          >
+            <LayoutDashboard className="h-4 w-4 shrink-0" />
+            {!compact && <span className="truncate">Overview</span>}
+          </Link>
+
+          {NAV_GROUPS.map((group) => {
+            const isGroupCollapsed = Boolean(collapsedGroups[group.id]) && !compact;
+            return (
+              <div key={group.id} className="space-y-1">
+                {!compact && (
+                  <button
+                    type="button"
+                    onClick={() => toggleGroup(group.id)}
+                    className="w-full flex items-center justify-between px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#68739B] hover:text-[#111B55] cursor-pointer"
+                  >
+                    <span>{group.title}</span>
+                    <ChevronDown
+                      className={cn(
+                        "h-3.5 w-3.5 transition-transform",
+                        isGroupCollapsed && "-rotate-90",
+                      )}
+                    />
+                  </button>
+                )}
+
+                {!isGroupCollapsed && (
+                  <div className="space-y-1">
+                    {group.items.map((item) => {
+                      const active = isActive(item);
+                      const Icon = item.icon;
+                      return (
                         <Link
+                          key={item.href}
                           href={item.href}
-                          onClick={() => setMobileOpen(false)}
-                          title={collapsed ? item.label : undefined}
+                          onClick={() => setMobileMenuOpen(false)}
+                          title={compact ? item.label : undefined}
                           className={cn(
-                            "flex items-center gap-2 rounded-xl px-2.5 py-[5px] text-[12px] transition-all whitespace-nowrap",
+                            "flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition-all whitespace-nowrap",
                             active
-                              ? "bg-gradient-to-r from-[#EDF3FF] via-[#F3EBFF] to-[#FCEEFF] font-bold text-[#4F46E5] border border-[#E4D9FF]/80 shadow-[0_2px_10px_rgba(99,102,241,0.08)]"
-                              : "font-medium text-[#374166] hover:bg-[#F5F7FF] hover:text-[#11183F]",
+                              ? "bg-[#EAF3FF] text-[#3185F6] font-semibold border border-[#3185F6]/20"
+                              : "text-[#68739B] hover:bg-[#F5F6FF] hover:text-[#111B55]",
+                            compact && "justify-center px-0 py-2.5",
                           )}
                         >
-                          <ItemIcon
+                          <Icon
                             className={cn(
-                              "h-3.5 w-3.5 shrink-0",
-                              active ? "text-[#4F46E5]" : "text-[#4F6AF5]/80",
+                              "h-4 w-4 shrink-0",
+                              active ? "text-[#7138E8]" : "text-[#68739B]",
                             )}
                           />
-                          {!collapsed && <span className="truncate">{item.label}</span>}
+                          {!compact && <span className="truncate">{item.label}</span>}
                         </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </div>
-          );
-        })}
-      </nav>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </nav>
 
-      {/* Bottom Settings Link */}
-      <div className="border-t border-[#EDF0FA] px-3 py-2">
-        <Link
-          href="/settings"
-          onClick={() => setMobileOpen(false)}
-          className={cn(
-            "flex items-center justify-between rounded-xl px-3 py-2 text-[12.5px] font-bold transition-all",
-            settingsActive
-              ? "bg-gradient-to-r from-[#EDF3FF] via-[#F3EBFF] to-[#FCEEFF] text-[#4F46E5]"
-              : "text-[#11183F] hover:bg-[#F5F7FF]",
+        {/* Bottom User Card */}
+        <div className={cn("border-t border-[#E1E5F5] p-3 shrink-0", compact && "p-2")}>
+          {!compact ? (
+            <div className="rounded-2xl bg-[#F5F6FF] border border-[#E1E5F5] p-3 space-y-2.5">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <div className="h-9 w-9 rounded-full bg-brand-gradient text-white flex items-center justify-center text-xs font-bold shrink-0">
+                  {(user?.name || "A").charAt(0).toUpperCase()}
+                </div>
+                <div className="min-w-0 flex-1">
+                  <p className="text-xs font-bold text-[#111B55] truncate">
+                    {user?.name || "Aarav Sharma"}
+                  </p>
+                  <p className="text-[11px] text-[#68739B] truncate">
+                    {progress?.level || "Lv.3 Builder"}
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={handleSignOut}
+                className="w-full h-8 rounded-full border border-[#E1E5F5] bg-white text-xs font-semibold text-[#68739B] hover:text-[#EF476F] hover:border-[#EF476F]/30 flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+              >
+                <LogOut className="h-3.5 w-3.5" />
+                <span>Sign Out</span>
+              </button>
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={handleSignOut}
+              title="Sign Out"
+              aria-label="Sign Out"
+              className="w-full h-9 rounded-xl border border-[#E1E5F5] text-[#68739B] hover:text-[#EF476F] flex items-center justify-center cursor-pointer"
+            >
+              <LogOut className="h-4 w-4" />
+            </button>
           )}
-        >
-          <span className="flex items-center gap-2.5 truncate">
-            <Settings className="h-4 w-4 shrink-0 text-[#3B82F6]" />
-            {!collapsed && <span>Settings</span>}
-          </span>
-          {!collapsed && <ChevronRight className="h-3.5 w-3.5 text-[#6B7599]" />}
-        </Link>
+        </div>
       </div>
-    </aside>
-  );
+    );
+  };
 
   return (
     <>
-      {/* Desktop Persistent Sidebar */}
-      <div className="hidden lg:block lg:shrink-0 lg:sticky lg:top-0 lg:h-dvh z-30">
-        {sidebarContent}
-      </div>
+      <aside
+        className={cn(
+          "hidden lg:block shrink-0 transition-all duration-200 sticky top-0 h-screen z-30",
+          sidebarCollapsed ? "w-[76px]" : "w-[260px]",
+        )}
+      >
+        {navContent(false)}
+      </aside>
 
-      {/* Mobile Slide-Over Drawer */}
-      {mobileOpen && (
-        <div
-          className="fixed inset-0 z-50 flex lg:hidden bg-[#11183F]/30 backdrop-blur-xs"
-          onClick={() => setMobileOpen(false)}
-        >
-          <div className="h-full" onClick={(e) => e.stopPropagation()}>
-            {sidebarContent}
-          </div>
+      {mobileMenuOpen && (
+        <div className="fixed inset-0 z-50 lg:hidden flex">
+          <div
+            className="fixed inset-0 bg-[#111B55]/45 backdrop-blur-xs"
+            onClick={() => setMobileMenuOpen(false)}
+          />
+          <aside className="relative z-10 w-[280px] max-w-[85vw] h-full shadow-soft-lg">
+            {navContent(true)}
+          </aside>
         </div>
       )}
     </>

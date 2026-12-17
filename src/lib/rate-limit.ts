@@ -1,52 +1,50 @@
-import { NextResponse } from "next/server";
-
-export interface RateLimitResult {
-  allowed: boolean;
-  ok: boolean;
-  remaining: number;
+interface Bucket {
+  count: number;
   resetAt: number;
-  response: NextResponse;
 }
 
-const buckets = new Map<string, { count: number; resetAt: number }>();
+const g = globalThis as unknown as { __csRateLimit?: Map<string, Bucket> };
+const buckets = g.__csRateLimit ?? (g.__csRateLimit = new Map<string, Bucket>());
 
-function checkLimit(key: string, limit: number, windowMs: number): RateLimitResult {
+function checkLimit(key: string, max: number, windowMs: number) {
   const now = Date.now();
-  const entry = buckets.get(key);
-  if (!entry || entry.resetAt <= now) {
-    const resetAt = now + windowMs;
-    buckets.set(key, { count: 1, resetAt });
-    return {
-      allowed: true,
-      ok: true,
-      remaining: Math.max(0, limit - 1),
-      resetAt,
-      response: NextResponse.json({ error: "Too many requests" }, { status: 429 }),
-    };
+  const existing = buckets.get(key);
+  if (!existing || existing.resetAt <= now) {
+    buckets.set(key, { count: 1, resetAt: now + windowMs });
+    return { allowed: true, remaining: Math.max(0, max - 1), resetAt: now + windowMs };
   }
-  entry.count += 1;
-  return {
-    allowed: true,
-    ok: true,
-    remaining: Math.max(0, limit - entry.count),
-    resetAt: entry.resetAt,
-    response: NextResponse.json({ error: "Too many requests" }, { status: 429 }),
-  };
+  if (existing.count >= max) {
+    return { allowed: false, remaining: 0, resetAt: existing.resetAt };
+  }
+  existing.count += 1;
+  return { allowed: true, remaining: Math.max(0, max - existing.count), resetAt: existing.resetAt };
 }
 
-function makeBucket(prefix: string, limit: number, windowMs = 60_000) {
-  return (_req: unknown, userId?: string | number | null): RateLimitResult =>
-    checkLimit(`${prefix}:${userId ?? "anon"}`, limit, windowMs);
+function getIp(req: Request): string {
+  return (
+    req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    req.headers.get("x-real-ip") ||
+    "127.0.0.1"
+  );
 }
 
-export const rateLimit = Object.assign(
-  (key: string, limit = 60, windowMs = 60_000): RateLimitResult => checkLimit(key, limit, windowMs),
-  {
-    general: makeBucket("general", 120),
-    ai: makeBucket("ai", 40),
-    auth: makeBucket("auth", 30),
-    otp: makeBucket("otp", 15),
-    upload: makeBucket("upload", 20),
-    strict: makeBucket("strict", 10),
+export const rateLimit = {
+  general(req: Request, userId?: number | string) {
+    const id = userId !== undefined ? `u:${userId}` : `ip:${getIp(req)}`;
+    return checkLimit(`gen:${id}`, 240, 60_000);
   },
-);
+  auth(req: Request, key?: string | number) {
+    const id = `${getIp(req)}:${key !== undefined ? String(key) : "anon"}`;
+    return checkLimit(`auth:${id}`, 30, 60_000);
+  },
+  ai(req: Request, userId?: number | string) {
+    const id = userId !== undefined ? `u:${userId}` : `ip:${getIp(req)}`;
+    return checkLimit(`ai:${id}`, 60, 60_000);
+  },
+  otp(req: Request, email: string) {
+    return checkLimit(`otp:${getIp(req)}:${email.toLowerCase()}`, 12, 60_000);
+  },
+  signup(req: Request) {
+    return checkLimit(`signup:${getIp(req)}`, 20, 60_000);
+  },
+};

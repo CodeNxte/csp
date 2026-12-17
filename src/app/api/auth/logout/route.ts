@@ -17,8 +17,8 @@ export async function POST(req: Request) {
       await prisma.refreshToken.deleteMany({ where: { userId: user.id } });
     }
     const res = ok({ message: "Logged out successfully" });
-    return clearSessionCookies(res);
+    return clearSessionCookies(res, req);
   } catch (e) {
-    return clearSessionCookies(prismaError(e));
+    return clearSessionCookies(prismaError(e), req);
   }
 }

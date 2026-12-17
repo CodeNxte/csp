@@ -1,234 +1,172 @@
 "use client";
 
-import React, { useState } from "react";
-import Link from "next/link";
-import {
-  Bot,
-  Send,
-  Sparkles,
-  Target,
-  TrendingUp,
-  FileSearch,
-  Video,
-  LifeBuoy,
-  ArrowRight,
-} from "lucide-react";
+import React, { useEffect, useState } from "react";
+import { Bot, Send, UserCheck } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
-import { computeCareerScore } from "@/lib/career-metrics";
-import { useWorkspaceStore } from "@/stores/workspace-store";
-import { cn } from "@/lib/cn";
+import { Badge } from "@/components/ui/Badge";
+import { Input } from "@/components/ui/Input";
+import { GirlStudentIllustration } from "@/components/ui/GirlStudentIllustration";
+import { apiFetch } from "@/lib/http";
 
-const QUICK_PROMPTS = [
-  "Build my 7-day CareerScore™ sprint plan",
-  "How can I push my Resume ATS score above 92%?",
-  "Give me a mock interview warm-up for Full Stack Developer",
-  "Which skill roadmap unlocks the highest score jump?",
+interface ChatMessage {
+  role: "user" | "assistant";
+  content: string;
+}
+
+const STARTER_PROMPTS = [
+  "Build me a 7-day study sprint based on my current CareerScore gaps",
+  "How should I answer 'Tell me about a challenging bug you fixed'?",
+  "Which ATS keywords matter most for Full Stack Developer roles?",
 ];
 
-export default function AIMentor() {
-  const { user, pillars, mentorMessages, addMentorMessage } = useWorkspaceStore();
+export function AIMentor() {
+  const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
-  const [supportModalSent, setSupportModalSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [escalating, setEscalating] = useState(false);
 
-  const scoreInfo = computeCareerScore(pillars);
+  useEffect(() => {
+    Promise.all([
+      apiFetch<{ greeting?: string }>("/api/mentor/greeting").catch(() => ({ greeting: "Hello! I'm Sphere, your 24/7 AI career mentor. What goal are we tackling today?" })),
+      apiFetch<{ messages?: ChatMessage[] }>("/api/mentor/history").catch(() => ({ messages: [] })),
+    ]).then(([greet, hist]) => {
+      const existing = hist.messages || [];
+      if (existing.length > 0) {
+        setMessages(existing);
+      } else {
+        setMessages([{ role: "assistant", content: greet.greeting || "Hello! I'm Sphere, your AI career mentor." }]);
+      }
+    });
+  }, []);
 
-  const handleSend = (text?: string) => {
-    const payload = (text ?? input).trim();
-    if (!payload) return;
-    addMentorMessage(payload);
+  const sendMessage = async (text: string) => {
+    const trimmed = text.trim();
+    if (!trimmed) return;
+    setMessages((prev) => [...prev, { role: "user", content: trimmed }]);
     setInput("");
+    setSending(true);
+    try {
+      const res = await apiFetch<{ reply?: string; message?: string }>("/api/mentor/chat", {
+        method: "POST",
+        body: JSON.stringify({ message: trimmed }),
+      });
+      setMessages((prev) => [
+        ...prev,
+        { role: "assistant", content: res.reply || res.message || "Let's break this down step by step." },
+      ]);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not reach Sphere Mentor.");
+    } finally {
+      setSending(false);
+    }
+  };
+
+  const handleEscalate = async () => {
+    setEscalating(true);
+    try {
+      await apiFetch("/api/mentor/escalate", {
+        method: "POST",
+        body: JSON.stringify({
+          reason: "Candidate requested human career coach follow-up from AI Mentor.",
+        }),
+      });
+      toast.success("Request sent to our placement mentor team.");
+    } catch {
+      toast.error("Could not escalate request.");
+    } finally {
+      setEscalating(false);
+    }
   };
 
   return (
     <PageWrapper
-      breadcrumbs={[
-        { label: "AI Learning", href: "/mentor" },
-        { label: "AI Mentor" },
-      ]}
-      icon={
-        <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-md">
-          <Bot className="h-5 w-5" />
-        </div>
-      }
       title="Sphere AI Career Mentor"
-      subtitle="Your 24/7 profile-grounded career co-pilot for study sprints, ATS optimization, and interview coaching."
+      subtitle="Personalized guidance grounded in your Skill Engine progress, ATS gaps, and interview performance."
+      icon={<Bot className="h-5 w-5" />}
       actions={
-        <Link href="/studio">
-          <Button variant="secondary" iconRight={<ArrowRight className="h-4 w-4" />}>
-            Open Interview Studio
-          </Button>
-        </Link>
+        <Button variant="outline" size="sm" loading={escalating} onClick={handleEscalate}>
+          <UserCheck className="h-3.5 w-3.5 text-[#7138E8]" />
+          <span>Request Human Review</span>
+        </Button>
       }
     >
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-        {/* Left: Split Chat Console */}
-        <div className="cs-frosted-card flex min-h-[540px] flex-col overflow-hidden lg:col-span-8">
-          <div className="flex items-center justify-between border-b border-[#E6ECFF] bg-white/70 px-5 py-3.5">
-            <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-sm">
-                <Sparkles className="h-5 w-5" />
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <Card className="lg:col-span-8 flex flex-col justify-between min-h-[520px]" padding="md">
+          <div className="space-y-4">
+            <div className="flex items-center justify-between border-b border-[#E1E5F5] pb-3">
+              <div className="flex items-center gap-2.5">
+                <GirlStudentIllustration
+                  variant="avatar"
+                  alt="Sphere AI Mentor"
+                  className="h-9 w-9 rounded-xl border border-[#E1E5F5]"
+                />
+                <div>
+                  <p className="text-sm font-extrabold text-[#111B55]">Sphere</p>
+                  <p className="text-xs text-[#68739B]">AI Career Co-Pilot</p>
+                </div>
               </div>
-              <div>
-                <p className="text-sm font-extrabold text-[#11183F]">Sphere AI Co-Pilot</p>
-                <p className="text-[11px] font-medium text-[#10B981]">Grounded in {user.targetRole} · CareerScore™ {scoreInfo.total}/100</p>
-              </div>
+              <Badge tone="blue">Context-Aware</Badge>
             </div>
-            <span className="rounded-full bg-[#EEF2FF] px-3 py-1 text-[11px] font-bold text-[#4F46E5]">
-              Context Synced
-            </span>
-          </div>
 
-          {/* Messages */}
-          <div className="flex-1 space-y-4 overflow-y-auto p-5">
-            {mentorMessages.map((msg) => {
-              const isUser = msg.role === "user";
-              return (
-                <div
-                  key={msg.id}
-                  className={cn("flex gap-3", isUser ? "justify-end" : "justify-start")}
-                >
-                  {!isUser && (
-                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#3B82F6] to-[#8B5CF6] text-white">
-                      <Bot className="h-4 w-4" />
-                    </div>
-                  )}
+            <div className="space-y-3 max-h-[380px] overflow-y-auto pr-1">
+              {messages.map((m, idx) => (
+                <div key={idx} className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}>
                   <div
-                    className={cn(
-                      "max-w-[82%] rounded-2xl px-4 py-3 text-sm leading-relaxed shadow-sm",
-                      isUser
-                        ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#8B5CF6] text-white"
-                        : "border border-[#E4EAFF] bg-white text-[#11183F]",
-                    )}
+                    className={`max-w-[85%] rounded-2xl px-4 py-3 text-sm leading-relaxed whitespace-pre-wrap ${
+                      m.role === "user"
+                        ? "bg-brand-gradient text-white"
+                        : "bg-[#F5F6FF] border border-[#E1E5F5] text-[#111B55]"
+                    }`}
                   >
-                    <p>{msg.text}</p>
-                    <p className={cn("mt-1.5 text-[10px]", isUser ? "text-white/75" : "text-[#6B7599]")}>
-                      {msg.timestamp}
-                    </p>
+                    {m.content}
                   </div>
                 </div>
-              );
-            })}
+              ))}
+            </div>
           </div>
 
-          {/* Quick Prompt Pills */}
-          <div className="flex flex-wrap gap-2 border-t border-[#E6ECFF] bg-[#F8FAFF] px-5 py-3">
-            {QUICK_PROMPTS.map((prompt) => (
-              <button
-                key={prompt}
-                type="button"
-                onClick={() => handleSend(prompt)}
-                className="rounded-full border border-[#DCE4FF] bg-white px-3 py-1.5 text-xs font-semibold text-[#4B5578] transition hover:border-[#818CF8] hover:text-[#4F46E5]"
-              >
-                {prompt}
-              </button>
-            ))}
-          </div>
-
-          {/* Composer */}
           <form
             onSubmit={(e) => {
               e.preventDefault();
-              handleSend();
+              sendMessage(input);
             }}
-            className="flex items-center gap-2 border-t border-[#E6ECFF] bg-white/90 p-3.5"
+            className="mt-4 pt-3 border-t border-[#E1E5F5] flex items-center gap-2"
           >
-            <input
-              value={input}
-              onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask Sphere about your roadmap, resume keywords, or interview strategy..."
-              className="flex-1 rounded-full border border-[#DCE4FF] bg-[#F8FAFF] px-4 py-2.5 text-sm text-[#11183F] outline-none focus:border-[#6366F1] focus:bg-white"
-            />
-            <Button type="submit" variant="gradient" iconRight={<Send className="h-3.5 w-3.5" />}>
-              Send
+            <div className="flex-1">
+              <Input
+                placeholder="Ask Sphere about resumes, interviews, or roadmaps..."
+                value={input}
+                onChange={(e) => setInput(e.target.value)}
+              />
+            </div>
+            <Button type="submit" loading={sending}>
+              <Send className="h-4 w-4" />
+              <span>Ask</span>
             </Button>
           </form>
-        </div>
+        </Card>
 
-        {/* Right: Grounded Profile Telemetry & Quick Launchers */}
-        <div className="space-y-4 lg:col-span-4">
-          <div className="cs-frosted-card p-5">
-            <div className="flex items-center gap-2 text-sm font-extrabold text-[#11183F]">
-              <Target className="h-4 w-4 text-[#5B4CE6]" />
-              Grounded Candidate Context
-            </div>
-            <div className="mt-3.5 space-y-2.5 text-xs">
-              <div className="flex items-center justify-between rounded-xl bg-[#F6F8FF] px-3.5 py-2.5">
-                <span className="font-semibold text-[#4B5578]">Target Track</span>
-                <span className="font-bold text-[#11183F]">{user.targetRole}</span>
-              </div>
-              <div className="flex items-center justify-between rounded-xl bg-[#F6F8FF] px-3.5 py-2.5">
-                <span className="font-semibold text-[#4B5578]">CareerScore™</span>
-                <span className="cs-tabular font-extrabold text-[#4F46E5]">{scoreInfo.total} / 100</span>
-              </div>
-              <div className="flex items-center justify-between rounded-xl bg-[#F6F8FF] px-3.5 py-2.5">
-                <span className="font-semibold text-[#4B5578]">Highest Leverage</span>
-                <span className="font-bold text-[#E11D48]">{scoreInfo.highestLeverage.label}</span>
-              </div>
-              <div className="flex items-center justify-between rounded-xl bg-[#F6F8FF] px-3.5 py-2.5">
-                <span className="font-semibold text-[#4B5578]">Active Streak</span>
-                <span className="cs-tabular font-bold text-[#10B981]">{user.streakDays} Days</span>
-              </div>
-            </div>
+        <Card tint="lavender" className="lg:col-span-4 space-y-4" padding="md">
+          <CardHeader title="Suggested Prompts" subtitle="Click any prompt to ask Sphere right away." />
+          <div className="space-y-2.5">
+            {STARTER_PROMPTS.map((p) => (
+              <button
+                key={p}
+                type="button"
+                onClick={() => sendMessage(p)}
+                className="w-full text-left rounded-2xl border border-[#E1E5F5] bg-white p-3.5 text-xs sm:text-sm font-semibold text-[#111B55] hover:border-[#3185F6] transition-colors cursor-pointer"
+              >
+                {p}
+              </button>
+            ))}
           </div>
-
-          <div className="cs-frosted-card space-y-2.5 p-5">
-            <p className="text-sm font-extrabold text-[#11183F]">Jump Directly to Action</p>
-            <Link
-              href="/skills"
-              className="flex items-center justify-between rounded-xl border border-[#E4EAFF] bg-white px-3.5 py-2.5 text-xs font-semibold text-[#11183F] transition hover:border-[#818CF8]"
-            >
-              <span className="flex items-center gap-2">
-                <TrendingUp className="h-4 w-4 text-[#3B82F6]" />
-                Raise Skill Engine Pillar
-              </span>
-              <ArrowRight className="h-3.5 w-3.5 text-[#6B7599]" />
-            </Link>
-            <Link
-              href="/ats-check"
-              className="flex items-center justify-between rounded-xl border border-[#E4EAFF] bg-white px-3.5 py-2.5 text-xs font-semibold text-[#11183F] transition hover:border-[#818CF8]"
-            >
-              <span className="flex items-center gap-2">
-                <FileSearch className="h-4 w-4 text-[#8B5CF6]" />
-                Run Role-Based ATS Check
-              </span>
-              <ArrowRight className="h-3.5 w-3.5 text-[#6B7599]" />
-            </Link>
-            <Link
-              href="/studio"
-              className="flex items-center justify-between rounded-xl border border-[#E4EAFF] bg-white px-3.5 py-2.5 text-xs font-semibold text-[#11183F] transition hover:border-[#818CF8]"
-            >
-              <span className="flex items-center gap-2">
-                <Video className="h-4 w-4 text-[#EC4899]" />
-                Start 15m Mock Interview
-              </span>
-              <ArrowRight className="h-3.5 w-3.5 text-[#6B7599]" />
-            </Link>
-          </div>
-
-          <div className="cs-frosted-card p-5">
-            <div className="flex items-center gap-2 text-sm font-extrabold text-[#11183F]">
-              <LifeBuoy className="h-4 w-4 text-[#5B4CE6]" />
-              Human Support Escalation
-            </div>
-            <p className="mt-1 text-xs text-[#4B5578]">
-              Need billing or account help beyond career coaching? Escalate directly to our support team.
-            </p>
-            <Button
-              size="sm"
-              variant={supportModalSent ? "secondary" : "lavender"}
-              className="mt-3 w-full"
-              onClick={() => {
-                setSupportModalSent(true);
-                toast.success("Support ticket queued! Our team replies within 24 hours.");
-              }}
-            >
-              {supportModalSent ? "Support Request Logged" : "Request Human Support"}
-            </Button>
-          </div>
-        </div>
+        </Card>
       </div>
     </PageWrapper>
   );
 }
+
+export default AIMentor;

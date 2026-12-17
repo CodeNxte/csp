@@ -84,8 +84,10 @@ export async function GET(req: Request) {
   if (!job) return fail("Unknown or expired document job", 404);
 
   if (job.status === "done" && job.result?.text) {
-    const analysis = await analyzeResumeText(job.result.text, job.meta.jobDescription ?? "");
-    return ok({ ...analysis, fileName: job.meta.fileName ?? "resume.pdf", characters: job.result.characters });
+    const jd = typeof job.meta.jobDescription === "string" ? job.meta.jobDescription : "";
+    const fn = typeof job.meta.fileName === "string" ? job.meta.fileName : "resume.pdf";
+    const analysis = await analyzeResumeText(job.result.text, jd);
+    return ok({ ...analysis, fileName: fn, characters: job.result.characters });
   }
   if (job.status === "error") return fail(job.error || "OCR processing failed", 500);
   return ok({ status: job.status, jobId });

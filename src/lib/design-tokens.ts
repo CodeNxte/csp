@@ -1,22 +1,34 @@
-/**
- * Centralized CareerSphereAI Reference Design System Tokens.
- * Extracted directly from the 5 reference screens:
- * Overview Dashboard, CareerScore™, Refer & Earn, Leaderboard, Achievements & Credentials.
- */
-export const CS_TOKENS = {
-  ink: "#11183F",
-  inkSecondary: "#4B5578",
-  inkMuted: "#6B7599",
-  primaryGradient: "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#C026D3]",
-  spotlightGradient: "bg-gradient-to-br from-[#2F7CF6] via-[#6D5DFB] to-[#B84CF6]",
-  heroTint: "bg-gradient-to-br from-[#EFF5FF]/95 via-[#F4EEFF]/93 to-[#FAECFF]/91",
-  frostedCard:
-    "rounded-[20px] border border-white/95 bg-white/90 backdrop-blur-md shadow-[0_8px_30px_rgba(99,102,241,0.07)]",
-  frostedInner:
-    "rounded-2xl border border-[#E8ECFA] bg-white/95 shadow-[0_2px_10px_rgba(99,102,241,0.04)]",
-  activeNavPill:
-    "bg-gradient-to-r from-[#EDF3FF] via-[#F3EBFF] to-[#FCEEFF] text-[#4F46E5] font-semibold border border-[#E4D9FF]/80 shadow-[0_2px_10px_rgba(99,102,241,0.08)]",
-  statusStrong: "bg-[#E6F9F0] text-[#059669]",
-  statusNeedsFocus: "bg-[#FEECEF] text-[#E11D48]",
-  statusLavender: "bg-[#F3EEFF] text-[#6D28D9]",
+export const COLORS = {
+  primaryBlue: "#3185F6",
+  secondaryBlue: "#4361EE",
+  primaryPurple: "#7138E8",
+  secondaryPurple: "#9B4DFF",
+  accentPink: "#D94FEA",
+  lightBlue: "#EAF3FF",
+  lightLavender: "#F0EBFF",
+  softPink: "#FBEAFF",
+  canvas: "#F5F6FF",
+  card: "#FFFFFF",
+  textPrimary: "#111B55",
+  textSecondary: "#68739B",
+  border: "#E1E5F5",
+  success: "#16B981",
+  warning: "#F59E0B",
+  error: "#EF476F",
 } as const;
+
+export const SURFACE_CLASSES = {
+  card: "rounded-[18px] border border-[#E1E5F5] bg-[#FFFFFF] shadow-[0_4px_20px_rgba(17,27,85,0.04)]",
+  cardInteractive:
+    "rounded-[18px] border border-[#E1E5F5] bg-[#FFFFFF] shadow-[0_4px_20px_rgba(17,27,85,0.04)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C7D4FA] hover:shadow-[0_12px_30px_rgba(67,97,238,0.10)]",
+  tintBlue: "rounded-[18px] border border-[#D4E4FF] bg-[#EAF3FF]",
+  tintLavender: "rounded-[18px] border border-[#E2D6FF] bg-[#F0EBFF]",
+  tintPink: "rounded-[18px] border border-[#F5D0FB] bg-[#FBEAFF]",
+  heroGradient:
+    "rounded-[20px] border border-[#D9E2FF] bg-gradient-to-br from-[#EAF3FF] via-[#F0EBFF] to-[#FBEAFF]",
+  spotlightGradient:
+    "rounded-[20px] bg-gradient-to-br from-[#3185F6] via-[#7138E8] to-[#D94FEA] text-white shadow-[0_12px_32px_rgba(113,56,232,0.25)]",
+} as const;
+
+export const BUTTON_GRADIENT =
+  "bg-gradient-to-r from-[#3185F6] via-[#7138E8] to-[#D94FEA] text-white shadow-[0_8px_22px_rgba(113,56,232,0.24)] hover:opacity-95";

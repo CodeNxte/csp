@@ -81,7 +81,7 @@ export async function POST(req: Request) {
         is_profile_complete: completion.isComplete,
       },
     });
-    return setSessionCookies(res, accessToken, refreshToken);
+    return setSessionCookies(res, accessToken, refreshToken, req);
   } catch (e) {
     return prismaError(e);
   }

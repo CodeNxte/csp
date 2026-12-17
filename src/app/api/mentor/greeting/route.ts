@@ -47,7 +47,7 @@ async function gatherUserSummary(userId: number): Promise<UserSummary> {
   const interviews = mockInterviewCount + resumeInterviewCount;
   const completedCount = activities.filter((a) => a.status === "success" || a.status === "completed").length;
 
-  const level = user ? levelFor(Number(user.xp ?? 0)).level : "Beginner";
+  const level = user ? String(levelFor(Number(user.xp ?? 0)).level) : "Beginner";
 
   return {
     recentActivities: activities.map((a) => ({

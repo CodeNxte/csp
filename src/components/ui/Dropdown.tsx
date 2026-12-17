@@ -1,90 +1,81 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { ChevronDown, Check } from "lucide-react";
 import { cn } from "@/lib/cn";
 
 export interface DropdownOption {
   value: string;
   label: string;
-}
-
-interface DropdownProps {
-  value: string;
-  options: DropdownOption[];
-  onChange: (value: string) => void;
-  prefix?: string;
-  className?: string;
-  ariaLabel?: string;
+  sublabel?: string;
 }
 
 export function Dropdown({
-  value,
   options,
+  value,
   onChange,
-  prefix,
+  placeholder = "Select option",
+  label,
   className,
-  ariaLabel = "Select option",
-}: DropdownProps) {
+}: {
+  options: DropdownOption[];
+  value: string;
+  onChange: (value: string) => void;
+  placeholder?: string;
+  label?: string;
+  className?: string;
+}) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const handleOutside = (e: MouseEvent) => {
+    const handler = (e: MouseEvent) => {
       if (ref.current && !ref.current.contains(e.target as Node)) {
         setOpen(false);
       }
     };
-    document.addEventListener("mousedown", handleOutside);
-    return () => document.removeEventListener("mousedown", handleOutside);
+    document.addEventListener("mousedown", handler);
+    return () => document.removeEventListener("mousedown", handler);
   }, []);
 
-  const selected = options.find((o) => o.value === value) ?? options[0];
+  const selected = options.find((o) => o.value === value);
 
   return (
-    <div ref={ref} className={cn("relative inline-block text-left", className)}>
+    <div ref={ref} className={cn("relative w-full", className)}>
+      {label && <span className="block text-xs font-semibold text-[#111B55] mb-1.5">{label}</span>}
       <button
         type="button"
-        aria-label={ariaLabel}
+        onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
-        onClick={() => setOpen((prev) => !prev)}
-        className="inline-flex h-9 items-center justify-between gap-2 whitespace-nowrap rounded-full border border-[#E4E9F7] bg-white/95 px-4 text-xs font-semibold text-[#11183F] shadow-[0_3px_12px_rgba(99,102,241,0.06)] transition hover:border-[#C7D4FF] hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6366F1]/40"
+        className="w-full h-11 rounded-xl border border-[#E1E5F5] bg-white px-3.5 text-sm text-[#111B55] flex items-center justify-between gap-2 hover:border-[#3185F6]/50 focus:outline-none focus:ring-2 focus:ring-[#3185F6]/25 cursor-pointer"
       >
-        <span>
-          {prefix ? <span className="text-[#5B6488] font-medium">{prefix} </span> : null}
-          {selected?.label}
+        <span className={cn("truncate", !selected && "text-[#68739B]")}>
+          {selected ? selected.label : placeholder}
         </span>
-        <ChevronDown
-          className={cn("h-3.5 w-3.5 text-[#5B6488] transition-transform duration-150", open && "rotate-180")}
-        />
+        <ChevronDown className={cn("h-4 w-4 text-[#68739B] transition-transform shrink-0", open && "rotate-180")} />
       </button>
-
       {open && (
-        <div
-          role="listbox"
-          className="absolute right-0 z-40 mt-2 min-w-[190px] overflow-hidden rounded-2xl border border-[#E4E9F7] bg-white/98 p-1.5 shadow-[0_16px_40px_rgba(17,24,63,0.12)] backdrop-blur-xl"
-        >
+        <div className="absolute z-40 mt-1.5 w-full max-h-64 overflow-y-auto rounded-2xl border border-[#E1E5F5] bg-white p-1.5 shadow-soft-lg">
           {options.map((opt) => {
             const active = opt.value === value;
             return (
               <button
                 key={opt.value}
                 type="button"
-                role="option"
-                aria-selected={active}
                 onClick={() => {
                   onChange(opt.value);
                   setOpen(false);
                 }}
                 className={cn(
-                  "flex w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-xs font-semibold transition",
-                  active
-                    ? "bg-gradient-to-r from-[#EEF4FF] to-[#F5EEFF] text-[#4F46E5]"
-                    : "text-[#11183F] hover:bg-[#F5F7FF]",
+                  "w-full rounded-xl px-3 py-2 text-left text-sm flex items-center justify-between gap-2 transition-colors cursor-pointer",
+                  active ? "bg-[#EAF3FF] text-[#3185F6] font-semibold" : "text-[#111B55] hover:bg-[#F5F6FF]",
                 )}
               >
-                <span>{opt.label}</span>
-                {active && <Check className="h-3.5 w-3.5 text-[#4F46E5]" />}
+                <div className="min-w-0">
+                  <div className="truncate">{opt.label}</div>
+                  {opt.sublabel && <div className="text-xs text-[#68739B] truncate">{opt.sublabel}</div>}
+                </div>
+                {active && <Check className="h-4 w-4 text-[#3185F6] shrink-0" />}
               </button>
             );
           })}

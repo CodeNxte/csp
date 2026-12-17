@@ -1,293 +1,486 @@
 "use client";
 
-import { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
-  ArrowRight,
+  Award,
   Brain,
-  Calculator,
   CheckCircle2,
   Clock,
-  GraduationCap,
   Play,
   Sparkles,
+  Target,
+  TrendingUp,
+  XCircle,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
-import { RisingBarsWatermark } from "@/components/ui/ReferenceIllustrations";
-import { useWorkspaceStore } from "@/stores/workspace-store";
-import { cn } from "@/lib/cn";
+import { Badge } from "@/components/ui/Badge";
+import { Dropdown } from "@/components/ui/Dropdown";
+import { StatisticCard } from "@/components/ui/StatisticCard";
+import { LinearProgress } from "@/components/ui/Progress";
+import { Tabs } from "@/components/ui/Tabs";
+import { DataTable, type ColumnDef } from "@/components/ui/DataTable";
+import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
+import { apiFetch } from "@/lib/http";
 
-const APTITUDE_QUESTIONS = [
-  {
-    category: "Quantitative",
-    q: "A train 180m long passes a pole in 9 seconds. What is its speed in km/hr?",
-    options: ["54 km/hr", "64 km/hr", "72 km/hr", "80 km/hr"],
-    answer: 2,
-    explanation: "Speed = 180 / 9 = 20 m/s = 20 × (18/5) = 72 km/hr.",
-  },
-  {
-    category: "Logical",
-    q: "Find the next term in the series: 3, 9, 27, 81, ?",
-    options: ["162", "216", "243", "324"],
-    answer: 2,
-    explanation: "Each term is multiplied by 3: 81 × 3 = 243.",
-  },
-  {
-    category: "Verbal",
-    q: "Choose the closest synonym for 'METICULOUS':",
-    options: ["Careless", "Thorough", "Hasty", "Vague"],
-    answer: 1,
-    explanation: "Meticulous means showing great attention to detail; very thorough.",
-  },
-];
+interface AptitudeConfig {
+  questionsPerMixedTest: number;
+  questionsPerIndividualTest: number;
+  categories: Array<{
+    id: string;
+    name: string;
+    topics: Array<{ id: number; name: string; subtopics: string[] }>;
+  }>;
+}
 
-export default function AptitudePage() {
-  const pillars = useWorkspaceStore((s) => s.pillars);
-  const updatePillar = useWorkspaceStore((s) => s.updatePillar);
-  const addActivity = useWorkspaceStore((s) => s.addActivity);
+interface AptitudeAnalytics {
+  completedTests: number;
+  averageScore: number;
+  bestScore: number;
+  accuracy: number;
+  speedMetrics?: { paceRating: string; avgSecondsPerQuestion: number };
+  categoryBreakdown: Array<{ category: string; testsCompleted: number; accuracy: number; questions: number }>;
+  recentTests: Array<{
+    id: number;
+    name: string;
+    score: number;
+    accuracy: number;
+    questions: number;
+    correct: number;
+    status: string;
+    created_at: string;
+  }>;
+}
 
-  const [category, setCategory] = useState<"All" | "Quantitative" | "Logical" | "Verbal">("All");
-  const [inTest, setInTest] = useState(false);
-  const [idx, setIdx] = useState(0);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [correct, setCorrect] = useState(0);
-  const [finished, setFinished] = useState(false);
+interface QuestionItem {
+  id: number;
+  question: string;
+  options: Record<string, string> | string[];
+  topic?: string;
+  difficulty?: string;
+}
 
-  const startPractice = () => {
-    setInTest(true);
-    setIdx(0);
-    setSelected(null);
-    setCorrect(0);
-    setFinished(false);
-  };
+interface GradedResult {
+  score: number;
+  accuracy: number;
+  correct: number;
+  wrong: number;
+  totalQuestions: number;
+  xpEarned: number;
+  paceRating?: string;
+  questionResults?: Array<{
+    id: number;
+    question: string;
+    selectedAnswer: string | null;
+    correctAnswer: string;
+    isCorrect: boolean;
+    explanation?: string;
+  }>;
+}
 
-  const handleNext = () => {
-    const isRight = selected === APTITUDE_QUESTIONS[idx].answer;
-    const nextCorrect = correct + (isRight ? 1 : 0);
-    if (idx + 1 < APTITUDE_QUESTIONS.length) {
-      setCorrect(nextCorrect);
-      setIdx(idx + 1);
-      setSelected(null);
-    } else {
-      const pct = Math.round((nextCorrect / APTITUDE_QUESTIONS.length) * 100);
-      setCorrect(nextCorrect);
-      setFinished(true);
-      updatePillar("aptitude", Math.max(pillars.aptitude, pct));
-      addActivity({
-        title: `Aptitude Sprint Scored ${pct}%`,
-        timeAgo: "Just now",
-        type: "completed",
-        href: "/aptitude",
-      });
-      toast.success(`Aptitude Practice complete: ${pct}% (+50 XP)`);
+export function AptitudePage() {
+  const [config, setConfig] = useState<AptitudeConfig | null>(null);
+  const [analytics, setAnalytics] = useState<AptitudeAnalytics | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [tab, setTab] = useState("practice");
+
+  // Practice setup
+  const [mode, setMode] = useState<"MIXED" | "INDIVIDUAL">("MIXED");
+  const [category, setCategory] = useState("Quantitative Aptitude");
+  const [selectedTopic, setSelectedTopic] = useState("");
+  const [difficulty, setDifficulty] = useState("medium");
+  const [timeMode, setTimeMode] = useState<"untimed" | "s30" | "s60">("untimed");
+  const [starting, setStarting] = useState(false);
+
+  // Active test state
+  const [testId, setTestId] = useState<number | null>(null);
+  const [questions, setQuestions] = useState<QuestionItem[]>([]);
+  const [qIdx, setQIdx] = useState(0);
+  const [answers, setAnswers] = useState<Record<number, string>>({});
+  const [startedAt, setStartedAt] = useState<number>(0);
+  const [submitting, setSubmitting] = useState(false);
+  const [result, setResult] = useState<GradedResult | null>(null);
+
+  const loadAll = async () => {
+    try {
+      const [cfg, ana] = await Promise.all([
+        apiFetch<AptitudeConfig>("/api/aptitude/practice"),
+        apiFetch<AptitudeAnalytics>("/api/aptitude/analytics"),
+      ]);
+      setConfig(cfg);
+      setAnalytics(ana);
+    } catch {
+      toast.error("Could not load Aptitude Practice module.");
+    } finally {
+      setLoading(false);
     }
   };
 
-  const categories = [
+  useEffect(() => {
+    queueMicrotask(() => {
+      void loadAll();
+    });
+  }, []);
+
+  const handleStart = async () => {
+    setStarting(true);
+    setResult(null);
+    setAnswers({});
+    setQIdx(0);
+    try {
+      const res = await apiFetch<{ testId: number; questions: QuestionItem[] }>("/api/aptitude/practice", {
+        method: "POST",
+        body: JSON.stringify({
+          mode,
+          category: mode === "INDIVIDUAL" ? category : undefined,
+          topics: mode === "INDIVIDUAL" && selectedTopic ? [selectedTopic] : undefined,
+          difficulty,
+          timeMode,
+        }),
+      });
+      setTestId(res.testId);
+      setQuestions(res.questions || []);
+      setStartedAt(Date.now());
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not start test.");
+    } finally {
+      setStarting(false);
+    }
+  };
+
+  const handleSubmit = async () => {
+    if (!testId) return;
+    setSubmitting(true);
+    try {
+      const elapsedSec = Math.max(10, Math.round((Date.now() - startedAt) / 1000));
+      const payloadAnswers = questions.map((q) => ({
+        questionId: q.id,
+        selectedAnswer: answers[q.id] ?? null,
+      }));
+      const res = await apiFetch<GradedResult>(`/api/aptitude/tests/${testId}/submit`, {
+        method: "POST",
+        body: JSON.stringify({ answers: payloadAnswers, timeTakenSec: elapsedSec }),
+      });
+      setResult(res);
+      setTestId(null);
+      toast.success(`Graded: ${res.score}% (+${res.xpEarned ?? 0} XP)`);
+      await loadAll();
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not submit test.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  if (loading) {
+    return (
+      <PageWrapper title="Aptitude & Logical Drills" subtitle="Loading quantitative, logical, and verbal practice sets...">
+        <div className="space-y-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <LoadingSkeleton className="h-28" />
+            <LoadingSkeleton className="h-28" />
+            <LoadingSkeleton className="h-28" />
+            <LoadingSkeleton className="h-28" />
+          </div>
+          <LoadingSkeleton className="h-80" />
+        </div>
+      </PageWrapper>
+    );
+  }
+
+  // Active test runner view
+  if (testId && questions.length > 0) {
+    const q = questions[qIdx];
+    const opts: Array<{ key: string; label: string }> = Array.isArray(q.options)
+      ? q.options.map((o, idx) => ({ key: String.fromCharCode(65 + idx), label: String(o) }))
+      : Object.entries(q.options || {}).map(([k, v]) => ({ key: k, label: String(v) }));
+
+    return (
+      <PageWrapper
+        title="Active Aptitude Sprint"
+        subtitle={`Question ${qIdx + 1} of ${questions.length} · ${q.topic || "General"}`}
+        actions={
+          <Button variant="danger" size="sm" onClick={() => setTestId(null)}>
+            Exit Test
+          </Button>
+        }
+      >
+        <Card padding="lg" className="space-y-6">
+          <div className="flex items-center justify-between gap-4">
+            <div className="flex items-center gap-2">
+              <Badge tone="blue">{q.topic || "Aptitude"}</Badge>
+              {q.difficulty && <Badge tone="purple">{q.difficulty}</Badge>}
+            </div>
+            <span className="text-xs font-bold text-[#68739B] tabular-nums">
+              {Object.keys(answers).length}/{questions.length} answered
+            </span>
+          </div>
+          <LinearProgress value={((qIdx + 1) / questions.length) * 100} height="sm" />
+          <h2 className="text-lg font-bold text-[#111B55] leading-relaxed">{q.question}</h2>
+
+          <div className="grid grid-cols-1 gap-3">
+            {opts.map((opt) => {
+              const chosen = answers[q.id] === opt.key;
+              return (
+                <button
+                  key={opt.key}
+                  type="button"
+                  onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: opt.key }))}
+                  className={`w-full text-left rounded-2xl border px-4 py-3.5 text-sm flex items-center gap-3 transition-all cursor-pointer ${
+                    chosen
+                      ? "border-[#3185F6] bg-[#EAF3FF] font-semibold text-[#111B55]"
+                      : "border-[#E1E5F5] bg-white hover:bg-[#F5F6FF] text-[#111B55]"
+                  }`}
+                >
+                  <span
+                    className={`h-7 w-7 rounded-full flex items-center justify-center text-xs font-bold shrink-0 ${
+                      chosen ? "bg-[#3185F6] text-white" : "bg-[#F5F6FF] text-[#68739B]"
+                    }`}
+                  >
+                    {opt.key}
+                  </span>
+                  <span>{opt.label}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex items-center justify-between pt-4 border-t border-[#E1E5F5]">
+            <Button variant="outline" disabled={qIdx === 0} onClick={() => setQIdx((i) => Math.max(0, i - 1))}>
+              Previous
+            </Button>
+            <div className="flex items-center gap-2">
+              {qIdx < questions.length - 1 ? (
+                <Button onClick={() => setQIdx((i) => i + 1)}>Next Question</Button>
+              ) : (
+                <Button loading={submitting} onClick={handleSubmit}>
+                  Submit &amp; Grade
+                </Button>
+              )}
+            </div>
+          </div>
+        </Card>
+      </PageWrapper>
+    );
+  }
+
+  const activeCategoryObj = config?.categories.find((c) => c.name === category);
+  const topicOptions = [
+    { value: "", label: "All Topics in Category" },
+    ...(activeCategoryObj?.topics || []).map((t) => ({ value: t.name, label: t.name })),
+  ];
+
+  const historyCols: ColumnDef<AptitudeAnalytics["recentTests"][number]>[] = [
     {
-      name: "Quantitative Aptitude",
-      topics: "Percentages, Time & Work, Probability, Ratios, Permutations",
-      accuracy: pillars.aptitude || 64,
-      icon: Calculator,
-      bg: "bg-[#EFF6FF] text-[#2563EB]",
+      key: "name",
+      header: "Assessment",
+      render: (r) => <span className="font-bold text-[#111B55]">{r.name}</span>,
     },
     {
-      name: "Logical Reasoning",
-      topics: "Syllogisms, Seating Arrangement, Coding-Decoding, Blood Relations",
-      accuracy: pillars.aptitude || 72,
-      icon: Brain,
-      bg: "bg-[#F3EAFF] text-[#7C3AED]",
+      key: "questions",
+      header: "Result",
+      align: "center",
+      render: (r) => <span className="text-xs text-[#68739B] tabular-nums">{r.correct}/{r.questions}</span>,
     },
     {
-      name: "Verbal Ability",
-      topics: "Reading Comprehension, Error Spotting, Idioms, Sentence Correction",
-      accuracy: pillars.aptitude || 78,
-      icon: GraduationCap,
-      bg: "bg-[#ECFDF5] text-[#059669]",
+      key: "score",
+      header: "Score",
+      align: "right",
+      render: (r) => <Badge tone={r.score >= 75 ? "success" : "blue"}>{r.score}%</Badge>,
+    },
+    {
+      key: "created_at",
+      header: "Date",
+      align: "right",
+      render: (r) => <span className="text-xs text-[#68739B]">{new Date(r.created_at).toLocaleDateString()}</span>,
     },
   ];
 
   return (
     <PageWrapper
-      breadcrumbs={[
-        { label: "Career Development", href: "/career-score" },
-        { label: "Aptitude Practice" },
-      ]}
-      title={
-        <span className="inline-flex items-center gap-2.5">
-          <GraduationCap className="h-7 w-7 text-[#3B82F6]" />
-          <span>Aptitude Practice</span>
-        </span>
-      }
-      subtitle="Timed Quantitative, Logical Reasoning, and Verbal Ability tests with instant explanations."
+      title="Aptitude & Placement Drills"
+      subtitle="Build speed and accuracy across Quantitative Aptitude, Logical Reasoning, and Verbal Ability."
+      icon={<Brain className="h-5 w-5" />}
       actions={
-        <Button variant="gradient" onClick={startPractice}>
-          <Play className="h-4 w-4 fill-current" />
-          <span>Start Quick Practice</span>
-        </Button>
+        <Tabs
+          tabs={[
+            { id: "practice", label: "Practice Setup" },
+            { id: "analytics", label: "Analytics & History" },
+          ]}
+          activeId={tab}
+          onChange={setTab}
+        />
       }
     >
-      {/* Top KPI Row */}
-      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="cs-spotlight-card relative overflow-hidden p-5 text-white">
-          <RisingBarsWatermark light className="absolute right-2 bottom-1 h-20 w-24" />
-          <p className="relative z-10 text-xs font-bold text-white/85">Aptitude Pillar</p>
-          <p className="cs-tabular relative z-10 mt-2 text-[32px] font-extrabold leading-none">
-            {pillars.aptitude}%
-          </p>
-          <p className="relative z-10 mt-1 text-[11px] font-semibold text-white/80">
-            16.7% CareerScore™ weight
-          </p>
-        </div>
-
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-bold text-[#5B6488]">Topic Banks</p>
-          <p className="cs-tabular mt-2 text-[28px] font-extrabold text-[#11183F] leading-none">
-            92
-          </p>
-          <p className="mt-1 text-[11px] font-semibold text-[#4F46E5]">Basic → Advanced sets</p>
-        </div>
-
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-bold text-[#5B6488]">Avg Speed</p>
-          <p className="cs-tabular mt-2 text-[28px] font-extrabold text-[#11183F] leading-none">
-            38s
-          </p>
-          <p className="mt-1 text-[11px] font-semibold text-[#059669]">Per question target</p>
-        </div>
-
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-bold text-[#5B6488]">Placement Readiness</p>
-          <p className="mt-2 text-[20px] font-extrabold text-[#11183F]">Ready to Drill</p>
-          <p className="mt-1 text-[11px] font-semibold text-[#6D28D9]">Mixed &amp; topic modes</p>
-        </div>
+      {/* KPI Strip */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <StatisticCard label="Tests Completed" value={analytics?.completedTests ?? 0} subtext="Server-graded sprints" icon={<Target className="h-5 w-5" />} tone="blue" />
+        <StatisticCard label="Average Accuracy" value={`${analytics?.accuracy ?? 0}%`} subtext="Attempted questions" icon={<TrendingUp className="h-5 w-5" />} tone="purple" />
+        <StatisticCard label="Best Score" value={`${analytics?.bestScore ?? 0}%`} subtext="Personal record" icon={<Award className="h-5 w-5" />} tone="success" />
+        <StatisticCard label="Pace Rating" value={analytics?.speedMetrics?.paceRating ?? "Optimal"} subtext={`${analytics?.speedMetrics?.avgSecondsPerQuestion ?? 0}s / question`} icon={<Clock className="h-5 w-5" />} tone="pink" />
       </div>
 
-      {/* Interactive Drill Runner OR Category Explorer */}
-      {inTest ? (
-        <section className="cs-frosted-card p-6 max-w-2xl mx-auto">
-          {finished ? (
-            <div className="text-center py-4 space-y-4">
-              <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#E6F9F0] text-[#059669]">
-                <CheckCircle2 className="h-7 w-7" />
+      {result && (
+        <Card tint="lavender" padding="md" className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="flex items-center gap-3">
+              <div className="h-12 w-12 rounded-2xl bg-brand-gradient text-white flex items-center justify-center">
+                <Sparkles className="h-6 w-6" />
               </div>
-              <h2 className="text-2xl font-extrabold text-[#11183F]">
-                Score: {Math.round((correct / APTITUDE_QUESTIONS.length) * 100)}%
-              </h2>
-              <p className="text-xs font-medium text-[#5B6488]">
-                {correct} of {APTITUDE_QUESTIONS.length} answers correct. Your Aptitude pillar on
-                CareerScore™ is now updated!
-              </p>
-              <div className="flex justify-center gap-3">
-                <Button variant="secondary" onClick={() => setInTest(false)}>
-                  Back to Topics
-                </Button>
-                <Button variant="gradient" onClick={startPractice}>
-                  Try Another Set
-                </Button>
+              <div>
+                <h2 className="text-lg font-extrabold text-[#111B55]">
+                  Latest Sprint Score: {result.score}% ({result.correct}/{result.totalQuestions} correct)
+                </h2>
+                <p className="text-xs text-[#68739B]">
+                  Accuracy {result.accuracy}% · +{result.xpEarned} XP awarded
+                </p>
               </div>
             </div>
-          ) : (
-            <div className="space-y-4">
-              <div className="flex items-center justify-between text-xs font-bold">
-                <span className="rounded-full bg-[#F3EEFF] px-3 py-1 text-[#6D28D9]">
-                  {APTITUDE_QUESTIONS[idx].category} · Q{idx + 1}/{APTITUDE_QUESTIONS.length}
-                </span>
-                <span className="inline-flex items-center gap-1 text-[#5B6488]">
-                  <Clock className="h-3.5 w-3.5" /> Timed Mode
-                </span>
-              </div>
-
-              <h2 className="text-base font-extrabold text-[#11183F]">
-                {APTITUDE_QUESTIONS[idx].q}
-              </h2>
-
-              <div className="space-y-2">
-                {APTITUDE_QUESTIONS[idx].options.map((opt, optIdx) => (
-                  <button
-                    key={opt}
-                    type="button"
-                    onClick={() => setSelected(optIdx)}
-                    className={cn(
-                      "w-full rounded-2xl border px-4 py-3 text-left text-xs font-bold transition",
-                      selected === optIdx
-                        ? "border-[#6366F1] bg-[#EEF2FF] text-[#4F46E5]"
-                        : "border-[#E4E9F7] bg-white text-[#11183F] hover:border-[#C7D4FF]",
-                    )}
-                  >
-                    {opt}
-                  </button>
-                ))}
-              </div>
-
-              {selected !== null && (
-                <div className="rounded-2xl border border-[#DDD0FF] bg-[#F6F2FF] p-3 text-xs font-medium text-[#4B5578]">
-                  <strong className="text-[#4F46E5]">Solution tip: </strong>
-                  {APTITUDE_QUESTIONS[idx].explanation}
-                </div>
-              )}
-
-              <div className="flex justify-between pt-2">
-                <Button variant="secondary" size="sm" onClick={() => setInTest(false)}>
-                  Exit
-                </Button>
-                <Button
-                  variant="gradient"
-                  size="sm"
-                  disabled={selected === null}
-                  onClick={handleNext}
-                >
-                  <span>{idx + 1 === APTITUDE_QUESTIONS.length ? "Submit Test" : "Next Question"}</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Button>
-              </div>
-            </div>
-          )}
-        </section>
-      ) : (
-        <>
-          <div className="inline-flex rounded-full border border-white/95 bg-white/88 p-1 shadow-xs">
-            {(["All", "Quantitative", "Logical", "Verbal"] as const).map((cat) => (
-              <button
-                key={cat}
-                type="button"
-                onClick={() => setCategory(cat)}
-                className={cn(
-                  "rounded-full px-4 py-1.5 text-xs font-bold transition",
-                  category === cat
-                    ? "bg-gradient-to-r from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white"
-                    : "text-[#4B5578] hover:text-[#11183F]",
-                )}
-              >
-                {cat}
-              </button>
-            ))}
+            <Button size="sm" variant="outline" onClick={() => setResult(null)}>
+              Dismiss
+            </Button>
           </div>
-
-          <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-            {categories
-              .filter((c) => category === "All" || c.name.startsWith(category))
-              .map((cat) => (
-                <div key={cat.name} className="cs-frosted-card flex flex-col justify-between p-5">
-                  <div>
-                    <span className={cn("inline-flex h-11 w-11 items-center justify-center rounded-2xl", cat.bg)}>
-                      <cat.icon className="h-5 w-5" />
-                    </span>
-                    <h3 className="mt-3 text-[16px] font-extrabold text-[#11183F]">{cat.name}</h3>
-                    <p className="mt-1 text-xs font-medium leading-relaxed text-[#5B6488]">
-                      {cat.topics}
-                    </p>
+          {result.questionResults && result.questionResults.length > 0 && (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
+              {result.questionResults.slice(0, 4).map((qr) => (
+                <div key={qr.id} className="rounded-xl border border-[#E1E5F5] bg-white p-3.5 text-xs space-y-1">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-bold text-[#111B55] line-clamp-1">{qr.question}</span>
+                    {qr.isCorrect ? (
+                      <CheckCircle2 className="h-4 w-4 text-[#16B981] shrink-0" />
+                    ) : (
+                      <XCircle className="h-4 w-4 text-[#EF476F] shrink-0" />
+                    )}
                   </div>
-                  <Button variant="gradient" size="sm" className="mt-5 w-full" onClick={startPractice}>
-                    <Sparkles className="h-3.5 w-3.5" />
-                    <span>Launch Practice Set</span>
-                  </Button>
+                  <p className="text-[#68739B]">
+                    Your answer: <span className="font-semibold text-[#111B55]">{qr.selectedAnswer || "Skipped"}</span> · Correct:{" "}
+                    <span className="font-semibold text-[#16B981]">{qr.correctAnswer}</span>
+                  </p>
                 </div>
               ))}
-          </div>
-        </>
+            </div>
+          )}
+        </Card>
+      )}
+
+      {tab === "practice" ? (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <Card className="lg:col-span-7 space-y-5" padding="md">
+            <CardHeader
+              title="Configure Your Aptitude Sprint"
+              subtitle="Choose Mixed Placement Simulation (50 questions) or Focused Topic Drill (30 questions)."
+            />
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button
+                type="button"
+                onClick={() => setMode("MIXED")}
+                className={`rounded-2xl border p-4 text-left transition-all cursor-pointer ${
+                  mode === "MIXED"
+                    ? "border-[#3185F6] bg-[#EAF3FF]/75"
+                    : "border-[#E1E5F5] bg-white hover:bg-[#F5F6FF]"
+                }`}
+              >
+                <Badge tone="blue">50 Questions</Badge>
+                <p className="text-sm font-extrabold text-[#111B55] mt-2">Mixed Placement Mode</p>
+                <p className="text-xs text-[#68739B] mt-1">Balanced Quant + Logical + Verbal simulation</p>
+              </button>
+              <button
+                type="button"
+                onClick={() => setMode("INDIVIDUAL")}
+                className={`rounded-2xl border p-4 text-left transition-all cursor-pointer ${
+                  mode === "INDIVIDUAL"
+                    ? "border-[#7138E8] bg-[#F0EBFF]/75"
+                    : "border-[#E1E5F5] bg-white hover:bg-[#F5F6FF]"
+                }`}
+              >
+                <Badge tone="purple">30 Questions</Badge>
+                <p className="text-sm font-extrabold text-[#111B55] mt-2">Individual Topic Mode</p>
+                <p className="text-xs text-[#68739B] mt-1">Target one category or weak subtopic</p>
+              </button>
+            </div>
+
+            {mode === "INDIVIDUAL" && (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <Dropdown
+                  label="Category"
+                  value={category}
+                  onChange={(v) => {
+                    setCategory(v);
+                    setSelectedTopic("");
+                  }}
+                  options={(config?.categories || []).map((c) => ({ value: c.name, label: c.name }))}
+                />
+                <Dropdown
+                  label="Topic"
+                  value={selectedTopic}
+                  onChange={setSelectedTopic}
+                  options={topicOptions}
+                />
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <Dropdown
+                label="Difficulty"
+                value={difficulty}
+                onChange={setDifficulty}
+                options={[
+                  { value: "easy", label: "Easy" },
+                  { value: "medium", label: "Medium" },
+                  { value: "hard", label: "Hard" },
+                  { value: "mixed", label: "Mixed" },
+                ]}
+              />
+              <Dropdown
+                label="Timer Pace"
+                value={timeMode}
+                onChange={(v) => setTimeMode(v as "untimed" | "s30" | "s60")}
+                options={[
+                  { value: "untimed", label: "Untimed Practice" },
+                  { value: "s60", label: "60s / question" },
+                  { value: "s30", label: "30s / question (Speed)" },
+                ]}
+              />
+            </div>
+
+            <Button size="lg" loading={starting} onClick={handleStart}>
+              <Play className="h-4 w-4" />
+              <span>Start {mode === "MIXED" ? "50-Question" : "30-Question"} Sprint</span>
+            </Button>
+          </Card>
+
+          <Card className="lg:col-span-5 space-y-4" padding="md">
+            <CardHeader title="Category Mastery" subtitle="Accuracy across your completed aptitude domains" />
+            <div className="space-y-4">
+              {(analytics?.categoryBreakdown || []).map((cat) => (
+                <div key={cat.category} className="space-y-1.5">
+                  <div className="flex items-center justify-between text-xs sm:text-sm">
+                    <span className="font-bold text-[#111B55]">{cat.category}</span>
+                    <span className="font-extrabold text-[#3185F6] tabular-nums">{cat.accuracy}%</span>
+                  </div>
+                  <LinearProgress value={cat.accuracy} />
+                  <p className="text-[11px] text-[#68739B]">{cat.questions} questions graded</p>
+                </div>
+              ))}
+            </div>
+          </Card>
+        </div>
+      ) : (
+        <Card padding="md">
+          <CardHeader title="Recent Aptitude Attempts" subtitle="Server-graded assessment log" />
+          <DataTable
+            columns={historyCols}
+            rows={analytics?.recentTests || []}
+            keyExtractor={(r) => r.id}
+            emptyMessage="Complete an aptitude sprint to view your attempt history."
+          />
+        </Card>
       )}
     </PageWrapper>
   );
 }
+
+export default AptitudePage;

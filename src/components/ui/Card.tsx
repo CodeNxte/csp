@@ -1,86 +1,42 @@
-"use client";
-import type { HTMLAttributes, ReactNode } from "react";
+import React from "react";
 import { cn } from "@/lib/cn";
 
-export type CardShadow = "card" | "elevated" | "none";
-
-export type CardVariant =
-  | "standard"
-  | "feature"
-  | "ai"
-  | "analytics"
-  | "course"
-  | "progress"
-  | "achievement"
-  | "featured"
-  | "interactive"
-  | "stat";
-
-export interface CardProps extends HTMLAttributes<HTMLDivElement> {
-  children?: ReactNode;
-  className?: string;
-  variant?: CardVariant;
-  /** Lift the card on hover. */
-  hover?: boolean;
-  /** Apply the subtle frosted treatment for floating AI panels. */
-  glass?: boolean;
-  /** Tint the surface with a subtle brand gradient. */
-  gradient?: boolean;
-  padding?: boolean;
-  shadow?: CardShadow;
+export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
+  padding?: "none" | "sm" | "md" | "lg";
+  interactive?: boolean;
+  tint?: "white" | "lavender" | "blue" | "pink";
 }
 
-export interface CardSectionProps {
-  children?: ReactNode;
-  className?: string;
-}
-
-const shadowStyles: Record<CardShadow, string> = {
-  card: "shadow-[0_8px_30px_rgba(99,102,241,0.06)]",
-  elevated: "shadow-[0_12px_32px_rgba(99,102,241,0.12)]",
-  none: "",
+const PADDING: Record<NonNullable<CardProps["padding"]>, string> = {
+  none: "p-0",
+  sm: "p-4",
+  md: "p-5 sm:p-6",
+  lg: "p-6 sm:p-8",
 };
 
-const variantStyles: Record<CardVariant, string> = {
-  standard: "bg-white/90 backdrop-blur-md border border-indigo-100/80 rounded-[20px] hover:border-indigo-200",
-  feature:
-    "bg-white/90 backdrop-blur-md border border-indigo-100/80 rounded-[20px] hover:border-indigo-200 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgba(99,102,241,0.10)]",
-  ai: "bg-gradient-to-br from-indigo-50/90 via-purple-50/75 to-white/90 backdrop-blur-md border border-indigo-100/80 rounded-[20px] hover:border-indigo-200",
-  analytics: "bg-white/90 backdrop-blur-md border border-indigo-100/80 rounded-[20px] hover:border-indigo-200",
-  course:
-    "bg-white/90 backdrop-blur-md border border-indigo-100/80 rounded-2xl hover:border-indigo-200 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgba(99,102,241,0.10)]",
-  progress:
-    "bg-gradient-to-br from-indigo-50/90 via-purple-50/75 to-white/90 backdrop-blur-md border border-indigo-100/80 rounded-[20px] hover:border-[#2563EB]",
-  achievement:
-    "bg-white/90 backdrop-blur-md border border-indigo-100/80 rounded-2xl hover:border-[#8B5CF6] hover:shadow-[0_12px_32px_rgba(99,102,241,0.10)]",
-  featured:
-    "bg-gradient-to-br from-[#2563EB] via-[#6D28D9] to-[#C026D3] border border-transparent text-white rounded-[20px] shadow-[0_10px_28px_rgba(109,40,217,0.24)]",
-  interactive:
-    "bg-white/90 backdrop-blur-md border border-indigo-100/80 rounded-2xl cursor-pointer hover:-translate-y-0.5 hover:border-[#2563EB] hover:shadow-[0_12px_32px_rgba(99,102,241,0.10)]",
-  stat: "bg-white/90 backdrop-blur-md border border-indigo-100/80 rounded-2xl hover:border-indigo-200",
+const TINTS: Record<NonNullable<CardProps["tint"]>, string> = {
+  white: "bg-white border-[#E1E5F5]",
+  lavender: "bg-[#F0EBFF]/75 border-[#7138E8]/15",
+  blue: "bg-[#EAF3FF]/80 border-[#3185F6]/15",
+  pink: "bg-[#FBEAFF]/75 border-[#D94FEA]/15",
 };
 
 export function Card({
-  children,
   className,
-  variant = "standard",
-  hover = false,
-  glass = false,
-  gradient = false,
-  padding = true,
-  shadow = "card",
+  padding = "md",
+  interactive = false,
+  tint = "white",
+  children,
   ...props
 }: CardProps) {
   return (
     <div
       className={cn(
-        "transition-all duration-200",
-        variantStyles[variant] ?? variantStyles.standard,
-        variant !== "featured" && (shadowStyles[shadow] ?? shadowStyles.card),
-        padding && (variant === "stat" ? "p-4 sm:p-5" : "p-5 sm:p-6"),
-        gradient && variant !== "featured" && "bg-gradient-to-br from-[#EFF6FF]/70 via-white to-[#F5F0FF]/70",
-        hover && "hover:-translate-y-0.5 hover:border-[#C7D9FF] hover:shadow-card-hover",
-        glass && "bg-white/85 backdrop-blur-md",
+        "rounded-[18px] border shadow-card",
+        TINTS[tint],
+        PADDING[padding],
+        interactive &&
+          "transition-all duration-200 hover:-translate-y-0.5 hover:border-[#3185F6]/45 hover:shadow-card-hover",
         className,
       )}
       {...props}
@@ -90,22 +46,37 @@ export function Card({
   );
 }
 
-export function CardHeader({ children, className }: CardSectionProps) {
-  return <div className={cn("mb-4", className)}>{children}</div>;
-}
-
-export function CardTitle({ children, className }: CardSectionProps) {
-  return <h3 className={cn("text-lg font-bold tracking-tight text-[#11183F]", className)}>{children}</h3>;
-}
-
-export function CardDescription({ children, className }: CardSectionProps) {
-  return <p className={cn("mt-1 text-sm text-[#64748B]", className)}>{children}</p>;
-}
-
-export function CardContent({ children, className }: CardSectionProps) {
-  return <div className={cn("", className)}>{children}</div>;
-}
-
-export function CardFooter({ children, className }: CardSectionProps) {
-  return <div className={cn("mt-4 pt-4 border-t border-[#E2E8F0]", className)}>{children}</div>;
+export function CardHeader({
+  title,
+  subtitle,
+  action,
+  icon,
+  className,
+}: {
+  title: string;
+  subtitle?: string;
+  action?: React.ReactNode;
+  icon?: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <div className={cn("flex flex-wrap items-start justify-between gap-3 mb-4", className)}>
+      <div className="flex items-start gap-3 min-w-0">
+        {icon && (
+          <div className="h-10 w-10 rounded-xl bg-[#EAF3FF] text-[#3185F6] flex items-center justify-center shrink-0">
+            {icon}
+          </div>
+        )}
+        <div className="min-w-0">
+          <h2 className="text-base sm:text-lg font-bold text-[#111B55] tracking-tight truncate">
+            {title}
+          </h2>
+          {subtitle && (
+            <p className="text-xs sm:text-sm text-[#68739B] mt-0.5 line-clamp-2">{subtitle}</p>
+          )}
+        </div>
+      </div>
+      {action && <div className="shrink-0">{action}</div>}
+    </div>
+  );
 }

@@ -1,270 +1,256 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
-  Flame,
-  Calendar,
   CheckCircle2,
+  Flame,
   Lock,
+  Play,
   Sparkles,
-  Award,
-  ArrowRight,
+  Trophy,
+  Zap,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
+import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
-import { TrophyScrollArtwork } from "@/components/ui/ReferenceIllustrations";
-import { useWorkspaceStore } from "@/stores/workspace-store";
-import { cn } from "@/lib/cn";
+import { Badge } from "@/components/ui/Badge";
+import { Input } from "@/components/ui/Input";
+import { StatisticCard } from "@/components/ui/StatisticCard";
+import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
+import { apiFetch } from "@/lib/http";
 
-interface ChallengeDay {
+interface DayDef {
   day: number;
+  title: string;
   topic: string;
-  pillar: "Skill" | "Aptitude" | "Resume" | "Communication";
-  question: string;
-  options: string[];
-  correctIdx: number;
-  explanation: string;
+  difficulty: string;
+  description: string;
+  instructions?: string;
+  xpReward: number;
 }
 
-const CHALLENGE_POOL: ChallengeDay[] = Array.from({ length: 30 }, (_, idx) => {
-  const templates = [
-    {
-      topic: "React Rendering & Keys",
-      pillar: "Skill" as const,
-      question: "Why should stable unique IDs be used instead of array indices as React keys in sortable lists?",
-      options: [
-        "Array indices prevent CSS transitions from compiling",
-        "Unstable index keys cause state/DOM mismatch when items reorder or delete",
-        "React throws a hard syntax error on numeric keys",
-        "Unique IDs reduce bundle size by 40%",
-      ],
-      correctIdx: 1,
-      explanation: "React reconciles list elements by key; index keys tie component state to position instead of data identity.",
-    },
-    {
-      topic: "Quantitative Ratio Sprint",
-      pillar: "Aptitude" as const,
-      question: "An API serves 1,200 requests/min. After caching, throughput increases by 35%. What is the new rate?",
-      options: ["1,520 req/min", "1,620 req/min", "1,680 req/min", "1,740 req/min"],
-      correctIdx: 1,
-      explanation: "1,200 × 1.35 = 1,620 requests per minute.",
-    },
-    {
-      topic: "ATS Bullet Impact Framing",
-      pillar: "Resume" as const,
-      question: "Which resume bullet scores highest with both ATS parsers and hiring managers?",
-      options: [
-        "Worked on backend APIs and fixed bugs for the team",
-        "Responsible for database queries and frontend components",
-        "Cut PostgreSQL p95 query latency by 48% via composite indexing, serving 45k daily users",
-        "Helped optimize code performance using modern frameworks",
-      ],
-      correctIdx: 2,
-      explanation: "Action verb + specific technology + quantified measurable outcome maximizes ATS & recruiter signal.",
-    },
-    {
-      topic: "STAR Conciseness",
-      pillar: "Communication" as const,
-      question: "In a 90-second behavioral answer, which STAR phase should receive the largest share of speaking time?",
-      options: ["Situation (60%)", "Task (50%)", "Action (50–55%)", "Result (5%)"],
-      correctIdx: 2,
-      explanation: "Interviewers evaluate your personal engineering decisions and execution—spend half your time on Action.",
-    },
-  ];
-  const tpl = templates[idx % templates.length];
-  return {
-    day: idx + 1,
-    ...tpl,
-  };
-});
+interface ChallengeStatus {
+  currentDay: number;
+  completedDays: number[];
+  totalDays: number;
+  streak: number;
+  dayDefinition: DayDef;
+  stats?: { totalXp: number; completedCount: number };
+}
+
+interface WinnerRow {
+  day: number;
+  name: string;
+  username?: string;
+  timeTakenSeconds?: number;
+  xpEarned?: number;
+}
 
 export function DailyChallengeContainer() {
-  const { user, completedChallenges, completeDailyChallenge } = useWorkspaceStore();
-  const unlockedMaxDay = Math.min(30, Math.max(4, completedChallenges.length + 1));
-  const [selectedDay, setSelectedDay] = useState<number>(unlockedMaxDay);
-  const [selectedOption, setSelectedOption] = useState<number | null>(null);
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<ChallengeStatus | null>(null);
+  const [winners, setWinners] = useState<WinnerRow[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [selectedDay, setSelectedDay] = useState<number>(1);
+  const [startedAt, setStartedAt] = useState<number | null>(null);
+  const [solutionText, setSolutionText] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
-  const activeChallenge = CHALLENGE_POOL[selectedDay - 1] ?? CHALLENGE_POOL[0];
-  const isCompleted = completedChallenges.includes(selectedDay);
-
-  const handleSubmit = () => {
-    if (selectedOption === null) {
-      toast.error("Choose an answer before submitting.");
-      return;
-    }
-    setSubmitted(true);
-    if (selectedOption === activeChallenge.correctIdx) {
-      completeDailyChallenge(selectedDay);
-      toast.success(`Day ${selectedDay} cleared! +75 XP & streak boosted.`);
-    } else {
-      toast("Review the explanation and retry to claim your +75 XP!", { icon: "💡" });
+  const loadDay = async (day?: number) => {
+    try {
+      const qs = day ? `?day=${day}` : "";
+      const [st, win] = await Promise.all([
+        apiFetch<ChallengeStatus>(`/api/daily-challenge/status${qs}`),
+        apiFetch<{ winners?: WinnerRow[] }>("/api/daily-challenge/winners").catch(() => ({ winners: [] })),
+      ]);
+      setStatus(st);
+      setSelectedDay(day || st.currentDay || 1);
+      setWinners(win.winners || []);
+    } catch {
+      toast.error("Could not load Daily Challenge.");
+    } finally {
+      setLoading(false);
     }
   };
+
+  useEffect(() => {
+    queueMicrotask(() => {
+      void loadDay();
+    });
+  }, []);
+
+  const handleStart = async () => {
+    try {
+      await apiFetch("/api/daily-challenge/start", {
+        method: "POST",
+        body: JSON.stringify({ day: selectedDay }),
+      });
+      setStartedAt(Date.now());
+      toast.success(`Day ${selectedDay} challenge unlocked!`);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not start challenge.");
+    }
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!solutionText.trim()) return;
+    setSubmitting(true);
+    try {
+      const sec = startedAt ? Math.max(5, Math.round((Date.now() - startedAt) / 1000)) : 45;
+      const res = await apiFetch<{ correct?: boolean; xpEarned?: number; message?: string }>(
+        "/api/daily-challenge/submit",
+        {
+          method: "POST",
+          body: JSON.stringify({
+            day: selectedDay,
+            solutionText: solutionText.trim(),
+            timeTakenSeconds: sec,
+          }),
+        },
+      );
+      toast.success(res.message || `Challenge solved! +${res.xpEarned ?? 60} XP`);
+      setSolutionText("");
+      setStartedAt(null);
+      await loadDay(selectedDay);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Check your answer and try again.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  if (loading || !status) {
+    return (
+      <PageWrapper title="Daily Challenge" subtitle="Loading 30-day momentum sprint...">
+        <LoadingSkeleton className="h-72" />
+      </PageWrapper>
+    );
+  }
+
+  const completedSet = new Set(status.completedDays || []);
+  const isCompleted = completedSet.has(selectedDay);
+  const def = status.dayDefinition;
 
   return (
     <PageWrapper
-      breadcrumbs={[
-        { label: "AI Learning", href: "/mentor" },
-        { label: "Career Insights & Daily Challenge" },
-      ]}
-      icon={
-        <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-[#F59E0B] via-[#EC4899] to-[#8B5CF6] text-white shadow-md">
-          <Flame className="h-5 w-5" />
-        </div>
-      }
-      title="30-Day Daily Challenge"
-      subtitle="Build unstoppable career consistency—complete one calibrated challenge per day to unlock sequential milestones."
-      headerArtwork={<TrophyScrollArtwork className="h-[108px] w-[160px]" />}
+      title="Daily Challenge"
+      subtitle="Solve one logic or analytical puzzle per day across the 30-day momentum cycle."
+      icon={<Zap className="h-5 w-5" />}
     >
-      {/* Top KPI Strip */}
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <div className="rounded-[20px] bg-gradient-to-br from-[#3B82F6] via-[#6366F1] to-[#C026D3] p-5 text-white shadow-[0_12px_28px_rgba(99,102,241,0.22)]">
-          <p className="text-xs font-semibold text-white/85">Active Streak</p>
-          <p className="cs-tabular mt-1.5 text-3xl font-extrabold">{user.streakDays} Days</p>
-          <p className="mt-1 text-xs text-white/80">+75 XP per daily clear</p>
-        </div>
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-semibold text-[#6B7599]">Cycle Completion</p>
-          <p className="cs-tabular mt-1.5 text-2xl font-extrabold text-[#11183F]">
-            {completedChallenges.length} / 30 Days
-          </p>
-          <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-[#E8EDFF]">
-            <div
-              className="cs-progress-bar h-full rounded-full"
-              style={{ width: `${Math.round((completedChallenges.length / 30) * 100)}%` }}
-            />
-          </div>
-        </div>
-        <div className="cs-frosted-card p-5">
-          <p className="text-xs font-semibold text-[#6B7599]">Next Unlocked Day</p>
-          <p className="cs-tabular mt-1.5 text-2xl font-extrabold text-[#11183F]">Day {unlockedMaxDay}</p>
-          <p className="mt-1 text-xs font-semibold text-[#5B4CE6]">Sequential 30-day cycle</p>
-        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <StatisticCard label="Active Day" value={`Day ${status.currentDay} / 30`} subtext="Sequential unlock" icon={<Sparkles className="h-5 w-5" />} tone="blue" />
+        <StatisticCard label="Completed Days" value={status.completedDays?.length ?? 0} subtext="30-day cycle progress" icon={<CheckCircle2 className="h-5 w-5" />} tone="success" />
+        <StatisticCard label="Challenge Streak" value={`${status.streak ?? 0} Days`} subtext="Daily consistency bonus" icon={<Flame className="h-5 w-5" />} tone="pink" />
       </div>
 
-      {/* Main Split: Active Challenge + 30-Day Grid */}
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
-        <div className="cs-frosted-card space-y-5 p-6 lg:col-span-7">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        {/* Active Day Workspace */}
+        <Card className="lg:col-span-7 space-y-5" padding="lg">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EEF2FF] px-3 py-1 text-xs font-bold text-[#4F46E5]">
-              <Sparkles className="h-3.5 w-3.5" />
-              Day {activeChallenge.day} · {activeChallenge.pillar} Pillar
-            </span>
-            {isCompleted && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#DCFCE7] px-3 py-1 text-xs font-bold text-[#15803D]">
-                <CheckCircle2 className="h-3.5 w-3.5" />
-                Completed
-              </span>
-            )}
+            <div className="flex items-center gap-2">
+              <Badge tone="blue">Day {def?.day ?? selectedDay}</Badge>
+              <Badge tone="purple">{def?.topic || "Logic"}</Badge>
+              <Badge tone="pink">+{def?.xpReward ?? 100} XP</Badge>
+            </div>
+            {isCompleted && <Badge tone="success">Solved</Badge>}
           </div>
 
           <div>
-            <p className="text-xs font-semibold text-[#6B7599]">{activeChallenge.topic}</p>
-            <h2 className="mt-1 text-lg font-extrabold leading-snug text-[#11183F]">
-              {activeChallenge.question}
-            </h2>
+            <h2 className="text-xl font-extrabold text-[#111B55]">{def?.title || `Day ${selectedDay} Puzzle`}</h2>
+            <p className="text-sm text-[#68739B] mt-2 leading-relaxed">{def?.description}</p>
+            {def?.instructions && (
+              <p className="text-xs text-[#68739B] mt-2 rounded-xl bg-[#F5F6FF] border border-[#E1E5F5] p-3">
+                {def.instructions}
+              </p>
+            )}
           </div>
 
-          <div className="space-y-2.5">
-            {activeChallenge.options.map((opt, idx) => {
-              const chosen = selectedOption === idx;
-              const showRight = submitted && idx === activeChallenge.correctIdx;
-              const showWrong = submitted && chosen && idx !== activeChallenge.correctIdx;
-              return (
-                <button
-                  key={opt}
-                  type="button"
-                  onClick={() => {
-                    setSelectedOption(idx);
-                    setSubmitted(false);
-                  }}
-                  className={cn(
-                    "flex w-full items-center gap-3 rounded-2xl border p-3.5 text-left text-sm font-medium transition",
-                    showRight
-                      ? "border-[#22C55E] bg-[#F0FDF4] text-[#14532D]"
-                      : showWrong
-                        ? "border-[#F43F5E] bg-[#FFF1F2] text-[#881337]"
-                        : chosen
-                          ? "border-[#6366F1] bg-[#EEF2FF] text-[#11183F]"
-                          : "border-[#E4EAFF] bg-white text-[#4B5578] hover:border-[#A5B4FC]",
-                  )}
-                >
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#F4F6FF] text-xs font-bold text-[#4F46E5]">
-                    {String.fromCharCode(65 + idx)}
-                  </span>
-                  <span>{opt}</span>
-                </button>
-              );
-            })}
-          </div>
-
-          {submitted && (
-            <div className="rounded-2xl border border-[#DCE4FF] bg-[#F6F8FF] p-4 text-xs text-[#4B5578]">
-              <p className="font-bold text-[#11183F]">Key Takeaway</p>
-              <p className="mt-1 leading-relaxed">{activeChallenge.explanation}</p>
+          {isCompleted ? (
+            <div className="rounded-2xl border border-[#16B981]/25 bg-[#16B981]/10 p-4 flex items-center gap-3">
+              <CheckCircle2 className="h-5 w-5 text-[#16B981] shrink-0" />
+              <p className="text-sm font-semibold text-[#0F8C61]">
+                You already solved Day {selectedDay}! Advance to the next unlocked day or review recent winners.
+              </p>
             </div>
-          )}
-
-          <div className="flex items-center justify-between pt-1">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#5B4CE6]">
-              <Award className="h-4 w-4" />
-              Reward: +75 Verified XP
-            </span>
-            <Button variant="gradient" onClick={handleSubmit} iconRight={<ArrowRight className="h-4 w-4" />}>
-              Submit Answer
+          ) : !startedAt ? (
+            <Button onClick={handleStart}>
+              <Play className="h-4 w-4" />
+              <span>Start Day {selectedDay} Challenge</span>
             </Button>
-          </div>
-        </div>
+          ) : (
+            <form onSubmit={handleSubmit} className="space-y-4">
+              <Input
+                label="Your Answer"
+                placeholder="Type your final answer or concise reasoning..."
+                value={solutionText}
+                onChange={(e) => setSolutionText(e.target.value)}
+                required
+              />
+              <Button type="submit" loading={submitting}>
+                <span>Submit Solution</span>
+              </Button>
+            </form>
+          )}
+        </Card>
 
-        {/* 30-Day Sequential Grid */}
-        <div className="cs-frosted-card p-6 lg:col-span-5">
-          <div className="mb-4 flex items-center justify-between">
-            <div className="flex items-center gap-2 text-sm font-extrabold text-[#11183F]">
-              <Calendar className="h-4 w-4 text-[#5B4CE6]" />
-              30-Day Unlock Calendar
+        {/* 30-Day Grid & Recent Solvers */}
+        <div className="lg:col-span-5 space-y-6">
+          <Card padding="md">
+            <CardHeader title="30-Day Challenge Map" subtitle="Select any unlocked day" />
+            <div className="grid grid-cols-6 gap-2">
+              {Array.from({ length: 30 }, (_, i) => i + 1).map((d) => {
+                const done = completedSet.has(d);
+                const locked = d > status.currentDay && !done;
+                const active = d === selectedDay;
+                return (
+                  <button
+                    key={d}
+                    type="button"
+                    disabled={locked}
+                    onClick={() => {
+                      setStartedAt(null);
+                      loadDay(d);
+                    }}
+                    className={`h-10 rounded-xl text-xs font-bold flex items-center justify-center border transition-all cursor-pointer tabular-nums ${
+                      active
+                        ? "bg-brand-gradient text-white border-transparent shadow-sm"
+                        : done
+                          ? "bg-[#16B981]/12 text-[#0F8C61] border-[#16B981]/30"
+                          : locked
+                            ? "bg-[#F5F6FF] text-[#68739B]/50 border-[#E1E5F5] cursor-not-allowed"
+                            : "bg-white text-[#111B55] border-[#E1E5F5] hover:border-[#3185F6]"
+                    }`}
+                  >
+                    {locked ? <Lock className="h-3.5 w-3.5" /> : d}
+                  </button>
+                );
+              })}
             </div>
-            <span className="text-[11px] font-semibold text-[#6B7599]">Tap unlocked day</span>
-          </div>
-          <div className="grid grid-cols-5 gap-2">
-            {CHALLENGE_POOL.map((item) => {
-              const done = completedChallenges.includes(item.day);
-              const unlocked = item.day <= unlockedMaxDay;
-              const active = selectedDay === item.day;
-              return (
-                <button
-                  key={item.day}
-                  type="button"
-                  disabled={!unlocked}
-                  onClick={() => {
-                    setSelectedDay(item.day);
-                    setSelectedOption(null);
-                    setSubmitted(false);
-                  }}
-                  className={cn(
-                    "flex h-12 flex-col items-center justify-center rounded-xl border text-xs font-bold transition",
-                    active
-                      ? "border-transparent bg-gradient-to-br from-[#3B82F6] to-[#A855F7] text-white shadow-md"
-                      : done
-                        ? "border-[#BBF7D0] bg-[#F0FDF4] text-[#15803D]"
-                        : unlocked
-                          ? "border-[#DCE4FF] bg-white text-[#11183F] hover:border-[#818CF8]"
-                          : "border-[#E6ECFF] bg-[#F8FAFF] text-[#94A3B8]",
-                  )}
-                >
-                  <span>D{item.day}</span>
-                  {done ? (
-                    <CheckCircle2 className="mt-0.5 h-3 w-3" />
-                  ) : !unlocked ? (
-                    <Lock className="mt-0.5 h-3 w-3" />
-                  ) : null}
-                </button>
-              );
-            })}
-          </div>
+          </Card>
+
+          <Card padding="md">
+            <CardHeader title="Recent Daily Solvers" icon={<Trophy className="h-4 w-4" />} />
+            {winners.length === 0 ? (
+              <p className="text-xs text-[#68739B]">Be the first solver in today&apos;s cohort!</p>
+            ) : (
+              <div className="space-y-2">
+                {winners.slice(0, 5).map((w, idx) => (
+                  <div
+                    key={`${w.day}-${idx}`}
+                    className="flex items-center justify-between gap-2 rounded-xl bg-[#F5F6FF] px-3 py-2 text-xs"
+                  >
+                    <span className="font-bold text-[#111B55]">{w.name}</span>
+                    <Badge tone="blue">Day {w.day}</Badge>
+                  </div>
+                ))}
+              </div>
+            )}
+          </Card>
         </div>
       </div>
     </PageWrapper>
   );
 }
+
+export default DailyChallengeContainer;

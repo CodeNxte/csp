@@ -1,49 +1,45 @@
 import React from "react";
-import { Gauge, Target, FileCheck2, Video } from "lucide-react";
+import { FileCheck2, Gauge, Video } from "lucide-react";
 import { BENTO_CARD_CLASS } from "@/features/marketing/data/site";
 
 const STEPS = [
   {
-    step: "01",
-    icon: Target,
-    title: "Capture Your Baseline",
-    desc: "Pick your target role, run an ATS scan, or take a quick Skill Engine assessment to generate your initial CareerScore™.",
-  },
-  {
-    step: "02",
-    icon: Gauge,
-    title: "Close Highest-Leverage Gaps",
-    desc: "Follow your personalized 4-pillar diagnostic to tackle sequential Skill Engine stages and timed Aptitude & SQL drills.",
-  },
-  {
-    step: "03",
+    step: "Stage 01",
+    title: "Baseline Diagnostic",
+    detail: "Scan your resume against ATS rules, benchmark quantitative/logical aptitude, and establish your starting CareerScore.",
     icon: FileCheck2,
-    title: "Optimize Resume & Content",
-    desc: "Fix missing JD keywords in the live A4 Resume Builder and craft tailored outreach in AI Content Studio.",
   },
   {
-    step: "04",
+    step: "Stage 02",
+    title: "Targeted AI Drills",
+    detail: "Complete 30-mark Skill Engine assessments, Practice Speaking Mocks, and refine weak resume bullets inside the workbench.",
     icon: Video,
-    title: "Simulate Live Hiring Loops",
-    desc: "Run 15-minute AI Mock Interviews and Voice Practice sprints until your Communication pillar and CareerScore™ hit 85+.",
+  },
+  {
+    step: "Stage 03",
+    title: "Interview-Ready Telemetry",
+    detail: "Pass 50-mark Final Role Exams, rehearse live AI mock interviews, and share a verified CareerScore readiness card.",
+    icon: Gauge,
   },
 ];
 
 export function HowItWorks() {
   return (
-    <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
-      {STEPS.map((item) => {
-        const Icon = item.icon;
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      {STEPS.map((s) => {
+        const Icon = s.icon;
         return (
-          <div key={item.step} className={`${BENTO_CARD_CLASS} p-6`}>
-            <div className="flex items-center justify-between">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3B82F6] via-[#6366F1] to-[#A855F7] text-white shadow-sm">
+          <div key={s.step} className={BENTO_CARD_CLASS}>
+            <div className="flex items-center justify-between mb-4">
+              <span className="rounded-full bg-[#EAF3FF] px-3 py-1 text-xs font-bold text-[#3185F6]">
+                {s.step}
+              </span>
+              <div className="h-10 w-10 rounded-xl bg-[#F0EBFF] text-[#7138E8] flex items-center justify-center">
                 <Icon className="h-5 w-5" />
               </div>
-              <span className="cs-tabular text-xs font-extrabold text-[#5B4CE6]">STEP {item.step}</span>
             </div>
-            <h3 className="mt-4 text-base font-extrabold text-[#11183F]">{item.title}</h3>
-            <p className="mt-1.5 text-xs leading-relaxed text-[#4B5578]">{item.desc}</p>
+            <h3 className="text-lg font-extrabold text-[#111B55]">{s.title}</h3>
+            <p className="mt-2 text-sm text-[#68739B] leading-relaxed">{s.detail}</p>
           </div>
         );
       })}

@@ -1,185 +1,92 @@
 "use client";
 
-/**
- * CareerSphereAI — AI Voice Settings context.
- *
- * Holds the user's selected AI voice and Gemini Live routing preference:
- *  - "auto"    → Smart Auto-Routing (Recommended): each feature uses its own
- *                task-based [Primary, Fallback 1, Fallback 2] chain.
- *  - "manual"  → the user's preferred primary model, still with 2 automatic
- *                fallbacks behind the scenes. There is deliberately NO
- *                "custom model ID" option — only the curated, verified-alive models.
- *
- * Persistence: localStorage (works for every feature immediately) + best-effort
- * sync into the authenticated user's profile state so a fresh device restores
- * the same choices.
- */
+import React, { createContext, useContext, useState, useEffect, type ReactNode } from "react";
 
-import {
-  createContext,
-  useCallback,
-  useContext,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-  type ReactNode,
-} from "react";
-import {
-  DEFAULT_GEMINI_VOICE,
-  isGeminiVoiceName,
-  type GeminiLiveModelId,
-  type GeminiLiveTaskType,
-  type GeminiVoiceName,
-  resolveModelChain,
-} from "./models";
-import { geminiTtsPlayer } from "./gemini-tts-player";
+export type SphereVoice =
+  | "Aoede"
+  | "Kore"
+  | "Puck"
+  | "Charon"
+  | "Fenrir"
+  | "Leda"
+  | "Orus"
+  | "Zephyr";
 
-export type VoiceRoutingMode = "auto" | "manual";
+export const SPHERE_VOICES: { id: SphereVoice; tone: string; desc: string }[] = [
+  { id: "Aoede", tone: "Warm & Clear", desc: "Balanced conversational coach voice" },
+  { id: "Kore", tone: "Crisp & Structured", desc: "Ideal for technical interviews" },
+  { id: "Puck", tone: "Energetic & Fast", desc: "Great for speed drills and warmups" },
+  { id: "Charon", tone: "Calm & Deep", desc: "Executive presence for mock panels" },
+  { id: "Fenrir", tone: "Direct & Focused", desc: "Concise interview follow-ups" },
+  { id: "Leda", tone: "Gentle & Encouraging", desc: "Confidence-building speaking drills" },
+  { id: "Orus", tone: "Authoritative", desc: "Senior engineering & architecture rounds" },
+  { id: "Zephyr", tone: "Light & Natural", desc: "Everyday English fluency practice" },
+];
 
-export interface VoiceSettings {
-  voiceName: GeminiVoiceName;
-  routingMode: VoiceRoutingMode;
-  /** Only used when routingMode === "manual". */
-  preferredModel: GeminiLiveModelId | null;
+interface VoiceSettingsState {
+  voice: SphereVoice;
+  setVoice: (voice: SphereVoice) => void;
+  speechRate: number;
+  setSpeechRate: (rate: number) => void;
+  routingMode: "auto" | "browser" | "live";
+  setRoutingMode: (mode: "auto" | "browser" | "live") => void;
 }
 
-const DEFAULT_SETTINGS: VoiceSettings = {
-  voiceName: DEFAULT_GEMINI_VOICE,
-  routingMode: "auto",
-  preferredModel: null,
-};
+const VoiceSettingsContext = createContext<VoiceSettingsState | null>(null);
 
 const STORAGE_KEY = "careersphere.voice.settings.v1";
-/** Canonical plain-key voice choice (read by every Sphere voice feature). */
-export const SPHERE_VOICE_KEY = "sphere_selected_voice";
-
-export const DEFAULT_TASK_FOR_FEATURE: Record<string, GeminiLiveTaskType> = {
-  live_speaking: "VOICE_PRACTICE",
-  interview: "INTERVIEW_SESSION",
-  coaching: "CAREER_COACHING",
-  drills: "HIGH_STABILITY",
-  oneshot_tts: "HIGH_STABILITY",
-};
-
-interface VoiceSettingsContextValue {
-  settings: VoiceSettings;
-  setVoiceName: (voice: GeminiVoiceName) => void;
-  setRoutingMode: (mode: VoiceRoutingMode) => void;
-  setPreferredModel: (model: GeminiLiveModelId | null) => void;
-  resetSettings: () => void;
-  /** Resolved [Primary, Fallback 1, Fallback 2] chain for a task. */
-  resolveChain: (taskType: GeminiLiveTaskType) => GeminiLiveModelId[];
-  /** The voice every voice feature should use. */
-  activeVoice: GeminiVoiceName;
-}
-
-const VoiceSettingsContext = createContext<VoiceSettingsContextValue | null>(null);
-
-function sanitize(raw: unknown): VoiceSettings {
-  if (!raw || typeof raw !== "object") return DEFAULT_SETTINGS;
-  const obj = raw as Partial<VoiceSettings>;
-  return {
-    voiceName: isGeminiVoiceName(obj.voiceName) ? obj.voiceName : DEFAULT_SETTINGS.voiceName,
-    // Routing is handled silently by Sphere — legacy "manual" preferences are
-    // deliberately ignored so no model choice ever leaks back into the UI.
-    routingMode: "auto",
-    preferredModel: null,
-  };
-}
 
 export function VoiceSettingsProvider({ children }: { children: ReactNode }) {
-  const [settings, setSettings] = useState<VoiceSettings>(DEFAULT_SETTINGS);
-  const hydratedRef = useRef(false);
+  const [voice, setVoiceState] = useState<SphereVoice>("Aoede");
+  const [speechRate, setSpeechRate] = useState(1.0);
+  const [routingMode, setRoutingMode] = useState<"auto" | "browser" | "live">("auto");
 
-  // Hydrate from localStorage on mount (client only). The setState here is a
-  // deliberate hydration step: the initial server render must stay defaults,
-  // and the store is updated once we can read the external localStorage system.
   useEffect(() => {
-    try {
-      let next: VoiceSettings = DEFAULT_SETTINGS;
-      const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) next = sanitize(JSON.parse(raw));
-      // `sphere_selected_voice` (plain voice name) is the canonical voice key;
-      // it wins over the voice stored inside the settings blob.
-      const sphereVoice = window.localStorage.getItem(SPHERE_VOICE_KEY);
-      if (sphereVoice && isGeminiVoiceName(sphereVoice)) {
-        next = { ...next, voiceName: sphereVoice };
+    queueMicrotask(() => {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw) as Partial<VoiceSettingsState>;
+          if (parsed.voice) setVoiceState(parsed.voice);
+          if (typeof parsed.speechRate === "number") setSpeechRate(parsed.speechRate);
+          if (parsed.routingMode) setRoutingMode(parsed.routingMode);
+        }
+      } catch {
+        // ignore storage errors
       }
-      if (next !== DEFAULT_SETTINGS) {
-        // eslint-disable-next-line react-hooks/set-state-in-effect -- one-shot hydration from an external store
-        setSettings(next);
-      }
-    } catch {
-      /* corrupted storage → keep defaults */
-    }
-    hydratedRef.current = true;
+    });
   }, []);
 
-  // Persist on every change (after hydration): the settings blob plus the
-  // plain `sphere_selected_voice` key every feature reads.
-  useEffect(() => {
-    if (!hydratedRef.current) return;
+  const setVoice = (next: SphereVoice) => {
+    setVoiceState(next);
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
-      window.localStorage.setItem(SPHERE_VOICE_KEY, settings.voiceName);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ voice: next, speechRate, routingMode }));
+      localStorage.setItem("sphere_selected_voice", next);
     } catch {
-      /* storage full/unavailable → in-memory settings still apply */
+      // ignore
     }
-  }, [settings]);
+  };
 
-  // Keep the one-shot TTS singleton on the user's selected Sphere voice so
-  // every read-aloud surface (vocabulary words, feedback panels, Content
-  // Studio) speaks with the Settings choice automatically.
-  useEffect(() => {
-    geminiTtsPlayer.setVoice(settings.voiceName);
-  }, [settings.voiceName]);
-
-  const setVoiceName = useCallback((voice: GeminiVoiceName) => {
-    setSettings((s) => (s.voiceName === voice ? s : { ...s, voiceName: voice }));
-  }, []);
-
-  const setRoutingMode = useCallback((mode: VoiceRoutingMode) => {
-    setSettings((s) =>
-      s.routingMode === mode ? s : { ...s, routingMode: mode, preferredModel: mode === "auto" ? null : s.preferredModel },
-    );
-  }, []);
-
-  const setPreferredModel = useCallback((model: GeminiLiveModelId | null) => {
-    setSettings((s) =>
-      s.preferredModel === model ? s : { ...s, preferredModel: model, routingMode: model ? "manual" : "auto" },
-    );
-  }, []);
-
-  const resetSettings = useCallback(() => setSettings(DEFAULT_SETTINGS), []);
-
-  const resolveChain = useCallback(
-    (taskType: GeminiLiveTaskType) =>
-      resolveModelChain(
-        taskType,
-        settings.routingMode === "manual" ? settings.preferredModel : null,
-      ),
-    [settings.routingMode, settings.preferredModel],
+  return (
+    <VoiceSettingsContext.Provider
+      value={{ voice, setVoice, speechRate, setSpeechRate, routingMode, setRoutingMode }}
+    >
+      {children}
+    </VoiceSettingsContext.Provider>
   );
-
-  const value = useMemo<VoiceSettingsContextValue>(
-    () => ({
-      settings,
-      setVoiceName,
-      setRoutingMode,
-      setPreferredModel,
-      resetSettings,
-      resolveChain,
-      activeVoice: settings.voiceName,
-    }),
-    [settings, setVoiceName, setRoutingMode, setPreferredModel, resetSettings, resolveChain],
-  );
-
-  return <VoiceSettingsContext.Provider value={value}>{children}</VoiceSettingsContext.Provider>;
 }
 
-export function useVoiceSettings(): VoiceSettingsContextValue {
+export function useVoiceSettings() {
   const ctx = useContext(VoiceSettingsContext);
-  if (!ctx) throw new Error("useVoiceSettings must be used inside <VoiceSettingsProvider>.");
+  if (!ctx) {
+    return {
+      voice: "Aoede" as SphereVoice,
+      setVoice: () => {},
+      speechRate: 1.0,
+      setSpeechRate: () => {},
+      routingMode: "auto" as const,
+      setRoutingMode: () => {},
+    };
+  }
   return ctx;
 }

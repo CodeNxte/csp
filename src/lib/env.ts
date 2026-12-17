@@ -1,45 +1,71 @@
-const nodeEnv = process.env.NODE_ENV ?? "development";
-const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? process.env.APP_URL ?? "http://localhost:3000";
+const num = (v: string | undefined, fallback: number): number => {
+  const n = Number(v);
+  return Number.isFinite(n) && n > 0 ? n : fallback;
+};
+
+const jwtSecret =
+  process.env.JWT_SECRET && process.env.JWT_SECRET.length >= 16
+    ? process.env.JWT_SECRET
+    : "careersphereai-dev-jwt-secret-change-in-production-32chars";
+
+const usingDevJwtFallback = !process.env.JWT_SECRET || process.env.JWT_SECRET.length < 16;
 
 export const env = {
-  NODE_ENV: nodeEnv,
-  isProduction: nodeEnv === "production",
-  DATABASE_URL: process.env.DATABASE_URL ?? "",
-  JWT_SECRET: process.env.JWT_SECRET ?? "careersphere-dev-jwt-secret",
-  JWT_REFRESH_SECRET: process.env.JWT_REFRESH_SECRET ?? "careersphere-dev-refresh-secret",
-  usingDevJwtFallback: !process.env.JWT_SECRET,
-  APP_URL: appUrl,
-  clientUrl: appUrl,
-  liveRelayUrl: process.env.LIVE_RELAY_URL ?? "",
-  GEMINI_API_KEY: process.env.GEMINI_API_KEY ?? "",
-  SMTP_HOST: process.env.SMTP_HOST ?? "",
-  SMTP_PORT: Number(process.env.SMTP_PORT ?? "587"),
-  SMTP_USER: process.env.SMTP_USER ?? "",
-  SMTP_PASS: process.env.SMTP_PASS ?? "",
-  SMTP_FROM: process.env.SMTP_FROM ?? "support@careersphere.ai",
-  RAZORPAY_KEY_ID: process.env.RAZORPAY_KEY_ID ?? "",
-  RAZORPAY_KEY_SECRET: process.env.RAZORPAY_KEY_SECRET ?? "",
-  CRON_SECRET: process.env.CRON_SECRET ?? "",
-  INTERNAL_AI_SECRET: process.env.INTERNAL_AI_SECRET ?? "",
+  nodeEnv: process.env.NODE_ENV ?? "development",
+  isProd: process.env.NODE_ENV === "production",
+  isProduction: process.env.NODE_ENV === "production",
+  clientUrl: process.env.CLIENT_URL || "http://localhost:3000",
+  allowedOrigins: (process.env.ALLOWED_ORIGINS || "http://localhost:3000")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean),
+  cronSecret: process.env.CRON_SECRET || "",
   cron: {
-    secret: process.env.CRON_SECRET ?? "",
+    secret: process.env.CRON_SECRET || "",
   },
-  upload: {
-    maxFileSize: 10 * 1024 * 1024,
+  jwtSecret,
+  usingDevJwtFallback,
+  jwt: {
+    secret: jwtSecret,
+    expiresIn: process.env.JWT_EXPIRES_IN || "15m",
+    refreshExpiresIn: process.env.JWT_REFRESH_EXPIRES_IN || "7d",
   },
+  geminiApiKey: process.env.GEMINI_API_KEY || "",
+  liveRelayUrl: process.env.NEXT_PUBLIC_LIVE_RELAY_URL || process.env.LIVE_RELAY_URL || "",
   ai: {
-    puterAuthToken: process.env.PUTER_AUTH_TOKEN ?? "",
-    geminiApiKey: process.env.GEMINI_API_KEY ?? "",
+    geminiKey: process.env.GEMINI_API_KEY || "",
+    geminiModel: process.env.GEMINI_MODEL || "gemini-2.5-flash",
+    questionGenModel: process.env.QUESTION_GENERATION_MODEL || "gemini-2.5-flash",
+    puterAuthToken: process.env.PUTER_AUTH_TOKEN || "",
     quotas: {
-      mentor: 50,
-      ats: 20,
-      interview: 20,
+      mentor: num(process.env.AI_QUOTA_MENTOR, 5),
+      resume: num(process.env.AI_QUOTA_RESUME, 3),
+      interview: num(process.env.AI_QUOTA_INTERVIEW, 3),
+      jobAnalysis: num(process.env.AI_QUOTA_JOB_ANALYSIS, 5),
+      skillAnalysis: num(process.env.AI_QUOTA_SKILL_ANALYSIS, 10),
     },
   },
   razorpay: {
-    keyId: process.env.RAZORPAY_KEY_ID ?? "",
-    keySecret: process.env.RAZORPAY_KEY_SECRET ?? "",
-    webhookSecret: process.env.RAZORPAY_WEBHOOK_SECRET ?? "",
-    configured: Boolean(process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET),
+    keyId: process.env.RAZORPAY_KEY_ID || "",
+    keySecret: process.env.RAZORPAY_KEY_SECRET || "",
+    webhookSecret: process.env.RAZORPAY_WEBHOOK_SECRET || "",
   },
-} as const;
+  smtp: {
+    host: process.env.SMTP_HOST || "",
+    port: num(process.env.SMTP_PORT, 587),
+    user: process.env.SMTP_USER || process.env.GMAIL_USER || "",
+    pass: process.env.SMTP_PASS || process.env.GMAIL_APP_PASSWORD || "",
+    from: process.env.FROM_EMAIL || "CareerSphereAI <noreply@careersphere.ai>",
+  },
+  email: {
+    user: process.env.GMAIL_USER || "",
+    appPassword: process.env.GMAIL_APP_PASSWORD || "",
+    from: process.env.FROM_EMAIL || "CareerSphereAI <noreply@careersphere.ai>",
+  },
+  otpPepper: process.env.OTP_PEPPER || "careersphereai-otp-pepper",
+  maxFileSize: num(process.env.MAX_FILE_SIZE, 10 * 1024 * 1024),
+  upload: {
+    maxFileSize: num(process.env.MAX_FILE_SIZE, 10 * 1024 * 1024),
+  },
+  enableTesting: process.env.ENABLE_TESTING === "true",
+};

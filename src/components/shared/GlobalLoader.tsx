@@ -1,25 +1,19 @@
-"use client";
-
-import { cn } from "@/lib/cn";
+import React from "react";
 
 export function GlobalLoader({
-  variant = "inline",
-  label = "Loading…",
+  label = "Loading workspace...",
+  variant = "page",
 }: {
-  variant?: "page" | "inline";
   label?: string;
+  variant?: "page" | "inline" | "card" | string;
 }) {
   return (
     <div
-      className={cn(
-        "flex w-full flex-col items-center justify-center gap-3",
-        variant === "page" ? "min-h-[60vh] py-16" : "py-8",
-      )}
-      role="status"
-      aria-label={label}
+      data-variant={variant}
+      className="min-h-[60vh] w-full flex flex-col items-center justify-center gap-3 p-6"
     >
-      <div className="h-10 w-10 animate-spin rounded-full border-[3px] border-[#E4D9FF] border-t-[#6366F1]" />
-      <p className="text-xs font-semibold text-[#5B6488]">{label}</p>
+      <div className="h-10 w-10 rounded-full border-4 border-[#EAF3FF] border-t-[#3185F6] animate-spin" />
+      <p className="text-sm font-semibold text-[#68739B]">{label}</p>
     </div>
   );
 }

@@ -84,7 +84,7 @@ export async function POST(req: Request) {
         message: "Verification successful",
         user: safeUser,
       });
-      return setSessionCookies(res, accessToken, refreshToken);
+      return setSessionCookies(res, accessToken, refreshToken, req);
     }
 
     // -- password_reset flow (unchanged behavior) --
