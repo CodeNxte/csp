@@ -44,9 +44,14 @@ export async function loadSpeedDrillPhrases(): Promise<PlanPhrase[]> {
 }
 
 export async function loadCompletedPhases(userId: number): Promise<CompletedPhasesMap> {
-  const sessions = await prisma.voiceSession
-    .findMany({ where: { userId, type: "speed_drill" }, select: { details: true, analysis: true } })
-    .catch(() => []);
+  const [sessions, activities] = await Promise.all([
+    prisma.voiceSession
+      .findMany({ where: { userId, type: "speed_drill" }, select: { details: true, analysis: true } })
+      .catch(() => []),
+    prisma.userActivity
+      .findMany({ where: { userId, type: "speed_drill_phase_complete" }, select: { detail: true, score: true } })
+      .catch(() => []),
+  ]);
 
   const byKey = new Map<string, CompletedPhaseEntry>();
   for (const s of sessions) {
@@ -60,6 +65,24 @@ export async function loadCompletedPhases(userId: number): Promise<CompletedPhas
       if (!prev || acc > prev.accuracy) {
         byKey.set(k, { level: lvl, phase, accuracy: acc });
       }
+    }
+  }
+
+  for (const a of activities) {
+    try {
+      const det = JSON.parse(a.detail || "{}") as Record<string, unknown>;
+      const lvl = Number(det.level);
+      const phase = Number(det.phase);
+      const acc = Number(det.accuracy ?? a.score ?? 0);
+      if (Number.isFinite(lvl) && Number.isFinite(phase)) {
+        const k = `${lvl}:${phase}`;
+        const prev = byKey.get(k);
+        if (!prev || acc > prev.accuracy) {
+          byKey.set(k, { level: lvl, phase, accuracy: acc });
+        }
+      }
+    } catch {
+      /* ignore malformed detail JSON */
     }
   }
   return Array.from(byKey.values());

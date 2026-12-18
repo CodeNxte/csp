@@ -5,11 +5,13 @@ import Link from "next/link";
 import {
   AlertCircle,
   CheckCircle2,
+  Eye,
   FileCheck2,
   FileUp,
   History,
   Sparkles,
   Target,
+  Wand2,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
@@ -19,9 +21,10 @@ import { Badge } from "@/components/ui/Badge";
 import { Input } from "@/components/ui/Input";
 import { Tabs } from "@/components/ui/Tabs";
 import { Dropdown } from "@/components/ui/Dropdown";
+import { Modal } from "@/components/ui/Modal";
 import { CircularProgress, LinearProgress } from "@/components/ui/Progress";
 import { DataTable, type ColumnDef } from "@/components/ui/DataTable";
-import { apiFetch } from "@/lib/http";
+import { apiFetch, apiUpload } from "@/lib/http";
 
 interface SavedResume {
   id: number;
@@ -47,6 +50,16 @@ interface AtsResult {
   createdAt: string;
 }
 
+interface PreviewTextPayload {
+  fileName: string;
+  characters: number;
+  wordCount: number;
+  lineCount: number;
+  text: string;
+  status?: string;
+  jobId?: string;
+}
+
 export function AtsCheckContainer() {
   const [mode, setMode] = useState<"general" | "role_based">("general");
   const [resumes, setResumes] = useState<SavedResume[]>([]);
@@ -56,6 +69,8 @@ export function AtsCheckContainer() {
   const [targetRole, setTargetRole] = useState("Full Stack Developer");
   const [jobDescription, setJobDescription] = useState("");
   const [analyzing, setAnalyzing] = useState(false);
+  const [previewing, setPreviewing] = useState(false);
+  const [previewModal, setPreviewModal] = useState<PreviewTextPayload | null>(null);
   const [result, setResult] = useState<AtsResult | null>(null);
   const [history, setHistory] = useState<AtsResult[]>([]);
 
@@ -63,7 +78,7 @@ export function AtsCheckContainer() {
     try {
       const [rRes, hRes] = await Promise.all([
         apiFetch<{ resumes?: SavedResume[] }>("/api/resume/ats/user-resumes").catch(() => ({ resumes: [] })),
-        apiFetch<{ items?: AtsResult[] }>("/api/resume/ats/history?limit=10").catch(() => ({ items: [] })),
+        apiFetch<{ items?: AtsResult[] }>("/api/resume/ats/history?limit=15").catch(() => ({ items: [] })),
       ]);
       const list = Array.isArray(rRes) ? (rRes as SavedResume[]) : rRes.resumes || [];
       setResumes(list);
@@ -83,6 +98,53 @@ export function AtsCheckContainer() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  const pollOcrJob = async (jobId: string): Promise<string> => {
+    for (let i = 0; i < 15; i++) {
+      await new Promise((r) => setTimeout(r, 1500));
+      const job = await apiFetch<{ status: string; result?: { text?: string }; error?: string }>(
+        `/api/documents/jobs/${jobId}`,
+      );
+      if (job.status === "done" && job.result?.text) return job.result.text;
+      if (job.status === "error") throw new Error(job.error || "OCR processing failed");
+    }
+    throw new Error("Document OCR timed out. Please paste resume text directly.");
+  };
+
+  const handlePreviewText = async () => {
+    setPreviewing(true);
+    try {
+      let data: PreviewTextPayload;
+      if (file) {
+        const fd = new FormData();
+        fd.append("file", file);
+        data = await apiUpload<PreviewTextPayload>("/api/resume/ats/preview", fd);
+        if (data.status === "processing" && data.jobId) {
+          const recovered = await pollOcrJob(data.jobId);
+          data = {
+            fileName: file.name,
+            characters: recovered.length,
+            wordCount: recovered.trim().split(/\s+/).length,
+            lineCount: recovered.split(/\r?\n/).length,
+            text: recovered,
+          };
+        }
+      } else if (selectedResumeId) {
+        data = await apiFetch<PreviewTextPayload>("/api/resume/ats/preview", {
+          method: "POST",
+          body: JSON.stringify({ resumeId: Number(selectedResumeId) }),
+        });
+      } else {
+        toast.error("Select a saved resume or upload a file to preview.");
+        return;
+      }
+      setPreviewModal(data);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not preview extracted text.");
+    } finally {
+      setPreviewing(false);
+    }
+  };
+
   const handleAnalyze = async (e: React.FormEvent) => {
     e.preventDefault();
     setAnalyzing(true);
@@ -90,7 +152,7 @@ export function AtsCheckContainer() {
       const endpoint =
         mode === "general" ? "/api/resume/ats/general" : "/api/resume/ats/role-based";
 
-      let res: AtsResult;
+      let res: AtsResult & { status?: string; jobId?: string };
       if (file) {
         const fd = new FormData();
         fd.append("resume", file);
@@ -98,12 +160,19 @@ export function AtsCheckContainer() {
           fd.append("targetRole", targetRole);
           fd.append("jobDescription", jobDescription);
         }
-        const raw = await fetch(endpoint, { method: "POST", body: fd, credentials: "include" });
-        const json = await raw.json();
-        if (!raw.ok || json.success === false) {
-          throw new Error(json.error || "ATS analysis failed");
+        res = await apiUpload<AtsResult & { status?: string; jobId?: string }>(endpoint, fd);
+        if (res.status === "processing" && res.jobId) {
+          const recovered = await pollOcrJob(res.jobId);
+          res = await apiFetch<AtsResult>(endpoint, {
+            method: "POST",
+            body: JSON.stringify({
+              resumeText: recovered,
+              fileName: file.name,
+              targetRole: mode === "role_based" ? targetRole : undefined,
+              jobDescription: mode === "role_based" ? jobDescription : undefined,
+            }),
+          });
         }
-        res = (json.data ?? json) as AtsResult;
       } else {
         res = await apiFetch<AtsResult>(endpoint, {
           method: "POST",
@@ -123,6 +192,16 @@ export function AtsCheckContainer() {
       toast.error(err instanceof Error ? err.message : "Could not analyze resume.");
     } finally {
       setAnalyzing(false);
+    }
+  };
+
+  const handleInspectHistory = async (id: number) => {
+    try {
+      const rec = await apiFetch<AtsResult>(`/api/resume/ats/history/${id}`);
+      setResult(rec);
+      toast.success(`Loaded scan report: ${rec.fileName}`);
+    } catch {
+      toast.error("Could not load historical ATS report.");
     }
   };
 
@@ -150,9 +229,7 @@ export function AtsCheckContainer() {
       key: "score",
       header: "ATS Score",
       align: "right",
-      render: (r) => (
-        <Badge tone={r.score >= 75 ? "success" : "warning"}>{r.score}%</Badge>
-      ),
+      render: (r) => <Badge tone={r.score >= 75 ? "success" : "warning"}>{r.score}%</Badge>,
     },
     {
       key: "createdAt",
@@ -164,16 +241,27 @@ export function AtsCheckContainer() {
         </span>
       ),
     },
+    {
+      key: "inspect",
+      header: "",
+      align: "right",
+      render: (r) => (
+        <Button size="sm" variant="soft" onClick={() => handleInspectHistory(r.id)}>
+          <Eye className="h-3.5 w-3.5" /> Inspect
+        </Button>
+      ),
+    },
   ];
 
   const matched = result?.matchedKeywords || [];
   const missing = result?.missingKeywords || [];
+  const strengths = result?.strengths || [];
   const feedback = result?.improvements || result?.suggestions || [];
 
   return (
     <PageWrapper
       title="AI ATS Resume Analyzer"
-      subtitle="Upload your PDF/DOCX or select a saved resume to audit parser compatibility and job-description alignment."
+      subtitle="Upload your PDF/DOCX, inspect extracted parser text, and benchmark keyword & formatting alignment."
       icon={<FileCheck2 className="h-5 w-5" />}
       actions={
         <div className="flex flex-wrap items-center gap-2.5">
@@ -189,17 +277,17 @@ export function AtsCheckContainer() {
             href="/resume"
             className="inline-flex items-center gap-1.5 rounded-full border border-[#E1E5F5] bg-white px-4 h-9 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]/50 whitespace-nowrap"
           >
-            <span>Open Resume Builder</span>
+            <Wand2 className="h-3.5 w-3.5 text-[#7138E8]" />
+            <span>Fix in Resume Builder</span>
           </Link>
         </div>
       }
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        {/* Upload / Input Panel */}
         <Card className="lg:col-span-5" padding="md">
           <CardHeader
             title={mode === "general" ? "General ATS Readiness Scan" : "Target Role & JD Benchmark"}
-            subtitle="Choose a saved resume, upload a PDF/DOCX, or paste text."
+            subtitle="Choose a saved resume, upload PDF/DOCX, or paste text."
           />
 
           <form onSubmit={handleAnalyze} className="space-y-4">
@@ -225,7 +313,7 @@ export function AtsCheckContainer() {
                 <span className="text-xs font-bold text-[#111B55]">
                   {file ? file.name : "Click to choose a file or leave empty to scan selected resume"}
                 </span>
-                <span className="text-[11px] text-[#68739B] mt-0.5">Up to 10 MB</span>
+                <span className="text-[11px] text-[#68739B] mt-0.5">Up to 10 MB · Auto OCR supported</span>
                 <input
                   type="file"
                   accept=".pdf,.doc,.docx,.txt"
@@ -271,14 +359,19 @@ export function AtsCheckContainer() {
               />
             </div>
 
-            <Button type="submit" fullWidth size="lg" loading={analyzing}>
-              <Sparkles className="h-4 w-4" />
-              <span>Run ATS Diagnostic</span>
-            </Button>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <Button type="button" variant="outline" loading={previewing} onClick={handlePreviewText}>
+                <Eye className="h-4 w-4" />
+                <span>Preview Extracted</span>
+              </Button>
+              <Button type="submit" loading={analyzing}>
+                <Sparkles className="h-4 w-4" />
+                <span>Run ATS Scan</span>
+              </Button>
+            </div>
           </form>
         </Card>
 
-        {/* Results Panel */}
         <Card className="lg:col-span-7 space-y-6" padding="md">
           {!result ? (
             <div className="py-16 text-center space-y-2">
@@ -337,9 +430,7 @@ export function AtsCheckContainer() {
                     {matched.length === 0 ? (
                       <span className="text-xs text-[#68739B]">Run a JD scan to highlight keyword hits.</span>
                     ) : (
-                      matched.slice(0, 12).map((kw) => (
-                        <Badge key={kw} tone="success">{kw}</Badge>
-                      ))
+                      matched.slice(0, 12).map((kw) => <Badge key={kw} tone="success">{kw}</Badge>)
                     )}
                   </div>
                 </div>
@@ -353,13 +444,24 @@ export function AtsCheckContainer() {
                     {missing.length === 0 ? (
                       <span className="text-xs text-[#0F8C61]">Great keyword coverage!</span>
                     ) : (
-                      missing.slice(0, 12).map((kw) => (
-                        <Badge key={kw} tone="warning">{kw}</Badge>
-                      ))
+                      missing.slice(0, 12).map((kw) => <Badge key={kw} tone="warning">{kw}</Badge>)
                     )}
                   </div>
                 </div>
               </div>
+
+              {strengths.length > 0 && (
+                <div className="space-y-2">
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#0F8C61]">Key Strengths</p>
+                  <ul className="space-y-1.5">
+                    {strengths.map((s, idx) => (
+                      <li key={idx} className="rounded-xl border border-[#16B981]/20 bg-[#16B981]/8 px-3.5 py-2 text-xs text-[#111B55]">
+                        {s}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               {feedback.length > 0 && (
                 <div className="space-y-2">
@@ -384,7 +486,7 @@ export function AtsCheckContainer() {
       </div>
 
       <Card padding="md">
-        <CardHeader title="Recent ATS Scans" subtitle="Your diagnostic scan history" icon={<History className="h-4 w-4" />} />
+        <CardHeader title="Recent ATS Scans" subtitle="Click Inspect to reload any previous scan report" icon={<History className="h-4 w-4" />} />
         <DataTable
           columns={historyCols}
           rows={history}
@@ -392,6 +494,39 @@ export function AtsCheckContainer() {
           emptyMessage="No ATS scans recorded yet."
         />
       </Card>
+
+      <Modal
+        open={Boolean(previewModal)}
+        onClose={() => setPreviewModal(null)}
+        title={`Parsed ATS Text — ${previewModal?.fileName || ""}`}
+        subtitle={
+          previewModal
+            ? `${previewModal.wordCount} words · ${previewModal.lineCount} lines · ${previewModal.characters} characters`
+            : ""
+        }
+        maxWidth="max-w-2xl"
+      >
+        {previewModal && (
+          <div className="space-y-4">
+            <pre className="whitespace-pre-wrap rounded-2xl border border-[#E1E5F5] bg-[#F5F6FF]/75 p-4 text-xs text-[#111B55] max-h-[55vh] overflow-y-auto">
+              {previewModal.text}
+            </pre>
+            <div className="flex justify-end gap-2">
+              <Button
+                variant="outline"
+                onClick={() => {
+                  setResumeText(previewModal.text);
+                  setPreviewModal(null);
+                  toast.success("Copied extracted text into editor field.");
+                }}
+              >
+                Use Extracted Text
+              </Button>
+              <Button onClick={() => setPreviewModal(null)}>Close</Button>
+            </div>
+          </div>
+        )}
+      </Modal>
     </PageWrapper>
   );
 }

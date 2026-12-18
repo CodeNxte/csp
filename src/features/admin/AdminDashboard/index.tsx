@@ -5,8 +5,11 @@ import Link from "next/link";
 import {
   Activity,
   AlertTriangle,
+  Bot,
   Database,
   LogOut,
+  Megaphone,
+  Settings2,
   Shield,
   Sparkles,
   Users,
@@ -15,14 +18,14 @@ import toast from "react-hot-toast";
 import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
-import { Input } from "@/components/ui/Input";
 import { Tabs } from "@/components/ui/Tabs";
 import { StatisticCard } from "@/components/ui/StatisticCard";
-import { DataTable, type ColumnDef } from "@/components/ui/DataTable";
-import { Dropdown } from "@/components/ui/Dropdown";
 import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
 import { apiFetch, setClientAuthToken } from "@/lib/http";
 import { useAuthStore } from "@/stores/auth-store";
+import { AdminUsersAndBans } from "./AdminUsersAndBans";
+import { AdminContentAndAiOps } from "./AdminContentAndAiOps";
+import { AdminCommsAndGovernance } from "./AdminCommsAndGovernance";
 
 interface AdminDashboardStats {
   users: { total: number; active: number; suspended: number; today: number };
@@ -38,35 +41,31 @@ interface AdminDashboardStats {
   };
 }
 
-interface AdminUserRow {
-  id: number;
-  name: string;
-  email: string;
-  role: string;
-  planId: string;
-  xp: number;
-  streak: number;
-  suspended: boolean;
+interface AdminAnalytics {
+  users: { new30d: number; verified: number; byPlan: Record<string, number> };
+  builders: { resumes: number; publishedResumes: number };
+  aiUsage: { resumeAnalyses: number; recordedGenerations: number; atsScoredResumes: number };
+  engagement: { activities30d: number; assessmentsTotal: number; avgAssessmentScore: number };
+  billing: { activeSubscriptions: number; successfulPayments: number; grossVolumePaise: number };
 }
 
 export function AdminDashboard() {
   const { user, fetchMe, logout } = useAuthStore();
   const [tab, setTab] = useState("overview");
   const [stats, setStats] = useState<AdminDashboardStats | null>(null);
-  const [users, setUsers] = useState<AdminUserRow[]>([]);
-  const [search, setSearch] = useState("");
-  const [contentKey, setContentKey] = useState("roles");
-  const [contentRows, setContentRows] = useState<Array<Record<string, unknown>>>([]);
+  const [analytics, setAnalytics] = useState<AdminAnalytics | null>(null);
   const [loading, setLoading] = useState(true);
   const [forbidden, setForbidden] = useState(false);
 
   const loadAdmin = async () => {
     try {
       await fetchMe();
-      const dash = await apiFetch<AdminDashboardStats>("/api/admin/dashboard");
+      const [dash, an] = await Promise.all([
+        apiFetch<AdminDashboardStats>("/api/admin/dashboard"),
+        apiFetch<AdminAnalytics>("/api/admin/analytics").catch(() => null),
+      ]);
       setStats(dash);
-      const uRes = (await apiFetch<{ users?: AdminUserRow[]; rows?: AdminUserRow[] }>("/api/admin/users?pageSize=25").catch(() => ({ users: [] }))) as { users?: AdminUserRow[]; rows?: AdminUserRow[] };
-      setUsers(uRes.users || uRes.rows || []);
+      setAnalytics(an);
       setForbidden(false);
     } catch {
       setForbidden(true);
@@ -81,13 +80,6 @@ export function AdminDashboard() {
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-
-  useEffect(() => {
-    if (tab !== "content" || forbidden) return;
-    apiFetch<{ rows?: Array<Record<string, unknown>>; items?: Array<Record<string, unknown>> }>(`/api/admin/content/${contentKey}?limit=20`)
-      .then((res) => setContentRows(res.rows || res.items || (Array.isArray(res) ? res : [])))
-      .catch(() => setContentRows([]));
-  }, [tab, contentKey, forbidden]);
 
   const handleActivateDemoAdmin = async () => {
     try {
@@ -146,46 +138,6 @@ export function AdminDashboard() {
     );
   }
 
-  const filteredUsers = users.filter((u) => {
-    const q = search.trim().toLowerCase();
-    return !q || u.name.toLowerCase().includes(q) || u.email.toLowerCase().includes(q);
-  });
-
-  const userCols: ColumnDef<AdminUserRow>[] = [
-    {
-      key: "name",
-      header: "User",
-      render: (u) => (
-        <div>
-          <p className="font-bold text-[#111B55]">{u.name}</p>
-          <p className="text-xs text-[#68739B]">{u.email}</p>
-        </div>
-      ),
-    },
-    {
-      key: "role",
-      header: "Role",
-      render: (u) => <Badge tone={u.role.includes("admin") ? "purple" : "blue"}>{u.role}</Badge>,
-    },
-    {
-      key: "planId",
-      header: "Plan",
-      render: (u) => <Badge tone={u.planId !== "free" ? "success" : "neutral"}>{u.planId}</Badge>,
-    },
-    {
-      key: "xp",
-      header: "XP",
-      align: "right",
-      render: (u) => <span className="font-bold text-[#111B55] tabular-nums">{Number(u.xp || 0).toLocaleString()}</span>,
-    },
-    {
-      key: "status",
-      header: "Status",
-      align: "right",
-      render: (u) => <Badge tone={u.suspended ? "error" : "success"}>{u.suspended ? "Suspended" : "Active"}</Badge>,
-    },
-  ];
-
   return (
     <div className="min-h-screen bg-[#F5F6FF]">
       <header className="sticky top-0 z-30 border-b border-[#E1E5F5] bg-white/95 backdrop-blur-md">
@@ -194,7 +146,7 @@ export function AdminDashboard() {
             <img src="/Logo.png" alt="CareerSphereAI" className="h-8 w-8 rounded-lg object-contain" />
             <div>
               <h1 className="text-base font-extrabold text-[#111B55]">CareerSphereAI Admin Console</h1>
-              <p className="text-[11px] text-[#68739B]">Platform analytics, user governance &amp; curriculum pools</p>
+              <p className="text-[11px] text-[#68739B]">Full-stack governance, users, 10 content banks, AI ops &amp; DB explorer</p>
             </div>
           </div>
 
@@ -221,23 +173,48 @@ export function AdminDashboard() {
       </header>
 
       <main className="mx-auto max-w-7xl px-4 sm:px-6 py-8 space-y-6">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <Tabs
-            tabs={[
-              { id: "overview", label: "Overview KPIs" },
-              { id: "users", label: "Users & Plans" },
-              { id: "content", label: "Curriculum Datasets" },
-            ]}
-            activeId={tab}
-            onChange={setTab}
-          />
-        </div>
+        <Tabs
+          tabs={[
+            { id: "overview", label: "Overview & Analytics", icon: <Activity className="h-3.5 w-3.5" /> },
+            { id: "users", label: "Users & Bans", icon: <Users className="h-3.5 w-3.5" /> },
+            { id: "content", label: "Content Banks", icon: <Database className="h-3.5 w-3.5" /> },
+            { id: "ai_ops", label: "AI Ops & QA", icon: <Bot className="h-3.5 w-3.5" /> },
+            { id: "comms", label: "Comms & Escalations", icon: <Megaphone className="h-3.5 w-3.5" /> },
+            { id: "governance", label: "Governance & DB", icon: <Settings2 className="h-3.5 w-3.5" /> },
+          ]}
+          activeId={tab}
+          onChange={setTab}
+        />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <StatisticCard label="Total Candidates" value={stats?.users.total ?? 0} subtext={`${stats?.users.active ?? 0} verified`} icon={<Users className="h-5 w-5" />} tone="blue" />
-          <StatisticCard label="Aptitude Attempts" value={stats?.activity.aptitudeAttempts ?? 0} subtext={`Avg ${stats?.performance.avgAptitude ?? 0}%`} icon={<Activity className="h-5 w-5" />} tone="purple" />
-          <StatisticCard label="Curriculum Items" value={(stats?.content.roles ?? 0) + (stats?.content.topics ?? 0) + (stats?.content.vocabulary ?? 0)} subtext={`${stats?.content.roles ?? 0} IT Roles active`} icon={<Database className="h-5 w-5" />} tone="success" />
-          <StatisticCard label="Suspended Accounts" value={stats?.users.suspended ?? 0} subtext="Moderation queue" icon={<AlertTriangle className="h-5 w-5" />} tone="warning" />
+          <StatisticCard
+            label="Total Candidates"
+            value={stats?.users.total ?? 0}
+            subtext={`${stats?.users.active ?? 0} verified`}
+            icon={<Users className="h-5 w-5" />}
+            tone="blue"
+          />
+          <StatisticCard
+            label="Aptitude Attempts"
+            value={stats?.activity.aptitudeAttempts ?? 0}
+            subtext={`Avg ${stats?.performance.avgAptitude ?? 0}%`}
+            icon={<Activity className="h-5 w-5" />}
+            tone="purple"
+          />
+          <StatisticCard
+            label="Curriculum Items"
+            value={(stats?.content.roles ?? 0) + (stats?.content.topics ?? 0) + (stats?.content.vocabulary ?? 0) + (stats?.content.aptitudeQuestions ?? 0)}
+            subtext={`${stats?.content.roles ?? 0} IT Roles active`}
+            icon={<Database className="h-5 w-5" />}
+            tone="success"
+          />
+          <StatisticCard
+            label="Suspended Accounts"
+            value={stats?.users.suspended ?? 0}
+            subtext="Moderation queue"
+            icon={<AlertTriangle className="h-5 w-5" />}
+            tone="warning"
+          />
         </div>
 
         {tab === "overview" && (
@@ -265,64 +242,40 @@ export function AdminDashboard() {
             </Card>
 
             <Card padding="md">
-              <CardHeader title="Platform Performance Benchmarks" subtitle="Mean verified candidate scores" />
-              <div className="space-y-4">
-                <div className="flex items-center justify-between rounded-xl border border-[#E1E5F5] p-4">
+              <CardHeader title="Platform Performance & Billing" subtitle="Verified candidate averages & subscription volume" />
+              <div className="space-y-3">
+                <div className="flex items-center justify-between rounded-xl border border-[#E1E5F5] p-3.5">
                   <span className="text-sm font-bold text-[#111B55]">Mean Skill Readiness</span>
                   <Badge tone="blue">{stats?.performance.avgSkill ?? 0}%</Badge>
                 </div>
-                <div className="flex items-center justify-between rounded-xl border border-[#E1E5F5] p-4">
+                <div className="flex items-center justify-between rounded-xl border border-[#E1E5F5] p-3.5">
                   <span className="text-sm font-bold text-[#111B55]">Mean Aptitude Accuracy</span>
                   <Badge tone="purple">{stats?.performance.avgAptitude ?? 0}%</Badge>
                 </div>
+                {analytics && (
+                  <div className="grid grid-cols-2 gap-3 text-xs pt-1">
+                    <div className="rounded-xl bg-[#F5F6FF] p-3">
+                      <p className="text-[#68739B]">Active Paid Plans</p>
+                      <p className="text-lg font-extrabold text-[#111B55] tabular-nums">{analytics.billing.activeSubscriptions}</p>
+                    </div>
+                    <div className="rounded-xl bg-[#F5F6FF] p-3">
+                      <p className="text-[#68739B]">Gross Revenue</p>
+                      <p className="text-lg font-extrabold text-[#111B55] tabular-nums">
+                        ₹{Math.round(analytics.billing.grossVolumePaise / 100).toLocaleString()}
+                      </p>
+                    </div>
+                  </div>
+                )}
               </div>
             </Card>
           </div>
         )}
 
-        {tab === "users" && (
-          <Card padding="md" className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="text-base font-extrabold text-[#111B55]">Registered Candidates</h2>
-              <div className="w-full sm:w-72">
-                <Input placeholder="Search name or email..." value={search} onChange={(e) => setSearch(e.target.value)} />
-              </div>
-            </div>
-            <DataTable columns={userCols} rows={filteredUsers} keyExtractor={(u) => u.id} />
-          </Card>
-        )}
-
-        {tab === "content" && (
-          <Card padding="md" className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <h2 className="text-base font-extrabold text-[#111B55]">Curriculum Pool Inspector</h2>
-              <div className="w-60">
-                <Dropdown
-                  value={contentKey}
-                  onChange={setContentKey}
-                  options={[
-                    { value: "roles", label: "IT Role Catalog" },
-                    { value: "skills", label: "Skill Topics" },
-                    { value: "aptitude_questions", label: "Aptitude MCQs" },
-                    { value: "achievements", label: "Achievements" },
-                  ]}
-                />
-              </div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              {contentRows.slice(0, 10).map((row, idx) => (
-                <div key={idx} className="rounded-xl border border-[#E1E5F5] bg-[#F5F6FF]/60 p-3.5 text-xs space-y-1">
-                  <p className="font-bold text-[#111B55]">
-                    {String(row.title || row.name || row.question || `Record #${idx + 1}`)}
-                  </p>
-                  <p className="text-[#68739B] line-clamp-2">
-                    {String(row.category || row.description || row.topic || "Active dataset item")}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </Card>
-        )}
+        {tab === "users" && <AdminUsersAndBans onMutated={loadAdmin} />}
+        {tab === "content" && <AdminContentAndAiOps mode="content" />}
+        {tab === "ai_ops" && <AdminContentAndAiOps mode="ai_ops" />}
+        {tab === "comms" && <AdminCommsAndGovernance mode="comms" />}
+        {tab === "governance" && <AdminCommsAndGovernance mode="governance" />}
       </main>
     </div>
   );

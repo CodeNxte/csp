@@ -105,9 +105,65 @@ export async function GET(req: Request) {
     const aptDupMap = new Map<string, number>();
     for (const row of aptDups) aptDupMap.set(row.bank, Number(row.groups));
 
+    let effectiveSkillRows = skillRows;
+    let effectiveAptRows = aptRows;
+
+    if (effectiveSkillRows.length === 0 && effectiveAptRows.length === 0) {
+      const [allSkillQs, allAptQs] = await Promise.all([
+        prisma.skillQuestion.findMany({ take: 2000 }),
+        prisma.aptitudeQuestion.findMany({ take: 2000 }),
+      ]);
+      const skillAgg = new Map<string, { skill_name: string; active: number; invalid: number; last_q: Date | null; last_ai: Date | null }>();
+      for (const q of allSkillQs) {
+        const key = q.skillName;
+        const cur = skillAgg.get(key) || { skill_name: key, active: 0, invalid: 0, last_q: null, last_ai: null };
+        if (q.status === "active") {
+          cur.active += 1;
+          const t = tierMap.get(key.toLowerCase()) || { Easy: 0, Medium: 0, Hard: 0 };
+          const d = q.difficulty === "Easy" || q.difficulty === "Hard" ? q.difficulty : "Medium";
+          t[d] = (t[d] || 0) + 1;
+          tierMap.set(key.toLowerCase(), t);
+        } else if (q.status === "invalid") {
+          cur.invalid += 1;
+        }
+        skillAgg.set(key, cur);
+      }
+      effectiveSkillRows = Array.from(skillAgg.values()).map((r) => ({
+        skill_name: r.skill_name,
+        active: BigInt(r.active),
+        invalid: BigInt(r.invalid),
+        last_q: r.last_q,
+        last_ai: r.last_ai,
+      }));
+
+      const aptAgg = new Map<string, { category: string | null; topic: string | null; active: number; invalid: number; last_q: Date | null; last_ai: Date | null }>();
+      for (const q of allAptQs) {
+        const k = keyOf(q.category, q.topic);
+        const cur = aptAgg.get(k) || { category: q.category, topic: q.topic, active: 0, invalid: 0, last_q: null, last_ai: null };
+        if (q.status === "active") {
+          cur.active += 1;
+          const t = aptTierMap.get(k) || { Easy: 0, Medium: 0, Hard: 0 };
+          const d = q.difficulty === "Easy" || q.difficulty === "Hard" ? q.difficulty : "Medium";
+          t[d] = (t[d] || 0) + 1;
+          aptTierMap.set(k, t);
+        } else if (q.status === "invalid") {
+          cur.invalid += 1;
+        }
+        aptAgg.set(k, cur);
+      }
+      effectiveAptRows = Array.from(aptAgg.values()).map((r) => ({
+        category: r.category,
+        topic: r.topic,
+        active: BigInt(r.active),
+        invalid: BigInt(r.invalid),
+        last_q: r.last_q,
+        last_ai: r.last_ai,
+      }));
+    }
+
     const banks: BankStat[] = [];
 
-    for (const row of skillRows) {
+    for (const row of effectiveSkillRows) {
       const name = row.skill_name;
       const policy = await resolveSkillBankPolicy(name);
       const counts: Record<string, number> = { Easy: 0, Medium: 0, Hard: 0, ...(tierMap.get(name.toLowerCase()) ?? {}) };
@@ -147,7 +203,7 @@ export async function GET(req: Request) {
       });
     }
 
-    for (const row of aptRows) {
+    for (const row of effectiveAptRows) {
       const name = [row.category, row.topic].filter(Boolean).join(" · ") || "General";
       const policy = resolveAptitudeBankPolicy();
       const counts: Record<string, number> = { Easy: 0, Medium: 0, Hard: 0, ...(aptTierMap.get(keyOf(row.category, row.topic)) ?? {}) };

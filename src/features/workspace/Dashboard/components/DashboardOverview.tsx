@@ -5,6 +5,7 @@ import Link from "next/link";
 import {
   ArrowRight,
   Award,
+  BarChart3,
   BookOpen,
   Brain,
   CheckCircle2,
@@ -21,12 +22,14 @@ import {
   Zap,
 } from "lucide-react";
 import toast from "react-hot-toast";
+import { ResponsiveContainer, AreaChart, Area, XAxis, YAxis, Tooltip, CartesianGrid } from "recharts";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import { CircularProgress, LinearProgress } from "@/components/ui/Progress";
 import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
+import { Modal } from "@/components/ui/Modal";
 import { GirlStudentIllustration } from "@/components/ui/GirlStudentIllustration";
 import { useAuthStore } from "@/stores/auth-store";
 import { activityService, gamifyService, performanceService } from "@/services/api";
@@ -93,6 +96,25 @@ interface BadgeItem {
   earned: boolean;
 }
 
+interface PerfStatistics {
+  performance?: {
+    overallScore: number;
+    weeklyHistory: number[];
+    testsCompleted: number;
+    challengesDone: number;
+    totalXp: number;
+    bestStreak: number;
+  };
+  summary?: {
+    totalTests: number;
+    completedTests: number;
+    averageScore: number;
+    accuracy: number;
+  };
+  interviews?: { completedMock: number; completedResume: number };
+  skills?: { totalTests: number; completedTests: number };
+}
+
 const QUICK_PILLS = [
   { label: "Skill Engine", href: "/skills", icon: BookOpen, tone: "bg-[#EAF3FF] text-[#3185F6]" },
   { label: "Aptitude Drills", href: "/aptitude", icon: Brain, tone: "bg-[#F0EBFF] text-[#7138E8]" },
@@ -107,6 +129,14 @@ export function DashboardOverview() {
   const [history, setHistory] = useState<HistoryItem[]>([]);
   const [badges, setBadges] = useState<BadgeItem[]>([]);
   const [loading, setLoading] = useState(true);
+
+  const [historyModalOpen, setHistoryModalOpen] = useState(false);
+  const [fullHistory, setFullHistory] = useState<HistoryItem[]>([]);
+  const [loadingFullHistory, setLoadingFullHistory] = useState(false);
+
+  const [statsModalOpen, setStatsModalOpen] = useState(false);
+  const [statsData, setStatsData] = useState<PerfStatistics | null>(null);
+  const [loadingStats, setLoadingStats] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -139,6 +169,32 @@ export function DashboardOverview() {
       toast.success("CareerScore refreshed with your latest assessments.");
     } catch {
       toast.error("Could not refresh CareerScore.");
+    }
+  };
+
+  const handleOpenFullHistory = async () => {
+    setHistoryModalOpen(true);
+    setLoadingFullHistory(true);
+    try {
+      const res = (await activityService.getHistory(40)) as { items?: HistoryItem[] };
+      setFullHistory(Array.isArray(res.items) ? res.items : history);
+    } catch {
+      setFullHistory(history);
+    } finally {
+      setLoadingFullHistory(false);
+    }
+  };
+
+  const handleOpenStats = async () => {
+    setStatsModalOpen(true);
+    setLoadingStats(true);
+    try {
+      const res = (await performanceService.getStats()) as unknown as PerfStatistics;
+      setStatsData(res);
+    } catch {
+      toast.error("Could not load detailed statistics.");
+    } finally {
+      setLoadingStats(false);
     }
   };
 
@@ -184,6 +240,10 @@ export function DashboardOverview() {
       subtitle="Your unified command center for skills, ATS readiness, interviews, and daily momentum."
       actions={
         <div className="flex flex-wrap items-center gap-2">
+          <Button variant="outline" size="sm" onClick={handleOpenStats}>
+            <BarChart3 className="h-3.5 w-3.5 text-[#7138E8]" />
+            <span>Trends</span>
+          </Button>
           <Button variant="outline" size="sm" onClick={handleRecalculate}>
             <Gauge className="h-3.5 w-3.5 text-[#3185F6]" />
             <span>Sync Score</span>
@@ -337,7 +397,19 @@ export function DashboardOverview() {
         </Card>
 
         <Card className="lg:col-span-4 flex flex-col justify-between" padding="md">
-          <CardHeader title="Your Statistics" subtitle="Live XP, momentum, and consistency" />
+          <CardHeader
+            title="Your Statistics"
+            subtitle="Live XP, momentum, and consistency"
+            action={
+              <button
+                type="button"
+                onClick={handleOpenStats}
+                className="text-xs font-bold text-[#7138E8] hover:underline whitespace-nowrap cursor-pointer"
+              >
+                Trends
+              </button>
+            }
+          />
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-2xl bg-[#EAF3FF]/85 border border-[#3185F6]/15 p-3.5">
               <div className="flex items-center gap-1.5 text-xs font-semibold text-[#3185F6]">
@@ -483,9 +555,13 @@ export function DashboardOverview() {
             title="Recent Activities"
             subtitle="Your latest tests, scans, and drills"
             action={
-              <Link href="/notifications" className="text-xs font-bold text-[#3185F6] hover:underline whitespace-nowrap">
-                Feed
-              </Link>
+              <button
+                type="button"
+                onClick={handleOpenFullHistory}
+                className="text-xs font-bold text-[#3185F6] hover:underline whitespace-nowrap cursor-pointer"
+              >
+                View All
+              </button>
             }
           />
           {history.length === 0 ? (
@@ -557,6 +633,95 @@ export function DashboardOverview() {
           </Link>
         </Card>
       </div>
+
+      {/* Full Activity Timeline Modal */}
+      <Modal
+        open={historyModalOpen}
+        onClose={() => setHistoryModalOpen(false)}
+        title="Full Activity Log"
+        subtitle="Your recent assessments, ATS scans, voice sessions, and skill checks"
+        maxWidth="max-w-2xl"
+      >
+        {loadingFullHistory ? (
+          <LoadingSkeleton className="h-56" />
+        ) : fullHistory.length === 0 ? (
+          <p className="text-sm text-[#68739B] py-8 text-center">No activity logged yet.</p>
+        ) : (
+          <div className="space-y-2.5 max-h-[60vh] overflow-y-auto pr-1">
+            {fullHistory.map((item) => (
+              <div
+                key={`${item.kind}-${item.id}`}
+                className="flex items-center justify-between gap-3 rounded-2xl border border-[#E1E5F5] bg-[#F5F6FF]/65 px-4 py-3"
+              >
+                <div className="min-w-0">
+                  <p className="text-sm font-bold text-[#111B55] truncate">{item.title}</p>
+                  <p className="text-xs text-[#68739B] truncate">
+                    {item.detail} · {new Date(item.created_at).toLocaleDateString()}
+                  </p>
+                </div>
+                {item.score != null && (
+                  <Badge tone={item.score >= 75 ? "success" : "blue"}>{item.score}%</Badge>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+      </Modal>
+
+      {/* Performance Statistics Trend Modal */}
+      <Modal
+        open={statsModalOpen}
+        onClose={() => setStatsModalOpen(false)}
+        title="CareerScore & Readiness Trends"
+        subtitle="Cross-module activity totals and 12-week trajectory"
+        maxWidth="max-w-2xl"
+      >
+        {loadingStats ? (
+          <LoadingSkeleton className="h-64" />
+        ) : statsData ? (
+          <div className="space-y-5">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div className="rounded-2xl bg-[#EAF3FF]/75 p-3">
+                <p className="text-xs text-[#68739B]">Assessments</p>
+                <p className="text-xl font-extrabold text-[#111B55] tabular-nums">{statsData.performance?.testsCompleted ?? 0}</p>
+              </div>
+              <div className="rounded-2xl bg-[#F0EBFF]/75 p-3">
+                <p className="text-xs text-[#68739B]">Avg Accuracy</p>
+                <p className="text-xl font-extrabold text-[#111B55] tabular-nums">{statsData.summary?.accuracy ?? 0}%</p>
+              </div>
+              <div className="rounded-2xl bg-[#16B981]/10 p-3">
+                <p className="text-xs text-[#68739B]">Interviews</p>
+                <p className="text-xl font-extrabold text-[#111B55] tabular-nums">
+                  {(statsData.interviews?.completedMock ?? 0) + (statsData.interviews?.completedResume ?? 0)}
+                </p>
+              </div>
+              <div className="rounded-2xl bg-[#FBEAFF]/75 p-3">
+                <p className="text-xs text-[#68739B]">Best Streak</p>
+                <p className="text-xl font-extrabold text-[#111B55] tabular-nums">{statsData.performance?.bestStreak ?? 0}d</p>
+              </div>
+            </div>
+
+            <div className="h-56 w-full">
+              <ResponsiveContainer width="100%" height="100%">
+                <AreaChart
+                  data={(statsData.performance?.weeklyHistory || []).map((val, idx) => ({
+                    week: `W${idx + 1}`,
+                    score: val,
+                  }))}
+                >
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E1E5F5" />
+                  <XAxis dataKey="week" tick={{ fontSize: 11, fill: "#68739B" }} />
+                  <YAxis domain={[0, 100]} tick={{ fontSize: 11, fill: "#68739B" }} />
+                  <Tooltip />
+                  <Area type="monotone" dataKey="score" stroke="#3185F6" fill="#EAF3FF" strokeWidth={2.5} />
+                </AreaChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+        ) : (
+          <p className="text-sm text-[#68739B] py-8 text-center">No statistics available yet.</p>
+        )}
+      </Modal>
     </PageWrapper>
   );
 }

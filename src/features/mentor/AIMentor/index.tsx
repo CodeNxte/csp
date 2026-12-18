@@ -1,14 +1,17 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Bot, Send, UserCheck } from "lucide-react";
+import { Bot, Mic, RotateCcw, Send, Sparkles, UserCheck, Volume2 } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Card, CardHeader } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import { Input } from "@/components/ui/Input";
+import { LinearProgress } from "@/components/ui/Progress";
 import { GirlStudentIllustration } from "@/components/ui/GirlStudentIllustration";
+import { speakText, useSpeechDictation } from "@/components/ui/SpeechControls";
+import { useVoiceSettings } from "@/lib/gemini-live/VoiceSettingsContext";
 import { apiFetch } from "@/lib/http";
 
 interface ChatMessage {
@@ -16,30 +19,58 @@ interface ChatMessage {
   content: string;
 }
 
+interface MentorSummary {
+  careerScore?: number;
+  targetRole?: string;
+  weakAreas?: string[];
+  breakdown?: {
+    skills?: number;
+    aptitude?: number;
+    resume?: number;
+    interview?: number;
+  };
+}
+
 const STARTER_PROMPTS = [
   "Build me a 7-day study sprint based on my current CareerScore gaps",
   "How should I answer 'Tell me about a challenging bug you fixed'?",
-  "Which ATS keywords matter most for Full Stack Developer roles?",
+  "Which ATS keywords matter most for my target role?",
+  "Give me 3 focused coding & system design drills for this week",
 ];
 
 export function AIMentor() {
+  const { voice, speechRate } = useVoiceSettings();
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [greeting, setGreeting] = useState(
+    "Hello! I'm Sphere, your 24/7 AI career mentor. What goal are we tackling today?",
+  );
+  const [summary, setSummary] = useState<MentorSummary | null>(null);
   const [input, setInput] = useState("");
   const [sending, setSending] = useState(false);
   const [escalating, setEscalating] = useState(false);
 
+  const dictation = useSpeechDictation((chunk) => {
+    setInput((prev) => `${prev ? `${prev} ` : ""}${chunk}`);
+  });
+
   useEffect(() => {
     Promise.all([
-      apiFetch<{ greeting?: string }>("/api/mentor/greeting").catch(() => ({ greeting: "Hello! I'm Sphere, your 24/7 AI career mentor. What goal are we tackling today?" })),
+      apiFetch<{ greeting?: string }>("/api/mentor/greeting").catch(() => ({
+        greeting: "Hello! I'm Sphere, your 24/7 AI career mentor. What goal are we tackling today?",
+      })),
       apiFetch<{ messages?: ChatMessage[] }>("/api/mentor/history").catch(() => ({ messages: [] })),
-    ]).then(([greet, hist]) => {
+      apiFetch<MentorSummary>("/api/performance").catch(() => null),
+    ]).then(([greet, hist, perf]) => {
+      if (greet.greeting) setGreeting(greet.greeting);
+      if (perf) setSummary(perf);
       const existing = hist.messages || [];
       if (existing.length > 0) {
         setMessages(existing);
       } else {
-        setMessages([{ role: "assistant", content: greet.greeting || "Hello! I'm Sphere, your AI career mentor." }]);
+        setMessages([{ role: "assistant", content: greet.greeting || greeting }]);
       }
     });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const sendMessage = async (text: string) => {
@@ -81,16 +112,39 @@ export function AIMentor() {
     }
   };
 
+  const handleResetView = () => {
+    setMessages([{ role: "assistant", content: greeting }]);
+    toast("Started fresh view with Sphere.");
+  };
+
   return (
     <PageWrapper
       title="Sphere AI Career Mentor"
       subtitle="Personalized guidance grounded in your Skill Engine progress, ATS gaps, and interview performance."
       icon={<Bot className="h-5 w-5" />}
       actions={
-        <Button variant="outline" size="sm" loading={escalating} onClick={handleEscalate}>
-          <UserCheck className="h-3.5 w-3.5 text-[#7138E8]" />
-          <span>Request Human Review</span>
-        </Button>
+        <div className="flex flex-wrap items-center gap-2">
+          <Button
+            variant="soft"
+            size="sm"
+            onClick={() =>
+              void sendMessage(
+                `Build a prioritized 7-day study sprint for my target role (${summary?.targetRole || "Full Stack Developer"}) with my current CareerScore of ${summary?.careerScore ?? 0}%.`,
+              )
+            }
+          >
+            <Sparkles className="h-3.5 w-3.5" />
+            <span>Generate 7-Day Sprint</span>
+          </Button>
+          <Button variant="outline" size="sm" onClick={handleResetView}>
+            <RotateCcw className="h-3.5 w-3.5" />
+            <span>New View</span>
+          </Button>
+          <Button variant="outline" size="sm" loading={escalating} onClick={handleEscalate}>
+            <UserCheck className="h-3.5 w-3.5 text-[#7138E8]" />
+            <span>Request Human Review</span>
+          </Button>
+        </div>
       }
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -121,7 +175,16 @@ export function AIMentor() {
                         : "bg-[#F5F6FF] border border-[#E1E5F5] text-[#111B55]"
                     }`}
                   >
-                    {m.content}
+                    <p>{m.content}</p>
+                    {m.role === "assistant" && (
+                      <button
+                        type="button"
+                        onClick={() => speakText(m.content, { voice, rate: speechRate })}
+                        className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-[#3185F6] hover:underline cursor-pointer"
+                      >
+                        <Volume2 className="h-3 w-3" /> Read Aloud
+                      </button>
+                    )}
                   </div>
                 </div>
               ))}
@@ -131,11 +194,22 @@ export function AIMentor() {
           <form
             onSubmit={(e) => {
               e.preventDefault();
-              sendMessage(input);
+              void sendMessage(input);
             }}
-            className="mt-4 pt-3 border-t border-[#E1E5F5] flex items-center gap-2"
+            className="mt-4 pt-3 border-t border-[#E1E5F5] flex flex-wrap items-center gap-2"
           >
-            <div className="flex-1">
+            {dictation.supported && (
+              <Button
+                type="button"
+                size="sm"
+                variant={dictation.listening ? "danger" : "outline"}
+                onClick={() => dictation.toggle()}
+              >
+                <Mic className="h-3.5 w-3.5" />
+                <span>{dictation.listening ? "Stop" : "Mic"}</span>
+              </Button>
+            )}
+            <div className="flex-1 min-w-[200px]">
               <Input
                 placeholder="Ask Sphere about resumes, interviews, or roadmaps..."
                 value={input}
@@ -149,21 +223,62 @@ export function AIMentor() {
           </form>
         </Card>
 
-        <Card tint="lavender" className="lg:col-span-4 space-y-4" padding="md">
-          <CardHeader title="Suggested Prompts" subtitle="Click any prompt to ask Sphere right away." />
-          <div className="space-y-2.5">
-            {STARTER_PROMPTS.map((p) => (
-              <button
-                key={p}
-                type="button"
-                onClick={() => sendMessage(p)}
-                className="w-full text-left rounded-2xl border border-[#E1E5F5] bg-white p-3.5 text-xs sm:text-sm font-semibold text-[#111B55] hover:border-[#3185F6] transition-colors cursor-pointer"
-              >
-                {p}
-              </button>
-            ))}
-          </div>
-        </Card>
+        <div className="lg:col-span-4 space-y-4">
+          {summary && (
+            <Card tint="blue" padding="md" className="space-y-3">
+              <div className="flex items-center justify-between">
+                <p className="text-xs font-extrabold uppercase tracking-wider text-[#3185F6]">
+                  Live CareerContext
+                </p>
+                <Badge tone="purple">{summary.careerScore ?? 0}/100</Badge>
+              </div>
+              <LinearProgress value={summary.careerScore ?? 0} height="sm" />
+              <div className="grid grid-cols-2 gap-2 text-xs">
+                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                  <span className="text-[#68739B]">Skills</span>
+                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.skills ?? 0}%</p>
+                </div>
+                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                  <span className="text-[#68739B]">Aptitude</span>
+                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.aptitude ?? 0}%</p>
+                </div>
+                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                  <span className="text-[#68739B]">ATS</span>
+                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.resume ?? 0}%</p>
+                </div>
+                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                  <span className="text-[#68739B]">Interview</span>
+                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.interview ?? 0}%</p>
+                </div>
+              </div>
+              {summary.weakAreas && summary.weakAreas.length > 0 && (
+                <div className="flex flex-wrap gap-1">
+                  {summary.weakAreas.slice(0, 3).map((w) => (
+                    <Badge key={w} tone="warning">
+                      Gap: {w}
+                    </Badge>
+                  ))}
+                </div>
+              )}
+            </Card>
+          )}
+
+          <Card tint="lavender" className="space-y-4" padding="md">
+            <CardHeader title="Suggested Prompts" subtitle="Click any prompt to ask Sphere right away." />
+            <div className="space-y-2.5">
+              {STARTER_PROMPTS.map((p) => (
+                <button
+                  key={p}
+                  type="button"
+                  onClick={() => void sendMessage(p)}
+                  className="w-full text-left rounded-2xl border border-[#E1E5F5] bg-white p-3.5 text-xs sm:text-sm font-semibold text-[#111B55] hover:border-[#3185F6] transition-colors cursor-pointer"
+                >
+                  {p}
+                </button>
+              ))}
+            </div>
+          </Card>
+        </div>
       </div>
     </PageWrapper>
   );

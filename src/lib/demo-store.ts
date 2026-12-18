@@ -816,6 +816,16 @@ function hydrateIncludes(table: string, row: AnyRow, include: AnyRow | undefined
       }));
   } else if (table === "initialSkillRoadmap" && include.items) {
     out.items = (state.tables.roadmapItem || []).filter((i) => i.roadmapId === row.id);
+  } else if (table === "userPerformance" && include.user) {
+    out.user = (state.tables.user || []).find((u) => u.id === row.userId) || null;
+  } else if (table === "badgeUnlock" && include.badge) {
+    out.badge = (state.tables.achievement || []).find((a) => a.badgeId === row.badgeId) || null;
+  } else if (table === "mentorEscalation") {
+    if (include.user) out.user = (state.tables.user || []).find((u) => u.id === row.userId) || { id: row.userId, name: "Candidate", email: "" };
+    if (include.assignedAdmin && row.assignedTo) out.assignedAdmin = (state.tables.user || []).find((u) => u.id === row.assignedTo) || null;
+  } else if (table === "bannedUser") {
+    if (include.bannedByAdmin && row.bannedBy) out.bannedByAdmin = (state.tables.user || []).find((u) => u.id === row.bannedBy) || null;
+    if (include.unbannedByAdmin && row.unbannedBy) out.unbannedByAdmin = (state.tables.user || []).find((u) => u.id === row.unbannedBy) || null;
   }
   return out;
 }
@@ -972,10 +982,45 @@ function makeDelegate(table: string) {
         }
         res._avg = avgOut;
       }
+      if (args._sum && typeof args._sum === "object") {
+        const sumOut: AnyRow = {};
+        for (const k of Object.keys(args._sum as AnyRow)) {
+          const vals = rows.map((r) => Number(r[k])).filter((n) => Number.isFinite(n));
+          sumOut[k] = vals.reduce((a, b) => a + b, 0);
+        }
+        res._sum = sumOut;
+      }
       return res;
     },
-    async groupBy() {
-      return [];
+    async groupBy(args: AnyRow = {}) {
+      const state = getState();
+      const rows = (state.tables[table] || []).filter((r) => matchesWhere(r, args.where as AnyRow));
+      const byFields = Array.isArray(args.by) ? (args.by as string[]) : [];
+      const groups = new Map<string, { keys: AnyRow; count: number }>();
+      for (const r of rows) {
+        const keys: AnyRow = {};
+        for (const f of byFields) keys[f] = r[f] ?? null;
+        const gk = JSON.stringify(keys);
+        const cur = groups.get(gk) || { keys, count: 0 };
+        cur.count += 1;
+        groups.set(gk, cur);
+      }
+      let out = Array.from(groups.values()).map((g) => ({
+        ...g.keys,
+        _count: args._count && typeof args._count === "object"
+          ? { _all: g.count, ...Object.fromEntries(byFields.map((f) => [f, g.count])) }
+          : g.count,
+      }));
+      if (args.orderBy && typeof args.orderBy === "object" && "_count" in (args.orderBy as AnyRow)) {
+        out.sort((a, b) => {
+          const ca = typeof a._count === "number" ? a._count : Number(a._count?._all || 0);
+          const cb = typeof b._count === "number" ? b._count : Number(b._count?._all || 0);
+          return cb - ca;
+        });
+      }
+      const take = args.take !== undefined ? Number(args.take) : undefined;
+      if (take !== undefined) out = out.slice(0, take);
+      return out;
     },
   };
 }
@@ -994,7 +1039,13 @@ export function createDemoPrismaClient() {
     async $queryRaw() {
       return [];
     },
+    async $queryRawUnsafe() {
+      return [];
+    },
     async $executeRaw() {
+      return 0;
+    },
+    async $executeRawUnsafe() {
       return 0;
     },
     async $connect() {},

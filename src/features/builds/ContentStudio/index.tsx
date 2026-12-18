@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Check, Copy, PenTool, Sparkles } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Check, Copy, Download, PenTool, Sparkles } from "lucide-react";
 import toast from "react-hot-toast";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Card, CardHeader } from "@/components/ui/Card";
@@ -77,11 +78,33 @@ export function ContentStudio() {
     toast.success("Copied to clipboard!");
   };
 
+  const handleDownloadTxt = () => {
+    if (!output) return;
+    const blob = new Blob([output], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `${contentType}-${Date.now()}.txt`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
   return (
     <PageWrapper
       title="AI Content Studio"
       subtitle="Generate metric-driven resume bullets, tailored cover letters, and LinkedIn outreach."
       icon={<PenTool className="h-5 w-5" />}
+      actions={
+        <Link
+          href="/resume"
+          className="inline-flex items-center gap-1.5 rounded-full border border-[#E1E5F5] bg-white px-4 h-9 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]"
+        >
+          <span>Open Resume Builder</span>
+          <ArrowRight className="h-3.5 w-3.5" />
+        </Link>
+      }
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <Card className="lg:col-span-5" padding="md">
@@ -134,20 +157,33 @@ export function ContentStudio() {
           <div>
             <CardHeader
               title="Generated Draft"
-              subtitle="Review, edit, and copy directly into your resume or applications."
+              subtitle={
+                output
+                  ? `${output.trim().split(/\s+/).length} words · Edit freely before copying or exporting`
+                  : "Review, edit, and copy directly into your resume or applications."
+              }
               action={
                 output ? (
-                  <Button size="sm" variant="soft" onClick={handleCopy}>
-                    {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
-                    <span>{copied ? "Copied" : "Copy"}</span>
-                  </Button>
+                  <div className="flex items-center gap-2">
+                    <Button size="sm" variant="outline" onClick={handleDownloadTxt}>
+                      <Download className="h-3.5 w-3.5" />
+                      <span>.TXT</span>
+                    </Button>
+                    <Button size="sm" variant="soft" onClick={handleCopy}>
+                      {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+                      <span>{copied ? "Copied" : "Copy"}</span>
+                    </Button>
+                  </div>
                 ) : null
               }
             />
             {output ? (
-              <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed text-[#111B55] rounded-2xl border border-[#E1E5F5] bg-[#F5F6FF]/60 p-5">
-                {output}
-              </pre>
+              <textarea
+                rows={10}
+                value={output}
+                onChange={(e) => setOutput(e.target.value)}
+                className="w-full rounded-2xl border border-[#E1E5F5] bg-[#F5F6FF]/60 p-4 text-sm leading-relaxed text-[#111B55] focus:outline-none focus:ring-2 focus:ring-[#3185F6]/25"
+              />
             ) : (
               <div className="rounded-2xl border border-dashed border-[#E1E5F5] bg-[#F5F6FF]/50 py-16 text-center text-sm text-[#68739B]">
                 Your generated bullets or cover letter will appear here.
@@ -157,9 +193,9 @@ export function ContentStudio() {
 
           {history.length > 0 && (
             <div className="mt-6 pt-4 border-t border-[#E1E5F5] space-y-2">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#68739B]">Recent Generations</p>
-              <div className="space-y-2 max-h-48 overflow-y-auto">
-                {history.slice(0, 4).map((h) => (
+              <p className="text-xs font-bold uppercase tracking-wider text-[#68739B]">Recent Generations ({history.length})</p>
+              <div className="space-y-2 max-h-52 overflow-y-auto pr-1">
+                {history.slice(0, 8).map((h) => (
                   <button
                     key={h.id}
                     type="button"
@@ -172,7 +208,7 @@ export function ContentStudio() {
                         {new Date(h.created_at).toLocaleDateString()}
                       </span>
                     </div>
-                    <p className="text-xs text-[#68739B] mt-1 line-clamp-1">{h.output}</p>
+                    <p className="text-xs text-[#68739B] mt-1 line-clamp-2">{h.output}</p>
                   </button>
                 ))}
               </div>

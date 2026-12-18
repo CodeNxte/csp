@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import SettingsPage from "@/features/system/SettingsPage";
 
-export default function Page() {
-  redirect("/settings?tab=billing");
+export default function BillingPage() {
+  return <SettingsPage initialTab="billing" />;
 }

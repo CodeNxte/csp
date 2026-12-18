@@ -26,6 +26,7 @@ import {
   X,
   PanelLeftClose,
   PanelLeftOpen,
+  Shield,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { useUiStore } from "@/stores/ui-store";
@@ -199,6 +200,17 @@ export function Sidebar() {
           </Link>
 
           {NAV_GROUPS.map((group) => {
+            const isAdmin =
+              user?.role === "admin" ||
+              user?.role === "super_admin" ||
+              user?.role === "content_admin";
+            const items =
+              group.id === "system" && isAdmin
+                ? [
+                    ...group.items,
+                    { href: "/admin", label: "Admin Console", icon: Shield },
+                  ]
+                : group.items;
             const isGroupCollapsed = Boolean(collapsedGroups[group.id]) && !compact;
             return (
               <div key={group.id} className="space-y-1">
@@ -220,7 +232,7 @@ export function Sidebar() {
 
                 {!isGroupCollapsed && (
                   <div className="space-y-1">
-                    {group.items.map((item) => {
+                    {items.map((item) => {
                       const active = isActive(item);
                       const Icon = item.icon;
                       return (

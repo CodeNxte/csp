@@ -269,10 +269,22 @@ export async function GET(req: Request) {
 
       const difficultyCounts: Record<string, number> = {};
       let totalActive = 0;
-      for (const r of counts) {
-        const cnt = Number(r.n);
-        difficultyCounts[String(r.difficulty)] = cnt;
-        totalActive += cnt;
+      if (counts.length > 0) {
+        for (const r of counts) {
+          const cnt = Number(r.n);
+          difficultyCounts[String(r.difficulty)] = cnt;
+          totalActive += cnt;
+        }
+      } else {
+        const activeQs = await prisma.aptitudeQuestion.findMany({
+          where: { status: "active" },
+          select: { difficulty: true },
+        });
+        for (const q of activeQs) {
+          const key = String(q.difficulty || "Medium");
+          difficultyCounts[key] = (difficultyCounts[key] ?? 0) + 1;
+          totalActive += 1;
+        }
       }
 
       // Normalize category names for the frontend: map DB category values to

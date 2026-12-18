@@ -24,6 +24,7 @@ interface MatchedRole {
   matchedSkills: string[];
   missingSkills: string[];
   essentialSkills: string[];
+  isTargetRole?: boolean;
 }
 
 export function RoleExplorer() {
@@ -40,8 +41,10 @@ export function RoleExplorer() {
     apiFetch<{ targetRole?: string; roles: MatchedRole[] }>("/api/roles/match")
       .then((res) => {
         if (!active) return;
-        setRoles(res.roles || []);
-        setTargetRole(res.targetRole || "");
+        const list = res.roles || [];
+        setRoles(list);
+        const activeTarget = res.targetRole || list.find((r) => r.isTargetRole)?.title || "";
+        setTargetRole(activeTarget);
       })
       .catch(() => {
         toast.error("Could not load career role matches.");

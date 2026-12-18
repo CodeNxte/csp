@@ -75,3 +75,64 @@ export async function apiFetch<T = unknown>(
   }
   return (json ?? ({} as T)) as T;
 }
+
+export async function apiUpload<T = unknown>(
+  url: string,
+  formData: FormData,
+  init: Omit<RequestInit, "body"> = {},
+): Promise<T> {
+  return apiFetch<T>(url, {
+    method: "POST",
+    ...init,
+    body: formData,
+  });
+}
+
+export async function apiDownload(url: string, fallbackFilename: string): Promise<void> {
+  const headers = new Headers();
+  const token = getClientAuthToken();
+  if (token) headers.set("Authorization", `Bearer ${token}`);
+  const res = await fetch(url, { credentials: "include", headers });
+  if (!res.ok) {
+    let msg = `Download failed (${res.status})`;
+    try {
+      const json = (await res.json()) as { error?: string; message?: string };
+      if (json.error || json.message) msg = json.error || json.message || msg;
+    } catch {
+      /* non-json error */
+    }
+    throw new ApiError(msg, res.status);
+  }
+  const blob = await res.blob();
+  const disp = res.headers.get("Content-Disposition") || "";
+  const match = disp.match(/filename="?([^"]+)"?/i);
+  const filename = match?.[1] || fallbackFilename;
+  const objUrl = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = objUrl;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(objUrl), 1500);
+}
+
+export async function apiFetchText(url: string, init: RequestInit = {}): Promise<string> {
+  const headers = new Headers(init.headers);
+  if (!headers.has("Authorization")) {
+    const token = getClientAuthToken();
+    if (token) headers.set("Authorization", `Bearer ${token}`);
+  }
+  const res = await fetch(url, {
+    credentials: "include",
+    ...init,
+    headers,
+  });
+  const text = await res.text();
+  if (!res.ok) {
+    throw new ApiError(`Request failed (${res.status})`, res.status);
+  }
+  return text;
+}
+
+
