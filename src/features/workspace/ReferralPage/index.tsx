@@ -23,6 +23,8 @@ import { Badge } from "@/components/ui/Badge";
 import { Input } from "@/components/ui/Input";
 import { StatisticCard } from "@/components/ui/StatisticCard";
 import { LinearProgress } from "@/components/ui/Progress";
+import { IconContainer } from "@/components/ui/IconContainer";
+import { GradientBanner } from "@/components/ui/GradientBanner";
 import { DataTable, type ColumnDef } from "@/components/ui/DataTable";
 import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
 import { gamifyService } from "@/services/api";
@@ -86,12 +88,12 @@ export function ReferralPage() {
     return (
       <PageWrapper title="Refer & Earn" subtitle="Loading your invite code and Pro milestone progress...">
         <div className="space-y-6">
-          <LoadingSkeleton className="h-56" />
+          <LoadingSkeleton className="h-56 rounded-[24px]" />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <LoadingSkeleton className="h-28" />
-            <LoadingSkeleton className="h-28" />
-            <LoadingSkeleton className="h-28" />
-            <LoadingSkeleton className="h-28" />
+            <LoadingSkeleton className="h-28 rounded-[20px]" />
+            <LoadingSkeleton className="h-28 rounded-[20px]" />
+            <LoadingSkeleton className="h-28 rounded-[20px]" />
+            <LoadingSkeleton className="h-28 rounded-[20px]" />
           </div>
         </div>
       </PageWrapper>
@@ -185,95 +187,101 @@ export function ReferralPage() {
       subtitle="Invite friends to CareerSphereAI and unlock bonus XP plus Pro Career Accelerator access."
       icon={<Gift className="h-5 w-5" />}
     >
-      {/* Promotional Hero + Code Center */}
-      <Card padding="lg" className="relative overflow-hidden">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div className="lg:col-span-7 space-y-5">
-            <Badge tone="purple">
-              <Sparkles className="h-3 w-3" />
-              <span>Double-Sided Rewards Program</span>
-            </Badge>
+      {/* Reference 3 Promotional Hero Banner w/ 3D Pastel Gift Artwork */}
+      <GradientBanner
+        imageSrc="/illustrations/referral-gift-banner.jpg"
+        imageAlt="Referral gift box, megaphone, and reward coins"
+        eyebrow={
+          <Badge tone="purple">
+            <Sparkles className="h-3 w-3" />
+            <span>Double-Sided Rewards Program</span>
+          </Badge>
+        }
+        title={`Invite peers, earn +${data.xpPerReferral} XP each & unlock Pro`}
+        description={`Every friend who signs up with your link receives +${data.refereeReward} starter XP, and you earn +${data.xpPerReferral} XP while advancing toward complimentary Pro months.`}
+      >
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 max-w-lg">
+          <div className="rounded-2xl border border-white bg-white/90 backdrop-blur-xs p-3.5 shadow-xs flex items-center justify-between">
             <div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#111B55] tracking-tight">
-                Invite peers, earn +{data.xpPerReferral} XP each &amp; unlock Pro
-              </h2>
-              <p className="text-sm text-[#68739B] mt-2 leading-relaxed">
-                Every friend who signs up with your link gets +{data.refereeReward} starter XP, and you earn +{data.xpPerReferral} XP while advancing toward free Pro months.
-              </p>
+              <p className="text-[11px] font-bold uppercase text-[#68739B]">Your Reward</p>
+              <p className="text-xl font-extrabold text-[#111B55] tabular-nums">+{data.xpPerReferral} XP</p>
             </div>
+            <IconContainer tone="blue" size="md">
+              <Zap className="h-5 w-5" />
+            </IconContainer>
+          </div>
+          <div className="rounded-2xl border border-white bg-white/90 backdrop-blur-xs p-3.5 shadow-xs flex items-center justify-between">
+            <div>
+              <p className="text-[11px] font-bold uppercase text-[#68739B]">Friend Bonus</p>
+              <p className="text-xl font-extrabold text-[#111B55] tabular-nums">+{data.refereeReward} XP</p>
+            </div>
+            <IconContainer tone="purple" size="md">
+              <Gift className="h-5 w-5" />
+            </IconContainer>
+          </div>
+        </div>
+      </GradientBanner>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div className="rounded-2xl border border-[#3185F6]/20 bg-[#EAF3FF]/80 p-4 flex items-center justify-between">
-                <div>
-                  <p className="text-xs font-semibold text-[#68739B]">Your Reward</p>
-                  <p className="text-xl font-extrabold text-[#111B55] tabular-nums">+{data.xpPerReferral} XP</p>
-                </div>
-                <Zap className="h-6 w-6 text-[#3185F6]" />
-              </div>
-              <div className="rounded-2xl border border-[#7138E8]/20 bg-[#F0EBFF]/80 p-4 flex items-center justify-between">
-                <div>
-                  <p className="text-xs font-semibold text-[#68739B]">Friend Bonus</p>
-                  <p className="text-xl font-extrabold text-[#111B55] tabular-nums">+{data.refereeReward} XP</p>
-                </div>
-                <Gift className="h-6 w-6 text-[#7138E8]" />
-              </div>
+      {/* Share & Invite Controls Card */}
+      <Card tint="glass" padding="md">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <div className="lg:col-span-4 space-y-1.5">
+            <p className="text-xs font-extrabold uppercase tracking-wider text-[#68739B]">
+              Your Referral Code
+            </p>
+            <div className="flex items-center gap-2 rounded-full border border-[#E1E5F5] bg-white pl-4 pr-1.5 py-1.5 shadow-xs">
+              <span className="font-mono text-sm sm:text-base font-extrabold text-[#111B55] tracking-wider flex-1">
+                {data.code}
+              </span>
+              <Button size="sm" variant="primary" onClick={() => handleCopy(data.code, "code")}>
+                {copiedCode ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+                <span>{copiedCode ? "Copied" : "Copy"}</span>
+              </Button>
             </div>
           </div>
 
-          <div className="lg:col-span-5 rounded-[20px] border border-[#E1E5F5] bg-[#F5F6FF]/85 p-5 space-y-4">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-[#68739B]">
-                Your Referral Code
-              </p>
-              <div className="mt-2 flex items-center gap-2 rounded-xl border border-[#E1E5F5] bg-white px-3.5 py-2.5">
-                <span className="font-mono text-base font-extrabold text-[#111B55] tracking-wider flex-1">
-                  {data.code}
-                </span>
-                <Button size="sm" variant="primary" onClick={() => handleCopy(data.code, "code")}>
-                  {copiedCode ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
-                  <span>{copiedCode ? "Copied" : "Copy"}</span>
-                </Button>
-              </div>
+          <div className="lg:col-span-5 space-y-1.5">
+            <p className="text-xs font-extrabold uppercase tracking-wider text-[#68739B]">
+              Direct Invite Link
+            </p>
+            <div className="flex items-center gap-2 rounded-full border border-[#E1E5F5] bg-white pl-4 pr-1.5 py-1.5 shadow-xs">
+              <span className="text-xs text-[#68739B] truncate flex-1">{inviteUrl}</span>
+              <Button size="sm" variant="soft" onClick={() => handleCopy(inviteUrl, "link")}>
+                {copiedLink ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+                <span>{copiedLink ? "Copied" : "Copy Link"}</span>
+              </Button>
             </div>
+          </div>
 
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-[#68739B]">
-                Direct Invite Link
-              </p>
-              <div className="mt-2 flex items-center gap-2 rounded-xl border border-[#E1E5F5] bg-white px-3.5 py-2.5">
-                <span className="text-xs text-[#68739B] truncate flex-1">{inviteUrl}</span>
-                <Button size="sm" variant="soft" onClick={() => handleCopy(inviteUrl, "link")}>
-                  {copiedLink ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
-                  <span>{copiedLink ? "Copied" : "Copy"}</span>
-                </Button>
-              </div>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-2 pt-1">
+          <div className="lg:col-span-3 space-y-1.5">
+            <p className="text-xs font-extrabold uppercase tracking-wider text-[#68739B]">
+              Share Quickly
+            </p>
+            <div className="flex items-center gap-2.5">
               <a
                 href={`https://wa.me/?text=${shareMessage}`}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#E1E5F5] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]/50"
+                title="Share on WhatsApp"
+                className="h-10 w-10 rounded-full bg-[#E6FAF3] border border-[#16B981]/25 text-[#0F8C61] hover:scale-105 transition-transform flex items-center justify-center shadow-xs"
               >
-                <MessageCircle className="h-3.5 w-3.5 text-[#16B981]" />
-                <span>WhatsApp</span>
+                <MessageCircle className="h-4.5 w-4.5" />
               </a>
               <a
                 href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(inviteUrl)}`}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#E1E5F5] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]/50"
+                title="Share on LinkedIn"
+                className="h-10 w-10 rounded-full bg-[#EAF3FF] border border-[#3185F6]/25 text-[#3185F6] hover:scale-105 transition-transform flex items-center justify-center shadow-xs"
               >
-                <Share2 className="h-3.5 w-3.5 text-[#3185F6]" />
-                <span>LinkedIn</span>
+                <Share2 className="h-4.5 w-4.5" />
               </a>
               <a
                 href={`mailto:?subject=${encodeURIComponent("Join me on CareerSphereAI")}&body=${shareMessage}`}
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#E1E5F5] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]/50"
+                title="Share via Email"
+                className="h-10 w-10 rounded-full bg-[#F0EBFF] border border-[#7138E8]/25 text-[#7138E8] hover:scale-105 transition-transform flex items-center justify-center shadow-xs"
               >
-                <Mail className="h-3.5 w-3.5 text-[#7138E8]" />
-                <span>Email</span>
+                <Mail className="h-4.5 w-4.5" />
               </a>
             </div>
           </div>
@@ -289,11 +297,11 @@ export function ReferralPage() {
       </div>
 
       {/* Pro Access Milestones */}
-      <Card padding="md">
+      <Card tint="glass" padding="md">
         <CardHeader
           title="Pro Access Milestones"
           subtitle="Unlock complimentary Pro upgrades automatically as your referrals join."
-          icon={<Crown className="h-4 w-4" />}
+          icon={<Crown className="h-4 w-4 text-[#F59E0B]" />}
           action={<Badge tone="purple">{data.claimed} / 25 Joins</Badge>}
         />
         <LinearProgress value={milestonePercent} className="mb-5" />
@@ -301,16 +309,18 @@ export function ReferralPage() {
           {data.milestones.map((m) => (
             <div
               key={m.count}
-              className={`rounded-2xl border p-4 transition-colors ${
+              className={`rounded-2xl border p-4 transition-all hover:-translate-y-0.5 ${
                 m.achieved
-                  ? "border-[#16B981]/35 bg-[#16B981]/10"
-                  : "border-[#E1E5F5] bg-[#F5F6FF]/60"
+                  ? "border-[#16B981]/35 bg-gradient-to-br from-[#E6FAF3] to-white shadow-xs"
+                  : "border-[#E1E5F5] bg-white/75"
               }`}
             >
               <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-bold text-[#68739B]">{m.count} Referral{m.count > 1 ? "s" : ""}</span>
+                <span className="text-xs font-extrabold text-[#475280]">
+                  {m.count} Referral{m.count > 1 ? "s" : ""}
+                </span>
                 {m.achieved ? (
-                  <CheckCircle2 className="h-4 w-4 text-[#16B981]" />
+                  <CheckCircle2 className="h-4.5 w-4.5 text-[#16B981]" />
                 ) : (
                   <Badge tone="neutral">Locked</Badge>
                 )}
@@ -324,15 +334,15 @@ export function ReferralPage() {
 
       {/* Claim Code + History */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <Card className="lg:col-span-4" padding="md">
+        <Card tint="glass" className="lg:col-span-4" padding="md">
           <CardHeader title="Claim a Peer Code" subtitle="Received an invite code from a friend? Enter it here once." />
           {data.hasClaimedCode ? (
-            <div className="rounded-2xl border border-[#16B981]/25 bg-[#16B981]/10 p-4 space-y-1">
-              <p className="text-sm font-bold text-[#0F8C61] flex items-center gap-2">
+            <div className="rounded-2xl border border-[#16B981]/25 bg-[#E6FAF3]/85 p-4 space-y-1">
+              <p className="text-sm font-extrabold text-[#0F8C61] flex items-center gap-2">
                 <CheckCircle2 className="h-4 w-4" />
                 <span>Invite Code Claimed</span>
               </p>
-              <p className="text-xs text-[#68739B]">
+              <p className="text-xs text-[#475280]">
                 Referred by {data.claimedCodeInfo?.referrerName || "a peer"}.
               </p>
             </div>
@@ -352,7 +362,7 @@ export function ReferralPage() {
           )}
         </Card>
 
-        <Card className="lg:col-span-8" padding="md">
+        <Card tint="glass" className="lg:col-span-8" padding="md">
           <CardHeader title="Referral History" subtitle="Peers who joined using your personal link" />
           <DataTable
             columns={columns}

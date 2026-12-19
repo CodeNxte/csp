@@ -23,6 +23,7 @@ import { Tabs } from "@/components/ui/Tabs";
 import { Dropdown } from "@/components/ui/Dropdown";
 import { Modal } from "@/components/ui/Modal";
 import { CircularProgress, LinearProgress } from "@/components/ui/Progress";
+import { GradientBanner } from "@/components/ui/GradientBanner";
 import { DataTable, type ColumnDef } from "@/components/ui/DataTable";
 import { apiFetch, apiUpload } from "@/lib/http";
 
@@ -283,6 +284,15 @@ export function AtsCheckContainer() {
         </div>
       }
     >
+      <GradientBanner
+        imageSrc="/illustrations/ats-scanner-banner.jpg"
+        imageAlt="Resume scanned by magnifying glass with emerald checkmark shield"
+        eyebrow={<Badge tone="blue">Dual-Mode ATS Diagnostics</Badge>}
+        title="Audit formatting & close job-description keyword gaps"
+        description="Upload PDF or DOCX resumes up to 10 MB with OCR extraction, instant keyword matching, and direct links to rewrite bullets in the Resume Builder."
+        className="py-5 sm:py-6"
+      />
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <Card className="lg:col-span-5" padding="md">
           <CardHeader

@@ -2,6 +2,7 @@
 
 import { useState, type ReactNode } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { MotionConfig } from "framer-motion";
 import { Toaster } from "react-hot-toast";
 import { VoiceSettingsProvider } from "@/lib/gemini-live/VoiceSettingsContext";
 
@@ -20,26 +21,28 @@ export function Providers({ children }: { children: ReactNode }) {
   );
 
   return (
-    <QueryClientProvider client={queryClient}>
-      <VoiceSettingsProvider>
-        {children}
-        <Toaster
-          position="top-right"
-          toastOptions={{
-            duration: 3500,
-            style: {
-              background: "#FFFFFF",
-              color: "#111B55",
-              border: "1px solid #E1E5F5",
-              borderRadius: "14px",
-              boxShadow: "0 10px 28px rgba(17, 27, 85, 0.10)",
-              fontSize: "13px",
-              fontWeight: 600,
-              padding: "10px 14px",
-            },
-          }}
-        />
-      </VoiceSettingsProvider>
-    </QueryClientProvider>
+    <MotionConfig reducedMotion="user">
+      <QueryClientProvider client={queryClient}>
+        <VoiceSettingsProvider>
+          {children}
+          <Toaster
+            position="top-right"
+            toastOptions={{
+              duration: 3500,
+              style: {
+                background: "rgba(255, 255, 255, 0.96)",
+                color: "#111B55",
+                border: "1px solid #E1E5F5",
+                borderRadius: "16px",
+                boxShadow: "0 12px 32px rgba(67, 97, 238, 0.14)",
+                fontSize: "13px",
+                fontWeight: 600,
+                padding: "10px 14px",
+              },
+            }}
+          />
+        </VoiceSettingsProvider>
+      </QueryClientProvider>
+    </MotionConfig>
   );
 }

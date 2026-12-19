@@ -56,6 +56,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${plusJakarta.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}
     >
       <body className="min-h-dvh bg-[#F5F6FF] font-sans text-[#111B55] antialiased">

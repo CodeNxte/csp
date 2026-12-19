@@ -34,9 +34,13 @@
   body {
     background-color: var(--bg-canvas);
     background-image:
-      radial-gradient(960px 540px at 0% 0%, rgba(49, 133, 246, 0.08) 0%, transparent 65%),
-      radial-gradient(880px 540px at 100% 0%, rgba(217, 79, 234, 0.07) 0%, transparent 65%),
-      radial-gradient(920px 600px at 50% 100%, rgba(113, 56, 232, 0.05) 0%, transparent 70%);
+      linear-gradient(135deg, rgba(245, 246, 255, 0.72) 0%, rgba(255, 255, 255, 0.68) 48%, rgba(245, 238, 255, 0.70) 100%),
+      radial-gradient(1100px 620px at 0% 0%, rgba(49, 133, 246, 0.14) 0%, transparent 62%),
+      radial-gradient(960px 620px at 100% 0%, rgba(217, 79, 234, 0.14) 0%, transparent 60%),
+      radial-gradient(980px 680px at 50% 100%, rgba(113, 56, 232, 0.10) 0%, transparent 68%),
+      url("/Image.png");
+    background-size: auto, auto, auto, auto, cover;
+    background-position: center, center, center, center, center;
     background-attachment: fixed;
     color: var(--text-primary);
     font-family: var(--font-sans);
@@ -67,32 +71,58 @@
   }
 
   .bg-brand-gradient {
-    background-image: linear-gradient(110deg, #3185F6 0%, #4361EE 36%, #7138E8 72%, #D94FEA 100%);
+    background-image: linear-gradient(110deg, #3185F6 0%, #4361EE 34%, #7138E8 70%, #D94FEA 100%);
   }
 
   .bg-brand-gradient-soft {
-    background-image: linear-gradient(135deg, #EAF3FF 0%, #F0EBFF 55%, #FBEAFF 100%);
+    background-image: linear-gradient(135deg, #EAF3FF 0%, #F0EBFF 52%, #FBEAFF 100%);
+  }
+
+  .text-brand-gradient {
+    background-image: linear-gradient(100deg, #3185F6 0%, #7138E8 55%, #D94FEA 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
 
   .cs-card {
-    background-color: #FFFFFF;
-    border: 1px solid #E1E5F5;
-    border-radius: 18px;
-    box-shadow: 0 4px 20px rgba(17, 27, 85, 0.04);
+    background-color: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    outline: 1px solid rgba(225, 229, 245, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 6px 24px rgba(67, 97, 238, 0.06), 0 1px 3px rgba(17, 27, 85, 0.03);
   }
 
   .cs-card-interactive {
-    background-color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     border: 1px solid #E1E5F5;
-    border-radius: 18px;
-    box-shadow: 0 4px 20px rgba(17, 27, 85, 0.04);
-    transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+    border-radius: 20px;
+    box-shadow: 0 6px 24px rgba(67, 97, 238, 0.06);
+    transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease;
   }
 
   .cs-card-interactive:hover {
     transform: translateY(-2px);
     border-color: #C7D4FA;
-    box-shadow: 0 12px 30px rgba(67, 97, 238, 0.10);
+    box-shadow: 0 14px 36px rgba(113, 56, 232, 0.12);
+  }
+
+  .cs-glass-pill {
+    background-color: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 16px rgba(67, 97, 238, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  }
+
+  .cs-shimmer {
+    background: linear-gradient(90deg, #EAF3FF 25%, #F5F6FF 50%, #F0EBFF 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.8s linear infinite;
   }
 }
 

@@ -5,6 +5,8 @@ import { BookOpen, Gauge, Mic, Volume2 } from "lucide-react";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Tabs } from "@/components/ui/Tabs";
 import { StatisticCard } from "@/components/ui/StatisticCard";
+import { GradientBanner } from "@/components/ui/GradientBanner";
+import { Badge } from "@/components/ui/Badge";
 import { apiFetch } from "@/lib/http";
 import { LiveSphereTab } from "./LiveSphereTab";
 import {
@@ -74,6 +76,15 @@ export function VoicePractice() {
         />
       }
     >
+      <GradientBanner
+        imageSrc="/illustrations/interview-studio-banner.jpg"
+        imageAlt="Voice Practice sound waves and microphone"
+        eyebrow={<Badge tone="purple">Fluency &amp; Communication Lab</Badge>}
+        title="Speak with clarity, confidence, and strong pacing"
+        description="Converse live with Sphere, run timed speaking scenarios, unlock 10 vocabulary tiers, and sharpen grammar inside real-time drills."
+        className="py-5 sm:py-6"
+      />
+
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <StatisticCard
           label="Sessions Completed"

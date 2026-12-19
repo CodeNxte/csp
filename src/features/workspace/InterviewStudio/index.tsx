@@ -26,6 +26,7 @@ import { Dropdown } from "@/components/ui/Dropdown";
 import { Tabs } from "@/components/ui/Tabs";
 import { LinearProgress } from "@/components/ui/Progress";
 import { StatisticCard } from "@/components/ui/StatisticCard";
+import { GradientBanner } from "@/components/ui/GradientBanner";
 import { GirlStudentIllustration } from "@/components/ui/GirlStudentIllustration";
 import { speakText, stopSpeaking, useSpeechDictation } from "@/components/ui/SpeechControls";
 import { useVoiceSettings } from "@/lib/gemini-live/VoiceSettingsContext";
@@ -701,6 +702,15 @@ export function InterviewStudio() {
         />
       }
     >
+      <GradientBanner
+        imageSrc="/illustrations/interview-studio-banner.jpg"
+        imageAlt="AI Interview Studio microphone and waveform"
+        eyebrow={<Badge tone="purple">Adaptive Mock &amp; Resume Panels</Badge>}
+        title="Practice real interviews with live voice feedback"
+        description="Launch role-specific mock panels, resume-grounded interviews with probing follow-ups, or browse curated HR & technical question banks."
+        className="py-5 sm:py-6"
+      />
+
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <StatisticCard label="Panels Completed" value={pastPanels.length} subtext="Mock & resume rooms" icon={<Video className="h-5 w-5" />} tone="blue" />
         <StatisticCard label="Question Bank" value={bankCount} subtext="Curated HR & Tech" icon={<BookOpen className="h-5 w-5" />} tone="purple" />

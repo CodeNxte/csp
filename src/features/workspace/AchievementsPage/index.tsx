@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import { StatisticCard } from "@/components/ui/StatisticCard";
 import { LinearProgress } from "@/components/ui/Progress";
+import { IconContainer } from "@/components/ui/IconContainer";
 import { Modal } from "@/components/ui/Modal";
 import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
 import { gamifyService } from "@/services/api";
@@ -74,6 +75,11 @@ export function AchievementsPage() {
 
   const earnedCount = badges.filter((b) => b.earned).length;
   const pct = badges.length > 0 ? Math.round((earnedCount / badges.length) * 100) : 0;
+  const tierLabel = progress?.level
+    ? String(progress.level).match(/^(lv|level)/i)
+      ? String(progress.level)
+      : `Level ${progress.level}`
+    : "Level 1";
 
   return (
     <PageWrapper
@@ -89,7 +95,7 @@ export function AchievementsPage() {
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <StatisticCard label="Total XP" value={(progress?.xp ?? 0).toLocaleString()} subtext="Lifetime earned" icon={<Zap className="h-5 w-5" />} tone="blue" />
-        <StatisticCard label="Current Tier" value={`Level ${progress?.level ?? 1}`} subtext={`${progress?.levelProgress?.percent ?? 0}% to next tier`} icon={<Sparkles className="h-5 w-5" />} tone="purple" />
+        <StatisticCard label="Current Tier" value={tierLabel} subtext={`${progress?.levelProgress?.percent ?? 0}% to next tier`} icon={<Sparkles className="h-5 w-5" />} tone="purple" />
         <StatisticCard label="Badges Unlocked" value={`${earnedCount}/${badges.length}`} subtext={`${pct}% collection`} icon={<Shield className="h-5 w-5" />} tone="success" />
         <StatisticCard label="Active Streak" value={`${progress?.streak ?? 0} Days`} subtext="Daily consistency" icon={<Flame className="h-5 w-5" />} tone="pink" />
       </div>
@@ -98,7 +104,7 @@ export function AchievementsPage() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
           <div>
             <h2 className="text-base font-extrabold text-[#111B55]">
-              Level {progress?.level ?? 1} Tier Progression
+              {tierLabel} Tier Progression
             </h2>
             <p className="text-xs text-[#68739B]">
               {progress?.levelProgress?.intoLevel ?? 0} / {progress?.levelProgress?.needed ?? 250} XP toward next tier
@@ -112,25 +118,29 @@ export function AchievementsPage() {
       <Card padding="md">
         <CardHeader title="Badge Showcase" subtitle="Click any badge to inspect unlock criteria." />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {badges.map((b) => (
+          {badges.map((b, idx) => (
             <button
               key={b.id}
               type="button"
               onClick={() => setInspecting(b)}
-              className={`text-left rounded-[18px] border p-4 transition-all cursor-pointer ${
+              className={`text-left rounded-[20px] border p-4 transition-all hover:-translate-y-0.5 cursor-pointer ${
                 b.earned
-                  ? "border-[#16B981]/30 bg-[#16B981]/6 hover:border-[#16B981]"
-                  : "border-[#E1E5F5] bg-[#F5F6FF]/70 opacity-85 hover:opacity-100"
+                  ? idx % 3 === 1
+                    ? "border-[#F59E0B]/30 bg-gradient-to-b from-[#FFF8E7] to-white shadow-card hover:shadow-card-hover"
+                    : idx % 3 === 0
+                      ? "border-[#7138E8]/20 bg-gradient-to-b from-[#F3EDFF] to-white shadow-card hover:shadow-card-hover"
+                      : "border-[#3185F6]/20 bg-gradient-to-b from-[#EAF3FF] to-white shadow-card hover:shadow-card-hover"
+                  : "border-[#E1E5F5] bg-white/75 opacity-80 hover:opacity-100"
               }`}
             >
               <div className="flex items-start justify-between gap-2">
-                <div
-                  className={`h-10 w-10 rounded-xl flex items-center justify-center ${
-                    b.earned ? "bg-[#16B981]/15 text-[#16B981]" : "bg-[#E1E5F5] text-[#68739B]"
-                  }`}
+                <IconContainer
+                  tone={b.earned ? (idx % 3 === 1 ? "gold" : idx % 3 === 0 ? "gradient-purple" : "gradient-blue") : "blue"}
+                  size="lg"
+                  shape="rounded"
                 >
-                  {b.earned ? <CheckCircle2 className="h-5 w-5" /> : <Lock className="h-5 w-5" />}
-                </div>
+                  {b.earned ? <CheckCircle2 className="h-6 w-6" /> : <Lock className="h-5 w-5" />}
+                </IconContainer>
                 <Badge tone={b.earned ? "success" : "neutral"}>+{b.xpReward} XP</Badge>
               </div>
               <p className="text-sm font-extrabold text-[#111B55] mt-3">{b.title}</p>

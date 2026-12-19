@@ -41,15 +41,35 @@ const config: Config = {
         mono: ["var(--font-mono)", "JetBrains Mono", "ui-monospace", "SFMono-Regular", "monospace"],
       },
       borderRadius: {
-        card: "18px",
+        card: "20px",
         "card-sm": "14px",
-        "card-lg": "20px",
+        "card-lg": "24px",
+      },
+      backdropBlur: {
+        xs: "8px",
       },
       boxShadow: {
-        card: "0 4px 20px rgba(17, 27, 85, 0.04)",
-        "card-hover": "0 12px 32px rgba(67, 97, 238, 0.10)",
-        soft: "0 2px 10px rgba(17, 27, 85, 0.03)",
-        cta: "0 8px 24px rgba(113, 56, 232, 0.25)",
+        xs: "0 1px 2px rgba(17, 27, 85, 0.04)",
+        card: "0 6px 24px rgba(67, 97, 238, 0.06), 0 1px 3px rgba(17, 27, 85, 0.03)",
+        "card-hover": "0 14px 36px rgba(113, 56, 232, 0.12), 0 2px 6px rgba(49, 133, 246, 0.06)",
+        soft: "0 6px 20px rgba(67, 97, 238, 0.14)",
+        "soft-lg": "0 14px 36px rgba(113, 56, 232, 0.18), 0 4px 12px rgba(17, 27, 85, 0.06)",
+        cta: "0 10px 26px rgba(113, 56, 232, 0.28)",
+        glow: "0 0 0 4px rgba(113, 56, 232, 0.10), 0 12px 32px rgba(49, 133, 246, 0.16)",
+      },
+      keyframes: {
+        floatSlow: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-6px)" },
+        },
+        shimmer: {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
+      },
+      animation: {
+        "float-slow": "floatSlow 5s ease-in-out infinite",
+        shimmer: "shimmer 2.2s linear infinite",
       },
     },
   },

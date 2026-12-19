@@ -20,22 +20,22 @@ export function StatisticCard({
 }) {
   const iconTone =
     tone === "purple"
-      ? "bg-[#F0EBFF] text-[#7138E8]"
+      ? "bg-gradient-to-br from-[#F0EBFF] to-[#E5DBFF] text-[#7138E8] border border-[#7138E8]/15"
       : tone === "pink"
-        ? "bg-[#FBEAFF] text-[#D94FEA]"
+        ? "bg-gradient-to-br from-[#FBEAFF] to-[#F3D8FF] text-[#C026D3] border border-[#D94FEA]/15"
         : tone === "success"
-          ? "bg-[#16B981]/12 text-[#16B981]"
+          ? "bg-gradient-to-br from-[#E6FAF3] to-[#C8F3E5] text-[#0F8C61] border border-[#16B981]/20"
           : tone === "warning"
-            ? "bg-[#F59E0B]/12 text-[#F59E0B]"
-            : "bg-[#EAF3FF] text-[#3185F6]";
+            ? "bg-gradient-to-br from-[#FFF6E5] to-[#FFE7BA] text-[#D97706] border border-[#F59E0B]/20"
+            : "bg-gradient-to-br from-[#EAF3FF] to-[#D8E9FF] text-[#3185F6] border border-[#3185F6]/15";
 
   return (
     <div
       className={cn(
-        "rounded-[18px] border p-5 transition-all duration-150",
+        "rounded-[20px] border p-5 transition-all duration-200 hover:-translate-y-0.5",
         gradient
-          ? "bg-brand-gradient text-white border-transparent shadow-soft"
-          : "bg-white border-[#E1E5F5] shadow-card hover:border-[#3185F6]/35",
+          ? "bg-brand-gradient text-white border-transparent shadow-soft-lg"
+          : "bg-white/90 backdrop-blur-xs border-[#E1E5F5] shadow-card hover:border-[#3185F6]/35 hover:shadow-card-hover",
         className,
       )}
     >
@@ -43,7 +43,7 @@ export function StatisticCard({
         <div className="min-w-0">
           <p
             className={cn(
-              "text-xs font-semibold tracking-wide uppercase",
+              "text-[11px] font-bold tracking-wider uppercase",
               gradient ? "text-white/80" : "text-[#68739B]",
             )}
           >
@@ -66,7 +66,7 @@ export function StatisticCard({
         {icon && (
           <div
             className={cn(
-              "h-10 w-10 rounded-xl flex items-center justify-center shrink-0",
+              "h-11 w-11 rounded-2xl flex items-center justify-center shrink-0",
               gradient ? "bg-white/20 text-white" : iconTone,
             )}
           >

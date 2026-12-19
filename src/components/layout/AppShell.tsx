@@ -20,11 +20,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   }, [progress, fetchProgress]);
 
   return (
-    <div className="min-h-screen flex bg-[#F5F6FF] text-[#111B55]">
+    <div className="min-h-screen flex text-[#111B55]">
       <Sidebar />
       <div className="flex-1 flex flex-col min-w-0">
         <Topbar />
-        <main className="flex-1 px-4 sm:px-6 lg:px-8 py-6 pb-24 lg:pb-8">{children}</main>
+        <main className="flex-1 px-4 sm:px-6 lg:px-8 py-5 sm:py-6 pb-24 lg:pb-8">
+          {children}
+        </main>
       </div>
       <MobileBottomNav />
     </div>

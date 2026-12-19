@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { motion } from "framer-motion";
 import { cn } from "@/lib/cn";
 
 export function LinearProgress({
@@ -11,7 +12,7 @@ export function LinearProgress({
   label,
 }: {
   value: number;
-  color?: "gradient" | "blue" | "purple" | "success" | "warning" | "error";
+  color?: "gradient" | "blue" | "purple" | "pink" | "success" | "warning" | "error";
   height?: "sm" | "md" | "lg";
   className?: string;
   label?: string;
@@ -21,15 +22,17 @@ export function LinearProgress({
     color === "gradient"
       ? "bg-brand-gradient"
       : color === "blue"
-        ? "bg-[#3185F6]"
+        ? "bg-gradient-to-r from-[#3185F6] to-[#4361EE]"
         : color === "purple"
-          ? "bg-[#7138E8]"
-          : color === "success"
-            ? "bg-[#16B981]"
-            : color === "warning"
-              ? "bg-[#F59E0B]"
-              : "bg-[#EF476F]";
-  const h = height === "sm" ? "h-1.5" : height === "lg" ? "h-3" : "h-2";
+          ? "bg-gradient-to-r from-[#7138E8] to-[#9B4DFF]"
+          : color === "pink"
+            ? "bg-gradient-to-r from-[#9B4DFF] to-[#D94FEA]"
+            : color === "success"
+              ? "bg-gradient-to-r from-[#10B981] to-[#16B981]"
+              : color === "warning"
+                ? "bg-gradient-to-r from-[#F59E0B] to-[#FBBF24]"
+                : "bg-gradient-to-r from-[#EF476F] to-[#F43F5E]";
+  const h = height === "sm" ? "h-1.5" : height === "lg" ? "h-3" : "h-2.5";
 
   return (
     <div
@@ -40,13 +43,27 @@ export function LinearProgress({
       aria-valuemax={100}
       aria-label={label}
     >
-      <div
-        className={cn("h-full rounded-full transition-all duration-500", fill)}
-        style={{ width: `${clamped}%` }}
+      <motion.div
+        initial={{ width: 0 }}
+        animate={{ width: `${clamped}%` }}
+        transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+        className={cn("h-full rounded-full", fill)}
       />
     </div>
   );
 }
+
+export type RingVariant = "gradient" | "blue" | "indigo" | "purple" | "pink" | "success" | "warning";
+
+const RING_STOPS: Record<RingVariant, [string, string, string]> = {
+  gradient: ["#38BDF8", "#7138E8", "#D94FEA"],
+  blue: ["#38BDF8", "#3185F6", "#4361EE"],
+  indigo: ["#3185F6", "#4361EE", "#7138E8"],
+  purple: ["#4361EE", "#7138E8", "#9B4DFF"],
+  pink: ["#7138E8", "#9B4DFF", "#D94FEA"],
+  success: ["#34D399", "#16B981", "#059669"],
+  warning: ["#FBBF24", "#F59E0B", "#EA580C"],
+};
 
 export function CircularProgress({
   value,
@@ -54,27 +71,37 @@ export function CircularProgress({
   strokeWidth = 11,
   label,
   sublabel,
+  variant = "gradient",
+  trackColor = "#EAF0FF",
+  compact = false,
 }: {
   value: number;
   size?: number;
   strokeWidth?: number;
   label?: string;
   sublabel?: string;
+  variant?: RingVariant;
+  trackColor?: string;
+  compact?: boolean;
 }) {
   const clamped = Math.max(0, Math.min(100, Math.round(value)));
   const radius = (size - strokeWidth) / 2;
   const circumference = 2 * Math.PI * radius;
   const offset = circumference - (clamped / 100) * circumference;
   const gradId = React.useId();
+  const [c1, c2, c3] = RING_STOPS[variant];
 
   return (
-    <div className="relative inline-flex items-center justify-center shrink-0" style={{ width: size, height: size }}>
-      <svg width={size} height={size} className="-rotate-90">
+    <div
+      className="relative inline-flex items-center justify-center shrink-0"
+      style={{ width: size, height: size }}
+    >
+      <svg width={size} height={size} className="-rotate-90 drop-shadow-[0_4px_12px_rgba(113,56,232,0.12)]">
         <defs>
           <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#3185F6" />
-            <stop offset="55%" stopColor="#7138E8" />
-            <stop offset="100%" stopColor="#D94FEA" />
+            <stop offset="0%" stopColor={c1} />
+            <stop offset="52%" stopColor={c2} />
+            <stop offset="100%" stopColor={c3} />
           </linearGradient>
         </defs>
         <circle
@@ -82,10 +109,10 @@ export function CircularProgress({
           cy={size / 2}
           r={radius}
           fill="none"
-          stroke="#EAF3FF"
+          stroke={trackColor}
           strokeWidth={strokeWidth}
         />
-        <circle
+        <motion.circle
           cx={size / 2}
           cy={size / 2}
           r={radius}
@@ -94,16 +121,29 @@ export function CircularProgress({
           strokeWidth={strokeWidth}
           strokeLinecap="round"
           strokeDasharray={circumference}
-          strokeDashoffset={offset}
-          className="transition-all duration-700"
+          initial={{ strokeDashoffset: circumference }}
+          animate={{ strokeDashoffset: offset }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
-        <span className="text-2xl sm:text-3xl font-extrabold text-[#111B55] tabular-nums leading-none">
+        <span
+          className={cn(
+            "font-extrabold text-[#111B55] tabular-nums leading-none",
+            compact ? "text-base sm:text-lg" : "text-2xl sm:text-3xl",
+          )}
+        >
           {label ?? `${clamped}%`}
         </span>
         {sublabel && (
-          <span className="text-[11px] font-semibold text-[#68739B] mt-1">{sublabel}</span>
+          <span
+            className={cn(
+              "font-semibold text-[#68739B] mt-1",
+              compact ? "text-[10px]" : "text-[11px]",
+            )}
+          >
+            {sublabel}
+          </span>
         )}
       </div>
     </div>

@@ -4,7 +4,7 @@ import { cn } from "@/lib/cn";
 export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
   padding?: "none" | "sm" | "md" | "lg";
   interactive?: boolean;
-  tint?: "white" | "lavender" | "blue" | "pink";
+  tint?: "white" | "glass" | "lavender" | "blue" | "pink";
 }
 
 const PADDING: Record<NonNullable<CardProps["padding"]>, string> = {
@@ -15,10 +15,11 @@ const PADDING: Record<NonNullable<CardProps["padding"]>, string> = {
 };
 
 const TINTS: Record<NonNullable<CardProps["tint"]>, string> = {
-  white: "bg-white border-[#E1E5F5]",
-  lavender: "bg-[#F0EBFF]/75 border-[#7138E8]/15",
-  blue: "bg-[#EAF3FF]/80 border-[#3185F6]/15",
-  pink: "bg-[#FBEAFF]/75 border-[#D94FEA]/15",
+  white: "bg-white/90 backdrop-blur-xs border-[#E1E5F5]/90",
+  glass: "bg-white/80 backdrop-blur-md border-white/90 ring-1 ring-[#E1E5F5]/80",
+  lavender: "bg-gradient-to-br from-[#F0EBFF]/90 to-[#FBEAFF]/75 backdrop-blur-xs border-[#7138E8]/15",
+  blue: "bg-gradient-to-br from-[#EAF3FF]/90 to-[#F0EBFF]/70 backdrop-blur-xs border-[#3185F6]/15",
+  pink: "bg-gradient-to-br from-[#FBEAFF]/90 to-[#F0EBFF]/70 backdrop-blur-xs border-[#D94FEA]/15",
 };
 
 export function Card({
@@ -32,7 +33,7 @@ export function Card({
   return (
     <div
       className={cn(
-        "rounded-[18px] border shadow-card",
+        "rounded-[20px] border shadow-card",
         TINTS[tint],
         PADDING[padding],
         interactive &&
@@ -63,16 +64,16 @@ export function CardHeader({
     <div className={cn("flex flex-wrap items-start justify-between gap-3 mb-4", className)}>
       <div className="flex items-start gap-3 min-w-0">
         {icon && (
-          <div className="h-10 w-10 rounded-xl bg-[#EAF3FF] text-[#3185F6] flex items-center justify-center shrink-0">
+          <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-[#EAF3FF] to-[#F0EBFF] border border-[#3185F6]/15 text-[#3185F6] flex items-center justify-center shrink-0">
             {icon}
           </div>
         )}
         <div className="min-w-0">
-          <h2 className="text-base sm:text-lg font-bold text-[#111B55] tracking-tight truncate">
+          <h2 className="text-[15px] sm:text-base font-extrabold text-[#111B55] tracking-tight truncate">
             {title}
           </h2>
           {subtitle && (
-            <p className="text-xs sm:text-sm text-[#68739B] mt-0.5 line-clamp-2">{subtitle}</p>
+            <p className="text-xs text-[#68739B] mt-0.5 line-clamp-2">{subtitle}</p>
           )}
         </div>
       </div>

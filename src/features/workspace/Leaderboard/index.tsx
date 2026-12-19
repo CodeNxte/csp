@@ -133,13 +133,21 @@ export function Leaderboard() {
         {top3.map((leader, idx) => (
           <Card
             key={leader.userId ?? leader.id ?? leader.rank ?? idx}
-            tint={idx === 0 ? "lavender" : "white"}
+            tint={idx === 0 ? "lavender" : idx === 1 ? "blue" : "glass"}
             className="relative overflow-hidden"
             padding="md"
           >
             <div className="flex items-start justify-between gap-2">
               <div className="flex items-center gap-3">
-                <div className="h-11 w-11 rounded-2xl bg-brand-gradient text-white font-extrabold flex items-center justify-center shadow-sm">
+                <div
+                  className={`h-11 w-11 rounded-2xl font-extrabold flex items-center justify-center shadow-soft ${
+                    idx === 0
+                      ? "bg-gradient-to-br from-[#FBBF24] to-[#D97706] text-white"
+                      : idx === 1
+                        ? "bg-gradient-to-br from-[#3185F6] to-[#4361EE] text-white"
+                        : "bg-gradient-to-br from-[#7138E8] to-[#D94FEA] text-white"
+                  }`}
+                >
                   #{leader.rank}
                 </div>
                 <div>

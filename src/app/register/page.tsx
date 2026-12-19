@@ -46,18 +46,20 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F5F6FF] flex flex-col justify-center items-center px-4 py-12">
+    <div className="min-h-screen flex flex-col justify-center items-center px-4 py-12">
       <div className="w-full max-w-md space-y-6">
         <div className="text-center space-y-2">
           <Link href="/" className="inline-flex items-center gap-2.5">
-            <img src="/Logo.png" alt="CareerSphereAI logo" className="h-10 w-10 rounded-xl object-contain" />
-            <span className="text-xl font-extrabold text-[#111B55]">CareerSphereAI</span>
+            <img src="/Logo.png" alt="CareerSphereAI logo" className="h-11 w-11 rounded-2xl object-contain shadow-xs bg-white p-1" />
+            <span className="text-xl font-extrabold text-[#111B55]">
+              Career<span className="text-brand-gradient">SphereAI</span>
+            </span>
           </Link>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-[#111B55]">Create your account</h1>
-          <p className="text-sm text-[#68739B]">Start tracking your skills, ATS score, and interview readiness.</p>
+          <p className="text-sm text-[#475280]">Start tracking your skills, ATS score, and interview readiness.</p>
         </div>
 
-        <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-6 sm:p-8 shadow-soft space-y-4">
+        <div className="rounded-[26px] border border-white/90 bg-white/90 backdrop-blur-md p-6 sm:p-8 shadow-soft-lg space-y-4">
           {error && (
             <div className="rounded-xl border border-[#EF476F]/30 bg-[#EF476F]/10 px-4 py-3 text-xs font-semibold text-[#C82952]">
               {error}
