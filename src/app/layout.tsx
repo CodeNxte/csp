@@ -1,27 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Plus_Jakarta_Sans, DM_Sans, JetBrains_Mono } from "next/font/google";
+import { Playpen_Sans } from "next/font/google";
 import "./globals.css";
 import { Providers } from "./providers";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const playpenSans = Playpen_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-display",
-  display: "swap",
-});
-
-const dmSans = DM_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-mono",
+  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-playpen-sans",
   display: "swap",
 });
 
@@ -57,7 +43,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${plusJakarta.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}
+      className={playpenSans.variable}
     >
       <body className="min-h-dvh bg-[#F5F6FF] font-sans text-[#111B55] antialiased">
         <Providers>{children}</Providers>

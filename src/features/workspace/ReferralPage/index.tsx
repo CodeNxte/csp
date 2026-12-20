@@ -230,7 +230,7 @@ export function ReferralPage() {
               Your Referral Code
             </p>
             <div className="flex items-center gap-2 rounded-full border border-[#E1E5F5] bg-white pl-4 pr-1.5 py-1.5 shadow-xs">
-              <span className="font-mono text-sm sm:text-base font-extrabold text-[#111B55] tracking-wider flex-1">
+              <span className="font-sans tabular-nums text-sm sm:text-base font-extrabold text-[#111B55] tracking-wider flex-1">
                 {data.code}
               </span>
               <Button size="sm" variant="primary" onClick={() => handleCopy(data.code, "code")}>
@@ -312,7 +312,7 @@ export function ReferralPage() {
               className={`rounded-2xl border p-4 transition-all hover:-translate-y-0.5 ${
                 m.achieved
                   ? "border-[#16B981]/35 bg-gradient-to-br from-[#E6FAF3] to-white shadow-xs"
-                  : "border-[#E1E5F5] bg-white/75"
+                  : "border-[#E1E5F5] bg-white/95"
               }`}
             >
               <div className="flex items-center justify-between gap-2">

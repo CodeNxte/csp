@@ -8,6 +8,7 @@ export function StatisticCard({
   icon,
   tone = "blue",
   gradient = false,
+  compactValue = false,
   className,
 }: {
   label: string;
@@ -16,6 +17,7 @@ export function StatisticCard({
   icon?: React.ReactNode;
   tone?: "blue" | "purple" | "pink" | "success" | "warning";
   gradient?: boolean;
+  compactValue?: boolean;
   className?: string;
 }) {
   const iconTone =
@@ -32,10 +34,10 @@ export function StatisticCard({
   return (
     <div
       className={cn(
-        "rounded-[20px] border p-5 transition-all duration-200 hover:-translate-y-0.5",
+        "rounded-[20px] border p-5 transition-all duration-200 hover:-translate-y-0.5 flex flex-col justify-between",
         gradient
           ? "bg-brand-gradient text-white border-transparent shadow-soft-lg"
-          : "bg-white/90 backdrop-blur-xs border-[#E1E5F5] shadow-card hover:border-[#3185F6]/35 hover:shadow-card-hover",
+          : "bg-white/95 backdrop-blur-xs border-[#E1E5F5] shadow-card hover:border-[#3185F6]/35 hover:shadow-card-hover",
         className,
       )}
     >
@@ -51,7 +53,8 @@ export function StatisticCard({
           </p>
           <p
             className={cn(
-              "mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight tabular-nums",
+              "mt-2 font-extrabold tracking-tight tabular-nums leading-tight",
+              compactValue ? "text-lg sm:text-xl" : "text-2xl sm:text-3xl",
               gradient ? "text-white" : "text-[#111B55]",
             )}
           >

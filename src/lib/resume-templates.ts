@@ -16,10 +16,10 @@ export interface ResolvedTemplate {
 }
 
 const BUILTINS: Record<string, TemplateDefinition> = {
-  classic: { accentColor: "#111B55", fontFamily: "Inter", layout: "single-column", showHeaderDivider: true },
-  modern: { accentColor: "#3185F6", fontFamily: "Plus Jakarta Sans", layout: "single-column", showHeaderDivider: true },
-  executive: { accentColor: "#7138E8", fontFamily: "Plus Jakarta Sans", layout: "executive", showHeaderDivider: true },
-  minimal: { accentColor: "#111B55", fontFamily: "DM Sans", layout: "single-column", showHeaderDivider: false },
+  classic: { accentColor: "#111B55", fontFamily: "Playpen Sans", layout: "single-column", showHeaderDivider: true },
+  modern: { accentColor: "#3185F6", fontFamily: "Playpen Sans", layout: "single-column", showHeaderDivider: true },
+  executive: { accentColor: "#7138E8", fontFamily: "Playpen Sans", layout: "executive", showHeaderDivider: true },
+  minimal: { accentColor: "#111B55", fontFamily: "Playpen Sans", layout: "single-column", showHeaderDivider: false },
 };
 
 export function builtinDefinition(templateId = "modern"): TemplateDefinition {

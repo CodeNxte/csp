@@ -25,22 +25,22 @@ export default function WorkspaceError({
 
   return (
     <div className="flex w-full flex-1 items-center justify-center p-4 sm:p-6 lg:p-8">
-      <div className="w-full max-w-lg rounded-[20px] border border-[#E2E8F0] bg-[#FFFFFF] p-6 sm:p-8 text-center shadow-card">
-        <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-red-50 border border-red-200 text-[#DC2626]">
+      <div className="w-full max-w-lg rounded-[20px] border border-[#E1E5F5] bg-white/95 backdrop-blur-xs p-6 sm:p-8 text-center shadow-card">
+        <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EF476F]/10 border border-[#EF476F]/25 text-[#EF476F]">
           <AlertTriangle className="h-7 w-7" aria-hidden />
         </div>
 
-        <h2 className="text-xl font-bold tracking-tight text-[#11183F]">
+        <h2 className="text-xl font-extrabold tracking-tight text-[#111B55]">
           Module temporarily unavailable
         </h2>
 
-        <p className="mt-2 text-sm text-[#64748B] leading-relaxed">
+        <p className="mt-2 text-sm text-[#68739B] leading-relaxed">
           {error.message || "An unexpected error occurred while loading this section."}
         </p>
 
         {error.digest && (
-          <p className="mt-2 text-xs text-[#94A3B8] font-mono">
-            Error ID: {error.digest}
+          <p className="mt-2 text-xs text-[#68739B] tabular-nums">
+            Reference ID: {error.digest}
           </p>
         )}
 
@@ -50,17 +50,17 @@ export default function WorkspaceError({
             variant="primary"
             className="w-full sm:w-auto"
           >
-            <RotateCcw className="h-4 w-4 mr-2" />
-            Try again
+            <RotateCcw className="h-4 w-4" />
+            <span>Try again</span>
           </Button>
 
           <Link href="/dashboard" className="w-full sm:w-auto">
             <Button
-              variant="secondary"
+              variant="outline"
               className="w-full sm:w-auto"
             >
-              <Home className="h-4 w-4 mr-2" />
-              Return to Dashboard
+              <Home className="h-4 w-4" />
+              <span>Return to Dashboard</span>
             </Button>
           </Link>
         </div>

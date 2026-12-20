@@ -35,6 +35,7 @@ export function Providers({ children }: { children: ReactNode }) {
                 border: "1px solid #E1E5F5",
                 borderRadius: "16px",
                 boxShadow: "0 12px 32px rgba(67, 97, 238, 0.14)",
+                fontFamily: 'var(--font-playpen-sans), "Playpen Sans", sans-serif',
                 fontSize: "13px",
                 fontWeight: 600,
                 padding: "10px 14px",

@@ -109,7 +109,7 @@ export function Topbar() {
   const isAdmin = user && ["admin", "super_admin", "content_admin"].includes(user.role);
 
   return (
-    <header className="sticky top-0 z-20 h-[72px] bg-white/80 backdrop-blur-md border-b border-[#E1E5F5]/70 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+    <header className="sticky top-0 z-20 h-[72px] bg-white/92 backdrop-blur-md border-b border-[#E1E5F5]/85 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
       {/* Left: Mobile Drawer Button + Search */}
       <div className="flex items-center gap-3 flex-1 min-w-0 max-w-xl">
         <button

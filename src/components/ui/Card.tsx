@@ -15,11 +15,11 @@ const PADDING: Record<NonNullable<CardProps["padding"]>, string> = {
 };
 
 const TINTS: Record<NonNullable<CardProps["tint"]>, string> = {
-  white: "bg-white/90 backdrop-blur-xs border-[#E1E5F5]/90",
-  glass: "bg-white/80 backdrop-blur-md border-white/90 ring-1 ring-[#E1E5F5]/80",
-  lavender: "bg-gradient-to-br from-[#F0EBFF]/90 to-[#FBEAFF]/75 backdrop-blur-xs border-[#7138E8]/15",
-  blue: "bg-gradient-to-br from-[#EAF3FF]/90 to-[#F0EBFF]/70 backdrop-blur-xs border-[#3185F6]/15",
-  pink: "bg-gradient-to-br from-[#FBEAFF]/90 to-[#F0EBFF]/70 backdrop-blur-xs border-[#D94FEA]/15",
+  white: "bg-white/95 backdrop-blur-xs border-[#E1E5F5]",
+  glass: "bg-white/90 backdrop-blur-md border-white ring-1 ring-[#E1E5F5]/90",
+  lavender: "bg-gradient-to-br from-[#F0EBFF]/95 to-[#FBEAFF]/85 backdrop-blur-xs border-[#7138E8]/18",
+  blue: "bg-gradient-to-br from-[#EAF3FF]/95 to-[#F0EBFF]/80 backdrop-blur-xs border-[#3185F6]/18",
+  pink: "bg-gradient-to-br from-[#FBEAFF]/95 to-[#F0EBFF]/80 backdrop-blur-xs border-[#D94FEA]/18",
 };
 
 export function Card({

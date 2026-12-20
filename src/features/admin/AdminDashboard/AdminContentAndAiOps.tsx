@@ -397,7 +397,7 @@ export function AdminContentAndAiOps({ mode }: { mode: "content" | "ai_ops" }) {
               rows={9}
               value={addJson}
               onChange={(e) => setAddJson(e.target.value)}
-              className="w-full rounded-xl border border-[#E1E5F5] bg-white p-3 font-mono text-xs text-[#111B55]"
+              className="w-full rounded-xl border border-[#E1E5F5] bg-white p-3 font-sans text-xs text-[#111B55] focus:border-[#3185F6]/50 focus:outline-none focus:ring-2 focus:ring-[#3185F6]/20"
             />
             <div className="flex justify-end gap-2">
               <Button type="button" variant="secondary" onClick={() => setAddOpen(false)}>Cancel</Button>
@@ -639,7 +639,7 @@ export function AdminContentAndAiOps({ mode }: { mode: "content" | "ai_ops" }) {
               value={promptDraft}
               onChange={(e) => setPromptDraft(e.target.value)}
               disabled={!editingPrompt.isEditable}
-              className="w-full rounded-xl border border-[#E1E5F5] bg-white p-3 font-mono text-xs text-[#111B55]"
+              className="w-full rounded-xl border border-[#E1E5F5] bg-white p-3 font-sans text-xs text-[#111B55] focus:border-[#3185F6]/50 focus:outline-none focus:ring-2 focus:ring-[#3185F6]/20"
             />
             <div className="flex justify-end gap-2">
               <Button type="button" variant="secondary" onClick={() => setEditingPrompt(null)}>Close</Button>

@@ -280,7 +280,7 @@ export function SkillEngine() {
       }
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <StatisticCard label="Target Role" value={data.targetRole} subtext={activeStage ? `Stage ${activeStage.stage} · ${activeStage.title}` : "3-Stage Track"} icon={<Target className="h-5 w-5" />} tone="blue" />
+        <StatisticCard label="Target Role" value={data.targetRole} compactValue subtext={activeStage ? `Stage ${activeStage.stage} · ${activeStage.title}` : "3-Stage Track"} icon={<Target className="h-5 w-5" />} tone="blue" />
         <StatisticCard label="Skills Cleared" value={`${completedItems}/${totalItems}`} subtext={`${completionPct}% track completion`} icon={<CheckCircle2 className="h-5 w-5" />} tone="success" />
         <StatisticCard label="Average Accuracy" value={`${avgScore}%`} subtext="Across assessed skills" icon={<Award className="h-5 w-5" />} tone="purple" />
         <StatisticCard label="Final Stage Exam" value={isFinalExamUnlocked ? "Unlocked" : "Locked"} subtext={isFinalExamUnlocked ? "Ready to attempt" : "Clear 50% of skills first"} icon={isFinalExamUnlocked ? <Trophy className="h-5 w-5" /> : <Lock className="h-5 w-5" />} tone="pink" />
@@ -349,7 +349,7 @@ export function SkillEngine() {
                   </span>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
                   {stage.skills.map((item) => {
                     const score = Number(item.bestScore ?? 0);
                     const attempts = recentSessions.filter(
@@ -359,24 +359,22 @@ export function SkillEngine() {
                       <Card key={`${stage.id}-${item.name}`} interactive className="flex flex-col justify-between" padding="md">
                         <div className="space-y-3">
                           <div className="flex items-start justify-between gap-2">
-                            <div className="flex items-center gap-2.5 min-w-0">
-                              <div
-                                className={`h-10 w-10 rounded-xl flex items-center justify-center shrink-0 ${
-                                  item.passed ? "bg-[#16B981]/12 text-[#16B981]" : "bg-[#EAF3FF] text-[#3185F6]"
-                                }`}
-                              >
-                                {item.passed ? <CheckCircle2 className="h-5 w-5" /> : <BookOpen className="h-5 w-5" />}
-                              </div>
-                              <div className="min-w-0">
-                                <h4 className="text-sm font-extrabold text-[#111B55] truncate">{item.name}</h4>
-                                <p className="text-[11px] text-[#68739B]">
-                                  {stage.stage === 1 ? "Core Requirement" : stage.stage === 2 ? "Applied Stack" : "Mastery Topic"}
-                                </p>
-                              </div>
+                            <div
+                              className={`h-10 w-10 rounded-xl flex items-center justify-center shrink-0 ${
+                                item.passed ? "bg-[#16B981]/12 text-[#16B981]" : "bg-[#EAF3FF] text-[#3185F6]"
+                              }`}
+                            >
+                              {item.passed ? <CheckCircle2 className="h-5 w-5" /> : <BookOpen className="h-5 w-5" />}
                             </div>
                             <Badge tone={item.passed ? "success" : "blue"}>
                               {item.passed ? "Cleared" : "Pending"}
                             </Badge>
+                          </div>
+                          <div className="min-w-0">
+                            <h4 className="text-sm font-extrabold text-[#111B55] leading-snug">{item.name}</h4>
+                            <p className="text-[11px] text-[#68739B] mt-0.5">
+                              {stage.stage === 1 ? "Core Requirement" : stage.stage === 2 ? "Applied Stack" : "Mastery Topic"}
+                            </p>
                           </div>
 
                           <div className="space-y-1.5 pt-1">

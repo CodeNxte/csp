@@ -4,7 +4,8 @@ import { cn } from "@/lib/cn";
 export function LoadingSkeleton({ className }: { className?: string }) {
   return (
     <div
-      className={cn("animate-pulse rounded-2xl bg-[#EAF3FF]/70 border border-[#E1E5F5]", className)}
+      aria-hidden="true"
+      className={cn("cs-shimmer rounded-2xl border border-[#E1E5F5]/90", className)}
     />
   );
 }

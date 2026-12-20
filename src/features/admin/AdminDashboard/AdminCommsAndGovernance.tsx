@@ -341,7 +341,7 @@ export function AdminCommsAndGovernance({ mode }: { mode: "comms" | "governance"
                 <div key={r.id} className="rounded-xl border border-[#E1E5F5] px-3 py-2 flex items-center justify-between">
                   <div className="min-w-0">
                     <p className="font-bold text-[#111B55] truncate">{r.referrerName}</p>
-                    <p className="text-[#68739B] font-mono">{r.code}</p>
+                    <p className="text-[#68739B] font-sans tabular-nums">{r.code}</p>
                   </div>
                   <Badge tone={r.status === "completed" ? "success" : "neutral"}>{r.status}</Badge>
                 </div>

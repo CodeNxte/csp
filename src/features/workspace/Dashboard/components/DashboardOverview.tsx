@@ -397,8 +397,8 @@ export function DashboardOverview() {
             <div className="w-full flex items-center justify-between gap-2">
               <div className="flex items-center gap-2 min-w-0">
                 <Trophy className="h-4.5 w-4.5 text-[#F59E0B] shrink-0" />
-                <h2 className="text-[15px] font-extrabold text-[#111B55] truncate">
-                  Your Career Score
+                <h2 className="text-[15px] font-extrabold text-[#111B55] whitespace-nowrap">
+                  Career Score
                 </h2>
               </div>
               <button

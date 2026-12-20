@@ -130,7 +130,7 @@ export function AchievementsPage() {
                     : idx % 3 === 0
                       ? "border-[#7138E8]/20 bg-gradient-to-b from-[#F3EDFF] to-white shadow-card hover:shadow-card-hover"
                       : "border-[#3185F6]/20 bg-gradient-to-b from-[#EAF3FF] to-white shadow-card hover:shadow-card-hover"
-                  : "border-[#E1E5F5] bg-white/75 opacity-80 hover:opacity-100"
+                  : "border-[#E1E5F5] bg-white/95 opacity-90 hover:opacity-100"
               }`}
             >
               <div className="flex items-start justify-between gap-2">

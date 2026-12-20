@@ -128,8 +128,13 @@ export function PageTransition({
   className?: string;
 }) {
   return (
-    <div className={className}>
+    <motion.div
+      initial={{ opacity: 1, y: 6 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.28, ease: MOTION_EASE }}
+      className={className}
+    >
       {children}
-    </div>
+    </motion.div>
   );
 }

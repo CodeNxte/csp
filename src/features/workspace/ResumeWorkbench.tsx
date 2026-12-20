@@ -368,54 +368,66 @@ export function ResumeWorkbench() {
       icon={<FileText className="h-5 w-5" />}
       actions={
         <div className="flex flex-wrap items-center gap-2">
+          {activeId && (
+            <Button variant="soft" size="sm" onClick={() => { setAuditInitialTab("optimize"); setAuditModalOpen(true); }}>
+              <Wand2 className="h-3.5 w-3.5" />
+              <span>AI Optimize &amp; JD</span>
+            </Button>
+          )}
+          <Button size="sm" loading={saving} onClick={handleSave}>
+            <Save className="h-3.5 w-3.5" />
+            <span>Save Resume</span>
+          </Button>
+        </div>
+      }
+    >
+      {/* Secondary Document Toolbar */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-[18px] border border-[#E1E5F5] bg-white/95 backdrop-blur-xs px-4 py-2.5 shadow-card">
+        <div className="flex flex-wrap items-center gap-2">
           <Button variant="outline" size="sm" onClick={handleCreateBlank}>
             <Plus className="h-3.5 w-3.5" />
-            <span>New</span>
+            <span>New Draft</span>
           </Button>
           {activeId && (
             <>
-              <label className="inline-flex items-center gap-1.5 rounded-full border border-[#E1E5F5] bg-white px-3.5 h-9 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]/50 cursor-pointer whitespace-nowrap">
+              <label className="inline-flex items-center gap-1.5 rounded-full border border-[#E1E5F5] bg-white px-3.5 h-9 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]/50 hover:bg-[#F5F6FF] cursor-pointer whitespace-nowrap transition-colors">
                 <FileUp className="h-3.5 w-3.5 text-[#3185F6]" />
-                <span>Import</span>
+                <span>Import File</span>
                 <input type="file" accept=".pdf,.doc,.docx,.txt" className="sr-only" onChange={handleImportFile} />
               </label>
-              <Button variant="soft" size="sm" onClick={() => { setAuditInitialTab("optimize"); setAuditModalOpen(true); }}>
-                <Wand2 className="h-3.5 w-3.5" />
-                <span>AI Optimize &amp; JD</span>
-              </Button>
               <Button variant="outline" size="sm" onClick={() => { setAuditInitialTab("snapshots"); setAuditModalOpen(true); }}>
                 <History className="h-3.5 w-3.5 text-[#7138E8]" />
                 <span>Snapshots</span>
               </Button>
               <Button variant="outline" size="sm" onClick={handleShare}>
                 <Share2 className="h-3.5 w-3.5 text-[#3185F6]" />
-                <span>Share</span>
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => void apiDownload(`/api/resume/${activeId}/download/pdf`, `${title || "resume"}.pdf`).catch((e) => toast.error(e.message))}
-              >
-                <Download className="h-3.5 w-3.5 text-[#3185F6]" />
-                <span>PDF</span>
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => void apiDownload(`/api/resume/${activeId}/download/docx`, `${title || "resume"}.docx`).catch((e) => toast.error(e.message))}
-              >
-                <Download className="h-3.5 w-3.5 text-[#7138E8]" />
-                <span>DOCX</span>
+                <span>Share Link</span>
               </Button>
             </>
           )}
-          <Button size="sm" loading={saving} onClick={handleSave}>
-            <Save className="h-3.5 w-3.5" />
-            <span>Save</span>
-          </Button>
         </div>
-      }
-    >
+        {activeId && (
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => void apiDownload(`/api/resume/${activeId}/download/pdf`, `${title || "resume"}.pdf`).catch((e) => toast.error(e.message))}
+            >
+              <Download className="h-3.5 w-3.5 text-[#3185F6]" />
+              <span>Export PDF</span>
+            </Button>
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() => void apiDownload(`/api/resume/${activeId}/download/docx`, `${title || "resume"}.docx`).catch((e) => toast.error(e.message))}
+            >
+              <Download className="h-3.5 w-3.5 text-[#7138E8]" />
+              <span>Export DOCX</span>
+            </Button>
+          </div>
+        )}
+      </div>
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left Structured Editor */}
         <Card className="lg:col-span-6 space-y-4" padding="md">

@@ -136,7 +136,7 @@ export function Sidebar() {
   const navContent = (isMobile = false) => {
     const compact = sidebarCollapsed && !isMobile;
     return (
-      <div className="flex h-full flex-col bg-white/90 backdrop-blur-md border-r border-white/80 shadow-[4px_0_24px_rgba(67,97,238,0.06)]">
+      <div className="flex h-full flex-col bg-white/95 backdrop-blur-md border-r border-[#E1E5F5]/85 shadow-[4px_0_24px_rgba(67,97,238,0.06)]">
         {/* Brand Header */}
         <div
           className={cn(
@@ -192,7 +192,7 @@ export function Sidebar() {
         </div>
 
         {/* Navigation Items */}
-        <nav className="flex-1 overflow-y-auto px-3 py-4 space-y-3.5">
+        <nav className="flex-1 overflow-y-auto px-3 py-3 space-y-2">
           {compact && (
             <button
               type="button"
@@ -290,11 +290,11 @@ export function Sidebar() {
                             aria-current={active ? "page" : undefined}
                             title={compact ? item.label : undefined}
                             className={cn(
-                              "flex items-center gap-2.5 rounded-xl px-3 py-2 text-[13px] transition-all whitespace-nowrap",
+                              "flex items-center gap-2.5 rounded-xl px-3 py-1.5 text-[12.5px] transition-all whitespace-nowrap",
                               active
-                                ? "bg-gradient-to-r from-[#EAF3FF] to-[#F0EBFF] text-[#3185F6] font-bold border border-[#3185F6]/15 shadow-xs"
+                                ? "bg-gradient-to-r from-[#EAF3FF] to-[#F0EBFF] text-[#3185F6] font-bold border border-[#3185F6]/20 shadow-xs"
                                 : "text-[#475280] font-medium hover:bg-[#F5F6FF] hover:text-[#111B55]",
-                              compact && "justify-center px-0 py-2.5",
+                              compact && "justify-center px-0 py-2",
                             )}
                           >
                             <Icon

@@ -36,9 +36,9 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ["var(--font-sans)", "Plus Jakarta Sans", "DM Sans", "system-ui", "-apple-system", "sans-serif"],
-        display: ["var(--font-display)", "Plus Jakarta Sans", "system-ui", "sans-serif"],
-        mono: ["var(--font-mono)", "JetBrains Mono", "ui-monospace", "SFMono-Regular", "monospace"],
+        sans: ["var(--font-playpen-sans)", "Playpen Sans", "system-ui", "-apple-system", "sans-serif"],
+        display: ["var(--font-playpen-sans)", "Playpen Sans", "system-ui", "-apple-system", "sans-serif"],
+        mono: ["var(--font-playpen-sans)", "Playpen Sans", "system-ui", "-apple-system", "sans-serif"],
       },
       borderRadius: {
         card: "20px",

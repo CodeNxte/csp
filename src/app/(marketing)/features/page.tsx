@@ -279,7 +279,7 @@ export default function Page() {
                     </li>
                   ))}
                 </ul>
-                <p className="mt-5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-3 font-mono text-xs font-bold text-[#11183F]">
+                <p className="mt-5 rounded-xl border border-[#E1E5F5] bg-[#F5F6FF] px-4 py-3 font-sans tabular-nums text-xs font-bold text-[#111B55]">
                   overall = round( Skill × 0.50 + avg(ATS, Communication, Aptitude) × 0.50 )
                 </p>
               </div>

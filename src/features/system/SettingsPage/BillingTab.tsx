@@ -434,7 +434,7 @@ export function BillingTab() {
           <div className="space-y-4">
             <div className="rounded-2xl border border-[#E1E5F5] bg-[#F5F6FF] p-4 space-y-1">
               <p className="text-xs font-semibold text-[#68739B]">Order Reference</p>
-              <p className="text-sm font-bold text-[#111B55] font-mono break-all">{pendingOrder.order.id}</p>
+              <p className="text-sm font-bold text-[#111B55] font-sans tabular-nums break-all">{pendingOrder.order.id}</p>
               <p className="text-lg font-extrabold text-[#3185F6] pt-1">
                 ₹{Math.round(pendingOrder.order.amount / 100).toLocaleString()} {pendingOrder.order.currency}
               </p>
