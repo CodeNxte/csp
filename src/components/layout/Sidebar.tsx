@@ -208,6 +208,7 @@ export function Sidebar() {
           <Link
             href="/dashboard"
             onClick={() => setMobileMenuOpen(false)}
+            aria-current={pathname === "/dashboard" ? "page" : undefined}
             className={cn(
               "flex items-center justify-between gap-2 rounded-2xl px-3 py-2.5 text-sm font-bold transition-all whitespace-nowrap",
               pathname === "/dashboard"
@@ -253,6 +254,7 @@ export function Sidebar() {
                   <button
                     type="button"
                     onClick={() => toggleGroup(group.id)}
+                    aria-expanded={!isGroupCollapsed}
                     className="w-full flex items-center justify-between px-3 py-1.5 text-[12px] font-bold text-[#111B55] hover:text-[#3185F6] rounded-xl hover:bg-[#F5F6FF]/80 transition-colors cursor-pointer"
                   >
                     <span className="flex items-center gap-2 min-w-0 truncate">
@@ -285,6 +287,7 @@ export function Sidebar() {
                             key={item.href}
                             href={item.href}
                             onClick={() => setMobileMenuOpen(false)}
+                            aria-current={active ? "page" : undefined}
                             title={compact ? item.label : undefined}
                             className={cn(
                               "flex items-center gap-2.5 rounded-xl px-3 py-2 text-[13px] transition-all whitespace-nowrap",
@@ -318,11 +321,11 @@ export function Sidebar() {
             <div className="rounded-2xl bg-gradient-to-br from-[#EAF3FF]/80 to-[#F0EBFF]/70 border border-white shadow-xs p-3 space-y-2.5">
               <div className="flex items-center gap-2.5 min-w-0">
                 <div className="h-9 w-9 rounded-full bg-brand-gradient text-white flex items-center justify-center text-xs font-extrabold shadow-sm shrink-0">
-                  {(user?.name || "A").charAt(0).toUpperCase()}
+                  {(user?.name || "L").charAt(0).toUpperCase()}
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-xs font-extrabold text-[#111B55] truncate">
-                    {user?.name || "Aarav Sharma"}
+                    {user?.name || "Learner"}
                   </p>
                   <p className="text-[11px] font-medium text-[#68739B] truncate">
                     {progress?.level

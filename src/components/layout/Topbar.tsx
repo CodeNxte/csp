@@ -37,7 +37,9 @@ const QUICK_ROUTES = [
   { label: "XP & Achievements", href: "/achievements", group: "Progress" },
   { label: "Leaderboard", href: "/leaderboard", group: "Progress" },
   { label: "Refer & Earn", href: "/refer", group: "Progress" },
-  { label: "Settings & Billing", href: "/settings", group: "System" },
+  { label: "Notifications", href: "/notifications", group: "System" },
+  { label: "Profile & Settings", href: "/settings", group: "System" },
+  { label: "Plan & Billing", href: "/billing", group: "System" },
 ];
 
 export function Topbar() {
@@ -55,11 +57,14 @@ export function Topbar() {
 
   useEffect(() => {
     let mounted = true;
-    apiFetch<{ unreadCount?: number; notifications?: Array<{ read?: boolean }> }>("/api/notifications")
+    apiFetch<
+      Array<{ read?: boolean }> | { unreadCount?: number; notifications?: Array<{ read?: boolean }> }
+    >("/api/notifications")
       .then((res) => {
         if (!mounted) return;
-        const count =
-          typeof res.unreadCount === "number"
+        const count = Array.isArray(res)
+          ? res.filter((n) => !n.read).length
+          : typeof res.unreadCount === "number"
             ? res.unreadCount
             : Array.isArray(res.notifications)
               ? res.notifications.filter((n) => !n.read).length
@@ -77,8 +82,18 @@ export function Topbar() {
       if (searchRef.current && !searchRef.current.contains(e.target as Node)) setSearchOpen(false);
       if (profileRef.current && !profileRef.current.contains(e.target as Node)) setProfileOpen(false);
     };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setSearchOpen(false);
+        setProfileOpen(false);
+      }
+    };
     document.addEventListener("mousedown", onDown);
-    return () => document.removeEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
   }, []);
 
   const filtered = query.trim()
@@ -94,7 +109,7 @@ export function Topbar() {
   const isAdmin = user && ["admin", "super_admin", "content_admin"].includes(user.role);
 
   return (
-    <header className="sticky top-0 z-20 h-[68px] bg-white/75 backdrop-blur-md border-b border-white/80 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+    <header className="sticky top-0 z-20 h-[72px] bg-white/80 backdrop-blur-md border-b border-[#E1E5F5]/70 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
       {/* Left: Mobile Drawer Button + Search */}
       <div className="flex items-center gap-3 flex-1 min-w-0 max-w-xl">
         <button
@@ -118,7 +133,7 @@ export function Topbar() {
             }}
             placeholder="Search courses, skills, or topics..."
             aria-label="Quick search workspace modules"
-            className="w-full h-11 rounded-full border border-white/90 bg-white/90 shadow-card pl-11 pr-4 text-sm text-[#111B55] placeholder:text-[#68739B] focus:bg-white focus:border-[#3185F6]/60 focus:outline-none transition-all"
+            className="w-full h-11 rounded-full border border-white/90 bg-white/90 shadow-card pl-11 pr-4 text-sm text-[#111B55] placeholder:text-[#68739B] focus:bg-white focus:border-[#3185F6]/60 focus:outline-none focus:ring-2 focus:ring-[#3185F6]/20 transition-all"
           />
           {searchOpen && (
             <div className="absolute left-0 right-0 mt-2 rounded-2xl border border-[#E1E5F5] bg-white/95 backdrop-blur-md p-2 shadow-soft-lg z-40">
@@ -185,10 +200,10 @@ export function Topbar() {
             className="flex items-center gap-2 rounded-full border border-white/90 bg-white/90 shadow-card pl-1.5 pr-3 py-1 hover:border-[#3185F6]/45 transition-all cursor-pointer"
           >
             <span className="h-7 w-7 rounded-full bg-[#111B55] text-white text-xs font-extrabold flex items-center justify-center shrink-0">
-              {(user?.name || "A").charAt(0).toUpperCase()}
+              {(user?.name || "L").charAt(0).toUpperCase()}
             </span>
             <span className="hidden sm:block text-xs font-extrabold text-[#111B55] max-w-[110px] truncate">
-              {user?.name?.split(" ")[0] || "Aarav"}
+              {user?.name?.split(" ")[0] || "Learner"}
             </span>
             <ChevronDown className="h-3.5 w-3.5 text-[#68739B]" />
           </button>
@@ -196,8 +211,8 @@ export function Topbar() {
           {profileOpen && (
             <div className="absolute right-0 mt-2 w-56 rounded-2xl border border-[#E1E5F5] bg-white/95 backdrop-blur-md p-2 shadow-soft-lg z-40">
               <div className="px-3 py-2 border-b border-[#E1E5F5] mb-1">
-                <p className="text-xs font-extrabold text-[#111B55] truncate">{user?.name || "Aarav Sharma"}</p>
-                <p className="text-[11px] text-[#68739B] truncate">{user?.email || "candidate@careersphere.ai"}</p>
+                <p className="text-xs font-extrabold text-[#111B55] truncate">{user?.name || "CareerSphereAI Learner"}</p>
+                <p className="text-[11px] text-[#68739B] truncate">{user?.email || ""}</p>
               </div>
               <Link
                 href="/career-score"

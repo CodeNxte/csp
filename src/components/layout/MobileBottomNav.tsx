@@ -19,7 +19,7 @@ export function MobileBottomNav() {
   return (
     <nav
       aria-label="Mobile quick navigation"
-      className="fixed bottom-0 left-0 right-0 z-30 lg:hidden bg-white/95 backdrop-blur-md border-t border-white/80 shadow-[0_-4px_20px_rgba(67,97,238,0.08)] px-2 py-1.5 flex items-center justify-around"
+      className="fixed bottom-0 left-0 right-0 z-30 lg:hidden bg-white/95 backdrop-blur-md border-t border-white/80 shadow-[0_-4px_20px_rgba(67,97,238,0.08)] px-2 pt-1.5 pb-[max(0.375rem,env(safe-area-inset-bottom))] flex items-center justify-around"
     >
       {ITEMS.map((item) => {
         const Icon = item.icon;
@@ -28,6 +28,7 @@ export function MobileBottomNav() {
           <Link
             key={item.href}
             href={item.href}
+            aria-current={active ? "page" : undefined}
             className={cn(
               "flex flex-col items-center justify-center gap-0.5 rounded-xl px-3 py-1 text-[11px] font-bold transition-all",
               active

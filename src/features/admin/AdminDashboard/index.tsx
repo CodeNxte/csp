@@ -98,7 +98,7 @@ export function AdminDashboard() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-[#F5F6FF] p-6 sm:p-10">
+      <div className="min-h-screen p-6 sm:p-10">
         <div className="mx-auto max-w-7xl space-y-6">
           <LoadingSkeleton className="h-20" />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -115,7 +115,7 @@ export function AdminDashboard() {
 
   if (forbidden) {
     return (
-      <div className="min-h-screen bg-[#F5F6FF] flex items-center justify-center p-4">
+      <div className="min-h-screen flex items-center justify-center p-4">
         <Card className="max-w-md w-full text-center space-y-4" padding="lg">
           <div className="mx-auto h-12 w-12 rounded-2xl bg-[#F0EBFF] text-[#7138E8] flex items-center justify-center">
             <Shield className="h-6 w-6" />
@@ -139,28 +139,29 @@ export function AdminDashboard() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F5F6FF]">
-      <header className="sticky top-0 z-30 border-b border-[#E1E5F5] bg-white/95 backdrop-blur-md">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <img src="/Logo.png" alt="CareerSphereAI" className="h-8 w-8 rounded-lg object-contain" />
-            <div>
-              <h1 className="text-base font-extrabold text-[#111B55]">CareerSphereAI Admin Console</h1>
-              <p className="text-[11px] text-[#68739B]">Full-stack governance, users, 10 content banks, AI ops &amp; DB explorer</p>
+    <div className="min-h-screen">
+      <header className="sticky top-0 z-30 border-b border-[#E1E5F5]/80 bg-white/85 backdrop-blur-md">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 min-h-[72px] py-2 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
+            <img src="/Logo.png" alt="CareerSphereAI" className="h-9 w-9 rounded-xl object-contain bg-white p-0.5 shadow-xs shrink-0" />
+            <div className="min-w-0">
+              <h1 className="text-base font-extrabold text-[#111B55] truncate">CareerSphereAI Admin Console</h1>
+              <p className="text-[11px] text-[#68739B] truncate">Full-stack governance, users, 10 content banks, AI ops &amp; DB explorer</p>
             </div>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <Badge tone="purple">{user?.name || "Admin"}</Badge>
             <Link
               href="/dashboard"
-              className="rounded-full border border-[#E1E5F5] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#111B55] hover:border-[#3185F6]"
+              className="rounded-full border border-[#E1E5F5] bg-white px-3.5 py-1.5 text-xs font-semibold text-[#111B55] hover:border-[#3185F6] whitespace-nowrap"
             >
               Student View
             </Link>
             <Button
               size="sm"
               variant="ghost"
+              aria-label="Sign out of admin console"
               onClick={async () => {
                 await logout();
                 window.location.href = "/admin-login";

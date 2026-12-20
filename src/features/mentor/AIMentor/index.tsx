@@ -21,8 +21,14 @@ interface ChatMessage {
 
 interface MentorSummary {
   careerScore?: number;
+  overallScore?: number;
+  skillScore?: number;
+  atsScore?: number;
+  aptitudeScore?: number;
+  communicationScore?: number;
   targetRole?: string;
   weakAreas?: string[];
+  pillars?: Array<{ key: string; label?: string; score: number }>;
   breakdown?: {
     skills?: number;
     aptitude?: number;
@@ -234,22 +240,41 @@ export function AIMentor() {
               </div>
               <LinearProgress value={summary.careerScore ?? 0} height="sm" />
               <div className="grid grid-cols-2 gap-2 text-xs">
-                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
-                  <span className="text-[#68739B]">Skills</span>
-                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.skills ?? 0}%</p>
-                </div>
-                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
-                  <span className="text-[#68739B]">Aptitude</span>
-                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.aptitude ?? 0}%</p>
-                </div>
-                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
-                  <span className="text-[#68739B]">ATS</span>
-                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.resume ?? 0}%</p>
-                </div>
-                <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
-                  <span className="text-[#68739B]">Interview</span>
-                  <p className="font-extrabold text-[#111B55]">{summary.breakdown?.interview ?? 0}%</p>
-                </div>
+                {(() => {
+                  const pillarVal = (key: string) =>
+                    summary.pillars?.find((p) => p.key === key)?.score;
+                  const skillsPct =
+                    summary.skillScore ?? pillarVal("skill") ?? summary.breakdown?.skills ?? 0;
+                  const aptitudePct =
+                    summary.aptitudeScore ?? pillarVal("aptitude") ?? summary.breakdown?.aptitude ?? 0;
+                  const atsPct =
+                    summary.atsScore ?? pillarVal("ats") ?? summary.breakdown?.resume ?? 0;
+                  const interviewPct =
+                    summary.communicationScore ??
+                    pillarVal("communication") ??
+                    summary.breakdown?.interview ??
+                    0;
+                  return (
+                    <>
+                      <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                        <span className="text-[#68739B]">Skills</span>
+                        <p className="font-extrabold text-[#111B55] tabular-nums">{skillsPct}%</p>
+                      </div>
+                      <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                        <span className="text-[#68739B]">Aptitude</span>
+                        <p className="font-extrabold text-[#111B55] tabular-nums">{aptitudePct}%</p>
+                      </div>
+                      <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                        <span className="text-[#68739B]">ATS</span>
+                        <p className="font-extrabold text-[#111B55] tabular-nums">{atsPct}%</p>
+                      </div>
+                      <div className="rounded-xl bg-white border border-[#E1E5F5] p-2.5">
+                        <span className="text-[#68739B]">Interview</span>
+                        <p className="font-extrabold text-[#111B55] tabular-nums">{interviewPct}%</p>
+                      </div>
+                    </>
+                  );
+                })()}
               </div>
               {summary.weakAreas && summary.weakAreas.length > 0 && (
                 <div className="flex flex-wrap gap-1">

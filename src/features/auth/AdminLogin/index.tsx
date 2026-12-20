@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ShieldCheck, Mail, Lock, ArrowRight, Sparkles } from "lucide-react";
+import { AuthShell } from "@/components/layout/AuthShell";
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
 import { apiFetch, setClientAuthToken } from "@/lib/http";
@@ -17,9 +18,15 @@ export function AdminLogin() {
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [demoLoading, setDemoLoading] = useState(false);
+  const [error, setError] = useState("");
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setError("");
+    if (!email.trim() || !password) {
+      setError("Please enter your administrator email and password.");
+      return;
+    }
     setLoading(true);
     try {
       setClientAuthToken(null);
@@ -30,13 +37,16 @@ export function AdminLogin() {
       setUser(data.user);
       router.push("/admin");
     } catch (err) {
-      toast.error(err instanceof Error ? err.message : "Invalid admin credentials");
+      const msg = err instanceof Error ? err.message : "Invalid admin credentials";
+      setError(msg);
+      toast.error(msg);
     } finally {
       setLoading(false);
     }
   };
 
   const handleDemoAdmin = async () => {
+    setError("");
     setDemoLoading(true);
     try {
       const data = await apiFetch<{ user: AuthUser; token?: string }>("/api/auth/demo", {
@@ -48,67 +58,83 @@ export function AdminLogin() {
       toast.success("Entered Admin Demo Mode");
       router.push("/admin");
     } catch (err) {
-      toast.error(err instanceof Error ? err.message : "Admin demo mode unavailable");
+      const msg = err instanceof Error ? err.message : "Admin demo mode unavailable";
+      setError(msg);
+      toast.error(msg);
     } finally {
       setDemoLoading(false);
     }
   };
 
   return (
-    <div className="min-h-screen bg-[#F5F6FF] flex flex-col justify-center items-center px-4 py-12">
-      <div className="w-full max-w-md rounded-[24px] border border-[#E1E5F5] bg-white p-6 sm:p-8 shadow-soft space-y-5">
-        <div className="flex items-center gap-3">
-          <div className="h-11 w-11 rounded-2xl bg-brand-gradient text-white flex items-center justify-center">
-            <ShieldCheck className="h-5 w-5" />
-          </div>
-          <div>
-            <h1 className="text-xl font-extrabold text-[#111B55]">Admin Console Sign In</h1>
-            <p className="text-xs text-[#68739B]">Authorized platform administrators only.</p>
-          </div>
-        </div>
-
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <Input
-            label="Admin Email"
-            type="email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            icon={<Mail className="h-4 w-4" />}
-            required
-          />
-          <Input
-            label="Password"
-            type="password"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            icon={<Lock className="h-4 w-4" />}
-            required
-          />
-          <Button type="submit" fullWidth size="lg" loading={loading}>
-            <span>Sign In to Admin Portal</span>
-            <ArrowRight className="h-4 w-4" />
-          </Button>
-        </form>
-
-        <Button
-          type="button"
-          variant="soft"
-          fullWidth
-          size="lg"
-          loading={demoLoading}
-          onClick={handleDemoAdmin}
+    <AuthShell
+      icon={<ShieldCheck className="h-6 w-6" />}
+      badge="Restricted Portal"
+      title="Admin Console Sign In"
+      subtitle="Authorized platform administrators only."
+      footer={
+        <Link href="/login" className="font-semibold text-[#68739B] hover:text-[#111B55]">
+          Candidate Sign In
+        </Link>
+      }
+    >
+      {error && (
+        <div
+          role="alert"
+          className="rounded-xl border border-[#EF476F]/30 bg-[#EF476F]/10 px-4 py-3 text-xs font-semibold text-[#C82952]"
         >
-          <Sparkles className="h-4 w-4" />
-          <span>Enter Demo Admin Console</span>
-        </Button>
-
-        <div className="text-center text-xs">
-          <Link href="/login" className="text-[#68739B] hover:text-[#111B55]">
-            Candidate Sign In
-          </Link>
+          {error}
         </div>
+      )}
+
+      <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+        <Input
+          label="Admin Email"
+          type="email"
+          name="email"
+          autoComplete="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          placeholder="admin@careersphereai.com"
+          icon={<Mail className="h-4 w-4" />}
+          required
+        />
+        <Input
+          label="Password"
+          type="password"
+          name="password"
+          autoComplete="current-password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          placeholder="Enter password"
+          icon={<Lock className="h-4 w-4" />}
+          required
+        />
+        <Button type="submit" fullWidth size="lg" loading={loading} disabled={demoLoading}>
+          <span>Sign In to Admin Portal</span>
+          <ArrowRight className="h-4 w-4" />
+        </Button>
+      </form>
+
+      <div className="relative flex py-0.5 items-center">
+        <div className="flex-grow border-t border-[#E1E5F5]" />
+        <span className="shrink mx-3 text-[11px] font-bold uppercase tracking-wider text-[#68739B]">Or</span>
+        <div className="flex-grow border-t border-[#E1E5F5]" />
       </div>
-    </div>
+
+      <Button
+        type="button"
+        variant="soft"
+        fullWidth
+        size="lg"
+        loading={demoLoading}
+        disabled={loading}
+        onClick={handleDemoAdmin}
+      >
+        <Sparkles className="h-4 w-4" />
+        <span>Enter Demo Admin Console</span>
+      </Button>
+    </AuthShell>
   );
 }
 

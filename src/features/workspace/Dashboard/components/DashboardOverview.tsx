@@ -75,7 +75,8 @@ interface PerfData {
 
 interface ProgressData {
   xp: number;
-  level: number;
+  levelNumber?: number;
+  level: number | string;
   streak: number;
   consistencyScore?: number;
   levelProgress?: {
@@ -260,7 +261,7 @@ export function DashboardOverview() {
   const xp = Number(progress?.xp ?? user?.xp ?? 0);
   const streak = Number(progress?.streak ?? user?.streak ?? 0);
   const consistency = Number(progress?.consistencyScore ?? perf?.consistencyScore ?? 84);
-  const level = progress?.levelProgress?.level ?? progress?.level ?? 1;
+  const level = progress?.levelNumber ?? progress?.levelProgress?.level ?? 1;
   const levelPct = progress?.levelProgress?.percent ?? 40;
   const earnedBadges = badges.filter((b) => b.earned);
   const displayBadges = [...earnedBadges, ...badges.filter((b) => !b.earned)].slice(0, 3);

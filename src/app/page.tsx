@@ -78,17 +78,24 @@ export default function HomePage() {
 
               <div className="flex flex-wrap items-center gap-3">
                 <Link
-                  href="/dashboard"
+                  href="/register"
                   className="inline-flex items-center gap-2 rounded-full bg-brand-gradient px-7 py-3.5 text-sm font-bold text-white shadow-cta hover:brightness-105 hover:-translate-y-0.5 transition-all whitespace-nowrap shrink-0"
                 >
-                  <span>Enter Interactive Workspace</span>
+                  <span>Create Free Account</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
-                  href="/features"
+                  href="/login"
                   className="inline-flex items-center gap-2 rounded-full border border-white bg-white/90 px-6 py-3.5 text-sm font-bold text-[#111B55] shadow-card hover:border-[#3185F6]/50 transition-all whitespace-nowrap shrink-0"
                 >
-                  Explore Modules
+                  Try Demo Workspace
+                </Link>
+                <Link
+                  href="/features"
+                  className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-bold text-[#475280] hover:text-[#3185F6] transition-colors whitespace-nowrap"
+                >
+                  <span>Explore Modules</span>
+                  <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
 
@@ -136,11 +143,11 @@ export default function HomePage() {
                     alt="Student preparing with CareerSphereAI"
                     className="w-full h-44 object-cover object-right"
                   />
-                  <div className="absolute inset-y-0 left-0 w-3/5 bg-gradient-to-r from-[#F5F6FF]/95 via-[#F5F6FF]/75 to-transparent p-4 flex flex-col justify-center">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#7138E8]">
+                  <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(245,246,255,0.95)_0%,rgba(245,246,255,0.82)_42%,rgba(245,246,255,0.18)_68%,rgba(245,246,255,0)_85%)] p-4 flex flex-col justify-center">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#7138E8] max-w-[60%]">
                       Diagnostic Index
                     </span>
-                    <p className="text-sm font-extrabold text-[#111B55] mt-1 leading-snug">
+                    <p className="text-sm font-extrabold text-[#111B55] mt-1 leading-snug max-w-[58%]">
                       Live score tracking across every module
                     </p>
                   </div>
@@ -179,7 +186,7 @@ export default function HomePage() {
                 alt="Dual-Mode Resume ATS Scanner"
                 className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right opacity-90"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F5F6FF]/95 via-[#F5F6FF]/78 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-[#F5F6FF]/90 sm:bg-transparent sm:bg-[linear-gradient(90deg,rgba(245,246,255,0.95)_0%,rgba(245,246,255,0.82)_46%,rgba(245,246,255,0.15)_72%,rgba(245,246,255,0)_88%)]" />
               <div className="relative z-10 max-w-sm space-y-2">
                 <span className="inline-flex rounded-full bg-white/90 px-3 py-1 text-[11px] font-bold text-[#3185F6]">
                   Dual-Mode ATS Diagnostics
@@ -206,7 +213,7 @@ export default function HomePage() {
                 alt="AI Interview Studio and Voice Practice"
                 className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right opacity-90"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F5F6FF]/95 via-[#F0EBFF]/78 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 bg-[#F5F6FF]/90 sm:bg-transparent sm:bg-[linear-gradient(90deg,rgba(245,246,255,0.95)_0%,rgba(240,235,255,0.82)_46%,rgba(240,235,255,0.15)_72%,rgba(240,235,255,0)_88%)]" />
               <div className="relative z-10 max-w-sm space-y-2">
                 <span className="inline-flex rounded-full bg-white/90 px-3 py-1 text-[11px] font-bold text-[#7138E8]">
                   Interview &amp; Voice Studio

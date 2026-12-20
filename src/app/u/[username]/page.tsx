@@ -61,7 +61,7 @@ export default function PublicProfilePage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F5F6FF] py-12 px-4">
+    <div className="min-h-screen py-10 sm:py-12 px-4">
       <div className="mx-auto max-w-3xl space-y-6">
         <div className="flex items-center justify-between gap-3">
           <Link href="/" className="inline-flex items-center gap-2 text-sm font-semibold text-[#3185F6] hover:underline">
@@ -77,16 +77,16 @@ export default function PublicProfilePage() {
         </div>
 
         {error ? (
-          <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-10 text-center text-[#68739B]">
+          <div className="rounded-[24px] border border-white/90 bg-white/90 backdrop-blur-md p-10 text-center text-[#68739B] shadow-soft-lg">
             {error}
           </div>
         ) : !data ? (
-          <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-10 text-center text-[#68739B]">
+          <div className="rounded-[24px] border border-white/90 bg-white/90 backdrop-blur-md p-10 text-center text-[#68739B] shadow-soft-lg">
             Loading verified profile...
           </div>
         ) : (
           <div className="space-y-6">
-            <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-6 sm:p-10 shadow-soft space-y-8">
+            <div className="rounded-[24px] border border-white/90 bg-white/90 backdrop-blur-md p-6 sm:p-10 shadow-soft-lg space-y-8">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                 <div className="space-y-2">
                   <Badge tone="purple">Verified CareerSphereAI Profile</Badge>
@@ -125,7 +125,7 @@ export default function PublicProfilePage() {
             </div>
 
             {data.resume?.title && (
-              <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-6 shadow-soft flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="rounded-[24px] border border-white/90 bg-white/90 backdrop-blur-md p-6 shadow-soft-lg flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="flex items-start gap-3">
                   <div className="h-11 w-11 rounded-2xl bg-[#EAF3FF] text-[#3185F6] flex items-center justify-center shrink-0">
                     <FileCheck2 className="h-5 w-5" />
@@ -144,7 +144,7 @@ export default function PublicProfilePage() {
               </div>
             )}
 
-            <div className="rounded-[24px] border border-[#E1E5F5] bg-white p-6 sm:p-8 shadow-soft space-y-4">
+            <div className="rounded-[24px] border border-white/90 bg-white/90 backdrop-blur-md p-6 sm:p-8 shadow-soft-lg space-y-4">
               <div className="flex items-center justify-between">
                 <h2 className="text-lg font-extrabold text-[#111B55] flex items-center gap-2">
                   <Sparkles className="h-4 w-4 text-[#7138E8]" />

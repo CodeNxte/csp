@@ -75,8 +75,8 @@ export function NotificationsPage() {
       subtitle="Stay updated on CareerScore shifts, Skill Engine unlocks, and referral bonuses."
       icon={<Bell className="h-5 w-5" />}
       actions={
-        <div className="flex items-center gap-2">
-          <Button variant="outline" size="sm" onClick={handleMarkAll}>
+        <div className="flex flex-wrap items-center gap-2">
+          <Button variant="outline" size="sm" onClick={handleMarkAll} disabled={unreadCount === 0}>
             <CheckCheck className="h-3.5 w-3.5 text-[#3185F6]" />
             <span>Mark All Read</span>
           </Button>

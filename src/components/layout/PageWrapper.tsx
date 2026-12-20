@@ -35,7 +35,7 @@ export function PageWrapper({
       {!hideHeader && (
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="space-y-1.5 min-w-0">
-            <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs font-medium text-[#68739B]">
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-[#68739B]">
               <Link
                 href="/dashboard"
                 className="inline-flex items-center gap-1 hover:text-[#3185F6] transition-colors"

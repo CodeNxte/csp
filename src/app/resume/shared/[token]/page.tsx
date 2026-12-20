@@ -18,7 +18,7 @@ export default async function SharedResumePage({
 
   if (!resume) {
     return (
-      <div className="min-h-screen bg-[#F5F6FF] py-12 px-4">
+      <div className="min-h-screen py-12 px-4">
         <div className="mx-auto max-w-2xl space-y-6">
           <Link href="/" className="inline-flex items-center gap-2 text-sm font-semibold text-[#3185F6] hover:underline">
             <ArrowLeft className="h-4 w-4" />
@@ -50,7 +50,7 @@ export default async function SharedResumePage({
   const pi = content.personalInfo || {};
 
   return (
-    <div className="min-h-screen bg-[#F5F6FF] py-8 px-4">
+    <div className="min-h-screen py-8 px-4">
       <div className="mx-auto max-w-4xl space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <Link href="/" className="inline-flex items-center gap-2 text-sm font-semibold text-[#3185F6] hover:underline">

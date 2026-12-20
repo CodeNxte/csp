@@ -16,7 +16,7 @@ export default function SharedNavbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-xs border-b border-[#E1E5F5]">
+    <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-[#E1E5F5]/80">
       <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
           <img
@@ -49,10 +49,10 @@ export default function SharedNavbar() {
             Sign In
           </Link>
           <Link
-            href="/dashboard"
+            href="/register"
             className="inline-flex items-center gap-1.5 rounded-full bg-brand-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-soft hover:brightness-105 transition-all whitespace-nowrap shrink-0"
           >
-            <span>Open Workspace</span>
+            <span>Get Started Free</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -61,6 +61,7 @@ export default function SharedNavbar() {
           type="button"
           onClick={() => setOpen((o) => !o)}
           aria-label="Toggle navigation menu"
+          aria-expanded={open}
           className="md:hidden h-10 w-10 rounded-full border border-[#E1E5F5] text-[#111B55] flex items-center justify-center cursor-pointer"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -88,11 +89,11 @@ export default function SharedNavbar() {
               Sign In
             </Link>
             <Link
-              href="/dashboard"
+              href="/register"
               onClick={() => setOpen(false)}
               className="w-full text-center rounded-full bg-brand-gradient py-2.5 text-sm font-semibold text-white"
             >
-              Open Workspace
+              Get Started Free
             </Link>
           </div>
         </div>
