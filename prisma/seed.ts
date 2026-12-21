@@ -4,7 +4,7 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { BADGES } from "../src/lib/game";
 import { DEFAULT_EMAIL_TEMPLATES_LIST } from "../src/lib/email-template-definitions";
-import { resolveDatabaseConfig } from "../src/lib/database-config";
+import { resolveDatabaseConfig } from "../src/server/db/database-config";
 
 const databaseConfig = resolveDatabaseConfig();
 const dbUrl = databaseConfig.directUrl;

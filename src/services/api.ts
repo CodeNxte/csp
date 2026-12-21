@@ -1,4 +1,4 @@
-import { apiFetch } from "@/lib/http";
+import { apiFetch, http } from "@/lib/http";
 
 export const performanceService = {
   getSummary: () => apiFetch<Record<string, unknown>>("/api/performance"),
@@ -48,3 +48,61 @@ export const skillService = {
       body: JSON.stringify(payload),
     }),
 };
+
+export interface CompatConfig {
+  params?: Record<string, string | number | boolean | null | undefined | Date>;
+  signal?: AbortSignal;
+}
+
+export interface CompatResponse<T = unknown> {
+  data: { success: boolean; data: T };
+  status: number;
+}
+
+export interface CompatError extends Error {
+  response?: {
+    data?: { message?: string } & Record<string, unknown>;
+    status?: number;
+  };
+  status?: number;
+}
+
+function okCompat<T>(payload: T): CompatResponse<T> {
+  return { data: { success: true, data: payload }, status: 200 };
+}
+
+function failCompat(err: unknown): never {
+  if (err instanceof Error) {
+    const compat = new Error(err.message) as CompatError;
+    const details = (err as { details?: unknown }).details;
+    compat.response = {
+      data: { message: err.message, ...((details ?? {}) as Record<string, unknown>) },
+    };
+    throw compat;
+  }
+  throw err;
+}
+
+async function wrapCompat<T>(promise: Promise<T>): Promise<CompatResponse<T>> {
+  try {
+    return okCompat(await promise);
+  } catch (err) {
+    return failCompat(err);
+  }
+}
+
+export const api = {
+  get: <T = unknown>(url: string, config?: CompatConfig) =>
+    wrapCompat<T>(http.get<T>(url, { params: config?.params, signal: config?.signal })),
+  post: <T = unknown>(url: string, body?: unknown, config?: CompatConfig) =>
+    wrapCompat<T>(http.post<T>(url, body, { signal: config?.signal })),
+  put: <T = unknown>(url: string, body?: unknown, config?: CompatConfig) =>
+    wrapCompat<T>(http.put<T>(url, body, { signal: config?.signal })),
+  patch: <T = unknown>(url: string, body?: unknown, config?: CompatConfig) =>
+    wrapCompat<T>(http.patch<T>(url, body, { signal: config?.signal })),
+  delete: <T = unknown>(url: string, config?: CompatConfig) =>
+    wrapCompat<T>(http.delete<T>(url, { params: config?.params, signal: config?.signal })),
+  defaults: { baseURL: "" },
+};
+
+export default api;

@@ -1,9 +1,9 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { getOrLoad, CACHE_TTL } from "@/lib/cache";
-import { getChallengeDayFromDate } from "@/features/daily-challenge/schedule";
+import { getChallengeDayFromDate } from "@/modules/daily-challenge/schedule";
 
 /**
  * GET /api/gamify/today - today's daily challenge (challengeDate else

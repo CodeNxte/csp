@@ -1,8 +1,8 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { extractDocumentText } from "@/lib/document-processing";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { flattenContent } from "@/lib/ats";
 
 const MAX_BYTES = 10 * 1024 * 1024;

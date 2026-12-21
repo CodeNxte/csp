@@ -135,4 +135,71 @@ export async function apiFetchText(url: string, init: RequestInit = {}): Promise
   return text;
 }
 
+export function apiErrorMessage(error: unknown, fallback = "Something went wrong"): string {
+  if (error && typeof error === "object" && "name" in error && (error as { name: string }).name === "TypeError" && (error as { message?: string }).message?.includes("fetch")) {
+    return "Unable to connect to the server. Please check your connection and try again.";
+  }
+  if (error instanceof ApiError) {
+    const status = error.status;
+    const serverMessage: string =
+      (error.message as string) ||
+      ((error.details as { message?: unknown } | undefined)?.message as string | undefined) ||
+      "";
+    if (status === 401) return "Your session has expired. Please log in again.";
+    if (status === 403) return "You do not have permission to import data.";
+    if (status === 404) return "Import service endpoint was not found.";
+    if (status === 413) return "The uploaded file is too large.";
+    if (status === 422) return serverMessage || "Validation error. Please check your data and try again.";
+    if (status === 429) return "Too many requests. Please wait a moment and try again.";
+    if (status >= 500) return "The server encountered an unexpected error while processing the import.";
+    if (serverMessage) return serverMessage;
+  }
+  if (error instanceof Error && error.message) {
+    if (error.message.includes("fetch") || error.message.includes("network") || error.message.includes("ECONNREFUSED")) {
+      return "Unable to connect to the server. Please check your connection and try again.";
+    }
+    return error.message;
+  }
+  return fallback;
+}
 
+
+
+export interface RequestOptions {
+  params?: Record<string, string | number | boolean | null | undefined | Date>;
+  skipAuthRedirect?: boolean;
+  signal?: AbortSignal;
+}
+
+function resolveUrl(path: string, params?: Record<string, string | number | boolean | null | undefined | Date>): string {
+  if (!params || Object.keys(params).length === 0) return path;
+  const search = new URLSearchParams();
+  for (const [key, value] of Object.entries(params)) {
+    if (value !== undefined && value !== null) search.set(key, String(value));
+  }
+  const qs = search.toString();
+  return qs ? `${path}${path.includes("?") ? "&" : "?"}${qs}` : path;
+}
+
+export const http = {
+  get: async <T>(path: string, options?: RequestOptions) =>
+    apiFetch<T>(resolveUrl(path, options?.params)),
+  post: async <T>(path: string, body?: unknown, _options?: RequestOptions) =>
+    apiFetch<T>(path, {
+      method: "POST",
+      body: body === undefined || body === null ? undefined : JSON.stringify(body),
+    }),
+  put: async <T>(path: string, body?: unknown, _options?: RequestOptions) =>
+    apiFetch<T>(path, {
+      method: "PUT",
+      body: body === undefined || body === null ? undefined : JSON.stringify(body),
+    }),
+  patch: async <T>(path: string, body?: unknown, _options?: RequestOptions) =>
+    apiFetch<T>(path, {
+      method: "PATCH",
+      body: body === undefined || body === null ? undefined : JSON.stringify(body),
+    }),
+  delete: async <T>(path: string, _options?: RequestOptions) =>
+    apiFetch<T>(path, { method: "DELETE" }),
+};
+export default http;

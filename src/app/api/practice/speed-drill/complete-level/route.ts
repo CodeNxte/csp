@@ -1,5 +1,5 @@
-import { getSessionUser } from "@/lib/auth";
-import { prisma } from "@/lib/db";
+import { getSessionUser } from "@/server/auth/auth";
+import { prisma } from "@/server/db";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { awardXpForCompletedActivity, awardFlatXp } from "@/lib/awards";

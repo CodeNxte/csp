@@ -1,4 +1,4 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { rateLimit } from "@/lib/rate-limit";
 import { fail, ok, unauthorized } from "@/lib/api-response";
 import { getDerivedSkills } from "@/lib/skills";

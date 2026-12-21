@@ -1,9 +1,9 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { created, fail, forbidden, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { writeAdminAudit } from "@/lib/admin-audit";
-import { normalizeEmail } from "@/lib/bans";
+import { normalizeEmail } from "@/server/auth/bans";
 
 const MAX_REASON = 500;
 const MAX_NOTES = 2000;

@@ -83,7 +83,10 @@ export function useSpeechDictation(onTranscript?: (finalText: string) => void) {
   const [interimText, setInterimText] = useState("");
   const recRef = useRef<SpeechRecognitionLike | null>(null);
   const callbackRef = useRef(onTranscript);
-  callbackRef.current = onTranscript;
+
+  useEffect(() => {
+    callbackRef.current = onTranscript;
+  }, [onTranscript]);
 
   useEffect(() => {
     queueMicrotask(() => {

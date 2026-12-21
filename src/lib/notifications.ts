@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 
 export async function sendNotification(input: {
   userId: number;
@@ -69,6 +69,16 @@ export async function notifySpeedDrillMilestone(
     type: "achievement",
     title: `Speed Drill Level ${info.level} Complete`,
     message: `Mastered Level ${info.level} with ${info.accuracy}% avg accuracy${info.xpEarned ? ` (+${info.xpEarned} XP)` : ""}.`,
+  });
+}
+
+export async function notifyWelcome(userId: number, name: string) {
+  const firstName = String(name || "there").trim().split(/\s+/)[0] || "there";
+  return sendNotification({
+    userId,
+    type: "system",
+    title: "Welcome to CareerSphereAI!",
+    message: `Hi ${firstName}, your workspace is ready. Start by setting your target role and taking a quick Skill Engine assessment.`,
   });
 }
 

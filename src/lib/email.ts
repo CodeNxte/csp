@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { env } from "@/lib/env";
 
 export interface SendEmailInput {
@@ -8,7 +8,7 @@ export interface SendEmailInput {
   html?: string;
   userId?: number | null;
   templateKey?: string;
-  variables?: Record<string, unknown>;
+  variables?: Record<string, string | number | null | undefined>;
 }
 
 export interface SendEmailResult {
@@ -17,7 +17,39 @@ export interface SendEmailResult {
   error?: string;
 }
 
-export async function sendEmail(input: SendEmailInput): Promise<SendEmailResult> {
+/** Replace `{{name}}`-style placeholders with values from `variables`. */
+export function applyVariables(
+  value: string,
+  variables?: Record<string, string | number | null | undefined>,
+): string {
+  if (!variables) return value;
+  return value.replace(/\{\{\s*(\w+)\s*\}\}/g, (match, key: string) =>
+    Object.prototype.hasOwnProperty.call(variables, key) && variables[key] != null
+      ? String(variables[key])
+      : match,
+  );
+}
+
+export async function sendEmailWithResult(input: SendEmailInput): Promise<SendEmailResult> {
+  let subject = input.subject;
+  let text = input.text;
+  let html = input.html ?? input.text;
+
+  if (input.templateKey) {
+    try {
+      const tpl = await prisma.emailTemplate.findUnique({
+        where: { key: input.templateKey, status: "active" },
+      });
+      if (tpl) {
+        subject = applyVariables(tpl.subject, input.variables);
+        html = applyVariables(tpl.bodyHtml, input.variables);
+        if (tpl.bodyText) text = applyVariables(tpl.bodyText, input.variables);
+      }
+    } catch {
+      /* active template missing/unavailable - fall back to caller-supplied content */
+    }
+  }
+
   const smtpConfigured = Boolean(env.smtp.host && env.smtp.user && env.smtp.pass);
   let sent = false;
   let errMsg: string | undefined;
@@ -34,16 +66,15 @@ export async function sendEmail(input: SendEmailInput): Promise<SendEmailResult>
       await transporter.sendMail({
         from: env.smtp.from,
         to: input.to,
-        subject: input.subject,
-        text: input.text,
-        html: input.html ?? input.text,
+        subject,
+        text,
+        html,
       });
       sent = true;
     } catch (e) {
       errMsg = e instanceof Error ? e.message : "SMTP send failed";
     }
   } else {
-    // Dev/preview fallback: succeed gracefully without external SMTP credentials
     sent = process.env.NODE_ENV !== "production";
     if (!sent) errMsg = "SMTP credentials not configured";
   }
@@ -54,7 +85,7 @@ export async function sendEmail(input: SendEmailInput): Promise<SendEmailResult>
         userId: input.userId ?? null,
         toEmail: input.to,
         templateKey: input.templateKey ?? "transactional",
-        subject: input.subject,
+        subject,
         provider: smtpConfigured ? "smtp" : "preview",
         status: sent ? "sent" : "failed",
         error: errMsg ?? null,
@@ -72,6 +103,11 @@ export async function sendEmail(input: SendEmailInput): Promise<SendEmailResult>
     provider: smtpConfigured ? "smtp" : "preview",
     ...(errMsg ? { error: errMsg } : {}),
   };
+}
+
+export async function sendEmail(input: SendEmailInput): Promise<boolean> {
+  const result = await sendEmailWithResult(input);
+  return result.sent;
 }
 
 export function buildPasswordResetEmail(opts: { name: string; resetUrl: string }) {

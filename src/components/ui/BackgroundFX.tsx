@@ -15,21 +15,33 @@ export interface BackgroundFXProps {
  */
 export function BackgroundFX({ variant = 'orbs', className }: BackgroundFXProps) {
   return (
-    <div className={cn('pointer-events-none absolute inset-0 overflow-hidden', className)} aria-hidden>
+    <div className={cn('pointer-events-none select-none absolute inset-0 z-0 overflow-hidden', className)} aria-hidden>
       {variant === 'orbs' && (
         <>
-          <div className="absolute -left-32 -top-32 h-96 w-96 rounded-full bg-accent/[0.06] blur-3xl" />
-          <div className="absolute -right-24 top-1/3 h-72 w-72 rounded-full bg-accent2/[0.05] blur-3xl" />
+          <div
+            className="absolute -left-32 -top-32 h-[420px] w-[420px] rounded-full bg-accent/[0.035] blur-[110px]"
+            style={{
+              maskImage: 'radial-gradient(circle, black 12%, transparent 72%)',
+              WebkitMaskImage: 'radial-gradient(circle, black 12%, transparent 72%)',
+            }}
+          />
+          <div
+            className="absolute -right-24 top-1/3 h-[340px] w-[340px] rounded-full bg-accent2/[0.03] blur-[110px]"
+            style={{
+              maskImage: 'radial-gradient(circle, black 12%, transparent 72%)',
+              WebkitMaskImage: 'radial-gradient(circle, black 12%, transparent 72%)',
+            }}
+          />
         </>
       )}
       {variant === 'aurora' && (
-        <div className="absolute inset-0 bg-gradient-to-br from-accent/[0.07] via-transparent to-accent2/[0.05]" />
+        <div className="absolute inset-0 bg-gradient-to-br from-accent/[0.04] via-transparent to-accent2/[0.03]" />
       )}
       <div
-        className="absolute inset-0 bg-grid"
+        className="absolute inset-0 bg-grid opacity-55"
         style={{
-          maskImage: 'radial-gradient(ellipse at center, black 45%, transparent 78%)',
-          WebkitMaskImage: 'radial-gradient(ellipse at center, black 45%, transparent 78%)',
+          maskImage: 'radial-gradient(ellipse at center, black 35%, transparent 74%)',
+          WebkitMaskImage: 'radial-gradient(ellipse at center, black 35%, transparent 74%)',
         }}
       />
     </div>

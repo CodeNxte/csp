@@ -1,6 +1,6 @@
 import crypto from "crypto";
 import type { Prisma } from "@prisma/client";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { fail, ok } from "@/lib/api-response";
 import { logApplicationError } from "@/lib/error-log";
 import { PLANS } from "@/lib/game";

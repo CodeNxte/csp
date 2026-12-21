@@ -1,6 +1,6 @@
 import "server-only";
 
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { getRoleRowByTitle } from "@/lib/roles.server";
 import { normKey } from "@/lib/normalization";
 import {

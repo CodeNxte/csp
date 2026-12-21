@@ -12,8 +12,8 @@ import {
   Sparkles,
   Video,
 } from "lucide-react";
-import { SectionHeading } from "@/features/marketing/components/SectionHeading";
-import { breadcrumbJsonLd, JsonLd } from "@/features/marketing/components/JsonLd";
+import { SectionHeading } from "@/modules/marketing/components/SectionHeading";
+import { breadcrumbJsonLd, JsonLd } from "@/modules/marketing/components/JsonLd";
 import {
   BENTO_CARD_CLASS,
   BENTO_GRID_CLASS,
@@ -23,7 +23,7 @@ import {
   BENTO_SECTION_TINT_CLASS,
   BENTO_SHELL,
   PRODUCT_FACTS,
-} from "@/features/marketing/data/site";
+} from "@/modules/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {

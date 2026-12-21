@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import AIMentor from "@/features/mentor/AIMentor/index";
+import AIMentor from "@/modules/mentor";
 
 export const metadata: Metadata = {
   title: "AI Career Mentor - CareerSphereAI",

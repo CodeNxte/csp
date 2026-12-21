@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 
 const READ_ONLY_TABLES = new Set([
   "audit_logs",

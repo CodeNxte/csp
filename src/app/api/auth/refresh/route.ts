@@ -1,7 +1,7 @@
-import { rotateRefreshToken } from "@/lib/auth";
+import { rotateRefreshToken } from "@/server/auth/auth";
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
-import { clearSessionCookies, setSessionCookies, stripPassword } from "@/lib/session";
+import { clearSessionCookies, setSessionCookies, stripPassword } from "@/server/auth/session";
 import { rateLimit } from "@/lib/rate-limit";
 
 /**

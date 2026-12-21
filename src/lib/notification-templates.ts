@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import {
   DEFAULT_NOTIFICATION_TEMPLATES,
   type DefaultNotificationTemplateDef,

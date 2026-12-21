@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import VerifyEmail from "@/features/auth/VerifyEmail/index";
+import VerifyEmail from "@/modules/auth/VerifyEmail";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export default function Page() {

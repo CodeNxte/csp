@@ -1,4 +1,4 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { notFound, ok, prismaError, toIntId, unauthorized } from "@/lib/api-response";
 import { getAtsAnalysisById } from "@/lib/ats-service";
 

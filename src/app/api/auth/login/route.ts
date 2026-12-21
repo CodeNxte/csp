@@ -1,11 +1,11 @@
-import { prisma } from "@/lib/db";
-import { createSession, verifyPassword } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { createSession, verifyPassword } from "@/server/auth/auth";
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
-import { setSessionCookies, stripPassword } from "@/lib/session";
+import { setSessionCookies, stripPassword } from "@/server/auth/session";
 import { rateLimit } from "@/lib/rate-limit";
 import { awardFlatXp } from "@/lib/awards";
-import { normalizeEmail } from "@/lib/bans";
+import { normalizeEmail } from "@/server/auth/bans";
 import { computeProfileCompletionServer } from "@/lib/profile-completion";
 
 /**

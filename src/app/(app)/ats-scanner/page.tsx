@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { AtsCheckContainer } from "@/features/ats/components/AtsCheckContainer";
+import { AtsCheckContainer } from "@/modules/ats/AtsCheckContainer";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

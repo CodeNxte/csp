@@ -1,4 +1,4 @@
-import { getSessionUser, isAdminRole } from "@/lib/auth";
+import { getSessionUser, isAdminRole } from "@/server/auth/auth";
 import { forbidden, notFound, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { isKey, listRows } from "@/lib/admin-content";
 

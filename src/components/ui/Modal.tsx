@@ -11,16 +11,30 @@ export function Modal({
   onClose,
   title,
   subtitle,
+  description,
+  footer,
   children,
   maxWidth = "max-w-lg",
+  size,
+  className,
 }: {
   open: boolean;
   onClose: () => void;
-  title?: string;
-  subtitle?: string;
+  title?: React.ReactNode;
+  subtitle?: React.ReactNode;
+  description?: React.ReactNode;
+  footer?: React.ReactNode;
   children: React.ReactNode;
   maxWidth?: string;
+  size?: string;
+  className?: string;
 }) {
+  const SIZE_MAX: Record<string, string> = {
+    sm: "max-w-md",
+    md: "max-w-lg",
+    lg: "max-w-2xl",
+    none: "max-w-full",
+  };
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -52,14 +66,16 @@ export function Modal({
             transition={{ duration: 0.22, ease: MOTION_EASE }}
             className={cn(
               "w-full rounded-[20px] border border-[#E1E5F5] bg-white p-6 shadow-soft-lg max-h-[90vh] overflow-y-auto",
-              maxWidth,
+              size ? (SIZE_MAX[size] ?? maxWidth) : maxWidth,
+              className,
             )}
           >
-            {(title || subtitle) && (
+            {(title || subtitle || description) && (
               <div className="flex items-start justify-between gap-4 mb-4">
                 <div className="min-w-0">
                   {title && <h3 className="text-lg font-extrabold text-[#111B55] leading-snug">{title}</h3>}
                   {subtitle && <p className="text-xs sm:text-sm text-[#68739B] mt-0.5">{subtitle}</p>}
+                  {description && <p className="text-xs sm:text-sm text-[#68739B] mt-0.5">{description}</p>}
                 </div>
                 <button
                   type="button"
@@ -72,6 +88,7 @@ export function Modal({
               </div>
             )}
             {children}
+            {footer && <div className="mt-4">{footer}</div>}
           </motion.div>
         </motion.div>
       )}

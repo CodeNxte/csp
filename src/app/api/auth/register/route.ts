@@ -1,6 +1,6 @@
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
-import { createRegistrationSession } from "@/lib/registration";
+import { createRegistrationSession } from "@/server/auth/registration";
 import { rateLimit } from "@/lib/rate-limit";
 
 /**

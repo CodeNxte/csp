@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 
 export async function GET(req: Request) {
   try {

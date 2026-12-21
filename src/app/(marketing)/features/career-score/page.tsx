@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import FeaturePageTemplate from "@/features/marketing/components/FeaturePageTemplate";
-import { getFeatureBySlug } from "@/features/marketing/data/features";
+import FeaturePageTemplate from "@/modules/marketing/components/FeaturePageTemplate";
+import { getFeatureBySlug } from "@/modules/marketing/data/features";
 
 export const metadata: Metadata = {
   title: "CareerScore™ - 4-Pillar Job Readiness Tracking | CareerSphereAI",

@@ -1,4 +1,4 @@
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { fail, forbidden, notFound, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { adminDelegate, adminIsReadOnly, adminModelAllowed, adminSanitize, adminSanitizeWrite } from "@/lib/admin-db";

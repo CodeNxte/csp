@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import SkillEngine from "@/features/workspace/SkillEngine/index";
+import SkillEngine from "@/modules/skills";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

@@ -1,6 +1,6 @@
 import "server-only";
 
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 
 // Default idle threshold: 5 minutes of no active user test sessions or user activity
 export const DEFAULT_IDLE_THRESHOLD_MINUTES = 5;

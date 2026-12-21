@@ -1,6 +1,6 @@
 import crypto from "crypto";
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { notFound, ok, prismaError, toIntId, unauthorized } from "@/lib/api-response";
 import { env } from "@/lib/env";
 

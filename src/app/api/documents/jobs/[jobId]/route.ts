@@ -1,4 +1,4 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, notFound, ok, unauthorized } from "@/lib/api-response";
 import { forgetDocumentJob, getDocumentJob } from "@/lib/document-jobs";
 import { rateLimit } from "@/lib/rate-limit";

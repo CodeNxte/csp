@@ -1,4 +1,4 @@
-import Leaderboard from "@/features/workspace/Leaderboard/index";
+import Leaderboard from "@/modules/gamification/leaderboard";
 
 export default function Page() {
   return <Leaderboard />;

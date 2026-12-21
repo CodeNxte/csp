@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import ContentStudio from "@/features/builds/ContentStudio/index";
+import ContentStudio from "@/modules/content-studio";
 
 export const metadata: Metadata = {
   title: "AI Content Studio - CareerSphereAI",

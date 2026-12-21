@@ -1,4 +1,4 @@
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { fail, forbidden, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { getCampaign, previewCampaign } from "@/lib/campaigns";

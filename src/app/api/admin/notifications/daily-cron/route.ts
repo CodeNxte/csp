@@ -1,5 +1,5 @@
 import { timingSafeEqual } from "crypto";
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { fail, forbidden, ok, unauthorized } from "@/lib/api-response";
 import { runDailyNotificationsJob } from "@/lib/daily-notifications";
 import { env } from "@/lib/env";

@@ -1,4 +1,4 @@
-import AchievementsPage from "@/features/workspace/AchievementsPage/index";
+import AchievementsPage from "@/modules/gamification/achievements";
 
 export default function Page() {
   return <AchievementsPage />;

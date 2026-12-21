@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import NotificationsPage from "@/features/system/NotificationsPage/index";
+import NotificationsPage from "@/modules/notifications";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

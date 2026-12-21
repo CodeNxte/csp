@@ -6,7 +6,7 @@ import {
   type RouterModuleKey,
   WHITELIST_MODELS,
 } from "@/lib/puter-ai-router";
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import LegalPage, { type LegalPageData } from "@/features/marketing/components/LegalPage";
+import LegalPage, { type LegalPageData } from "@/modules/marketing/components/LegalPage";
 
 export const metadata: Metadata = {
   title: "Refund & Cancellation Policy - CareerSphereAI",

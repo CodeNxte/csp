@@ -1,9 +1,9 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { runGeneralAtsAnalysis } from "@/lib/ats-service";
 import { extractTextFromBuffer } from "@/lib/resume-files";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { flattenContent } from "@/lib/ats";
 
 const MAX_BYTES = 10 * 1024 * 1024;

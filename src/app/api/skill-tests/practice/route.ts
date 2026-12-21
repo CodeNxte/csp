@@ -1,6 +1,6 @@
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
-import { getSessionUser } from "@/lib/auth";
-import { prisma } from "@/lib/db";
+import { getSessionUser } from "@/server/auth/auth";
+import { prisma } from "@/server/db";
 import { rateLimit } from "@/lib/rate-limit";
 import { profileIncompleteResponse } from "@/lib/profile-gate";
 import { QuestionBank } from "@/lib/question-bank";

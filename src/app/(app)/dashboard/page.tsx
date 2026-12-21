@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import DashboardOverview from "@/features/workspace/Dashboard/components/DashboardOverview";
+import DashboardOverview from "@/modules/dashboard/DashboardOverview";
 
 export const metadata: Metadata = {
   title: "Dashboard - CareerSphereAI",

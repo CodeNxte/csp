@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { notFound, ok, prismaError } from "@/lib/api-response";
 import { findPublicProfileUser, getPublicProfileBadges } from "@/lib/public-profile";
 

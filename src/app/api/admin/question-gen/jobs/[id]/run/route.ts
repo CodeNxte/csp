@@ -1,8 +1,8 @@
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { ok, badRequest, unauthorized, forbidden, prismaError } from "@/lib/api-response";
 import { runJob } from "@/lib/question-gen-jobs";
 import { writeAdminAudit } from "@/lib/admin-audit";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 
 export const runtime = "nodejs";
 // Generation can take time; allow up to 5 minutes for a single job run

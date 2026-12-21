@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { notFound, ok, prismaError, toIntId, unauthorized } from "@/lib/api-response";
 
 /** DELETE /api/notifications/:id - atomic owner-scoped deletion of one notification. */

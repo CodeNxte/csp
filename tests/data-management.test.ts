@@ -11,7 +11,7 @@ import {
   normalizeSourceRecords,
 } from "../data-management/scripts/shared";
 import { checkRecordFields, runValidation } from "../data-management/scripts/validate-datasets";
-import { resolveDatabaseConfig } from "../src/lib/database-config";
+import { resolveDatabaseConfig } from "../src/server/db/database-config";
 
 const repoRoot = process.cwd();
 

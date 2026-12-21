@@ -1,4 +1,4 @@
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { fail, forbidden, ok, unauthorized } from "@/lib/api-response";
 import { clearErrorLogs, getErrorLogs } from "@/lib/error-log";
 import { rateLimit } from "@/lib/rate-limit";

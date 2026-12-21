@@ -1,12 +1,12 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { fail, ok, prismaError, serverError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
-import { OTP_MAX_ATTEMPTS, otpHashMatches } from "@/lib/otp";
-import { createSession } from "@/lib/auth";
-import { setSessionCookies, stripPassword } from "@/lib/session";
+import { OTP_MAX_ATTEMPTS, otpHashMatches } from "@/server/auth/otp";
+import { createSession } from "@/server/auth/auth";
+import { setSessionCookies, stripPassword } from "@/server/auth/session";
 import { rateLimit } from "@/lib/rate-limit";
-import { isBannedEmail, normalizeEmail } from "@/lib/bans";
-import { verifyRegistrationOtp } from "@/lib/registration";
+import { isBannedEmail, normalizeEmail } from "@/server/auth/bans";
+import { verifyRegistrationOtp } from "@/server/auth/registration";
 
 /**
  * POST /api/auth/otp/verify - handles two OTP types:

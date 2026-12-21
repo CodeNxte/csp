@@ -1,6 +1,6 @@
 import "server-only";
 
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { sendEmail } from "@/lib/email";
 import { renderDefaultEmailTemplate } from "@/lib/email-template-definitions";
 import { env } from "@/lib/env";

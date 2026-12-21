@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser, isAdminRole } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser, isAdminRole } from "@/server/auth/auth";
 import { fail, forbidden, notFound, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { writeAdminAudit } from "@/lib/admin-audit";

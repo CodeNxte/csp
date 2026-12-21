@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 const AdminDashboard = dynamic(
-  () => import("@/features/admin/AdminDashboard/index"),
+  () => import("@/modules/admin"),
   { ssr: false }
 );
 

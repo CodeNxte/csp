@@ -1,8 +1,8 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { fail, forbidden, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
-import { stripPassword } from "@/lib/session";
+import { stripPassword } from "@/server/auth/session";
 import { computeProfileCompletionServer } from "@/lib/profile-completion";
 import type { Prisma } from "@prisma/client";
 

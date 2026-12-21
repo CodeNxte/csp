@@ -1,6 +1,6 @@
 import "server-only";
 
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { getOrLoad, CACHE_TTL } from "@/lib/cache";
 import type { RoleCatalog } from "@prisma/client";
 

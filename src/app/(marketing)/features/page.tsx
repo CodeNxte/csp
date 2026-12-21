@@ -18,9 +18,9 @@ import {
   Timer,
   Video,
 } from "lucide-react";
-import FeaturesExplorer from "@/features/marketing/components/FeaturesExplorer";
-import { SectionHeading } from "@/features/marketing/components/SectionHeading";
-import { breadcrumbJsonLd, JsonLd, softwareApplicationJsonLd } from "@/features/marketing/components/JsonLd";
+import FeaturesExplorer from "@/modules/marketing/components/FeaturesExplorer";
+import { SectionHeading } from "@/modules/marketing/components/SectionHeading";
+import { breadcrumbJsonLd, JsonLd, softwareApplicationJsonLd } from "@/modules/marketing/components/JsonLd";
 import {
   BENTO_CARD_CLASS,
   BENTO_GRADIENT_CARD_CLASS,
@@ -30,7 +30,7 @@ import {
   BENTO_SECTION_TINT_CLASS,
   BENTO_SHELL,
   PRODUCT_FACTS,
-} from "@/features/marketing/data/site";
+} from "@/modules/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {

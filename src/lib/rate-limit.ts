@@ -47,4 +47,8 @@ export const rateLimit = {
   signup(req: Request) {
     return checkLimit(`signup:${getIp(req)}`, 20, 60_000);
   },
+  telemetry(req: Request, userId?: number | string) {
+    const id = userId !== undefined ? `u:${userId}` : `ip:${getIp(req)}`;
+    return checkLimit(`telemetry:${id}`, 120, 60_000);
+  },
 };

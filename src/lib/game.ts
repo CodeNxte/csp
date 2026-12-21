@@ -86,6 +86,13 @@ export interface BadgeCatalogItem {
   xpReward: number;
 }
 
+export const XP_LEVELS = [
+  { level: "Beginner", minXp: 0, color: "#94A3B8" },
+  { level: "Hustler", minXp: 500, color: "#2563EB" },
+  { level: "CareerPro", minXp: 2000, color: "#2563EB" },
+  { level: "Elite", minXp: 5000, color: "#2563EB" },
+];
+
 export const BADGES: BadgeCatalogItem[] = [
   {
     id: "first_steps",

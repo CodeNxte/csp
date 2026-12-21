@@ -1,8 +1,8 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { awardFlatXp } from "@/lib/awards";
 import { rateLimit } from "@/lib/rate-limit";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 
 /** GET /api/gamify/xp - user's XP ledger history and total balance. */
 export async function GET(req: Request) {

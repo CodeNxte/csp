@@ -1,4 +1,4 @@
-import CareerScorePage from "@/features/workspace/CareerScorePage";
+import CareerScorePage from "@/modules/career-score/CareerScorePage";
 
 /**
  * Top-level Career Score route (`/career-score`).

@@ -1,7 +1,7 @@
 import { ok, prismaError, unauthorized, forbidden } from "@/lib/api-response";
 import { runWeeklyNotificationsJob, type WeeklyJobKind } from "@/lib/weekly-digest";
 import { env } from "@/lib/env";
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { timingSafeEqual } from "crypto";
 
 export const runtime = "nodejs";

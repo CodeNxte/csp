@@ -1,9 +1,9 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser, isFullAdmin } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser, isFullAdmin } from "@/server/auth/auth";
 import { fail, forbidden, notFound, ok, prismaError, toIntId, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { writeAdminAudit } from "@/lib/admin-audit";
-import { normalizeEmail } from "@/lib/bans";
+import { normalizeEmail } from "@/server/auth/bans";
 
 type Ctx = { params: Promise<{ id: string }> };
 

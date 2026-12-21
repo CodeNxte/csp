@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import AptitudePage from "@/features/workspace/AptitudePage/index";
+import AptitudePage from "@/modules/aptitude";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

@@ -4,7 +4,7 @@ const config: Config = {
   content: [
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/features/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/modules/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/lib/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {
@@ -59,8 +59,12 @@ const config: Config = {
       },
       keyframes: {
         floatSlow: {
-          "0%, 100%": { transform: "translateY(0px)" },
-          "50%": { transform: "translateY(-6px)" },
+          "0%, 100%": { transform: "translate3d(0px, 0px, 0px)" },
+          "50%": { transform: "translate3d(0px, -6px, 0px)" },
+        },
+        auroraDrift: {
+          "0%, 100%": { transform: "translate3d(0px, 0px, 0px) scale(1)", opacity: "0.7" },
+          "50%": { transform: "translate3d(18px, -14px, 0px) scale(1.04)", opacity: "1" },
         },
         shimmer: {
           "0%": { backgroundPosition: "-200% 0" },
@@ -69,6 +73,7 @@ const config: Config = {
       },
       animation: {
         "float-slow": "floatSlow 5s ease-in-out infinite",
+        "aurora-drift": "auroraDrift 22s ease-in-out infinite",
         shimmer: "shimmer 2.2s linear infinite",
       },
     },

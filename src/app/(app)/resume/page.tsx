@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import ResumeWorkbench from "@/features/workspace/ResumeWorkbench";
+import ResumeWorkbench from "@/modules/resume/ResumeWorkbench";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

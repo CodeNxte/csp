@@ -114,7 +114,7 @@ const NAV_GROUPS: NavGroup[] = [
 export function Sidebar() {
   const pathname = usePathname() || "/dashboard";
   const router = useRouter();
-  const { sidebarCollapsed, toggleSidebar, mobileMenuOpen, setMobileMenuOpen } = useUiStore();
+  const { sidebarCollapsed, toggleSidebarCollapse, mobileMenuOpen, setMobileMenuOpen } = useUiStore();
   const { user, logout } = useAuthStore();
   const { progress } = useGamifyStore();
   const [collapsedGroups, setCollapsedGroups] = useState<Record<string, boolean>>({});
@@ -140,28 +140,28 @@ export function Sidebar() {
         {/* Brand Header */}
         <div
           className={cn(
-            "flex items-center justify-between gap-2 px-4 h-[72px] border-b border-[#E1E5F5]/70 shrink-0",
+            "flex items-center justify-between gap-2 px-3 h-[72px] border-b border-[#E1E5F5]/75 shrink-0",
             compact && "px-2 justify-center",
           )}
         >
           <Link
             href="/dashboard"
             onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center gap-2.5 min-w-0"
+            className="flex items-center gap-2 min-w-0"
           >
-            <div className="h-10 w-10 rounded-2xl bg-gradient-to-br from-[#EAF3FF] to-[#F0EBFF] border border-white shadow-sm flex items-center justify-center shrink-0 overflow-hidden">
+            <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-[#EAF3FF] to-[#F0EBFF] border border-white shadow-sm flex items-center justify-center shrink-0 overflow-hidden">
               <img
                 src="/Logo.png"
                 alt="CareerSphereAI logo"
-                className="h-8 w-8 object-contain"
+                className="h-7 w-7 object-contain"
               />
             </div>
             {!compact && (
               <div className="min-w-0">
-                <span className="block text-[15px] font-extrabold text-[#111B55] tracking-tight truncate">
+                <span className="block text-[14px] font-extrabold text-[#111B55] tracking-tight truncate">
                   Career<span className="text-brand-gradient">SphereAI</span>
                 </span>
-                <span className="block text-[10px] font-semibold text-[#68739B] uppercase tracking-wider">
+                <span className="block text-[9.5px] font-semibold text-[#68739B] uppercase tracking-wider">
                   Career Workspace
                 </span>
               </div>
@@ -181,22 +181,22 @@ export function Sidebar() {
             !compact && (
               <button
                 type="button"
-                onClick={toggleSidebar}
+                onClick={toggleSidebarCollapse}
                 aria-label="Collapse sidebar"
-                className="hidden lg:flex h-8 w-8 rounded-full border border-[#E1E5F5] bg-white/80 text-[#68739B] hover:text-[#111B55] hover:bg-[#EAF3FF]/60 items-center justify-center shrink-0 cursor-pointer transition-colors"
+                className="hidden lg:flex h-7 w-7 rounded-full border border-[#E1E5F5] bg-white/85 text-[#68739B] hover:text-[#111B55] hover:bg-[#EAF3FF]/60 items-center justify-center shrink-0 cursor-pointer transition-colors"
               >
-                <PanelLeftClose className="h-4 w-4" />
+                <PanelLeftClose className="h-3.5 w-3.5" />
               </button>
             )
           )}
         </div>
 
         {/* Navigation Items */}
-        <nav className="flex-1 overflow-y-auto px-3 py-3 space-y-2">
+        <nav className="flex-1 overflow-y-auto px-2.5 py-2.5 space-y-1.5">
           {compact && (
             <button
               type="button"
-              onClick={toggleSidebar}
+              onClick={toggleSidebarCollapse}
               aria-label="Expand sidebar"
               className="w-full h-9 rounded-xl border border-[#E1E5F5] bg-white text-[#68739B] hover:text-[#111B55] hover:bg-[#EAF3FF]/60 flex items-center justify-center cursor-pointer"
             >
@@ -210,7 +210,7 @@ export function Sidebar() {
             onClick={() => setMobileMenuOpen(false)}
             aria-current={pathname === "/dashboard" ? "page" : undefined}
             className={cn(
-              "flex items-center justify-between gap-2 rounded-2xl px-3 py-2.5 text-sm font-bold transition-all whitespace-nowrap",
+              "flex items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-[13px] font-bold transition-all whitespace-nowrap",
               pathname === "/dashboard"
                 ? "bg-gradient-to-r from-[#E6EFFF] via-[#EFE8FF] to-[#F9E6FF] text-[#3185F6] shadow-[0_4px_14px_rgba(113,56,232,0.12)] border border-[#7138E8]/15"
                 : "text-[#111B55] hover:bg-[#EAF3FF]/70 hover:text-[#3185F6]",
@@ -218,10 +218,10 @@ export function Sidebar() {
             )}
             title={compact ? "Overview" : undefined}
           >
-            <div className="flex items-center gap-3 min-w-0">
+            <div className="flex items-center gap-2.5 min-w-0">
               <div
                 className={cn(
-                  "h-7 w-7 rounded-lg flex items-center justify-center shrink-0",
+                  "h-6.5 w-6.5 rounded-lg flex items-center justify-center shrink-0 p-1",
                   pathname === "/dashboard"
                     ? "bg-gradient-to-br from-[#3185F6] to-[#7138E8] text-white shadow-sm"
                     : "bg-[#EAF3FF] text-[#3185F6]",
@@ -232,7 +232,7 @@ export function Sidebar() {
               {!compact && <span className="truncate">Overview</span>}
             </div>
             {!compact && pathname === "/dashboard" && (
-              <ChevronRight className="h-4 w-4 text-[#7138E8] shrink-0" />
+              <ChevronRight className="h-3.5 w-3.5 text-[#7138E8] shrink-0" />
             )}
           </Link>
 
@@ -255,7 +255,7 @@ export function Sidebar() {
                     type="button"
                     onClick={() => toggleGroup(group.id)}
                     aria-expanded={!isGroupCollapsed}
-                    className="w-full flex items-center justify-between px-3 py-1.5 text-[12px] font-bold text-[#111B55] hover:text-[#3185F6] rounded-xl hover:bg-[#F5F6FF]/80 transition-colors cursor-pointer"
+                    className="w-full flex items-center justify-between px-2.5 py-1.5 text-[11.5px] font-bold text-[#111B55] hover:text-[#3185F6] rounded-xl hover:bg-[#F5F6FF]/80 transition-colors cursor-pointer"
                   >
                     <span className="flex items-center gap-2 min-w-0 truncate">
                       <GroupIcon className="h-3.5 w-3.5 text-[#3185F6] shrink-0" />
@@ -277,7 +277,7 @@ export function Sidebar() {
                       animate={{ opacity: 1, height: "auto" }}
                       exit={{ opacity: 0, height: 0 }}
                       transition={{ duration: 0.2, ease: MOTION_EASE }}
-                      className={cn("overflow-hidden space-y-0.5", !compact && "pl-2")}
+                      className={cn("overflow-hidden space-y-0.5", !compact && "pl-1.5")}
                     >
                       {items.map((item) => {
                         const active = isActive(item);
@@ -290,7 +290,7 @@ export function Sidebar() {
                             aria-current={active ? "page" : undefined}
                             title={compact ? item.label : undefined}
                             className={cn(
-                              "flex items-center gap-2.5 rounded-xl px-3 py-1.5 text-[12.5px] transition-all whitespace-nowrap",
+                              "flex items-center gap-2 rounded-xl px-2.5 py-1.5 text-[12px] transition-all whitespace-nowrap",
                               active
                                 ? "bg-gradient-to-r from-[#EAF3FF] to-[#F0EBFF] text-[#3185F6] font-bold border border-[#3185F6]/20 shadow-xs"
                                 : "text-[#475280] font-medium hover:bg-[#F5F6FF] hover:text-[#111B55]",
@@ -299,7 +299,7 @@ export function Sidebar() {
                           >
                             <Icon
                               className={cn(
-                                "h-4 w-4 shrink-0",
+                                "h-3.5 w-3.5 shrink-0",
                                 active ? "text-[#7138E8]" : "text-[#68739B]",
                               )}
                             />
@@ -316,9 +316,9 @@ export function Sidebar() {
         </nav>
 
         {/* Bottom User Card */}
-        <div className={cn("border-t border-[#E1E5F5]/70 p-3 shrink-0", compact && "p-2")}>
+        <div className={cn("border-t border-[#E1E5F5]/70 p-2.5 shrink-0", compact && "p-2")}>
           {!compact ? (
-            <div className="rounded-2xl bg-gradient-to-br from-[#EAF3FF]/80 to-[#F0EBFF]/70 border border-white shadow-xs p-3 space-y-2.5">
+            <div className="rounded-2xl bg-gradient-to-br from-[#EAF3FF]/80 to-[#F0EBFF]/70 border border-white shadow-xs p-2.5 space-y-2">
               <div className="flex items-center gap-2.5 min-w-0">
                 <div className="h-9 w-9 rounded-full bg-brand-gradient text-white flex items-center justify-center text-xs font-extrabold shadow-sm shrink-0">
                   {(user?.name || "L").charAt(0).toUpperCase()}
@@ -366,7 +366,7 @@ export function Sidebar() {
       <aside
         className={cn(
           "hidden lg:block shrink-0 transition-all duration-200 sticky top-0 h-screen z-30",
-          sidebarCollapsed ? "w-[78px]" : "w-[264px]",
+          sidebarCollapsed ? "w-[68px]" : "w-[218px]",
         )}
       >
         {navContent(false)}

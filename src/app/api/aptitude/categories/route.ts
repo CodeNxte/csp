@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { fail, unauthorized } from "@/lib/api-response";
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { rateLimit } from "@/lib/rate-limit";
 import { getOrLoad, CACHE_TTL } from "@/lib/cache";
 

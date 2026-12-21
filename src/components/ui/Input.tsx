@@ -3,17 +3,22 @@
 import React, { useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
 import { cn } from "@/lib/cn";
+import type { LucideIcon } from "lucide-react";
+import { renderIcon } from "@/lib/render-icon";
 
 export interface InputProps extends React.InputHTMLAttributes<HTMLInputElement> {
   label?: string;
   hint?: string;
   error?: string;
-  icon?: React.ReactNode;
+  icon?: React.ReactNode | LucideIcon;
+  prefixIcon?: React.ReactNode | LucideIcon;
   rightSlot?: React.ReactNode;
+  helperText?: string;
+  showPasswordToggle?: boolean;
 }
 
 export const Input = React.forwardRef<HTMLInputElement, InputProps>(
-  ({ className, label, hint, error, icon, rightSlot, id, type, ...props }, ref) => {
+  ({ className, label, hint, error, icon, prefixIcon, rightSlot, id, type, ...props }, ref) => {
     const generatedId = React.useId();
     const inputId = id || generatedId;
     const hintId = `${inputId}-hint`;
@@ -32,7 +37,12 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
         <div className="relative">
           {icon && (
             <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[#68739B]">
-              {icon}
+              {renderIcon(icon)}
+            </span>
+          )}
+          {prefixIcon && (
+            <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[#68739B]">
+              {renderIcon(prefixIcon)}
             </span>
           )}
           <input
@@ -44,6 +54,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
             className={cn(
               "w-full h-11 rounded-xl border bg-white/95 px-3.5 text-sm text-[#111B55] placeholder:text-[#68739B]/70 transition-all focus:outline-none focus:ring-2 focus:ring-[#3185F6]/25",
               icon && "pl-10",
+              prefixIcon && "pl-10",
               (isPassword || rightSlot) && "pr-11",
               error
                 ? "border-[#EF476F] focus:border-[#EF476F] focus:ring-[#EF476F]/20"

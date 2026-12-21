@@ -1,4 +1,4 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { ok, prismaError, unauthorized } from "@/lib/api-response";
 import { getUserResumesForSelection } from "@/lib/ats-service";
 

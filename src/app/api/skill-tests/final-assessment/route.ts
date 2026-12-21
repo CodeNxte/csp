@@ -1,7 +1,7 @@
 import "server-only";
 
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { profileIncompleteResponse } from "@/lib/profile-gate";
@@ -204,9 +204,17 @@ export async function POST(req: Request) {
     });
     if (liveFinal) {
       const liveIds = liveFinal.questionIds.map((qid) => Number(qid));
-      const liveQuestions = await prisma.skillQuestion
+      type LiveFinalQuestionRow = {
+        id: number;
+        question: string;
+        options: unknown;
+        difficulty: string;
+        topic: string | null;
+        skillName: string;
+      };
+      const liveQuestions: LiveFinalQuestionRow[] = await prisma.skillQuestion
         .findMany({ where: { id: { in: liveIds } }, select: { id: true, question: true, options: true, difficulty: true, topic: true, skillName: true } })
-        .catch(() => []);
+        .catch((): LiveFinalQuestionRow[] => []);
       const byIdLive = new Map(liveQuestions.map((q) => [q.id, q]));
       return ok({
         sessionId: liveFinal.id,

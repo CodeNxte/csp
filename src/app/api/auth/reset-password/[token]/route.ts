@@ -1,6 +1,6 @@
 import crypto from "crypto";
-import { prisma } from "@/lib/db";
-import { hashPassword } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { hashPassword } from "@/server/auth/auth";
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
 import { rateLimit } from "@/lib/rate-limit";

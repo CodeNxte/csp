@@ -18,15 +18,15 @@ import {
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
-import SharedNavbar from "@/features/marketing/components/SharedNavbar";
-import SharedFooter from "@/features/marketing/components/SharedFooter";
-import { CanvasBackdrop } from "@/features/marketing/components/CanvasBackdrop";
-import FeaturesExplorer from "@/features/marketing/components/FeaturesExplorer";
-import { HowItWorks } from "@/features/marketing/components/HowItWorks";
-import CareerPaths from "@/features/marketing/components/CareerPaths";
-import SearchableFAQ from "@/features/marketing/components/SearchableFAQ";
-import { SectionHeading } from "@/features/marketing/components/SectionHeading";
-import { PRODUCT_FAQS } from "@/features/marketing/data/faq";
+import SharedNavbar from "@/modules/marketing/components/SharedNavbar";
+import SharedFooter from "@/modules/marketing/components/SharedFooter";
+import { CanvasBackdrop } from "@/modules/marketing/components/CanvasBackdrop";
+import FeaturesExplorer from "@/modules/marketing/components/FeaturesExplorer";
+import { HowItWorks } from "@/modules/marketing/components/HowItWorks";
+import CareerPaths from "@/modules/marketing/components/CareerPaths";
+import SearchableFAQ from "@/modules/marketing/components/SearchableFAQ";
+import { SectionHeading } from "@/modules/marketing/components/SectionHeading";
+import { PRODUCT_FAQS } from "@/modules/marketing/data/faq";
 import { GirlStudentIllustration } from "@/components/ui/GirlStudentIllustration";
 import { IconContainer, type IconTone } from "@/components/ui/IconContainer";
 import { CircularProgress } from "@/components/ui/Progress";
@@ -59,10 +59,10 @@ export default function HomePage() {
       <CanvasBackdrop />
       <SharedNavbar />
 
-      <main className="space-y-16 sm:space-y-24 pb-20">
+      <main className="pt-16 space-y-16 sm:space-y-24 pb-20">
         {/* 1. Hero Section */}
         <section className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-6 gap-y-8 items-center">
             <FadeInUp className="lg:col-span-7 space-y-6">
               <span className="inline-flex items-center gap-2 rounded-full bg-white/90 border border-[#7138E8]/20 shadow-xs px-4 py-1.5 text-xs font-bold text-[#7138E8]">
                 <Sparkles className="h-3.5 w-3.5" />
@@ -179,7 +179,7 @@ export default function HomePage() {
 
         {/* 2. Visual Spotlight Pair: ATS & Interview Studio */}
         <ScrollReveal>
-          <section className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <section className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-x-4 gap-y-5 items-stretch">
             <div className="relative overflow-hidden rounded-[24px] border border-white bg-gradient-to-r from-[#EAF3FF] to-[#F5EEFF] shadow-card p-6 sm:p-8 min-h-[210px] flex flex-col justify-between">
               <img
                 src="/illustrations/ats-scanner-banner.jpg"
@@ -255,7 +255,7 @@ export default function HomePage() {
               badge="Workspace Suite"
               title="12 integrated modules built for measurable candidate outcomes"
             />
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-3.5 gap-y-4 items-stretch">
               {CAPABILITIES.map((c) => {
                 const Icon = c.icon;
                 return (

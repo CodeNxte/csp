@@ -1,7 +1,7 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
-import { checkText } from "@server/grammar-engine.mjs";
+import { checkText } from "@/server/voice/grammar-engine.mjs";
 import { startTrace, type AiTraceRecorder } from "@/lib/request-tracing";
 import { generateContent } from "@/lib/ai/puter";
 import { WHITELIST_MODELS } from "@/lib/puter-ai-router";

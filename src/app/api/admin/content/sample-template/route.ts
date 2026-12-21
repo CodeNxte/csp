@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { getSessionUser, isAdminRole } from "@/lib/auth";
+import { getSessionUser, isAdminRole } from "@/server/auth/auth";
 import { forbidden, ok, unauthorized } from "@/lib/api-response";
 
 /** Importable collection keys, mirroring the legacy SAMPLE_TEMPLATES set. */

@@ -1,8 +1,8 @@
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
 import { rateLimit } from "@/lib/rate-limit";
-import { isBannedEmail, normalizeEmail } from "@/lib/bans";
-import { resendRegistrationOtp } from "@/lib/registration";
+import { isBannedEmail, normalizeEmail } from "@/server/auth/bans";
+import { resendRegistrationOtp } from "@/server/auth/registration";
 
 /** POST /api/auth/otp/request - issue or resend an OTP. */
 export async function POST(req: Request) {
@@ -47,14 +47,14 @@ export async function POST(req: Request) {
 
     // -- password_reset flow (unchanged) --
     if (type === "password_reset") {
-      const user = await (await import("@/lib/db")).prisma.user.findUnique({
+      const user = await (await import("@/server/db")).prisma.user.findUnique({
         where: { email: normalizedEmail },
         select: { id: true },
       });
       if (!user) {
         return ok({ message: "If the account exists, a code has been sent." });
       }
-      const { issueOtp } = await import("@/lib/otp");
+      const { issueOtp } = await import("@/server/auth/otp");
       const result = await issueOtp(normalizedEmail, type);
       return ok({
         message: "If the account exists, a code has been sent.",

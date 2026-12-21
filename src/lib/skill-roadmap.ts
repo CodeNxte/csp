@@ -1,7 +1,7 @@
 import "server-only";
 
 import { createHash } from "node:crypto";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import type {
   InitialSkillRoadmap,
   Prisma,

@@ -1,6 +1,6 @@
 import "server-only";
 
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import type { Prisma, RoleCatalog } from "@prisma/client";
 import { MASTERY_THRESHOLD, SKILL_TEST_PASS_THRESHOLD } from "@/lib/testConfig";
 import { gapBucket } from "@/lib/gap-buckets";

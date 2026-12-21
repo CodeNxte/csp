@@ -15,16 +15,18 @@ export function PageWrapper({
   icon,
   breadcrumb,
   breadcrumbs,
+  showBreadcrumbHome = true,
   actions,
   hideHeader = false,
   children,
   className,
 }: {
-  title: React.ReactNode;
-  subtitle?: string;
+  title?: React.ReactNode;
+  subtitle?: React.ReactNode;
   icon?: React.ReactNode;
   breadcrumb?: string;
   breadcrumbs?: BreadcrumbItem[];
+  showBreadcrumbHome?: boolean;
   actions?: React.ReactNode;
   hideHeader?: boolean;
   children: React.ReactNode;
@@ -36,17 +38,21 @@ export function PageWrapper({
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
           <div className="space-y-1.5 min-w-0 flex-1">
             <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-[#68739B]">
-              <Link
-                href="/dashboard"
-                className="inline-flex items-center gap-1 hover:text-[#3185F6] transition-colors"
-              >
-                <Home className="h-3.5 w-3.5" />
-                <span>Home</span>
-              </Link>
+              {showBreadcrumbHome && (
+                <Link
+                  href="/dashboard"
+                  className="inline-flex items-center gap-1 hover:text-[#3185F6] transition-colors"
+                >
+                  <Home className="h-3.5 w-3.5" />
+                  <span>Home</span>
+                </Link>
+              )}
               {breadcrumbs && breadcrumbs.length > 0 ? (
                 breadcrumbs.map((bc, idx) => (
                   <React.Fragment key={`${bc.label}-${idx}`}>
-                    <ChevronRight className="h-3.5 w-3.5 text-[#68739B]/60 shrink-0" />
+                    {(showBreadcrumbHome || idx > 0) && (
+                      <ChevronRight className="h-3.5 w-3.5 text-[#68739B]/60 shrink-0" />
+                    )}
                     {bc.href ? (
                       <Link href={bc.href} className="hover:text-[#3185F6] transition-colors whitespace-nowrap">
                         {bc.label}
@@ -58,7 +64,9 @@ export function PageWrapper({
                 ))
               ) : (
                 <>
-                  <ChevronRight className="h-3.5 w-3.5 text-[#68739B]/60 shrink-0" />
+                  {showBreadcrumbHome && (
+                    <ChevronRight className="h-3.5 w-3.5 text-[#68739B]/60 shrink-0" />
+                  )}
                   <span className="text-[#111B55] font-semibold">
                     {breadcrumb || (typeof title === "string" ? title : "Workspace")}
                   </span>

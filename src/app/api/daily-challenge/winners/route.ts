@@ -1,7 +1,7 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { ok, prismaError } from "@/lib/api-response";
-import { getProgress } from "@/features/daily-challenge/lib";
+import { getProgress } from "@/modules/daily-challenge/lib";
 
 export const runtime = "nodejs";
 

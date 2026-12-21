@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, notFound, prismaError, toIntId, unauthorized } from "@/lib/api-response";
 import { buildDocx, contentToParagraphs, safeFileName } from "@/lib/resume-files";
 

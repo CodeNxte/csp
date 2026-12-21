@@ -1,4 +1,4 @@
-import { getSessionUser, isAdminRole } from "@/lib/auth";
+import { getSessionUser, isAdminRole } from "@/server/auth/auth";
 import { fail, forbidden, notFound, ok, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { isKey, validateRows, type AnyRec } from "@/lib/admin-content";

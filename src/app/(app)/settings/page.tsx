@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import SettingsPage from "@/features/system/SettingsPage/index";
+import SettingsPage from "@/modules/settings";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export default function Page() {

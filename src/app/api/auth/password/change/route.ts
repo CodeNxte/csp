@@ -1,7 +1,7 @@
-import { prisma } from "@/lib/db";
-import { otpHashMatches } from "@/lib/otp";
-import { hashPassword, verifyPassword } from "@/lib/auth";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { otpHashMatches } from "@/server/auth/otp";
+import { hashPassword, verifyPassword } from "@/server/auth/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
 import { rateLimit } from "@/lib/rate-limit";

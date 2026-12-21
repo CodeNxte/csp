@@ -1,8 +1,8 @@
 import "server-only";
 
-import { getSessionUser, isAdminRole } from "@/lib/auth";
+import { getSessionUser, isAdminRole } from "@/server/auth/auth";
 import { badRequest, forbidden, ok, prismaError, unauthorized } from "@/lib/api-response";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import {
   generateContentInBatches,
   commitApprovedContent,

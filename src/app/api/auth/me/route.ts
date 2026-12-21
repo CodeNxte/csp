@@ -1,6 +1,6 @@
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { ok, unauthorized, prismaError } from "@/lib/api-response";
-import { stripPassword } from "@/lib/session";
+import { stripPassword } from "@/server/auth/session";
 import { computeProfileCompletionServer } from "@/lib/profile-completion";
 import type { Prisma } from "@prisma/client";
 

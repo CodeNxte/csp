@@ -1,4 +1,4 @@
-import AdminLogin from "@/features/auth/AdminLogin/index";
+import AdminLogin from "@/modules/auth/AdminLogin";
 
 export default function Page() {
   return <AdminLogin />;

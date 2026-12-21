@@ -1,6 +1,6 @@
 import "dotenv/config";
 import { PrismaClient } from "@prisma/client";
-import { resolveDatabaseConfig } from "../../src/lib/database-config";
+import { resolveDatabaseConfig } from "../../src/server/db/database-config";
 
 declare global {
   var __cliPrisma: PrismaClient | undefined;

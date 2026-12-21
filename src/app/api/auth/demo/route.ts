@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
 import { ok } from "@/lib/api-response";
-import { isDatabaseConfigured } from "@/lib/database-config";
-import { prisma } from "@/lib/db";
-import { createSession, hashPassword } from "@/lib/auth";
-import { getCookieOptions, setSessionCookies, stripPassword } from "@/lib/session";
+import { isDatabaseConfigured } from "@/server/db/database-config";
+import { prisma } from "@/server/db";
+import { createSession, hashPassword } from "@/server/auth/auth";
+import { getCookieOptions, setSessionCookies, stripPassword } from "@/server/auth/session";
 
 export async function POST(req: Request) {
   try {

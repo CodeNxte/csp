@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser, isAdminRole } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser, isAdminRole } from "@/server/auth/auth";
 import { ok, prismaError, unauthorized, forbidden } from "@/lib/api-response";
 import { computeBankPlan, resolveAptitudeBankPolicy, resolveSkillBankPolicy, type Difficulty } from "@/lib/bank-policy";
 

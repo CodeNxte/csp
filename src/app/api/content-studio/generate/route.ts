@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { generateContent } from "@/lib/ai";
 import { WHITELIST_MODELS } from "@/lib/puter-ai-router";
 import { fail, ok, unauthorized } from "@/lib/api-response";

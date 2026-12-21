@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser, isAdminRole } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser, isAdminRole } from "@/server/auth/auth";
 import { contentRowDelegate, optStrDefault } from "@/lib/admin-content";
 import { invalidateContentCaches } from "@/lib/cache";
 import { fail, forbidden, notFound, ok, prismaError, toIntId, unauthorized } from "@/lib/api-response";

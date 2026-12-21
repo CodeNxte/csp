@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Cloud, Code2, Cpu, ShieldCheck } from "lucide-react";
-import { SectionHeading } from "@/features/marketing/components/SectionHeading";
-import CareerPaths from "@/features/marketing/components/CareerPaths";
-import { breadcrumbJsonLd, JsonLd } from "@/features/marketing/components/JsonLd";
+import { SectionHeading } from "@/modules/marketing/components/SectionHeading";
+import CareerPaths from "@/modules/marketing/components/CareerPaths";
+import { breadcrumbJsonLd, JsonLd } from "@/modules/marketing/components/JsonLd";
 import {
   BENTO_CARD_CLASS,
   BENTO_GRADIENT_CARD_CLASS,
   BENTO_GRADIENT_CTA,
   BENTO_SHELL,
-} from "@/features/marketing/data/site";
+} from "@/modules/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {

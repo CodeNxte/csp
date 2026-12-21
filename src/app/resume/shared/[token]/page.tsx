@@ -1,8 +1,8 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowLeft, Briefcase, FileText, GraduationCap, Layers, Mail, MapPin, Phone, Globe } from "lucide-react";
-import { prisma } from "@/lib/db";
-import { normalizeResumeContent } from "@/features/builds/ResumeBuilder/contentModel";
+import { prisma } from "@/server/db";
+import { normalizeResumeContent } from "@/modules/resume/contentModel";
 
 export const dynamic = "force-dynamic";
 

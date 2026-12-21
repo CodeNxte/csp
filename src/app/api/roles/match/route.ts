@@ -1,8 +1,8 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
-import { getRolesExplorerData } from "@/features/explorers/data";
+import { getRolesExplorerData } from "@/modules/explorers/data";
 
 export async function GET(req: Request) {
   const session = await getSessionUser(req);

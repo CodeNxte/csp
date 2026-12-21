@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import InterviewStudio from "@/features/workspace/InterviewStudio/index";
+import InterviewStudio from "@/modules/interviews";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

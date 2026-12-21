@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import { defineConfig } from 'prisma/config';
-import { resolveDatabaseConfig } from './src/lib/database-config';
+import { resolveDatabaseConfig } from './src/server/db/database-config';
 
 const databaseConfig = resolveDatabaseConfig();
 process.env.DATABASE_URL = databaseConfig.databaseUrl;

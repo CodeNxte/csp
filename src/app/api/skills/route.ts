@@ -1,4 +1,4 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 

@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 import jwt from "jsonwebtoken";
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { env } from "@/lib/env";
 import { ok, prismaError, unauthorized } from "@/lib/api-response";
 

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import PricingPage from "@/features/public/PricingPage/index";
-import { billingFaqs } from "@/features/public/PricingPage/components/pricingData";
+import PricingPage from "@/modules/pricing";
+import { billingFaqs } from "@/modules/pricing/pricingData";
 import {
   breadcrumbJsonLd,
   faqJsonLd,
   JsonLd,
   softwareApplicationJsonLd,
-} from "@/features/marketing/components/JsonLd";
-import { PRODUCT_FACTS } from "@/features/marketing/data/site";
+} from "@/modules/marketing/components/JsonLd";
+import { PRODUCT_FACTS } from "@/modules/marketing/data/site";
 
 export const metadata: Metadata = {
   title: "Pricing — Free, Starter ₹199, Pro ₹499 & Annual ₹3,999 (INR/USD) | CareerSphere AI",

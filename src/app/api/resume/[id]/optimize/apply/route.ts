@@ -1,10 +1,10 @@
 import type { Prisma } from "@prisma/client";
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { fail, notFound, ok, prismaError, toIntId, unauthorized } from "@/lib/api-response";
 import { rateLimit } from "@/lib/rate-limit";
 import { applyOptimizeItems } from "@/lib/resume-optimize";
-import type { ResumeContent } from "@/features/builds/ResumeBuilder/contentModel";
+import type { ResumeContent } from "@/modules/resume/contentModel";
 
 type Ctx = { params: Promise<{ id: string }> };
 

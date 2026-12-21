@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import VoicePractice from "@/features/workspace/VoicePractice/index";
+import VoicePractice from "@/modules/voice";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Building2, CheckCircle2, Globe, KeyRound, Mail, ShieldCheck, Wrench } from "lucide-react";
-import { SectionHeading } from "@/features/marketing/components/SectionHeading";
-import { breadcrumbJsonLd, JsonLd } from "@/features/marketing/components/JsonLd";
+import { SectionHeading } from "@/modules/marketing/components/SectionHeading";
+import { breadcrumbJsonLd, JsonLd } from "@/modules/marketing/components/JsonLd";
 import {
   BENTO_CARD_CLASS,
   BENTO_GRADIENT_CARD_CLASS,
   BENTO_GRADIENT_CTA,
   BENTO_SHELL,
-} from "@/features/marketing/data/site";
+} from "@/modules/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
@@ -101,7 +101,7 @@ export default function Page() {
       {/* Screen 1 · Split Contact Hero & 4 Support Channels */}
       <section className="flex min-h-[82vh] w-full flex-col justify-center overflow-x-hidden py-16 lg:py-20">
         <div className={BENTO_SHELL}>
-          <div className="grid auto-rows-fr grid-cols-1 gap-6 lg:grid-cols-12">
+          <div className="grid auto-rows-fr grid-cols-1 gap-x-4 gap-y-5 lg:grid-cols-12">
             <div className={cn(BENTO_GRADIENT_CARD_CLASS, "p-7 sm:p-10 lg:col-span-5")}>
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[#DDD0FF] bg-[#F5F0FF] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#8B5CF6]">
@@ -154,7 +154,7 @@ export default function Page() {
               </div>
             </div>
 
-            <div className="grid auto-rows-fr grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
+            <div className="grid auto-rows-fr grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-2 lg:col-span-7">
               {CHANNELS.map((channel) => (
                 <div key={channel.title} className={cn(BENTO_CARD_CLASS, "group p-6")}>
                   <div>
@@ -198,7 +198,7 @@ export default function Page() {
             subtitle="Include the relevant details below so CodeNxte support can resolve billing or technical requests quickly."
           />
 
-          <div className="mt-8 grid auto-rows-fr grid-cols-1 gap-5 md:grid-cols-3">
+          <div className="mt-8 grid auto-rows-fr grid-cols-1 gap-x-4 gap-y-5 md:grid-cols-3">
             {[
               {
                 title: "Razorpay Payment Inquiries",
@@ -235,7 +235,7 @@ export default function Page() {
             subtitle="Most billing, password, and setup tasks resolve straight inside your account."
           />
 
-          <div className="mt-8 grid auto-rows-fr grid-cols-1 gap-5 md:grid-cols-3">
+          <div className="mt-8 grid auto-rows-fr grid-cols-1 gap-x-4 gap-y-5 md:grid-cols-3">
             {SELF_SERVE_SHORTCUTS.map((card) => (
               <div key={card.title} className={cn(BENTO_CARD_CLASS, "p-6")}>
                 <div>

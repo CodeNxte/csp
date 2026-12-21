@@ -1,6 +1,27 @@
 export const MIXED_QUESTIONS = 50;
 export const INDIVIDUAL_QUESTIONS = 30;
 
+export const MIXED_CATEGORY_DISTRIBUTION: Array<{
+  categoryPattern: string;
+  count: number;
+}> = [
+  { categoryPattern: "%quant%", count: 20 },
+  { categoryPattern: "%logic%", count: 15 },
+  { categoryPattern: "%verbal%", count: 15 },
+];
+
+export interface PoolRow {
+  id: number;
+  question: string;
+  options: unknown;
+  correctAnswer: string;
+  explanation: string | null;
+  topic: string | null;
+  subtopic: string | null;
+  difficulty: string;
+  category: string | null;
+}
+
 export interface StoredAptitudeQuestion {
   id: number;
   question: string;
@@ -17,10 +38,29 @@ export interface SelectResult {
   ok: boolean;
   available: number;
   requested: number;
-  rows: StoredAptitudeQuestion[];
+  rows: PoolRow[];
   questions: StoredAptitudeQuestion[];
   totalAvailable: number;
   fallbackUsed: boolean;
+}
+
+export function isUsableQuestion(q: PoolRow | Record<string, unknown> | null | undefined): boolean {
+  if (!q || typeof q !== "object") return false;
+  const rec = q as Record<string, unknown>;
+  const questionText = String(rec.question ?? "").trim();
+  const answerText = String(rec.correctAnswer ?? "").trim();
+  if (!questionText || !answerText) return false;
+  const { list } = normalizeOptions(rec.options);
+  return list.length >= 2;
+}
+
+export function shuffle<T>(arr: readonly T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
 }
 
 export function isUiDifficulty(val: unknown): val is "easy" | "medium" | "hard" | "mixed" {
@@ -97,7 +137,7 @@ export function gradeAnswer(
 }
 
 export function toStoredQuestion(
-  q: StoredAptitudeQuestion | Record<string, unknown>,
+  q: PoolRow | StoredAptitudeQuestion | Record<string, unknown>,
   idx = 0,
 ): StoredAptitudeQuestion {
   const rec = q as Record<string, unknown>;
@@ -115,14 +155,17 @@ export function toStoredQuestion(
   };
 }
 
-export function toClientQuestion(q: StoredAptitudeQuestion) {
+export function toClientQuestion(q: PoolRow | StoredAptitudeQuestion) {
+  const options = Array.isArray(q.options) && q.options.every((x) => typeof x === "string")
+    ? (q.options as string[])
+    : normalizeOptions(q.options).list;
   return {
     id: q.id,
     question: q.question,
-    options: q.options,
-    topic: q.topic,
+    options,
+    topic: String(q.topic ?? "General Aptitude"),
     subtopic: q.subtopic ?? null,
     difficulty: q.difficulty,
-    category: q.category,
+    category: String(q.category ?? "Quantitative Aptitude"),
   };
 }

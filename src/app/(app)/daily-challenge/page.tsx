@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { DailyChallengeContainer } from "@/features/daily-challenge/components/DailyChallengeContainer";
+import { DailyChallengeContainer } from "@/modules/daily-challenge/DailyChallengeContainer";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export const metadata: Metadata = {

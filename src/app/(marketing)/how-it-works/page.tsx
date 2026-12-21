@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, FileCheck2, Gauge, Video } from "lucide-react";
-import { HowItWorks } from "@/features/marketing/components/HowItWorks";
-import { SectionHeading } from "@/features/marketing/components/SectionHeading";
-import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/features/marketing/components/JsonLd";
+import { HowItWorks } from "@/modules/marketing/components/HowItWorks";
+import { SectionHeading } from "@/modules/marketing/components/SectionHeading";
+import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/modules/marketing/components/JsonLd";
 import {
   BENTO_CARD_CLASS,
   BENTO_GRADIENT_CARD_CLASS,
@@ -11,7 +11,7 @@ import {
   BENTO_SECTION_CLASS,
   BENTO_SECTION_TINT_CLASS,
   BENTO_SHELL,
-} from "@/features/marketing/data/site";
+} from "@/modules/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
@@ -97,7 +97,7 @@ export default function Page() {
             subtitle="Every stage turns raw candidate inputs into stored PostgreSQL metrics that feed your next recommended study action."
           />
 
-          <div className="mt-8 grid auto-rows-fr grid-cols-1 gap-6 lg:grid-cols-3">
+          <div className="mt-8 grid auto-rows-fr grid-cols-1 gap-x-4 gap-y-5 lg:grid-cols-3">
             {STAGE_ARTIFACTS.map((row) => {
               const Icon = row.icon;
               return (
@@ -133,7 +133,7 @@ export default function Page() {
       {/* Screen 3 · Why the Connected Loop Outperforms Scattered Tools */}
       <section className={cn(BENTO_SECTION_CLASS, "scroll-mt-24")}>
         <div className={BENTO_SHELL}>
-          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-center gap-x-5 gap-y-6 lg:grid-cols-12">
             <div className="lg:col-span-4">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5F0FF] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#8B5CF6]">
                 Connected Architecture
@@ -147,7 +147,7 @@ export default function Page() {
               </p>
             </div>
 
-            <dl className="grid auto-rows-fr grid-cols-1 gap-5 sm:grid-cols-3 lg:col-span-8">
+            <dl className="grid auto-rows-fr grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-3 lg:col-span-8">
               {[
                 {
                   dt: "One profile, not ten spreadsheets",
@@ -185,7 +185,7 @@ export default function Page() {
           <h2 className="text-2xl font-extrabold tracking-tight text-[#11183F] sm:text-3xl">
             Workflow Questions Answered
           </h2>
-          <div className="mt-6 grid auto-rows-fr grid-cols-1 gap-5 lg:grid-cols-2">
+          <div className="mt-6 grid auto-rows-fr grid-cols-1 gap-x-4 gap-y-5 lg:grid-cols-2">
             {WORKFLOW_FAQS.map((item) => (
               <div key={item.q} className={cn(BENTO_CARD_CLASS, "p-6")}>
                 <div>

@@ -1,5 +1,5 @@
 import crypto from "crypto";
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { env } from "@/lib/env";
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";

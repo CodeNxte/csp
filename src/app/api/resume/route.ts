@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/db";
-import { getSessionUser } from "@/lib/auth";
+import { prisma } from "@/server/db";
+import { getSessionUser } from "@/server/auth/auth";
 import { created, fail, ok, prismaError, unauthorized } from "@/lib/api-response";
 import { PLANS, type PlanId } from "@/lib/game";
 import { rateLimit } from "@/lib/rate-limit";

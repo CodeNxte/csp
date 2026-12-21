@@ -74,6 +74,7 @@ export function CircularProgress({
   variant = "gradient",
   trackColor = "#EAF0FF",
   compact = false,
+  color,
 }: {
   value: number;
   size?: number;
@@ -83,6 +84,7 @@ export function CircularProgress({
   variant?: RingVariant;
   trackColor?: string;
   compact?: boolean;
+  color?: string;
 }) {
   const clamped = Math.max(0, Math.min(100, Math.round(value)));
   const radius = (size - strokeWidth) / 2;
@@ -109,7 +111,7 @@ export function CircularProgress({
           cy={size / 2}
           r={radius}
           fill="none"
-          stroke={trackColor}
+          stroke={color ?? trackColor}
           strokeWidth={strokeWidth}
         />
         <motion.circle
@@ -149,3 +151,67 @@ export function CircularProgress({
     </div>
   );
 }
+
+
+export type ProgressSize = "xs" | "sm" | "md" | "lg" | "none";
+export type ProgressColor = "accent" | "ai" | "success" | "warning" | "danger" | "error";
+
+export interface ProgressBarProps {
+  value?: number;
+  max?: number;
+  size?: ProgressSize;
+  color?: ProgressColor;
+  className?: string;
+  label?: string;
+  [key: string]: unknown;
+}
+
+const PB_HEIGHTS: Record<ProgressSize, string> = {
+  xs: "h-1.5",
+  sm: "h-2",
+  md: "h-2.5",
+  lg: "h-3.5",
+  none: "h-0",
+};
+
+const PB_FILL: Record<ProgressColor, string> = {
+  accent: "bg-gradient-to-r from-[#2563EB] to-[#7C3AED]",
+  ai: "bg-gradient-to-r from-[#7C3AED] to-[#D94FEA]",
+  success: "bg-gradient-to-r from-[#10B981] to-[#16B981]",
+  warning: "bg-gradient-to-r from-[#F59E0B] to-[#FBBF24]",
+  danger: "bg-gradient-to-r from-[#EF476F] to-[#F43F5E]",
+  error: "bg-gradient-to-r from-[#EF476F] to-[#F43F5E]",
+};
+
+export function ProgressBar({
+  value = 0,
+  max,
+  size = "md",
+  color = "accent",
+  className,
+  label,
+  ...rest
+}: ProgressBarProps) {
+  const total = max !== undefined && max > 0 ? max : 100;
+  const clamped = Math.round(Math.min(total, Math.max(0, Number(value) || 0)));
+  const pct = Math.round((clamped / total) * 100);
+  const heights = PB_HEIGHTS[size ?? "md"];
+  return (
+    <div
+      className={cn("w-full overflow-hidden rounded-full bg-[#EAF3FF]", heights, className)}
+      role={label ? "progressbar" : undefined}
+      aria-label={label}
+      aria-valuenow={pct}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      {...rest}
+    >
+      <div
+        className={cn("h-full rounded-full transition-all duration-500 ease-out", PB_FILL[color] ?? PB_FILL.accent)}
+        style={{ width: `${pct}%` }}
+      />
+    </div>
+  );
+}
+
+

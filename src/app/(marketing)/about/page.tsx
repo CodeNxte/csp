@@ -16,12 +16,12 @@ import {
   ShieldCheck,
   Smartphone,
 } from "lucide-react";
-import { SectionHeading } from "@/features/marketing/components/SectionHeading";
+import { SectionHeading } from "@/modules/marketing/components/SectionHeading";
 import {
   breadcrumbJsonLd,
   JsonLd,
   operatorOrganizationJsonLd,
-} from "@/features/marketing/components/JsonLd";
+} from "@/modules/marketing/components/JsonLd";
 import {
   BENTO_CARD_CLASS,
   BENTO_GRID_CLASS,
@@ -31,7 +31,7 @@ import {
   BENTO_SECTION_TINT_CLASS,
   BENTO_SHELL,
   PRODUCT_FACTS,
-} from "@/features/marketing/data/site";
+} from "@/modules/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
@@ -185,7 +185,7 @@ export default function Page() {
       {/* Screen 1 · Brand story & mission */}
       <section className={cn(BENTO_SECTION_CLASS, "scroll-mt-24")}>
         <div className={BENTO_SHELL}>
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <div className="grid grid-cols-1 gap-x-4 gap-y-5 lg:grid-cols-12 items-stretch">
             <div className={cn(BENTO_CARD_CLASS, "p-7 sm:p-10 lg:col-span-7")}>
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F5F0FF] px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#8B5CF6]">
@@ -291,7 +291,7 @@ export default function Page() {
             subtitle="Four non-negotiables that shape every module — from how a resume is parsed to how a speaking session is scored."
           />
 
-          <div className={cn(BENTO_GRID_CLASS, "mt-8 grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4")}>
+          <div className={cn(BENTO_GRID_CLASS, "mt-8 grid-cols-1 gap-x-4 gap-y-5 md:grid-cols-2 lg:grid-cols-4")}>
             {PRINCIPLES.map((p) => (
               <div key={p.title} className={cn(BENTO_CARD_CLASS, "p-6")}>
                 <div>
@@ -317,7 +317,7 @@ export default function Page() {
             subtitle="Four concrete workflows — same engine, different starting lines. Every track runs on the Free tier from day one."
           />
 
-          <div className={cn(BENTO_GRID_CLASS, "mt-8 grid-cols-1 gap-5 md:grid-cols-2")}>
+          <div className={cn(BENTO_GRID_CLASS, "mt-8 grid-cols-1 gap-x-4 gap-y-5 md:grid-cols-2")}>
             {AUDIENCE_TRACKS.map((track) => (
               <article key={track.title} className={cn(BENTO_CARD_CLASS, "p-6 sm:p-7")}>
                 <div>
@@ -354,7 +354,7 @@ export default function Page() {
       <section className={cn(BENTO_SECTION_TINT_CLASS, "scroll-mt-24")}>
         <div className={BENTO_SHELL}>
           <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-7 shadow-sm sm:p-10">
-            <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <div className="grid grid-cols-1 gap-x-5 gap-y-6 lg:grid-cols-12 items-center">
               <div className="lg:col-span-4">
                 <span className="inline-flex items-center rounded-full bg-[#EFF6FF] px-3 py-1 text-xs font-bold text-[#2563EB]">
                   Entity Profile

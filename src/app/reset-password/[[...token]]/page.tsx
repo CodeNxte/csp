@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import ResetPassword from "@/features/auth/ResetPassword/index";
+import ResetPassword from "@/modules/auth/ResetPassword";
 import { GlobalLoader } from "@/components/shared/GlobalLoader";
 
 export default function Page() {

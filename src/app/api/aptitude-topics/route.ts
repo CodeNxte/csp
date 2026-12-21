@@ -1,6 +1,6 @@
-import { prisma } from "@/lib/db";
+import { prisma } from "@/server/db";
 import { fail, ok, prismaError, unauthorized } from "@/lib/api-response";
-import { getSessionUser } from "@/lib/auth";
+import { getSessionUser } from "@/server/auth/auth";
 import { rateLimit } from "@/lib/rate-limit";
 
 export const runtime = "nodejs";

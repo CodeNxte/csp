@@ -1,8 +1,8 @@
 import { fail, ok, prismaError } from "@/lib/api-response";
 import { formatZodError, schemas } from "@/lib/validation";
 import { rateLimit } from "@/lib/rate-limit";
-import { isBannedEmail, normalizeEmail } from "@/lib/bans";
-import { resendRegistrationOtp } from "@/lib/registration";
+import { isBannedEmail, normalizeEmail } from "@/server/auth/bans";
+import { resendRegistrationOtp } from "@/server/auth/registration";
 
 /** POST /api/auth/resend-verification - re-issue OTP for pending registration. */
 export async function POST(req: Request) {

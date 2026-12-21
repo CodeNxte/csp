@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, LifeBuoy, Mail, MessagesSquare, ShieldQuestion } from "lucide-react";
-import SearchableFAQ from "@/features/marketing/components/SearchableFAQ";
-import { PRODUCT_FAQS } from "@/features/marketing/data/faq";
-import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/features/marketing/components/JsonLd";
+import SearchableFAQ from "@/modules/marketing/components/SearchableFAQ";
+import { PRODUCT_FAQS } from "@/modules/marketing/data/faq";
+import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/modules/marketing/components/JsonLd";
 import {
   BENTO_CARD_CLASS,
   BENTO_GRID_CLASS,
@@ -13,7 +13,7 @@ import {
   BENTO_SECTION_TINT_CLASS,
   BENTO_SHELL,
   PRODUCT_FACTS,
-} from "@/features/marketing/data/site";
+} from "@/modules/marketing/data/site";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {

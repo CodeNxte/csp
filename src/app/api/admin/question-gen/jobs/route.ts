@@ -1,4 +1,4 @@
-import { getSessionUser, isAdminRole, isFullAdmin } from "@/lib/auth";
+import { getSessionUser, isAdminRole, isFullAdmin } from "@/server/auth/auth";
 import { ok, badRequest, unauthorized, forbidden, prismaError } from "@/lib/api-response";
 import {
   listJobsWithCounts,
